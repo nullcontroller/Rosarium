@@ -61,6 +61,23 @@ const informationArchitectureChanges = [
 ];
 const curatedRecentGrowth = [
 {
+  date: "2026-11-29",
+  type: "revised",
+  title: "資産管理アプリAの保管方式を更新",
+  category: "Rosarium",
+  icon: "updates",
+  topics: [{
+    title: "資産管理アプリAの保管方式を更新",
+    summary: "ソースファイルとデータをWindows PC内に保管する構成へ改め、Bookの要求・全体構成図・説明を更新しました。",
+    links: [{ path: "cases/asset-management-app-a-architecture", title: "Book目次" }],
+  }],
+  changes: [{
+    action: "revised",
+    text: "Windows PC内でのソース・データ保管に合わせ、要求とシステム全体構成の説明・図解を更新",
+    contentIds: ["cases/asset-management-app-a-architecture", "cases/asset-management-app-a-architecture/requirements", "cases/asset-management-app-a-architecture/architecture"],
+  }],
+},
+{
   date: "2026-11-28",
   type: "new",
   title: "個人資産管理Webアプリの設計・開発事例を公開",
