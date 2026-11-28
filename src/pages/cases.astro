@@ -21,6 +21,7 @@ const headings = [
   ...group.studies.map((study) => ({ depth: 3, slug: caseAnchor(study.book), text: all.find((entry) => entry.id === study.book)!.data.title })),
   ]),
   ...(personalCases.length ? [{ depth: 2, slug: "personal-cases-heading", text: "個人開発事例" }] : []),
+  { depth: 2, slug: "past-cases-heading", text: "過去の事例" },
 ];
 ---
 
@@ -73,9 +74,14 @@ const headings = [
       {personalCases.map(entry => <SeriesIndex entry={entry} all={all} showCover={false} showIcons={false} heading="h3" />)}
     </section>
   )}
-  <p><a href={url("retired/obsolete-cases")}>過去の参考事例（OBSOLETE）</a></p>
+  <section id="past-cases" aria-labelledby="past-cases-heading">
+    <h2 id="past-cases-heading">過去の事例</h2>
+    <p><a href={url("retired/obsolete-cases")}>過去の参考事例（OBSOLETE）</a></p>
+  </section>
 </Site>
 
 <style>
+  #past-cases { margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }
+  #past-cases h2 { margin-top: 0; }
   #personal-cases :global(.content-title) { text-wrap: balance; }
 </style>
