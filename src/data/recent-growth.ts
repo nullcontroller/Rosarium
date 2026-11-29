@@ -67,11 +67,19 @@ const curatedRecentGrowth = [
   category: "Rosarium",
   icon: "updates",
   topics: [{
+    title: "リファレンスの数式・用語・評価指標・状態モデルを刷新",
+    summary: "共通参照資料4件を見直し、数式と記号の定義・成立条件、評価指標、責任境界と状態の用語を整理しました。",
+    links: [{ path: "reference", title: "Reference" }],
+  }, {
     title: "資産管理アプリAの保管方式を更新",
     summary: "ソースファイルとデータをWindows PC内に保管する構成へ改め、Bookの要求・全体構成図・説明を更新しました。",
     links: [{ path: "cases/asset-management-app-a-architecture", title: "Book目次" }],
   }],
   changes: [{
+    action: "revised",
+    text: "リファレンスの数式・用語・評価指標・状態モデルを刷新",
+    contentIds: ["reference/glossary", "reference/mathematical-reference", "reference/evaluation-metrics", "reference/responsibility-state-model"],
+  }, {
     action: "revised",
     text: "Windows PC内でのソース・データ保管に合わせ、要求とシステム全体構成の説明・図解を更新",
     contentIds: ["cases/asset-management-app-a-architecture", "cases/asset-management-app-a-architecture/requirements", "cases/asset-management-app-a-architecture/architecture"],

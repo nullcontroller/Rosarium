@@ -5,7 +5,7 @@ layer: reference
 kind: principle
 section: evaluation-hitl
 status: stable
-last_updated: "2026-10-04"
+last_updated: "2026-11-29"
 order: 30
 tags: [Evaluation, RAG]
 updated_at: "2026-09-22"
