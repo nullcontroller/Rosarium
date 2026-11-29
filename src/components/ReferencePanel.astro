@@ -7,6 +7,11 @@ const entries = referenceEntries(await getCollection("pages", activeEntry));
 <aside id="reference-panel" class="reference-panel" role="dialog" aria-label="Reference — 用語・数式・参考資料" aria-modal="false" hidden data-pagefind-ignore>
   <header class="reference-panel-header">
     <h2>Reference</h2>
+    <div class="reference-view-controls" role="group" aria-label="参照内容の表示倍率">
+      <button type="button" data-reference-zoom="minus" aria-label="参照内容を縮小">－</button>
+      <button type="button" data-reference-zoom="reset" aria-label="表示倍率を100%に戻す">100%</button>
+      <button type="button" data-reference-zoom="plus" aria-label="参照内容を拡大">＋</button>
+    </div>
     <button type="button" data-reference-close aria-label="Referenceを閉じる">閉じる</button>
   </header>
   <div class="reference-panel-scroll">
@@ -23,7 +28,12 @@ const entries = referenceEntries(await getCollection("pages", activeEntry));
     <p class="reference-page-link"><a href={url("reference")} data-reference-page>Referenceページを開く</a></p>
   </div>
 </aside>
+<dialog class="reference-detail" aria-label="数式・図解の拡大表示" data-reference-detail>
+  <button type="button" data-reference-detail-close aria-label="拡大表示を閉じる">閉じる</button>
+  <div data-reference-detail-content></div>
+</dialog>
 <script>
+  import { panelPreferences, panelWidthBounds } from "../lib/reference-panel.mjs";
   import { referenceSearchText } from "../lib/reference";
   (() => {
   const panel = document.querySelector<HTMLElement>("#reference-panel")!;
@@ -45,6 +55,128 @@ const entries = referenceEntries(await getCollection("pages", activeEntry));
   let mobileOpen = false;
   let previousRestoration: ScrollRestoration = "auto";
   let background: HTMLElement[] = [];
+
+  const shell = host?.closest<HTMLElement>(".shell");
+  const preferenceKey = "rosarium.reference-panel";
+  let preferences = panelPreferences(null);
+  try { preferences = panelPreferences(JSON.parse(localStorage.getItem(preferenceKey) ?? "null")); } catch {}
+  const zoomMinus = panel.querySelector<HTMLButtonElement>('[data-reference-zoom="minus"]')!;
+  const zoomPlus = panel.querySelector<HTMLButtonElement>('[data-reference-zoom="plus"]')!;
+  const zoomReset = panel.querySelector<HTMLButtonElement>('[data-reference-zoom="reset"]')!;
+  const detail = document.querySelector<HTMLDialogElement>("[data-reference-detail]")!;
+  const detailContent = detail.querySelector<HTMLElement>("[data-reference-detail-content]")!;
+  let detailOpener: HTMLElement | null = null;
+  let fitFrame = 0;
+  function savePreferences() { try { localStorage.setItem(preferenceKey, JSON.stringify(preferences)); } catch {} }
+  function fitContent() {
+    if (panel.hidden) return;
+    for (const math of panel.querySelectorAll<HTMLElement>(".katex")) {
+      math.style.fontSize = "1em";
+      const container = math.closest<HTMLElement>("td,th,.katex-display,p,li") ?? math.parentElement!;
+      const style = getComputedStyle(container);
+      const available = container.clientWidth - parseFloat(style.paddingLeft) - parseFloat(style.paddingRight);
+      const natural = Math.max(math.scrollWidth, math.getBoundingClientRect().width);
+      // KaTeX vertical-list struts can extend beyond the typographic advance width.
+      if (available > 4 && natural > available - 4) math.style.fontSize = `${Math.max(.01, (available - 4) / natural)}em`;
+    }
+  }
+  function scheduleFit() { cancelAnimationFrame(fitFrame); fitFrame = requestAnimationFrame(fitContent); }
+  const handle = window.document.createElement("div");
+  handle.className = "reference-resize-handle";
+  handle.tabIndex = 0;
+  handle.setAttribute("role", "separator");
+  handle.setAttribute("aria-orientation", "vertical");
+  handle.setAttribute("aria-label", "補助パネルの幅を変更");
+  handle.setAttribute("aria-controls", "right-sidebar");
+  host?.append(handle);
+  function bounds() {
+    const left = parseFloat(getComputedStyle(shell ?? panel).getPropertyValue("--left-rail-width")) || 220;
+    return panelWidthBounds(window.innerWidth, left);
+  }
+  function applyPreferences() {
+    panel.style.setProperty("--reference-scale", String(preferences.scale / 100));
+    zoomReset.textContent = `${preferences.scale}%`;
+    zoomReset.setAttribute("aria-label", `表示倍率${preferences.scale}%。100%に戻す`);
+    zoomMinus.disabled = preferences.scale <= 70;
+    zoomPlus.disabled = preferences.scale >= 150;
+    const { min, max } = bounds();
+    const width = Math.min(max, Math.max(min, preferences.width));
+    shell?.style.setProperty("--reference-user-width", `${width}px`);
+    handle.setAttribute("aria-valuemin", String(min));
+    handle.setAttribute("aria-valuemax", String(max));
+    handle.setAttribute("aria-valuenow", String(Math.round(width)));
+    handle.setAttribute("aria-valuetext", `${Math.round(width)}ピクセル`);
+    scheduleFit();
+  }
+  panel.querySelectorAll<HTMLButtonElement>("[data-reference-zoom]").forEach(button => button.addEventListener("click", () => {
+    preferences.scale = Math.max(70, Math.min(150, button.dataset.referenceZoom === "reset" ? 100 : preferences.scale + (button.dataset.referenceZoom === "plus" ? 10 : -10)));
+    applyPreferences(); savePreferences();
+  }));
+  let dragStart: { x: number; width: number } | null = null;
+  handle.addEventListener("pointerdown", event => {
+    if (event.button !== 0 || !desktop.matches) return;
+    event.preventDefault(); handle.focus(); handle.setPointerCapture(event.pointerId);
+    dragStart = { x: event.clientX, width: Number(handle.getAttribute("aria-valuenow")) };
+    shell?.classList.add("reference-resizing");
+  });
+  handle.addEventListener("pointermove", event => {
+    if (!dragStart) return;
+    const { min, max } = bounds();
+    preferences.width = Math.min(max, Math.max(min, dragStart.width + dragStart.x - event.clientX));
+    applyPreferences();
+  });
+  function finishResize() { if (!dragStart) return; dragStart = null; shell?.classList.remove("reference-resizing"); savePreferences(); }
+  handle.addEventListener("pointerup", finishResize);
+  handle.addEventListener("pointercancel", finishResize);
+  handle.addEventListener("lostpointercapture", finishResize);
+  handle.addEventListener("keydown", event => {
+    if (!["ArrowLeft", "ArrowRight", "Home", "End"].includes(event.key)) return;
+    event.preventDefault();
+    const { min, max } = bounds();
+    const current = Number(handle.getAttribute("aria-valuenow"));
+    preferences.width = event.key === "Home" ? min : event.key === "End" ? max : Math.min(max, Math.max(min, current + (event.key === "ArrowLeft" ? 1 : -1) * (event.shiftKey ? 50 : 20)));
+    applyPreferences(); savePreferences();
+  });
+  const observer = new ResizeObserver(scheduleFit);
+  observer.observe(panel.querySelector(".reference-panel-scroll")!);
+  panel.addEventListener("toggle", scheduleFit, true);
+  window.addEventListener("resize", applyPreferences);
+  document.fonts.ready.then(scheduleFit);
+  detail.querySelector("[data-reference-detail-close]")!.addEventListener("click", () => detail.close());
+  detail.addEventListener("close", () => { detailContent.replaceChildren(); detailOpener?.focus(); });
+  function prefixIdentifiers(root: Element, prefix: string) {
+    const elements = [root, ...root.querySelectorAll("*")];
+    const ids = new Map<string, string>();
+    elements.forEach(node => { if (node.id) { const id = node.id; node.id = prefix + id; ids.set(id, node.id); } });
+    elements.forEach(node => {
+      for (const attribute of [...node.attributes]) {
+        if (attribute.name === "id") continue;
+        let value = attribute.value;
+        if (["href", "xlink:href"].includes(attribute.name) && value.startsWith("#") && ids.has(value.slice(1))) value = "#" + ids.get(value.slice(1));
+        if (["aria-labelledby", "aria-describedby"].includes(attribute.name)) value = value.split(/\s+/).map(id => ids.get(id) ?? id).join(" ");
+        value = value.replace(/url\((['"]?)#([^)'"\s]+)\1\)/g, (match, _quote, id) => ids.has(id) ? `url(#${ids.get(id)})` : match);
+        if (value !== attribute.value) node.setAttribute(attribute.name, value);
+      }
+    });
+  }
+  function enlarge(element: HTMLElement) {
+    detailOpener = element;
+    const clone = element.cloneNode(true) as HTMLElement;
+    prefixIdentifiers(clone, "reference-detail-");
+    clone.removeAttribute("tabindex"); clone.removeAttribute("role");
+    clone.querySelectorAll<HTMLElement>(".katex").forEach(math => math.style.removeProperty("font-size"));
+    detailContent.replaceChildren(clone); detail.showModal();
+  }
+  function prepareFigures(body: HTMLElement) {
+    body.querySelectorAll<HTMLElement>(".katex-display, svg, img").forEach(element => {
+      if (element.closest(".katex") || element.closest("a,button")) return;
+      element.tabIndex = 0; element.setAttribute("role", "button"); element.setAttribute("aria-haspopup", "dialog");
+      element.setAttribute("aria-label", element.classList.contains("katex-display") ? "数式を拡大表示" : "図解を拡大表示");
+      element.addEventListener("click", () => enlarge(element));
+      element.addEventListener("keydown", event => { if (event.key === "Enter" || event.key === " ") { event.preventDefault(); enlarge(element); } });
+    });
+  }
+  applyPreferences();
 
   function filter() {
     const terms = referenceSearchText(search.value).split(/\s+/).filter(Boolean);
@@ -83,8 +215,7 @@ const entries = referenceEntries(await getCollection("pages", activeEntry));
         if (!article) throw new Error("Reference body missing");
         article.querySelectorAll("script,.document-header").forEach((element) => element.remove());
         const prefix = `reference-${index}-`;
-        article.querySelectorAll<HTMLElement>("[id]").forEach((element) => element.id = prefix + element.id);
-        article.querySelectorAll<HTMLAnchorElement>('a[href^="#"]').forEach((link) => link.setAttribute("href", `#${prefix}${link.getAttribute("href")!.slice(1)}`));
+        prefixIdentifiers(article, prefix);
         article.querySelectorAll("[data-pagefind-body],[data-pagefind-meta],[data-pagefind-filter]").forEach((element) => {
           for (const attribute of [...element.attributes]) if (attribute.name.startsWith("data-pagefind")) element.removeAttribute(attribute.name);
         });
@@ -98,7 +229,9 @@ const entries = referenceEntries(await getCollection("pages", activeEntry));
           }
           excerpt.append(node);
         }
+        prepareFigures(body);
         document.dataset.loaded = "true";
+        scheduleFit();
       }));
       search.disabled = false;
       filter();
@@ -144,6 +277,7 @@ const entries = referenceEntries(await getCollection("pages", activeEntry));
   }
   function restore() {
     if (panel.hidden) return;
+    if (detail.open) detail.close();
     const scroll = mobileOpen ? savedScroll : window.scrollY;
     panel.hidden = true;
     selectSidebar(false);
@@ -185,7 +319,7 @@ const entries = referenceEntries(await getCollection("pages", activeEntry));
         document.body.style.width = `${document.documentElement.clientWidth}px`;
         document.body.style.top = `-${savedScroll}px`;
         document.body.classList.add("reference-mobile-open");
-        background = [...document.body.children].filter((element): element is HTMLElement => element instanceof HTMLElement && element !== panel && !["SCRIPT", "STYLE"].includes(element.tagName));
+        background = [...document.body.children].filter((element): element is HTMLElement => element instanceof HTMLElement && element !== panel && element !== detail && !["SCRIPT", "STYLE"].includes(element.tagName));
         background.forEach((element) => element.inert = true);
         history.pushState({ ...history.state, rosariumReferencePanel: true }, "", location.href);
         mobileHistory = true;
@@ -253,10 +387,10 @@ const entries = referenceEntries(await getCollection("pages", activeEntry));
   placePanel();
   desktop.addEventListener("change", placePanel);
   document.addEventListener("keydown", (event) => {
-    if (panel.hidden) return;
+    if (panel.hidden || detail.open) return;
     if (event.key === "Escape") { event.preventDefault(); close(); }
     if (event.key !== "Tab" || desktop.matches) return;
-    const focusable = [...panel.querySelectorAll<HTMLElement>('a[href],button,input,summary,[tabindex="0"]')].filter((element) => element.getClientRects().length > 0 && !(element instanceof HTMLInputElement && element.disabled));
+    const focusable = [...panel.querySelectorAll<HTMLElement>('a[href],button,input,summary,[tabindex="0"]')].filter((element) => element.getClientRects().length > 0 && !element.matches(":disabled"));
     const first = focusable[0], last = focusable.at(-1);
     if (!panel.contains(document.activeElement) || (event.shiftKey && document.activeElement === first) || (!event.shiftKey && document.activeElement === last)) {
       event.preventDefault();
@@ -266,43 +400,49 @@ const entries = referenceEntries(await getCollection("pages", activeEntry));
   })();
 </script>
 <style is:global>
-body { --reference-panel-width: clamp(320px, 28vw, 400px); }
+
 .reference-panel[hidden] { display: none; }
-.reference-panel { position: fixed; top: 88px; right: 0; z-index: 60; width: var(--reference-panel-width); height: calc(100dvh - 88px); background: var(--aux-surface); border-left: 1px solid var(--aux-border); display: flex; flex-direction: column; color: var(--ink); }
-.reference-panel-header { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .75rem 1rem; border-bottom: 1px solid var(--line); }
-.reference-panel-header h2 { font-size: 1.2rem; margin: 0; }
-.reference-panel button { min-height: 44px; padding: .5rem .75rem; background: var(--surface); color: var(--ink); border: 1px solid var(--line); cursor: pointer; }
-.reference-panel-scroll { padding: 1rem; min-height: 0; overflow-y: auto; overscroll-behavior: contain; }
-.reference-panel-scroll label { display: block; font-size: .875rem; margin-bottom: .5rem; }
+.reference-panel { position: fixed; top: 88px; right: 0; z-index: 60; height: calc(100dvh - 88px); background: var(--aux-surface); border-left: 1px solid var(--aux-border); display: flex; flex-direction: column; color: var(--ink); }
+.reference-panel-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; padding: .75rem 1rem; border-bottom: 1px solid var(--line); }
+
+.reference-panel button, .reference-detail button { min-height: 44px; padding: .5rem .75rem; background: var(--surface); color: var(--ink); border: 1px solid var(--line); cursor: pointer; }
+.reference-panel-scroll { padding: 1rem; min-height: 0; min-width: 0; font-size: calc(1rem * var(--reference-scale, 1)); overflow-y: auto; overscroll-behavior: contain; }
+.reference-panel-scroll label { display: block; font-size: .875em; margin-bottom: .5rem; }
 .reference-panel input { width: 100%; min-height: 44px; color: var(--ink); background: var(--surface); border: 1px solid var(--line); padding: .5rem; font: inherit; }
-.reference-panel [data-reference-status] { color: var(--muted); font-size: .875rem; line-height: 1.65; }
+
 .reference-panel details { border-top: 1px solid var(--line); padding-block: .75rem; }
 .reference-panel summary { min-height: 44px; cursor: pointer; font-weight: 600; line-height: 1.6; }
-.reference-panel h2, .reference-panel h3, .reference-panel h4 { overflow-wrap: anywhere; font-size: 1.05rem; line-height: 1.6; }
-.reference-panel p, .reference-panel li, .reference-panel td { font-size: .9375rem; line-height: 1.75; overflow-wrap: anywhere; }
-.reference-panel table { width: 100%; display: table; min-width: 0; }
-.reference-panel td, .reference-panel th { padding: .5rem; overflow-wrap: anywhere; }
-.reference-panel .katex-display { max-width: 100%; overflow-x: auto; padding-bottom: .3rem; }
-.reference-panel .katex-display > .katex { font-size: 1em; }
-.reference-panel th:first-child, .reference-panel td:first-child { width: 30%; }
-.reference-panel .reference-excerpt[hidden], .reference-panel details[hidden], .reference-panel tr[hidden] { display: none; }
-.reference-panel :is(button,input,summary,a):focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.reference-panel :is(h2,h3,h4) { overflow-wrap: anywhere; font-size: 1.05em; line-height: 1.6; }
+.reference-panel :is(p,li,td) { font-size: .9375em; line-height: 1.75; overflow-wrap: anywhere; }
+.reference-panel :is(.prose,table,a) { font-size: inherit; }
+.reference-panel table { width: 100%; display: table; min-width: 0; table-layout: fixed; }
+.reference-panel :is(td,th) { padding: .5rem; overflow-wrap: anywhere; }
+.reference-panel .katex-display { max-width: 100%; overflow: visible; padding-bottom: .3rem; white-space: normal; }
+.reference-panel .katex { display: inline-block; font-size: 1em; white-space: nowrap; }
+.reference-panel :is(img,svg) { max-width: 100%; height: auto; }
+.reference-panel pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+
+
+.reference-panel :is(.reference-excerpt,details,tr)[hidden] { display: none; }
+.reference-panel :is(button,input,summary,a,[role="button"]):focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 .reference-header-tool { display: none; }
 @media (min-width: 1440px) {
-  body .shell.reference-wide { --right-rail-width: clamp(420px, 27vw, 520px); grid-template-columns: var(--left-rail-width) minmax(0, 1fr) var(--right-rail-width); }
+  body .shell:has(> .reference-sidebar) { --right-rail-width: var(--reference-user-width, 420px); }
+  body .shell.reference-wide { --right-rail-width: var(--reference-user-width, 420px); grid-template-columns: var(--left-rail-width) minmax(0, 1fr) var(--right-rail-width); }
 
 
   [data-reference-sidebar-slot] { min-height: 0; flex: 1; }
   .reference-sidebar .reference-panel { position: static; width: 100%; height: 100%; border: 0; background: transparent; }
-  .reference-sidebar .reference-panel-header { display: none; }
+  .reference-sidebar .reference-panel-header { padding: 0 0 .5rem; gap: .25rem; }
+  .reference-sidebar .reference-panel-header h2 { display: none; }
   .reference-sidebar .reference-panel-scroll { padding: 0; }
-  .reference-sidebar .reference-panel p, .reference-sidebar .reference-panel li, .reference-sidebar .reference-panel td { font-size: .9375rem; }
-  .reference-sidebar .reference-panel table { table-layout: fixed; }
+
+
 }
 @media (max-width: 1439px) {
 
   .reference-header-tool { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; min-width: 44px; font-size: .8rem; color: var(--ink); border: 1px solid var(--line); border-radius: 4px; text-decoration: none; }
-  .reference-header-tool:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
 
   .reference-panel { top: 0; width: min(100%, 36rem); height: 100dvh; }
   .reference-mobile-open { position: fixed; width: 100%; overflow: hidden; }
@@ -313,5 +453,21 @@ body { --reference-panel-width: clamp(320px, 28vw, 400px); }
 @media (max-width: 760px) { .sidebar { display: none; } .masthead .brand { width: max-content; } }
 @media (max-width: 400px) { .masthead .brand { gap: .25rem; } }
 @media (min-width: 1440px) and (prefers-reduced-motion: no-preference) { .shell.has-toc, .shell.has-book-toc { transition: grid-template-columns .15s ease; } }
-@media print { .reference-sidebar, .reference-header-tool, .reference-panel { display: none !important; } }
+.reference-panel-header h2 { margin: 0; }
+.reference-view-controls { display: flex; gap: .2rem; }
+.reference-panel .reference-view-controls button { padding: .25rem .4rem; min-width: 2rem; font-size: .8125rem; }
+.reference-panel button:disabled { opacity: .45; cursor: default; }
+.reference-resize-handle { display: none; }
+.reference-detail { max-width: calc(100vw - 2rem); max-height: calc(100dvh - 2rem); color: var(--ink); background: var(--surface); border: 1px solid var(--line); padding: 1rem; }
+.reference-detail::backdrop { background: #0008; }
+.reference-detail [data-reference-detail-content] { overflow: auto; max-width: 85vw; }
+
+.reference-panel :is(.katex-display,svg,img)[role="button"] { cursor: zoom-in; }
+
+@media (min-width: 1440px) {
+  .reference-resize-handle { display: block; position: absolute; left: -5px; top: 0; bottom: 0; width: 10px; cursor: col-resize; touch-action: none; z-index: 2; }
+  .reference-resize-handle:hover, .reference-resize-handle:focus-visible { background: var(--aux-hover); outline: 2px solid var(--accent); outline-offset: -3px; }
+  body .shell.reference-resizing { transition: none; user-select: none; }
+}
+@media print { .reference-detail, .reference-sidebar, .reference-header-tool, .reference-panel { display: none !important; } }
 </style>
