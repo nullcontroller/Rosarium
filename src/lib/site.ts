@@ -1,3 +1,4 @@
+export const referenceTitle = "用語・数式集";
 import { compatibilityFor } from "../data/compatibility-urls.mjs";
 export const sections = [
   ["foundations", "AI設計原則", "サイトの目的と読み方は「Rosariumとは？」へ"],
@@ -172,7 +173,7 @@ export const layers = {
   "ai-theory": "AI理論",
   "ai-design": "AI設計",
   career: "キャリア",
-  reference: "Reference",
+  reference: referenceTitle,
   practice: "実践知",
   case: "実務事例",
   publication: "公開物",

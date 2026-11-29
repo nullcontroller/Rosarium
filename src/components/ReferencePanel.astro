@@ -1,23 +1,23 @@
 ---
 import ReferenceSearch from "./ReferenceSearch.astro";
 import { getCollection } from "astro:content";
-import { activeEntry, url } from "../lib/site";
+import { activeEntry, url, referenceTitle } from "../lib/site";
 import { referenceEntries } from "../lib/reference";
 const entries = referenceEntries(await getCollection("pages", activeEntry));
 ---
-<aside id="reference-panel" class="reference-panel" role="dialog" aria-label="Reference — 用語・数式・参考資料" aria-modal="false" hidden data-pagefind-ignore>
+<aside id="reference-panel" class="reference-panel" role="dialog" aria-label={referenceTitle} aria-modal="false" hidden data-pagefind-ignore>
   <header class="reference-panel-header">
-    <h2>Reference</h2>
+    <h2>{referenceTitle}</h2>
     <div class="reference-view-controls" role="group" aria-label="参照内容の表示倍率">
       <button type="button" data-reference-zoom="minus" aria-label="参照内容を縮小">－</button>
       <button type="button" data-reference-zoom="reset" aria-label="表示倍率を100%に戻す">100%</button>
       <button type="button" data-reference-zoom="plus" aria-label="参照内容を拡大">＋</button>
     </div>
-    <button type="button" data-reference-close aria-label="Referenceを閉じる">閉じる</button>
+    <button type="button" data-reference-close aria-label={`${referenceTitle}を閉じる`}>閉じる</button>
   </header>
   <ReferenceSearch panel />
   <div class="reference-panel-scroll">
-    <section id="reference-panel-results" class="reference-search-results" aria-label="リファレンスの検索結果" data-pagefind-ignore hidden></section>
+    <section id="reference-panel-results" class="reference-search-results" aria-label={`${referenceTitle}の検索結果`} data-pagefind-ignore hidden></section>
     <div id="reference-panel-browse">
     <p class="reference-panel-intro">記事を読みながら、用語・数式・参考資料を確認できます。</p>
     <p data-reference-status role="status" aria-live="polite">必要な資料をこのパネルで確認できます。</p>
@@ -27,7 +27,7 @@ const entries = referenceEntries(await getCollection("pages", activeEntry));
         <div class="reference-document-body" data-reference-body></div>
       </details>)}
     </div>
-    <p class="reference-page-link"><a href={url("reference")} data-reference-page>Referenceページを開く</a></p>
+    <p class="reference-page-link"><a href={url("reference")} data-reference-page>{referenceTitle}を開く</a></p>
     </div>
   </div>
 </aside>
@@ -40,6 +40,7 @@ const entries = referenceEntries(await getCollection("pages", activeEntry));
   (() => {
   const panel = document.querySelector<HTMLElement>("#reference-panel")!;
   if (!panel) return;
+  const title = panel.querySelector("header h2")!.textContent!.trim();
   const search = panel.querySelector<HTMLInputElement>("#reference-panel-search")!;
   const status = panel.querySelector<HTMLElement>("[data-reference-status]")!;
   const documents = [...panel.querySelectorAll<HTMLDetailsElement>("[data-reference-document]")];
@@ -166,7 +167,7 @@ const entries = referenceEntries(await getCollection("pages", activeEntry));
 
   async function loadReferences() {
     if (loaded) return loaded;
-    status.textContent = "Referenceを読み込んでいます。";
+    status.textContent = `${title}を読み込んでいます。`;
     loaded = (async () => {
       const results = await Promise.allSettled(documents.map(async (document, index) => {
         if (document.dataset.loaded === "true") return;
@@ -198,7 +199,7 @@ const entries = referenceEntries(await getCollection("pages", activeEntry));
       filter();
       status.textContent = "見出しを選ぶと、用語・数式・参考資料を確認できます。";
       if (results.some((result) => result.status === "rejected")) {
-        status.textContent = "一部の資料を読み込めませんでした。Referenceページでも確認できます。";
+        status.textContent = `一部の資料を読み込めませんでした。${title}のページでも確認できます。`;
         loaded = undefined;
         documents.filter((document) => !document.querySelector("[data-reference-body]")!.textContent?.trim()).forEach((document) => document.hidden = true);
       }
@@ -224,8 +225,8 @@ const entries = referenceEntries(await getCollection("pages", activeEntry));
       link.setAttribute("aria-controls", panel.id);
       if (link.hasAttribute("data-reference-toggle")) {
         link.dataset.referenceToggle = "true";
-        link.setAttribute("aria-label", open ? "Referenceを閉じる" : "Referenceを開く");
-        link.setAttribute("title", open ? "Referenceを閉じる" : "記事を開いたままReferenceを開く");
+        link.setAttribute("aria-label", open ? `${title}を閉じる` : `${title}を開く`);
+        link.setAttribute("title", open ? `${title}を閉じる` : `記事を開いたまま${title}を開く`);
       }
       link.setAttribute("aria-expanded", String(open));
       link.setAttribute("aria-haspopup", "dialog");

@@ -3,14 +3,14 @@ import { getCollection } from "astro:content";
 import ReferenceSearch from "../components/ReferenceSearch.astro";
 import Site from "../layouts/Site.astro";
 import ContentIndex from "../components/ContentIndex.astro";
-import { activeEntry } from "../lib/site";
+import { activeEntry, referenceTitle } from "../lib/site";
 import PageHeader from "../components/PageHeader.astro";
 import { referenceEntries } from "../lib/reference";
 const entries = referenceEntries(await getCollection("pages", activeEntry));
 ---
 
-<Site title="Reference" section="reference" showRightSidebar={false}>
-  <PageHeader icon="reference" title="Reference" />
+<Site title={referenceTitle} section="reference" showRightSidebar={false}>
+  <PageHeader icon="reference" title={referenceTitle} />
   <p>
     数学的定義、観測から計算する指標、関係を単純化した説明モデル、実装と評価で確かめる設計仮説を区別して扱います。
   </p>
