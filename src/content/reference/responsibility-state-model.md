@@ -49,7 +49,7 @@ AIが候補生成や検査を担うことは、業務上の最終責任の移転
 |---|---|---|
 |生成済み<br /><span lang="en">Generated</span>|候補が作られた|入力・作成主体・版・時刻|
 |根拠関連付け済み<br /><span lang="en">Evidence Linked</span>|根拠と由来が対応付いた|資料の版・出典・対象の主張|
-|検証済み<br /><span lang="en">Validated</span>|指定した機械検査に合格した|対象版・検査条件・結果|
+|検証済み<br /><span lang="en">Verified</span>|指定した機械検査に合格した|対象版・検査条件・結果|
 |レビュー済み<br /><span lang="en">Reviewed</span>|指定した担当が内容を確認した|担当・範囲・指摘と処理状況|
 |承認済み<br /><span lang="en">Approved</span>|権限者が指定範囲の利用を許可した|承認対象版・条件・有効期限|
 |実行済み<br /><span lang="en">Executed</span>|指定した反映処理が成功した|対象・結果・反映確認|
