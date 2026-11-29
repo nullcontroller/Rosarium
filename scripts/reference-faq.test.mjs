@@ -1,18 +1,39 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { load } from "cheerio";
-import { extractReferenceItems } from "./reference-faq-extract.mjs";
+import { extractReferenceItems, extractReferenceDocument } from "./reference-faq-extract.mjs";
 import { renderReferenceFaq, referenceFaqPrefix } from "../src/lib/reference-faq.mjs";
 const source = { id: "reference/test", title: "資料", url: "/reference/test/" };
-test("FAQ retains intro, table fields, postconditions, citations, and original heading/explicit anchors", () => {
+test("FAQ retains table fields, conditions and anchors while document introduction stays outside FAQ", () => {
   const input = `<main><article data-pagefind-body><div class="prose"><h2 id="cover">資料</h2><p>対象と目的。</p><h3 id="group">状態</h3><p>特定の版を対象とする。</p><table><thead><tr><th>状態名</th><th>意味</th><th>記録</th></tr></thead><tbody><tr><td>検証済み<br>Verified</td><td>機械検査に合格</td><td>検査条件</td></tr></tbody></table><p>変更時は再確認。<a href="https://example.com/spec">根拠</a></p><span id="old-term"></span><h4 id="term">用語</h4><p>定義と条件。</p></div></article></main>`;
-  const items = extractReferenceItems(input, source), html = renderReferenceFaq(items, { headingLevel: 2, sourceLinks: false, anchors: true }), $ = load(html);
+  const annotated = input.replace('<h2 id="cover">', '<!-- reference-structure: introduction --><h2 id="cover">').replace('<h3 id="group">', '<!-- reference-structure: note; into: 状態 --><h3 id="group">');
+  const document = extractReferenceDocument(annotated, source), items = document.items;
+  const html = document.introduction + renderReferenceFaq(items, { headingLevel: 2, sourceLinks: false, anchors: true }), $ = load(html);
   assert.equal($("table,details").length, 0);
   for (const id of ["cover", "group", "old-term", "term"]) assert.equal($(`[id="${id}"]`).length, 1);
   for (const value of ["対象と目的", "特定の版", "機械検査に合格", "検査条件", "変更時は再確認", "定義と条件", "意味", "記録"]) assert.ok($.text().includes(value), value);
   assert.equal($("a[href='https://example.com/spec']").length, 1);
   assert.ok($("h2").toArray().every(el => $(el).text().endsWith("？")));
   assert.ok(items.find(item => item.title === "用語").anchorIds.includes("old-term"));
+  assert(!items.some(item => item.title === "資料" || item.questionSuffix === "の補足は？"));
+  assert.match(items.find(item => item.title === "状態").html, /変更時は再確認/);
+});
+
+test("obsolete category lists are excluded, citations stay page-only and empty headings retain only anchors", () => {
+  const html = `<main><article data-pagefind-body><div class="prose"><!-- reference-structure: navigation --><h2 id="old">分類</h2><p>適用範囲。</p><ul><li><a href="#group">旧分類</a></li></ul><h3 id="group">旧見出し</h3><h4 id="term">用語</h4><p>定義。</p><!-- reference-structure: sources --><h2 id="sources">出典</h2><p><a href="https://example.com">根拠</a></p></div></article></main>`;
+  const document = extractReferenceDocument(html, source);
+  assert.deepEqual(document.items.map(item => item.title), ["用語"]);
+  assert(!document.introduction.includes("<ul>"));
+  assert.match(document.footer, /https:\/\/example.com/);
+  assert.match(document.items[0].beforeHtml, /id="group"/);
+  assert(!document.items[0].beforeHtml.includes("旧見出し"));
+  assert.throws(() => extractReferenceDocument(html.replace("sources -->", "invalid -->"), source), /Invalid Reference structure/);
+});
+
+test("unassigned supplements fail rather than silently lose technical conditions", () => {
+  const html = `<main><article data-pagefind-body><div class="prose"><h3>用語</h3><table><tbody><tr><td>A</td><td>定義</td></tr></tbody></table><p>成立条件。</p></div></article></main>`;
+  assert.throws(() => extractReferenceItems(html, source), /needs an editorial target/);
+  assert.throws(() => extractReferenceItems(html.replace('<h3>', '<!-- reference-structure: note; into: 不明 --><h3>'), source), /target missing/);
 });
 test("normal and searched items share exactly the same question/answer rendering", () => {
   const item = { key: "reference/test:a:0", title: "温度", titleHtml: "温度（Temperature）", html: "<p>確率分布を調整する。</p>", document: "資料", documentId: source.id, url: source.url + "#a", anchorIds: ["a"] };

@@ -6,9 +6,9 @@ import { gzipSync } from "node:zlib";
 import { createHash } from "node:crypto";
 import { load } from "cheerio";
 export { extractReferenceItems } from "./reference-faq-extract.mjs";
-import { extractReferenceItems, referenceText } from "./reference-faq-extract.mjs";
+import { extractReferenceDocument, referenceText } from "./reference-faq-extract.mjs";
 import { renderReferenceFaq } from "../src/lib/reference-faq.mjs";
-import { referenceCategoryCounts } from "../src/lib/reference-categories.mjs";
+import { referenceCategoryCounts, browseReference } from "../src/lib/reference-categories.mjs";
 export function referenceSearchBuild() {
   return { name: "rosarium-reference-search", hooks: { "astro:build:done": async ({ dir }) => {
     const root = fileURLToPath(dir), pages = [];
@@ -22,20 +22,27 @@ export function referenceSearchBuild() {
       if (match) { sources = JSON.parse(load(`<div ${match[0]}></div>`)("div").attr("data-reference-sources")); break; }
     }
     if (!sources?.length) throw new Error("Public Reference search sources missing");
-    const items = [];
+    const items = [], structureAudit = [];
     for (const source of sources) {
       const file = path.resolve(root, source.url.replace(/^\//, ""), "index.html");
       if (!file.startsWith(path.resolve(root) + path.sep)) throw new Error("Invalid Reference path");
       const html = await fs.readFile(file, "utf8");
-      const entries = extractReferenceItems(html, source);
+      const document = extractReferenceDocument(html, source), entries = document.items;
       items.push(...entries);
+      structureAudit.push(...document.audit.map(item => ({ documentId: source.id, ...item })));
       const $ = load(html), body = $("main article[data-pagefind-body] .prose").first();
       const originalIds = body.find("[id]").map((_, el) => $(el).attr("id")).get();
       const formulas = body.find("annotation").map((_, el) => $(el).text()).get().sort();
       const resolveLink = href => new URL(href, "https://reference.invalid" + source.url).href;
-      const originalLinks = [...new Set(body.find("a[href]").map((_, el) => resolveLink($(el).attr("href"))).get())];
-      const facts = body.find("p,li,td,caption").map((_, el) => referenceText($, el)).get().filter(Boolean);
-      body.html(renderReferenceFaq(entries, { headingLevel: 2, sourceLinks: false, anchors: true }));
+      // Only explicitly marked obsolete category navigation is omitted; definitions and citations stay.
+      const navigation = load(document.removedNavigation.join(""));
+      const navigationLinks = new Set(navigation("a[href]").map((_, el) => resolveLink(navigation(el).attr("href"))).get());
+      const navigationFacts = new Set(navigation("li").map((_, el) => referenceText(navigation, el)).get());
+      const originalLinks = [...new Set(body.find("a[href]").map((_, el) => resolveLink($(el).attr("href"))).get())].filter(href => !navigationLinks.has(href));
+      const facts = body.find("p,li,td,caption").map((_, el) => referenceText($, el)).get().filter(value => value && !navigationFacts.has(value));
+      // Keep the summary for SEO/Pagefind, with one visible document introduction.
+      $("article .document-header .lead").attr("hidden", "");
+      body.html(`<div class="reference-introduction">${document.introduction}</div>` + renderReferenceFaq(browseReference(entries), { headingLevel: 2, sourceLinks: false, anchors: true, groupCategories: true }) + `<div class="reference-sources">${document.footer}</div>`);
       assert.equal(body.find("table,details").length, 0, `${source.id}: FAQ must not contain tables or disclosures`);
       const ids = body.find("[id]").map((_, el) => $(el).attr("id")).get();
       assert.equal(new Set(ids).size, ids.length, `${source.id}: duplicate FAQ anchors`);
@@ -49,6 +56,7 @@ export function referenceSearchBuild() {
       await fs.writeFile(file, $.html());
     }
     const categories = referenceCategoryCounts(items);
+    await fs.writeFile(path.resolve(".astro/reference-structure-audit.json"), JSON.stringify(structureAudit, null, 2));
     const json = JSON.stringify({ schemaVersion: 1, sources, categories, items });
     const hash = createHash("sha256").update(json).digest("hex").slice(0, 16);
     const url = `/_astro/reference-search.${hash}.json.gz`;

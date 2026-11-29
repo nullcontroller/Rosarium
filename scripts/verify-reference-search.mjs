@@ -35,7 +35,13 @@ for (const source of data.sources) {
   for (const id of source.protection.anchors) assert.ok(ids.has(id), source.id + ": " + id);
   const items = data.items.filter(item => item.key.startsWith(source.id + ":"));
   assert.ok(items.length > 0, source.id);
+  assert.equal(new Set(items.map(item => item.title)).size, items.length, `${source.id}: duplicate FAQ titles`);
+  assert.equal($(".reference-introduction").length, 1, source.id);
+  assert.equal($(".reference-introduction .reference-faq-item,.reference-sources .reference-faq-item").length, 0);
+  assert.equal($(".reference-faq-context").length, 0, "Legacy classification headings must not be displayed");
   for (const item of items) {
+    assert.equal(item.questionSuffix, "とは？", `${item.key}: only definitions belong in the search index`);
+    assert.ok(!item.structure && !item.html.includes("reference-structure:"));
     assert.equal(item.document, source.title);
     assert.ok(item.url.startsWith(source.url));
     const fragment = item.url.split("#")[1];

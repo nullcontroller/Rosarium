@@ -15,6 +15,8 @@ publication_date_basis: fallback
 
 <!-- reference-category: governance; tags: gen-ai -->
 
+<!-- reference-structure: introduction -->
+
 ## 責任境界・状態モデル
 
 処理を実施できる能力、実施してよい権限、結果を説明・是正する責任を分ける。以下はRosariumで用いる参照用の語彙であり、全システムに同じ工程数や順序を要求する規格ではない。
@@ -22,6 +24,8 @@ publication_date_basis: fallback
 <span id="capabilityauthorityaccountability"></span>
 
 <!-- reference-category: governance; tags: gen-ai -->
+
+<!-- reference-structure: note; into: 説明責任（Accountability） -->
 
 ### 能力・権限・説明責任
 
@@ -34,6 +38,8 @@ publication_date_basis: fallback
 AIが候補生成や検査を担うことは、業務上の最終責任の移転を意味しない。実装担当、レビュー担当、承認者、実行主体は別々に記録する。同一人物が複数の役割を持つ場合も、どの役割で何を判断したかを区別する。
 
 <!-- reference-category: quality; tags: gen-ai -->
+
+<!-- reference-structure: note; into: 機械検証 -->
 
 ### 判断・検証・承認・実行
 
@@ -48,6 +54,8 @@ AIが候補生成や検査を担うことは、業務上の最終責任の移転
 検証の合格、承認の取得、実行の成功は異なる事実である。テストが通った範囲と業務目的への適合も区別する。形式的な証明検査については[健全性の定義](/reference/glossary/#soundness)と、採用する公理・意味論の範囲を確認する。
 
 <!-- reference-category: quality; tags: gen-ai -->
+
+<!-- reference-structure: note; into: 成果物の状態 -->
 
 ### 成果物の状態
 
@@ -66,6 +74,8 @@ AIが候補生成や検査を担うことは、業務上の最終責任の移転
 根拠の関連付けは、根拠の正しさの確認そのものではない。レビュー済みは指摘の解消や承認を自動的に意味しない。監視中も、過去の全処理が正しかったことを示す状態ではない。
 
 <!-- reference-category: quality; tags: gen-ai -->
+
+<!-- reference-structure: note; into: 状態遷移と失効 -->
 
 ### 状態遷移と失効
 

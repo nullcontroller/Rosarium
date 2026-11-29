@@ -15,9 +15,11 @@ publication_date_basis: fallback
 
 <!-- reference-category: computer-science -->
 
+<!-- reference-structure: introduction -->
+
 ## 基本用語集
 
-このページは、IT・情報科学・経営戦略・AI・数理を学び、専門記事を読む際の前提となる用語を確認するための参照資料である。各項目では定義を簡潔に示し、詳しい理論や設計方法は専門記事で扱う。
+このページは、IT・情報科学・経営戦略・AI・数理を学び、専門記事を読む際の前提となる用語を確認するための参照資料である。各項目では定義を簡潔に示し、詳しい理論や設計方法は専門記事で扱う。英語名・略称も併記し、同じ語が複数の分野で使われる場合は文脈を区別する。数式と記号の一覧は[数式・記号リファレンス](/reference/mathematical-reference/)を参照。
 
 <!-- reference-category: gen-ai -->
 
@@ -25,9 +27,9 @@ publication_date_basis: fallback
 
 |用語|意味|
 |---|---|
-|<!-- reference-category: gen-ai -->AI（人工知能）|分類・予測・生成・推薦などを行うモデルや機能の総称。対象となる機能を指定して用いる|
+|<!-- reference-category: ai-ml; tags: gen-ai -->AI（人工知能）|分類・予測・生成・推薦などを行うモデルや機能の総称。対象となる機能を指定して用いる|
 |<!-- reference-category: gen-ai -->大規模言語モデル（LLM）|多数のパラメータを持つ言語モデル。自己回帰型では文脈を条件にトークン系列の分布を扱うが、全方式が同じ確率分解や生成順序を使うわけではない|
-|<!-- reference-category: gen-ai -->AIシステム|モデルに加え、入力、知識、検索、ツール、検証、承認、実行、監視を含む仕組み|
+|<!-- reference-category: ai-ml; tags: gen-ai -->AIシステム|モデルに加え、入力、知識、検索、ツール、検証、承認、実行、監視を含む仕組み|
 |<!-- reference-category: gen-ai -->エージェント（Agent）|目標と状態に応じて、モデルの出力をツール実行や次の処理へ結び付ける構成。自律性と権限の範囲は個別に定める|
 |<!-- reference-category: software -->ワークフロー（Workflow）|タスク、担当、入出力、状態遷移、停止・例外処理を定義した工程|
 |<!-- reference-category: gen-ai -->オーケストレーター（Orchestrator）|タスクの割当て、受け渡し、再試行、停止、結果の統合を制御する要素|
@@ -37,13 +39,14 @@ publication_date_basis: fallback
 
 <!-- reference-category: gen-ai -->
 
+<!-- reference-structure: note; into: 根拠（Evidence） -->
+
 ### 情報と根拠
 
 |用語|意味|
 |---|---|
 |<!-- reference-category: gen-ai -->入力（Input）|今回の処理要求や観測値|
 |<!-- reference-category: gen-ai -->指示（Instruction）|タスク、役割、制約、要求する出力を伝える情報|
-|<!-- reference-category: gen-ai -->コンテキスト（Context）|一回の処理でモデルが参照する入力情報。詳細は[定義項目](#context)を参照|
 |<!-- reference-category: governance; tags: gen-ai -->知識（Knowledge）|組織や専門領域で再利用する知識資産|
 |<!-- reference-category: quality; tags: governance -->根拠（Evidence）|判断や主張を確かめるために関連付けた資料・観測・結果|
 |<!-- reference-category: governance; tags: gen-ai -->正本（Canonical Knowledge）|内容、版、責任主体を管理し、参照の基準とする情報|
@@ -54,6 +57,8 @@ publication_date_basis: fallback
 
 <!-- reference-category: quality -->
 
+<!-- reference-structure: note; into: 検証（Verification） -->
+
 ### 検証と制御
 
 |用語|意味|
@@ -63,7 +68,7 @@ publication_date_basis: fallback
 |<!-- reference-category: governance -->承認（Approval）|権限者が指定した対象・版・条件で採用や実行を許可する行為|
 |<!-- reference-category: quality -->ガードレール（Guardrail）|入力・生成・検査・実行などの段階に設ける制約や制御|
 |<!-- reference-category: quality -->人間参加型の制御（Human in the Loop; HITL）|条件に応じて人間へ判断・承認・例外処理を戻す構成|
-|<!-- reference-category: quality -->ロールバック（Rollback）|実行後の変更を以前の状態へ戻す処理。戻せる範囲と残る影響を定める|
+|<!-- reference-category: operations; tags: quality -->ロールバック（Rollback）|実行後の変更を以前の状態へ戻す処理。戻せる範囲と残る影響を定める|
 
 VerificationとValidationは[NASA Systems Engineering Handbookの定義](https://www.nasa.gov/reference/2-0-fundamentals-of-systems-engineering/)に沿ったシステム工学の意味を基本とする。一方、JSON Schema等の「validation」は形式への適合検査を指す用法であり、業務目的への妥当性確認まで含まない。記事を読む際は、何を対象に何を確認したかを併せて読む。役割と状態の定義は[責任境界・状態モデル](/reference/responsibility-state-model/)にまとめる。
 
@@ -71,9 +76,9 @@ VerificationとValidationは[NASA Systems Engineering Handbookの定義](https:/
 
 <!-- reference-category: gen-ai -->
 
-## AI・数理の共通用語
+<!-- reference-structure: navigation -->
 
-学習・生成・推論の用語を、意味、定義、適用範囲から確認する。英語名・略称も併記し、同じ語が複数の分野で使われる場合は文脈を区別する。数式と記号の一覧は[数式・記号リファレンス](/reference/mathematical-reference/)を参照。
+## AI・数理の共通用語
 
 - <a href="#math-probability" data-reference-page>数学・確率・統計</a>
 - <a href="#math-information" data-reference-page>情報理論</a>
@@ -1054,7 +1059,7 @@ Transformerでは主に各位置へ適用する非線形変換部分を指す。
 
 <span id="state-variable"></span>
 
-<!-- reference-category: gen-ai -->
+<!-- reference-category: mathematics; tags: gen-ai -->
 
 #### 状態変数（State Variable）
 
@@ -1062,7 +1067,7 @@ Transformerでは主に各位置へ適用する非線形変換部分を指す。
 
 <span id="state-transition"></span>
 
-<!-- reference-category: gen-ai -->
+<!-- reference-category: mathematics; tags: gen-ai -->
 
 #### 状態遷移（State Transition）
 
@@ -1070,7 +1075,7 @@ Transformerでは主に各位置へ適用する非線形変換部分を指す。
 
 <span id="continuous-time"></span>
 
-<!-- reference-category: gen-ai -->
+<!-- reference-category: mathematics; tags: gen-ai -->
 
 #### 連続時間モデル（Continuous-Time Model）
 
@@ -1078,7 +1083,7 @@ Transformerでは主に各位置へ適用する非線形変換部分を指す。
 
 <span id="discrete-time"></span>
 
-<!-- reference-category: gen-ai -->
+<!-- reference-category: mathematics; tags: gen-ai -->
 
 #### 離散時間モデル（Discrete-Time Model）
 
@@ -1086,7 +1091,7 @@ Transformerでは主に各位置へ適用する非線形変換部分を指す。
 
 <span id="discretization"></span>
 
-<!-- reference-category: gen-ai -->
+<!-- reference-category: mathematics; tags: gen-ai -->
 
 #### 離散化（Discretization）
 
@@ -1094,7 +1099,7 @@ Transformerでは主に各位置へ適用する非線形変換部分を指す。
 
 <span id="matrix-exponential"></span>
 
-<!-- reference-category: gen-ai -->
+<!-- reference-category: mathematics; tags: gen-ai -->
 
 #### 行列指数関数（Matrix Exponential）
 
@@ -1102,7 +1107,7 @@ Transformerでは主に各位置へ適用する非線形変換部分を指す。
 
 <span id="recurrence"></span>
 
-<!-- reference-category: gen-ai -->
+<!-- reference-category: algorithms; tags: gen-ai -->
 
 #### 再帰計算（Recurrence）
 
@@ -1110,7 +1115,7 @@ Transformerでは主に各位置へ適用する非線形変換部分を指す。
 
 <span id="parallel-scan"></span>
 
-<!-- reference-category: gen-ai -->
+<!-- reference-category: algorithms; tags: gen-ai -->
 
 #### 並列走査（Parallel Scan）
 
@@ -1166,7 +1171,7 @@ Transformerでは主に各位置へ適用する非線形変換部分を指す。
 
 <span id="power-law"></span>
 
-<!-- reference-category: ai-ml -->
+<!-- reference-category: mathematics; tags: ai-ml -->
 
 #### べき乗則（Power Law）
 
@@ -1182,7 +1187,7 @@ Transformerでは主に各位置へ適用する非線形変換部分を指す。
 
 <span id="constrained-optimization"></span>
 
-<!-- reference-category: ai-ml -->
+<!-- reference-category: mathematics; tags: ai-ml -->
 
 #### 制約付き最適化（Constrained Optimization）
 
@@ -1190,7 +1195,7 @@ Transformerでは主に各位置へ適用する非線形変換部分を指す。
 
 <span id="flops-count"></span>
 
-<!-- reference-category: ai-ml -->
+<!-- reference-category: computer-science; tags: ai-ml -->
 
 #### 浮動小数点演算回数（Floating-point Operations; FLOPs）
 
@@ -1198,7 +1203,7 @@ Transformerでは主に各位置へ適用する非線形変換部分を指す。
 
 <span id="flops-rate"></span>
 
-<!-- reference-category: ai-ml -->
+<!-- reference-category: computer-science; tags: ai-ml -->
 
 #### 毎秒の浮動小数点演算数（Floating-point Operations per Second; FLOPS）
 
@@ -1206,7 +1211,7 @@ Transformerでは主に各位置へ適用する非線形変換部分を指す。
 
 <span id="complexity"></span>
 
-<!-- reference-category: ai-ml -->
+<!-- reference-category: algorithms; tags: ai-ml -->
 
 #### 計算量（Computational Complexity）
 
@@ -1214,7 +1219,7 @@ Transformerでは主に各位置へ適用する非線形変換部分を指す。
 
 <span id="memory-bandwidth"></span>
 
-<!-- reference-category: ai-ml -->
+<!-- reference-category: computer-science; tags: ai-ml -->
 
 #### メモリ帯域幅（Memory Bandwidth）
 
@@ -1222,7 +1227,7 @@ Transformerでは主に各位置へ適用する非線形変換部分を指す。
 
 <span id="latency"></span>
 
-<!-- reference-category: ai-ml -->
+<!-- reference-category: operations; tags: ai-ml -->
 
 #### レイテンシ（Latency）
 
@@ -1230,7 +1235,7 @@ Transformerでは主に各位置へ適用する非線形変換部分を指す。
 
 <span id="throughput"></span>
 
-<!-- reference-category: ai-ml -->
+<!-- reference-category: operations; tags: ai-ml -->
 
 #### スループット（Throughput）
 
@@ -1294,7 +1299,7 @@ Transformerでは主に各位置へ適用する非線形変換部分を指す。
 
 <span id="norm-sparsity"></span>
 
-<!-- reference-category: ai-ml -->
+<!-- reference-category: mathematics; tags: ai-ml -->
 
 #### ノルムと疎性（Norm, Sparsity）
 
@@ -1532,20 +1537,22 @@ Transformerでは主に各位置へ適用する非線形変換部分を指す。
 
 |組|区別する点|
 |---|---|
-|<!-- reference-category: gen-ai -->報酬／累積報酬|一時点の評価／将来分の割引和|
-|<!-- reference-category: gen-ai -->報酬／損失|大きくしたい評価／小さくしたい誤差。目的を変換する場合は符号・尺度を明示|
-|<!-- reference-category: gen-ai -->方策／モデル|行動の選択分布／その分布などを計算する実装|
-|<!-- reference-category: gen-ai -->価値／行動価値|状態からの期待収益／最初の行動も固定した期待収益|
-|<!-- reference-category: gen-ai -->確率／logit|正規化済みの選ばれやすさ／変換前の実数スコア|
-|<!-- reference-category: gen-ai -->エントロピー／交差エントロピー|分布自身の不確実性／目標を別の予測で表す負の対数確率の平均|
-|<!-- reference-category: gen-ai -->パラメータ／ハイパーパラメータ|モデルを定める学習対象／学習率など更新や構造を決める設定|
-|<!-- reference-category: gen-ai -->学習／推論|パラメータを更新／学習済みモデルを利用。利用時学習なら別に明示|
+|<!-- reference-category: ai-ml; tags: gen-ai -->報酬／累積報酬|一時点の評価／将来分の割引和|
+|<!-- reference-category: ai-ml; tags: gen-ai -->報酬／損失|大きくしたい評価／小さくしたい誤差。目的を変換する場合は符号・尺度を明示|
+|<!-- reference-category: ai-ml; tags: gen-ai -->方策／モデル|行動の選択分布／その分布などを計算する実装|
+|<!-- reference-category: ai-ml; tags: gen-ai -->価値／行動価値|状態からの期待収益／最初の行動も固定した期待収益|
+|<!-- reference-category: statistics; tags: gen-ai -->確率／logit|正規化済みの選ばれやすさ／変換前の実数スコア|
+|<!-- reference-category: statistics; tags: gen-ai -->エントロピー／交差エントロピー|分布自身の不確実性／目標を別の予測で表す負の対数確率の平均|
+|<!-- reference-category: ai-ml; tags: gen-ai -->パラメータ／ハイパーパラメータ|モデルを定める学習対象／学習率など更新や構造を決める設定|
+|<!-- reference-category: ai-ml; tags: gen-ai -->学習／推論|パラメータを更新／学習済みモデルを利用。利用時学習なら別に明示|
 |<!-- reference-category: gen-ai -->Inference／Reasoning|予測・生成の実行全般／段階的に問題を解く処理・能力|
-|<!-- reference-category: gen-ai -->FLOPs／FLOPS|演算回数／毎秒の演算数|
-|<!-- reference-category: gen-ai -->レイテンシ／スループット|一要求の時間／単位時間の総処理量|
+|<!-- reference-category: computer-science; tags: gen-ai -->FLOPs／FLOPS|演算回数／毎秒の演算数|
+|<!-- reference-category: operations; tags: gen-ai -->レイテンシ／スループット|一要求の時間／単位時間の総処理量|
 |<!-- reference-category: gen-ai -->出力分布／生成結果|候補に与える確率の規則／一回得られた具体的な出力|
 
 <!-- reference-category: gen-ai -->
+
+<!-- reference-structure: references -->
 
 ### 詳細な導出へ進む
 
@@ -2121,14 +2128,14 @@ Transformerでは主に各位置へ適用する非線形変換部分を指す。
 要求や方式、操作性を検討するために作る、目的を限定した実物やモデル。
 
 
-<!-- reference-category: strategy -->
+<!-- reference-category: requirements; tags: strategy -->
 
 ### 対象範囲（Scope／スコープ）
 
 扱う業務、成果物、機能、責任の境界。
 
 
-<!-- reference-category: strategy -->
+<!-- reference-category: requirements; tags: strategy -->
 
 ### 対象外（Out of Scope）
 
@@ -2156,28 +2163,28 @@ Transformerでは主に各位置へ適用する非線形変換部分を指す。
 活動の目的や資源確保を支え、主要な意思決定を担う責任者。
 
 
-<!-- reference-category: strategy -->
+<!-- reference-category: requirements; tags: strategy -->
 
 ### 利用者調査（User Research）
 
 利用者の目的、行動、利用環境を調べる活動。
 
 
-<!-- reference-category: strategy -->
+<!-- reference-category: requirements; tags: strategy -->
 
 ### ヒアリング（Interview）
 
 関係者への質問と対話を通じて、要求や業務上の事実を収集する方法。
 
 
-<!-- reference-category: strategy -->
+<!-- reference-category: business; tags: strategy -->
 
 ### 業務フロー（Business Flow）
 
 作業、担当、情報の受渡しや分岐を順序に沿って示したもの。
 
 
-<!-- reference-category: strategy -->
+<!-- reference-category: business; tags: strategy -->
 
 ### 業務機能分析（Business Function Analysis）
 
@@ -2261,7 +2268,7 @@ Transformerでは主に各位置へ適用する非線形変換部分を指す。
 品質、費用、能力、継続性などの基準から供給者を評価すること。
 
 
-<!-- reference-category: strategy -->
+<!-- reference-category: requirements; tags: strategy -->
 
 ### 受入条件（Acceptance Criteria）
 
@@ -8562,21 +8569,21 @@ SLOから定まる、許容する失敗や停止などの量。
 排除、結合、順序変更、簡素化の観点で、業務の改善を検討する方法。
 
 
-<!-- reference-category: business -->
+<!-- reference-category: database; tags: business -->
 
 ### 構造化データ（Structured Data）
 
 項目や型など、あらかじめ定めた構造に従って表現されたデータ。
 
 
-<!-- reference-category: business -->
+<!-- reference-category: database; tags: business -->
 
 ### 半構造化データ（Semi-structured Data）
 
 固定的な表だけによらず、タグやキーなどによって構造を表すデータ。
 
 
-<!-- reference-category: business -->
+<!-- reference-category: database; tags: business -->
 
 ### 非構造化データ（Unstructured Data）
 
@@ -8590,7 +8597,7 @@ SLOから定まる、許容する失敗や停止などの量。
 文書画像などから文字を認識し、機械処理できる文字列へ変換する技術。
 
 
-<!-- reference-category: business -->
+<!-- reference-category: web; tags: business -->
 
 ### Webhook（ウェブフック）
 
@@ -8737,7 +8744,7 @@ SLOから定まる、許容する失敗や停止などの量。
 解決権限や能力などを持つ別の担当へ、判断や対応を引き上げること。
 
 
-<!-- reference-category: business -->
+<!-- reference-category: governance; tags: business -->
 
 ### 人的監督（Human Oversight）
 
@@ -9259,6 +9266,8 @@ Unicodeの符号位置を、一から四バイトで表す符号化方式。
 
 
 <!-- reference-category: computer-science -->
+
+<!-- reference-structure: sources -->
 
 ## 定義の参照資料
 

@@ -15,11 +15,15 @@ publication_date_basis: fallback
 
 <!-- reference-category: quality; tags: gen-ai -->
 
+<!-- reference-structure: introduction -->
+
 ## 評価指標リファレンス
 
 指標は、対象集合、評価単位、正解・関連性の判定規則、測定期間、モデルやデータの版と合わせて記録する。同じ名称でも算出規約が異なれば比較できない。以下の比率はすべて、分母が正の場合に定義する。
 
 <!-- reference-category: statistics -->
+
+<!-- reference-structure: note; into: 実測比率・推定値 -->
 
 ### 理論値・実測値・目標値
 
@@ -57,6 +61,8 @@ Precision@kの分母を常に$k$とし、未取得枠を非関連と数える規
 <span id="回答根拠"></span>
 
 <!-- reference-category: quality; tags: gen-ai -->
+
+<!-- reference-structure: note; into: 根拠支持率（Groundedness） -->
 
 ### 回答と根拠
 
@@ -96,6 +102,8 @@ FARは誤受理率、FRRは誤拒否率で、無単位・$[0,1]$。対応する�
 回答の有無と、回答を業務利用に受理するかは異なる判断である。同じ標本・固定スコア・同じ閾値規則で比較する場合と、データや判定器も変更した場合を区別する。閾値を変えた実測結果と人間への移管量を併記し、単一指標だけで採否を決めない。
 
 <!-- reference-category: operations -->
+
+<!-- reference-structure: note; into: レイテンシ -->
 
 ### 運用と人間負荷
 

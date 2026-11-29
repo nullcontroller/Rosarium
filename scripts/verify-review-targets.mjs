@@ -4,18 +4,20 @@ import assert from "node:assert/strict";
 import YAML from "yaml";
 import { load } from "cheerio";
 import { readReviewTargets } from "./review-targets.mjs";
+import { compatibilityFor } from "../src/data/compatibility-urls.mjs";
+import { verifyPublicReviewTarget } from "./review-public-target.mjs";
 const ids = readReviewTargets(process.argv.slice(2));
 for (const id of ids) {
   const source = fs.readFileSync(`src/content/${id}.md`, "utf8");
   const data = YAML.parse(source.match(/^---\r?\n([\s\S]*?)\r?\n---/)[1]);
   if (["published", "stable"].includes(data.status) && data.public !== false) {
     assert(fs.existsSync(`dist/${id}/index.html`), `Published target missing: ${id}`);
-    const published = load(fs.readFileSync(`dist-review/${id}/index.html`, "utf8"));
-    assert.equal(published("h1").text(), data.title);
-    // Site applies noindex to the entire staging build, including published content.
-    assert.equal(published('meta[name="robots"]').attr("content"), "noindex, follow");
-    const production = load(fs.readFileSync(`dist/${id}/index.html`, "utf8"));
-    assert.equal(production('meta[name="robots"]').attr("content"), data.lifecycle === "retired" ? "noindex, follow" : "index, follow");
+    verifyPublicReviewTarget({ id, data,
+      productionHtml: fs.readFileSync(`dist/${id}/index.html`, "utf8"),
+      reviewHtml: fs.readFileSync(`dist-review/${id}/index.html`, "utf8"),
+      compatibility: compatibilityFor(id),
+      readTarget: pathname => fs.readFileSync(path.join("dist-review", pathname, "index.html"), "utf8"),
+    });
     continue;
   }
   assert.equal(data.status, "draft", id); assert.equal(data.public, false, id);

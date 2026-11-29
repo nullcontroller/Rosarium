@@ -15,11 +15,15 @@ publication_date_basis: fallback
 
 <!-- reference-category: mathematics; tags: ai-ml -->
 
+<!-- reference-structure: introduction -->
+
 ## 数式・記号リファレンス
 
 記事を読む途中で、記号の意味と式の成立条件を確認するための資料である。ここでは有限離散分布を基本とし、連続分布や無限集合を扱う場合は条件を別に示す。導出と技術ごとの具体例は各専門記事で扱う。
 
 <!-- reference-category: mathematics; tags: ai-ml -->
+
+<!-- reference-structure: note; into: introduction -->
 
 ### 記号と表記の規約
 
@@ -246,6 +250,8 @@ $$
 
 <!-- reference-category: ai-ml; tags: mathematics -->
 
+<!-- reference-structure: note; into: 状態空間モデル -->
+
 #### 状態空間モデル
 
 入力の次元を<var>d</var>、状態の次元を<var>m</var>、出力の次元を<var>r</var>とし、いずれも正の整数とする。離散線形時不変モデルは
@@ -355,6 +361,8 @@ $\Gamma\vdash\varphi$は指定した証明体系で前提$\Gamma$から$\varphi$
 基礎資料：[Logic and Proofの命題論理の意味論](https://leanprover-community.github.io/logic_and_proof/semantics_of_propositional_logic.html)。適用条件：[神経記号推論と形式的検証](/foundations/neural-symbolic-proof/)。
 
 <!-- reference-category: mathematics; tags: ai-ml -->
+
+<!-- reference-structure: introduction -->
 
 ### 読み方の注意
 
