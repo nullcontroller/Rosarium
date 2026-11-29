@@ -309,8 +309,8 @@ const bingVerification = import.meta.env.PUBLIC_BING_SITE_VERIFICATION;
           </a>
         </nav>
         <div class="header-actions">
-          <a class="reference-header-tool" href={url("reference")} data-reference-toggle={showRightSidebar && showReference ? true : undefined} aria-controls={showRightSidebar && showReference ? "reference-panel" : undefined} aria-expanded={showRightSidebar && showReference ? "false" : undefined}>{referenceTitle}</a>
           <a class="sitemap-header-tool sitemap-entry" href={url("sitemap")}>サイトマップ</a>
+          <a class="reference-header-tool" href={url("reference")} data-reference-toggle={showRightSidebar && showReference ? true : undefined} aria-controls={showRightSidebar && showReference ? "reference-panel" : undefined} aria-expanded={showRightSidebar && showReference ? "false" : undefined}>{referenceTitle}</a>
           <BookmarkOpen />
           <GlobalSearch />
         </div>
@@ -321,8 +321,8 @@ const bingVerification = import.meta.env.PUBLIC_BING_SITE_VERIFICATION;
           {headerNavigation.map(item => <a href={url(item.path)} aria-current={navigationMatches(item, section) ? "page" : undefined}>{item.title}</a>)}
           <div class="mobile-navigation-auxiliary">
             <BookmarkOpen menu />
-            <a href={url("reference")}>{referenceTitle}</a>
             <a class="sitemap-entry" href={url("sitemap")}>サイトマップ</a>
+            <a href={url("reference")}>{referenceTitle}</a>
             <button class="navigation-theme" type="button" data-theme-toggle aria-label="配色を切り替える">配色切替</button>
             <a class="navigation-archive" href={url(retiredNavigation.path)}>{retiredNavigation.title}</a>
           </div>
