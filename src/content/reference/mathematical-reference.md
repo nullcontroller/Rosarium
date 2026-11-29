@@ -13,29 +13,37 @@ published_at: "2026-09-23"
 publication_date_basis: fallback
 ---
 
+<!-- reference-category: mathematics; tags: ai-ml -->
+
 ## 数式・記号リファレンス
 
 記事を読む途中で、記号の意味と式の成立条件を確認するための資料である。ここでは有限離散分布を基本とし、連続分布や無限集合を扱う場合は条件を別に示す。導出と技術ごとの具体例は各専門記事で扱う。
 
+<!-- reference-category: mathematics; tags: ai-ml -->
+
 ### 記号と表記の規約
 
-|表記|意味・範囲|
+|<!-- reference-category: mathematics; tags: ai-ml -->表記|意味・範囲|
 |---|---|
-|$a,\tau,\eta\in\mathbb R$|スカラー。$\tau>0$は温度、$\eta>0$は学習率として使う|
-|$\boldsymbol{x}\in\mathbb R^d$、$W\in\mathbb R^{d\times m}$|ベクトルと行列。積を取る前に次元を確認する|
-|$\mathcal V$、$\lvert\mathcal V\rvert=v$|有限の語彙集合とその要素数。一般の集合には$\mathcal X$などを使う|
-|<var>X</var>、<var>x</var>|確率変数とその実現値。文脈によって入力行列<var>X</var>を使う記事では、その場の定義に従う|
-|$y_{1:n}$、$y_{<t}$|長さ<var>n</var>の系列と、位置<var>t</var>より前の接頭辞。$1\le t\le n$|
-|$p_\theta(y\mid c)$|パラメータ<var>θ</var>のモデルが、文脈<var>c</var>で出力<var>y</var>へ与える確率|
-|$\mathbb E_p[f(X)]$、$\widehat{\mathbb E}[f]$|分布<var>p</var>に関する期待値と、有限標本から求める平均|
-|$\mathbf1[A]$、$(u)_+$|事象<var>A</var>の指示関数と、$\max(u,0)$|
-|$=$、$\approx$、$\propto$|厳密な等式、近似、正の定数倍までの一致。正規化条件も確認する|
+|<!-- reference-category: mathematics; tags: ai-ml -->$a,\tau,\eta\in\mathbb R$|スカラー。$\tau>0$は温度、$\eta>0$は学習率として使う|
+|<!-- reference-category: mathematics; tags: ai-ml -->$\boldsymbol{x}\in\mathbb R^d$、$W\in\mathbb R^{d\times m}$|ベクトルと行列。積を取る前に次元を確認する|
+|<!-- reference-category: mathematics; tags: ai-ml -->$\mathcal V$、$\lvert\mathcal V\rvert=v$|有限の語彙集合とその要素数。一般の集合には$\mathcal X$などを使う|
+|<!-- reference-category: mathematics; tags: ai-ml --><var>X</var>、<var>x</var>|確率変数とその実現値。文脈によって入力行列<var>X</var>を使う記事では、その場の定義に従う|
+|<!-- reference-category: mathematics; tags: ai-ml -->$y_{1:n}$、$y_{<t}$|長さ<var>n</var>の系列と、位置<var>t</var>より前の接頭辞。$1\le t\le n$|
+|<!-- reference-category: mathematics; tags: ai-ml -->$p_\theta(y\mid c)$|パラメータ<var>θ</var>のモデルが、文脈<var>c</var>で出力<var>y</var>へ与える確率|
+|<!-- reference-category: mathematics; tags: ai-ml -->$\mathbb E_p[f(X)]$、$\widehat{\mathbb E}[f]$|分布<var>p</var>に関する期待値と、有限標本から求める平均|
+|<!-- reference-category: mathematics; tags: ai-ml -->$\mathbf1[A]$、$(u)_+$|事象<var>A</var>の指示関数と、$\max(u,0)$|
+|<!-- reference-category: mathematics; tags: ai-ml -->$=$、$\approx$、$\propto$|厳密な等式、近似、正の定数倍までの一致。正規化条件も確認する|
 
 対数は断りがなければ自然対数とし、情報量の単位はナット（nat）である。底を2にすればビット（bit）になる。<var>N</var>は標本数にもパラメータ数にも、<var>T</var>は系列長にもTemperatureにも使われるため、本資料では文脈を分ける。既存記事の記号を機械的に置き換える規約ではない。
 
 <span id="数学上の定義"></span>
 
+<!-- reference-category: mathematics; tags: statistics -->
+
 ### 確率・生成原理
+
+<!-- reference-category: mathematics; tags: ai-ml -->
 
 #### 条件付き出力分布
 
@@ -49,6 +57,8 @@ $$
 
 モデルの出力分布$p_\theta(y\mid c)$は、文脈<var>c</var>と学習済みパラメータを固定して定義する。指示・入力・参照資料は<var>c</var>へ含められる。Temperatureや候補の切り詰めを適用した後のサンプリング分布は、元のモデル分布と区別する。出力の確率と、内容が正しい確率は異なる。
 
+<!-- reference-category: mathematics; tags: ai-ml -->
+
 #### 自己回帰分解
 
 固定長$n\ge1$の離散系列では、正の確率を持つ文脈・接頭辞上で連鎖律により
@@ -61,6 +71,8 @@ $$
 長さが変わる生成では、終端トークンや長さの扱いも定める。接頭辞の確率が0の場合、比からの条件付き分布は未定義である。一方、生成モデルが各接頭辞で正規化された分布を直接定めることはできる。
 
 <span id="temperature付きsoftmax"></span>
+
+<!-- reference-category: mathematics; tags: ai-ml -->
 
 #### Temperature付きソフトマックス
 
@@ -79,6 +91,8 @@ $$
 <span id="設計上の説明モデル"></span>
 <span id="ragの二段階モデル"></span>
 
+<!-- reference-category: mathematics; tags: ai-ml -->
+
 #### 周辺化とRAGの二段階モデル
 
 文脈<var>x</var>に対して検索結果の組$z\in\mathcal Z$を潜在変数とするなら
@@ -88,6 +102,8 @@ p(y\mid x)=\sum_{z\in\mathcal Z}p(z\mid x)p(y\mid x,z).
 $$
 
 有限集合で、同じ同時分布から定義した条件付き分布なら全確率の公式である。確率0の<var>z</var>の項は0として扱う。RAGをこの形で表す場合、<var>z</var>に何を含めるか、検索器が確率的か、どの生成分布を用いるかをモデル化する。実システムが全検索結果を列挙してこの和を計算する、という意味ではない。
+
+<!-- reference-category: mathematics; tags: statistics -->
 
 #### ベイズ更新
 
@@ -102,7 +118,11 @@ $$
 
 基礎定義：[確率・条件付き確率](https://d2l.ai/chapter_preliminaries/probability.html)。導出・例：[条件付き確率モデル](/foundations/conditional-probability/)、[Temperature](/foundations/temperature-design/)、[ICL](/foundations/in-context-learning/)。
 
+<!-- reference-category: mathematics; tags: ai-ml -->
+
 ### 学習理論
+
+<!-- reference-category: mathematics; tags: ai-ml -->
 
 #### 期待値・経験平均・期待損失
 
@@ -126,6 +146,8 @@ $$
 $$
 
 有限和の線形性なので独立性は不要である。同じ被害を複数項へ数えれば二重計上になる。損失額が事象内でも変わる場合は、一定の<var>I</var>の代わりに条件付き期待損失を用いる。確率と影響の積は、この条件を持つモデルであり、あらゆるリスクの定義ではない。
+
+<!-- reference-category: mathematics; tags: ai-ml -->
 
 #### エントロピー・交差エントロピー・KL
 
@@ -151,6 +173,8 @@ $N>0$かつ観測トークンへの確率が正なら有限となる。系列ご
 
 基礎資料：[交差エントロピーによる学習](https://d2l.ai/chapter_linear-classification/softmax-regression.html)。定義と導出：[言語モデルの損失関数](/foundations/language-model-loss/)。
 
+<!-- reference-category: mathematics; tags: ai-ml -->
+
 #### 方策・累積報酬・選好学習の目的
 
 有限長<var>H</var>、時点$0\le t<H$、割引率$0\le\gamma\le1$、有限な報酬$R_{k+1}$に対し
@@ -175,6 +199,8 @@ $$
 
 原著：[DPO §3–4・付録A](https://arxiv.org/html/2305.18290v2)。詳細：[方策更新](/foundations/policy-gradient-learning/)、[選好学習](/foundations/preference-learning-dpo/)、[RLVR](/foundations/verifiable-reward-reasoning/)。
 
+<!-- reference-category: mathematics; tags: ai-ml -->
+
 #### スケーリング則
 
 パラメータ数$N_{\rm par}>0$と訓練トークン数$D_{\rm tok}>0$に対する損失の近似モデルは
@@ -189,7 +215,11 @@ $A,B,\alpha,\beta>0$などの係数は指定した実験範囲から推定する
 
 原著：[Hoffmannほか §3.3](https://arxiv.org/html/2203.15556)。適用条件：[スケーリング則](/foundations/compute-optimal-scaling/)。
 
+<!-- reference-category: mathematics; tags: ai-ml -->
+
 ### モデルの計算構造
+
+<!-- reference-category: mathematics; tags: ai-ml -->
 
 #### Attentionの次元と正規化
 
@@ -206,11 +236,15 @@ $$
 
 原著：[Attention Is All You Need §3.2](https://arxiv.org/html/1706.03762v7)。計算例：[Attentionの計算原理](/foundations/attention-information-flow/)。
 
+<!-- reference-category: mathematics; tags: ai-ml -->
+
 #### MoEの選択と合成
 
 同じ出力次元を持つExpert関数を選び、Routerの重みで合成する。選択集合内の重みを合計1へ再正規化する方式と、元のRouter確率をそのまま使う方式がある。前者では、選択した確率の和が正でなければ正規化できない。同点時の選択や容量超過の扱いも実装規約である。
 
 原著：[Switch Transformers §2](https://www.jmlr.org/papers/v23/21-0998.html)。Expert関数・合成式・正規化方式の比較：[MoE](/foundations/mixture-of-experts/)。
+
+<!-- reference-category: ai-ml; tags: mathematics -->
 
 #### 状態空間モデル
 
@@ -223,16 +257,18 @@ $$
 \end{aligned}
 $$
 
-|行列|行数|列数|
+|<!-- reference-category: ai-ml -->行列|行数|列数|
 |---|---|---|
-|$\bar A$（状態遷移）|<var>m</var>|<var>m</var>|
-|$\bar B$（入力）|<var>m</var>|<var>d</var>|
-|<var>C</var>（出力）|<var>r</var>|<var>m</var>|
-|<var>D</var>（直接項）|<var>r</var>|<var>d</var>|
+|<!-- reference-category: ai-ml -->$\bar A$（状態遷移）|<var>m</var>|<var>m</var>|
+|<!-- reference-category: ai-ml -->$\bar B$（入力）|<var>m</var>|<var>d</var>|
+|<!-- reference-category: ai-ml --><var>C</var>（出力）|<var>r</var>|<var>m</var>|
+|<!-- reference-category: ai-ml --><var>D</var>（直接項）|<var>r</var>|<var>d</var>|
 
 初期状態を指定する。連続系からの離散化では方式と刻み幅を定める。ゼロ次ホールドは区間内の入力一定を仮定し、行列指数と積分で定義する式は状態行列が特異でも使える。逆行列を用いた同値な式には可逆性が必要である。入力依存の係数を使うSelective SSMを、固定係数の畳み込みとして扱わない。
 
 原著：[S4 §2](https://arxiv.org/html/2111.00396v3)、[Mamba §2–3](https://arxiv.org/html/2312.00752v2)。離散化方式は論文間でも異なる。定義と導出：[SSM](/foundations/state-space-sequence-models/)。
+
+<!-- reference-category: mathematics; tags: ai-ml -->
 
 #### 潜在経路と変分下界
 
@@ -252,9 +288,13 @@ $$
 
 原著：[MDLM §2–3](https://arxiv.org/html/2406.07524v2)。有限経路と終端分布の条件：[拡散言語モデル](/foundations/diffusion-language-models/)。
 
+<!-- reference-category: mathematics; tags: ai-ml -->
+
 ### 推論・計算効率
 
 <span id="工程成功の連鎖"></span>
+
+<!-- reference-category: mathematics; tags: ai-ml -->
 
 #### 工程成功と候補中の成功
 
@@ -268,6 +308,8 @@ $$
 $i=1$の条件は全標本空間とする。独立かつ各成功確率が<var>p</var>なら$p^n$となる。これと異なり、固定した問題について$k\ge1$個のIID候補を生成したとき、少なくとも一つが成功する確率は$1-(1-p)^k$である。後者は正解候補の存在確率で、検証器による選択後の成功率ではない。
 
 詳細：[ハルシネーション](/foundations/hallucination-mechanisms/)、[推論時計算](/foundations/test-time-compute-allocation/)。
+
+<!-- reference-category: mathematics; tags: ai-ml -->
 
 #### 投機的復号の受理・補正
 
@@ -284,13 +326,19 @@ $\alpha<1$なら棄却後に$r(x)=(p(x)-q(x))_+/(1-\alpha)$から引き直すと
 
 原著：[Leviathanほか Algorithm 1・付録A](https://proceedings.mlr.press/v202/leviathan23a.html)。導出：[投機的復号](/foundations/speculative-decoding/)。
 
+<!-- reference-category: mathematics; tags: ai-ml -->
+
 #### 計算量と実測時間
 
 <var>n</var>を系列長、<var>d</var>を表現次元とすると、標準的な密な自己Attentionの行列積は$O(n^2d)$演算となる。射影計算、学習・推論、KVキャッシュの有無は別に数える。$O(\log n)$の並列深さと$O(n)$の総演算量は両立し、逐次実行時間を同じ値とすることはできない。
 
 比較条件：[Attentionの効率](/foundations/attention-efficiency/)、[Transformerの計算能力](/foundations/transformer-computational-limits/)。
 
+<!-- reference-category: mathematics; tags: ai-ml -->
+
 ### 解釈・理論的限界
+
+<!-- reference-category: mathematics; tags: ai-ml -->
 
 #### ノルムと疎性
 
@@ -298,11 +346,15 @@ $\boldsymbol{u}\in\mathbb R^d$について、$\|\boldsymbol{u}\|_1=\sum_{i=1}^d|
 
 定義・次元の基礎：[線形代数](https://d2l.ai/chapter_preliminaries/linear-algebra.html)。利用例：[機構的解釈可能性](/foundations/mechanistic-interpretability/)。
 
+<!-- reference-category: mathematics; tags: ai-ml -->
+
 #### 証明可能性と論理的帰結
 
 $\Gamma\vdash\varphi$は指定した証明体系で前提$\Gamma$から$\varphi$を導けること、$\Gamma\models\varphi$は指定した意味論ですべての$\Gamma$のモデルが$\varphi$を満たすことを表す。健全性は前者から後者への含意、完全性は後者から前者への含意である。どちらも、全入力で停止する判定アルゴリズムの存在や、現実についての前提の正しさとは異なる。
 
 基礎資料：[Logic and Proofの命題論理の意味論](https://leanprover-community.github.io/logic_and_proof/semantics_of_propositional_logic.html)。適用条件：[神経記号推論と形式的検証](/foundations/neural-symbolic-proof/)。
+
+<!-- reference-category: mathematics; tags: ai-ml -->
 
 ### 読み方の注意
 

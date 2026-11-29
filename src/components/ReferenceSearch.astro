@@ -14,8 +14,14 @@ const sources = referenceEntries(await getCollection("pages", activeEntry)).map(
   <div class="reference-search-field">
     <input id={`${key}-search`} type="search" role="combobox" aria-autocomplete="list" aria-expanded="false" placeholder="用語・英語名・記号を検索" autocomplete="off" aria-controls={`${key}-suggestions`} />
     <button type="button" data-reference-clear aria-label="検索をクリア" disabled>クリア</button>
+    <ul id={`${key}-suggestions`} class="reference-suggestions" role="listbox" aria-label="入力候補" hidden></ul>
   </div>
-  <ul id={`${key}-suggestions`} class="reference-suggestions" role="listbox" aria-label="入力候補" hidden></ul>
+  <label class="reference-category-field">
+    <span>カテゴリ</span>
+    <select data-reference-category>
+      <option value="all">すべて</option>
+    </select>
+  </label>
   <p data-reference-search-status role="status" aria-live="polite" aria-atomic="true"></p>
 </div>
 {!panel && <section id={`${key}-results`} class="reference-search-results prose" aria-label={`${referenceTitle}の検索結果`} data-pagefind-ignore hidden></section>}

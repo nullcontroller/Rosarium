@@ -4,6 +4,7 @@ import assert from "node:assert/strict";
 import { gunzipSync } from "node:zlib";
 import { load } from "cheerio";
 import YAML from "yaml";
+import { referenceCategoryCounts } from "../src/lib/reference-categories.mjs";
 const root = process.argv[2] ?? "dist";
 const page = load(fs.readFileSync(path.join(root, "reference/index.html"), "utf8"));
 const url = page('meta[name="reference-search-index"]').attr("content");
@@ -13,6 +14,9 @@ assert.ok(bytes.length <= 256 * 1024);
 const decoded = gunzipSync(bytes, { maxOutputLength: 2 * 1024 * 1024 });
 const data = JSON.parse(decoded);
 assert.equal(data.schemaVersion, 1);
+assert.deepEqual(data.categories, referenceCategoryCounts(data.items));
+assert.equal(data.categories.reduce((sum, category) => sum + category.count, 0), data.items.length);
+assert.ok(data.categories.every(category => category.count > 0), "No empty reader categories");
 const expected = fs.readdirSync("src/content/reference").filter(f => f.endsWith(".md")).filter(file => {
   const raw = fs.readFileSync("src/content/reference/" + file, "utf8");
   const d = YAML.parse(raw.match(/^---\r?\n([\s\S]*?)\r?\n---/)[1]);

@@ -8,6 +8,7 @@ import { load } from "cheerio";
 export { extractReferenceItems } from "./reference-faq-extract.mjs";
 import { extractReferenceItems, referenceText } from "./reference-faq-extract.mjs";
 import { renderReferenceFaq } from "../src/lib/reference-faq.mjs";
+import { referenceCategoryCounts } from "../src/lib/reference-categories.mjs";
 export function referenceSearchBuild() {
   return { name: "rosarium-reference-search", hooks: { "astro:build:done": async ({ dir }) => {
     const root = fileURLToPath(dir), pages = [];
@@ -47,7 +48,8 @@ export function referenceSearchBuild() {
       source.protection = { anchors: originalIds, formulaCount: formulas.length, factUnitsChecked: facts.length, referenceLinksChecked: originalLinks.length, informationPreserved: true };
       await fs.writeFile(file, $.html());
     }
-    const json = JSON.stringify({ schemaVersion: 1, sources, items });
+    const categories = referenceCategoryCounts(items);
+    const json = JSON.stringify({ schemaVersion: 1, sources, categories, items });
     const hash = createHash("sha256").update(json).digest("hex").slice(0, 16);
     const url = `/_astro/reference-search.${hash}.json.gz`;
     await fs.mkdir(path.join(root, "_astro"), { recursive: true });

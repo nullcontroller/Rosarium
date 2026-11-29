@@ -1,8 +1,9 @@
 import { renderReferenceFaq, referenceFaqPrefix } from "./reference-faq.mjs";
-import { normalizeReference, searchReference } from "./reference-search.mjs";
+import { normalizeReference, selectReferenceItems } from "./reference-search.mjs";
 import { suggestReference, normalizeSuggestion } from "./reference-suggestions.mjs";
 import { prefixIdentifiers, fitReferenceMath } from "./reference-panel.mjs";
-type Item = { key: string; title: string; titleHtml?: string; names: string[]; text: string; html: string; document: string; documentId: string; url: string; anchorIds?: string[]; questionSuffix?: string; beforeHtml?: string };
+import { referenceCategories } from "./reference-categories.mjs";
+type Item = { key: string; title: string; titleHtml?: string; names: string[]; text: string; html: string; document: string; documentId: string; url: string; anchorIds?: string[]; questionSuffix?: string; beforeHtml?: string; category: string; tags: string[] };
 let pending: Promise<Item[]> | undefined;
 function loadIndex() {
   if (!pending) pending = (async () => {
@@ -47,6 +48,8 @@ function highlight(root: HTMLElement, query: string) {
 export function initializeReferenceSearch(root: HTMLElement) {
   const input = root.querySelector<HTMLInputElement>("input")!;
   const clear = root.querySelector<HTMLButtonElement>("[data-reference-clear]")!;
+  const category = root.querySelector<HTMLSelectElement>("[data-reference-category]")!;
+  for (const entry of referenceCategories) category.append(new Option(entry.label, entry.id));
   const status = root.querySelector<HTMLElement>("[data-reference-search-status]")!;
   const suggestions = root.querySelector<HTMLUListElement>("[role=listbox]")!;
   let choices: { item: Item; label: string; correction: boolean }[] = [];
@@ -80,41 +83,58 @@ export function initializeReferenceSearch(root: HTMLElement) {
   if (browse) { new ResizeObserver(() => fitReferenceMath(browse)).observe(browse); document.fonts.ready.then(() => fitReferenceMath(browse)); }
   document.fonts.ready.then(() => { if (!results.hidden) fitReferenceMath(results); });
   let ready = false;
+  let browseCategory = "all", browsingScroll = 0, searching = false;
   let generation = 0;
   async function update() {
     const current = ++generation, query = input.value.trim();
+    const scroll = results.closest<HTMLElement>(".reference-panel-scroll");
+    if (query && !searching) browsingScroll = scroll ? scroll.scrollTop : window.scrollY;
+    const restoreScroll = !query && searching;
+    searching = !!query;
+    // Show the actual global search scope, retaining the prior browse choice.
+    category.value = query ? "all" : browseCategory;
+    category.disabled = !!query;
     closeSuggestions();
     clear.disabled = !input.value;
-    results.hidden = !query && !showAll;
-    if (browse) browse.toggleAttribute("data-reference-browse-hidden", !!query || (showAll && ready));
+    const filteredBrowse = browseCategory !== "all";
+    results.hidden = !query && !showAll && !filteredBrowse;
+    if (browse) browse.toggleAttribute("data-reference-browse-hidden", !!query || filteredBrowse || (showAll && ready));
     if (!query && showAll && root.closest<HTMLElement>("#reference-panel")?.hidden) { status.textContent = ""; return; }
-    if (!query && !showAll) { results.replaceChildren(); status.textContent = ""; return; }
+    if (!query && !showAll && !filteredBrowse) {
+      results.replaceChildren(); status.textContent = "";
+      if (restoreScroll) requestAnimationFrame(() => window.scrollTo({ top: browsingScroll, behavior: "instant" }));
+      return;
+    }
     status.textContent = query ? "検索しています。" : "用語・数式集を読み込んでいます。";
     try {
       const items = await loadIndex(); if (current !== generation) return;
       showSuggestions(items, query);
       ready = true;
       if (showAll && browse) browse.setAttribute("data-reference-browse-hidden", "");
-      const selected = query ? searchReference(items, query).map(({ item }: { item: Item }) => item) : items;
-      results.innerHTML = renderReferenceFaq(selected, { headingLevel: root.closest("#reference-panel") ? 3 : 2, groupDocuments: !query, sourceLinks: !!query, anchors: true });
+      const selected = selectReferenceItems(items, query, browseCategory);
+      results.innerHTML = renderReferenceFaq(selected, { headingLevel: root.closest("#reference-panel") ? 3 : 2, groupCategories: !query && !filteredBrowse, categoryLabels: !!query, sourceLinks: !!query, anchors: true });
       for (const item of results.querySelectorAll<HTMLElement>(".reference-faq-item")) prefixIdentifiers(item, referenceFaqPrefix(root.dataset.referenceResults!, item.dataset.referenceDocumentId!));
       if (query) highlight(results, query);
       for (const link of results.querySelectorAll<HTMLAnchorElement>("a[href]")) link.addEventListener("click", event => {
         const target = new URL(link.href);
         if (target.pathname !== location.pathname || target.origin !== location.origin || !target.hash || showAll) return;
-        event.preventDefault(); input.value = "";
+        event.preventDefault(); input.value = ""; browseCategory = "all"; searching = false;
         void update().then(() => { location.hash = target.hash; document.getElementById(decodeURIComponent(target.hash.slice(1)))?.scrollIntoView(); });
       });
       status.textContent = query ? (selected.length ? `${selected.length}件の項目` : "該当する項目はありません。") : "";
       fitReferenceMath(results);
-      const scroll = results.closest<HTMLElement>(".reference-panel-scroll");
       if (scroll && query) scroll.scrollTop = 0;
+      if (restoreScroll) requestAnimationFrame(() => {
+        if (current !== generation) return;
+        if (scroll) scroll.scrollTop = browsingScroll;
+        else window.scrollTo({ top: browsingScroll, behavior: "instant" });
+      });
       root.dispatchEvent(new CustomEvent("reference-results-updated", { bubbles: true }));
     } catch { if (current === generation) { results.replaceChildren(); status.textContent = "検索データを取得できません。接続後にもう一度お試しください。"; } }
   }
   root.addEventListener("reference-reveal", event => {
     const target = (event as CustomEvent<URL>).detail;
-    input.value = "";
+    input.value = ""; browseCategory = "all"; searching = false;
     void update().then(() => {
       const hash = decodeURIComponent(target.hash.slice(1));
       const element = hash ? results.querySelector<HTMLElement>(`#${CSS.escape(referenceFaqPrefix(root.dataset.referenceResults!, target.pathname.replace(/^\/|\/$/g, "")) + hash)}`) : results.querySelector<HTMLElement>(`[data-reference-result^="${target.pathname.replace(/^\/|\/$/g, "")}:"]`);
@@ -127,6 +147,7 @@ export function initializeReferenceSearch(root: HTMLElement) {
   input.addEventListener("input", event => { if (composing || (event as InputEvent).isComposing) return; assist = true; void update(); });
   root.addEventListener("focusout", () => { setTimeout(() => { if (!root.contains(document.activeElement)) { assist = false; closeSuggestions(); } }, 0); });
   input.addEventListener("focus", () => { void loadIndex().catch(() => {}); });
+  category.addEventListener("change", () => { browseCategory = category.value; void update(); });
   clear.addEventListener("click", () => { input.value = ""; void update(); input.focus({ preventScroll: true }); });
   input.addEventListener("keydown", event => {
     if (composing || event.isComposing) return;

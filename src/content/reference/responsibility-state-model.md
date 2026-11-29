@@ -13,33 +13,41 @@ published_at: "2026-09-23"
 publication_date_basis: fallback
 ---
 
+<!-- reference-category: governance; tags: gen-ai -->
+
 ## 責任境界・状態モデル
 
 処理を実施できる能力、実施してよい権限、結果を説明・是正する責任を分ける。以下はRosariumで用いる参照用の語彙であり、全システムに同じ工程数や順序を要求する規格ではない。
 
 <span id="capabilityauthorityaccountability"></span>
 
+<!-- reference-category: governance; tags: gen-ai -->
+
 ### 能力・権限・説明責任
 
 |概念|定義|識別する対象|
 |---|---|---|
-|能力（Capability）|所定の条件で処理を行えること|タスク、性能、適用範囲|
-|権限（Authority）|指定した操作を実施・確定することへの許可|操作、対象、条件、期間、上限、取消方法|
-|説明責任（Accountability）|結果の説明と、必要な是正に責任を負うこと|責任主体、説明・是正の範囲|
+|<!-- reference-category: governance -->能力（Capability）|所定の条件で処理を行えること|タスク、性能、適用範囲|
+|<!-- reference-category: governance -->権限（Authority）|指定した操作を実施・確定することへの許可|操作、対象、条件、期間、上限、取消方法|
+|<!-- reference-category: governance -->説明責任（Accountability）|結果の説明と、必要な是正に責任を負うこと|責任主体、説明・是正の範囲|
 
 AIが候補生成や検査を担うことは、業務上の最終責任の移転を意味しない。実装担当、レビュー担当、承認者、実行主体は別々に記録する。同一人物が複数の役割を持つ場合も、どの役割で何を判断したかを区別する。
+
+<!-- reference-category: quality; tags: gen-ai -->
 
 ### 判断・検証・承認・実行
 
 |行為|確認する問い|得られるもの|
 |---|---|---|
-|判断|条件・根拠に照らして何を選ぶか|候補の選択、理由、未解決点|
-|機械検証|定義済みの型・範囲・仕様等を満たすか|対象版、検査項目、結果|
-|内容レビュー|目的・影響・例外に照らして妥当か|確認範囲、指摘、評価|
-|承認|権限者が指定範囲での採用・実行を許可するか|承認主体、対象版、範囲、有効条件|
-|実行|対象システムへ変更が適用されたか|処理結果、反映先、失敗や部分反映の状態|
+|<!-- reference-category: governance -->判断|条件・根拠に照らして何を選ぶか|候補の選択、理由、未解決点|
+|<!-- reference-category: quality -->機械検証|定義済みの型・範囲・仕様等を満たすか|対象版、検査項目、結果|
+|<!-- reference-category: quality -->内容レビュー|目的・影響・例外に照らして妥当か|確認範囲、指摘、評価|
+|<!-- reference-category: governance -->承認|権限者が指定範囲での採用・実行を許可するか|承認主体、対象版、範囲、有効条件|
+|<!-- reference-category: operations; tags: quality -->実行|対象システムへ変更が適用されたか|処理結果、反映先、失敗や部分反映の状態|
 
 検証の合格、承認の取得、実行の成功は異なる事実である。テストが通った範囲と業務目的への適合も区別する。形式的な証明検査については[健全性の定義](/reference/glossary/#soundness)と、採用する公理・意味論の範囲を確認する。
+
+<!-- reference-category: quality; tags: gen-ai -->
 
 ### 成果物の状態
 
@@ -47,15 +55,17 @@ AIが候補生成や検査を担うことは、業務上の最終責任の移転
 
 |状態名|意味|確認する記録|
 |---|---|---|
-|生成済み<br /><span lang="en">Generated</span>|候補が作られた|入力・作成主体・版・時刻|
-|根拠関連付け済み<br /><span lang="en">Evidence Linked</span>|根拠と由来が対応付いた|資料の版・出典・対象の主張|
-|検証済み<br /><span lang="en">Verified</span>|指定した機械検査に合格した|対象版・検査条件・結果|
-|レビュー済み<br /><span lang="en">Reviewed</span>|指定した担当が内容を確認した|担当・範囲・指摘と処理状況|
-|承認済み<br /><span lang="en">Approved</span>|権限者が指定範囲の利用を許可した|承認対象版・条件・有効期限|
-|実行済み<br /><span lang="en">Executed</span>|指定した反映処理が成功した|対象・結果・反映確認|
-|監視中<br /><span lang="en">Monitored</span>|実行後の結果を所定の方法で観測している|観測対象・期間・逸脱と対応|
+|<!-- reference-category: quality; tags: gen-ai -->生成済み<br /><span lang="en">Generated</span>|候補が作られた|入力・作成主体・版・時刻|
+|<!-- reference-category: quality; tags: gen-ai -->根拠関連付け済み<br /><span lang="en">Evidence Linked</span>|根拠と由来が対応付いた|資料の版・出典・対象の主張|
+|<!-- reference-category: quality -->検証済み<br /><span lang="en">Verified</span>|指定した機械検査に合格した|対象版・検査条件・結果|
+|<!-- reference-category: quality -->レビュー済み<br /><span lang="en">Reviewed</span>|指定した担当が内容を確認した|担当・範囲・指摘と処理状況|
+|<!-- reference-category: governance -->承認済み<br /><span lang="en">Approved</span>|権限者が指定範囲の利用を許可した|承認対象版・条件・有効期限|
+|<!-- reference-category: operations; tags: quality -->実行済み<br /><span lang="en">Executed</span>|指定した反映処理が成功した|対象・結果・反映確認|
+|<!-- reference-category: operations; tags: quality -->監視中<br /><span lang="en">Monitored</span>|実行後の結果を所定の方法で観測している|観測対象・期間・逸脱と対応|
 
 根拠の関連付けは、根拠の正しさの確認そのものではない。レビュー済みは指摘の解消や承認を自動的に意味しない。監視中も、過去の全処理が正しかったことを示す状態ではない。
+
+<!-- reference-category: quality; tags: gen-ai -->
 
 ### 状態遷移と失効
 
@@ -63,16 +73,18 @@ AIが候補生成や検査を担うことは、業務上の最終責任の移転
 
 |契機|遷移・記録の意味|
 |---|---|
-|検証失敗・レビュー差戻し|不合格や修正待ちを記録。合格・承認へ進めない|
-|権限者の承認|確認済みの対象版と範囲へ承認を結び付ける|
-|実行要求の受付|要求を受け付けた段階。実行成功とは別|
-|実行失敗・部分反映|失敗箇所と反映済み範囲を記録。全体を実行済みにしない|
-|版・前提・権限の変更|既存の検証・承認の有効性を再確認し、失効や再確認待ちを示す|
-|変更取消し・復旧|元の状態へ戻せた範囲と残った影響を記録|
+|<!-- reference-category: quality -->検証失敗・レビュー差戻し|不合格や修正待ちを記録。合格・承認へ進めない|
+|<!-- reference-category: governance -->権限者の承認|確認済みの対象版と範囲へ承認を結び付ける|
+|<!-- reference-category: operations; tags: quality -->実行要求の受付|要求を受け付けた段階。実行成功とは別|
+|<!-- reference-category: operations; tags: quality -->実行失敗・部分反映|失敗箇所と反映済み範囲を記録。全体を実行済みにしない|
+|<!-- reference-category: governance -->版・前提・権限の変更|既存の検証・承認の有効性を再確認し、失効や再確認待ちを示す|
+|<!-- reference-category: operations; tags: quality -->変更取消し・復旧|元の状態へ戻せた範囲と残った影響を記録|
 
 これらは状態の定義であり、実行の原子性、重複防止、完全な復旧を保証するものではない。並列工程がある場合は、確認済み事項の集合と対象版を管理し、一つの直線的な状態名だけで全工程を表さない。
 
 <span id="human-in-the-loopを置く条件"></span>
+
+<!-- reference-category: governance; tags: gen-ai -->
 
 ### 人間へ判断を戻す条件
 

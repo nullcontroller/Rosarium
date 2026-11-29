@@ -286,7 +286,7 @@ import { url, referenceTitle } from "../lib/site";
     if (panel.hidden || detail.open) return;
     if (event.key === "Escape") { event.preventDefault(); close(); }
     if (event.key !== "Tab" || desktop.matches) return;
-    const focusable = [...panel.querySelectorAll<HTMLElement>('a[href],button,input,summary,[tabindex="0"]')].filter((element) => element.getClientRects().length > 0 && !element.matches(":disabled"));
+    const focusable = [...panel.querySelectorAll<HTMLElement>('a[href],button,input,select,summary,[tabindex="0"]')].filter((element) => element.getClientRects().length > 0 && !element.matches(":disabled"));
     const first = focusable[0], last = focusable.at(-1);
     if (!panel.contains(document.activeElement) || (event.shiftKey && document.activeElement === first) || (!event.shiftKey && document.activeElement === last)) {
       event.preventDefault();
