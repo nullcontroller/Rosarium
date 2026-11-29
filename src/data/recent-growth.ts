@@ -67,9 +67,9 @@ const curatedRecentGrowth = [
   category: "Rosarium",
   icon: "updates",
   topics: [{
-    title: "リファレンスの数式・用語・評価指標・状態モデルを刷新",
-    summary: "共通参照資料4件を見直し、数式と記号の定義・成立条件、評価指標、責任境界と状態の用語を整理しました。",
-    links: [{ path: "reference", title: "Reference" }],
+    title: "用語・数式集の大規模拡充と検索機能の強化",
+    summary: "用語・数式・評価指標・状態定義を19カテゴリ、1,357項目のFAQとして整理しました。横断検索、入力候補・誤字訂正と補助パネルの表示調整に対応しました。",
+    links: [{ path: "reference", title: "用語・数式集" }],
   }, {
     title: "資産管理アプリAの保管方式を更新",
     summary: "ソースファイルとデータをWindows PC内に保管する構成へ改め、Bookの要求・全体構成図・説明を更新しました。",
@@ -77,7 +77,7 @@ const curatedRecentGrowth = [
   }],
   changes: [{
     action: "revised",
-    text: "リファレンスの数式・用語・評価指標・状態モデルを刷新",
+    text: "用語・数式集の大規模拡充と検索機能の強化",
     contentIds: ["reference/glossary", "reference/mathematical-reference", "reference/evaluation-metrics", "reference/responsibility-state-model"],
   }, {
     action: "revised",
