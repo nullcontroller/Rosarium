@@ -1,5 +1,5 @@
 ---
-title: 評価指標リファレンス
+title: 評価指標集
 summary: "検索・回答・受理判断・運用品質の指標を、対象集合、分子・分母、単位、値域とともに定義する。理論確率、観測比率、目標値と、分母がゼロになる場合の扱いを区別する。"
 layer: reference
 kind: principle
@@ -17,7 +17,9 @@ publication_date_basis: fallback
 
 <!-- reference-structure: introduction -->
 
-## 評価指標リファレンス
+<span id="評価指標リファレンス"></span>
+
+## 評価指標集
 
 指標は、対象集合、評価単位、正解・関連性の判定規則、測定期間、モデルやデータの版と合わせて記録する。同じ名称でも算出規約が異なれば比較できない。以下の比率はすべて、分母が正の場合に定義する。
 
@@ -116,4 +118,4 @@ FARは誤受理率、FRRは誤拒否率で、無単位・$[0,1]$。対応する�
 |<!-- reference-category: operations -->修正・却下率（Override率）|人間が修正または却下した候補数／レビューした候補数|無単位・$[0,1]$。二重計上しない。未レビュー候補は分母へ含めない|
 |<!-- reference-category: operations -->障害・未遂|定義した期間の発生件数と影響、検出段階|件数と発生率を区別。率なら要求数・稼働時間などの露出量を指定|
 
-レイテンシ・スループットの定義は[基本用語集](/reference/glossary/#latency)、数理上の期待損失は[数式・記号リファレンス](/reference/mathematical-reference/#riskと期待損失)を参照する。安全性・説明責任を含む評価の観点は[NIST AI RMF](https://airc.nist.gov/airmf-resources/airmf/3-sec-characteristics/)に整理されているが、本資料の業務別比率の算式は各評価集合に対する定義である。
+レイテンシ・スループットの定義は[基本用語集](/reference/glossary/#latency)、数理上の期待損失は[数式・記号集](/reference/mathematical-reference/#riskと期待損失)を参照する。安全性・説明責任を含む評価の観点は[NIST AI RMF](https://airc.nist.gov/airmf-resources/airmf/3-sec-characteristics/)に整理されているが、本資料の業務別比率の算式は各評価集合に対する定義である。

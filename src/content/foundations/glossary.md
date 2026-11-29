@@ -1,7 +1,7 @@
 ---
 summary: "用語、数式、評価指標、責任状態を目的別に整理したReferenceへの索引。既存URLから現在の参照資料へ進むための入口。"
 layer: reference
-title: Reference索引
+title: 用語・数式集の旧索引
 kind: principle
 section: foundations
 status: published
