@@ -1,60 +1,13 @@
+import assert from "node:assert/strict";
 import fs from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { gzipSync } from "node:zlib";
 import { createHash } from "node:crypto";
 import { load } from "cheerio";
-import { referenceSymbols } from "../src/lib/reference-search.mjs";
-function text($, element) {
-  const copy = $(element).clone();
-  copy.find(".katex-mathml,script,style").remove();
-  copy.find("br").replaceWith(" ");
-  return copy.text().replace(/\s+/g, " ").trim();
-}
-export function extractReferenceItems(html, source) {
-  const $ = load(html), body = $("main article[data-pagefind-body] .prose").first();
-  if (!body.length) throw new Error(`Reference body missing: ${source.url}`);
-  const items = []; let section, chunks = [];
-  function add(title, html, anchor, extraNames = [], titleHtml = null) {
-    const content = load(`<div>${html}</div>`);
-    content("script,style,form,button,iframe").remove();
-    const meaningful = content("div").first().clone(); meaningful.find("a").remove();
-    if (!text(content, meaningful) && !meaningful.find(".katex,img,svg").length) return;
-    const explanation = text(content, content("div").first());
-    if (!explanation && !content(".katex,img,svg").length) return;
-    const operators = [...(html.matchAll(/\\operatorname\{([^}]+)\}/g))].flatMap(match => [match[1], match[1].split("@")[0]]);
-    const names = [...new Set([title, ...operators, ...(title.match(/[A-Za-z][A-Za-z0-9_-]*(?:[ \t]+[A-Za-z][A-Za-z0-9_-]*)*/g) ?? []), title.replace(/[A-Za-z].*$/, "").trim(), ...title.split(/[（()）・、,／;；]/).map(s => s.trim()).filter(Boolean), ...extraNames])];
-    const formula = content("annotation").map((_, el) => content(el).text()).get().join(" ");
-    items.push({ key: `${source.id}:${anchor}:${items.length}`, title, titleHtml, names: names.filter(Boolean), text: `${title} ${explanation} ${formula}`, html: content("div").first().html(), document: source.title, url: source.url + (anchor ? "#" + encodeURIComponent(anchor) : "") });
-  }
-  function flush() {
-    if (!section) return;
-    const fragment = load(`<div>${chunks.join("")}</div>`), container = fragment("div").first();
-    container.find("table").each((_, table) => {
-      const headers = fragment(table).find("thead th").toArray();
-      fragment(table).find("tbody tr").each((_, row) => {
-        const cells = fragment(row).children("td,th").toArray();
-        if (cells.length < 2) return;
-        const first = fragment(cells[0]);
-        const title = text(fragment, first);
-        const symbols = first.find("annotation").map((_, el) => fragment(el).text()).get().flatMap(referenceSymbols);
-        const definition = cells.length === 2 ? fragment(cells[1]).html()
-          : `<table><thead><tr>${headers.slice(1).map(h => fragment.html(h)).join("")}</tr></thead><tbody><tr>${cells.slice(1).map(c => fragment.html(c)).join("")}</tr></tbody></table>`;
-        add(title, definition, section.anchor, symbols, first.html());
-      });
-      fragment(table).remove();
-    });
-    add(section.title, container.html(), section.anchor, [], section.html);
-  }
-  for (const node of body.children().toArray()) {
-    if (/^h[2-4]$/.test(node.tagName)) {
-      flush(); chunks = [];
-      section = /^h[34]$/.test(node.tagName) ? { title: text($, node), html: $(node).html(), anchor: $(node).attr("id") || "" } : undefined;
-    } else if (section) chunks.push($.html(node));
-  }
-  flush();
-  return items;
-}
+export { extractReferenceItems } from "./reference-faq-extract.mjs";
+import { extractReferenceItems, referenceText } from "./reference-faq-extract.mjs";
+import { renderReferenceFaq } from "../src/lib/reference-faq.mjs";
 export function referenceSearchBuild() {
   return { name: "rosarium-reference-search", hooks: { "astro:build:done": async ({ dir }) => {
     const root = fileURLToPath(dir), pages = [];
@@ -72,7 +25,27 @@ export function referenceSearchBuild() {
     for (const source of sources) {
       const file = path.resolve(root, source.url.replace(/^\//, ""), "index.html");
       if (!file.startsWith(path.resolve(root) + path.sep)) throw new Error("Invalid Reference path");
-      items.push(...extractReferenceItems(await fs.readFile(file, "utf8"), source));
+      const html = await fs.readFile(file, "utf8");
+      const entries = extractReferenceItems(html, source);
+      items.push(...entries);
+      const $ = load(html), body = $("main article[data-pagefind-body] .prose").first();
+      const originalIds = body.find("[id]").map((_, el) => $(el).attr("id")).get();
+      const formulas = body.find("annotation").map((_, el) => $(el).text()).get().sort();
+      const resolveLink = href => new URL(href, "https://reference.invalid" + source.url).href;
+      const originalLinks = [...new Set(body.find("a[href]").map((_, el) => resolveLink($(el).attr("href"))).get())];
+      const facts = body.find("p,li,td,caption").map((_, el) => referenceText($, el)).get().filter(Boolean);
+      body.html(renderReferenceFaq(entries, { headingLevel: 2, sourceLinks: false, anchors: true }));
+      assert.equal(body.find("table,details").length, 0, `${source.id}: FAQ must not contain tables or disclosures`);
+      const ids = body.find("[id]").map((_, el) => $(el).attr("id")).get();
+      assert.equal(new Set(ids).size, ids.length, `${source.id}: duplicate FAQ anchors`);
+      for (const id of originalIds) assert.ok(ids.includes(id), `${source.id}: missing anchor ${id}`);
+      assert.deepEqual(body.find("annotation").map((_, el) => $(el).text()).get().sort(), formulas, `${source.id}: changed mathematics`);
+      const links = new Set(body.find("a[href]").map((_, el) => resolveLink($(el).attr("href"))).get());
+      for (const href of originalLinks) assert.ok(links.has(href), `${source.id}: lost citation or reference ${href}`);
+      const visible = referenceText($, body);
+      for (const fact of facts) assert.ok(visible.includes(fact), `${source.id}: lost definition or condition ${fact.slice(0, 80)}`);
+      source.protection = { anchors: originalIds, formulaCount: formulas.length, factUnitsChecked: facts.length, referenceLinksChecked: originalLinks.length, informationPreserved: true };
+      await fs.writeFile(file, $.html());
     }
     const json = JSON.stringify({ schemaVersion: 1, sources, items });
     const hash = createHash("sha256").update(json).digest("hex").slice(0, 16);

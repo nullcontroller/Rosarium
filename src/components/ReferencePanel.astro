@@ -1,11 +1,8 @@
 ---
 import ReferenceSearch from "./ReferenceSearch.astro";
-import { getCollection } from "astro:content";
-import { activeEntry, url, referenceTitle } from "../lib/site";
-import { referenceEntries } from "../lib/reference";
-const entries = referenceEntries(await getCollection("pages", activeEntry));
+import { url, referenceTitle } from "../lib/site";
 ---
-<aside id="reference-panel" class="reference-panel" role="dialog" aria-label={referenceTitle} aria-modal="false" hidden data-pagefind-ignore>
+<aside id="reference-panel" class="reference-panel" data-reference-root={url("reference")} role="dialog" aria-label={referenceTitle} aria-modal="false" hidden data-pagefind-ignore>
   <header class="reference-panel-header">
     <h2>{referenceTitle}</h2>
     <div class="reference-view-controls" role="group" aria-label="参照内容の表示倍率">
@@ -17,18 +14,8 @@ const entries = referenceEntries(await getCollection("pages", activeEntry));
   </header>
   <ReferenceSearch panel />
   <div class="reference-panel-scroll">
-    <section id="reference-panel-results" class="reference-search-results" aria-label={`${referenceTitle}の検索結果`} data-pagefind-ignore hidden></section>
-    <div id="reference-panel-browse">
-    <p class="reference-panel-intro">記事を読みながら、用語・数式・参考資料を確認できます。</p>
-    <p data-reference-status role="status" aria-live="polite">必要な資料をこのパネルで確認できます。</p>
-    <div data-reference-documents>
-      {entries.map((entry) => <details data-reference-document data-reference-url={url(entry.id)}>
-        <summary>{entry.data.title}</summary>
-        <div class="reference-document-body" data-reference-body></div>
-      </details>)}
-    </div>
-    <p class="reference-page-link"><a href={url("reference")} data-reference-page>{referenceTitle}を開く</a></p>
-    </div>
+    <section id="reference-panel-results" class="reference-search-results prose" aria-label={`${referenceTitle}の検索結果`} data-pagefind-ignore hidden></section>
+
   </div>
 </aside>
 <dialog class="reference-detail" aria-label="数式・図解の拡大表示" data-reference-detail>
@@ -42,18 +29,15 @@ const entries = referenceEntries(await getCollection("pages", activeEntry));
   if (!panel) return;
   const title = panel.querySelector("header h2")!.textContent!.trim();
   const search = panel.querySelector<HTMLInputElement>("#reference-panel-search")!;
-  const status = panel.querySelector<HTMLElement>("[data-reference-status]")!;
-  const documents = [...panel.querySelectorAll<HTMLDetailsElement>("[data-reference-document]")];
   const desktop = matchMedia("(min-width: 1440px)");
   const host = document.querySelector<HTMLElement>(".reference-sidebar");
   const slot = host?.querySelector<HTMLElement>("[data-reference-sidebar-slot]");
   const toc = host?.querySelector<HTMLElement>("#page-toc-panel");
   const tabs = [...(host?.querySelectorAll<HTMLButtonElement>('[role="tab"]') ?? [])];
-  const urls = new Set(documents.map((document) => document.dataset.referenceUrl!));
-  const referenceUrl = panel.querySelector<HTMLAnchorElement>("[data-reference-page]")!.pathname;
+  const referenceUrl = panel.dataset.referenceRoot!;
+  const isReferencePath = (path: string) => path === referenceUrl || path.startsWith(referenceUrl);
   let opener: HTMLElement | null = null;
   let savedScroll = 0;
-  let loaded: Promise<void> | undefined;
   let mobileHistory = false;
   let mobileOpen = false;
   let previousRestoration: ScrollRestoration = "auto";
@@ -135,7 +119,6 @@ const entries = referenceEntries(await getCollection("pages", activeEntry));
   });
   const observer = new ResizeObserver(scheduleFit);
   observer.observe(panel.querySelector(".reference-panel-scroll")!);
-  panel.addEventListener("toggle", scheduleFit, true);
   window.addEventListener("resize", applyPreferences);
   document.fonts.ready.then(scheduleFit);
   detail.querySelector("[data-reference-detail-close]")!.addEventListener("click", () => detail.close());
@@ -165,48 +148,6 @@ const entries = referenceEntries(await getCollection("pages", activeEntry));
     scheduleFit();
   });
 
-  async function loadReferences() {
-    if (loaded) return loaded;
-    status.textContent = `${title}を読み込んでいます。`;
-    loaded = (async () => {
-      const results = await Promise.allSettled(documents.map(async (document, index) => {
-        if (document.dataset.loaded === "true") return;
-        const response = await fetch(document.dataset.referenceUrl!);
-        if (!response.ok) throw new Error("Reference unavailable");
-        const html = new DOMParser().parseFromString(await response.text(), "text/html");
-        const article = html.querySelector("main article[data-pagefind-body]");
-        if (!article) throw new Error("Reference body missing");
-        article.querySelectorAll("script,.document-header").forEach((element) => element.remove());
-        const prefix = `reference-${index}-`;
-        prefixIdentifiers(article, prefix);
-        article.querySelectorAll("[data-pagefind-body],[data-pagefind-meta],[data-pagefind-filter]").forEach((element) => {
-          for (const attribute of [...element.attributes]) if (attribute.name.startsWith("data-pagefind")) element.removeAttribute(attribute.name);
-        });
-        const body = document.querySelector<HTMLElement>("[data-reference-body]")!;
-        let excerpt: HTMLElement | undefined;
-        for (const node of [...article.childNodes]) {
-          if (!excerpt || (node instanceof HTMLElement && /^H[234]$/.test(node.tagName))) {
-            excerpt = window.document.createElement("section");
-            excerpt.className = "reference-excerpt";
-            body.append(excerpt);
-          }
-          excerpt.append(node);
-        }
-        prepareFigures(body);
-        document.dataset.loaded = "true";
-        scheduleFit();
-      }));
-      filter();
-      status.textContent = "見出しを選ぶと、用語・数式・参考資料を確認できます。";
-      if (results.some((result) => result.status === "rejected")) {
-        status.textContent = `一部の資料を読み込めませんでした。${title}のページでも確認できます。`;
-        loaded = undefined;
-        documents.filter((document) => !document.querySelector("[data-reference-body]")!.textContent?.trim()).forEach((document) => document.hidden = true);
-      }
-    })();
-    return loaded;
-  }
-
   const storageKey = "rosarium-reference-used";
   function remember(key: string) { try { localStorage.setItem(key, "true"); } catch { /* Storage may be unavailable in private browsing. */ } }
   function track(name: string, termId?: string) {
@@ -218,7 +159,7 @@ const entries = referenceEntries(await getCollection("pages", activeEntry));
   }
   function triggers() {
     return [...document.querySelectorAll<HTMLAnchorElement>('a[href]')].filter((link) => !link.hasAttribute("data-reference-page") &&
-      (link.pathname === referenceUrl || urls.has(link.pathname)) && link.origin === location.origin);
+      isReferencePath(link.pathname) && link.origin === location.origin);
   }
   function syncTriggers(open: boolean) {
     triggers().forEach((link) => {
@@ -294,17 +235,9 @@ const entries = referenceEntries(await getCollection("pages", activeEntry));
     search.value = trigger.dataset.referenceTerm ?? "";
     if (trigger.dataset.referenceTermId) track("reference_term_open", trigger.dataset.referenceTermId);
     (desktop.matches ? search : panel.querySelector<HTMLButtonElement>("[data-reference-close]"))?.focus({ preventScroll: true });
-    await loadReferences();
-    if (panel.hidden) return;
     filter();
-    const refDocument = documents.find((document) => document.dataset.referenceUrl === target?.pathname);
-    if (refDocument) {
-      refDocument.open = true;
-      const hash = target?.hash.slice(1);
-      const element = hash ? refDocument.querySelector(`#reference-${documents.indexOf(refDocument)}-${CSS.escape(decodeURIComponent(hash))}`) : refDocument;
-      const scroll = panel.querySelector<HTMLElement>(".reference-panel-scroll")!;
-      if (element) scroll.scrollTop += element.getBoundingClientRect().top - scroll.getBoundingClientRect().top;
-    }
+    if (panel.hidden) return;
+    if (target) panel.querySelector("[data-reference-search]")!.dispatchEvent(new CustomEvent("reference-reveal", { detail: target }));
   }
   syncTriggers(false);
   document.addEventListener("click", (event) => {
@@ -312,7 +245,7 @@ const entries = referenceEntries(await getCollection("pages", activeEntry));
     const link = event.target.closest("a[href]");
     if (!(link instanceof HTMLAnchorElement) || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || link.target === "_blank" || link.hasAttribute("data-reference-page")) return;
     const target = new URL(link.href);
-    if (target.origin !== location.origin || (!urls.has(target.pathname) && target.pathname !== referenceUrl) || (desktop.matches && !host)) return;
+    if (target.origin !== location.origin || !isReferencePath(target.pathname) || (desktop.matches && !host)) return;
     event.preventDefault();
     if (!panel.hidden && link.hasAttribute("data-reference-toggle")) close();
     else void open(link, target);
@@ -329,7 +262,7 @@ const entries = referenceEntries(await getCollection("pages", activeEntry));
       panel.setAttribute("aria-labelledby", "reference-sidebar-tab");
       panel.removeAttribute("aria-modal");
       selectSidebar(!toc);
-      if (!toc && host?.dataset.initiallyClosed !== "true") { panel.hidden = false; void loadReferences(); }
+      if (!toc && host?.dataset.initiallyClosed !== "true") { panel.hidden = false; filter(); }
     } else {
       document.body.append(panel);
       panel.setAttribute("role", "dialog");
@@ -373,8 +306,8 @@ const entries = referenceEntries(await getCollection("pages", activeEntry));
 .reference-panel-scroll label { display: block; font-size: .875em; margin-bottom: .5rem; }
 .reference-panel input { width: 100%; min-height: 44px; color: var(--ink); background: var(--surface); border: 1px solid var(--line); padding: .5rem; font: inherit; }
 
-.reference-panel details { border-top: 1px solid var(--line); padding-block: .75rem; }
-.reference-panel summary { min-height: 44px; cursor: pointer; font-weight: 600; line-height: 1.6; }
+
+
 .reference-panel :is(h2,h3,h4) { overflow-wrap: anywhere; font-size: 1.05em; line-height: 1.6; }
 .reference-panel :is(p,li,td) { font-size: .9375em; line-height: 1.75; overflow-wrap: anywhere; }
 .reference-panel :is(.prose,table,a) { font-size: inherit; }
@@ -386,7 +319,7 @@ const entries = referenceEntries(await getCollection("pages", activeEntry));
 .reference-panel pre { white-space: pre-wrap; overflow-wrap: anywhere; }
 
 
-.reference-panel :is(.reference-excerpt,details,tr)[hidden] { display: none; }
+
 .reference-panel :is(button,input,summary,a,[role="button"]):focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 .reference-header-tool { display: none; }
 @media (min-width: 1440px) {

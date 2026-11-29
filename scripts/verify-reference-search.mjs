@@ -24,7 +24,11 @@ const originals = [], indexed = [];
 for (const source of data.sources) {
   const $ = load(fs.readFileSync(path.join(root, source.url, "index.html"), "utf8"));
   originals.push(...$("main article .prose annotation").map((_, e) => $(e).text()).get());
+  assert.equal($("main article .prose table,main article .prose details").length, 0);
+  assert.equal($("main article .prose annotation").length, source.protection.formulaCount);
+  assert.ok(source.protection.informationPreserved);
   const ids = new Set($("[id]").map((_, e) => $(e).attr("id")).get());
+  for (const id of source.protection.anchors) assert.ok(ids.has(id), source.id + ": " + id);
   const items = data.items.filter(item => item.key.startsWith(source.id + ":"));
   assert.ok(items.length > 0, source.id);
   for (const item of items) {
@@ -33,6 +37,7 @@ for (const source of data.sources) {
     const fragment = item.url.split("#")[1];
     if (fragment) assert.ok(ids.has(decodeURIComponent(fragment)), item.url);
     const content = load((item.titleHtml || "") + item.html);
+    indexed.push(...load(item.beforeHtml || "")("annotation").map((_, e) => load(item.beforeHtml || "")(e).text()).get());
     indexed.push(...content("annotation").map((_, e) => content(e).text()).get());
     assert.equal(content("script,iframe,form").length, 0);
   }

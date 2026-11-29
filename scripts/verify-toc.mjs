@@ -27,7 +27,7 @@ for (const file of walk("dist").filter((file) => file.endsWith(".html"))) {
   if (policy === "never") assert(!hasToc, `Explicit TOC exclusion: ${file}`);
   assert.equal(hasRail, hasToc || hasReference, `Empty rail: ${file}`);
   if (hasToc) assert($("#page-toc-panel a").length > 0, `Empty contents tab: ${file}`);
-  if (hasReference) assert($("[data-reference-document]").length > 0, `Empty reference tab: ${file}`);
+  if (hasReference) assert($("#reference-panel-results").length === 1 && $("#reference-panel-search").length === 1, `Empty reference tab: ${file}`);
   assert.equal($(".right-sidebar-collapse,.right-sidebar-reopen").length, 0, `Duplicate toggle UI: ${file}`);
   assert.equal($("[data-right-sidebar-toggle]").length, hasRail ? 1 : 0, `Single edge toggle: ${file}`);
   if (hasRail) assert.equal($("[data-right-sidebar-toggle]").attr("aria-controls"), "right-sidebar");

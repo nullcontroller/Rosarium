@@ -1,6 +1,7 @@
+import { renderReferenceFaq, referenceFaqPrefix } from "./reference-faq.mjs";
 import { normalizeReference, searchReference } from "./reference-search.mjs";
 import { prefixIdentifiers, fitReferenceMath } from "./reference-panel.mjs";
-type Item = { key: string; title: string; titleHtml?: string; names: string[]; text: string; html: string; document: string; url: string };
+type Item = { key: string; title: string; titleHtml?: string; names: string[]; text: string; html: string; document: string; documentId: string; url: string; anchorIds?: string[]; questionSuffix?: string; beforeHtml?: string };
 let pending: Promise<Item[]> | undefined;
 function loadIndex() {
   if (!pending) pending = (async () => {
@@ -47,51 +48,53 @@ export function initializeReferenceSearch(root: HTMLElement) {
   const clear = root.querySelector<HTMLButtonElement>("[data-reference-clear]")!;
   const status = root.querySelector<HTMLElement>("[data-reference-search-status]")!;
   const results = document.getElementById(root.dataset.referenceResults!)!;
+  const showAll = root.dataset.referenceAll === "true";
   const browse = document.getElementById(root.dataset.referenceBrowse ?? "");
   const observer = new ResizeObserver(() => { if (!results.hidden) fitReferenceMath(results); });
   observer.observe(results);
+  if (browse) { new ResizeObserver(() => fitReferenceMath(browse)).observe(browse); document.fonts.ready.then(() => fitReferenceMath(browse)); }
   document.fonts.ready.then(() => { if (!results.hidden) fitReferenceMath(results); });
+  let ready = false;
   let generation = 0;
   async function update() {
     const current = ++generation, query = input.value.trim();
     clear.disabled = !input.value;
-    results.hidden = !query;
-    if (browse) browse.toggleAttribute("data-reference-browse-hidden", !!query);
-    if (!query) { results.replaceChildren(); status.textContent = ""; return; }
-    status.textContent = "検索しています。";
+    results.hidden = !query && !showAll;
+    if (browse) browse.toggleAttribute("data-reference-browse-hidden", !!query || (showAll && ready));
+    if (!query && showAll && root.closest<HTMLElement>("#reference-panel")?.hidden) { status.textContent = ""; return; }
+    if (!query && !showAll) { results.replaceChildren(); status.textContent = ""; return; }
+    status.textContent = query ? "検索しています。" : "用語・数式集を読み込んでいます。";
     try {
       const items = await loadIndex(); if (current !== generation) return;
-      const matches = searchReference(items, query);
-      const fragment = document.createDocumentFragment();
-      matches.forEach(({ item, rank }: { item: Item; rank: number }, index: number) => {
-        const result = document.createElement("section"); result.className = "reference-search-result";
-        result.dataset.referenceResult = item.key;
-        const heading = document.createElement("h3");
-        if (item.titleHtml) heading.innerHTML = item.titleHtml; else heading.textContent = item.title;
-        prefixIdentifiers(heading, `${root.dataset.referenceResults}-${index}-heading-`);
-        const definition = document.createElement("div"); definition.className = "reference-search-definition";
-        // Only build-generated same-site Reference HTML is inserted; the query is always text.
-        definition.innerHTML = item.html;
-        prefixIdentifiers(definition, `${root.dataset.referenceResults}-${index}-`);
-        const source = document.createElement("p"); source.className = "reference-search-source";
-        const link = document.createElement("a"); link.textContent = item.document; link.href = item.url; link.dataset.referencePage = "";
-        link.addEventListener("click", event => {
-          const target = new URL(link.href);
-          if (target.pathname !== location.pathname || target.origin !== location.origin || !target.hash) return;
-          event.preventDefault(); input.value = "";
-          void update().then(() => { location.hash = target.hash; document.getElementById(decodeURIComponent(target.hash.slice(1)))?.scrollIntoView(); });
-        });
-        source.append(link); result.append(heading, definition, source); highlight(result, query);
-        if (rank < 3 && !heading.querySelector("mark,.katex,svg,img")) { const mark = document.createElement("mark"); mark.textContent = heading.textContent; heading.replaceChildren(mark); }
-        fragment.append(result);
+      ready = true;
+      if (showAll && browse) browse.setAttribute("data-reference-browse-hidden", "");
+      const selected = query ? searchReference(items, query).map(({ item }: { item: Item }) => item) : items;
+      results.innerHTML = renderReferenceFaq(selected, { headingLevel: root.closest("#reference-panel") ? 3 : 2, groupDocuments: !query, sourceLinks: !!query, anchors: true });
+      for (const item of results.querySelectorAll<HTMLElement>(".reference-faq-item")) prefixIdentifiers(item, referenceFaqPrefix(root.dataset.referenceResults!, item.dataset.referenceDocumentId!));
+      if (query) highlight(results, query);
+      for (const link of results.querySelectorAll<HTMLAnchorElement>("a[href]")) link.addEventListener("click", event => {
+        const target = new URL(link.href);
+        if (target.pathname !== location.pathname || target.origin !== location.origin || !target.hash || showAll) return;
+        event.preventDefault(); input.value = "";
+        void update().then(() => { location.hash = target.hash; document.getElementById(decodeURIComponent(target.hash.slice(1)))?.scrollIntoView(); });
       });
-      results.replaceChildren(fragment); status.textContent = matches.length ? `${matches.length}件の項目` : "該当する項目はありません。";
+      status.textContent = query ? (selected.length ? `${selected.length}件の項目` : "該当する項目はありません。") : "";
       fitReferenceMath(results);
       const scroll = results.closest<HTMLElement>(".reference-panel-scroll");
-      if (scroll) scroll.scrollTop = 0;
+      if (scroll && query) scroll.scrollTop = 0;
       root.dispatchEvent(new CustomEvent("reference-results-updated", { bubbles: true }));
     } catch { if (current === generation) { results.replaceChildren(); status.textContent = "検索データを取得できません。接続後にもう一度お試しください。"; } }
   }
+  root.addEventListener("reference-reveal", event => {
+    const target = (event as CustomEvent<URL>).detail;
+    input.value = "";
+    void update().then(() => {
+      const hash = decodeURIComponent(target.hash.slice(1));
+      const element = hash ? results.querySelector<HTMLElement>(`#${CSS.escape(referenceFaqPrefix(root.dataset.referenceResults!, target.pathname.replace(/^\/|\/$/g, "")) + hash)}`) : results.querySelector<HTMLElement>(`[data-reference-result^="${target.pathname.replace(/^\/|\/$/g, "")}:"]`);
+      const scroll = results.closest<HTMLElement>(".reference-panel-scroll");
+      if (element && scroll) scroll.scrollTop += element.getBoundingClientRect().top - scroll.getBoundingClientRect().top;
+    });
+  });
   input.addEventListener("input", update);
   input.addEventListener("focus", () => { void loadIndex().catch(() => {}); });
   clear.addEventListener("click", () => { input.value = ""; void update(); input.focus({ preventScroll: true }); });
