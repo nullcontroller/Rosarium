@@ -1,5 +1,6 @@
 import { renderReferenceFaq, referenceFaqPrefix } from "./reference-faq.mjs";
 import { normalizeReference, searchReference } from "./reference-search.mjs";
+import { suggestReference, normalizeSuggestion } from "./reference-suggestions.mjs";
 import { prefixIdentifiers, fitReferenceMath } from "./reference-panel.mjs";
 type Item = { key: string; title: string; titleHtml?: string; names: string[]; text: string; html: string; document: string; documentId: string; url: string; anchorIds?: string[]; questionSuffix?: string; beforeHtml?: string };
 let pending: Promise<Item[]> | undefined;
@@ -47,6 +48,30 @@ export function initializeReferenceSearch(root: HTMLElement) {
   const input = root.querySelector<HTMLInputElement>("input")!;
   const clear = root.querySelector<HTMLButtonElement>("[data-reference-clear]")!;
   const status = root.querySelector<HTMLElement>("[data-reference-search-status]")!;
+  const suggestions = root.querySelector<HTMLUListElement>("[role=listbox]")!;
+  let choices: { item: Item; label: string; correction: boolean }[] = [];
+  let active = -1, composing = false, assist = false;
+  function closeSuggestions() {
+    suggestions.hidden = true; active = -1;
+    input.setAttribute("aria-expanded", "false"); input.removeAttribute("aria-activedescendant");
+  }
+  function selectSuggestion(index: number) {
+    const choice = choices[index]; if (!choice) return;
+    input.value = choice.item.title; assist = false; closeSuggestions();
+    void update(); input.focus({ preventScroll: true });
+  }
+  function showSuggestions(items: Item[], query: string) {
+    choices = assist && !composing ? suggestReference(items, query) : [];
+    suggestions.replaceChildren(); closeSuggestions();
+    choices.forEach((choice, index) => {
+      const option = document.createElement("li"); option.id = `${suggestions.id}-${index}`;
+      option.setAttribute("role", "option"); option.setAttribute("aria-selected", "false");
+      option.textContent = `${choice.correction ? "もしかして：" : ""}${choice.item.title}${!normalizeSuggestion(choice.item.title).includes(normalizeSuggestion(choice.label)) ? `（${choice.label}）` : ""}`;
+      option.addEventListener("pointerdown", event => event.preventDefault());
+      option.addEventListener("click", () => selectSuggestion(index)); suggestions.append(option);
+    });
+    if (choices.length) { suggestions.hidden = false; input.setAttribute("aria-expanded", "true"); }
+  }
   const results = document.getElementById(root.dataset.referenceResults!)!;
   const showAll = root.dataset.referenceAll === "true";
   const browse = document.getElementById(root.dataset.referenceBrowse ?? "");
@@ -58,6 +83,7 @@ export function initializeReferenceSearch(root: HTMLElement) {
   let generation = 0;
   async function update() {
     const current = ++generation, query = input.value.trim();
+    closeSuggestions();
     clear.disabled = !input.value;
     results.hidden = !query && !showAll;
     if (browse) browse.toggleAttribute("data-reference-browse-hidden", !!query || (showAll && ready));
@@ -66,6 +92,7 @@ export function initializeReferenceSearch(root: HTMLElement) {
     status.textContent = query ? "検索しています。" : "用語・数式集を読み込んでいます。";
     try {
       const items = await loadIndex(); if (current !== generation) return;
+      showSuggestions(items, query);
       ready = true;
       if (showAll && browse) browse.setAttribute("data-reference-browse-hidden", "");
       const selected = query ? searchReference(items, query).map(({ item }: { item: Item }) => item) : items;
@@ -95,9 +122,23 @@ export function initializeReferenceSearch(root: HTMLElement) {
       if (element && scroll) scroll.scrollTop += element.getBoundingClientRect().top - scroll.getBoundingClientRect().top;
     });
   });
-  input.addEventListener("input", update);
+  input.addEventListener("compositionstart", () => { composing = true; generation++; closeSuggestions(); });
+  input.addEventListener("compositionend", () => { composing = false; assist = true; void update(); });
+  input.addEventListener("input", event => { if (composing || (event as InputEvent).isComposing) return; assist = true; void update(); });
+  root.addEventListener("focusout", () => { setTimeout(() => { if (!root.contains(document.activeElement)) { assist = false; closeSuggestions(); } }, 0); });
   input.addEventListener("focus", () => { void loadIndex().catch(() => {}); });
   clear.addEventListener("click", () => { input.value = ""; void update(); input.focus({ preventScroll: true }); });
-  input.addEventListener("keydown", event => { if (event.key === "Escape" && input.value) { event.preventDefault(); event.stopPropagation(); input.value = ""; void update(); } });
+  input.addEventListener("keydown", event => {
+    if (composing || event.isComposing) return;
+    if (event.key === "Escape" && !suggestions.hidden) { event.preventDefault(); event.stopPropagation(); assist = false; closeSuggestions(); return; }
+    if (!suggestions.hidden && ["ArrowDown", "ArrowUp"].includes(event.key)) {
+      event.preventDefault(); active = active < 0 ? (event.key === "ArrowDown" ? 0 : choices.length - 1) : (active + (event.key === "ArrowDown" ? 1 : -1) + choices.length) % choices.length;
+      [...suggestions.children].forEach((option, i) => option.setAttribute("aria-selected", String(i === active)));
+      suggestions.children[active].scrollIntoView({ block: "nearest" });
+      input.setAttribute("aria-activedescendant", suggestions.children[active].id); return;
+    }
+    if (event.key === "Enter" && !suggestions.hidden && active >= 0) { event.preventDefault(); selectSuggestion(active); return; }
+    if (event.key === "Escape" && input.value) { event.preventDefault(); event.stopPropagation(); input.value = ""; assist = false; void update(); }
+  });
   void update();
 }

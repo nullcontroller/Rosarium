@@ -12,9 +12,10 @@ const sources = referenceEntries(await getCollection("pages", activeEntry)).map(
 <div class="reference-search" data-pagefind-ignore data-reference-search data-reference-sources={JSON.stringify(sources)} data-reference-results={`${key}-results`} data-reference-all={panel || all ? "true" : undefined} data-reference-browse={panel ? "reference-panel-browse" : "reference-main-browse"}>
   <label for={`${key}-search`}>{referenceTitle}を検索</label>
   <div class="reference-search-field">
-    <input id={`${key}-search`} type="search" placeholder="用語・英語名・記号を検索" autocomplete="off" aria-controls={`${key}-results`} />
+    <input id={`${key}-search`} type="search" role="combobox" aria-autocomplete="list" aria-expanded="false" placeholder="用語・英語名・記号を検索" autocomplete="off" aria-controls={`${key}-suggestions`} />
     <button type="button" data-reference-clear aria-label="検索をクリア" disabled>クリア</button>
   </div>
+  <ul id={`${key}-suggestions`} class="reference-suggestions" role="listbox" aria-label="入力候補" hidden></ul>
   <p data-reference-search-status role="status" aria-live="polite" aria-atomic="true"></p>
 </div>
 {!panel && <section id={`${key}-results`} class="reference-search-results prose" aria-label={`${referenceTitle}の検索結果`} data-pagefind-ignore hidden></section>}
