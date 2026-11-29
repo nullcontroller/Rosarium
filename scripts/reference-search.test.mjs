@@ -3,6 +3,11 @@ import assert from "node:assert/strict";
 import { normalizeReference, searchReference, referenceSymbols } from "../src/lib/reference-search.mjs";
 import { extractReferenceItems } from "./reference-search-build.mjs";
 const item = (title, names = [title], text = title) => ({ title, names, text });
+test("English aliases retain exact matches after typographic quote rendering", () => {
+  const entry = item("DRY原則", ["Don’t Repeat Yourself"]);
+  assert.equal(searchReference([entry], "Don't Repeat Yourself")[0].item, entry);
+  assert.equal(normalizeReference("Don’t"), normalizeReference("Don't"));
+});
 test("reference normalization preserves mathematical distinctions and normalizes case, width, TeX and existing aliases", () => {
   assert.equal(normalizeReference("ＴｅＭｐｅｒａｔｕｒｅ"), "temperature");
   assert.equal(normalizeReference("\\tau"), "τ");

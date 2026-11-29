@@ -1,6 +1,6 @@
 // All labels originate in the generated FAQ index.
 export const normalizeSuggestion = value => String(value).replace(/[\uFF01-\uFFEF\u3000]+/g, part => part.normalize("NFKC"))
-  .replace(/[A-Z]/g, c => c.toLowerCase())
+  .replace(/[A-Z]/g, c => c.toLowerCase()).replace(/[‘’]/g, "'")
   .replace(/[ぁ-ゖ]/g, c => String.fromCharCode(c.charCodeAt(0) + 0x60)).trim();
 function distance(a, b) {
   const x = [...a], y = [...b]; let row = y.map((_, i) => i + 1); row.unshift(0);

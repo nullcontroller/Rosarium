@@ -6,6 +6,10 @@ const items = [
   ["検証（Verification）", ["Verification"]], ["ソフトマックス（Softmax）", ["ソフトマックス", "Softmax"]],
   ["LLM", ["LLM"]], ["τ", ["τ"]], ["Π", ["Π"]], ["π", ["π"]]
 ].map(([title, names]) => ({ title, names }));
+test("typographic apostrophes in rendered aliases match typed apostrophes", () => {
+  const entry = { title: "YAML", names: ["YAML Ain’t Markup Language"] };
+  assert.equal(suggestReference([entry], "YAML Ain't")[0].item, entry);
+});
 test("suggestions correct registered English and Japanese misspellings without modifying input", () => {
   for (const [query, label] of [["Transfomer", "Transformer"], ["Atention", "Attention"], ["Verfication", "Verification"], ["ソフトマクス", "ソフトマックス"]]) {
     const result = suggestReference(items, query); assert.equal(result[0].label, label); assert.ok(result[0].correction);
