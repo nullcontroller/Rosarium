@@ -8,6 +8,8 @@ export const referenceEntries = (entries: CollectionEntry<"pages">[]) => entries
 // Search aliases normalize labels, without creating a separate reference dataset.
 export function referenceSearchText(value: string) {
   return value.normalize("NFKC").toLowerCase()
+    .replace(/large language models?/g, "llm").replace(/artificial intelligence/g, "ai")
+    .replace(/retrieval[- ]augmented generation/g, "rag")
     .replaceAll("コンテキスト", "context").replaceAll("ナレッジ", "knowledge")
     .replaceAll("ヒューマンレビュー", "human review").trim();
 }

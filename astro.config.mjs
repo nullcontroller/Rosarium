@@ -1,4 +1,5 @@
 import { defineConfig } from "astro/config";
+import { referenceSearchBuild } from "./scripts/reference-search-build.mjs";
 import { pwaBuild } from "./scripts/pwa-build.mjs";
 import { unified } from "@astrojs/markdown-remark";
 import directive from "remark-directive";
@@ -9,7 +10,7 @@ import {
   localUrls,
 } from "./src/lib/markdown.mjs";
 export default defineConfig({
-  integrations: [pwaBuild()],
+  integrations: [referenceSearchBuild(), pwaBuild()],
   site: "https://rosarium-tech.com",
   trailingSlash: "always",
   // Review output is isolated from the ordinary production build.

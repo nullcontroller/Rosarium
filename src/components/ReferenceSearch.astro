@@ -1,0 +1,24 @@
+---
+import { getCollection } from "astro:content";
+import { referenceEntries } from "../lib/reference";
+import { activeEntry, url } from "../lib/site";
+import styles from "../styles/reference-search.css?url";
+interface Props { panel?: boolean; }
+const { panel = false } = Astro.props;
+const key = panel ? "reference-panel" : "reference-main";
+const sources = referenceEntries(await getCollection("pages", activeEntry)).map(entry => ({ id: entry.id, title: entry.data.title, url: url(entry.id) }));
+---
+<link rel="stylesheet" href={styles} />
+<div class="reference-search" data-pagefind-ignore data-reference-search data-reference-sources={JSON.stringify(sources)} data-reference-results={`${key}-results`} data-reference-browse={panel ? "reference-panel-browse" : "reference-main-browse"}>
+  <label for={`${key}-search`}>リファレンスを検索</label>
+  <div class="reference-search-field">
+    <input id={`${key}-search`} type="search" placeholder="用語・英語名・記号を検索" autocomplete="off" aria-controls={`${key}-results`} />
+    <button type="button" data-reference-clear aria-label="検索をクリア" disabled>クリア</button>
+  </div>
+  <p data-reference-search-status role="status" aria-live="polite" aria-atomic="true"></p>
+</div>
+{!panel && <section id={`${key}-results`} class="reference-search-results" aria-label="リファレンスの検索結果" data-pagefind-ignore hidden></section>}
+<script>
+  import { initializeReferenceSearch } from "../lib/reference-search-client";
+  document.querySelectorAll<HTMLElement>("[data-reference-search]").forEach(initializeReferenceSearch);
+</script>

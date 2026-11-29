@@ -1,0 +1,42 @@
+import fs from "node:fs";
+import path from "node:path";
+import assert from "node:assert/strict";
+import { gunzipSync } from "node:zlib";
+import { load } from "cheerio";
+import YAML from "yaml";
+const root = process.argv[2] ?? "dist";
+const page = load(fs.readFileSync(path.join(root, "reference/index.html"), "utf8"));
+const url = page('meta[name="reference-search-index"]').attr("content");
+assert.match(url, /^\/_astro\/reference-search\.[a-f0-9]{16}\.json\.gz$/);
+const bytes = fs.readFileSync(path.join(root, url.slice(1)));
+assert.ok(bytes.length <= 256 * 1024);
+const decoded = gunzipSync(bytes, { maxOutputLength: 2 * 1024 * 1024 });
+const data = JSON.parse(decoded);
+assert.equal(data.schemaVersion, 1);
+const expected = fs.readdirSync("src/content/reference").filter(f => f.endsWith(".md")).filter(file => {
+  const raw = fs.readFileSync("src/content/reference/" + file, "utf8");
+  const d = YAML.parse(raw.match(/^---\r?\n([\s\S]*?)\r?\n---/)[1]);
+  return d.status !== "draft" && d.public !== false && (!d.lifecycle || d.lifecycle === "active");
+}).map(file => "reference/" + file.replace(/\.md$/, "")).sort();
+assert.deepEqual(data.sources.map(s => s.id).sort(), expected);
+assert.equal(new Set(data.items.map(item => item.key)).size, data.items.length);
+const originals = [], indexed = [];
+for (const source of data.sources) {
+  const $ = load(fs.readFileSync(path.join(root, source.url, "index.html"), "utf8"));
+  originals.push(...$("main article .prose annotation").map((_, e) => $(e).text()).get());
+  const ids = new Set($("[id]").map((_, e) => $(e).attr("id")).get());
+  const items = data.items.filter(item => item.key.startsWith(source.id + ":"));
+  assert.ok(items.length > 0, source.id);
+  for (const item of items) {
+    assert.equal(item.document, source.title);
+    assert.ok(item.url.startsWith(source.url));
+    const fragment = item.url.split("#")[1];
+    if (fragment) assert.ok(ids.has(decodeURIComponent(fragment)), item.url);
+    const content = load((item.titleHtml || "") + item.html);
+    indexed.push(...content("annotation").map((_, e) => content(e).text()).get());
+    assert.equal(content("script,iframe,form").length, 0);
+  }
+}
+assert.deepEqual(indexed.sort(), originals.sort(), "all source mathematics retained exactly once");
+assert.ok(!page("[data-reference-sources]").length, "build-only source registry must not be repeated in output");
+console.log(`Reference search audit: ${expected.length} public sources, ${data.items.length} unique items, ${originals.length} source formulas retained, valid original anchors; ${bytes.length} compressed / ${decoded.length} decoded bytes.`);
