@@ -5,7 +5,7 @@ layer: reference
 kind: principle
 section: evaluation-hitl
 status: stable
-last_updated: "2026-11-29"
+last_updated: "2026-12-02"
 order: 30
 tags: [Evaluation, RAG]
 updated_at: "2026-09-22"
@@ -41,7 +41,11 @@ publication_date_basis: fallback
 
 <!-- reference-category: algorithms; tags: gen-ai -->
 
-### 検索
+<span id="検索"></span>
+
+### 検索評価（Recall@k; Precision@k）
+
+<!-- reference-aliases: ["検索"] -->
 
 問い$q$の正解根拠集合を$G_q$、重複を除いた上位$k$件の取得集合を$R_{q,k}$とする。$k\ge1$で、実際に返した件数が$k$以下の場合もある。
 

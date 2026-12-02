@@ -2,7 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { load } from "cheerio";
 import { extractReferenceItems, extractReferenceDocument } from "./reference-faq-extract.mjs";
-import { renderReferenceFaq, referenceFaqPrefix } from "../src/lib/reference-faq.mjs";
+import { renderReferenceFaq, referenceFaqPrefix, compactReferenceItems } from "../src/lib/reference-faq.mjs";
 const source = { id: "reference/test", title: "資料", url: "/reference/test/" };
 test("FAQ retains table fields, conditions and anchors while document introduction stays outside FAQ", () => {
   const input = `<main><article data-pagefind-body><div class="prose"><h2 id="cover">資料</h2><p>対象と目的。</p><h3 id="group">状態</h3><p>特定の版を対象とする。</p><table><thead><tr><th>状態名</th><th>意味</th><th>記録</th></tr></thead><tbody><tr><td>検証済み<br>Verified</td><td>機械検査に合格</td><td>検査条件</td></tr></tbody></table><p>変更時は再確認。<a href="https://example.com/spec">根拠</a></p><span id="old-term"></span><h4 id="term">用語</h4><p>定義と条件。</p></div></article></main>`;
@@ -59,4 +59,22 @@ test("static and dynamic FAQ preserve identical semantic content and legacy anch
  assert.equal(dynamic("[data-reference-document-id]").attr("data-reference-document-id"), item.documentId);
  for (const doc of [dynamic,statik]) doc("section").removeAttr("data-reference-result").removeAttr("data-reference-document-id");
  assert.equal(statik.html(), dynamic.html());
+});
+
+test("wire compaction preserves escaped titles and rendered math without dropping distinct markup", () => {
+ const items = [{title:"A & B",titleHtml:"A &amp; B",html:"<p>定義・成立条件・出典</p>"},{title:"数式",titleHtml:"<math><mi>x</mi></math>",html:"<p>条件</p>"},{title:"別表記",titleHtml:"<em>別表記</em>",html:"<p>補足</p>"}];
+ const compact = compactReferenceItems(items);
+ assert.equal(compact[0].titleHtml, undefined);
+ assert.equal(compact[1].titleHtml, items[1].titleHtml);
+ assert.equal(compact[2].titleHtml, items[2].titleHtml);
+ assert.equal(renderReferenceFaq(compact), renderReferenceFaq(items));
+ assert.equal(items[0].titleHtml, "A &amp; B");
+});
+
+test("source-owned legacy aliases remain searchable without exposing control metadata", () => {
+ const input = `<main><article data-pagefind-body><div class="prose"><h3 id="new">新名</h3><!-- reference-aliases: ["旧名; Old name"] --><p>定義。</p></div></article></main>`;
+ const item=extractReferenceItems(input,source)[0];
+ assert.ok(item.names.includes("旧名; Old name"));
+ assert.ok(!item.html.includes("reference-aliases"));
+ assert.throws(()=>extractReferenceItems(input.replace(`["旧名; Old name"]`, `[1]`),source),/Invalid Reference aliases/);
 });

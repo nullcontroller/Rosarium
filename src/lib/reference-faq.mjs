@@ -18,3 +18,13 @@ export function renderReferenceFaq(items, { headingLevel = 3, groupDocuments = f
 }
 
 export const referenceFaqPrefix = (viewId, documentId) => `${viewId}-${documentId.replace(/[^a-zA-Z0-9_-]/g, "-")}-`;
+
+// Omit only a derived field whose existing renderer fallback is byte-identical.
+export function compactReferenceItems(items) {
+  return items.map(item => {
+    if (item.titleHtml !== escape(item.title)) return item;
+    const compact = { ...item };
+    delete compact.titleHtml;
+    return compact;
+  });
+}

@@ -7,7 +7,7 @@ import { createHash } from "node:crypto";
 import { load } from "cheerio";
 export { extractReferenceItems } from "./reference-faq-extract.mjs";
 import { extractReferenceDocument, referenceText } from "./reference-faq-extract.mjs";
-import { renderReferenceFaq } from "../src/lib/reference-faq.mjs";
+import { renderReferenceFaq, compactReferenceItems } from "../src/lib/reference-faq.mjs";
 import { referenceCategoryCounts, browseReference } from "../src/lib/reference-categories.mjs";
 export function referenceSearchBuild() {
   return { name: "rosarium-reference-search", hooks: { "astro:build:done": async ({ dir }) => {
@@ -57,7 +57,9 @@ export function referenceSearchBuild() {
     }
     const categories = referenceCategoryCounts(items);
     await fs.writeFile(path.resolve(".astro/reference-structure-audit.json"), JSON.stringify(structureAudit, null, 2));
-    const json = JSON.stringify({ schemaVersion: 1, sources, categories, items });
+    const wireItems = compactReferenceItems(items);
+    assert.equal(renderReferenceFaq(wireItems), renderReferenceFaq(items), "wire compaction must preserve rendered FAQ exactly");
+    const json = JSON.stringify({ schemaVersion: 1, sources, categories, items: wireItems });
     const hash = createHash("sha256").update(json).digest("hex").slice(0, 16);
     const url = `/_astro/reference-search.${hash}.json.gz`;
     await fs.mkdir(path.join(root, "_astro"), { recursive: true });

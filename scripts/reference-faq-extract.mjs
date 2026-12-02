@@ -14,7 +14,7 @@ function extractRawItems(html, source) {
   function add(title, titleHtml, answer, anchor, aliases = [], extraNames = [], suffix = "とは？", metadata = block?.classification) {
     const content = load(`<div>${answer}</div>`); content("script,style,form,button,iframe").remove();
     const operators = [...answer.matchAll(/\\operatorname\{([^}]+)\}/g)].flatMap(match => [match[1], match[1].split("@")[0]]);
-    const names = [...new Set([title, ...operators, ...(title.match(/[A-Za-z][A-Za-z0-9_-]*(?:[ \t]+[A-Za-z][A-Za-z0-9_-]*)*/g) ?? []), title.replace(/[A-Za-z].*$/, "").trim(), ...title.split(/[（()）・、,／;；]/).map(s => s.trim()), ...extraNames].filter(Boolean))];
+    const names = [...new Set([title, ...operators, ...(title.match(/[A-Za-z][A-Za-z0-9_-]*(?:[ \t]+[A-Za-z][A-Za-z0-9_-]*)*/g) ?? []), title.replace(/[A-Za-z].*$/, "").trim(), ...title.split(/[（()）・、,／;；]/).map(s => s.trim()), ...extraNames, ...(block?.extraNames ?? [])].filter(Boolean))];
     content('a[href^="#"]').each((_, el) => { const hash = content(el).attr("href"); content(el).attr("href", source.url + hash); });
     const text = referenceText(content, content("div").first());
     const formula = content("annotation").map((_, el) => content(el).text()).get().join(" ");
@@ -66,6 +66,12 @@ function extractRawItems(html, source) {
   for (const node of body.contents().toArray()) {
     if (node.type === "comment") {
       const value = node.data.trim();
+      if (value.startsWith("reference-aliases:")) {
+        const aliases = JSON.parse(value.slice("reference-aliases:".length).trim());
+        if (!block || !Array.isArray(aliases) || aliases.some(value => typeof value !== "string" || !value.trim())) throw new Error("Invalid Reference aliases");
+        block.extraNames = [...(block.extraNames ?? []), ...aliases];
+        continue;
+      }
       if (value.startsWith("reference-structure:")) {
         const match = value.match(/^reference-structure:\s*(introduction|navigation|sources|references|note)\s*(?:;\s*into:\s*(.+))?$/);
         if (!match || (match[1] === "note" && !match[2])) throw new Error(`Invalid Reference structure: ${value}`);

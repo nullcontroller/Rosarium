@@ -45,9 +45,9 @@ publication_date_basis: fallback
 
 |用語|意味|
 |---|---|
-|<!-- reference-category: gen-ai -->入力（Input）|今回の処理要求や観測値|
+|<!-- reference-category: gen-ai -->入力（Input）|処理へ渡すデータや要求。利用者の指示、対象データ、観測値等が含まれる。どの処理の入力か、形式・範囲・由来を定める。|
 |<!-- reference-category: gen-ai -->指示（Instruction）|タスク、役割、制約、要求する出力を伝える情報|
-|<!-- reference-category: governance; tags: gen-ai -->知識（Knowledge）|組織や専門領域で再利用する知識資産|
+|<!-- reference-category: governance; tags: gen-ai -->知識（Knowledge）|判断や実行に利用する事実・概念・規則・経験・技能などのまとまり。本サイトの業務設計では、再利用可能な知識資産として記録・管理した情報と、個人の理解や技能を区別する。|
 |<!-- reference-category: quality; tags: governance -->根拠（Evidence）|判断や主張を確かめるために関連付けた資料・観測・結果|
 |<!-- reference-category: governance; tags: gen-ai -->正本（Canonical Knowledge）|内容、版、責任主体を管理し、参照の基準とする情報|
 |<!-- reference-category: algorithms; tags: gen-ai -->検索（Retrieval）|問い等に関連する資料を探す処理。取得した資料をモデルの入力へ組み込む処理とは区別する|
@@ -1215,7 +1215,7 @@ Transformerでは主に各位置へ適用する非線形変換部分を指す。
 
 #### 計算量（Computational Complexity）
 
-入力規模に対する時間や記憶領域などの増え方。計算モデルと数える資源を指定する。[計算複雑性](#computational-complexity)と同じ概念であり、ここでは実装の演算数・容量の評価にも用いる。
+入力の大きさに対して、アルゴリズムが必要とする時間や記憶領域などの資源量。計算モデルと対象資源、最悪・平均などの評価条件を指定する。[計算複雑性](#computational-complexity)は問題を解くための資源や計算の限界を調べる分野であり、個別のアルゴリズムの資源量とは役割を区別する。
 
 <span id="memory-bandwidth"></span>
 
@@ -1265,7 +1265,7 @@ Transformerでは主に各位置へ適用する非線形変換部分を指す。
 
 #### 負荷分散（Load Balancing）
 
-特定Expertへの割当集中を抑える考え方。補助損失を小さくすることだけで完全均等を保証しない。
+複数の処理先へ仕事や要求を配分し、特定の処理先への負荷集中を抑える設計。MoEではExpertへの割当集中を抑えるために用いる。補助損失を小さくすることだけで完全均等を保証しない。
 
 <span id="expert-capacity"></span>
 
@@ -3340,9 +3340,13 @@ Transformerでは主に各位置へ適用する非線形変換部分を指す。
 
 <!-- reference-category: algorithms -->
 
-### 停止条件（Base Case）
+<span id="停止条件base-case"></span>
 
-再帰や反復を終了させるための条件。
+### 停止条件（Termination Condition; Base Case）
+
+<!-- reference-aliases: ["停止条件（Base Case）"] -->
+
+反復や処理を終了させる条件。再帰では、再帰呼出しをせず結果を返す基底ケースと、そこへ到達するための問題縮小等を定める。ワークフローの停止・保留・人間移管の条件とは対象を区分する。
 
 
 <!-- reference-category: algorithms -->
@@ -4855,7 +4859,11 @@ HTTP本文などの形式を示すメディア型の情報。
 
 <!-- reference-category: web -->
 
-### Markdown（Markdown Markup）
+<span id="markdownmarkdown-markup"></span>
+
+### Markdown（Markdown Markup; MD）
+
+<!-- reference-aliases: ["Markdown（Markdown Markup）"] -->
 
 簡潔な記号で見出しやリンクなどを表す、軽量マークアップ形式の系統。
 
@@ -6739,7 +6747,7 @@ AIの開発・利用の目的、責任、権限、リスクなどを管理する
 
 ### 写像（Mapping／Function）
 
-定義域の各要素へ、値域側の要素を一つ対応付ける規則。
+集合Xの各要素へ、集合Y（終域）の要素を一つ対応付ける規則。実際に出力される値の集合f(X)は像であり、終域全体と一致するとは限らない。「値域」という語は文献の用法も確認する。
 
 
 <!-- reference-category: mathematics -->
@@ -7574,6 +7582,8 @@ AIの開発・利用の目的、責任、権限、リスクなどを管理する
 <!-- reference-category: quality -->
 
 ### 結合テスト（Integration Test）
+
+<!-- reference-aliases: ["結合評価"] -->
 
 複数の構成要素を接続し、その相互作用を検証する試験。
 
@@ -9321,7 +9331,7 @@ Microsoftの表計算ソフトウェア。セルへ入力した値と数式を�
 
 ### GitHub Copilot（ギットハブ・コパイロット）
 
-コードの作成・理解・レビューなどを支援するGitHubのAIアシスタント。開発環境やリポジトリの文脈を使って作業を支援する。他のCopilotという名称の製品とは区別する。[公式説明](https://docs.github.com/en/copilot/get-started/about-github-copilot)を参照。
+コードの作成・理解・レビューなどを支援するGitHubのAIアシスタント。開発環境やリポジトリの文脈を使って作業を支援する。他のCopilotという名称の製品とは区別する。[公式説明](https://docs.github.com/en/copilot/get-started/about-github-copilot)を参照。 本サイトの技術調査Bookで「Copilot」と記している開発支援製品はGitHub Copilotを指す。
 
 <!-- reference-category: business -->
 
@@ -9330,6 +9340,8 @@ Microsoftの表計算ソフトウェア。セルへ入力した値と数式を�
 投資信託の純資産総額を総口数で割り、表示する口数単位に換算した価額。1口当たりか1万口当たりかなどの単位を確認して保有数量と対応させる。購入時の価額や将来の売却価額とは区別する。[資産運用業協会の説明](https://www.imaj.or.jp/special/toushin-qa100/basic/)を参照。
 
 ### 資産配分（Asset Allocation; アセット・アロケーション）
+
+目標配分は目指す資産構成の比率、実績配分は現在の評価額に基づく構成の比率を指す。比較では対象資産と評価時点を揃える。
 
 株式、債券、現金など、資産の種類ごとに保有する割合を定めること。目標とする配分と、価格変動や入出金を反映した実績の配分を区別する。[国民年金基金連合会の用語集](https://www.npfa.or.jp/org/property/glossary.html)を参照。
 
@@ -9359,7 +9371,7 @@ Microsoftの文書作成ソフトウェア。見出し、段落、表などを�
 
 ### ChatGPT（チャットジーピーティー）
 
-OpenAIが提供する対話型の生成AIサービス。利用者からの入力と対話の文脈に応じて応答する。基盤モデルの名称や系列を指すGPTと、サービスとしてのChatGPTは区別する。 [根拠資料](https://openai.com/index/chatgpt/)。
+OpenAIが提供する対話型の生成AIサービス。利用者からの入力と対話の文脈に応じて応答する。基盤モデルの名称や系列を指すGPTと、サービスとしてのChatGPTは区別する。本サイトの保守・内製化事例で「GPT」と記している対話製品はChatGPTを指す。 [根拠資料](https://openai.com/index/chatgpt/)。
 
 <!-- reference-category: gen-ai -->
 
@@ -9419,7 +9431,7 @@ OSやアプリが利用者ごとに保持する設定やファイル等の環境
 
 ### 正常系（Normal Path; Happy Path）
 
-想定した前提条件と入力の下で、処理が仕様どおりに完了する経路。どの条件を正常とみなすかは、対象の仕様やAPI契約に基づいて定める。 [根拠資料](/cases/three-ai-maintenance/implementation-design/)。
+定めた前提と入力の下で処理が正常に完了する経路。何を正常とするかは対象仕様やAPI契約に基づく。Happy Pathが代表的な成功経路を指す場合、正常に完了するすべての分岐を含むとは限らない。[根拠資料](/cases/three-ai-maintenance/implementation-design/) [根拠資料](/cases/three-ai-maintenance/implementation-design/)
 
 <!-- reference-category: quality -->
 
@@ -9443,7 +9455,7 @@ OSやアプリが利用者ごとに保持する設定やファイル等の環境
 
 ### メモリダンプ（Memory Dump; クラッシュダンプ; ダンプ）
 
-ある時点のメモリや実行状態を記録したデータ。異常終了時に取得するクラッシュダンプはその一種で、設定によって含まれる領域や情報量が異なる。 [根拠資料](https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/)。
+ある時点のメモリや実行状態を記録したデータ。異常終了時に取得するクラッシュダンプはその一種で、取得設定により含まれる領域や情報量が異なる。[根拠資料](https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/) [根拠資料](https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/)
 
 <!-- reference-category: computer-science -->
 
@@ -9543,7 +9555,11 @@ OSやアプリが利用者ごとに保持する設定やファイル等の環境
 
 <!-- reference-category: business -->
 
-### 顧客サポート（Customer Support; カスタマーサポート）
+<span id="顧客サポートcustomer-support-カスタマーサポート"></span>
+
+### 顧客サポート（Customer Support; カスタマーサポート; CS）
+
+<!-- reference-aliases: ["顧客サポート（Customer Support; カスタマーサポート）"] -->
 
 製品・サービスの利用に伴う顧客の質問や問題へ対応し、利用や解決を支援する業務。回答、初期調査、専門担当者への引継ぎなどを含み、担当範囲を明確にする。 [根拠資料](/cases/customer-support-ai-dx/executive-summary/)。
 
@@ -9798,6 +9814,192 @@ IEEE 802.11の無線LANでサービスセットを識別する値。利用者に
 ### 完全化保守（Perfective Maintenance）
 
 利用者の新たな要求や、性能・保守性などの改善に対応するためにソフトウェアを変更する保守。障害の修正や環境変化への適応と、変更の目的を区別して扱う。 [根拠資料](https://www.computer.org/education/bodies-of-knowledge/software-engineering)。
+
+<!-- reference-category: business -->
+
+### FAQ（Frequently Asked Questions）
+
+よくある質問と、その回答を項目として整理した資料。検索や自己解決の入口に使う。質問応答を行うシステムそのものとは区別する。 [根拠資料](https://www.w3.org/WAI/WCAG22/Techniques/general/G71)。
+
+<!-- reference-category: architecture -->
+
+### Competing Consumers
+
+同じキュー等の処理要求を、複数のconsumerで分担するパターン。一つの要求の処理担当を決める方式と、再配信時の冪等性、順序、失敗時の再投入を設計する。全consumerへ同じ通知を配るPub/Subとは異なる。 [根拠資料](https://learn.microsoft.com/en-us/azure/architecture/patterns/competing-consumers)。
+
+<!-- reference-category: software -->
+
+### OSS（Open Source Software）
+
+ソースコードの利用に加え、再配布や改変等を許可する条件を満たすライセンスの下で提供されるソフトウェア。ソースを閲覧できるだけでOSSとは限らず、具体的な利用条件はライセンスで確認する。 [根拠資料](https://opensource.org/osd)。
+
+<!-- reference-category: computer-science -->
+
+### 識別子（ID; Identifier）
+
+定めた範囲で対象を識別するための名前や値。対象の版や用途と、識別子の一意性が必要な範囲を定める。全世界で永久に一意とは限らない。 [根拠資料](https://developer.mozilla.org/en-US/docs/Glossary/Identifier)。
+
+<!-- reference-category: web -->
+
+### UI（User Interface; ユーザーインターフェース）
+
+利用者が情報を受け取り、操作を入力するための接点。画面、操作要素、入力方法等を含む。利用前後を含む経験を表すUXと区別する。 [根拠資料](https://developer.mozilla.org/en-US/docs/Glossary/UI)。
+
+<!-- reference-category: web -->
+
+### Webアプリケーション（Webアプリ; Web Application）
+
+ブラウザー等のWeb技術を利用して機能を提供するアプリケーション。表示・操作を行うクライアントと、処理・保存の担当を区分する。すべてのWebアプリがサーバー側DBやオフライン機能を持つわけではない。 [根拠資料](https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side/First_steps/Client-Server_overview)。
+
+<!-- reference-category: software -->
+
+### モジュール（Module）
+
+関連するデータや処理をまとめ、他の部分との境界を持たせた構成単位。ファイル、名前空間、配備単位等との対応は言語・設計によって異なる。 [根拠資料](https://docs.python.org/3/tutorial/modules.html)。
+
+<!-- reference-category: software -->
+
+### ビルド（Build）
+
+ソースや設定から、実行・配布する成果物を生成する工程。コンパイル、結合、資産変換等のうち必要な処理を含む。ビルド成功とテスト合格、本番公開成功は別の結果である。 [根拠資料](https://cmake.org/cmake/help/latest/manual/cmake-buildsystem.7.html)。
+
+<!-- reference-category: quality -->
+
+### テストの期待結果（期待結果; 期待値; Expected Result）
+
+指定した前提・入力・操作について、仕様等に照らして得られるべき結果。実際の結果と比較して判定する。統計的な期待値とは別の用法である。 [根拠資料](/cases/three-ai-maintenance/code-generation-and-unit-tests/)。
+
+<!-- reference-category: operations -->
+
+### 業務バッチ処理（Batch Processing; バッチ処理）
+
+対象データや要求をまとめ、定めた契機・手順で処理する方式。逐次実行か並列実行かは別の設計事項。MLで標本をまとめて演算するBatchingとは対象と目的を区別する。 [根拠資料](/cases/design-studies/metadata-batch/)。
+
+<!-- reference-category: operations -->
+
+### 処理状態（Job State）
+
+要求やジョブが待機、実行、成功、失敗等のどの段階にあるかを示す情報。状態を付ける対象ID・版と遷移条件を定める。成果物の検証・承認状態とは別に管理する。 [根拠資料](/cases/design-studies/metadata-batch/)。
+
+<!-- reference-category: computer-science -->
+
+### 実行時状態（Runtime State）
+
+プログラムの実行中に保持する変数、資源の所有、初期化の進捗等の情報。操作順序や終了処理を検討する際に、どの時点の状態かを明示する。強化学習のStateとは文脈が異なる。 [根拠資料](/cases/ai-technical-investigation/background/)。
+
+<!-- reference-category: architecture -->
+
+### 属性の継承（継承; Metadata Inheritance）
+
+本サイトのデータ設計では、文書等にある属性を節や後続の対象へ引き継ぐこと。引継元・版・適用範囲と上書き規則を記録する。オブジェクト指向の継承とは別で、改訂版への承認の引継ぎは別途有効性を確認する。 [根拠資料](/cases/customer-support-ai-dx/stopping-conditions/)。
+
+<!-- reference-category: software -->
+
+### 操作コマンド（コマンド; 操作命令; Command）
+
+アプリケーション等へ操作を要求する命令。名前、引数、結果、エラーの形式は対象仕様に従う。要求をオブジェクトとして表すCommandパターンとは別の文脈である。 [根拠資料](/cases/specification-debt-review/)。
+
+<!-- reference-category: operations -->
+
+### ログ（Log）
+
+処理中の出来事や状態、結果等を記録した情報。時刻、対象、記録水準、利用目的を定めて調査や運用に使う。操作主体を追跡する監査ログはその用途の一つである。 [根拠資料](https://docs.python.org/3/library/logging.html)。
+
+<!-- reference-category: architecture -->
+
+### ワーカー（Worker）
+
+割り当てられた処理を実行する要素。プロセスやスレッド、サービス等で実現される。要求の取得、処理結果の確定、失敗時の扱いを、キューや保存側の責務と分ける。 [根拠資料](https://learn.microsoft.com/en-us/azure/architecture/patterns/competing-consumers)。
+
+<!-- reference-category: computer-science -->
+
+### メモリアドレス（アドレス; Memory Address）
+
+プロセス等のアドレス空間で、記憶領域を指す位置の表現。値が存在するだけで、その領域を有効に読み書きできるとは限らない。IPアドレスとは対象が異なる。 [根拠資料](https://learn.microsoft.com/en-us/cpp/cpp/raw-pointers?view=msvc-170)。
+
+<!-- reference-category: software -->
+
+### 例外（Exception）
+
+プログラムで通常の処理から別の制御経路へ通知・移行する仕組みや、その通知。例外の送出と捕捉、資源の後始末を設計する。すべての処理エラーが例外として通知されるわけではない。 [根拠資料](https://docs.python.org/3/tutorial/errors.html)。
+
+<!-- reference-category: software -->
+
+### 処理エラー（エラー; Processing Error）
+
+処理が正常な結果を得られなかったことを表す状態や通知。APIのエラー戻り値、例外、サービスの障害は区別して扱い、検出箇所と原因の調査を分ける。 [根拠資料](/cases/three-ai-maintenance/cryptography-and-failure-modes/)。
+
+<!-- reference-category: business -->
+
+### 場中価格（場中; Intraday Price）
+
+取引時間内に形成される価格。終値や投資信託の基準価額と、基準時点・公表時点が異なる。取得手段、費用、更新頻度は提供元や要求条件ごとに確認する。 [根拠資料](/cases/asset-management-app-a-architecture/market-data/)。
+
+<!-- reference-category: operations -->
+
+### データ保全（Data Preservation）
+
+データの損失や意図しない変更を防ぎ、必要時に確認・復旧できる状態を保つ取組み。正本管理、整合性確認、バックアップ、復元検証を組み合わせて考える。 [根拠資料](/cases/asset-management-app-a-architecture/backup-and-recovery/)。
+
+<!-- reference-category: mathematics -->
+
+### 類似度（Similarity）
+
+指定した表現と計算方式で、二つの対象の近さを表す量。値域や大きいほど近いかどうかは方式に依存する。コサイン類似度はその一つであり、正答の確率とは区別する。 [根拠資料](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.pairwise.cosine_similarity.html)。
+
+<!-- reference-category: gen-ai -->
+
+### 検索スコア（スコア; Retrieval Score）
+
+検索方式が、問いと候補の関連性等を評価して与える数値。計算方式や正規化、比較範囲を揃えて読む。回答の正答率、情報の利用許可、校正された確率をそのまま表す値ではない。 [根拠資料](https://www.postgresql.org/docs/current/textsearch-controls.html#TEXTSEARCH-RANKING)。
+
+<!-- reference-category: network -->
+
+### サーバー（Server）
+
+クライアントからの要求に応じ、処理や資源を提供する役割、またはその役割を担うプログラム・機器。役割の呼称と物理機器は区別する。 [根拠資料](https://developer.mozilla.org/en-US/docs/Glossary/Server)。
+
+<!-- reference-category: security -->
+
+### 情報の完全性（Integrity）
+
+情報が不正に変更・破壊されていない性質。論理のCompletenessや、外部キーの参照整合性とは対象と確認条件が異なる。 [根拠資料](https://csrc.nist.gov/glossary/term/integrity)。
+
+<!-- reference-category: database -->
+
+### スーパーキー（Superkey）
+
+関係の各組を一意に識別する属性集合。余分な属性を含んでもよい。どの属性を除いても一意性を失う、包含関係で極小のスーパーキーが候補キーである。一意性は、スキーマの制約が許す各インスタンスで成り立つことが必要となる。 [根拠資料](https://codex.cs.yale.edu/avi/db-book/slides-dir/PDF-dir/ch2.pdf)。
+
+<!-- reference-category: gen-ai -->
+
+### 生成AI（Generative AI）
+
+学習したデータのパターン等を用い、入力条件に応じて文章・画像等の出力を作るAI。生成結果の事実性や利用目的への適合は別に確認する。生成モデルと、そのモデルを利用する業務システム全体を区別する。 [根拠資料](https://doi.org/10.6028/NIST.AI.600-1)。
+
+<!-- reference-category: web -->
+
+### 検索インデックス（Search Index）
+
+検索対象の文書や語等と、その出現位置・属性を対応付け、検索を効率化する補助データ構造。転置索引は語から文書等を引く方式の一つであり、検索インデックス一般と同義にはしない。原文・メタデータの変更後は再構築や更新の整合性を保つ。 [根拠資料](https://lucene.apache.org/core/10_3_1/core/org/apache/lucene/index/package-summary.html)。
+
+<!-- reference-category: architecture -->
+
+### 技術選定（Technology Selection）
+
+要求と制約に対し、候補技術の適合性、導入・継続費用、保守負担、依存関係などを比較し、採用する技術を決める活動。方式比較はその判断材料となるが、比較表の作成と採用判断は区別する。 [事例での適用](/cases/asset-management-app-a-architecture/architecture/)。
+
+<!-- reference-category: architecture -->
+
+### システム方式設計（System Architecture Design）
+
+機能・非機能要求と制約を基に、システム全体の構成、機能の配置、構成要素の責務や接続、データ・処理の分担を定める設計活動。個別の実装手順に先立ち、採用方式と代替案の適用条件を判断する。 [事例での適用](/cases/asset-management-app-a-architecture/requirements/)。
+
+<!-- reference-category: governance -->
+
+### 承認状態（Approval Status）
+
+対象の内容や版について、必要な承認が未了か、有効か、失効したか等を示す状態。承認者、対象版、条件、期限を対応付けて扱う。内容の変更時は承認の有効性を再確認し、検査への合格と区別する。 [事例での適用](/cases/design-studies/document-lifecycle/)。
 
 <!-- reference-structure: sources -->
 
