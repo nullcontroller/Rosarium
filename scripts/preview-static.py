@@ -9,6 +9,12 @@ class ReviewHandler(SimpleHTTPRequestHandler):
     protocol_version = "HTTP/1.1"
 
 
+class ReviewServer(ThreadingHTTPServer):
+    # Browsers may request a whole SVG gallery eagerly when scripting is off.
+    # Keep the local preview's short connection bursts out of the default queue.
+    request_queue_size = 64
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--directory", required=True)
@@ -17,7 +23,7 @@ if __name__ == "__main__":
     root = Path(args.directory).resolve(strict=True)
     if not root.is_dir():
         parser.error("Review root must be a directory")
-    server = ThreadingHTTPServer(("127.0.0.1", args.port), partial(ReviewHandler, directory=str(root)))
+    server = ReviewServer(("127.0.0.1", args.port), partial(ReviewHandler, directory=str(root)))
     try:
         server.serve_forever()
     except KeyboardInterrupt:
