@@ -1,0 +1,17 @@
+{
+  "baseline": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+  "routes": 126,
+  "measured": 504,
+  "errors": [],
+  "pageOverflows": [],
+  "flaggedRoutes": 47,
+  "flaggedFigureConditions": 156,
+  "withFigures": 63,
+  "variants": 196,
+  "proposedThresholdNote": "12px is proposed design review threshold; not approved budget or general WCAG font minimum",
+  "priorities": {
+    "P1": 49,
+    "P2": 10,
+    "P3": 67
+  }
+}

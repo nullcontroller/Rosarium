@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 510" role="img" aria-labelledby="title desc">
+<title id="title">評価を経て公開範囲を広げる流れ（改善試作）</title>
+<desc id="desc">既存図のOffline評価、Shadow、Canary、限定Release、本番Releaseを上から下へ並べる。戻り経路や新しい承認条件は追加しない。</desc>
+<style>
+svg{--bg:#e9eee7;--surface:#f5f7f1;--ink:#243439;--accent:#145b4f;--line:#9eafa4;background:var(--bg);font-family:'Yu Gothic UI','Yu Gothic',system-ui,sans-serif}
+@media(prefers-color-scheme:dark){svg{--bg:#141d20;--surface:#1c282c;--ink:#e3ece8;--accent:#92d5c1;--line:#3c5052}}
+rect{fill:var(--surface);stroke:var(--line);stroke-width:1.5}text{fill:var(--ink);font-size:18px;text-anchor:middle}path{fill:none;stroke:var(--accent);stroke-width:2} .heading{font-size:20px;font-weight:600}.note{font-size:15px}
+</style>
+<text x="180" y="32" class="heading">評価から本番公開へ</text>
+<rect x="36" y="55" width="288" height="58" rx="8"/><text x="180" y="91">Offline評価</text>
+<path d="M180 114v20m-5-5 5 5 5-5"/>
+<rect x="36" y="135" width="288" height="58" rx="8"/><text x="180" y="171">Shadow</text>
+<path d="M180 194v20m-5-5 5 5 5-5"/>
+<rect x="36" y="215" width="288" height="58" rx="8"/><text x="180" y="251">Canary</text>
+<path d="M180 274v20m-5-5 5 5 5-5"/>
+<rect x="36" y="295" width="288" height="58" rx="8"/><text x="180" y="331">限定Release</text>
+<path d="M180 354v20m-5-5 5 5 5-5"/>
+<rect x="36" y="375" width="288" height="58" rx="8"/><text x="180" y="411">本番Release</text>
+<text x="180" y="470" class="note">既存の5段階を縦配置した表示試作</text>
+</svg>

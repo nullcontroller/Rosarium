@@ -1,0 +1,24 @@
+{
+  "scope": "Known workspace/Codex config only; secrets, endpoint names and credentials were not emitted; absence here does not prove absence of other app connections",
+  "rows": [
+    {
+      "location": "workspace",
+      "file": ".mcp.json",
+      "present": false
+    },
+    {
+      "location": "codex-home",
+      "file": ".mcp.json",
+      "present": false
+    },
+    {
+      "location": "codex-home",
+      "file": "config.toml",
+      "present": true,
+      "mcpNamedSections": 2,
+      "hasMcpBlock": false,
+      "rosariumSection": false,
+      "method": "multiline section-name match only; values not read into report"
+    }
+  ]
+}
