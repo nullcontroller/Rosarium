@@ -10001,6 +10001,12 @@ IEEE 802.11の無線LANでサービスセットを識別する値。利用者に
 
 対象の内容や版について、必要な承認が未了か、有効か、失効したか等を示す状態。承認者、対象版、条件、期限を対応付けて扱う。内容の変更時は承認の有効性を再確認し、検査への合格と区別する。 [事例での適用](/cases/design-studies/document-lifecycle/)。
 
+<!-- reference-category: software -->
+
+### 変数状態（Variable State）
+
+ある時点における変数の値や初期化の状況。参照を扱う場合は参照先の有効性も確認し、どの実行位置・操作履歴で観測したかを対応付ける。実行時状態のうち変数に関する部分であり、資源の所有や処理の進捗等を含む実行時状態全体とは区別する。 [事例での用法](/cases/ai-technical-investigation/shared-library-investigation/)。
+
 <!-- reference-structure: sources -->
 
 ## 定義の参照資料
