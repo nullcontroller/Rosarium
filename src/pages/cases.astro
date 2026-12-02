@@ -2,6 +2,7 @@
 import { getCollection } from "astro:content";
 import Site from "../layouts/Site.astro";
 import DesignStudiesGateway from "../components/DesignStudiesGateway.astro";
+import KnowledgeMap from "../components/KnowledgeMap.astro";
 import SeriesIndex from "../components/SeriesIndex.astro";
 import { caseStudies, type Entry } from "../lib/navigation";
 import { activeEntry, url } from "../lib/site";
@@ -26,8 +27,8 @@ const headings = [
 ---
 
 <Site title="事例" section="cases" headings={headings} toc="never">
-  <PageHeader alignHero navigationPath="cases" title="事例" />
-  <p>業務上の実務経験と個人開発を区別し、課題に対する設計判断と確認できた結果を示します。業務実務事例では、Bookとそこから派生した仮想設計も確認できます。</p>
+  <PageHeader alignHero navigationPath="cases" title="事例" summary="業務上の実務経験と個人開発を区別し、課題に対する設計判断と確認できた結果を示します。" />
+  <KnowledgeMap kind="cases" />
   {caseGroups
     .filter((group) => group.studies.length > 0)
     .map((group) => (
@@ -36,7 +37,7 @@ const headings = [
         <p>実際の業務課題、著者の担当範囲と設計判断、確認できた結果を示します。</p>
         {group.studies.map((study) => (
           <div id={caseAnchor(study.book)} class="case-study-index">
-            <SeriesIndex
+            <SeriesIndex framed
               entry={all.find((e) => e.id === study.book)!}
               all={all}
               showCover={false}
@@ -64,14 +65,14 @@ const headings = [
             </SeriesIndex>
           </div>
         ))}
-        {businessArticles.map(entry => <SeriesIndex entry={entry} all={all} showCover={false} showIcons={false} heading="h3" />)}
+        {businessArticles.map(entry => <SeriesIndex framed entry={entry} all={all} showCover={false} showIcons={false} heading="h3" />)}
       </section>
     ))}
   {personalCases.length > 0 && (
     <section id="personal-cases" aria-labelledby="personal-cases-heading">
       <h2 id="personal-cases-heading">個人開発事例</h2>
       <p>個人で企画・設計・開発・運用したシステムの技術的な実践と設計判断を示します。</p>
-      {personalCases.map(entry => <SeriesIndex entry={entry} all={all} showCover={false} showIcons={false} heading="h3" />)}
+      {personalCases.map(entry => <SeriesIndex framed entry={entry} all={all} showCover={false} showIcons={false} heading="h3" />)}
     </section>
   )}
   <section id="past-cases" aria-labelledby="past-cases-heading">
@@ -81,6 +82,7 @@ const headings = [
 </Site>
 
 <style>
+  .case-study-index { border-top: 0; padding-top: 0; margin-top: 0; }
   #past-cases { margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }
   #past-cases h2 { margin-top: 0; }
   #personal-cases :global(.content-title) { text-wrap: balance; }

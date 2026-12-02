@@ -1,0 +1,74 @@
+---
+interface Props { kind: "site" | "cases" }
+const { kind } = Astro.props;
+const isSite = kind === "site";
+const title = isSite ? "Rosariumの知識体系" : "事例集の構成";
+const description = isSite
+  ? "対等な4専門領域を具体的な事例につなぎ、用語・数式集を共通知識基盤とします。キャリアは著者の経験と専門性を示す別の領域です。"
+  : "業務実務事例と個人開発事例を区別して並べます。仮想設計事例は業務実務事例から条件を変えて派生した設計であり、実際の業務成果とは区別します。";
+const nodes = isSite ? [
+  ["IT戦略・企画", "価値と構想"], ["DX", "業務・組織の変革"],
+  ["システム設計", "技術による実現"], ["AI・数理", "技術を支える基礎原理"],
+] : [["業務実務事例", "業務課題・担当範囲", "設計判断・確認結果"], ["個人開発事例", "個人による企画・設計", "開発・運用と技術的実践"]];
+---
+<figure class="knowledge-map">
+  {[false, true].map(mobile => {
+    const width = mobile ? 340 : 760;
+    const height = isSite ? (mobile ? 610 : 405) : (mobile ? 370 : 260);
+    const id = `knowledge-${kind}-${mobile ? "mobile" : "desktop"}`;
+    const cardWidth = mobile ? 324 : (isSite ? 176 : 360);
+    return <svg class:list={[mobile ? "map-mobile" : "map-desktop"]} viewBox={`0 0 ${width} ${height}`} role="img" aria-labelledby={`${id}-title ${id}-description`}>
+      <title id={`${id}-title`}>{title}</title>
+      <desc id={`${id}-description`}>{description}</desc>
+      {nodes.map((lines, index) => {
+        const x = mobile ? 8 : 8 + index * (isSite ? 190 : 384);
+        const y = mobile ? 8 + index * (isSite ? 88 : 246) : 8;
+        return <g transform={`translate(${x} ${y})`}>
+          <rect width={cardWidth} height={isSite ? 76 : 100} rx="6" />
+          {lines.map((line, lineIndex) => <text x={cardWidth / 2} y={lineIndex === 0 ? 28 : 28 + lineIndex * 24} class:list={[lineIndex === 0 && "node-title"]}>{line}</text>)}
+        </g>;
+      })}
+      {isSite ? <>
+        <path d={mobile ? "M332 46H338V310H332 M332 134H338 M332 222H338 M338 310V360H170V374" : "M96 84V110H666V84 M286 84V110 M476 84V110 M380 110V136"} />
+        <g transform={`translate(8 ${mobile ? 374 : 136})`}>
+          <rect width={width - 16} height="72" rx="6" />
+          <text x={(width - 16)/2} y="27" class="node-title">事例</text>
+          <text x={(width - 16)/2} y="53">具体的な問題解決・設計判断・実践</text>
+        </g>
+        <g transform={`translate(8 ${mobile ? 458 : 224})`}>
+          <rect width={width - 16} height="64" rx="6" class="foundation" />
+          <text x={(width - 16)/2} y="25" class="node-title">用語・数式集</text>
+          <text x={(width - 16)/2} y="49">各領域を支える共通知識基盤</text>
+        </g>
+        <g transform={`translate(8 ${mobile ? 534 : 312})`}>
+          <rect width={width - 16} height="64" rx="6" class="career" />
+          <text x={(width - 16)/2} y="25" class="node-title">キャリア</text>
+          <text x={(width - 16)/2} y="49">著者の実務経験・専門性・今後の方向性</text>
+        </g>
+      </> : <>
+        <path d={mobile ? "M170 108V114 M170 138V146" : "M188 108V120 M188 150V160"} />
+        <text x={mobile ? 170 : 188} y={mobile ? 134 : 143}>条件を変えて派生</text>
+        <g transform={`translate(8 ${mobile ? 148 : 164})`}>
+          <rect width={cardWidth} height="84" rx="6" class="virtual" />
+          <text x={cardWidth/2} y="27" class="node-title">仮想設計事例</text>
+          <text x={cardWidth/2} y="53">仮想条件での設計判断・検証方法</text>
+          <text x={cardWidth/2} y="74">実際の業務成果と区別</text>
+        </g>
+      </>}
+    </svg>;
+  })}
+  <figcaption>{title}</figcaption>
+</figure>
+<style>
+  .knowledge-map { margin: 1.5rem 0 2rem; container-type: inline-size; }
+  svg { display: block; width: 100%; height: auto; overflow: visible; }
+  rect { fill: var(--surface); stroke: var(--line); stroke-width: 1.5; }
+  text { fill: var(--ink); font: 15px var(--font-sans, sans-serif); text-anchor: middle; }
+  .node-title { fill: var(--accent); font-weight: 600; font-size: 18px; }
+  path { stroke: var(--accent); stroke-width: 1.5; fill: none; }
+  .foundation { fill: color-mix(in srgb, var(--accent) 7%, var(--surface)); }
+  .career, .virtual { stroke-dasharray: 5 3; }
+  figcaption { color: var(--muted); text-align: center; font-size: .85rem; margin-top: .5rem; }
+  .map-mobile { display: none; }
+  @container (max-width: 640px) { .map-desktop { display: none; } .map-mobile { display: block; } }
+</style>

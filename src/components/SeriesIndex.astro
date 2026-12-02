@@ -6,12 +6,14 @@ import { imageDimensions } from "../lib/image-metadata";
 interface Props {
   entry: Entry;
   all: Entry[];
+  framed?: boolean;
   showCover?: boolean;
   showIcons?: boolean;
   heading?: "h2" | "h3";
 }
 const {
   entry,
+  framed = false,
   showCover = true,
   showIcons = true,
   heading = "h2",
@@ -23,7 +25,7 @@ const coverDimensions = imageDimensions(
 ---
 
 <article
-  class:list={["book-list-entry", !hasCover && "book-list-entry-text"]}
+  class:list={["book-list-entry", !hasCover && "book-list-entry-text", framed && "case-entry-frame"]}
   data-series-index={entry.id}
 >
   {hasCover && (
@@ -47,3 +49,8 @@ const coverDimensions = imageDimensions(
     <slot name="details" />
   </div>
 </article>
+
+<style>
+  .case-entry-frame { border: 1px solid var(--line); border-radius: 6px; padding: clamp(1rem, 3vw, 1.5rem); margin-block: 1.5rem; min-width: 0; }
+  .case-entry-frame :global(.content-title) { margin-top: 0; }
+</style>
