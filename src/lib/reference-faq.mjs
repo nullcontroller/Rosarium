@@ -1,6 +1,6 @@
 const escape = value => String(value ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
 import { referenceCategoryLabel } from "./reference-categories.mjs";
-export function renderReferenceFaq(items, { headingLevel = 3, groupDocuments = false, groupCategories = false, categoryLabels = false, sourceLinks = true, anchors = false } = {}) {
+export function renderReferenceFaq(items, { headingLevel = 3, groupDocuments = false, groupCategories = false, categoryLabels = false, sourceLinks = true, anchors = false, searchAttributes = true } = {}) {
   let previousDocument, previousCategory;
   return items.map(item => {
     const group = groupDocuments && previousDocument !== item.document ? `<p class="reference-faq-document">${escape(item.document)}</p>` : "";
@@ -12,7 +12,8 @@ export function renderReferenceFaq(items, { headingLevel = 3, groupDocuments = f
     const aliases = anchors ? (item.anchorIds ?? []).map(id => `<span id="${escape(id)}"></span>`).join("") : "";
     const question = (item.titleHtml || escape(item.title)) + escape(item.questionSuffix ?? "とは？");
     const source = sourceLinks ? `<p class="reference-search-source"><a href="${escape(item.url)}" data-reference-page>${escape(item.document)}</a></p>` : "";
-    return `${categoryGroup}${group}<section class="reference-faq-item" data-reference-result="${escape(item.key)}" data-reference-document-id="${escape(item.documentId)}">${item.beforeHtml || ""}${aliases}<h${headingLevel} class="reference-faq-question">${question}</h${headingLevel}>${category}<div class="reference-faq-answer">${item.html}</div>${source}</section>`;
+    const searchData = searchAttributes ? ` data-reference-result="${escape(item.key)}" data-reference-document-id="${escape(item.documentId)}"` : "";
+    return `${categoryGroup}${group}<section class="reference-faq-item"${searchData}>${item.beforeHtml || ""}${aliases}<h${headingLevel} class="reference-faq-question">${question}</h${headingLevel}>${category}<div class="reference-faq-answer">${item.html}</div>${source}</section>`;
   }).join("");
 }
 

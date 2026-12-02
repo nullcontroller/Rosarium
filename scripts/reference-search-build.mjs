@@ -42,7 +42,7 @@ export function referenceSearchBuild() {
       const facts = body.find("p,li,td,caption").map((_, el) => referenceText($, el)).get().filter(value => value && !navigationFacts.has(value));
       // Keep the summary for SEO/Pagefind, with one visible document introduction.
       $("article .document-header .lead").attr("hidden", "");
-      body.html(`<div class="reference-introduction">${document.introduction}</div>` + renderReferenceFaq(browseReference(entries), { headingLevel: 2, sourceLinks: false, anchors: true, groupCategories: true }) + `<div class="reference-sources">${document.footer}</div>`);
+      body.html(`<div class="reference-introduction">${document.introduction}</div>` + renderReferenceFaq(browseReference(entries), { headingLevel: 2, sourceLinks: false, anchors: true, groupCategories: true, searchAttributes: false }) + `<div class="reference-sources">${document.footer}</div>`);
       assert.equal(body.find("table,details").length, 0, `${source.id}: FAQ must not contain tables or disclosures`);
       const ids = body.find("[id]").map((_, el) => $(el).attr("id")).get();
       assert.equal(new Set(ids).size, ids.length, `${source.id}: duplicate FAQ anchors`);

@@ -48,3 +48,15 @@ test("formulas in question and answer stay as rendered mathematics", () => {
   const html = renderReferenceFaq([{ key:"x", title:"x", titleHtml:math, html:math, documentId:source.id }]);
   assert.equal(load(html)(".katex").length, 2);
 });
+
+// Static HTML must retain its no-JS content and anchors; only dynamic results need lookup attributes.
+test("static and dynamic FAQ preserve identical semantic content and legacy anchors", () => {
+ const item = { key: "reference/test:term:1", documentId: "reference/test", title: "用語", html: '<p>定義と成立条件。<a href="https://example.com/spec">出典</a></p><math><mi>x</mi></math>', anchorIds: ["legacy", "term"], url: "/reference/test/#term" };
+ const dynamic = load(renderReferenceFaq([item], { anchors: true, sourceLinks: false }));
+ const statik = load(renderReferenceFaq([item], { anchors: true, sourceLinks: false, searchAttributes: false }));
+ assert.equal(statik("[data-reference-result], [data-reference-document-id]").length, 0);
+ assert.equal(dynamic("[data-reference-result]").attr("data-reference-result"), item.key);
+ assert.equal(dynamic("[data-reference-document-id]").attr("data-reference-document-id"), item.documentId);
+ for (const doc of [dynamic,statik]) doc("section").removeAttr("data-reference-result").removeAttr("data-reference-document-id");
+ assert.equal(statik.html(), dynamic.html());
+});
