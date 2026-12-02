@@ -1,0 +1,76 @@
+{
+  "baseline": "e77188cc9aa6cf1eb3f7f4d6b52772559fe03cd6",
+  "method": "Same-source production builds; gzipSync default; Cheerio DOM; identical FAQ except two lookup attributes; identical complete id arrays; byte-identical index",
+  "rows": [
+    {
+      "document": "glossary",
+      "before": {
+        "raw": 748704,
+        "gzip": 137253,
+        "dom": 8906,
+        "faq": 1376
+      },
+      "after": {
+        "raw": 571974,
+        "gzip": 121275,
+        "dom": 8906,
+        "faq": 1376
+      },
+      "contentAndAnchorsIdentical": true
+    },
+    {
+      "document": "mathematical-reference",
+      "before": {
+        "raw": 254505,
+        "gzip": 30089,
+        "dom": 6098,
+        "faq": 31
+      },
+      "after": {
+        "raw": 249896,
+        "gzip": 29732,
+        "dom": 6098,
+        "faq": 31
+      },
+      "contentAndAnchorsIdentical": true
+    },
+    {
+      "document": "evaluation-metrics",
+      "before": {
+        "raw": 79001,
+        "gzip": 14951,
+        "dom": 1458,
+        "faq": 15
+      },
+      "after": {
+        "raw": 76987,
+        "gzip": 14834,
+        "dom": 1458,
+        "faq": 15
+      },
+      "contentAndAnchorsIdentical": true
+    },
+    {
+      "document": "responsibility-state-model",
+      "before": {
+        "raw": 41422,
+        "gzip": 11433,
+        "dom": 416,
+        "faq": 24
+      },
+      "after": {
+        "raw": 37773,
+        "gzip": 11241,
+        "dom": 416,
+        "faq": 24
+      },
+      "contentAndAnchorsIdentical": true
+    }
+  ],
+  "index": {
+    "items": 1446,
+    "compressed": 255574,
+    "sha256": "0ea339bb74abcfea08341abc8858dc9138cb5c5f818e38103d78a228b4bf0453",
+    "unchanged": true
+  }
+}

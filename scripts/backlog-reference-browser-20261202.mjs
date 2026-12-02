@@ -5,7 +5,7 @@ import {chromium} from 'file:///C:/Users/Nullc/.cache/codex-runtimes/codex-prima
 import {blockAnalytics} from './browser-analytics.mjs';
 const channel=process.env.ROSARIUM_QA_BROWSER??'msedge';
 const base=process.env.ROSARIUM_QA_BASE??'https://nullcontroller.tail8bbb3b.ts.net:8450';
-const out=path.resolve('../review-artifacts/backlog-20261202');
+const out=path.resolve(process.env.ROSARIUM_QA_OUT??'../review-artifacts/backlog-20261202');
 let browser;const rows=[];
 try{
  for(const width of [1440,390])for(const theme of ['light','dark']){
