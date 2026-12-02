@@ -1,0 +1,20 @@
+[
+  {
+    "file": "src/content/essays/it-strategy-and-not-building.md",
+    "status": "applied",
+    "baselineSha256": "4ce1a518347e69890cc87f904b4398965a6cbc525c5fadb31760ec540fd1d7bf",
+    "figures": [
+      "planning-choice",
+      "planning-lifecycle"
+    ]
+  },
+  {
+    "file": "src/content/essays/ai-investment-value-cost-evolution.md",
+    "status": "applied",
+    "baselineSha256": "ca9c7c5a187a186aa75f40ce2c8c39bfe0c6fe9257fe53b75f7c848c350f6a98",
+    "figures": [
+      "investment-value-cost",
+      "investment-review"
+    ]
+  }
+]

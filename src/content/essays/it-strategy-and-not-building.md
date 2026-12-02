@@ -11,7 +11,7 @@ secondaryCategories: [value-design, system-transformation]
 featuredInCategory: true
 published_at: "2026-10-03"
 updated_at: "2026-10-08"
-last_updated: "2026-10-08"
+last_updated: "2026-12-03"
 entry_points: ["ai", "dx"]
 tags: ["IT戦略", "システム企画", "ライフサイクル"]
 update_type: revised
@@ -86,6 +86,8 @@ source:
 
 ことです。
 
+<figure class="diagram diagram-static" data-visual-enrichment="planning-choice"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/planning-choice-mobile-light.svg" width="320" height="795"><img class="diagram-light" src="/assets/visual-enrichment/planning-choice-desktop-light.svg" width="880" height="440" alt="作る・維持する・統合する・終えるという選択肢を、目的と価値、導入・保守・終了の負担に照らして並べる。選択肢の比較を示す概念図。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/planning-choice-mobile-dark.svg" width="320" height="795"><img class="diagram-dark" src="/assets/visual-enrichment/planning-choice-desktop-dark.svg" width="880" height="440" alt="作る・維持する・統合する・終えるという選択肢を、目的と価値、導入・保守・終了の負担に照らして並べる。選択肢の比較を示す概念図。" loading="lazy" decoding="async"></picture><figcaption>作ることと、維持することを一緒に選ぶ</figcaption></figure>
+
 ## ソフトウェアを作ることは、将来の維持責任を引き受けること
 
 ソフトウェアは、リリースしたら終わりではありません。
@@ -134,6 +136,8 @@ source:
 **このソフトウェアを将来にわたって面倒を見る価値があるか**
 
 ではないかと思っています。
+
+<figure class="diagram diagram-static" data-visual-enrichment="planning-lifecycle"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/planning-lifecycle-mobile-light.svg" width="320" height="520"><img class="diagram-light" src="/assets/visual-enrichment/planning-lifecycle-desktop-light.svg" width="880" height="290" alt="導入・継続保守・終了への対応を同じ視野で考える。段階を進行順に並べた概念図で、実期間や費用比率を表すものではない。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/planning-lifecycle-mobile-dark.svg" width="320" height="520"><img class="diagram-dark" src="/assets/visual-enrichment/planning-lifecycle-desktop-dark.svg" width="880" height="290" alt="導入・継続保守・終了への対応を同じ視野で考える。段階を進行順に並べた概念図で、実期間や費用比率を表すものではない。" loading="lazy" decoding="async"></picture><figcaption>導入後にも、維持責任が続く</figcaption></figure>
 
 ## ソフトウェアは、終わらせるにもコストがかかる
 

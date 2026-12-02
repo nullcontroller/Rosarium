@@ -10,7 +10,7 @@ primaryCategory: value-design
 secondaryCategories: [selection-retirement]
 published_at: "2026-10-30"
 updated_at: "2026-10-30"
-last_updated: "2026-10-30"
+last_updated: "2026-12-03"
 entry_points: [ai, dx]
 tags: [AI投資, 費用対効果, 業務設計, 技術進化]
 update_type: new
@@ -49,6 +49,8 @@ AIエージェント、複数AIの連携、ワークフロー自動化には、�
 
 金額へ換算できない価値は、無理に合算せず、達成条件と確認方法を併記する。必要な品質や権限管理を満たさない案は、安さだけで採用候補に残さない。
 
+<figure class="diagram diagram-static" data-visual-enrichment="investment-value-cost"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/investment-value-cost-mobile-light.svg" width="320" height="327"><img class="diagram-light" src="/assets/visual-enrichment/investment-value-cost-desktop-light.svg" width="800" height="330" alt="価値には時間・品質・判断・能力・再利用がある。負担には設計、運用、教育、確認、手戻り、変更・廃止がある。目的ごとに評価し、異なる価値を機械的に一つの金額へ合算しない。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/investment-value-cost-mobile-dark.svg" width="320" height="327"><img class="diagram-dark" src="/assets/visual-enrichment/investment-value-cost-desktop-dark.svg" width="800" height="330" alt="価値には時間・品質・判断・能力・再利用がある。負担には設計、運用、教育、確認、手戻り、変更・廃止がある。目的ごとに評価し、異なる価値を機械的に一つの金額へ合算しない。" loading="lazy" decoding="async"></picture><figcaption>得たい価値と、総コストを分けて見る</figcaption></figure>
+
 ## 技術進化への追随と、やめやすさを含める
 
 現在は独自開発が必要な機能でも、将来はAI製品の標準機能で実現できる可能性がある。そのとき、独自システムを維持するか、標準機能へ移すか、一部を廃止するかという判断が生じる。
@@ -58,6 +60,8 @@ AIエージェント、複数AIの連携、ワークフロー自動化には、�
 ただし、独自システムが必ず陳腐化するという話ではない。独自の業務要件を満たす価値が続く場合もあれば、短期間の利用でも十分な便益を得られる場合もある。将来の標準化を待つ損失も含め、想定する利用期間で比較する。
 
 将来を正確に予測する代わりに、独自部分を交換しやすくし、データや評価条件を移せるようにする。どの機能が標準環境で代替できれば見直すのかも決めておく。変更容易性や撤退容易性は、将来の選択肢を残す価値として扱える。移行・廃止まで考える意義は、[「何を作らないか」も設計する](/essays/it-strategy-and-not-building/)で詳しく述べている。
+
+<figure class="diagram diagram-static" data-visual-enrichment="investment-review"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/investment-review-mobile-light.svg" width="320" height="427"><img class="diagram-light" src="/assets/visual-enrichment/investment-review-desktop-light.svg" width="800" height="300" alt="利用実績と技術・標準機能の変化を確かめ、同じ目的に照らして維持・移行・廃止を比較する。自動的に新技術へ移るのではなく、価値と負担から判断する。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/investment-review-mobile-dark.svg" width="320" height="427"><img class="diagram-dark" src="/assets/visual-enrichment/investment-review-desktop-dark.svg" width="800" height="300" alt="利用実績と技術・標準機能の変化を確かめ、同じ目的に照らして維持・移行・廃止を比較する。自動的に新技術へ移るのではなく、価値と負担から判断する。" loading="lazy" decoding="async"></picture><figcaption>技術が変わっても、目的から選び直す</figcaption></figure>
 
 ## 人間の介在を、負担と価値の両面から見る
 
