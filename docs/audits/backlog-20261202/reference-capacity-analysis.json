@@ -1,0 +1,56 @@
+{
+  "measuredAt": "2026-12-02T10:23:34.689Z",
+  "status": "通常ビルドの既存128KiB gzip上限に不合格。基準・定義・用語は変更して回避しない",
+  "baseline": {
+    "htmlBytes": 687415,
+    "gzipBytes": 123041
+  },
+  "candidate": {
+    "rawBytes": 748704,
+    "gzipBytes": 137253,
+    "limitRaw": 786432,
+    "limitGzip": 131072,
+    "overGzip": 6181,
+    "faqCount": 1376,
+    "staticDom": 8906,
+    "mathCount": 37,
+    "inlineSearchData": false
+  },
+  "parts": {
+    "fullHtml": {
+      "rawBytes": 748704,
+      "gzipBytes": 137253
+    },
+    "faqAll": {
+      "rawBytes": 717630,
+      "gzipBytes": 127245
+    },
+    "questionMarkup": {
+      "rawBytes": 120538,
+      "gzipBytes": 24171
+    },
+    "answerHtml": {
+      "rawBytes": 280716,
+      "gzipBytes": 62904
+    },
+    "wrapperSerialization": {
+      "rawBytes": 316376,
+      "gzipBytes": 35905
+    },
+    "mathMarkup": {
+      "rawBytes": 52524,
+      "gzipBytes": 3081
+    },
+    "answerVisibleText": {
+      "rawBytes": 157252,
+      "gzipBytes": 51698
+    }
+  },
+  "index": {
+    "compressed": 255574,
+    "decoded": 1648565,
+    "faqAnswerHtmlBytes": 225676,
+    "glossaryItemJsonBytes": 1248320
+  },
+  "method": "Cheerioシリアライズによる部分容量・gzip(default)。部分は包含/重複し、個別gzipの和は全体gzipにならない。answerVisibleTextは数式代替文字も含む。"
+}

@@ -1,0 +1,817 @@
+[
+  {
+    "query": "Windows",
+    "independent": [],
+    "other": [
+      {
+        "title": "CNG（Cryptography API: Next Generation）",
+        "rank": 3
+      },
+      {
+        "title": "DPAPI（Data Protection API）",
+        "rank": 3
+      }
+    ]
+  },
+  {
+    "query": "Android",
+    "independent": [],
+    "other": []
+  },
+  {
+    "query": "JavaScript",
+    "independent": [
+      {
+        "key": "reference/glossary:javascriptjsecmascript:614",
+        "title": "JavaScript（JS／ECMAScript）",
+        "url": "/reference/glossary/#javascriptjsecmascript"
+      }
+    ],
+    "other": [
+      {
+        "title": "JavaScript（JS／ECMAScript）",
+        "rank": 0
+      },
+      {
+        "title": "JSON（JavaScript Object Notation）",
+        "rank": 1
+      }
+    ]
+  },
+  {
+    "query": "HTML",
+    "independent": [
+      {
+        "key": "reference/glossary:htmlhypertext-markup-language:612",
+        "title": "HTML（Hypertext Markup Language）",
+        "url": "/reference/glossary/#htmlhypertext-markup-language"
+      },
+      {
+        "key": "reference/glossary:セマンティックhtmlsemantic-html:633",
+        "title": "セマンティックHTML（Semantic HTML）",
+        "url": "/reference/glossary/#%E3%82%BB%E3%83%9E%E3%83%B3%E3%83%86%E3%82%A3%E3%83%83%E3%82%AFhtmlsemantic-html"
+      }
+    ],
+    "other": [
+      {
+        "title": "HTML（Hypertext Markup Language）",
+        "rank": 0
+      },
+      {
+        "title": "セマンティックHTML（Semantic HTML）",
+        "rank": 0
+      }
+    ]
+  },
+  {
+    "query": "CSS",
+    "independent": [
+      {
+        "key": "reference/glossary:csscascading-style-sheets:613",
+        "title": "CSS（Cascading Style Sheets）",
+        "url": "/reference/glossary/#csscascading-style-sheets"
+      }
+    ],
+    "other": [
+      {
+        "title": "CSS（Cascading Style Sheets）",
+        "rank": 0
+      },
+      {
+        "title": "メディアクエリ（Media Query）",
+        "rank": 3
+      }
+    ]
+  },
+  {
+    "query": "JSON",
+    "independent": [
+      {
+        "key": "reference/glossary:jsonjavascript-object-notation:665",
+        "title": "JSON（JavaScript Object Notation）",
+        "url": "/reference/glossary/#jsonjavascript-object-notation"
+      }
+    ],
+    "other": [
+      {
+        "title": "JSON（JavaScript Object Notation）",
+        "rank": 0
+      },
+      {
+        "title": "検証（Verification）",
+        "rank": 3
+      }
+    ]
+  },
+  {
+    "query": "Markdown",
+    "independent": [
+      {
+        "key": "reference/glossary:markdownmarkdown-markup:669",
+        "title": "Markdown（Markdown Markup）",
+        "url": "/reference/glossary/#markdownmarkdown-markup"
+      }
+    ],
+    "other": [
+      {
+        "title": "Markdown（Markdown Markup）",
+        "rank": 0
+      }
+    ]
+  },
+  {
+    "query": "ChatGPT",
+    "independent": [],
+    "other": []
+  },
+  {
+    "query": "GPT",
+    "independent": [],
+    "other": []
+  },
+  {
+    "query": "Microsoft 365 Copilot",
+    "independent": [],
+    "other": []
+  },
+  {
+    "query": "Word",
+    "independent": [],
+    "other": [
+      {
+        "title": "パスワードハッシュ（Password Hashing）",
+        "rank": 2
+      },
+      {
+        "title": "サブワード（Subword）",
+        "rank": 2
+      }
+    ]
+  },
+  {
+    "query": "Excel",
+    "independent": [
+      {
+        "key": "reference/glossary:excelmicrosoft-excel:1299",
+        "title": "Excel（Microsoft Excel）",
+        "url": "/reference/glossary/#excelmicrosoft-excel"
+      }
+    ],
+    "other": [
+      {
+        "title": "Excel（Microsoft Excel）",
+        "rank": 0
+      },
+      {
+        "title": "CoE（Center of Excellence）",
+        "rank": 2
+      }
+    ]
+  },
+  {
+    "query": "CRA",
+    "independent": [],
+    "other": []
+  },
+  {
+    "query": "MD5",
+    "independent": [],
+    "other": []
+  },
+  {
+    "query": "レジストリ",
+    "independent": [],
+    "other": []
+  },
+  {
+    "query": "ユーザープロファイル",
+    "independent": [],
+    "other": []
+  },
+  {
+    "query": "平文",
+    "independent": [],
+    "other": []
+  },
+  {
+    "query": "暗号化",
+    "independent": [
+      {
+        "key": "reference/glossary:暗号化encryption:769",
+        "title": "暗号化（Encryption）",
+        "url": "/reference/glossary/#%E6%9A%97%E5%8F%B7%E5%8C%96encryption"
+      }
+    ],
+    "other": [
+      {
+        "title": "暗号化（Encryption）",
+        "rank": 0
+      },
+      {
+        "title": "QUIC（QUIC Transport Protocol）",
+        "rank": 3
+      }
+    ]
+  },
+  {
+    "query": "復号",
+    "independent": [],
+    "other": [
+      {
+        "title": "復号辞書（Decoder Dictionary）",
+        "rank": 1
+      },
+      {
+        "title": "投機的復号（Speculative Decoding）",
+        "rank": 2
+      }
+    ]
+  },
+  {
+    "query": "資格情報",
+    "independent": [],
+    "other": [
+      {
+        "title": "DPAPI（Data Protection API）",
+        "rank": 3
+      }
+    ]
+  },
+  {
+    "query": "正常系",
+    "independent": [],
+    "other": []
+  },
+  {
+    "query": "異常系",
+    "independent": [],
+    "other": []
+  },
+  {
+    "query": "安全停止",
+    "independent": [],
+    "other": []
+  },
+  {
+    "query": "フェイルセーフ",
+    "independent": [
+      {
+        "key": "reference/glossary:フェイルセーフfail-safe:1167",
+        "title": "フェイルセーフ（Fail-safe）",
+        "url": "/reference/glossary/#%E3%83%95%E3%82%A7%E3%82%A4%E3%83%AB%E3%82%BB%E3%83%BC%E3%83%95fail-safe"
+      }
+    ],
+    "other": [
+      {
+        "title": "フェイルセーフ（Fail-safe）",
+        "rank": 0
+      }
+    ]
+  },
+  {
+    "query": "クラッシュ",
+    "independent": [],
+    "other": []
+  },
+  {
+    "query": "メモリリーク",
+    "independent": [
+      {
+        "key": "reference/glossary:メモリリークmemory-leak:523",
+        "title": "メモリリーク（Memory Leak）",
+        "url": "/reference/glossary/#%E3%83%A1%E3%83%A2%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%AFmemory-leak"
+      }
+    ],
+    "other": [
+      {
+        "title": "メモリリーク（Memory Leak）",
+        "rank": 0
+      }
+    ]
+  },
+  {
+    "query": "ダンプ",
+    "independent": [],
+    "other": []
+  },
+  {
+    "query": "逆アセンブル",
+    "independent": [],
+    "other": []
+  },
+  {
+    "query": "シンボル",
+    "independent": [],
+    "other": []
+  },
+  {
+    "query": "コールスタック",
+    "independent": [],
+    "other": []
+  },
+  {
+    "query": "未定義動作",
+    "independent": [],
+    "other": []
+  },
+  {
+    "query": "再現条件",
+    "independent": [],
+    "other": []
+  },
+  {
+    "query": "切り分け",
+    "independent": [],
+    "other": []
+  },
+  {
+    "query": "仮説検証",
+    "independent": [],
+    "other": []
+  },
+  {
+    "query": "外部委託",
+    "independent": [],
+    "other": []
+  },
+  {
+    "query": "内製化",
+    "independent": [
+      {
+        "key": "reference/glossary:内製化insourcing:226",
+        "title": "内製化（Insourcing）",
+        "url": "/reference/glossary/#%E5%86%85%E8%A3%BD%E5%8C%96insourcing"
+      }
+    ],
+    "other": [
+      {
+        "title": "内製化（Insourcing）",
+        "rank": 0
+      }
+    ]
+  },
+  {
+    "query": "単体テスト",
+    "independent": [
+      {
+        "key": "reference/glossary:単体テストunit-test:1052",
+        "title": "単体テスト（Unit Test）",
+        "url": "/reference/glossary/#%E5%8D%98%E4%BD%93%E3%83%86%E3%82%B9%E3%83%88unit-test"
+      }
+    ],
+    "other": [
+      {
+        "title": "単体テスト（Unit Test）",
+        "rank": 0
+      }
+    ]
+  },
+  {
+    "query": "受入テスト",
+    "independent": [
+      {
+        "key": "reference/glossary:受入テストacceptance-test:1055",
+        "title": "受入テスト（Acceptance Test）",
+        "url": "/reference/glossary/#%E5%8F%97%E5%85%A5%E3%83%86%E3%82%B9%E3%83%88acceptance-test"
+      }
+    ],
+    "other": [
+      {
+        "title": "受入テスト（Acceptance Test）",
+        "rank": 0
+      },
+      {
+        "title": "受入テスト駆動開発（Acceptance Test Driven Development／ATDD）",
+        "rank": 1
+      }
+    ]
+  },
+  {
+    "query": "ステージング",
+    "independent": [],
+    "other": []
+  },
+  {
+    "query": "終値",
+    "independent": [],
+    "other": []
+  },
+  {
+    "query": "基準価額",
+    "independent": [
+      {
+        "key": "reference/glossary:基準価額net-asset-value-per-unit-nav:1301",
+        "title": "基準価額（Net Asset Value per Unit; NAV）",
+        "url": "/reference/glossary/#%E5%9F%BA%E6%BA%96%E4%BE%A1%E9%A1%8Dnet-asset-value-per-unit-nav"
+      }
+    ],
+    "other": [
+      {
+        "title": "基準価額（Net Asset Value per Unit; NAV）",
+        "rank": 0
+      }
+    ]
+  },
+  {
+    "query": "資産配分",
+    "independent": [
+      {
+        "key": "reference/glossary:資産配分asset-allocation-アセットアロケーション:1302",
+        "title": "資産配分（Asset Allocation; アセット・アロケーション）",
+        "url": "/reference/glossary/#%E8%B3%87%E7%94%A3%E9%85%8D%E5%88%86asset-allocation-%E3%82%A2%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%AD%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3"
+      }
+    ],
+    "other": [
+      {
+        "title": "資産配分（Asset Allocation; アセット・アロケーション）",
+        "rank": 0
+      }
+    ]
+  },
+  {
+    "query": "リバランス",
+    "independent": [
+      {
+        "key": "reference/glossary:リバランスrebalancing:1303",
+        "title": "リバランス（Rebalancing）",
+        "url": "/reference/glossary/#%E3%83%AA%E3%83%90%E3%83%A9%E3%83%B3%E3%82%B9rebalancing"
+      }
+    ],
+    "other": [
+      {
+        "title": "リバランス（Rebalancing）",
+        "rank": 0
+      }
+    ]
+  },
+  {
+    "query": "為替レート",
+    "independent": [],
+    "other": []
+  },
+  {
+    "query": "資産評価",
+    "independent": [],
+    "other": []
+  },
+  {
+    "query": "キャッシュフロー",
+    "independent": [],
+    "other": [
+      {
+        "title": "正味現在価値（Net Present Value／NPV）",
+        "rank": 3
+      }
+    ]
+  },
+  {
+    "query": "固定額",
+    "independent": [],
+    "other": []
+  },
+  {
+    "query": "変動額",
+    "independent": [],
+    "other": []
+  },
+  {
+    "query": "長期資産予測",
+    "independent": [],
+    "other": []
+  },
+  {
+    "query": "ストレステスト",
+    "independent": [],
+    "other": []
+  },
+  {
+    "query": "バックアップ世代",
+    "independent": [],
+    "other": []
+  },
+  {
+    "query": "自己解決",
+    "independent": [],
+    "other": []
+  },
+  {
+    "query": "一次対応",
+    "independent": [],
+    "other": []
+  },
+  {
+    "query": "顧客サポート",
+    "independent": [],
+    "other": []
+  },
+  {
+    "query": "問い合わせ",
+    "independent": [],
+    "other": [
+      {
+        "title": "マテリアライズドビュー（Materialized View）",
+        "rank": 3
+      }
+    ]
+  },
+  {
+    "query": "正答率",
+    "independent": [
+      {
+        "key": "reference/evaluation-metrics:回答と根拠:7",
+        "title": "正答率（Correctness）",
+        "url": "/reference/evaluation-metrics/#%E5%9B%9E%E7%AD%94%E3%81%A8%E6%A0%B9%E6%8B%A0"
+      }
+    ],
+    "other": [
+      {
+        "title": "正答率（Correctness）",
+        "rank": 0
+      },
+      {
+        "title": "推論時スケーリング（Test-Time Scaling）",
+        "rank": 3
+      }
+    ]
+  },
+  {
+    "query": "エスカレーション",
+    "independent": [
+      {
+        "key": "reference/glossary:エスカレーションescalation:1218",
+        "title": "エスカレーション（Escalation）",
+        "url": "/reference/glossary/#%E3%82%A8%E3%82%B9%E3%82%AB%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3escalation"
+      }
+    ],
+    "other": [
+      {
+        "title": "エスカレーション（Escalation）",
+        "rank": 0
+      }
+    ]
+  },
+  {
+    "query": "検索対象制御",
+    "independent": [],
+    "other": []
+  },
+  {
+    "query": "メタデータ",
+    "independent": [
+      {
+        "key": "reference/glossary:メタデータmetadata:1187",
+        "title": "メタデータ（Metadata）",
+        "url": "/reference/glossary/#%E3%83%A1%E3%82%BF%E3%83%87%E3%83%BC%E3%82%BFmetadata"
+      }
+    ],
+    "other": [
+      {
+        "title": "メタデータ（Metadata）",
+        "rank": 0
+      },
+      {
+        "title": "Web App Manifest（Manifest）",
+        "rank": 3
+      }
+    ]
+  },
+  {
+    "query": "回答許可",
+    "independent": [],
+    "other": []
+  },
+  {
+    "query": "PoC",
+    "independent": [
+      {
+        "key": "reference/glossary:概念実証proof-of-conceptpoc:283",
+        "title": "概念実証（Proof of Concept／PoC）",
+        "url": "/reference/glossary/#%E6%A6%82%E5%BF%B5%E5%AE%9F%E8%A8%BCproof-of-conceptpoc"
+      }
+    ],
+    "other": [
+      {
+        "title": "概念実証（Proof of Concept／PoC）",
+        "rank": 0
+      },
+      {
+        "title": "エポック（Epoch）",
+        "rank": 2
+      }
+    ]
+  },
+  {
+    "query": "RAG",
+    "independent": [
+      {
+        "key": "reference/glossary:情報と根拠:16",
+        "title": "検索拡張生成（RAG）",
+        "url": "/reference/glossary/#%E6%83%85%E5%A0%B1%E3%81%A8%E6%A0%B9%E6%8B%A0"
+      },
+      {
+        "key": "reference/mathematical-reference:周辺化とragの二段階モデル:14",
+        "title": "周辺化とRAGの二段階モデル",
+        "url": "/reference/mathematical-reference/#%E5%91%A8%E8%BE%BA%E5%8C%96%E3%81%A8rag%E3%81%AE%E4%BA%8C%E6%AE%B5%E9%9A%8E%E3%83%A2%E3%83%87%E3%83%AB"
+      }
+    ],
+    "other": [
+      {
+        "title": "検索拡張生成（RAG）",
+        "rank": 0
+      },
+      {
+        "title": "周辺化とRAGの二段階モデル",
+        "rank": 0
+      }
+    ]
+  },
+  {
+    "query": "ベクトル検索",
+    "independent": [
+      {
+        "key": "reference/glossary:ベクトル検索vector-search:918",
+        "title": "ベクトル検索（Vector Search）",
+        "url": "/reference/glossary/#%E3%83%99%E3%82%AF%E3%83%88%E3%83%AB%E6%A4%9C%E7%B4%A2vector-search"
+      }
+    ],
+    "other": [
+      {
+        "title": "ベクトル検索（Vector Search）",
+        "rank": 0
+      },
+      {
+        "title": "ハイブリッド検索（Hybrid Search）",
+        "rank": 3
+      }
+    ]
+  },
+  {
+    "query": "全文検索",
+    "independent": [],
+    "other": []
+  },
+  {
+    "query": "チャンク",
+    "independent": [
+      {
+        "key": "reference/glossary:チャンクchunk:916",
+        "title": "チャンク（Chunk）",
+        "url": "/reference/glossary/#%E3%83%81%E3%83%A3%E3%83%B3%E3%82%AFchunk"
+      }
+    ],
+    "other": [
+      {
+        "title": "チャンク（Chunk）",
+        "rank": 0
+      }
+    ]
+  },
+  {
+    "query": "テナント",
+    "independent": [],
+    "other": []
+  },
+  {
+    "query": "プロンプトインジェクション",
+    "independent": [
+      {
+        "key": "reference/glossary:プロンプトインジェクションprompt-injection:898",
+        "title": "プロンプトインジェクション（Prompt Injection）",
+        "url": "/reference/glossary/#%E3%83%97%E3%83%AD%E3%83%B3%E3%83%97%E3%83%88%E3%82%A4%E3%83%B3%E3%82%B8%E3%82%A7%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3prompt-injection"
+      }
+    ],
+    "other": [
+      {
+        "title": "プロンプトインジェクション（Prompt Injection）",
+        "rank": 0
+      },
+      {
+        "title": "間接プロンプトインジェクション（Indirect Prompt Injection）",
+        "rank": 2
+      }
+    ]
+  },
+  {
+    "query": "冪等性",
+    "independent": [
+      {
+        "key": "reference/glossary:冪等性idempotency:701",
+        "title": "冪等性（Idempotency）",
+        "url": "/reference/glossary/#%E5%86%AA%E7%AD%89%E6%80%A7idempotency"
+      }
+    ],
+    "other": [
+      {
+        "title": "冪等性（Idempotency）",
+        "rank": 0
+      }
+    ]
+  },
+  {
+    "query": "差分移行",
+    "independent": [],
+    "other": []
+  },
+  {
+    "query": "切戻し",
+    "independent": [],
+    "other": []
+  },
+  {
+    "query": "ロールバック",
+    "independent": [
+      {
+        "key": "reference/glossary:検証と制御:23",
+        "title": "ロールバック（Rollback）",
+        "url": "/reference/glossary/#%E6%A4%9C%E8%A8%BC%E3%81%A8%E5%88%B6%E5%BE%A1"
+      }
+    ],
+    "other": [
+      {
+        "title": "ロールバック（Rollback）",
+        "rank": 0
+      }
+    ]
+  },
+  {
+    "query": "バッチ処理",
+    "independent": [
+      {
+        "key": "reference/glossary:バッチ処理batching:161",
+        "title": "バッチ処理（Batching）",
+        "url": "/reference/glossary/#%E3%83%90%E3%83%83%E3%83%81%E5%87%A6%E7%90%86batching"
+      }
+    ],
+    "other": [
+      {
+        "title": "バッチ処理（Batching）",
+        "rank": 0
+      }
+    ]
+  },
+  {
+    "query": "再試行",
+    "independent": [],
+    "other": [
+      {
+        "title": "オーケストレーター（Orchestrator）",
+        "rank": 3
+      },
+      {
+        "title": "指数バックオフ（Exponential Backoff）",
+        "rank": 3
+      }
+    ]
+  },
+  {
+    "query": "監査ログ",
+    "independent": [
+      {
+        "key": "reference/glossary:監査ログaudit-log:820",
+        "title": "監査ログ（Audit Log）",
+        "url": "/reference/glossary/#%E7%9B%A3%E6%9F%BB%E3%83%AD%E3%82%B0audit-log"
+      }
+    ],
+    "other": [
+      {
+        "title": "監査ログ（Audit Log）",
+        "rank": 0
+      }
+    ]
+  },
+  {
+    "query": "承認",
+    "independent": [
+      {
+        "key": "reference/glossary:検証と制御:20",
+        "title": "承認（Approval）",
+        "url": "/reference/glossary/#%E6%A4%9C%E8%A8%BC%E3%81%A8%E5%88%B6%E5%BE%A1"
+      },
+      {
+        "key": "reference/responsibility-state-model:判断検証承認実行:6",
+        "title": "機械検証",
+        "url": "/reference/responsibility-state-model/#%E5%88%A4%E6%96%AD%E6%A4%9C%E8%A8%BC%E6%89%BF%E8%AA%8D%E5%AE%9F%E8%A1%8C"
+      },
+      {
+        "key": "reference/responsibility-state-model:判断検証承認実行:8",
+        "title": "承認",
+        "url": "/reference/responsibility-state-model/#%E5%88%A4%E6%96%AD%E6%A4%9C%E8%A8%BC%E6%89%BF%E8%AA%8D%E5%AE%9F%E8%A1%8C"
+      }
+    ],
+    "other": [
+      {
+        "title": "承認（Approval）",
+        "rank": 0
+      },
+      {
+        "title": "機械検証",
+        "rank": 0
+      }
+    ]
+  },
+  {
+    "query": "責任分界",
+    "independent": [],
+    "other": []
+  }
+]

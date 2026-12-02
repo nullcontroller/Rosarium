@@ -1,0 +1,68 @@
+{
+  "measuredAt": "2026-12-02T09:46:45.198Z",
+  "sourceItems": 1369,
+  "browser": "Windows Chrome headless",
+  "conditions": "Synthetic repeated FAQ, unique keys and IDs; existing renderer/styles. Single render per condition; not full app navigation or physical smartphone.",
+  "rows": [
+    {
+      "width": 1440,
+      "items": 1500,
+      "serverRenderMs": 6.1889999999999645,
+      "htmlBytes": 1318775,
+      "parseAndLayoutMs": 207,
+      "dom": 20205,
+      "height": 269147.1875,
+      "jsHeapBytes": 8630364
+    },
+    {
+      "width": 1440,
+      "items": 3000,
+      "serverRenderMs": 7.996399999999994,
+      "htmlBytes": 2589218,
+      "parseAndLayoutMs": 309.7000000178814,
+      "dom": 39194,
+      "height": 537709.5625,
+      "jsHeapBytes": 13845286
+    },
+    {
+      "width": 1440,
+      "items": 5000,
+      "serverRenderMs": 13.339399999999841,
+      "htmlBytes": 4154368,
+      "parseAndLayoutMs": 544.3000000119209,
+      "dom": 61566,
+      "height": 892276.875,
+      "jsHeapBytes": 12499012
+    },
+    {
+      "width": 390,
+      "items": 1500,
+      "serverRenderMs": 5.264800000000832,
+      "htmlBytes": 1318775,
+      "parseAndLayoutMs": 260.09999999403954,
+      "dom": 20205,
+      "height": 287621.46875,
+      "jsHeapBytes": 8620128
+    },
+    {
+      "width": 390,
+      "items": 3000,
+      "serverRenderMs": 8.124700000000303,
+      "htmlBytes": 2589218,
+      "parseAndLayoutMs": 499.80000001192093,
+      "dom": 39194,
+      "height": 572878.875,
+      "jsHeapBytes": 8995220
+    },
+    {
+      "width": 390,
+      "items": 5000,
+      "serverRenderMs": 13.091300000000047,
+      "htmlBytes": 4154368,
+      "parseAndLayoutMs": 676.1999999880791,
+      "dom": 61566,
+      "height": 944376.875,
+      "jsHeapBytes": 12495960
+    }
+  ]
+}

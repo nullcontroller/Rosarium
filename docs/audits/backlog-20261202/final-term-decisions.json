@@ -1,0 +1,114 @@
+[
+  {
+    "category": "business",
+    "title": "質問応答（Question Answering; QA）",
+    "definition": "質問に対応する答えを返す処理や業務。顧客サポートの事例では、質問と参照資料を対応付けて回答する用途を指す。同じ略語QAでも、品質保証（Quality Assurance）とは意味が異なる。",
+    "source": "/cases/customer-support-ai-dx/knowledge-design/",
+    "reason": "現行事例の読解に必要な独立定義"
+  },
+  {
+    "category": "computer-science",
+    "title": "デバイスドライバー（Device Driver; デバイスドライバ）",
+    "definition": "OSやアプリケーションと機器の間で、機器固有の操作やデータの受渡しを担うソフトウェア。対応するOS、機器、版の組合せを確認する。",
+    "source": "https://learn.microsoft.com/en-us/windows-hardware/drivers/gettingstarted/what-is-a-driver-",
+    "reason": "現行事例の読解に必要な独立定義"
+  },
+  {
+    "category": "computer-science",
+    "title": "複合機（Multifunction Printer; MFP）",
+    "definition": "印刷、複写、読み取りなど複数の機能を統合した機器。搭載機能や設定方法は機種により異なり、問い合わせへの回答では機種と利用条件の特定が必要になる。",
+    "source": "/cases/design-studies/inquiry-analysis/",
+    "reason": "現行事例の読解に必要な独立定義"
+  },
+  {
+    "category": "business",
+    "title": "機種（Product Model; モデル名）",
+    "definition": "製品の仕様や構成を識別するための区分。顧客サポートでは回答の適用対象を絞る情報となる。同一機種でも、ファームウェアの版や設定により条件が異なる場合がある。",
+    "source": "/cases/customer-support-ai-dx/knowledge-design/",
+    "reason": "現行事例の読解に必要な独立定義"
+  },
+  {
+    "category": "software",
+    "title": "版数（Version Number; バージョン番号）",
+    "definition": "ソフトウェアや文書の版を識別する番号・文字列。製品、資料、検索索引など、何の版かを明示し、対応する版の組合せを管理する。",
+    "source": "/cases/design-studies/document-lifecycle/",
+    "reason": "現行事例の読解に必要な独立定義"
+  },
+  {
+    "category": "requirements",
+    "title": "適用条件（Applicability Conditions）",
+    "definition": "定義、手順、回答、設計を利用できる対象と前提の組合せ。対象製品、版、状態、権限など、判断に必要な条件を明記する。",
+    "source": "/cases/customer-support-ai-dx/knowledge-design/",
+    "reason": "現行事例の読解に必要な独立定義"
+  },
+  {
+    "category": "business",
+    "title": "原本（Source Document; 一次文書）",
+    "definition": "情報を抽出・変換する際の元となる文書。検索用の分割データや索引と区別し、出典、版、管理主体を追跡できるようにする。正本として承認された文書かどうかは、別途管理上の位置付けを確認する。",
+    "source": "/cases/design-studies/document-lifecycle/",
+    "reason": "現行事例の読解に必要な独立定義"
+  },
+  {
+    "category": "network",
+    "title": "無線LAN（Wireless LAN; WLAN）",
+    "definition": "無線通信を使って一定の範囲内の端末を接続するローカルネットワーク。IEEE 802.11系列が広く使われる。Wi-Fiは対応製品間の相互接続性などに関わる認証・ブランドであり、無線LANという分類と区別する。",
+    "source": "https://www.ieee802.org/11/",
+    "reason": "現行事例の読解に必要な独立定義"
+  },
+  {
+    "category": "network",
+    "title": "SSID（Service Set Identifier）",
+    "definition": "IEEE 802.11の無線LANでサービスセットを識別する値。利用者にはネットワーク名として表示されることが多い。接続先を選ぶ情報であり、接続を認証するパスワードとは役割が異なる。",
+    "source": "https://learn.microsoft.com/en-us/windows/win32/nativewifi/dot11-ssid",
+    "reason": "現行事例の読解に必要な独立定義"
+  },
+  {
+    "category": "computer-science",
+    "title": "USB（Universal Serial Bus）",
+    "definition": "コンピューターと周辺機器を接続し、データ転送や給電を行うための規格群。端子の形状、対応する転送方式、給電能力を分けて確認する。",
+    "source": "https://www.usb.org/documents",
+    "reason": "現行事例の読解に必要な独立定義"
+  },
+  {
+    "category": "computer-science",
+    "title": "ファームウェア（Firmware）",
+    "definition": "機器の基本動作や制御を担うソフトウェア。更新により動作条件が変わる場合があるため、問い合わせや検証では機器側の版も記録する。",
+    "source": "https://learn.microsoft.com/en-us/windows-hardware/drivers/install/updating-device-firmware-using-windows-update",
+    "reason": "現行事例の読解に必要な独立定義"
+  },
+  {
+    "category": "software",
+    "title": "共有ライブラリ（Shared Library）",
+    "definition": "複数のプログラムやモジュールから利用できる形で提供するコードの集合。実行時に読み込む方式では、呼出し規約、対応する版、初期化・終了処理、資源の所有者を合わせる必要がある。",
+    "source": "/cases/ai-technical-investigation/shared-library-investigation/",
+    "reason": "現行事例の読解に必要な独立定義"
+  },
+  {
+    "category": "software",
+    "title": "ZIP（ZIP Archive; ZIPファイル）",
+    "definition": "複数のファイルとその管理情報を一つにまとめるアーカイブ形式。圧縮方法を選べる。バックアップでは形式上の読取りに加え、必要なファイルがそろっているか、内容が整合するかを確認する。",
+    "source": "https://docs.python.org/3/library/zipfile.html",
+    "reason": "現行事例の読解に必要な独立定義"
+  },
+  {
+    "category": "business",
+    "title": "自己解決率（Self-service Resolution Rate）",
+    "definition": "対象とする問い合わせのうち、定めた条件に従い利用者自身で解決した件数の割合。分母の対象範囲、解決の確認方法、集計期間を定める。回答を表示した回数だけで解決件数を代用すると、実際の解決と乖離し得る。",
+    "source": "/cases/customer-support-ai-dx/poc-effect-evaluation/",
+    "reason": "現行事例の読解に必要な独立定義"
+  },
+  {
+    "category": "statistics",
+    "title": "パーセントポイント（Percentage Point; 百分率の差）",
+    "definition": "百分率で表した二つの値の差を示す単位。例えば60%から75%への変化は15パーセントポイントの増加であり、元の値に対する増加率は25%となる。",
+    "source": "/cases/customer-support-ai-dx/poc-effect-evaluation/",
+    "reason": "現行事例の読解に必要な独立定義"
+  },
+  {
+    "category": "operations",
+    "title": "完全化保守（Perfective Maintenance）",
+    "definition": "利用者の新たな要求や、性能・保守性などの改善に対応するためにソフトウェアを変更する保守。障害の修正や環境変化への適応と、変更の目的を区別して扱う。",
+    "source": "https://www.computer.org/education/bodies-of-knowledge/software-engineering",
+    "reason": "現行事例の読解に必要な独立定義"
+  }
+]

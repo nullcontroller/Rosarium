@@ -1,0 +1,25 @@
+{
+  "method": "メモリ上だけの属性除去比較。実装案の機能互換性・有効性を保証しない。原稿・生成HTMLは変更しない",
+  "rows": [
+    {
+      "name": "original",
+      "raw": 748704,
+      "gzip": 137253
+    },
+    {
+      "name": "withoutStaticResultKey",
+      "raw": 638022,
+      "gzip": 123260
+    },
+    {
+      "name": "withoutStaticResultKeyAndDoc",
+      "raw": 571974,
+      "gzip": 121276
+    },
+    {
+      "name": "withoutFaqsForAttribution",
+      "raw": 31074,
+      "gzip": 9811
+    }
+  ]
+}

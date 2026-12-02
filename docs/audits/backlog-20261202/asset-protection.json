@@ -1,0 +1,29 @@
+{
+  "base": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+  "uiCommit": "0e7e732d6e12b4fc8fb53c3be8ab973f9deee30a",
+  "checked": 115,
+  "changed": [],
+  "scope": "現行原稿。Git差分では全原稿157中glossaryのみ変更。PWA/IndexedDB/GA4/更新履歴は未変更",
+  "ui": [
+    {
+      "file": "src/components/KnowledgeMap.astro",
+      "sha256": "bcccf4fc90dcad83dfc727dd024d7e68643c9142c372c45fe832c667d1d1b45f",
+      "matchesStagedSource": true
+    },
+    {
+      "file": "src/components/SeriesIndex.astro",
+      "sha256": "9f25c14f8a8fe39c6435e185a263ec598daac47e6f183ee0f594493b69c1a3c6",
+      "matchesStagedSource": true
+    },
+    {
+      "file": "src/pages/about.astro",
+      "sha256": "b8db01a70f027ac0aca18d7041e6a73127bd3ae34ab4ed34d3101e376ce160c9",
+      "matchesStagedSource": true
+    },
+    {
+      "file": "src/pages/cases.astro",
+      "sha256": "945f991e6ee3b98fbac1d1c5c05ecac65c1625e4b21c10372ce6e0e5dc93fd2c",
+      "matchesStagedSource": true
+    }
+  ]
+}

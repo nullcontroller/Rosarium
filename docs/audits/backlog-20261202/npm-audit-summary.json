@@ -1,0 +1,353 @@
+{
+  "measuredAt": "2026-12-02T09:14:12.558Z",
+  "metadata": {
+    "vulnerabilities": {
+      "info": 0,
+      "low": 4,
+      "moderate": 3,
+      "high": 5,
+      "critical": 0,
+      "total": 12
+    },
+    "dependencies": {
+      "prod": 406,
+      "dev": 22,
+      "optional": 110,
+      "peer": 0,
+      "peerOptional": 0,
+      "total": 530
+    }
+  },
+  "affected": [
+    {
+      "name": "astro",
+      "severity": "moderate",
+      "direct": true,
+      "range": "<=7.4.6",
+      "fixAvailable": true,
+      "nodes": [
+        "node_modules/astro"
+      ],
+      "advisories": [
+        {
+          "title": "Astro: XSS via attribute injection in dynamic tag names",
+          "url": "https://github.com/advisories/GHSA-mh32-jxcr-mh9f",
+          "range": "<=7.4.4"
+        },
+        {
+          "title": "Astro: Image endpoint in @astrojs/node can read files from a case-variant sibling of the output directory on case-sensitive filesystems",
+          "url": "https://github.com/advisories/GHSA-r3h5-4585-7x3w",
+          "range": ">=5.14.3 <=7.4.6"
+        }
+      ]
+    },
+    {
+      "name": "fast-uri",
+      "severity": "moderate",
+      "direct": false,
+      "range": "3.0.0 - 3.1.8",
+      "fixAvailable": true,
+      "nodes": [
+        "node_modules/fast-uri"
+      ],
+      "advisories": [
+        {
+          "title": "fast-uri vulnerable to URI scheme spoofing via percent-encoded scheme decoding",
+          "url": "https://github.com/advisories/GHSA-w74x-v6f9-j3xg",
+          "range": ">=3.0.0 <3.1.9"
+        },
+        {
+          "title": "fast-uri vulnerable to improper path equivalence in relative reference normalization",
+          "url": "https://github.com/advisories/GHSA-xhq7-xmqj-769h",
+          "range": ">=3.0.0 <3.1.9"
+        },
+        {
+          "title": "fast-uri vulnerable to host confusion via unchecked WHATWG host canonicalization",
+          "url": "https://github.com/advisories/GHSA-wjr9-j795-jxcr",
+          "range": ">=3.1.3 <3.1.9"
+        },
+        {
+          "title": "fast-uri vulnerable to scheme injection via an unescaped first-segment colon in suffix references",
+          "url": "https://github.com/advisories/GHSA-333x-w4r6-6crp",
+          "range": ">=3.0.0 <3.1.9"
+        }
+      ]
+    },
+    {
+      "name": "katex",
+      "severity": "low",
+      "direct": false,
+      "range": "0.11.0 - 0.18.1",
+      "fixAvailable": {
+        "name": "rehype-katex",
+        "version": "1.2.0",
+        "isSemVerMajor": true
+      },
+      "nodes": [
+        "node_modules/micromark-extension-math/node_modules/katex",
+        "node_modules/rehype-katex/node_modules/katex"
+      ],
+      "advisories": [
+        {
+          "title": "KaTeX: Existing prototype pollution can bypass trust restrictions",
+          "url": "https://github.com/advisories/GHSA-238p-pmpm-9mq7",
+          "range": ">=0.11.0 <0.18.2"
+        }
+      ]
+    },
+    {
+      "name": "micromark-extension-math",
+      "severity": "low",
+      "direct": false,
+      "range": "*",
+      "fixAvailable": {
+        "name": "remark-math",
+        "version": "3.0.1",
+        "isSemVerMajor": true
+      },
+      "nodes": [
+        "node_modules/micromark-extension-math"
+      ],
+      "advisories": [
+        "katex"
+      ]
+    },
+    {
+      "name": "rehype-katex",
+      "severity": "low",
+      "direct": true,
+      "range": ">=2.0.0",
+      "fixAvailable": {
+        "name": "rehype-katex",
+        "version": "1.2.0",
+        "isSemVerMajor": true
+      },
+      "nodes": [
+        "node_modules/rehype-katex"
+      ],
+      "advisories": [
+        "katex"
+      ]
+    },
+    {
+      "name": "remark-math",
+      "severity": "low",
+      "direct": true,
+      "range": ">=4.0.0",
+      "fixAvailable": {
+        "name": "remark-math",
+        "version": "3.0.1",
+        "isSemVerMajor": true
+      },
+      "nodes": [
+        "node_modules/remark-math"
+      ],
+      "advisories": [
+        "micromark-extension-math"
+      ]
+    },
+    {
+      "name": "sharp",
+      "severity": "high",
+      "direct": false,
+      "range": "<0.35.5",
+      "fixAvailable": true,
+      "nodes": [
+        "node_modules/sharp"
+      ],
+      "advisories": [
+        {
+          "title": "sharp : Vulnerability in librsvg dependency CVE-2026-96889",
+          "url": "https://github.com/advisories/GHSA-wq5f-xc86-pv6w",
+          "range": "<0.35.5"
+        }
+      ]
+    },
+    {
+      "name": "smol-toml",
+      "severity": "moderate",
+      "direct": false,
+      "range": "<=1.8.0",
+      "fixAvailable": true,
+      "nodes": [
+        "node_modules/smol-toml"
+      ],
+      "advisories": [
+        {
+          "title": "smol-toml: Quadratic-time parse() from parseKey rescanning to end of document on each key line",
+          "url": "https://github.com/advisories/GHSA-r4xh-jqrq-34v2",
+          "range": "<=1.8.0"
+        }
+      ]
+    },
+    {
+      "name": "source-map-js",
+      "severity": "high",
+      "direct": false,
+      "range": "1.0.0 - 1.2.1",
+      "fixAvailable": true,
+      "nodes": [
+        "node_modules/source-map-js"
+      ],
+      "advisories": [
+        {
+          "title": "source-map-js allows event-loop denial of service through indexed source-map section offsets",
+          "url": "https://github.com/advisories/GHSA-68fv-2mgg-jv7q",
+          "range": ">=1.0.0 <1.2.2"
+        }
+      ]
+    },
+    {
+      "name": "undici",
+      "severity": "high",
+      "direct": false,
+      "range": "7.0.0 - 7.30.0 || 8.0.0 - 8.12.1",
+      "fixAvailable": true,
+      "nodes": [
+        "node_modules/cheerio/node_modules/undici",
+        "node_modules/undici"
+      ],
+      "advisories": [
+        {
+          "title": "undici vulnerable to Denial of Service via unbounded memory in the EventSource parser",
+          "url": "https://github.com/advisories/GHSA-4qv8-2p9j-2685",
+          "range": ">=8.0.0 <8.12.2"
+        },
+        {
+          "title": "undici vulnerable to Denial of Service via unbounded memory in the EventSource parser",
+          "url": "https://github.com/advisories/GHSA-4qv8-2p9j-2685",
+          "range": ">=7.0.0 <7.30.1"
+        },
+        {
+          "title": "undici vulnerable to Subresource Integrity bypass via non-lowercase algorithm tokens",
+          "url": "https://github.com/advisories/GHSA-f72v-6w45-q472",
+          "range": ">=8.0.0 <8.12.2"
+        },
+        {
+          "title": "undici vulnerable to Subresource Integrity bypass via non-lowercase algorithm tokens",
+          "url": "https://github.com/advisories/GHSA-f72v-6w45-q472",
+          "range": ">=7.15.0 <7.30.1"
+        },
+        {
+          "title": "undici vulnerable to Denial of Service via unhandled error on excessive content-encodings",
+          "url": "https://github.com/advisories/GHSA-xjj6-f33q-929c",
+          "range": ">=8.0.0 <8.12.2"
+        },
+        {
+          "title": "undici vulnerable to Denial of Service via unhandled error on excessive content-encodings",
+          "url": "https://github.com/advisories/GHSA-xjj6-f33q-929c",
+          "range": ">=7.18.0 <7.30.1"
+        },
+        {
+          "title": "undici vulnerable to cache poisoning and cross-user disclosure via cross-origin redirects",
+          "url": "https://github.com/advisories/GHSA-4w7w-5xrc-9h26",
+          "range": ">=8.0.0 <8.12.2"
+        },
+        {
+          "title": "undici vulnerable to cache poisoning and cross-user disclosure via cross-origin redirects",
+          "url": "https://github.com/advisories/GHSA-4w7w-5xrc-9h26",
+          "range": ">=7.0.0 <7.30.1"
+        },
+        {
+          "title": "undici vulnerable to TLS certificate validation bypass via dropped tls options in Agent",
+          "url": "https://github.com/advisories/GHSA-2m5v-pch6-74hx",
+          "range": ">=8.0.0 <8.12.2"
+        },
+        {
+          "title": "undici vulnerable to TLS certificate validation bypass via dropped tls options in Agent",
+          "url": "https://github.com/advisories/GHSA-2m5v-pch6-74hx",
+          "range": ">=7.0.0 <7.30.1"
+        },
+        {
+          "title": "undici vulnerable to Denial of Service via TLS 1.2 certificate-changing renegotiation",
+          "url": "https://github.com/advisories/GHSA-qrxm-fqhp-jwvm",
+          "range": ">=8.0.0 <8.12.2"
+        },
+        {
+          "title": "undici vulnerable to Denial of Service via TLS 1.2 certificate-changing renegotiation",
+          "url": "https://github.com/advisories/GHSA-qrxm-fqhp-jwvm",
+          "range": ">=7.0.0 <7.30.1"
+        },
+        {
+          "title": "undici WebSocket client vulnerable to Denial of Service via unbounded automatic PONG buffering",
+          "url": "https://github.com/advisories/GHSA-9fm3-97px-rjf6",
+          "range": ">=8.0.0 <8.12.2"
+        },
+        {
+          "title": "undici WebSocket client vulnerable to Denial of Service via unbounded automatic PONG buffering",
+          "url": "https://github.com/advisories/GHSA-9fm3-97px-rjf6",
+          "range": ">=7.0.0 <7.30.1"
+        },
+        {
+          "title": "undici vulnerable to Denial of Service via unhandled exception in the decompress interceptor",
+          "url": "https://github.com/advisories/GHSA-55wc-3pg8-jfw6",
+          "range": ">=8.0.0 <8.12.2"
+        },
+        {
+          "title": "undici vulnerable to Denial of Service via unhandled exception in the decompress interceptor",
+          "url": "https://github.com/advisories/GHSA-55wc-3pg8-jfw6",
+          "range": ">=7.15.0 <7.30.1"
+        }
+      ]
+    },
+    {
+      "name": "vite",
+      "severity": "high",
+      "direct": false,
+      "range": "8.3.0 - 8.3.2",
+      "fixAvailable": true,
+      "nodes": [
+        "node_modules/vite"
+      ],
+      "advisories": [
+        {
+          "title": "launch-editor: escapeCmdArgs() omits % escaping on Windows",
+          "url": "https://github.com/advisories/GHSA-698v-4r3x-3vcv",
+          "range": ">=8.3.0 <=8.3.2"
+        },
+        {
+          "title": "launch-editor: Editor CLI flag misinterpretation causing arbitrary command execution for some editors",
+          "url": "https://github.com/advisories/GHSA-r825-w8mm-5pxw",
+          "range": ">=8.3.0 <=8.3.2"
+        },
+        {
+          "title": "launch-editor: `fs.existsSync()` existence check can be bypassed on Windows",
+          "url": "https://github.com/advisories/GHSA-587h-7wmj-h5pm",
+          "range": ">=8.3.0 <=8.3.2"
+        },
+        {
+          "title": "Vite: Cross origin script execution through Vite custom middleware",
+          "url": "https://github.com/advisories/GHSA-9jrq-w75r-8gcw",
+          "range": ">=8.3.0 <=8.3.2"
+        },
+        {
+          "title": "Vite: Files outside `server.fs.allow` could be served when project paths match system paths on non-Windows machine",
+          "url": "https://github.com/advisories/GHSA-rq7h-c2jc-7f22",
+          "range": ">=8.3.0 <=8.3.2"
+        },
+        {
+          "title": "Vite: First 4 bytes of files outside of `server.fs` setting is exposed by `?vite-wasm-instance`",
+          "url": "https://github.com/advisories/GHSA-vfpm-58rq-9qcg",
+          "range": ">=8.3.0 <=8.3.2"
+        }
+      ]
+    },
+    {
+      "name": "zod",
+      "severity": "high",
+      "direct": false,
+      "range": "<4.6.6",
+      "fixAvailable": true,
+      "nodes": [
+        "node_modules/zod"
+      ],
+      "advisories": [
+        {
+          "title": "Zod can exhaust memory while validating oversized constrained collections",
+          "url": "https://github.com/advisories/GHSA-mrhx-c7xc-m3w5",
+          "range": "<4.6.6"
+        }
+      ]
+    }
+  ]
+}

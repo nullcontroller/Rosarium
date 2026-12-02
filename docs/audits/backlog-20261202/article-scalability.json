@@ -1,0 +1,35 @@
+{
+  "measuredAt": "2026-12-02T09:37:46.691Z",
+  "node": "v24.15.0",
+  "conditions": "Synthetic repetitive Japanese text; one indexing run per size; no Astro build, no user data, not production traffic",
+  "fixtureRoot": "scalability-1796204252634",
+  "rows": [
+    {
+      "articles": 500,
+      "articleBodyCharacters": 2280,
+      "generationMs": 151.6207,
+      "sourceBytes": 3519170,
+      "indexMs": 2188.493,
+      "indexBytes": 795014,
+      "exitCode": 0
+    },
+    {
+      "articles": 1000,
+      "articleBodyCharacters": 2280,
+      "generationMs": 394.37260000000015,
+      "sourceBytes": 7038670,
+      "indexMs": 2536.8236,
+      "indexBytes": 1012619,
+      "exitCode": 0
+    },
+    {
+      "articles": 3000,
+      "articleBodyCharacters": 2280,
+      "generationMs": 1532.8890000000001,
+      "sourceBytes": 21122670,
+      "indexMs": 6575.3615,
+      "indexBytes": 1883385,
+      "exitCode": 0
+    }
+  ]
+}

@@ -1,0 +1,373 @@
+{
+  "added": 61,
+  "terms": [
+    {
+      "title": "Windows（Microsoft Windows）",
+      "category": "computer-science",
+      "source": "https://learn.microsoft.com/en-us/windows/",
+      "reason": "現行事例の理解に必要な独立定義を補う"
+    },
+    {
+      "title": "Android（アンドロイド）",
+      "category": "computer-science",
+      "source": "https://source.android.com/docs/setup/about",
+      "reason": "現行事例の理解に必要な独立定義を補う"
+    },
+    {
+      "title": "Word（Microsoft Word）",
+      "category": "business",
+      "source": "https://support.microsoft.com/ja-jp/word",
+      "reason": "現行事例の理解に必要な独立定義を補う"
+    },
+    {
+      "title": "ChatGPT（チャットジーピーティー）",
+      "category": "gen-ai",
+      "source": "https://openai.com/index/chatgpt/",
+      "reason": "現行事例の理解に必要な独立定義を補う"
+    },
+    {
+      "title": "GPT（Generative Pre-trained Transformer）",
+      "category": "gen-ai",
+      "source": "https://cdn.openai.com/research-covers/language-unsupervised/language_understanding_paper.pdf",
+      "reason": "現行事例の理解に必要な独立定義を補う"
+    },
+    {
+      "title": "Microsoft 365 Copilot（マイクロソフト365コパイロット）",
+      "category": "gen-ai",
+      "source": "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-overview",
+      "reason": "現行事例の理解に必要な独立定義を補う"
+    },
+    {
+      "title": "CRA（Cyber Resilience Act; サイバーレジリエンス法）",
+      "category": "security",
+      "source": "https://digital-strategy.ec.europa.eu/en/policies/cra-summary",
+      "reason": "現行事例の理解に必要な独立定義を補う"
+    },
+    {
+      "title": "MD5（Message-Digest Algorithm 5）",
+      "category": "security",
+      "source": "https://www.rfc-editor.org/rfc/rfc6151",
+      "reason": "現行事例の理解に必要な独立定義を補う"
+    },
+    {
+      "title": "Windowsレジストリ（Windows Registry; レジストリ）",
+      "category": "computer-science",
+      "source": "https://learn.microsoft.com/en-us/windows/win32/sysinfo/registry",
+      "reason": "現行事例の理解に必要な独立定義を補う"
+    },
+    {
+      "title": "ユーザープロファイル（User Profile）",
+      "category": "computer-science",
+      "source": "https://learn.microsoft.com/en-us/windows/win32/shell/user-profiles",
+      "reason": "現行事例の理解に必要な独立定義を補う"
+    },
+    {
+      "title": "平文（Plaintext）",
+      "category": "security",
+      "source": "https://csrc.nist.gov/glossary/term/plaintext",
+      "reason": "現行事例の理解に必要な独立定義を補う"
+    },
+    {
+      "title": "暗号の復号（Decryption; 復号）",
+      "category": "security",
+      "source": "https://csrc.nist.gov/glossary/term/decryption",
+      "reason": "現行事例の理解に必要な独立定義を補う"
+    },
+    {
+      "title": "資格情報（Credential; Credentials）",
+      "category": "security",
+      "source": "https://csrc.nist.gov/glossary/term/credential",
+      "reason": "現行事例の理解に必要な独立定義を補う"
+    },
+    {
+      "title": "正常系（Normal Path; Happy Path）",
+      "category": "quality",
+      "source": "/cases/three-ai-maintenance/implementation-design/",
+      "reason": "現行事例の理解に必要な独立定義を補う"
+    },
+    {
+      "title": "異常系（Exceptional Path; Error Path）",
+      "category": "quality",
+      "source": "/cases/three-ai-maintenance/structuring-failure-handling/",
+      "reason": "現行事例の理解に必要な独立定義を補う"
+    },
+    {
+      "title": "安全停止（Safe Stop）",
+      "category": "software",
+      "source": "/cases/three-ai-maintenance/structuring-failure-handling/",
+      "reason": "現行事例の理解に必要な独立定義を補う"
+    },
+    {
+      "title": "クラッシュ（Program Crash; 異常終了）",
+      "category": "computer-science",
+      "source": "https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/",
+      "reason": "現行事例の理解に必要な独立定義を補う"
+    },
+    {
+      "title": "メモリダンプ（Memory Dump; クラッシュダンプ; ダンプ）",
+      "category": "computer-science",
+      "source": "https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/",
+      "reason": "現行事例の理解に必要な独立定義を補う"
+    },
+    {
+      "title": "デバッグシンボル（Debug Symbol; シンボル）",
+      "category": "computer-science",
+      "source": "https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/symbols",
+      "reason": "現行事例の理解に必要な独立定義を補う"
+    },
+    {
+      "title": "逆アセンブル（Disassembly）",
+      "category": "computer-science",
+      "source": "https://learn.microsoft.com/en-us/cpp/build/reference/disasm?view=msvc-170",
+      "reason": "現行事例の理解に必要な独立定義を補う"
+    },
+    {
+      "title": "未定義動作（Undefined Behavior; UB）",
+      "category": "computer-science",
+      "source": "https://eel.is/c++draft/intro.defs",
+      "reason": "現行事例の理解に必要な独立定義を補う"
+    },
+    {
+      "title": "再現条件（Reproduction Conditions）",
+      "category": "quality",
+      "source": "/cases/ai-technical-investigation/background/",
+      "reason": "現行事例の理解に必要な独立定義を補う"
+    },
+    {
+      "title": "切り分け（Fault Isolation; 切分け）",
+      "category": "quality",
+      "source": "/cases/ai-technical-investigation/investigation-scope/",
+      "reason": "現行事例の理解に必要な独立定義を補う"
+    },
+    {
+      "title": "仮説検証（Hypothesis Validation）",
+      "category": "quality",
+      "source": "/cases/ai-technical-investigation/reusable-method/",
+      "reason": "現行事例の理解に必要な独立定義を補う"
+    },
+    {
+      "title": "ステージング（Staging; ステージング環境）",
+      "category": "operations",
+      "source": "/cases/asset-management-app-a-architecture/review-and-quality/",
+      "reason": "現行事例の理解に必要な独立定義を補う"
+    },
+    {
+      "title": "終値（Closing Price）",
+      "category": "business",
+      "source": "https://www.j-flec.go.jp/links/jikan/word/021.html",
+      "reason": "現行事例の理解に必要な独立定義を補う"
+    },
+    {
+      "title": "為替レート（Foreign Exchange Rate; Exchange Rate）",
+      "category": "business",
+      "source": "/cases/asset-management-app-a-architecture/market-data/",
+      "reason": "現行事例の理解に必要な独立定義を補う"
+    },
+    {
+      "title": "資産評価（Asset Valuation）",
+      "category": "business",
+      "source": "/cases/asset-management-app-a-architecture/requirements/",
+      "reason": "現行事例の理解に必要な独立定義を補う"
+    },
+    {
+      "title": "キャッシュフロー（Cash Flow; 資金収支）",
+      "category": "business",
+      "source": "/cases/asset-management-app-a-architecture/cashflow-and-input/",
+      "reason": "現行事例の理解に必要な独立定義を補う"
+    },
+    {
+      "title": "固定額と変動額（Fixed Amount; Variable Amount）",
+      "category": "business",
+      "source": "/cases/asset-management-app-a-architecture/cashflow-and-input/",
+      "reason": "現行事例の理解に必要な独立定義を補う"
+    },
+    {
+      "title": "長期資産予測（Asset Projection）",
+      "category": "business",
+      "source": "/cases/asset-management-app-a-architecture/requirements/",
+      "reason": "現行事例の理解に必要な独立定義を補う"
+    },
+    {
+      "title": "バックアップ世代（Backup Generation; バックアップの世代管理）",
+      "category": "operations",
+      "source": "/cases/asset-management-app-a-architecture/backup-and-recovery/",
+      "reason": "現行事例の理解に必要な独立定義を補う"
+    },
+    {
+      "title": "自己解決（Self-service Resolution）",
+      "category": "business",
+      "source": "/cases/customer-support-ai-dx/why-ai/",
+      "reason": "現行事例の理解に必要な独立定義を補う"
+    },
+    {
+      "title": "一次対応（First-line Support）",
+      "category": "business",
+      "source": "/cases/customer-support-ai-dx/human-handoff/",
+      "reason": "現行事例の理解に必要な独立定義を補う"
+    },
+    {
+      "title": "顧客サポート（Customer Support; カスタマーサポート）",
+      "category": "business",
+      "source": "/cases/customer-support-ai-dx/executive-summary/",
+      "reason": "現行事例の理解に必要な独立定義を補う"
+    },
+    {
+      "title": "問い合わせ（Customer Inquiry; Inquiry）",
+      "category": "business",
+      "source": "/cases/customer-support-ai-dx/why-ai/",
+      "reason": "現行事例の理解に必要な独立定義を補う"
+    },
+    {
+      "title": "検索対象制御（Retrieval Scope Control）",
+      "category": "architecture",
+      "source": "/cases/customer-support-ai-dx/design-principles/",
+      "reason": "現行事例の理解に必要な独立定義を補う"
+    },
+    {
+      "title": "回答許可（Answer Authorization）",
+      "category": "architecture",
+      "source": "/cases/customer-support-ai-dx/design-principles/",
+      "reason": "現行事例の理解に必要な独立定義を補う"
+    },
+    {
+      "title": "全文検索（Full-text Search; FTS）",
+      "category": "database",
+      "source": "https://www.postgresql.org/docs/current/textsearch-intro.html",
+      "reason": "現行事例の理解に必要な独立定義を補う"
+    },
+    {
+      "title": "テナント（Tenant）",
+      "category": "architecture",
+      "source": "/cases/design-studies/rag-security/",
+      "reason": "現行事例の理解に必要な独立定義を補う"
+    },
+    {
+      "title": "差分移行（Incremental Migration; 差分データ移行）",
+      "category": "operations",
+      "source": "/cases/design-studies/data-migration/",
+      "reason": "現行事例の理解に必要な独立定義を補う"
+    },
+    {
+      "title": "再試行（Retry）",
+      "category": "operations",
+      "source": "/cases/design-studies/metadata-batch/",
+      "reason": "現行事例の理解に必要な独立定義を補う"
+    },
+    {
+      "title": "責任分界（Responsibility Boundary; 責任境界）",
+      "category": "governance",
+      "source": "/reference/responsibility-state-model/",
+      "reason": "現行事例の理解に必要な独立定義を補う"
+    },
+    {
+      "title": "アクセス違反（Access Violation）",
+      "category": "computer-science",
+      "source": "https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/",
+      "reason": "現行事例の理解に必要な独立定義を補う"
+    },
+    {
+      "title": "ポインタ（Pointer）",
+      "category": "computer-science",
+      "source": "https://learn.microsoft.com/en-us/cpp/cpp/raw-pointers?view=msvc-170",
+      "reason": "現行事例の理解に必要な独立定義を補う"
+    },
+    {
+      "title": "メンバ変数（Member Variable; Data Member; データメンバ）",
+      "category": "software",
+      "source": "https://learn.microsoft.com/en-us/cpp/cpp/classes-and-structs-cpp?view=msvc-170",
+      "reason": "現行事例の理解に必要な独立定義を補う"
+    },
+    {
+      "title": "ロック（Lock）",
+      "category": "software",
+      "source": "https://learn.microsoft.com/en-us/windows/win32/sync/synchronization-objects",
+      "reason": "現行事例の理解に必要な独立定義を補う"
+    },
+    {
+      "title": "同期オブジェクト（Synchronization Object）",
+      "category": "computer-science",
+      "source": "https://learn.microsoft.com/en-us/windows/win32/sync/synchronization-objects",
+      "reason": "現行事例の理解に必要な独立定義を補う"
+    },
+    {
+      "title": "初期化（Initialization）",
+      "category": "software",
+      "source": "https://eel.is/c++draft/dcl.init",
+      "reason": "現行事例の理解に必要な独立定義を補う"
+    },
+    {
+      "title": "メモリ解放（Memory Deallocation）",
+      "category": "computer-science",
+      "source": "https://eel.is/c++draft/basic.stc.dynamic.deallocation",
+      "reason": "現行事例の理解に必要な独立定義を補う"
+    },
+    {
+      "title": "オブジェクト寿命（Object Lifetime）",
+      "category": "computer-science",
+      "source": "https://eel.is/c++draft/basic.life",
+      "reason": "現行事例の理解に必要な独立定義を補う"
+    },
+    {
+      "title": "二重解放（Double Free）",
+      "category": "security",
+      "source": "https://cwe.mitre.org/data/definitions/415.html",
+      "reason": "現行事例の理解に必要な独立定義を補う"
+    },
+    {
+      "title": "解放後使用（Use After Free; UAF）",
+      "category": "security",
+      "source": "https://cwe.mitre.org/data/definitions/416.html",
+      "reason": "現行事例の理解に必要な独立定義を補う"
+    },
+    {
+      "title": "スイムレーン（Swimlane）",
+      "category": "business",
+      "source": "/cases/ai-technical-investigation/crash-resolution/",
+      "reason": "現行事例の理解に必要な独立定義を補う"
+    },
+    {
+      "title": "工数（Effort）",
+      "category": "project",
+      "source": "/cases/ai-technical-investigation/findings-and-evaluation/",
+      "reason": "現行事例の理解に必要な独立定義を補う"
+    },
+    {
+      "title": "人日（Person-day）",
+      "category": "project",
+      "source": "/cases/ai-technical-investigation/memory-leak-investigation/",
+      "reason": "現行事例の理解に必要な独立定義を補う"
+    },
+    {
+      "title": "工期（Duration; 開発期間）",
+      "category": "project",
+      "source": "/cases/asset-management-app-a-architecture/development-management/",
+      "reason": "現行事例の理解に必要な独立定義を補う"
+    },
+    {
+      "title": "有人対応（Human-assisted Support）",
+      "category": "business",
+      "source": "/cases/customer-support-ai-dx/human-handoff/",
+      "reason": "現行事例の理解に必要な独立定義を補う"
+    },
+    {
+      "title": "引継ぎ（Handoff; ハンドオフ）",
+      "category": "business",
+      "source": "/cases/customer-support-ai-dx/human-handoff/",
+      "reason": "現行事例の理解に必要な独立定義を補う"
+    },
+    {
+      "title": "観測事実（Observation; 観測）",
+      "category": "quality",
+      "source": "/cases/ai-technical-investigation/reusable-method/",
+      "reason": "現行事例の理解に必要な独立定義を補う"
+    },
+    {
+      "title": "版間差分（Version Diff; バージョン差分）",
+      "category": "software",
+      "source": "/cases/ai-technical-investigation/memory-leak-investigation/",
+      "reason": "現行事例の理解に必要な独立定義を補う"
+    }
+  ],
+  "aliases": 4,
+  "oldHeadingAnchorsPreserved": 3
+}

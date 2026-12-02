@@ -5,7 +5,7 @@ layer: reference
 kind: principle
 section: foundations
 status: stable
-last_updated: "2026-11-29"
+last_updated: "2026-12-02"
 order: 10
 tags: [用語, AI Design]
 updated_at: "2026-09-22"
@@ -68,7 +68,7 @@ publication_date_basis: fallback
 |<!-- reference-category: governance -->承認（Approval）|権限者が指定した対象・版・条件で採用や実行を許可する行為|
 |<!-- reference-category: quality -->ガードレール（Guardrail）|入力・生成・検査・実行などの段階に設ける制約や制御|
 |<!-- reference-category: quality -->人間参加型の制御（Human in the Loop; HITL）|条件に応じて人間へ判断・承認・例外処理を戻す構成|
-|<!-- reference-category: operations; tags: quality -->ロールバック（Rollback）|実行後の変更を以前の状態へ戻す処理。戻せる範囲と残る影響を定める|
+|<!-- reference-category: operations; tags: quality -->ロールバック（Rollback; 切戻し; 切り戻し）|実行後の変更を以前の状態へ戻す処理。戻せる範囲と残る影響を定める|
 
 VerificationとValidationは[NASA Systems Engineering Handbookの定義](https://www.nasa.gov/reference/2-0-fundamentals-of-systems-engineering/)に沿ったシステム工学の意味を基本とする。一方、JSON Schema等の「validation」は形式への適合検査を指す用法であり、業務目的への妥当性確認まで含まない。記事を読む際は、何を対象に何を確認したかを併せて読む。役割と状態の定義は[責任境界・状態モデル](/reference/responsibility-state-model/)にまとめる。
 
@@ -1693,7 +1693,9 @@ Transformerでは主に各位置へ適用する非線形変換部分を指す。
 
 <!-- reference-category: strategy -->
 
-### アウトソーシング（Outsourcing）
+<span id="アウトソーシングoutsourcing"></span>
+
+### アウトソーシング（Outsourcing; 外部委託）
 
 業務の実施を外部組織へ委託すること。委託側に残る管理責任も定める。
 
@@ -3840,7 +3842,9 @@ OSなどが実行中の処理を中断し、別の処理へ資源を割り当て
 
 <!-- reference-category: computer-science -->
 
-### スタック領域（Call Stack）
+<span id="スタック領域call-stack"></span>
+
+### スタック領域（Call Stack; コールスタック）
 
 関数呼出しの戻り先や局所状態などを積み重ねて保持する領域。
 
@@ -7751,9 +7755,11 @@ AIの開発・利用の目的、責任、権限、リスクなどを管理する
 
 <!-- reference-category: quality -->
 
-### ストレス試験（Stress Testing）
+<span id="ストレス試験stress-testing"></span>
 
-通常の想定を超える負荷や制約を与え、限界と異常時の挙動を調べる試験。
+### ストレス試験（Stress Testing; ストレステスト）
+
+通常の想定を超える負荷や制約を与え、限界と異常時の挙動を調べる試験。資産管理の条件比較では、仮定した不利な価格変動等の影響を確認する。システムの性能試験と金融上の条件比較では、対象と評価基準を分ける。[金融分野での原則](https://www.bis.org/publications/201810-guidelines-stress-testing-principles)も参照。
 
 
 <!-- reference-category: quality -->
@@ -9266,6 +9272,532 @@ Unicodeの符号位置を、一から四バイトで表す符号化方式。
 
 
 <!-- reference-category: computer-science -->
+
+<!-- reference-category: computer-science -->
+
+### Python（パイソン）
+
+可読性の高い構文と豊富な標準ライブラリを備えた汎用プログラミング言語。モジュールによる機能分割を支え、自動化、Web処理、データ処理などに用いる。言語そのものと、追加導入する外部パッケージは区別する。[Pythonチュートリアル](https://docs.python.org/3/tutorial/appetite.html)を参照。
+
+<!-- reference-category: web; tags: software -->
+
+### ThreadingHTTPServer（スレッド型HTTPサーバー）
+
+Python標準ライブラリの `http.server` にある、要求をスレッドで処理するHTTPサーバークラス。ブラウザーが事前に接続を開く場合にも対応しやすい。標準実装のセキュリティ検査は基本的な範囲に限られるため、公開範囲や認証などを含む利用条件の検討が必要になる。[Python公式仕様](https://docs.python.org/3/library/http.server.html)を参照。
+
+<!-- reference-category: network; tags: security -->
+
+### Tailscale（テイルスケール）
+
+WireGuardを基盤として端末間の暗号化通信を構成するネットワークサービス。認証された端末や利用者をネットワークへ参加させ、アクセス方針に応じて通信を制御する。接続経路の制御と、接続先アプリの認可は別の責務となる。[公式説明](https://tailscale.com/docs/concepts/what-is-tailscale)を参照。
+
+### Tailscale Serve（テイルスケール・サーブ）
+
+端末内のHTTPサービスやファイルなどを、Tailscaleネットワーク内へ提供する機能。ローカルサービスへのリバースプロキシとして利用できる。インターネット全体への公開を行うFunnelとは公開範囲が異なる。[公式仕様](https://tailscale.com/docs/reference/tailscale-cli/serve)を参照。
+
+<!-- reference-category: gen-ai; tags: software -->
+
+### Codex（コーデックス）
+
+OpenAIが提供するソフトウェア開発支援のAIエージェント。コードの作成、レビュー、修正などを支援する。作業可能な範囲は実行環境や付与された権限に依存し、成果物の受入基準と確認手順は利用者が定める。[公式説明](https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan)を参照。
+
+<!-- reference-category: security; tags: software -->
+
+### CNG（Cryptography API: Next Generation）
+
+Windowsで暗号処理や鍵の保存・取得などを扱うAPI群。従来のCryptoAPIを置き換える拡張可能な構成を持つ。特定の暗号アルゴリズムの名称ではなく、アプリケーションが暗号機能を利用するための基盤を指す。[Microsoft公式資料](https://learn.microsoft.com/en-us/windows/win32/seccng/about-cng)を参照。
+
+### DPAPI（Data Protection API）
+
+Windowsが提供するデータ保護用API。通常はデータを暗号化した利用者のログオン資格情報と端末を利用して復号を制御する。指定する保護範囲や実行アカウントによって復号条件が変わるため、バックアップやアカウント変更時には復旧条件の確認が必要になる。[CryptProtectDataの仕様](https://learn.microsoft.com/en-us/windows/win32/api/dpapi/nf-dpapi-cryptprotectdata)を参照。
+
+<!-- reference-category: business; tags: software -->
+
+### Excel（Microsoft Excel）
+
+Microsoftの表計算ソフトウェア。セルへ入力した値と数式を使った計算、表の整理、集計や分析などを行う。業務での運用方法と製品の機能は区別して考える。[公式ヘルプ](https://support.microsoft.com/ja-jp/excel/)を参照。
+
+<!-- reference-category: gen-ai; tags: software -->
+
+### GitHub Copilot（ギットハブ・コパイロット）
+
+コードの作成・理解・レビューなどを支援するGitHubのAIアシスタント。開発環境やリポジトリの文脈を使って作業を支援する。他のCopilotという名称の製品とは区別する。[公式説明](https://docs.github.com/en/copilot/get-started/about-github-copilot)を参照。
+
+<!-- reference-category: business -->
+
+### 基準価額（Net Asset Value per Unit; NAV）
+
+投資信託の純資産総額を総口数で割り、表示する口数単位に換算した価額。1口当たりか1万口当たりかなどの単位を確認して保有数量と対応させる。購入時の価額や将来の売却価額とは区別する。[資産運用業協会の説明](https://www.imaj.or.jp/special/toushin-qa100/basic/)を参照。
+
+### 資産配分（Asset Allocation; アセット・アロケーション）
+
+株式、債券、現金など、資産の種類ごとに保有する割合を定めること。目標とする配分と、価格変動や入出金を反映した実績の配分を区別する。[国民年金基金連合会の用語集](https://www.npfa.or.jp/org/property/glossary.html)を参照。
+
+### リバランス（Rebalancing）
+
+価格変動などで変化した資産の構成割合を、定めた目標や許容範囲へ調整すること。売買だけでなく入出金の配分変更も調整手段となる。実施条件や費用を含む運用ルールと、割合を計算する処理は別に定める。[国民年金基金連合会の用語集](https://www.npfa.or.jp/org/property/glossary.html)を参照。
+
+<!-- reference-category: computer-science -->
+
+### Windows（Microsoft Windows）
+
+Microsoftが提供するOSの系列。プロセス、ファイル、入出力、利用者の環境などを管理し、アプリケーションの実行基盤となる。個々の版や構成によって利用できる機能は異なる。 [根拠資料](https://learn.microsoft.com/en-us/windows/)。
+
+<!-- reference-category: computer-science -->
+
+### Android（アンドロイド）
+
+スマートフォンなどの端末で使われるOS。Android Open Source Projectはその基盤となるソースコードと文書を公開している。端末に搭載される機能や追加サービスと、基盤のOSは区別する。 [根拠資料](https://source.android.com/docs/setup/about)。
+
+<!-- reference-category: business -->
+
+### Word（Microsoft Word）
+
+Microsoftの文書作成ソフトウェア。見出し、段落、表などを使って文書を編集・整形する。ファイル形式を変換する場合は、文書の意味と、見た目の書式の保全を分けて確認する。 [根拠資料](https://support.microsoft.com/ja-jp/word)。
+
+<!-- reference-category: gen-ai -->
+
+### ChatGPT（チャットジーピーティー）
+
+OpenAIが提供する対話型の生成AIサービス。利用者からの入力と対話の文脈に応じて応答する。基盤モデルの名称や系列を指すGPTと、サービスとしてのChatGPTは区別する。 [根拠資料](https://openai.com/index/chatgpt/)。
+
+<!-- reference-category: gen-ai -->
+
+### GPT（Generative Pre-trained Transformer）
+
+Transformerを用い、生成的な事前学習を行う言語モデルの系列・名称。初期の研究では、大量のテキストによる言語モデルの事前学習を下流タスクへ転用した。対話サービスのChatGPTそのものの名称とは区別する。 [根拠資料](https://cdn.openai.com/research-covers/language-unsupervised/language_understanding_paper.pdf)。
+
+<!-- reference-category: gen-ai -->
+
+### Microsoft 365 Copilot（マイクロソフト365コパイロット）
+
+Microsoft 365のアプリや業務情報と連携し、文書作成・要約などを支援するAI機能。参照できる情報や動作範囲は権限・設定・利用形態に依存する。コード開発支援のGitHub Copilotとは別の製品である。 [根拠資料](https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-overview)。
+
+<!-- reference-category: security -->
+
+### CRA（Cyber Resilience Act; サイバーレジリエンス法）
+
+EU市場に提供されるデジタル要素を持つ製品について、サイバーセキュリティの要件を定めるEU規則。製品のライフサイクルと脆弱性対応を扱う。対象製品・提供者の区分や適用時点は規則に照らして確認する。 [根拠資料](https://digital-strategy.ec.europa.eu/en/policies/cra-summary)。
+
+<!-- reference-category: security -->
+
+### MD5（Message-Digest Algorithm 5）
+
+入力から128ビットのダイジェストを生成するハッシュアルゴリズム。暗号化と復号を行う方式とは異なる。衝突耐性に問題があり、攻撃者による改ざんを防ぐ用途では適切な方式を選び直す必要がある。 [根拠資料](https://www.rfc-editor.org/rfc/rfc6151)。
+
+<!-- reference-category: computer-science -->
+
+### Windowsレジストリ（Windows Registry; レジストリ）
+
+Windowsやアプリケーションの構成情報を、キーと値の階層として格納・参照する仕組み。保存先が同じでも、表示設定と資格情報などでは重要度や復旧方法が異なる。 [根拠資料](https://learn.microsoft.com/en-us/windows/win32/sysinfo/registry)。
+
+<!-- reference-category: computer-science -->
+
+### ユーザープロファイル（User Profile）
+
+OSやアプリが利用者ごとに保持する設定やファイル等の環境。利用者アカウントの識別と、その利用環境を構成する情報は分けて扱う。 [根拠資料](https://learn.microsoft.com/en-us/windows/win32/shell/user-profiles)。
+
+<!-- reference-category: security -->
+
+### 平文（Plaintext）
+
+暗号化の入力、または復号によって得られる元のデータ。文章として人間が読める情報に限らず、バイナリデータも含む。 [根拠資料](https://csrc.nist.gov/glossary/term/plaintext)。
+
+<!-- reference-category: security -->
+
+### 暗号の復号（Decryption; 復号）
+
+暗号文を、適切な鍵と方式を使って元のデータへ戻す処理。文字コードの変換や、言語モデルがトークン列を生成するデコードとは対象が異なる。 [根拠資料](https://csrc.nist.gov/glossary/term/decryption)。
+
+<!-- reference-category: security -->
+
+### 資格情報（Credential; Credentials）
+
+利用者やシステムの認証などに使う情報。パスワード、証明書に対応する鍵、トークン等がある。識別子だけの情報と秘密に保つべき認証材料を区別し、権限と保管方法を定める。 [根拠資料](https://csrc.nist.gov/glossary/term/credential)。
+
+<!-- reference-category: quality -->
+
+### 正常系（Normal Path; Happy Path）
+
+想定した前提条件と入力の下で、処理が仕様どおりに完了する経路。どの条件を正常とみなすかは、対象の仕様やAPI契約に基づいて定める。 [根拠資料](/cases/three-ai-maintenance/implementation-design/)。
+
+<!-- reference-category: quality -->
+
+### 異常系（Exceptional Path; Error Path）
+
+入力不備、資源不足、外部処理失敗など、通常の完了条件を満たさない場合の処理経路。検出、停止、再試行、復旧、利用者への案内を条件に対応付ける。 [根拠資料](/cases/three-ai-maintenance/structuring-failure-handling/)。
+
+<!-- reference-category: software -->
+
+### 安全停止（Safe Stop）
+
+危険な後続処理へ進まないよう、定めた状態や境界で処理を止める設計・動作。何を停止し、何を保全し、どう再開するかを仕様で明確にする。 [根拠資料](/cases/three-ai-maintenance/structuring-failure-handling/)。
+
+<!-- reference-category: computer-science -->
+
+### クラッシュ（Program Crash; 異常終了）
+
+プログラムが処理を継続できず、予期せず終了するなどの現象。観測した停止箇所や例外を手掛かりに、原因を作った処理とその影響を調べる。 [根拠資料](https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/)。
+
+<!-- reference-category: computer-science -->
+
+### メモリダンプ（Memory Dump; クラッシュダンプ; ダンプ）
+
+ある時点のメモリや実行状態を記録したデータ。異常終了時に取得するクラッシュダンプはその一種で、設定によって含まれる領域や情報量が異なる。 [根拠資料](https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/)。
+
+<!-- reference-category: computer-science -->
+
+### デバッグシンボル（Debug Symbol; シンボル）
+
+実行ファイル内のアドレス等を、関数名・変数名・型などへ対応付けるための情報。調査対象のバイナリと適合する版を使用する。数学記号の意味でのシンボルとは区別する。 [根拠資料](https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/symbols)。
+
+<!-- reference-category: computer-science -->
+
+### 逆アセンブル（Disassembly）
+
+機械語の命令列を、アセンブリ言語の表記へ変換して調べること。元の高水準言語のソースコードをそのまま復元する処理とは異なる。 [根拠資料](https://learn.microsoft.com/en-us/cpp/build/reference/disasm?view=msvc-170)。
+
+<!-- reference-category: computer-science -->
+
+### 未定義動作（Undefined Behavior; UB）
+
+言語仕様が実行結果の要件を定めない動作。特定環境で一度動作した結果から、他の条件でも同じ結果になると推論できない。 [根拠資料](https://eel.is/c++draft/intro.defs)。
+
+<!-- reference-category: quality -->
+
+### 再現条件（Reproduction Conditions）
+
+対象の現象を再び観測するために揃える、版、入力、操作順序、環境などの条件。調査では、条件を記録して変更前後の結果を比較する。 [根拠資料](/cases/ai-technical-investigation/background/)。
+
+<!-- reference-category: quality -->
+
+### 切り分け（Fault Isolation; 切分け）
+
+条件や構成要素を分けて比較し、問題に関係する範囲を絞る調査。変えた条件と観測結果を対応付け、未検証の候補と確認できた原因を区別する。 [根拠資料](/cases/ai-technical-investigation/investigation-scope/)。
+
+<!-- reference-category: quality -->
+
+### 仮説検証（Hypothesis Validation）
+
+考えた説明や原因候補について、観測・試験・コード等との照合で成立範囲を確かめること。統計的な仮説検定は、明示した確率モデルの下で行う別の手続である。 [根拠資料](/cases/ai-technical-investigation/reusable-method/)。
+
+<!-- reference-category: operations -->
+
+### ステージング（Staging; ステージング環境）
+
+本番反映前の変更を、実際に動作する状態で確認・受入評価するための環境。常設か一時設置か、データ・接続先・設定をどう本番から分離するかは運用で定める。 [根拠資料](/cases/asset-management-app-a-architecture/review-and-quality/)。
+
+<!-- reference-category: business -->
+
+### 終値（Closing Price）
+
+ある取引日に最後に売買が成立した価格。価格情報を利用するときは、対象市場と取引日、提供元が定める集計範囲を合わせて確認する。 [根拠資料](https://www.j-flec.go.jp/links/jikan/word/021.html)。
+
+<!-- reference-category: business -->
+
+### 為替レート（Foreign Exchange Rate; Exchange Rate）
+
+一方の通貨を他方の通貨へ換算する比率。どの通貨を何単位として示すか、基準日時、参照値か実際の取引条件かを明確にする。 [根拠資料](/cases/asset-management-app-a-architecture/market-data/)。
+
+<!-- reference-category: business -->
+
+### 資産評価（Asset Valuation）
+
+基準日時と評価方法に従い、資産の価値を金額として見積もること。事例では、保有数量、価格の表示単位、為替を対応付けて評価する。 [根拠資料](/cases/asset-management-app-a-architecture/requirements/)。
+
+<!-- reference-category: business -->
+
+### キャッシュフロー（Cash Flow; 資金収支）
+
+対象期間における資金の流入と流出。収益・費用の計上と、実際の資金移動は時点が異なる場合がある。予定の入出金と確定した実績も分けて管理する。 [根拠資料](/cases/asset-management-app-a-architecture/cashflow-and-input/)。
+
+<!-- reference-category: business -->
+
+### 固定額と変動額（Fixed Amount; Variable Amount）
+
+収支入力の文脈で、事前に額を登録して繰り返し使う部分を固定額、対象期間の実額を確認して入力する部分を変動額と呼ぶ。経済学で生産量との関係を表す固定費・変動費とは分類の目的が異なる。 [根拠資料](/cases/asset-management-app-a-architecture/cashflow-and-input/)。
+
+<!-- reference-category: business -->
+
+### 長期資産予測（Asset Projection）
+
+利回り、入出金、期間などの仮定を置いて、将来の資産額を計算する条件比較。相場の将来価格を推定する予測モデルと区別し、結果と仮定を一緒に読む。 [根拠資料](/cases/asset-management-app-a-architecture/requirements/)。
+
+<!-- reference-category: operations -->
+
+### バックアップ世代（Backup Generation; バックアップの世代管理）
+
+異なる保存時点のバックアップを識別して保持する単位。保持数や期限、保存の検証、古い世代を整理する条件を定め、利用できる復旧元を保つ。 [根拠資料](/cases/asset-management-app-a-architecture/backup-and-recovery/)。
+
+<!-- reference-category: business -->
+
+### 自己解決（Self-service Resolution）
+
+顧客がFAQ・案内・自動応答等を利用し、担当者による対応を受けずに問題を解消すること。案内の閲覧や回答提示と、解決を確認できた件数を分けて評価する。 [根拠資料](/cases/customer-support-ai-dx/why-ai/)。
+
+<!-- reference-category: business -->
+
+### 一次対応（First-line Support）
+
+問い合わせを受け付け、必要な情報の収集や初期確認、定型的な案内などを行う対応。専門判断や追加調査へ引き継ぐ境界を業務として定める。 [根拠資料](/cases/customer-support-ai-dx/human-handoff/)。
+
+<!-- reference-category: business -->
+
+### 顧客サポート（Customer Support; カスタマーサポート）
+
+製品・サービスの利用に伴う顧客の質問や問題へ対応し、利用や解決を支援する業務。回答、初期調査、専門担当者への引継ぎなどを含み、担当範囲を明確にする。 [根拠資料](/cases/customer-support-ai-dx/executive-summary/)。
+
+<!-- reference-category: business -->
+
+### 問い合わせ（Customer Inquiry; Inquiry）
+
+顧客等からの質問、依頼、問題報告。業務分析では、受付単位、重複、再開、分類変更等の数え方を定め、件数と対応工数を対応付ける。 [根拠資料](/cases/customer-support-ai-dx/why-ai/)。
+
+<!-- reference-category: architecture -->
+
+### 検索対象制御（Retrieval Scope Control）
+
+本サイトのRAG設計で、機種、版、承認状態などの条件により、検索を実行する対象集合を限定すること。候補の順位付けや、取得後の回答許可とは別の責務である。 [根拠資料](/cases/customer-support-ai-dx/design-principles/)。
+
+<!-- reference-category: architecture -->
+
+### 回答許可（Answer Authorization）
+
+本サイトのRAG設計で、取得した根拠の適用条件や承認状態などを確認し、顧客向け回答に使用できるかを判定すること。検索スコアと、回答を使用するための条件を分ける。 [根拠資料](/cases/customer-support-ai-dx/design-principles/)。
+
+<!-- reference-category: database -->
+
+### 全文検索（Full-text Search; FTS）
+
+文書の本文を対象に、検索語やその組合せに対応する文書を探す方式。語の正規化、索引化、関連性による順位付けなどを組み合わせて実装する。 [根拠資料](https://www.postgresql.org/docs/current/textsearch-intro.html)。
+
+<!-- reference-category: architecture -->
+
+### テナント（Tenant）
+
+共有するサービスや環境で、利用組織などを識別し、データ・権限の境界とする単位。その境界を実効化するため、認証、認可、検索等の各経路で識別情報を検証する。 [根拠資料](/cases/design-studies/rag-security/)。
+
+<!-- reference-category: operations -->
+
+### 差分移行（Incremental Migration; 差分データ移行）
+
+初回の移行後に生じた追加・変更・削除などを抽出し、移行先へ反映する方式。差分の範囲、順序、重複や削除の扱いを定めて整合性を確保する。 [根拠資料](/cases/design-studies/data-migration/)。
+
+<!-- reference-category: operations -->
+
+### 再試行（Retry）
+
+失敗や未完了の処理を、条件に従ってもう一度実行すること。回数、間隔、再実行の可否、同じ処理の二重反映を防ぐ方法を定める。 [根拠資料](/cases/design-studies/metadata-batch/)。
+
+<!-- reference-category: governance -->
+
+### 責任分界（Responsibility Boundary; 責任境界）
+
+判断、承認、実行、検証等について、誰がどこまで担い、どの成果物や条件で引き継ぐかを定める境界。作業の委任と、最終的な説明責任の所在を分ける。 [根拠資料](/reference/responsibility-state-model/)。
+
+<!-- reference-category: computer-science -->
+
+### アクセス違反（Access Violation）
+
+許可されないメモリの読出し、書込み、実行などで検出される例外。不正なポインタや権限、領域の状態を調べ、検出箇所と原因を作った処理を照合する。 [根拠資料](https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/)。
+
+<!-- reference-category: computer-science -->
+
+### ポインタ（Pointer）
+
+対象オブジェクトや関数などを指し示すための値や型。参照先の有効性、アクセス可能な範囲、対象の寿命を踏まえて使用する。 [根拠資料](https://learn.microsoft.com/en-us/cpp/cpp/raw-pointers?view=msvc-170)。
+
+<!-- reference-category: software -->
+
+### メンバ変数（Member Variable; Data Member; データメンバ）
+
+クラス等の構成要素として宣言され、状態を保持するデータ。個々のオブジェクトが持つものと、型全体で共有するものを区別する。 [根拠資料](https://learn.microsoft.com/en-us/cpp/cpp/classes-and-structs-cpp?view=msvc-170)。
+
+<!-- reference-category: software -->
+
+### ロック（Lock）
+
+共有資源への同時アクセスを制御するための仕組みや取得状態。排他・共有などの方式により許可する並行操作が異なる。取得、解放、所有権、破棄の条件はAPI契約に従う。 [根拠資料](https://learn.microsoft.com/en-us/windows/win32/sync/synchronization-objects)。
+
+<!-- reference-category: computer-science -->
+
+### 同期オブジェクト（Synchronization Object）
+
+スレッドやプロセスの実行順序、共有資源へのアクセスなどを調整するためのオブジェクト。Mutex、イベント、セマフォ等で、状態や所有権の扱いが異なる。 [根拠資料](https://learn.microsoft.com/en-us/windows/win32/sync/synchronization-objects)。
+
+<!-- reference-category: software -->
+
+### 初期化（Initialization）
+
+使用開始に必要な値や状態を設定する処理。ゼロ埋め、資源確保、既存状態の読込みなど、具体的な内容と成功条件は型やAPIの契約に依存する。 [根拠資料](https://eel.is/c++draft/dcl.init)。
+
+<!-- reference-category: computer-science -->
+
+### メモリ解放（Memory Deallocation）
+
+割り当てられたメモリ領域を、対応する管理機構へ返す処理。ロックの所有権を解放する操作とは対象が異なり、割当て方式に対応した手順を用いる。 [根拠資料](https://eel.is/c++draft/basic.stc.dynamic.deallocation)。
+
+<!-- reference-category: computer-science -->
+
+### オブジェクト寿命（Object Lifetime）
+
+オブジェクトが有効な対象として存在する期間。記憶域を確保している期間や、名前を参照できるスコープとは区別する。寿命が終わった対象への参照を避ける必要がある。 [根拠資料](https://eel.is/c++draft/basic.life)。
+
+<!-- reference-category: security -->
+
+### 二重解放（Double Free）
+
+同じメモリ割当てを複数回解放しようとする不具合。メモリ管理状態の破壊や異常終了につながる場合がある。 [根拠資料](https://cwe.mitre.org/data/definitions/415.html)。
+
+<!-- reference-category: security -->
+
+### 解放後使用（Use After Free; UAF）
+
+解放したメモリを、その後も有効な対象として読み書きする不具合。別の割当てへの影響や、異常終了、情報破壊等を引き起こす場合がある。 [根拠資料](https://cwe.mitre.org/data/definitions/416.html)。
+
+<!-- reference-category: business -->
+
+### スイムレーン（Swimlane）
+
+担当者や役割ごとに領域を分け、処理の流れと担当境界を表す図の形式。領域の長さを、そのまま工数や経過時間と扱わず、時間の尺度を使う場合は明示する。 [根拠資料](/cases/ai-technical-investigation/crash-resolution/)。
+
+<!-- reference-category: project -->
+
+### 工数（Effort）
+
+作業に要した、または必要と見積もる作業量。人日などの単位で人の稼働量を表す場合があり、待ち時間を含む経過期間や、複数人を含む総工数とは範囲を明確にして区別する。 [根拠資料](/cases/ai-technical-investigation/findings-and-evaluation/)。
+
+<!-- reference-category: project -->
+
+### 人日（Person-day）
+
+1人が1日稼働する作業量を基準とした工数の単位。1日当たりの時間の扱いは運用基準に従う。2人日という作業量と、2日間という経過期間は別の量である。 [根拠資料](/cases/ai-technical-investigation/memory-leak-investigation/)。
+
+<!-- reference-category: project -->
+
+### 工期（Duration; 開発期間）
+
+作業やプロジェクトの開始から完了までの期間。暦日と稼働日のどちらで測るかを定め、人の稼働量を合計する工数と区別する。 [根拠資料](/cases/asset-management-app-a-architecture/development-management/)。
+
+<!-- reference-category: business -->
+
+### 有人対応（Human-assisted Support）
+
+担当者が問い合わせの調査や判断、顧客への回答を担う対応。自動応答から移行する場合は、収集済み情報、根拠、未解決事項を引き継ぎ、確認の繰返しを抑える。 [根拠資料](/cases/customer-support-ai-dx/human-handoff/)。
+
+<!-- reference-category: business -->
+
+### 引継ぎ（Handoff; ハンドオフ）
+
+担当や工程を移す際に、必要な情報、判断、未解決事項、責任を次の担当へ受け渡すこと。受渡し物と、引受けを確認する条件を定める。 [根拠資料](/cases/customer-support-ai-dx/human-handoff/)。
+
+<!-- reference-category: quality -->
+
+### 観測事実（Observation; 観測）
+
+測定や操作、ログ等により確認した状態・結果。確認した条件と情報源を示し、その結果を説明する原因仮説や将来の予測と分けて扱う。 [根拠資料](/cases/ai-technical-investigation/reusable-method/)。
+
+<!-- reference-category: software -->
+
+### 版間差分（Version Diff; バージョン差分）
+
+二つの版の間で追加、変更、削除された内容の違い。障害調査では候補を絞る材料として使い、差分と実行時の現象の関係を検証する。 [根拠資料](/cases/ai-technical-investigation/memory-leak-investigation/)。
+
+<!-- reference-category: business -->
+
+### 質問応答（Question Answering; QA）
+
+質問に対応する答えを返す処理や業務。顧客サポートの事例では、質問と参照資料を対応付けて回答する用途を指す。同じ略語QAでも、品質保証（Quality Assurance）とは意味が異なる。 [根拠資料](/cases/customer-support-ai-dx/knowledge-design/)。
+
+<!-- reference-category: computer-science -->
+
+### デバイスドライバー（Device Driver; デバイスドライバ）
+
+OSやアプリケーションと機器の間で、機器固有の操作やデータの受渡しを担うソフトウェア。対応するOS、機器、版の組合せを確認する。 [根拠資料](https://learn.microsoft.com/en-us/windows-hardware/drivers/gettingstarted/what-is-a-driver-)。
+
+<!-- reference-category: computer-science -->
+
+### 複合機（Multifunction Printer; MFP）
+
+印刷、複写、読み取りなど複数の機能を統合した機器。搭載機能や設定方法は機種により異なり、問い合わせへの回答では機種と利用条件の特定が必要になる。 [根拠資料](/cases/design-studies/inquiry-analysis/)。
+
+<!-- reference-category: business -->
+
+### 機種（Product Model; モデル名）
+
+製品の仕様や構成を識別するための区分。顧客サポートでは回答の適用対象を絞る情報となる。同一機種でも、ファームウェアの版や設定により条件が異なる場合がある。 [根拠資料](/cases/customer-support-ai-dx/knowledge-design/)。
+
+<!-- reference-category: software -->
+
+### 版数（Version Number; バージョン番号）
+
+ソフトウェアや文書の版を識別する番号・文字列。製品、資料、検索索引など、何の版かを明示し、対応する版の組合せを管理する。 [根拠資料](/cases/design-studies/document-lifecycle/)。
+
+<!-- reference-category: requirements -->
+
+### 適用条件（Applicability Conditions）
+
+定義、手順、回答、設計を利用できる対象と前提の組合せ。対象製品、版、状態、権限など、判断に必要な条件を明記する。 [根拠資料](/cases/customer-support-ai-dx/knowledge-design/)。
+
+<!-- reference-category: business -->
+
+### 原本（Source Document; 一次文書）
+
+情報を抽出・変換する際の元となる文書。検索用の分割データや索引と区別し、出典、版、管理主体を追跡できるようにする。正本として承認された文書かどうかは、別途管理上の位置付けを確認する。 [根拠資料](/cases/design-studies/document-lifecycle/)。
+
+<!-- reference-category: network -->
+
+### 無線LAN（Wireless LAN; WLAN）
+
+無線通信を使って一定の範囲内の端末を接続するローカルネットワーク。IEEE 802.11系列が広く使われる。Wi-Fiは対応製品間の相互接続性などに関わる認証・ブランドであり、無線LANという分類と区別する。 [根拠資料](https://www.ieee802.org/11/)。
+
+<!-- reference-category: network -->
+
+### SSID（Service Set Identifier）
+
+IEEE 802.11の無線LANでサービスセットを識別する値。利用者にはネットワーク名として表示されることが多い。接続先を選ぶ情報であり、接続を認証するパスワードとは役割が異なる。 [根拠資料](https://learn.microsoft.com/en-us/windows/win32/nativewifi/dot11-ssid)。
+
+<!-- reference-category: computer-science -->
+
+### USB（Universal Serial Bus）
+
+コンピューターと周辺機器を接続し、データ転送や給電を行うための規格群。端子の形状、対応する転送方式、給電能力を分けて確認する。 [根拠資料](https://www.usb.org/documents)。
+
+<!-- reference-category: computer-science -->
+
+### ファームウェア（Firmware）
+
+機器の基本動作や制御を担うソフトウェア。更新により動作条件が変わる場合があるため、問い合わせや検証では機器側の版も記録する。 [根拠資料](https://learn.microsoft.com/en-us/windows-hardware/drivers/install/updating-device-firmware-using-windows-update)。
+
+<!-- reference-category: software -->
+
+### 共有ライブラリ（Shared Library）
+
+複数のプログラムやモジュールから利用できる形で提供するコードの集合。実行時に読み込む方式では、呼出し規約、対応する版、初期化・終了処理、資源の所有者を合わせる必要がある。 [根拠資料](/cases/ai-technical-investigation/shared-library-investigation/)。
+
+<!-- reference-category: software -->
+
+### ZIP（ZIP Archive; ZIPファイル）
+
+複数のファイルとその管理情報を一つにまとめるアーカイブ形式。圧縮方法を選べる。バックアップでは形式上の読取りに加え、必要なファイルがそろっているか、内容が整合するかを確認する。 [根拠資料](https://docs.python.org/3/library/zipfile.html)。
+
+<!-- reference-category: business -->
+
+### 自己解決率（Self-service Resolution Rate）
+
+対象とする問い合わせのうち、定めた条件に従い利用者自身で解決した件数の割合。分母の対象範囲、解決の確認方法、集計期間を定める。回答を表示した回数だけで解決件数を代用すると、実際の解決と乖離し得る。 [根拠資料](/cases/customer-support-ai-dx/poc-effect-evaluation/)。
+
+<!-- reference-category: statistics -->
+
+### パーセントポイント（Percentage Point; 百分率の差）
+
+百分率で表した二つの値の差を示す単位。例えば60%から75%への変化は15パーセントポイントの増加であり、元の値に対する増加率は25%となる。 [根拠資料](/cases/customer-support-ai-dx/poc-effect-evaluation/)。
+
+<!-- reference-category: operations -->
+
+### 完全化保守（Perfective Maintenance）
+
+利用者の新たな要求や、性能・保守性などの改善に対応するためにソフトウェアを変更する保守。障害の修正や環境変化への適応と、変更の目的を区別して扱う。 [根拠資料](https://www.computer.org/education/bodies-of-knowledge/software-engineering)。
 
 <!-- reference-structure: sources -->
 

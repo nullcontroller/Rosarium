@@ -1,0 +1,235 @@
+{
+  "measuredAt": "2026-12-02T08:59:14.277Z",
+  "method": "HTTP fetch without JavaScript/GA4; not Search Console or browser field data",
+  "rows": [
+    {
+      "path": "/",
+      "status": 200,
+      "url": "https://rosarium-tech.com/",
+      "redirected": false,
+      "elapsedMs": 416.1492,
+      "bytes": 39300,
+      "title": "Rosarium",
+      "canonical": "https://rosarium-tech.com/",
+      "robots": "index, follow",
+      "h1": [
+        "Rosarium"
+      ],
+      "description": "立林裕太朗の技術ポートフォリオ。ソフトウェア開発・保守の実務を土台に、IT戦略・企画、DX、システム設計、AI・数理の知識と、具体的な問題解決・設計判断を紹介します。",
+      "ogTitle": "Rosarium",
+      "ogImage": "https://rosarium-tech.com/og/site.png",
+      "jsonLd": 1,
+      "language": "ja",
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "cache-control": "max-age=600",
+        "content-security-policy": null,
+        "strict-transport-security": null,
+        "x-content-type-options": null,
+        "referrer-policy": null
+      }
+    },
+    {
+      "path": "/about/",
+      "status": 200,
+      "url": "https://rosarium-tech.com/about/",
+      "redirected": false,
+      "elapsedMs": 223.72180000000003,
+      "bytes": 33147,
+      "title": "Rosariumとは？ | Rosarium",
+      "canonical": "https://rosarium-tech.com/about/",
+      "robots": "index, follow",
+      "h1": [
+        "Rosariumとは？"
+      ],
+      "description": "Rosariumの目的と制作背景、扱う専門領域、コンテンツの読み方、発信・編集方針を紹介します。",
+      "ogTitle": "Rosariumとは？ | Rosarium",
+      "ogImage": "https://rosarium-tech.com/og/site.png",
+      "jsonLd": 1,
+      "language": "ja",
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "cache-control": "max-age=600",
+        "content-security-policy": null,
+        "strict-transport-security": null,
+        "x-content-type-options": null,
+        "referrer-policy": null
+      }
+    },
+    {
+      "path": "/career/",
+      "status": 200,
+      "url": "https://rosarium-tech.com/career/",
+      "redirected": false,
+      "elapsedMs": 224.86980000000005,
+      "bytes": 38744,
+      "title": "Career | 立林裕太朗のソフトウェア開発・保守とAI活用 | Rosarium",
+      "canonical": "https://rosarium-tech.com/career/",
+      "robots": "index, follow",
+      "h1": [
+        "Career"
+      ],
+      "description": "立林裕太朗の専門性、技術的バックグラウンド、代表実績と担当範囲、今後のキャリアを紹介します。詳細な経歴・資格・スキルセットはLinkedInにまとめています。",
+      "ogTitle": "Career | 立林裕太朗のソフトウェア開発・保守とAI活用 | Rosarium",
+      "ogImage": "https://rosarium-tech.com/og/career.png",
+      "jsonLd": 1,
+      "language": "ja",
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "cache-control": "max-age=600",
+        "content-security-policy": null,
+        "strict-transport-security": null,
+        "x-content-type-options": null,
+        "referrer-policy": null
+      }
+    },
+    {
+      "path": "/cases/",
+      "status": 200,
+      "url": "https://rosarium-tech.com/cases/",
+      "redirected": false,
+      "elapsedMs": 196.16729999999984,
+      "bytes": 38699,
+      "title": "事例 | Rosarium",
+      "canonical": "https://rosarium-tech.com/cases/",
+      "robots": "index, follow",
+      "h1": [
+        "事例"
+      ],
+      "description": "専門領域を横断する事例集です。実務経験の担当・判断・確認結果と、実務を起点に条件を変えた仮想設計を区別します。",
+      "ogTitle": "事例 | Rosarium",
+      "ogImage": "https://rosarium-tech.com/og/site.png",
+      "jsonLd": 1,
+      "language": "ja",
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "cache-control": "max-age=600",
+        "content-security-policy": null,
+        "strict-transport-security": null,
+        "x-content-type-options": null,
+        "referrer-policy": null
+      }
+    },
+    {
+      "path": "/reference/",
+      "status": 200,
+      "url": "https://rosarium-tech.com/reference/",
+      "redirected": false,
+      "elapsedMs": 197.21710000000007,
+      "bytes": 27392,
+      "title": "用語・数式集 | Rosarium",
+      "canonical": "https://rosarium-tech.com/reference/",
+      "robots": "index, follow",
+      "h1": [
+        "用語・数式集"
+      ],
+      "description": "用語や数式、評価の基準を、設計中に確認するための資料です。本文を読む際の前提や、判断の根拠を確かめられます。",
+      "ogTitle": "用語・数式集 | Rosarium",
+      "ogImage": "https://rosarium-tech.com/og/site.png",
+      "jsonLd": 1,
+      "language": "ja",
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "cache-control": "max-age=600",
+        "content-security-policy": null,
+        "strict-transport-security": null,
+        "x-content-type-options": null,
+        "referrer-policy": null
+      }
+    },
+    {
+      "path": "/cases/customer-support-ai-dx/",
+      "status": 200,
+      "url": "https://rosarium-tech.com/cases/customer-support-ai-dx/",
+      "redirected": false,
+      "elapsedMs": 290.0999999999999,
+      "bytes": 43936,
+      "title": "生成AI / RAGによる顧客サポートDX | Rosarium",
+      "canonical": "https://rosarium-tech.com/cases/customer-support-ai-dx/",
+      "robots": "index, follow",
+      "h1": [
+        "生成AI / RAGによる顧客サポートDX"
+      ],
+      "description": "実務に基づきRAG管理システムを新規設計・構築し、メタデータによる検索対象制御後のPoCで回答正答率72％から96％への改善を確認した事例です。本番での回答品質と業務削減効果は確認していません。",
+      "ogTitle": "生成AI / RAGによる顧客サポートDX | Rosarium",
+      "ogImage": "https://rosarium-tech.com/og/site.png",
+      "jsonLd": 1,
+      "language": "ja",
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "cache-control": "max-age=600",
+        "content-security-policy": null,
+        "strict-transport-security": null,
+        "x-content-type-options": null,
+        "referrer-policy": null
+      }
+    },
+    {
+      "path": "/cases/asset-management-app-a-architecture/",
+      "status": 200,
+      "url": "https://rosarium-tech.com/cases/asset-management-app-a-architecture/",
+      "redirected": false,
+      "elapsedMs": 236.7548999999999,
+      "bytes": 37810,
+      "title": "個人資産管理Webアプリの設計と開発 ― 低コスト・低保守負担を目指したシステム構築 | Rosarium",
+      "canonical": "https://rosarium-tech.com/cases/asset-management-app-a-architecture/",
+      "robots": "index, follow",
+      "h1": [
+        "個人資産管理Webアプリの設計と開発 ― 低コスト・低保守負担を目指したシステム構築"
+      ],
+      "description": "個人資産管理の負担を減らす目的から対応範囲・費用・保守性・セキュリティを整理し、方式と運用を決めた事例。生成AIを活用した開発管理と品質保証も扱う。",
+      "ogTitle": "個人資産管理Webアプリの設計と開発 ― 低コスト・低保守負担を目指したシステム構築 | Rosarium",
+      "ogImage": "https://rosarium-tech.com/og/site.png",
+      "jsonLd": 1,
+      "language": "ja",
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "cache-control": "max-age=600",
+        "content-security-policy": null,
+        "strict-transport-security": null,
+        "x-content-type-options": null,
+        "referrer-policy": null
+      }
+    },
+    {
+      "path": "/robots.txt",
+      "status": 200,
+      "url": "https://rosarium-tech.com/robots.txt",
+      "redirected": false,
+      "elapsedMs": 208.32759999999962,
+      "bytes": 71,
+      "title": "",
+      "h1": [],
+      "jsonLd": 0,
+      "headers": {
+        "content-type": "text/plain; charset=utf-8",
+        "cache-control": "max-age=600",
+        "content-security-policy": null,
+        "strict-transport-security": null,
+        "x-content-type-options": null,
+        "referrer-policy": null
+      },
+      "text": "User-agent: *\nAllow: /\n\nSitemap: https://rosarium-tech.com/sitemap.xml\n"
+    },
+    {
+      "path": "/sitemap.xml",
+      "status": 200,
+      "url": "https://rosarium-tech.com/sitemap.xml",
+      "redirected": false,
+      "elapsedMs": 248.9454999999998,
+      "bytes": 16990,
+      "title": "",
+      "h1": [],
+      "jsonLd": 0,
+      "headers": {
+        "content-type": "application/xml",
+        "cache-control": "max-age=600",
+        "content-security-policy": null,
+        "strict-transport-security": null,
+        "x-content-type-options": null,
+        "referrer-policy": null
+      },
+      "text": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n  <url><loc>https://rosarium-tech.com/</loc><lastmod>2026-11-29</lastmod></url>\n  <url><loc>https://rosarium-tech.com/about/</loc><lastmod>2026-11-26</lastmod></url>\n  <url><loc>https://rosarium-tech.com/ai/</loc><lastmod>2026-11-27</lastmod></url>\n  <url><loc>https://rosarium-tech.com/architecture/change-and-reevaluation/</loc><lastmod>2026-10-04</lastmod></url>\n  <url><loc>https://rosarium-tech.com/architecture/cost-latency-routing/</loc><lastmod>2026-11-27</lastmod></url>\n  <url><loc>https://rosarium-tech.com/architecture/observability-and-slo/</loc><lastmod>2026-09-28</lastmod></url>\n  <url><loc>https://rosarium-tech.com/architecture/prompts-as-interfaces/</loc><lastmod>2026-10-08</lastmod></url>\n  <url><loc>https://rosarium-tech.com/architecture/reference-architecture/</loc><lastmod>2026-10-12</lastmod></url>\n  <url><loc>https://rosarium-tech.com/architecture/requirements-to-system-method/</loc><lastmod>2026-11-26</lastmod></url>\n  <url><loc>https://rosarium-tech.com/architecture/security-threat-modeling/</loc><lastmod>2026-09-28</lastmod></url>\n  <url><loc>https://rosarium-tech.com/career/</loc><lastmod>2026-11-26</lastmod></url>\n  <url><loc>https://rosarium-tech.com/cases/</loc><lastmod>2026-11-29</lastmod></url>\n  <url><loc>https://rosarium-tech.com/cases/ai-technical-investigation/</loc><lastmod>2026-11-27</lastmod></url>\n  <url><loc>https://rosarium-tech.com/cases/ai-technical-investigation/background/</loc><lastmod>2026-11-26</lastmod></url>\n  <url><loc>https://rosarium-tech.com/cases/ai-technical-investigation/crash-resolution/</loc><lastmod>2026-11-26</lastmod></url>\n  <url><loc>https://rosarium-tech.com/cases/ai-technical-investigation/findings-and-evaluation/</loc><lastmod>2026-11-27</lastmod></url>\n  <url><loc>https://rosarium-tech.com/cases/ai-technical-investigation/initial-investigation/</loc><lastmod>2026-11-26</lastmod></url>\n  <url><loc>https://rosarium-tech.com/cases/ai-technical-investigation/investigation-input/</loc><lastmod>2026-11-26</lastmod></url>\n  <url><loc>https://rosarium-tech.com/cases/ai-technical-investigation/investigation-scope/</loc><lastmod>2026-11-26</lastmod></url>\n  <url><loc>https://rosarium-tech.com/cases/ai-technical-investigation/memory-leak-investigation/</loc><lastmod>2026-11-26</lastmod></url>\n  <url><loc>https://rosarium-tech.com/cases/ai-technical-investigation/reusable-method/</loc><lastmod>2026-11-27</lastmod></url>\n  <url><loc>https://rosarium-tech.com/cases/ai-technical-investigation/shared-library-investigation/</loc><lastmod>2026-11-26</lastmod></url>\n  <url><loc>https://rosarium-tech.com/cases/asset-management-app-a-architecture/</loc><lastmod>2026-11-29</lastmod></url>\n  <url><loc>https://rosarium-tech.com/cases/asset-management-app-a-architecture/architecture/</loc><lastmod>2026-11-29</lastmod></url>\n  <url><loc>https://rosarium-tech.com/cases/asset-management-app-a-architecture/backup-and-recovery/</loc><lastmod>2026-11-28</lastmod></url>\n  <url><loc>https://rosarium-tech.com/cases/asset-management-app-a-architecture/cashflow-and-input/</loc><lastmod>2026-11-28</lastmod></url>\n  <url><loc>https://rosarium-tech.com/cases/asset-management-app-a-architecture/development-management/</loc><lastmod>2026-11-28</lastmod></url>\n  <url><loc>https://rosarium-tech.com/cases/asset-management-app-a-architecture/market-data/</loc><lastmod>2026-11-28</lastmod></url>\n  <url><loc>https://rosarium-tech.com/cases/asset-management-app-a-architecture/requirements/</loc><lastmod>2026-11-29</lastmod></url>\n  <url><loc>https://rosarium-tech.com/cases/asset-management-app-a-architecture/review-and-quality/</loc><lastmod>2026-11-28</lastmod></url>\n  <url><loc>https://rosarium-tech.com/cases/customer-support-ai-dx/</loc><lastmod>2026-11-27</lastmod></url>\n  <url><loc>https://rosarium-tech.com/cases/customer-support-ai-dx/customer-experience/</loc><lastmod>2026-11-27</lastmod></url>\n  <url><loc>https://rosarium-tech.com/cases/customer-support-ai-dx/design-principles/</loc><lastmod>2026-11-27</lastmod></url>\n  <url><loc>https://rosarium-tech.com/cases/customer-support-ai-dx/executive-summary/</loc><lastmod>2026-11-27</lastmod></url>\n  <url><loc>https://rosarium-tech.com/cases/customer-support-ai-dx/human-handoff/</loc><lastmod>2026-11-27</lastmod></url>\n  <url><loc>https://rosarium-tech.com/cases/customer-support-ai-dx/knowledge-design/</loc><lastmod>2026-11-25</lastmod></url>\n  <url><loc>https://rosarium-tech.com/cases/customer-support-ai-dx/poc-effect-evaluation/</loc><lastmod>2026-11-24</lastmod></url>\n  <url><loc>https://rosarium-tech.com/cases/customer-support-ai-dx/poc-evaluation/</loc><lastmod>2026-11-24</lastmod></url>\n  <url><loc>https://rosarium-tech.com/cases/customer-support-ai-dx/poc-metadata-improvement/</loc><lastmod>2026-11-25</lastmod></url>\n  <url><loc>https://rosarium-tech.com/cases/customer-support-ai-dx/responsibility-boundary/</loc><lastmod>2026-11-24</lastmod></url>\n  <url><loc>https://rosarium-tech.com/cases/customer-support-ai-dx/stopping-conditions/</loc><lastmod>2026-11-25</lastmod></url>\n  <url><loc>https://rosarium-tech.com/cases/customer-support-ai-dx/why-ai/</loc><lastmod>2026-11-27</lastmod></url>\n  <url><loc>https://rosarium-tech.com/cases/design-studies/data-migration/</loc><lastmod>2026-11-25</lastmod></url>\n  <url><loc>https://rosarium-tech.com/cases/design-studies/document-lifecycle/</loc><lastmod>2026-11-27</lastmod></url>\n  <url><loc>https://rosarium-tech.com/cases/design-studies/inquiry-analysis/</loc><lastmod>2026-11-25</lastmod></url>\n  <url><loc>https://rosarium-tech.com/cases/design-studies/metadata-batch/</loc><lastmod>2026-11-25</lastmod></url>\n  <url><loc>https://rosarium-tech.com/cases/design-studies/qualification-testing/</loc><lastmod>2026-11-25</lastmod></url>\n  <url><loc>https://rosarium-tech.com/cases/design-studies/rag-security/</loc><lastmod>2026-11-25</lastmod></url>\n  <url><loc>https://rosarium-tech.com/cases/specification-debt-review/</loc><lastmod>2026-11-26</lastmod></url>\n  <url><loc>https://rosarium-tech.com/cases/system-understanding/</loc><lastmod>2026-10-04</lastmod></url>\n  <url><loc>https://rosarium-tech.com/cases/system-understanding/connecting-ui-and-internals/</loc><lastmod>2026-10-04</lastmod></url>\n  <url><loc>https://rosarium-tech.com/cases/system-understanding/human-and-ai-knowledge/</loc><lastmod>2026-10-04</lastmod></url>\n  <url><loc>https://rosarium-tech.com/cases/system-understanding/project-structure/</loc><lastmod>2026-10-04</lastmod></url>\n  <url><loc>https://rosarium-tech.com/cases/system-understanding/qa-case-study/</loc><lastmod>2026-10-04</lastmod></url>\n  <url><loc>https://rosarium-tech.com/cases/system-understanding/qa-case-study-revisited/</loc><lastmod>2026-10-04</lastmod></url>\n  <url><loc>https://rosarium-tech.com/cases/system-understanding/qa-evaluation/</loc><lastmod>2026-10-04</lastmod></url>\n  <url><loc>https://rosarium-tech.com/cases/system-understanding/qa-operations/</loc><lastmod>2026-10-04</lastmod></url>\n  <url><loc>https://rosarium-tech.com/cases/system-understanding/rag-implementation/</loc><lastmod>2026-10-04</lastmod></url>\n  <url><loc>https://rosarium-tech.com/cases/system-understanding/rag-improvement/</loc><lastmod>2026-10-04</lastmod></url>\n  <url><loc>https://rosarium-tech.com/cases/system-understanding/recovering-code-structure/</loc><lastmod>2026-10-04</lastmod></url>\n  <url><loc>https://rosarium-tech.com/cases/system-understanding/system-understanding-problems/</loc><lastmod>2026-10-04</lastmod></url>\n  <url><loc>https://rosarium-tech.com/cases/system-understanding/visualizing-process-flows/</loc><lastmod>2026-10-04</lastmod></url>\n  <url><loc>https://rosarium-tech.com/cases/three-ai-maintenance/</loc><lastmod>2026-11-27</lastmod></url>\n  <url><loc>https://rosarium-tech.com/cases/three-ai-maintenance/code-generation-and-unit-tests/</loc><lastmod>2026-09-28</lastmod></url>\n  <url><loc>https://rosarium-tech.com/cases/three-ai-maintenance/cryptography-and-failure-modes/</loc><lastmod>2026-10-04</lastmod></url>\n  <url><loc>https://rosarium-tech.com/cases/three-ai-maintenance/implementation-design/</loc><lastmod>2026-10-04</lastmod></url>\n  <url><loc>https://rosarium-tech.com/cases/three-ai-maintenance/results-and-reflections/</loc><lastmod>2026-11-27</lastmod></url>\n  <url><loc>https://rosarium-tech.com/cases/three-ai-maintenance/reviewable-specifications/</loc><lastmod>2026-09-28</lastmod></url>\n  <url><loc>https://rosarium-tech.com/cases/three-ai-maintenance/sharing-current-specifications/</loc><lastmod>2026-10-04</lastmod></url>\n  <url><loc>https://rosarium-tech.com/cases/three-ai-maintenance/structuring-failure-handling/</loc><lastmod>2026-11-27</lastmod></url>\n  <url><loc>https://rosarium-tech.com/dx/</loc><lastmod>2026-11-27</lastmod></url>\n  <url><loc>https://rosarium-tech.com/essays/ai-adoption-success-and-value/</loc><lastmod>2026-11-25</lastmod></url>\n  <url><loc>https://rosarium-tech.com/essays/ai-capability-and-organization/</loc><lastmod>2026-11-26</lastmod></url>\n  <url><loc>https://rosarium-tech.com/essays/ai-career-market/</loc><lastmod>2026-10-05</lastmod></url>\n  <url><loc>https://rosarium-tech.com/essays/ai-case-sharing-and-judgment/</loc><lastmod>2026-11-26</lastmod></url>\n  <url><loc>https://rosarium-tech.com/essays/ai-essence/</loc><lastmod>2026-11-26</lastmod></url>\n  <url><loc>https://rosarium-tech.com/essays/ai-intellectual-collaboration/</loc><lastmod>2026-11-25</lastmod></url>\n  <url><loc>https://rosarium-tech.com/essays/ai-investment-value-cost-evolution/</loc><lastmod>2026-10-30</lastmod></url>\n  <url><loc>https://rosarium-tech.com/essays/ai-operation-management-improvement/</loc><lastmod>2026-11-25</lastmod></url>\n  <url><loc>https://rosarium-tech.com/essays/ai-roles-beyond-fde/</loc><lastmod>2026-10-06</lastmod></url>\n  <url><loc>https://rosarium-tech.com/essays/ai-verification-cost-and-learning/</loc><lastmod>2026-11-25</lastmod></url>\n  <url><loc>https://rosarium-tech.com/essays/from-ai-efficiency-to-value/</loc><lastmod>2026-10-16</lastmod></url>\n  <url><loc>https://rosarium-tech.com/essays/it-strategy-and-not-building/</loc><lastmod>2026-10-08</lastmod></url>\n  <url><loc>https://rosarium-tech.com/essays/legacy-change-and-retirement/</loc><lastmod>2026-10-08</lastmod></url>\n  <url><loc>https://rosarium-tech.com/essays/rethink-work-before-ai/</loc><lastmod>2026-10-04</lastmod></url>\n  <url><loc>https://rosarium-tech.com/essays/trust-in-ai-generated-content/</loc><lastmod>2026-09-28</lastmod></url>\n  <url><loc>https://rosarium-tech.com/evaluation-hitl/code-evaluation-acceptance/</loc><lastmod>2026-10-04</lastmod></url>\n  <url><loc>https://rosarium-tech.com/evaluation-hitl/datasets-and-regression/</loc><lastmod>2026-09-28</lastmod></url>\n  <url><loc>https://rosarium-tech.com/evaluation-hitl/qa-evaluation/</loc><lastmod>2026-11-27</lastmod></url>\n  <url><loc>https://rosarium-tech.com/evaluation-hitl/responsibility-and-hitl/</loc><lastmod>2026-10-08</lastmod></url>\n  <url><loc>https://rosarium-tech.com/foundations/ai-business-design/</loc><lastmod>2026-10-08</lastmod></url>\n  <url><loc>https://rosarium-tech.com/foundations/ai-business-design/asking-versus-delegating/</loc><lastmod>2026-10-08</lastmod></url>\n  <url><loc>https://rosarium-tech.com/foundations/ai-business-design/delegation-and-responsibility/</loc><lastmod>2026-10-08</lastmod></url>\n  <url><loc>https://rosarium-tech.com/foundations/ai-business-design/evaluating-business-efficiency/</loc><lastmod>2026-10-08</lastmod></url>\n  <url><loc>https://rosarium-tech.com/foundations/ai-business-design/explainable-delegation/</loc><lastmod>2026-10-08</lastmod></url>\n  <url><loc>https://rosarium-tech.com/foundations/ai-business-design/human-judgment-capability/</loc><lastmod>2026-10-08</lastmod></url>\n  <url><loc>https://rosarium-tech.com/foundations/answer-scope/</loc><lastmod>2026-11-27</lastmod></url>\n  <url><loc>https://rosarium-tech.com/foundations/applicability-and-delegation/</loc><lastmod>2026-10-08</lastmod></url>\n  <url><loc>https://rosarium-tech.com/foundations/attention-efficiency/</loc><lastmod>2026-11-27</lastmod></url>\n  <url><loc>https://rosarium-tech.com/foundations/attention-information-flow/</loc><lastmod>2026-11-26</lastmod></url>\n  <url><loc>https://rosarium-tech.com/foundations/compute-optimal-scaling/</loc><lastmod>2026-11-27</lastmod></url>\n  <url><loc>https://rosarium-tech.com/foundations/conditional-probability/</loc><lastmod>2026-11-27</lastmod></url>\n  <url><loc>https://rosarium-tech.com/foundations/diffusion-language-models/</loc><lastmod>2026-11-26</lastmod></url>\n  <url><loc>https://rosarium-tech.com/foundations/guardrail-models/</loc><lastmod>2026-11-27</lastmod></url>\n  <url><loc>https://rosarium-tech.com/foundations/hallucination-mechanisms/</loc><lastmod>2026-11-26</lastmod></url>\n  <url><loc>https://rosarium-tech.com/foundations/in-context-learning/</loc><lastmod>2026-11-27</lastmod></url>\n  <url><loc>https://rosarium-tech.com/foundations/language-model-loss/</loc><lastmod>2026-11-26</lastmod></url>\n  <url><loc>https://rosarium-tech.com/foundations/layered-hallucination-controls/</loc><lastmod>2026-10-08</lastmod></url>\n  <url><loc>https://rosarium-tech.com/foundations/mechanistic-interpretability/</loc><lastmod>2026-11-27</lastmod></url>\n  <url><loc>https://rosarium-tech.com/foundations/mixture-of-experts/</loc><lastmod>2026-11-26</lastmod></url>\n  <url><loc>https://rosarium-tech.com/foundations/neural-symbolic-proof/</loc><lastmod>2026-11-27</lastmod></url>\n  <url><loc>https://rosarium-tech.com/foundations/policy-gradient-learning/</loc><lastmod>2026-11-26</lastmod></url>\n  <url><loc>https://rosarium-tech.com/foundations/preference-learning-dpo/</loc><lastmod>2026-11-26</lastmod></url>\n  <url><loc>https://rosarium-tech.com/foundations/speculative-decoding/</loc><lastmod>2026-11-27</lastmod></url>\n  <url><loc>https://rosarium-tech.com/foundations/state-space-sequence-models/</loc><lastmod>2026-11-27</lastmod></url>\n  <url><loc>https://rosarium-tech.com/foundations/temperature-design/</loc><lastmod>2026-11-27</lastmod></url>\n  <url><loc>https://rosarium-tech.com/foundations/test-time-compute-allocation/</loc><lastmod>2026-11-27</lastmod></url>\n  <url><loc>https://rosarium-tech.com/foundations/transformer-computational-limits/</loc><lastmod>2026-11-27</lastmod></url>\n  <url><loc>https://rosarium-tech.com/foundations/verifiable-reward-reasoning/</loc><lastmod>2026-11-26</lastmod></url>\n  <url><loc>https://rosarium-tech.com/garden-notes/</loc><lastmod>2026-11-29</lastmod></url>\n  <url><loc>https://rosarium-tech.com/knowledge-context/context-before-model-performance/</loc><lastmod>2026-11-27</lastmod></url>\n  <url><loc>https://rosarium-tech.com/knowledge-context/human-and-ai-documentation/</loc><lastmod>2026-11-27</lastmod></url>\n  <url><loc>https://rosarium-tech.com/knowledge-context/instruction-knowledge-evidence/</loc><lastmod>2026-10-04</lastmod></url>\n  <url><loc>https://rosarium-tech.com/knowledge-context/prompt-failure-modes/</loc><lastmod>2026-10-04</lastmod></url>\n  <url><loc>https://rosarium-tech.com/knowledge-context/prompt-structure/</loc><lastmod>2026-10-08</lastmod></url>\n  <url><loc>https://rosarium-tech.com/knowledge-context/qa-behavior-constraints/</loc><lastmod>2026-11-27</lastmod></url>\n  <url><loc>https://rosarium-tech.com/knowledge-context/qa-operations/</loc><lastmod>2026-11-27</lastmod></url>\n  <url><loc>https://rosarium-tech.com/planning/</loc><lastmod>2026-11-27</lastmod></url>\n  <url><loc>https://rosarium-tech.com/practices/adoption-governance/</loc><lastmod>2026-10-08</lastmod></url>\n  <url><loc>https://rosarium-tech.com/practices/education-and-capability/</loc><lastmod>2026-10-08</lastmod></url>\n  <url><loc>https://rosarium-tech.com/reference/</loc><lastmod>2026-11-29</lastmod></url>\n  <url><loc>https://rosarium-tech.com/reference/evaluation-metrics/</loc><lastmod>2026-11-29</lastmod></url>\n  <url><loc>https://rosarium-tech.com/reference/glossary/</loc><lastmod>2026-11-29</lastmod></url>\n  <url><loc>https://rosarium-tech.com/reference/mathematical-reference/</loc><lastmod>2026-11-29</lastmod></url>\n  <url><loc>https://rosarium-tech.com/reference/responsibility-state-model/</loc><lastmod>2026-11-29</lastmod></url>\n  <url><loc>https://rosarium-tech.com/sitemap/</loc><lastmod>2026-11-29</lastmod></url>\n  <url><loc>https://rosarium-tech.com/software-engineering/code-generation-models/</loc><lastmod>2026-11-27</lastmod></url>\n  <url><loc>https://rosarium-tech.com/software-engineering/code-maintenance-context/</loc><lastmod>2026-11-27</lastmod></url>\n  <url><loc>https://rosarium-tech.com/software-engineering/development-workflow/</loc><lastmod>2026-10-08</lastmod></url>\n  <url><loc>https://rosarium-tech.com/software-engineering/multi-ai-orchestration/</loc><lastmod>2026-10-08</lastmod></url>\n  <url><loc>https://rosarium-tech.com/system-design/</loc><lastmod>2026-11-27</lastmod></url>\n</urlset>\n"
+    }
+  ]
+}

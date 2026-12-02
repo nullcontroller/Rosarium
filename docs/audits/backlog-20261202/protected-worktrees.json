@@ -1,0 +1,404 @@
+[
+  {
+    "worktree": "Rosarium",
+    "head": "4439b78ce36da0d00b5446a221dedfb2070a4eff",
+    "files": [
+      {
+        "file": "docs/authoring-guide.md",
+        "status": " M",
+        "matchesMaster": false,
+        "decision": "保護。別基準版の差分は現行masterへ自動適用しない"
+      },
+      {
+        "file": "docs/content-history-policy.md",
+        "status": " M",
+        "matchesMaster": false,
+        "decision": "保護。別基準版の差分は現行masterへ自動適用しない"
+      },
+      {
+        "file": "docs/content-lifecycle.md",
+        "status": " M",
+        "matchesMaster": true,
+        "decision": "保護。別基準版の差分は現行masterへ自動適用しない"
+      },
+      {
+        "file": "docs/content-maintenance.md",
+        "status": " M",
+        "matchesMaster": false,
+        "decision": "保護。別基準版の差分は現行masterへ自動適用しない"
+      },
+      {
+        "file": "docs/content-modernization-report.md",
+        "status": " M",
+        "matchesMaster": false,
+        "decision": "保護。別基準版の差分は現行masterへ自動適用しない"
+      },
+      {
+        "file": "docs/toc-audit.md",
+        "status": " M",
+        "matchesMaster": false,
+        "decision": "保護。別基準版の差分は現行masterへ自動適用しない"
+      },
+      {
+        "file": "package.json",
+        "status": " M",
+        "matchesMaster": false,
+        "decision": "保護。別基準版の差分は現行masterへ自動適用しない"
+      },
+      {
+        "file": "scripts/build-review.mjs",
+        "status": " M",
+        "matchesMaster": false,
+        "decision": "保護。別基準版の差分は現行masterへ自動適用しない"
+      },
+      {
+        "file": "scripts/content-history.test.mjs",
+        "status": " M",
+        "matchesMaster": false,
+        "decision": "保護。別基準版の差分は現行masterへ自動適用しない"
+      },
+      {
+        "file": "scripts/page-contents.test.mjs",
+        "status": " M",
+        "matchesMaster": true,
+        "decision": "保護。別基準版の差分は現行masterへ自動適用しない"
+      },
+      {
+        "file": "scripts/recent-growth.test.mjs",
+        "status": " M",
+        "matchesMaster": false,
+        "decision": "保護。別基準版の差分は現行masterへ自動適用しない"
+      },
+      {
+        "file": "scripts/verify-content-health.mjs",
+        "status": " M",
+        "matchesMaster": false,
+        "decision": "保護。別基準版の差分は現行masterへ自動適用しない"
+      },
+      {
+        "file": "scripts/verify-design-studies-build.mjs",
+        "status": " M",
+        "matchesMaster": false,
+        "decision": "保護。別基準版の差分は現行masterへ自動適用しない"
+      },
+      {
+        "file": "scripts/verify-index.mjs",
+        "status": " M",
+        "matchesMaster": false,
+        "decision": "保護。別基準版の差分は現行masterへ自動適用しない"
+      },
+      {
+        "file": "scripts/verify-review-build.mjs",
+        "status": " M",
+        "matchesMaster": false,
+        "decision": "保護。別基準版の差分は現行masterへ自動適用しない"
+      },
+      {
+        "file": "scripts/verify-seo.mjs",
+        "status": " M",
+        "matchesMaster": false,
+        "decision": "保護。別基準版の差分は現行masterへ自動適用しない"
+      },
+      {
+        "file": "src/components/CareerPage.astro",
+        "status": " M",
+        "matchesMaster": false,
+        "decision": "保護。別基準版の差分は現行masterへ自動適用しない"
+      },
+      {
+        "file": "src/components/ContentLink.astro",
+        "status": " M",
+        "matchesMaster": false,
+        "decision": "保護。別基準版の差分は現行masterへ自動適用しない"
+      },
+      {
+        "file": "src/components/GrowthEntry.astro",
+        "status": " M",
+        "matchesMaster": false,
+        "decision": "保護。別基準版の差分は現行masterへ自動適用しない"
+      },
+      {
+        "file": "src/components/MarkdownBody.astro",
+        "status": " M",
+        "matchesMaster": false,
+        "decision": "保護。別基準版の差分は現行masterへ自動適用しない"
+      },
+      {
+        "file": "src/components/PublicationLink.astro",
+        "status": " M",
+        "matchesMaster": true,
+        "decision": "保護。別基準版の差分は現行masterへ自動適用しない"
+      },
+      {
+        "file": "src/content/career/overview.md",
+        "status": " M",
+        "matchesMaster": false,
+        "decision": "保護。別基準版の差分は現行masterへ自動適用しない"
+      },
+      {
+        "file": "src/content/cases/specification-debt-review.md",
+        "status": " M",
+        "matchesMaster": false,
+        "decision": "保護。別基準版の差分は現行masterへ自動適用しない"
+      },
+      {
+        "file": "src/data/recent-growth.ts",
+        "status": " M",
+        "matchesMaster": false,
+        "decision": "保護。別基準版の差分は現行masterへ自動適用しない"
+      },
+      {
+        "file": "src/layouts/Site.astro",
+        "status": " M",
+        "matchesMaster": false,
+        "decision": "保護。別基準版の差分は現行masterへ自動適用しない"
+      },
+      {
+        "file": "src/lib/page-contents.mjs",
+        "status": " M",
+        "matchesMaster": true,
+        "decision": "保護。別基準版の差分は現行masterへ自動適用しない"
+      },
+      {
+        "file": "src/lib/site.ts",
+        "status": " M",
+        "matchesMaster": false,
+        "decision": "保護。別基準版の差分は現行masterへ自動適用しない"
+      },
+      {
+        "file": "src/pages/[...id].astro",
+        "status": " M",
+        "matchesMaster": false,
+        "decision": "保護。別基準版の差分は現行masterへ自動適用しない"
+      },
+      {
+        "file": "src/pages/about.astro",
+        "status": " M",
+        "matchesMaster": false,
+        "decision": "保護。別基準版の差分は現行masterへ自動適用しない"
+      },
+      {
+        "file": "src/pages/ai-design/[topic].astro",
+        "status": " M",
+        "matchesMaster": false,
+        "decision": "保護。別基準版の差分は現行masterへ自動適用しない"
+      },
+      {
+        "file": "src/pages/dx/[category].astro",
+        "status": " M",
+        "matchesMaster": false,
+        "decision": "保護。別基準版の差分は現行masterへ自動適用しない"
+      },
+      {
+        "file": "src/pages/garden-notes.astro",
+        "status": " M",
+        "matchesMaster": false,
+        "decision": "保護。別基準版の差分は現行masterへ自動適用しない"
+      },
+      {
+        "file": "src/pages/index.astro",
+        "status": " M",
+        "matchesMaster": false,
+        "decision": "保護。別基準版の差分は現行masterへ自動適用しない"
+      },
+      {
+        "file": "src/pages/retired.astro",
+        "status": " M",
+        "matchesMaster": false,
+        "decision": "保護。別基準版の差分は現行masterへ自動適用しない"
+      },
+      {
+        "file": "src/pages/retired/[lifecycle].astro",
+        "status": " M",
+        "matchesMaster": false,
+        "decision": "保護。別基準版の差分は現行masterへ自動適用しない"
+      }
+    ]
+  },
+  {
+    "worktree": "date-audit-20261125",
+    "head": "170c734a939c7f9736cdc517c92b45fab4479f45",
+    "files": [
+      {
+        "file": "docs/content-modernization-report.md",
+        "status": " M",
+        "matchesMaster": false,
+        "decision": "保護。別基準版の差分は現行masterへ自動適用しない"
+      },
+      {
+        "file": "docs/toc-audit.md",
+        "status": " M",
+        "matchesMaster": false,
+        "decision": "保護。別基準版の差分は現行masterへ自動適用しない"
+      },
+      {
+        "file": "scripts/planning.test.mjs",
+        "status": " M",
+        "matchesMaster": false,
+        "decision": "保護。別基準版の差分は現行masterへ自動適用しない"
+      },
+      {
+        "file": "scripts/recent-growth.test.mjs",
+        "status": " M",
+        "matchesMaster": false,
+        "decision": "保護。別基準版の差分は現行masterへ自動適用しない"
+      },
+      {
+        "file": "scripts/review-targets.json",
+        "status": " M",
+        "matchesMaster": false,
+        "decision": "保護。別基準版の差分は現行masterへ自動適用しない"
+      },
+      {
+        "file": "scripts/site-quality.test.mjs",
+        "status": " M",
+        "matchesMaster": false,
+        "decision": "保護。別基準版の差分は現行masterへ自動適用しない"
+      },
+      {
+        "file": "scripts/technical-investigation.test.mjs",
+        "status": " M",
+        "matchesMaster": false,
+        "decision": "保護。別基準版の差分は現行masterへ自動適用しない"
+      },
+      {
+        "file": "scripts/verify-content-health.mjs",
+        "status": " M",
+        "matchesMaster": false,
+        "decision": "保護。別基準版の差分は現行masterへ自動適用しない"
+      },
+      {
+        "file": "scripts/verify-index.mjs",
+        "status": " M",
+        "matchesMaster": false,
+        "decision": "保護。別基準版の差分は現行masterへ自動適用しない"
+      },
+      {
+        "file": "src/components/GrowthEntry.astro",
+        "status": " M",
+        "matchesMaster": false,
+        "decision": "保護。別基準版の差分は現行masterへ自動適用しない"
+      },
+      {
+        "file": "src/content/career/overview.md",
+        "status": " M",
+        "matchesMaster": false,
+        "decision": "保護。別基準版の差分は現行masterへ自動適用しない"
+      },
+      {
+        "file": "src/content/cases/ai-technical-investigation.md",
+        "status": " M",
+        "matchesMaster": false,
+        "decision": "保護。別基準版の差分は現行masterへ自動適用しない"
+      },
+      {
+        "file": "src/content/cases/ai-technical-investigation/background.md",
+        "status": " M",
+        "matchesMaster": true,
+        "decision": "保護。別基準版の差分は現行masterへ自動適用しない"
+      },
+      {
+        "file": "src/content/cases/ai-technical-investigation/crash-resolution.md",
+        "status": " M",
+        "matchesMaster": true,
+        "decision": "保護。別基準版の差分は現行masterへ自動適用しない"
+      },
+      {
+        "file": "src/content/cases/ai-technical-investigation/initial-investigation.md",
+        "status": " M",
+        "matchesMaster": true,
+        "decision": "保護。別基準版の差分は現行masterへ自動適用しない"
+      },
+      {
+        "file": "src/content/cases/ai-technical-investigation/investigation-principles.md",
+        "status": " M",
+        "matchesMaster": true,
+        "decision": "保護。別基準版の差分は現行masterへ自動適用しない"
+      },
+      {
+        "file": "src/content/cases/ai-technical-investigation/memory-leak-investigation.md",
+        "status": " M",
+        "matchesMaster": true,
+        "decision": "保護。別基準版の差分は現行masterへ自動適用しない"
+      },
+      {
+        "file": "src/content/cases/ai-technical-investigation/shared-library-investigation.md",
+        "status": " M",
+        "matchesMaster": true,
+        "decision": "保護。別基準版の差分は現行masterへ自動適用しない"
+      },
+      {
+        "file": "src/data/knowledge-domains.mjs",
+        "status": " M",
+        "matchesMaster": false,
+        "decision": "保護。別基準版の差分は現行masterへ自動適用しない"
+      },
+      {
+        "file": "src/data/recent-growth.ts",
+        "status": " M",
+        "matchesMaster": false,
+        "decision": "保護。別基準版の差分は現行masterへ自動適用しない"
+      },
+      {
+        "file": "src/lib/navigation.ts",
+        "status": " M",
+        "matchesMaster": false,
+        "decision": "保護。別基準版の差分は現行masterへ自動適用しない"
+      },
+      {
+        "file": "src/lib/site.ts",
+        "status": " M",
+        "matchesMaster": false,
+        "decision": "保護。別基準版の差分は現行masterへ自動適用しない"
+      }
+    ]
+  },
+  {
+    "worktree": "spec-reference-review",
+    "head": "170c734a939c7f9736cdc517c92b45fab4479f45",
+    "files": [
+      {
+        "file": "docs/toc-audit.md",
+        "status": " M",
+        "matchesMaster": false,
+        "decision": "保護。別基準版の差分は現行masterへ自動適用しない"
+      },
+      {
+        "file": "scripts/recent-growth.test.mjs",
+        "status": " M",
+        "matchesMaster": false,
+        "decision": "保護。別基準版の差分は現行masterへ自動適用しない"
+      },
+      {
+        "file": "scripts/review-targets.json",
+        "status": " M",
+        "matchesMaster": false,
+        "decision": "保護。別基準版の差分は現行masterへ自動適用しない"
+      },
+      {
+        "file": "src/content/career/overview.md",
+        "status": " M",
+        "matchesMaster": false,
+        "decision": "保護。別基準版の差分は現行masterへ自動適用しない"
+      },
+      {
+        "file": "src/content/cases/specification-debt-review.md",
+        "status": " M",
+        "matchesMaster": false,
+        "decision": "保護。別基準版の差分は現行masterへ自動適用しない"
+      },
+      {
+        "file": "src/data/case-diagrams.ts",
+        "status": " M",
+        "matchesMaster": true,
+        "decision": "保護。別基準版の差分は現行masterへ自動適用しない"
+      },
+      {
+        "file": "src/data/recent-growth.ts",
+        "status": " M",
+        "matchesMaster": false,
+        "decision": "保護。別基準版の差分は現行masterへ自動適用しない"
+      }
+    ]
+  }
+]

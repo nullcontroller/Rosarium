@@ -1,0 +1,102 @@
+{
+  "measuredAt": "2026-12-02T10:25:25.569Z",
+  "node": "v24.15.0",
+  "platform": "win32",
+  "quantiles": "median of central pair; P95/P99 nearest rank",
+  "conditions": "Node process; existing terms repeated with unique keys; not smartphone/browser/rendering/full-content load",
+  "index": {
+    "items": 1446,
+    "compressed": 255574,
+    "decoded": 1648565
+  },
+  "results": [
+    {
+      "size": 1446,
+      "operation": "search",
+      "iterations": 80,
+      "p50": 28.532799999999952,
+      "p95": 43.8535,
+      "p99": 63.08339999999998,
+      "max": 63.08339999999998,
+      "unit": "ms",
+      "synthetic": false
+    },
+    {
+      "size": 1446,
+      "operation": "suggest",
+      "iterations": 80,
+      "p50": 5.942450000000008,
+      "p95": 9.416600000000017,
+      "p99": 13.975599999999758,
+      "max": 13.975599999999758,
+      "unit": "ms",
+      "synthetic": false
+    },
+    {
+      "size": 1500,
+      "operation": "search",
+      "iterations": 80,
+      "p50": 11.88734999999997,
+      "p95": 14.63859999999977,
+      "p99": 16.324600000000373,
+      "max": 16.324600000000373,
+      "unit": "ms",
+      "synthetic": true
+    },
+    {
+      "size": 1500,
+      "operation": "suggest",
+      "iterations": 80,
+      "p50": 5.7741000000000895,
+      "p95": 7.390000000000327,
+      "p99": 8.189699999999903,
+      "max": 8.189699999999903,
+      "unit": "ms",
+      "synthetic": true
+    },
+    {
+      "size": 3000,
+      "operation": "search",
+      "iterations": 80,
+      "p50": 23.016799999999876,
+      "p95": 25.810699999999997,
+      "p99": 27.248599999999897,
+      "max": 27.248599999999897,
+      "unit": "ms",
+      "synthetic": true
+    },
+    {
+      "size": 3000,
+      "operation": "suggest",
+      "iterations": 80,
+      "p50": 11.155849999999646,
+      "p95": 12.248899999999594,
+      "p99": 14.275899999999638,
+      "max": 14.275899999999638,
+      "unit": "ms",
+      "synthetic": true
+    },
+    {
+      "size": 5000,
+      "operation": "search",
+      "iterations": 80,
+      "p50": 37.29044999999951,
+      "p95": 41.84760000000006,
+      "p99": 43.829100000000835,
+      "max": 43.829100000000835,
+      "unit": "ms",
+      "synthetic": true
+    },
+    {
+      "size": 5000,
+      "operation": "suggest",
+      "iterations": 80,
+      "p50": 19.95299999999952,
+      "p95": 23.8137999999999,
+      "p99": 27.585300000000643,
+      "max": 27.585300000000643,
+      "unit": "ms",
+      "synthetic": true
+    }
+  ]
+}

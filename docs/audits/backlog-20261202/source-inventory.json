@@ -1,0 +1,5319 @@
+{
+  "measuredAt": "2026-12-02T10:25:28.256Z",
+  "scope": "Markdown metadata; not all generated/static routes",
+  "total": 157,
+  "active": 116,
+  "cases": 45,
+  "articles": [
+    {
+      "file": "src/content/architecture/change-and-reevaluation.md",
+      "id": "architecture/change-and-reevaluation",
+      "meta": {
+        "summary": "AIシステムを変更したとき、どこを確認し直し、問題があればどう元へ戻すかを考えます。モデル・指示・知識・権限をVersion Bundleで管理し、再評価とリリースの条件を整理します。",
+        "layer": "ai-design",
+        "design_topic": "lifecycle-operations",
+        "title": "AIシステムの変更・再評価設計",
+        "kind": "architecture",
+        "section": "architecture",
+        "status": "published",
+        "last_updated": "2026-10-04",
+        "tags": [
+          "architecture"
+        ],
+        "published_at": "2026-09-23",
+        "source": {
+          "type": "wiki",
+          "url": "https://github.com/nullcontroller/Rosarium/wiki/AI%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%AE%E5%A4%89%E6%9B%B4%E3%83%BB%E5%86%8D%E8%A9%95%E4%BE%A1%E8%A8%AD%E8%A8%88",
+          "original_type": "wiki",
+          "slug": "AIシステムの変更・再評価設計",
+          "topics": []
+        },
+        "publication_date_basis": "fallback"
+      },
+      "active": true,
+      "bytes": 15279,
+      "sha256": "45cc4a9a03c9c7628c95b96095b18d4bf4608e7081263ed51ab4e05e395f59ee",
+      "images": [
+        {
+          "alt": null,
+          "src": "/Rosarium/diagrams/static/architecture--change-and-reevaluation-1-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/Rosarium/diagrams/static/architecture--change-and-reevaluation-1-dark.svg"
+        },
+        {
+          "alt": null,
+          "src": "/Rosarium/diagrams/static/architecture--change-and-reevaluation-2-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/Rosarium/diagrams/static/architecture--change-and-reevaluation-2-dark.svg"
+        }
+      ],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 6,
+      "visualAssessment": "既存図あり・内容/可読性の個別評価待ち"
+    },
+    {
+      "file": "src/content/architecture/cost-latency-routing.md",
+      "id": "architecture/cost-latency-routing",
+      "meta": {
+        "summary": "回答の速さやモデルの価格だけでなく、やり直しと人間の確認を含めて処理方法を選びます。品質・待ち時間（Latency）・リスクから、使うモデルや処理経路を評価します。",
+        "layer": "ai-design",
+        "design_topic": "architecture",
+        "title": "AIのモデルルーティング設計",
+        "kind": "architecture",
+        "section": "architecture",
+        "status": "published",
+        "last_updated": "2026-11-27",
+        "tags": [
+          "architecture"
+        ],
+        "published_at": "2026-09-23",
+        "source": {
+          "type": "wiki",
+          "url": "https://github.com/nullcontroller/Rosarium/wiki/AI%E3%82%B3%E3%82%B9%E3%83%88%E3%83%BBLatency%E3%83%BB%E3%83%A2%E3%83%87%E3%83%AB%E3%83%AB%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E8%A8%AD%E8%A8%88",
+          "original_type": "wiki",
+          "slug": "AIコスト・Latency・モデルルーティング設計",
+          "topics": []
+        },
+        "publication_date_basis": "fallback"
+      },
+      "active": true,
+      "bytes": 10753,
+      "sha256": "11c2a8f0a53dddc982b5b290c71d64a24d71b3cfffd517e39ae8e53b22053299",
+      "images": [
+        {
+          "alt": null,
+          "src": "/Rosarium/diagrams/static/architecture--cost-latency-routing-1-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/Rosarium/diagrams/static/architecture--cost-latency-routing-1-dark.svg"
+        }
+      ],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 6,
+      "visualAssessment": "既存図あり・内容/可読性の個別評価待ち"
+    },
+    {
+      "file": "src/content/architecture/observability-and-slo.md",
+      "id": "architecture/observability-and-slo",
+      "meta": {
+        "summary": "質問から検索・生成・検証・承認・実行までを記録し、誤回答の原因を追跡できる運用を考える。技術指標と品質指標を分け、SLOと異常時の対応を設計する。",
+        "layer": "ai-design",
+        "design_topic": "lifecycle-operations",
+        "title": "AIシステムのオブザーバビリティとSLO設計",
+        "kind": "architecture",
+        "section": "architecture",
+        "status": "published",
+        "last_updated": "2026-09-28",
+        "tags": [
+          "architecture"
+        ],
+        "published_at": "2026-09-23",
+        "source": {
+          "type": "wiki",
+          "url": "https://github.com/nullcontroller/Rosarium/wiki/AI%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%AE%E3%82%AA%E3%83%96%E3%82%B6%E3%83%BC%E3%83%90%E3%83%93%E3%83%AA%E3%83%86%E3%82%A3%E3%81%A8SLO%E8%A8%AD%E8%A8%88",
+          "original_type": "wiki",
+          "slug": "AIシステムのオブザーバビリティとSLO設計",
+          "topics": []
+        },
+        "publication_date_basis": "fallback"
+      },
+      "active": true,
+      "bytes": 7996,
+      "sha256": "ed27d4a6d14a88bf5f026136cb4ee3c000014fd0239e2c5201be172acd6fdfdd",
+      "images": [],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 0,
+      "visualAssessment": "図なし・追加必要性の個別評価待ち"
+    },
+    {
+      "file": "src/content/architecture/prompts-as-interfaces.md",
+      "id": "architecture/prompts-as-interfaces",
+      "meta": {
+        "summary": "複数のAIへ仕事を渡すとき、成果物・根拠・状態を取り違えずに引き継ぐ方法を考えます。プロンプトを受け渡しの契約として捉え、情報の型・意味・権限を検証します。",
+        "layer": "ai-design",
+        "design_topic": "architecture",
+        "title": "AI間インターフェースとしてのプロンプト",
+        "kind": "architecture",
+        "section": "architecture",
+        "status": "published",
+        "last_updated": "2026-10-08",
+        "tags": [
+          "architecture"
+        ],
+        "published_at": "2026-09-23",
+        "source": {
+          "type": "wiki",
+          "url": "https://github.com/nullcontroller/Rosarium/wiki/AI%E9%96%93%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%95%E3%82%A7%E3%83%BC%E3%82%B9%E3%81%A8%E3%81%97%E3%81%A6%E3%81%AE%E3%83%97%E3%83%AD%E3%83%B3%E3%83%97%E3%83%88",
+          "original_type": "wiki",
+          "slug": "AI間インターフェースとしてのプロンプト",
+          "topics": []
+        },
+        "updated_at": "2026-10-08",
+        "update_type": "revised",
+        "publication_date_basis": "fallback"
+      },
+      "active": true,
+      "bytes": 20296,
+      "sha256": "7d83008549ea34b50b618949db9eeb4886b99cc5a72e94f176ef7cb6f3e7c1ec",
+      "images": [
+        {
+          "alt": null,
+          "src": "/Rosarium/diagrams/static/architecture--prompts-as-interfaces-1-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/Rosarium/diagrams/static/architecture--prompts-as-interfaces-1-dark.svg"
+        }
+      ],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 17,
+      "visualAssessment": "既存図あり・内容/可読性の個別評価待ち"
+    },
+    {
+      "file": "src/content/architecture/reference-architecture.md",
+      "id": "architecture/reference-architecture",
+      "meta": {
+        "summary": "AIの答えをそのまま業務処理に使わず、確認・承認・実行を分ける全体構成を示します。必要情報（Context）の準備から監視までをつなぎ、誤生成が業務へ届く経路を制御します。",
+        "layer": "ai-design",
+        "design_topic": "architecture",
+        "title": "AI業務システムの参照アーキテクチャ",
+        "kind": "architecture",
+        "section": "architecture",
+        "status": "published",
+        "last_updated": "2026-10-12",
+        "entry_points": [
+          "ai",
+          "dx"
+        ],
+        "primaryCategory": "system-transformation",
+        "secondaryCategories": [],
+        "tags": [
+          "architecture"
+        ],
+        "published_at": "2026-09-23",
+        "updated_at": "2026-10-12",
+        "source": {
+          "type": "wiki",
+          "url": "https://github.com/nullcontroller/Rosarium/wiki/AI%E6%A5%AD%E5%8B%99%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%AE%E5%8F%82%E7%85%A7%E3%82%A2%E3%83%BC%E3%82%AD%E3%83%86%E3%82%AF%E3%83%81%E3%83%A3",
+          "original_type": "wiki",
+          "slug": "AI業務システムの参照アーキテクチャ",
+          "topics": []
+        },
+        "update_type": "revised",
+        "publication_date_basis": "fallback"
+      },
+      "active": true,
+      "bytes": 15402,
+      "sha256": "ad50f952693db3c2b69ed06b7c51f99b0e6acdae7bfed2de0519cf5dcc9dbad1",
+      "images": [
+        {
+          "alt": null,
+          "src": "/Rosarium/diagrams/static/architecture--reference-architecture-1-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/Rosarium/diagrams/static/architecture--reference-architecture-1-dark.svg"
+        }
+      ],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 4,
+      "visualAssessment": "既存図あり・内容/可読性の個別評価待ち"
+    },
+    {
+      "file": "src/content/architecture/requirements-to-system-method.md",
+      "id": "architecture/requirements-to-system-method",
+      "meta": {
+        "title": "業務要求からシステム方式を設計する",
+        "summary": "与えられた業務要求を必要な機能と品質条件へ分解し、技術方式・データフロー・責任分担を選ぶ判断過程を整理します。PoCの検証結果から採用・修正・棄却へつなぎます。",
+        "layer": "ai-design",
+        "design_topic": "architecture",
+        "kind": "architecture",
+        "section": "architecture",
+        "status": "published",
+        "last_updated": "2026-11-26",
+        "published_at": "2026-10-12",
+        "entry_points": [
+          "ai",
+          "dx"
+        ],
+        "primaryCategory": "system-transformation",
+        "secondaryCategories": [],
+        "tags": [
+          "システム方式設計",
+          "要件定義",
+          "IT技術選定",
+          "PoC"
+        ],
+        "source": {
+          "type": "repository",
+          "url": "https://github.com/nullcontroller/Rosarium/blob/master/src/content/architecture/requirements-to-system-method.md"
+        }
+      },
+      "active": true,
+      "bytes": 12094,
+      "sha256": "6ec2184dee9958b25e93c6e36985e7d17dc889bfa6eb5ffaf4a7a97ffafbb27e",
+      "images": [],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 0,
+      "visualAssessment": "図なし・追加必要性の個別評価待ち"
+    },
+    {
+      "file": "src/content/architecture/security-threat-modeling.md",
+      "id": "architecture/security-threat-modeling",
+      "meta": {
+        "summary": "AIが読む情報、使える権限、呼び出すツール、出力先を境界ごとに整理する。Prompt Injectionなどの脅威を想定し、影響の限定・検出・停止・復旧を設計する。",
+        "layer": "ai-design",
+        "design_topic": "architecture",
+        "title": "生成AIセキュリティと脅威モデリング",
+        "kind": "architecture",
+        "section": "architecture",
+        "status": "published",
+        "last_updated": "2026-09-28",
+        "tags": [
+          "architecture"
+        ],
+        "published_at": "2026-09-23",
+        "source": {
+          "type": "wiki",
+          "url": "https://github.com/nullcontroller/Rosarium/wiki/%E7%94%9F%E6%88%90AI%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E3%81%A8%E8%84%85%E5%A8%81%E3%83%A2%E3%83%87%E3%83%AA%E3%83%B3%E3%82%B0",
+          "original_type": "wiki",
+          "slug": "生成AIセキュリティと脅威モデリング",
+          "topics": []
+        },
+        "publication_date_basis": "fallback"
+      },
+      "active": true,
+      "bytes": 7956,
+      "sha256": "d5365deeca692b398e78762cfee7973b24754599d690b660c658bbfe128d4f99",
+      "images": [],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 0,
+      "visualAssessment": "図なし・追加必要性の個別評価待ち"
+    },
+    {
+      "file": "src/content/career/overview.md",
+      "id": "career/overview",
+      "meta": {
+        "title": "Career",
+        "seo_title": "Career | 立林裕太朗のソフトウェア開発・保守とAI活用",
+        "summary": "立林裕太朗の専門性、技術的バックグラウンド、代表実績と担当範囲、今後のキャリアを紹介します。詳細な経歴・資格・スキルセットはLinkedInにまとめています。",
+        "layer": "career",
+        "status": "stable",
+        "last_updated": "2026-11-26",
+        "source": {
+          "type": "repository",
+          "url": "https://github.com/nullcontroller/Rosarium/blob/master/src/content/career/overview.md",
+          "commit": "ae8d6b5be128f332ba6a7be4e158cde1f8a937d4"
+        },
+        "published_at": "2026-09-23",
+        "publication_date_basis": "fallback"
+      },
+      "active": true,
+      "bytes": 7633,
+      "sha256": "39ee34308339410235702e8fe1a88a4c7dd6cb20b9bc3f3e779c38f8508d373e",
+      "images": [],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 0,
+      "visualAssessment": "図なし・追加必要性の個別評価待ち"
+    },
+    {
+      "file": "src/content/cases/ai-technical-investigation/background.md",
+      "id": "cases/ai-technical-investigation/background",
+      "meta": {
+        "title": "01. 対象システムと障害調査の背景",
+        "summary": "ソフトウェアA・B・Cの責務と私の担当範囲、通信ライブラリ更新後のクラッシュ、調査目的と制約を示す。",
+        "layer": "publication",
+        "kind": "case",
+        "section": "cases",
+        "status": "published",
+        "published_at": "2026-10-29",
+        "last_updated": "2026-11-26",
+        "updated_at": "2026-10-29",
+        "entry_points": [
+          "ai"
+        ],
+        "tags": [
+          "技術調査",
+          "仮説検証",
+          "情報設計",
+          "責任境界",
+          "HITL"
+        ],
+        "series": "ai-technical-investigation",
+        "series_title": "複数のソフトウェアにまたがる障害調査の設計",
+        "order": 1
+      },
+      "active": true,
+      "bytes": 5338,
+      "sha256": "e75fe76a07961c94991b522e000c73adf4b87e75e82b9976c2238580b422f21d",
+      "images": [
+        {
+          "alt": null,
+          "src": "/diagrams/investigation/architecture-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/diagrams/investigation/architecture-dark.svg"
+        }
+      ],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 0,
+      "visualAssessment": "既存図あり・内容/可読性の個別評価待ち"
+    },
+    {
+      "file": "src/content/cases/ai-technical-investigation/crash-resolution.md",
+      "id": "cases/ai-technical-investigation/crash-resolution",
+      "meta": {
+        "title": "06. クラッシュの解消と残存するメモリリーク",
+        "summary": "Cの担当者及び委託先が更新時の管理方式の不整合を特定・修正してクラッシュを解消した経緯と、別のメモリリークへ調査対象を移した判断を整理する。",
+        "layer": "publication",
+        "kind": "case",
+        "section": "cases",
+        "status": "published",
+        "published_at": "2026-10-29",
+        "last_updated": "2026-11-26",
+        "updated_at": "2026-10-29",
+        "entry_points": [
+          "ai"
+        ],
+        "tags": [
+          "技術調査",
+          "仮説検証",
+          "情報設計",
+          "責任境界",
+          "HITL"
+        ],
+        "series": "ai-technical-investigation",
+        "series_title": "複数のソフトウェアにまたがる障害調査の設計",
+        "order": 6
+      },
+      "active": true,
+      "bytes": 9558,
+      "sha256": "13613752c63ef7f38abc31c899e9b30f4aa0181c6917475eb14a960c7035350b",
+      "images": [
+        {
+          "alt": null,
+          "src": "/diagrams/investigation/swimlanes-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/diagrams/investigation/swimlanes-dark.svg"
+        },
+        {
+          "alt": null,
+          "src": "/diagrams/investigation/variable-management-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/diagrams/investigation/variable-management-dark.svg"
+        },
+        {
+          "alt": null,
+          "src": "/diagrams/investigation/separate-problems-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/diagrams/investigation/separate-problems-dark.svg"
+        }
+      ],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 0,
+      "visualAssessment": "既存図あり・内容/可読性の個別評価待ち"
+    },
+    {
+      "file": "src/content/cases/ai-technical-investigation/findings-and-evaluation.md",
+      "id": "cases/ai-technical-investigation/findings-and-evaluation",
+      "meta": {
+        "title": "08. 障害調査の成果と評価範囲",
+        "summary": "潜在不具合、クラッシュ、残存リークの結果と責務を整理する。著者の稼働工数2人日、残存リークの解消、比較データがなく工数削減効果を評価できない制約を区別する。",
+        "layer": "publication",
+        "kind": "case",
+        "section": "cases",
+        "status": "published",
+        "published_at": "2026-11-26",
+        "last_updated": "2026-11-27",
+        "entry_points": [
+          "ai"
+        ],
+        "tags": [
+          "技術調査",
+          "仮説検証",
+          "品質保証",
+          "責任境界"
+        ],
+        "series": "ai-technical-investigation",
+        "series_title": "複数のソフトウェアにまたがる障害調査の設計",
+        "order": 8
+      },
+      "active": true,
+      "bytes": 5057,
+      "sha256": "13f2bd30c4b236b7b7eecb74ff81b7cfe9237c9404580f5c4a2a9a7584318340",
+      "images": [],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 0,
+      "visualAssessment": "図なし・追加必要性の個別評価待ち"
+    },
+    {
+      "file": "src/content/cases/ai-technical-investigation/initial-investigation.md",
+      "id": "cases/ai-technical-investigation/initial-investigation",
+      "meta": {
+        "title": "04. 潜在不具合の発見と修正後の検証",
+        "summary": "正常・異常終了経路の違いからBのロック解放漏れを確認し、委託先へ修正を依頼した。修正後もクラッシュが残った結果から仮説を更新する。",
+        "layer": "publication",
+        "kind": "case",
+        "section": "cases",
+        "status": "published",
+        "published_at": "2026-10-29",
+        "last_updated": "2026-11-26",
+        "updated_at": "2026-10-29",
+        "entry_points": [
+          "ai"
+        ],
+        "tags": [
+          "技術調査",
+          "仮説検証",
+          "情報設計",
+          "責任境界",
+          "HITL"
+        ],
+        "series": "ai-technical-investigation",
+        "series_title": "複数のソフトウェアにまたがる障害調査の設計",
+        "order": 4
+      },
+      "active": true,
+      "bytes": 6000,
+      "sha256": "a2c740443f8cde60b1545e2b4c2063cd1921a25932c143cfc2339ec2c4ceb854",
+      "images": [
+        {
+          "alt": null,
+          "src": "/diagrams/investigation/lock-paths-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/diagrams/investigation/lock-paths-dark.svg"
+        }
+      ],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 0,
+      "visualAssessment": "既存図あり・内容/可読性の個別評価待ち"
+    },
+    {
+      "file": "src/content/cases/ai-technical-investigation/investigation-input.md",
+      "id": "cases/ai-technical-investigation/investigation-input",
+      "meta": {
+        "title": "03. 生成AIへの情報提供と調査方法の改善",
+        "summary": "要約による情報欠落を疑って元の調査結果を追加し、方針整理からコードの横断検索へ依頼内容を変えた経緯を記録する。",
+        "layer": "publication",
+        "kind": "case",
+        "section": "cases",
+        "status": "published",
+        "published_at": "2026-11-26",
+        "last_updated": "2026-11-26",
+        "entry_points": [
+          "ai"
+        ],
+        "tags": [
+          "技術調査",
+          "仮説検証",
+          "品質保証",
+          "責任境界"
+        ],
+        "series": "ai-technical-investigation",
+        "series_title": "複数のソフトウェアにまたがる障害調査の設計",
+        "order": 3
+      },
+      "active": true,
+      "bytes": 5441,
+      "sha256": "0d4a37202f3082b58796242ca7634827ab20737be9596b526935a1dbbfed2ba8",
+      "images": [
+        {
+          "alt": null,
+          "src": "/diagrams/investigation/input-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/diagrams/investigation/input-dark.svg"
+        }
+      ],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 0,
+      "visualAssessment": "既存図あり・内容/可読性の個別評価待ち"
+    },
+    {
+      "file": "src/content/cases/ai-technical-investigation/investigation-scope.md",
+      "id": "cases/ai-technical-investigation/investigation-scope",
+      "meta": {
+        "title": "02. 初期調査範囲の決定",
+        "summary": "Bの潜在不具合とCの更新影響を候補に置き、AIの指摘を自分で評価できるBから調査した判断を説明する。",
+        "layer": "publication",
+        "kind": "case",
+        "section": "cases",
+        "status": "published",
+        "published_at": "2026-11-26",
+        "last_updated": "2026-11-26",
+        "entry_points": [
+          "ai"
+        ],
+        "tags": [
+          "技術調査",
+          "仮説検証",
+          "品質保証",
+          "責任境界"
+        ],
+        "series": "ai-technical-investigation",
+        "series_title": "複数のソフトウェアにまたがる障害調査の設計",
+        "order": 2
+      },
+      "active": true,
+      "bytes": 4252,
+      "sha256": "9653f5c9baa9fa88fcccf4684416ec9806b7be010b57487f1e34f8c17426d133",
+      "images": [
+        {
+          "alt": null,
+          "src": "/diagrams/investigation/scope-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/diagrams/investigation/scope-dark.svg"
+        }
+      ],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 0,
+      "visualAssessment": "既存図あり・内容/可読性の個別評価待ち"
+    },
+    {
+      "file": "src/content/cases/ai-technical-investigation/memory-leak-investigation.md",
+      "id": "cases/ai-technical-investigation/memory-leak-investigation",
+      "meta": {
+        "title": "07. 残存メモリリークの仮説検証と解決",
+        "summary": "調査履歴と関連コード、問題がある版と前回版の比較から修正候補を絞り、私自身の稼働工数2人日で調査し、担当者の修正・検証と連携して残存メモリリークの解決に導いた。",
+        "layer": "publication",
+        "kind": "case",
+        "section": "cases",
+        "status": "published",
+        "published_at": "2026-10-29",
+        "last_updated": "2026-11-26",
+        "updated_at": "2026-10-29",
+        "entry_points": [
+          "ai"
+        ],
+        "tags": [
+          "技術調査",
+          "仮説検証",
+          "情報設計",
+          "責任境界",
+          "HITL"
+        ],
+        "series": "ai-technical-investigation",
+        "series_title": "複数のソフトウェアにまたがる障害調査の設計",
+        "order": 7
+      },
+      "active": true,
+      "bytes": 13451,
+      "sha256": "877151ddbc006fd3c0266d9ba9f423b32ada5b9184d14aa4eb1a8dd04b51940f",
+      "images": [
+        {
+          "alt": null,
+          "src": "/diagrams/investigation/scope-comparison-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/diagrams/investigation/scope-comparison-dark.svg"
+        },
+        {
+          "alt": null,
+          "src": "/diagrams/investigation/version-diff-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/diagrams/investigation/version-diff-dark.svg"
+        },
+        {
+          "alt": null,
+          "src": "/diagrams/investigation/leak-investigation-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/diagrams/investigation/leak-investigation-dark.svg"
+        },
+        {
+          "alt": null,
+          "src": "/diagrams/investigation/timeline-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/diagrams/investigation/timeline-dark.svg"
+        }
+      ],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 0,
+      "visualAssessment": "既存図あり・内容/可読性の個別評価待ち"
+    },
+    {
+      "file": "src/content/cases/ai-technical-investigation/reusable-method.md",
+      "id": "cases/ai-technical-investigation/reusable-method",
+      "meta": {
+        "title": "09. 生成AIへの調査指示と判断基準",
+        "summary": "調査目的、対象範囲、正常・異常条件、参照情報、判断基準、責任境界を渡す方法を、初期調査と再調査の実務経験から整理する。",
+        "layer": "publication",
+        "kind": "case",
+        "section": "cases",
+        "status": "published",
+        "published_at": "2026-11-26",
+        "last_updated": "2026-11-27",
+        "entry_points": [
+          "ai"
+        ],
+        "tags": [
+          "技術調査",
+          "仮説検証",
+          "品質保証",
+          "責任境界"
+        ],
+        "series": "ai-technical-investigation",
+        "series_title": "複数のソフトウェアにまたがる障害調査の設計",
+        "order": 9
+      },
+      "active": true,
+      "bytes": 11567,
+      "sha256": "284d5234a3022264fc2499f8556cf508d6ccbaeb8ab11baed83a6a28105350d4",
+      "images": [
+        {
+          "alt": null,
+          "src": "/diagrams/investigation/method-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/diagrams/investigation/method-dark.svg"
+        },
+        {
+          "alt": null,
+          "src": "/diagrams/investigation/instruction-model-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/diagrams/investigation/instruction-model-dark.svg"
+        }
+      ],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 0,
+      "visualAssessment": "既存図あり・内容/可読性の個別評価待ち"
+    },
+    {
+      "file": "src/content/cases/ai-technical-investigation/shared-library-investigation.md",
+      "id": "cases/ai-technical-investigation/shared-library-investigation",
+      "meta": {
+        "title": "05. 実行時情報の取得とソフトウェアCへの調査移行",
+        "summary": "クラッシュ時の例外・呼出し履歴・不正な変数状態を手掛かりにCへ調査を広げ、原因候補と修正方針の決定を分離して担当者へ引き継ぐ。",
+        "layer": "publication",
+        "kind": "case",
+        "section": "cases",
+        "status": "published",
+        "published_at": "2026-10-29",
+        "last_updated": "2026-11-26",
+        "updated_at": "2026-10-29",
+        "entry_points": [
+          "ai"
+        ],
+        "tags": [
+          "技術調査",
+          "仮説検証",
+          "情報設計",
+          "責任境界",
+          "HITL"
+        ],
+        "series": "ai-technical-investigation",
+        "series_title": "複数のソフトウェアにまたがる障害調査の設計",
+        "order": 5
+      },
+      "active": true,
+      "bytes": 6245,
+      "sha256": "2b789eab3ace0d3e590149a4d32ab514c89e209653679db31f71285d20df7ee1",
+      "images": [
+        {
+          "alt": null,
+          "src": "/diagrams/investigation/handoff-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/diagrams/investigation/handoff-dark.svg"
+        }
+      ],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 0,
+      "visualAssessment": "既存図あり・内容/可読性の個別評価待ち"
+    },
+    {
+      "file": "src/content/cases/ai-technical-investigation.md",
+      "id": "cases/ai-technical-investigation",
+      "meta": {
+        "title": "複数のソフトウェアにまたがる障害調査の設計",
+        "summary": "私の稼働工数：2人日。最終成果：残存メモリリークの解消。工数削減効果は不明（比較データなし）。生成AIを活用した仮説検証と技術判断、関係担当者の修正・検証を全9章で追う。",
+        "layer": "publication",
+        "kind": "case",
+        "section": "cases",
+        "status": "published",
+        "published_at": "2026-10-29",
+        "last_updated": "2026-11-27",
+        "updated_at": "2026-10-29",
+        "entry_points": [
+          "ai"
+        ],
+        "tags": [
+          "技術調査",
+          "仮説検証",
+          "情報設計",
+          "責任境界",
+          "HITL"
+        ],
+        "series": "ai-technical-investigation",
+        "series_title": "複数のソフトウェアにまたがる障害調査の設計",
+        "publication_format": "book",
+        "publication_status": "published",
+        "order": 0
+      },
+      "active": true,
+      "bytes": 4575,
+      "sha256": "5cc3aff6986a171d0fb8b35162d00f38ee95aeacf119001acd2bc2bf8dffcb0f",
+      "images": [],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 0,
+      "visualAssessment": "図なし・追加必要性の個別評価待ち"
+    },
+    {
+      "file": "src/content/cases/asset-management-app-a-architecture/architecture.md",
+      "id": "cases/asset-management-app-a-architecture/architecture",
+      "meta": {
+        "title": "02. システム全体構成と技術選定",
+        "summary": "Windows PC内でのソース・データ保管とアプリ実行、Tailscaleでの非公開接続、共通Web UIを、個人利用の目的に対応付ける。",
+        "layer": "publication",
+        "kind": "case",
+        "section": "cases",
+        "case_context": "personal",
+        "case_specialty": "システム方式設計・システムアーキテクチャ",
+        "status": "published",
+        "public": true,
+        "lifecycle": "active",
+        "published_at": "2026-11-28",
+        "last_updated": "2026-11-29",
+        "entry_points": [
+          "ai"
+        ],
+        "tags": [
+          "個人開発",
+          "システム方式設計",
+          "運用設計"
+        ],
+        "series": "asset-management-app-a-architecture",
+        "series_title": "個人資産管理Webアプリの設計と開発 ― 低コスト・低保守負担を目指したシステム構築",
+        "order": 2
+      },
+      "active": true,
+      "bytes": 4172,
+      "sha256": "0124d59a82e758b027de4a35480ce6f4e3e443a61e69c643d951fe59157f0259",
+      "images": [
+        {
+          "alt": null,
+          "src": "/diagrams/asset-management-app-a-architecture/architecture-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/diagrams/asset-management-app-a-architecture/architecture-dark.svg"
+        }
+      ],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 0,
+      "visualAssessment": "既存図あり・内容/可読性の個別評価待ち"
+    },
+    {
+      "file": "src/content/cases/asset-management-app-a-architecture/backup-and-recovery.md",
+      "id": "cases/asset-management-app-a-architecture/backup-and-recovery",
+      "meta": {
+        "title": "05. データ保全とバックアップ",
+        "summary": "毎月末に外付けHDDへ自動バックアップし、保存成功後に最新3回分を残す。データ保全、容量管理、手作業削減の関係を説明する。",
+        "layer": "publication",
+        "kind": "case",
+        "section": "cases",
+        "case_context": "personal",
+        "case_specialty": "システム方式設計・システムアーキテクチャ",
+        "status": "published",
+        "public": true,
+        "lifecycle": "active",
+        "published_at": "2026-11-28",
+        "last_updated": "2026-11-28",
+        "entry_points": [
+          "ai"
+        ],
+        "tags": [
+          "個人開発",
+          "システム方式設計",
+          "運用設計"
+        ],
+        "series": "asset-management-app-a-architecture",
+        "series_title": "個人資産管理Webアプリの設計と開発 ― 低コスト・低保守負担を目指したシステム構築",
+        "order": 5
+      },
+      "active": true,
+      "bytes": 2665,
+      "sha256": "2f54d38ee15a5fef2e3803a3ffc9b971a4e8c0149a3cfb7c077558b183ae60e3",
+      "images": [
+        {
+          "alt": null,
+          "src": "/diagrams/asset-management-app-a-architecture/monthly-backup-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/diagrams/asset-management-app-a-architecture/monthly-backup-dark.svg"
+        }
+      ],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 0,
+      "visualAssessment": "既存図あり・内容/可読性の個別評価待ち"
+    },
+    {
+      "file": "src/content/cases/asset-management-app-a-architecture/cashflow-and-input.md",
+      "id": "cases/asset-management-app-a-architecture/cashflow-and-input",
+      "meta": {
+        "title": "04. 収支管理と入力業務の設計",
+        "summary": "銀行APIを使わず収入と利用金額の差額を管理する。固定額を登録し、変動額を月末に入力する業務と入力忘れの通知を説明する。",
+        "layer": "publication",
+        "kind": "case",
+        "section": "cases",
+        "case_context": "personal",
+        "case_specialty": "システム方式設計・システムアーキテクチャ",
+        "status": "published",
+        "public": true,
+        "lifecycle": "active",
+        "published_at": "2026-11-28",
+        "last_updated": "2026-11-28",
+        "entry_points": [
+          "ai"
+        ],
+        "tags": [
+          "個人開発",
+          "システム方式設計",
+          "運用設計"
+        ],
+        "series": "asset-management-app-a-architecture",
+        "series_title": "個人資産管理Webアプリの設計と開発 ― 低コスト・低保守負担を目指したシステム構築",
+        "order": 4
+      },
+      "active": true,
+      "bytes": 3106,
+      "sha256": "df02b8f3fa7da1d8b02d3e8c4a8c87c818070f3eb55a9a52af3f8f710a4b0f20",
+      "images": [
+        {
+          "alt": null,
+          "src": "/diagrams/asset-management-app-a-architecture/monthly-input-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/diagrams/asset-management-app-a-architecture/monthly-input-dark.svg"
+        }
+      ],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 0,
+      "visualAssessment": "既存図あり・内容/可読性の個別評価待ち"
+    },
+    {
+      "file": "src/content/cases/asset-management-app-a-architecture/development-management.md",
+      "id": "cases/asset-management-app-a-architecture/development-management",
+      "meta": {
+        "title": "06. 生成AIへの開発管理の委任",
+        "summary": "5日間の開発で、人間・ChatGPT・Codexの役割を分け、開発管理をAIへ委ねた。判断待ちの構造と実利用からの改善を説明する。",
+        "layer": "publication",
+        "kind": "case",
+        "section": "cases",
+        "case_context": "personal",
+        "case_specialty": "システム方式設計・システムアーキテクチャ",
+        "status": "published",
+        "public": true,
+        "lifecycle": "active",
+        "published_at": "2026-11-28",
+        "last_updated": "2026-11-28",
+        "entry_points": [
+          "ai"
+        ],
+        "tags": [
+          "個人開発",
+          "システム方式設計",
+          "運用設計"
+        ],
+        "series": "asset-management-app-a-architecture",
+        "series_title": "個人資産管理Webアプリの設計と開発 ― 低コスト・低保守負担を目指したシステム構築",
+        "order": 6
+      },
+      "active": true,
+      "bytes": 4749,
+      "sha256": "ba32e7f88197b860d82643caf17a6ab97d7573cb8e8c413bc558b4a98e55ba54",
+      "images": [
+        {
+          "alt": null,
+          "src": "/diagrams/asset-management-app-a-architecture/development-responsibility-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/diagrams/asset-management-app-a-architecture/development-responsibility-dark.svg"
+        },
+        {
+          "alt": null,
+          "src": "/diagrams/ai-development-management/bottleneck-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/diagrams/ai-development-management/bottleneck-dark.svg"
+        }
+      ],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 0,
+      "visualAssessment": "既存図あり・内容/可読性の個別評価待ち"
+    },
+    {
+      "file": "src/content/cases/asset-management-app-a-architecture/market-data.md",
+      "id": "cases/asset-management-app-a-architecture/market-data",
+      "meta": {
+        "title": "03. 資産価格の取得方式",
+        "summary": "場中取得を費用・保守負担から見送り、公表価格を採用する。17時の取得失敗と確認時点の要求から夜間処理へ変更した経緯を説明する。",
+        "layer": "publication",
+        "kind": "case",
+        "section": "cases",
+        "case_context": "personal",
+        "case_specialty": "システム方式設計・システムアーキテクチャ",
+        "status": "published",
+        "public": true,
+        "lifecycle": "active",
+        "published_at": "2026-11-28",
+        "last_updated": "2026-11-28",
+        "entry_points": [
+          "ai"
+        ],
+        "tags": [
+          "個人開発",
+          "システム方式設計",
+          "運用設計"
+        ],
+        "series": "asset-management-app-a-architecture",
+        "series_title": "個人資産管理Webアプリの設計と開発 ― 低コスト・低保守負担を目指したシステム構築",
+        "order": 3
+      },
+      "active": true,
+      "bytes": 3452,
+      "sha256": "1238dab052e41b0d4060ea39cc69bc7f1ddc4da74da7836e597ae6241cd0fad2",
+      "images": [
+        {
+          "alt": null,
+          "src": "/diagrams/asset-management-app-a-architecture/price-decision-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/diagrams/asset-management-app-a-architecture/price-decision-dark.svg"
+        }
+      ],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 0,
+      "visualAssessment": "既存図あり・内容/可読性の個別評価待ち"
+    },
+    {
+      "file": "src/content/cases/asset-management-app-a-architecture/requirements.md",
+      "id": "cases/asset-management-app-a-architecture/requirements",
+      "meta": {
+        "title": "01. システム化の背景と対象範囲の定義",
+        "summary": "資産管理とシステム管理の時間を減らす目的から、費用・保守性・セキュリティを踏まえて対象範囲を決め、要求を整理する。",
+        "layer": "publication",
+        "kind": "case",
+        "section": "cases",
+        "case_context": "personal",
+        "case_specialty": "システム方式設計・システムアーキテクチャ",
+        "status": "published",
+        "public": true,
+        "lifecycle": "active",
+        "published_at": "2026-11-28",
+        "last_updated": "2026-11-29",
+        "entry_points": [
+          "ai"
+        ],
+        "tags": [
+          "個人開発",
+          "システム方式設計",
+          "運用設計"
+        ],
+        "series": "asset-management-app-a-architecture",
+        "series_title": "個人資産管理Webアプリの設計と開発 ― 低コスト・低保守負担を目指したシステム構築",
+        "order": 1
+      },
+      "active": true,
+      "bytes": 7807,
+      "sha256": "da3784741c3ca8ffe4d36a5f5ffe50758ba646dd17f59627beab278f79e92dd4",
+      "images": [
+        {
+          "alt": null,
+          "src": "/diagrams/asset-management-app-a-architecture/scope-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/diagrams/asset-management-app-a-architecture/scope-dark.svg"
+        }
+      ],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 0,
+      "visualAssessment": "既存図あり・内容/可読性の個別評価待ち"
+    },
+    {
+      "file": "src/content/cases/asset-management-app-a-architecture/review-and-quality.md",
+      "id": "cases/asset-management-app-a-architecture/review-and-quality",
+      "meta": {
+        "title": "07. レビュー方式と品質保証",
+        "summary": "AIにはレビューZIP、人間には動作するシステムを提供し、修正・再検証と受入判断を進める。設計・開発事例全体を総括する。",
+        "layer": "publication",
+        "kind": "case",
+        "section": "cases",
+        "case_context": "personal",
+        "case_specialty": "システム方式設計・システムアーキテクチャ",
+        "status": "published",
+        "public": true,
+        "lifecycle": "active",
+        "published_at": "2026-11-28",
+        "last_updated": "2026-11-28",
+        "entry_points": [
+          "ai"
+        ],
+        "tags": [
+          "個人開発",
+          "システム方式設計",
+          "運用設計"
+        ],
+        "series": "asset-management-app-a-architecture",
+        "series_title": "個人資産管理Webアプリの設計と開発 ― 低コスト・低保守負担を目指したシステム構築",
+        "order": 7
+      },
+      "active": true,
+      "bytes": 4236,
+      "sha256": "0f1539e70e2c638001d4232c7436ec6d0a462b6412b2cc6432da99f787597dae",
+      "images": [
+        {
+          "alt": null,
+          "src": "/diagrams/asset-management-app-a-architecture/development-cycle-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/diagrams/asset-management-app-a-architecture/development-cycle-dark.svg"
+        }
+      ],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 0,
+      "visualAssessment": "既存図あり・内容/可読性の個別評価待ち"
+    },
+    {
+      "file": "src/content/cases/asset-management-app-a-architecture.md",
+      "id": "cases/asset-management-app-a-architecture",
+      "meta": {
+        "title": "個人資産管理Webアプリの設計と開発 ― 低コスト・低保守負担を目指したシステム構築",
+        "summary": "個人資産管理の負担を減らす目的から対応範囲・費用・保守性・セキュリティを整理し、方式と運用を決めた事例。生成AIを活用した開発管理と品質保証も扱う。",
+        "layer": "publication",
+        "kind": "case",
+        "section": "cases",
+        "case_context": "personal",
+        "case_specialty": "システム方式設計・システムアーキテクチャ",
+        "status": "published",
+        "public": true,
+        "lifecycle": "active",
+        "published_at": "2026-11-28",
+        "last_updated": "2026-11-29",
+        "entry_points": [
+          "ai"
+        ],
+        "tags": [
+          "個人開発",
+          "システム方式設計",
+          "運用設計"
+        ],
+        "series": "asset-management-app-a-architecture",
+        "series_title": "個人資産管理Webアプリの設計と開発 ― 低コスト・低保守負担を目指したシステム構築",
+        "order": 0
+      },
+      "active": true,
+      "bytes": 2325,
+      "sha256": "10c9a4e21d49e939253b233179727c5fdd7cdef35cb0a12b7c032510801da960",
+      "images": [],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 0,
+      "visualAssessment": "図なし・追加必要性の個別評価待ち"
+    },
+    {
+      "file": "src/content/cases/customer-support-ai-dx/customer-experience.md",
+      "id": "cases/customer-support-ai-dx/customer-experience",
+      "meta": {
+        "summary": "利用者に製品分類や専門用語を理解させず、自然な言葉と段階的な追加質問で解決へ導く画面と対話の設計を整理する。",
+        "layer": "publication",
+        "title": "06. 自己解決と有人対応をつなぐ顧客体験設計",
+        "kind": "case",
+        "section": "cases",
+        "status": "published",
+        "last_updated": "2026-11-27",
+        "entry_points": [
+          "ai",
+          "dx"
+        ],
+        "primaryCategory": "business-transformation",
+        "secondaryCategories": [],
+        "tags": [
+          "UX",
+          "UI",
+          "Natural Language Interface",
+          "顧客体験"
+        ],
+        "published_at": "2026-09-28",
+        "source": {
+          "type": "repository",
+          "url": "https://github.com/nullcontroller/Rosarium"
+        },
+        "series": "customer-support-ai-dx",
+        "series_title": "生成AI / RAGによる顧客サポートDX",
+        "order": 6
+      },
+      "active": true,
+      "bytes": 3568,
+      "sha256": "82d2c733214b781b0b556d9b45d8f5d78459edd709f72b33304300de654190b9",
+      "images": [],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 0,
+      "visualAssessment": "図なし・追加必要性の個別評価待ち"
+    },
+    {
+      "file": "src/content/cases/customer-support-ai-dx/design-principles.md",
+      "id": "cases/customer-support-ai-dx/design-principles",
+      "meta": {
+        "summary": "第1回PoCの課題をRAG管理システムの設計へつなぎ、第2回PoCで目標を達成した事例から、データ管理と人間による判断の役割を整理します。",
+        "layer": "publication",
+        "title": "11. 検索対象制御と回答許可の設計判断",
+        "kind": "case",
+        "section": "cases",
+        "status": "published",
+        "last_updated": "2026-11-27",
+        "entry_points": [
+          "ai",
+          "dx"
+        ],
+        "primaryCategory": "business-transformation",
+        "secondaryCategories": [],
+        "tags": [
+          "Applied AI",
+          "DX",
+          "Design Principles",
+          "System Architecture"
+        ],
+        "published_at": "2026-09-28",
+        "source": {
+          "type": "repository",
+          "url": "https://github.com/nullcontroller/Rosarium"
+        },
+        "series": "customer-support-ai-dx",
+        "series_title": "生成AI / RAGによる顧客サポートDX",
+        "order": 11
+      },
+      "active": true,
+      "bytes": 4687,
+      "sha256": "c31cef388022a23a221a0554fffed87ac29d5c932140e8f156ef6a0d746005f2",
+      "images": [],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 0,
+      "visualAssessment": "図なし・追加必要性の個別評価待ち"
+    },
+    {
+      "file": "src/content/cases/customer-support-ai-dx/executive-summary.md",
+      "id": "cases/customer-support-ai-dx/executive-summary",
+      "meta": {
+        "summary": "企画部門からの業務改善提案を受け、システムアーキテクトとして初期要件と機能分担を整理し、第1回PoCからRAG管理基盤の構築・第2回PoCへ進む流れを示します。",
+        "layer": "publication",
+        "title": "01. 顧客サポートの課題と設計範囲",
+        "kind": "case",
+        "section": "cases",
+        "status": "published",
+        "last_updated": "2026-11-27",
+        "entry_points": [
+          "ai",
+          "dx"
+        ],
+        "primaryCategory": "business-transformation",
+        "secondaryCategories": [],
+        "tags": [
+          "Applied AI",
+          "DX",
+          "RAG",
+          "HITL",
+          "System Architecture"
+        ],
+        "published_at": "2026-09-28",
+        "source": {
+          "type": "repository",
+          "url": "https://github.com/nullcontroller/Rosarium"
+        },
+        "series": "customer-support-ai-dx",
+        "series_title": "生成AI / RAGによる顧客サポートDX",
+        "order": 1
+      },
+      "active": true,
+      "bytes": 4111,
+      "sha256": "ce9f66b2d33b73585ec0d557933b6d8cc99e9503f2aa7f2b3ef8807291346e59",
+      "images": [],
+      "embedded": [
+        "support-executive-summary"
+      ],
+      "inlineSvg": 0,
+      "formulaBlocks": 0,
+      "visualAssessment": "既存図あり・内容/可読性の個別評価待ち"
+    },
+    {
+      "file": "src/content/cases/customer-support-ai-dx/human-handoff.md",
+      "id": "cases/customer-support-ai-dx/human-handoff",
+      "meta": {
+        "summary": "会話履歴、機種、環境、エラー、確認済み事項、検索結果、参照文書を失わず、AIから人間へ対応を継続する設計を示す。",
+        "layer": "publication",
+        "title": "05. 有人対応への引継ぎと責務分担",
+        "kind": "case",
+        "section": "cases",
+        "status": "published",
+        "last_updated": "2026-11-27",
+        "entry_points": [
+          "ai",
+          "dx"
+        ],
+        "primaryCategory": "business-transformation",
+        "secondaryCategories": [],
+        "tags": [
+          "HITL",
+          "Human Handoff",
+          "UX",
+          "Workflow"
+        ],
+        "published_at": "2026-09-28",
+        "source": {
+          "type": "repository",
+          "url": "https://github.com/nullcontroller/Rosarium"
+        },
+        "series": "customer-support-ai-dx",
+        "series_title": "生成AI / RAGによる顧客サポートDX",
+        "order": 5
+      },
+      "active": true,
+      "bytes": 5592,
+      "sha256": "c24aeb77c27b99b80dcafeaf565fecba8b9f84b72c46f2130bc3222c5a4840be",
+      "images": [],
+      "embedded": [
+        "support-human-handoff",
+        "support-handoff-information"
+      ],
+      "inlineSvg": 0,
+      "formulaBlocks": 0,
+      "visualAssessment": "既存図あり・内容/可読性の個別評価待ち"
+    },
+    {
+      "file": "src/content/cases/customer-support-ai-dx/knowledge-design.md",
+      "id": "cases/customer-support-ai-dx/knowledge-design",
+      "meta": {
+        "summary": "検索品質を支えるRAG管理システムを新規設計・構築。既存の製品情報システム、RAG管理システム、顧客向けQAシステムの責務とデータの流れを分けます。",
+        "layer": "publication",
+        "title": "08. RAG管理システムのアーキテクチャ",
+        "kind": "case",
+        "section": "cases",
+        "status": "published",
+        "last_updated": "2026-11-25",
+        "entry_points": [
+          "ai",
+          "dx"
+        ],
+        "primaryCategory": "system-transformation",
+        "secondaryCategories": [],
+        "tags": [
+          "RAG",
+          "Knowledge Architecture",
+          "Context",
+          "Grounding"
+        ],
+        "published_at": "2026-09-28",
+        "source": {
+          "type": "repository",
+          "url": "https://github.com/nullcontroller/Rosarium"
+        },
+        "series": "customer-support-ai-dx",
+        "series_title": "生成AI / RAGによる顧客サポートDX",
+        "order": 8
+      },
+      "active": true,
+      "bytes": 5588,
+      "sha256": "1af223b540a5f905ab4cf86689e1f3dafe6af00dd1d86abcc93ed3bb438de37c",
+      "images": [],
+      "embedded": [
+        "support-rag-management",
+        "support-knowledge-design"
+      ],
+      "inlineSvg": 0,
+      "formulaBlocks": 0,
+      "visualAssessment": "既存図あり・内容/可読性の個別評価待ち"
+    },
+    {
+      "file": "src/content/cases/customer-support-ai-dx/poc-effect-evaluation.md",
+      "id": "cases/customer-support-ai-dx/poc-effect-evaluation",
+      "meta": {
+        "summary": "第1回PoCで回答正答率72％を確認。意味的には近くても製品・版数・利用環境が異なる文書を取得する問題を、検索用データの管理方式から見直します。",
+        "layer": "publication",
+        "title": "07. 第1回PoCの課題分析",
+        "kind": "case",
+        "section": "cases",
+        "status": "published",
+        "last_updated": "2026-11-24",
+        "entry_points": [
+          "ai",
+          "dx"
+        ],
+        "primaryCategory": "continuous-value",
+        "secondaryCategories": [
+          "system-transformation"
+        ],
+        "tags": [
+          "PoC",
+          "AI Evaluation",
+          "RAG",
+          "業務成立性"
+        ],
+        "published_at": "2026-10-19",
+        "source": {
+          "type": "repository",
+          "url": "https://github.com/nullcontroller/Rosarium"
+        },
+        "series": "customer-support-ai-dx",
+        "series_title": "生成AI / RAGによる顧客サポートDX",
+        "order": 7
+      },
+      "active": true,
+      "bytes": 3621,
+      "sha256": "c00a3af319355fe514c573b635904e9f55b4d87119396970b4a7a146220fb525",
+      "images": [],
+      "embedded": [
+        "support-poc-evaluation"
+      ],
+      "inlineSvg": 0,
+      "formulaBlocks": 0,
+      "visualAssessment": "既存図あり・内容/可読性の個別評価待ち"
+    },
+    {
+      "file": "src/content/cases/customer-support-ai-dx/poc-evaluation.md",
+      "id": "cases/customer-support-ai-dx/poc-evaluation",
+      "meta": {
+        "summary": "メタデータによる検索対象の絞込みを導入する前の方式を第1回PoCで評価し、回答正答率72％を確認しました。適用条件が異なる文書の誤検索を課題として整理します。",
+        "layer": "publication",
+        "title": "04. 第1回PoC：初期方式の評価",
+        "kind": "case",
+        "section": "cases",
+        "status": "published",
+        "last_updated": "2026-11-24",
+        "entry_points": [
+          "ai",
+          "dx"
+        ],
+        "primaryCategory": "continuous-value",
+        "secondaryCategories": [
+          "system-transformation"
+        ],
+        "tags": [
+          "PoC",
+          "AI Evaluation",
+          "RAG",
+          "検索品質"
+        ],
+        "published_at": "2026-09-28",
+        "source": {
+          "type": "repository",
+          "url": "https://github.com/nullcontroller/Rosarium"
+        },
+        "series": "customer-support-ai-dx",
+        "series_title": "生成AI / RAGによる顧客サポートDX",
+        "order": 4
+      },
+      "active": true,
+      "bytes": 1970,
+      "sha256": "40218691b86d8f599df70e5bd639e3a87b415562f455995ae080be0e9952d36e",
+      "images": [],
+      "embedded": [
+        "support-poc-checks"
+      ],
+      "inlineSvg": 0,
+      "formulaBlocks": 0,
+      "visualAssessment": "既存図あり・内容/可読性の個別評価待ち"
+    },
+    {
+      "file": "src/content/cases/customer-support-ai-dx/poc-metadata-improvement.md",
+      "id": "cases/customer-support-ai-dx/poc-metadata-improvement",
+      "meta": {
+        "summary": "RAG管理システムとメタデータによる検索対象制御を導入し、第2回PoCで回答正答率96％と目標達成を確認。残る4％は、自動回答できる案件を保守的に有人へ回したケースです。",
+        "layer": "publication",
+        "title": "10. 第2回PoC：改善方式の評価",
+        "kind": "case",
+        "section": "cases",
+        "status": "published",
+        "last_updated": "2026-11-25",
+        "entry_points": [
+          "ai",
+          "dx"
+        ],
+        "primaryCategory": "continuous-value",
+        "secondaryCategories": [
+          "system-transformation"
+        ],
+        "tags": [
+          "PoC",
+          "AI Evaluation",
+          "RAG",
+          "業務成立性"
+        ],
+        "published_at": "2026-10-19",
+        "source": {
+          "type": "repository",
+          "url": "https://github.com/nullcontroller/Rosarium"
+        },
+        "series": "customer-support-ai-dx",
+        "series_title": "生成AI / RAGによる顧客サポートDX",
+        "order": 10
+      },
+      "active": true,
+      "bytes": 4738,
+      "sha256": "c087c43b7df782ceabdd3a92327f36b02ba01a9c8ff753afc02f74ad1cbd4e31",
+      "images": [],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 0,
+      "visualAssessment": "図なし・追加必要性の個別評価待ち"
+    },
+    {
+      "file": "src/content/cases/customer-support-ai-dx/responsibility-boundary.md",
+      "id": "cases/customer-support-ai-dx/responsibility-boundary",
+      "meta": {
+        "summary": "問い合わせの性質を分け、対話と根拠検索はAIへ、資料の適用可否や回答候補の採否は人間へ残す初期の責任分担を整理します。",
+        "layer": "publication",
+        "title": "03. 何をAIに任せ、何を人間に残したか",
+        "kind": "case",
+        "section": "cases",
+        "status": "published",
+        "last_updated": "2026-11-24",
+        "entry_points": [
+          "ai",
+          "dx"
+        ],
+        "primaryCategory": "business-transformation",
+        "secondaryCategories": [
+          "system-transformation"
+        ],
+        "tags": [
+          "Applied AI",
+          "HITL",
+          "責任境界",
+          "業務設計"
+        ],
+        "published_at": "2026-09-28",
+        "source": {
+          "type": "repository",
+          "url": "https://github.com/nullcontroller/Rosarium"
+        },
+        "series": "customer-support-ai-dx",
+        "series_title": "生成AI / RAGによる顧客サポートDX",
+        "order": 3
+      },
+      "active": true,
+      "bytes": 6263,
+      "sha256": "dc8402a05627ca61ccf6b0bb39ad375ba38f989a8776fb31a88c4c398b327c26",
+      "images": [],
+      "embedded": [
+        "support-responsibility-boundary"
+      ],
+      "inlineSvg": 0,
+      "formulaBlocks": 0,
+      "visualAssessment": "既存図あり・内容/可読性の個別評価待ち"
+    },
+    {
+      "file": "src/content/cases/customer-support-ai-dx/stopping-conditions.md",
+      "id": "cases/customer-support-ai-dx/stopping-conditions",
+      "meta": {
+        "summary": "文書と節の適用条件を管理し、生成AIのメタデータ候補を担当者がレビュー・修正・承認する方式を設計。検索対象の適格性と回答許可を分けます。",
+        "layer": "publication",
+        "title": "09. メタデータ管理方式の設計",
+        "kind": "case",
+        "section": "cases",
+        "status": "published",
+        "last_updated": "2026-11-25",
+        "entry_points": [
+          "ai",
+          "dx"
+        ],
+        "primaryCategory": "business-transformation",
+        "secondaryCategories": [
+          "system-transformation"
+        ],
+        "tags": [
+          "Fail Safe",
+          "HITL",
+          "責任境界",
+          "AI Governance"
+        ],
+        "published_at": "2026-09-28",
+        "source": {
+          "type": "repository",
+          "url": "https://github.com/nullcontroller/Rosarium"
+        },
+        "series": "customer-support-ai-dx",
+        "series_title": "生成AI / RAGによる顧客サポートDX",
+        "order": 9
+      },
+      "active": true,
+      "bytes": 6566,
+      "sha256": "6db4202af4d11104b069edce31ae12d89b847abcec795bf05f56a0c70ff4618a",
+      "images": [],
+      "embedded": [
+        "support-metadata-review",
+        "support-stopping-conditions"
+      ],
+      "inlineSvg": 0,
+      "formulaBlocks": 0,
+      "visualAssessment": "既存図あり・内容/可読性の個別評価待ち"
+    },
+    {
+      "file": "src/content/cases/customer-support-ai-dx/why-ai.md",
+      "id": "cases/customer-support-ai-dx/why-ai",
+      "meta": {
+        "summary": "検索高速化では変わらない全件有人の業務構造を捉え、顧客の自己解決と専門対応への集中という価値からAI適用を考える。",
+        "layer": "publication",
+        "title": "02. 業務要求と方式選定",
+        "kind": "case",
+        "section": "cases",
+        "status": "published",
+        "last_updated": "2026-11-27",
+        "entry_points": [
+          "ai",
+          "dx"
+        ],
+        "primaryCategory": "business-transformation",
+        "secondaryCategories": [],
+        "tags": [
+          "Applied AI",
+          "DX",
+          "業務設計",
+          "顧客価値"
+        ],
+        "published_at": "2026-09-28",
+        "source": {
+          "type": "repository",
+          "url": "https://github.com/nullcontroller/Rosarium"
+        },
+        "series": "customer-support-ai-dx",
+        "series_title": "生成AI / RAGによる顧客サポートDX",
+        "order": 2
+      },
+      "active": true,
+      "bytes": 10438,
+      "sha256": "eb063a06446ea9e0bbe2274ee53e43c640530ec898fe2478cbb63119f425b972",
+      "images": [],
+      "embedded": [
+        "support-why-ai"
+      ],
+      "inlineSvg": 0,
+      "formulaBlocks": 0,
+      "visualAssessment": "既存図あり・内容/可読性の個別評価待ち"
+    },
+    {
+      "file": "src/content/cases/customer-support-ai-dx.md",
+      "id": "cases/customer-support-ai-dx",
+      "meta": {
+        "summary": "実務に基づきRAG管理システムを新規設計・構築し、メタデータによる検索対象制御後のPoCで回答正答率72％から96％への改善を確認した事例です。本番での回答品質と業務削減効果は確認していません。",
+        "publication_format": "book",
+        "layer": "publication",
+        "title": "生成AI / RAGによる顧客サポートDX",
+        "kind": "case",
+        "section": "cases",
+        "status": "published",
+        "last_updated": "2026-11-27",
+        "entry_points": [
+          "ai",
+          "dx"
+        ],
+        "primaryCategory": "business-transformation",
+        "secondaryCategories": [
+          "continuous-value"
+        ],
+        "tags": [
+          "Applied AI",
+          "DX",
+          "RAG",
+          "Knowledge Architecture",
+          "AI Evaluation",
+          "HITL",
+          "UX",
+          "System Architecture"
+        ],
+        "published_at": "2026-09-28",
+        "publication_status": "published",
+        "source": {
+          "type": "repository",
+          "url": "https://github.com/nullcontroller/Rosarium",
+          "topics": [
+            "Applied AI",
+            "DX",
+            "RAG",
+            "Knowledge Architecture",
+            "AI Evaluation",
+            "HITL",
+            "UX",
+            "System Architecture"
+          ]
+        },
+        "series": "customer-support-ai-dx",
+        "series_title": "生成AI / RAGによる顧客サポートDX",
+        "order": 0,
+        "cover": "/assets/cases/customer-support-ai-dx-overview.jpg",
+        "show_cover": false,
+        "cover_alt": "顧客問い合わせから参照資料の検索、RAG、生成AI、人間レビュー、回答、評価・改善までの顧客サポートDX全体フロー"
+      },
+      "active": true,
+      "bytes": 3735,
+      "sha256": "da718175259267bb23e932bf5528fc5111755af8812b8b4893348915e20f8b2f",
+      "images": [],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 0,
+      "visualAssessment": "図なし・追加必要性の個別評価待ち"
+    },
+    {
+      "file": "src/content/cases/design-studies/data-migration.md",
+      "id": "cases/design-studies/data-migration",
+      "meta": {
+        "title": "文書から節へ構造を変えるRAGデータ移行の設計",
+        "summary": "切替2か月前にマニュアルを節へ分けて事前移行し、製品担当者とCS担当者が確認します。その間の改訂を切替直前に追加する移行計画を考えます。",
+        "layer": "publication",
+        "publication_format": "article",
+        "kind": "case",
+        "section": "cases",
+        "status": "published",
+        "public": true,
+        "last_updated": "2026-11-25",
+        "published_at": "2026-11-25",
+        "entry_points": [
+          "ai",
+          "dx"
+        ],
+        "primaryCategory": "system-transformation",
+        "tags": [
+          "仮想設計",
+          "データ移行",
+          "RAG",
+          "受入れ"
+        ]
+      },
+      "active": true,
+      "bytes": 12146,
+      "sha256": "01065606b2b5c194bce39157c790cadb092fcf83d4a47a9fee5567e87ecb4123",
+      "images": [],
+      "embedded": [
+        "design-study-migration-data",
+        "design-study-migration-timeline"
+      ],
+      "inlineSvg": 0,
+      "formulaBlocks": 0,
+      "visualAssessment": "既存図あり・内容/可読性の個別評価待ち"
+    },
+    {
+      "file": "src/content/cases/design-studies/document-lifecycle.md",
+      "id": "cases/design-studies/document-lifecycle",
+      "meta": {
+        "title": "文書改訂に伴うRAGの更新・承認設計",
+        "summary": "製品マニュアルが更新されたとき、変更箇所だけを担当者が確認し、承認後にRAGの検索データへ反映する仕組みを考えます。",
+        "layer": "publication",
+        "publication_format": "article",
+        "kind": "case",
+        "section": "cases",
+        "status": "published",
+        "public": true,
+        "last_updated": "2026-11-27",
+        "published_at": "2026-11-25",
+        "entry_points": [
+          "ai",
+          "dx"
+        ],
+        "primaryCategory": "continuous-value",
+        "tags": [
+          "仮想設計",
+          "RAG",
+          "差分更新",
+          "承認",
+          "版管理"
+        ]
+      },
+      "active": true,
+      "bytes": 11946,
+      "sha256": "93cd9753304723a23f688c1a21197f89fd5dafd3f5f422225fcd36f5754fe051",
+      "images": [],
+      "embedded": [
+        "design-study-lifecycle-update"
+      ],
+      "inlineSvg": 0,
+      "formulaBlocks": 0,
+      "visualAssessment": "既存図あり・内容/可読性の個別評価待ち"
+    },
+    {
+      "file": "src/content/cases/design-studies/inquiry-analysis.md",
+      "id": "cases/design-studies/inquiry-analysis",
+      "meta": {
+        "title": "問い合わせ履歴から自動化対象と業務要件を決める",
+        "summary": "問い合わせ履歴をCS担当者と読み直し、操作案内だけで済む質問と、人の判断が必要な質問を分けます。自動化する件数から月100時間の削減見込みを計算する仮想ケースです。",
+        "layer": "publication",
+        "publication_format": "article",
+        "kind": "case",
+        "section": "cases",
+        "status": "published",
+        "public": true,
+        "last_updated": "2026-11-25",
+        "published_at": "2026-11-25",
+        "entry_points": [
+          "ai",
+          "dx"
+        ],
+        "primaryCategory": "value-design",
+        "tags": [
+          "仮想設計",
+          "業務要件",
+          "問い合わせ分析",
+          "効果試算"
+        ]
+      },
+      "active": true,
+      "bytes": 9033,
+      "sha256": "1e23bc6e27d3a910d21e552604de5921ffc88a54f44f78a5979ec6603badaf52",
+      "images": [],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 0,
+      "visualAssessment": "図なし・追加必要性の個別評価待ち"
+    },
+    {
+      "file": "src/content/cases/design-studies/metadata-batch.md",
+      "id": "cases/design-studies/metadata-batch",
+      "meta": {
+        "title": "RAGメタデータを大量登録するバッチ処理の設計",
+        "summary": "大量の製品マニュアルを初回にまとめて登録し、その後は変更された文書だけを更新するバッチ処理を設計します。AIの候補を担当者が承認してから検索に使います。",
+        "layer": "publication",
+        "publication_format": "article",
+        "kind": "case",
+        "section": "cases",
+        "status": "published",
+        "public": true,
+        "last_updated": "2026-11-25",
+        "published_at": "2026-11-25",
+        "entry_points": [
+          "ai",
+          "dx"
+        ],
+        "primaryCategory": "system-transformation",
+        "tags": [
+          "仮想設計",
+          "バッチ処理",
+          "RAG",
+          "再試行",
+          "メタデータ"
+        ]
+      },
+      "active": true,
+      "bytes": 17708,
+      "sha256": "0560deebad6113643719fed973df625332c369a40cd81fe95b8065702fa014f7",
+      "images": [],
+      "embedded": [
+        "design-study-batch-flow",
+        "design-study-batch-state"
+      ],
+      "inlineSvg": 0,
+      "formulaBlocks": 0,
+      "visualAssessment": "既存図あり・内容/可読性の個別評価待ち"
+    },
+    {
+      "file": "src/content/cases/design-studies/qualification-testing.md",
+      "id": "cases/design-studies/qualification-testing",
+      "meta": {
+        "title": "RAGシステムの品質をどうテストするか",
+        "summary": "USBの操作案内、専門判断が必要な質問、根拠のない障害を使い、自動回答と有人引継ぎを確かめます。夜間の自動テスト、翌朝の確認、50人同時利用の性能評価を設計します。",
+        "layer": "publication",
+        "publication_format": "article",
+        "kind": "case",
+        "section": "cases",
+        "status": "published",
+        "public": true,
+        "last_updated": "2026-11-25",
+        "published_at": "2026-11-25",
+        "entry_points": [
+          "ai",
+          "dx"
+        ],
+        "primaryCategory": "continuous-value",
+        "tags": [
+          "仮想設計",
+          "システムテスト",
+          "RAG",
+          "性能評価"
+        ]
+      },
+      "active": true,
+      "bytes": 11752,
+      "sha256": "a4730e97921630e708346baa0a7ffed63fe9c4d49682e079fdeb2ee0ef93826f",
+      "images": [],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 0,
+      "visualAssessment": "図なし・追加必要性の個別評価待ち"
+    },
+    {
+      "file": "src/content/cases/design-studies/rag-security.md",
+      "id": "cases/design-studies/rag-security",
+      "meta": {
+        "title": "顧客向けRAGの情報境界を取得段階で設計する",
+        "summary": "同じ障害を説明する公開FAQと社内報告書があるとき、承認済みFAQだけを検索DBへ渡し、社内情報を顧客向けAIに読ませない仕組みを考えます。",
+        "layer": "publication",
+        "publication_format": "article",
+        "kind": "case",
+        "section": "cases",
+        "status": "published",
+        "public": true,
+        "last_updated": "2026-11-25",
+        "published_at": "2026-11-25",
+        "entry_points": [
+          "ai",
+          "dx"
+        ],
+        "primaryCategory": "system-transformation",
+        "tags": [
+          "仮想設計",
+          "RAG",
+          "セキュリティ",
+          "アクセス制御"
+        ]
+      },
+      "active": true,
+      "bytes": 9626,
+      "sha256": "dc9006b94cf20c6494867bb47bed0c3ccf9ea0bf9c2a38b7db4039ff9011e2a0",
+      "images": [],
+      "embedded": [
+        "design-study-security-boundary"
+      ],
+      "inlineSvg": 0,
+      "formulaBlocks": 0,
+      "visualAssessment": "既存図あり・内容/可読性の個別評価待ち"
+    },
+    {
+      "file": "src/content/cases/specification-debt-review.md",
+      "id": "cases/specification-debt-review",
+      "meta": {
+        "title": "仕様書と実装の不整合をどう解消するか",
+        "summary": "長期保守されたソフトウェアを対象に、仕様書と現行コードの整合性を確認した実務事例。AIによる横断調査と人間による根拠確認・修正判断を組み合わせ、約40件の問題を確認した過程を示す。",
+        "layer": "case",
+        "kind": "case",
+        "section": "cases",
+        "status": "published",
+        "lifecycle": "active",
+        "last_updated": "2026-11-26",
+        "updated_at": "2026-11-26",
+        "update_type": "revised",
+        "published_at": "2026-10-07",
+        "entry_points": [
+          "ai",
+          "dx"
+        ],
+        "primaryCategory": "system-transformation",
+        "secondaryCategories": [
+          "continuous-value"
+        ],
+        "tags": [
+          "ドキュメントの負債",
+          "コンテキスト設計",
+          "HITL",
+          "保守開発"
+        ]
+      },
+      "active": true,
+      "bytes": 21436,
+      "sha256": "7dde9e2bd066c7825efdcb9201585dbc9c522e887c2beca88490e15ee2e1ec2e",
+      "images": [
+        {
+          "alt": null,
+          "src": "/diagrams/spec-reference/comparison-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/diagrams/spec-reference/comparison-dark.svg"
+        },
+        {
+          "alt": null,
+          "src": "/diagrams/spec-reference/architecture-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/diagrams/spec-reference/architecture-dark.svg"
+        },
+        {
+          "alt": null,
+          "src": "/diagrams/spec-reference/decision-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/diagrams/spec-reference/decision-dark.svg"
+        }
+      ],
+      "embedded": [
+        "maintenance-documentation-debt"
+      ],
+      "inlineSvg": 0,
+      "formulaBlocks": 0,
+      "visualAssessment": "既存図あり・内容/可読性の個別評価待ち"
+    },
+    {
+      "file": "src/content/cases/three-ai-maintenance/code-generation-and-unit-tests.md",
+      "id": "cases/three-ai-maintenance/code-generation-and-unit-tests",
+      "meta": {
+        "summary": "承認済み仕様を基に、GitHub Copilotへ処理全体の構造や関数間の関係、必要なUI情報を共有した。関数だけを切り出すと、入力の前提や後続処理への影響が抜けやすい。ただし、情報を渡したことをもってAIが全体を完全に理解したと",
+        "layer": "publication",
+        "title": "06. 全体像を共有しながら、コード生成と単体テストを進める",
+        "kind": "case",
+        "section": "cases",
+        "status": "published",
+        "last_updated": "2026-09-28",
+        "tags": [
+          "ソフトウェア設計",
+          "生成AI",
+          "オーケストレーション",
+          "hitl",
+          "保守開発"
+        ],
+        "published_at": "2026-08",
+        "canonical": "https://zenn.dev/nullcontroller/books/b9a9feaefb4001/view/147fb6",
+        "source": {
+          "type": "zenn",
+          "original_type": "chapter",
+          "slug": "147fb6",
+          "book_slug": "b9a9feaefb4001",
+          "chapter_slug": "147fb6",
+          "url": "https://zenn.dev/nullcontroller/books/b9a9feaefb4001/view/147fb6",
+          "published_at": null,
+          "publication_month": "2026-08",
+          "topics": [
+            "ソフトウェア設計",
+            "生成ai",
+            "オーケストレーション",
+            "hitl",
+            "保守開発"
+          ],
+          "zenn_type": null,
+          "metadata": {
+            "title": "第6章　全体像を共有しながら、コード生成と単体テストを進める",
+            "free": false
+          }
+        },
+        "series": "three-ai-maintenance",
+        "series_title": "複数AIを使い分けるレガシー保守",
+        "order": 6
+      },
+      "active": true,
+      "bytes": 2910,
+      "sha256": "04d31fdccbf71e0e839921783a86f6038a6d84dcbb7c579ab73cbcdca551e975",
+      "images": [],
+      "embedded": [
+        "maintenance-implementation-cycle"
+      ],
+      "inlineSvg": 0,
+      "formulaBlocks": 0,
+      "visualAssessment": "既存図あり・内容/可読性の個別評価待ち"
+    },
+    {
+      "file": "src/content/cases/three-ai-maintenance/cryptography-and-failure-modes.md",
+      "id": "cases/three-ai-maintenance/cryptography-and-failure-modes",
+      "meta": {
+        "summary": "CRA対応をきっかけに、長年使ってきた暗号方式をCNG・DPAPIへ変更することになった。既存の方式はMD5を内部で用いていたが、変更の対象はAPIの呼び替えだけではない。新しいAPIでは失敗を返すため、保存・読出し・復号の各段階",
+        "layer": "publication",
+        "title": "01. 暗号方式の変更で見直すべき異常系を特定する",
+        "kind": "case",
+        "section": "cases",
+        "status": "published",
+        "last_updated": "2026-10-04",
+        "tags": [
+          "ソフトウェア設計",
+          "生成AI",
+          "オーケストレーション",
+          "hitl",
+          "保守開発"
+        ],
+        "published_at": "2026-08",
+        "canonical": "https://zenn.dev/nullcontroller/books/b9a9feaefb4001/view/c90225",
+        "source": {
+          "type": "zenn",
+          "original_type": "chapter",
+          "slug": "c90225",
+          "book_slug": "b9a9feaefb4001",
+          "chapter_slug": "c90225",
+          "url": "https://zenn.dev/nullcontroller/books/b9a9feaefb4001/view/c90225",
+          "published_at": null,
+          "publication_month": "2026-08",
+          "topics": [
+            "ソフトウェア設計",
+            "生成ai",
+            "オーケストレーション",
+            "hitl",
+            "保守開発"
+          ],
+          "zenn_type": null,
+          "metadata": {
+            "title": "第1章　暗号方式の変更によって顕在化した異常系",
+            "free": false
+          }
+        },
+        "series": "three-ai-maintenance",
+        "series_title": "複数AIを使い分けるレガシー保守",
+        "order": 1
+      },
+      "active": true,
+      "bytes": 3667,
+      "sha256": "72e631b795fc7528903adc24744513663e25e5b952146ddc77fffa782a8cb418",
+      "images": [],
+      "embedded": [
+        "maintenance-password-flow",
+        "maintenance-error-points",
+        "maintenance-data-criticality",
+        "maintenance-call-timings"
+      ],
+      "inlineSvg": 0,
+      "formulaBlocks": 0,
+      "visualAssessment": "既存図あり・内容/可読性の個別評価待ち"
+    },
+    {
+      "file": "src/content/cases/three-ai-maintenance/implementation-design.md",
+      "id": "cases/three-ai-maintenance/implementation-design",
+      "meta": {
+        "summary": "処理を止める条件と責務を決めた後、GitHub Copilotで関連コードを探索した。文字列の一致だけではなく、暗号化・復号、レジストリの保存・読出し、値の利用先という意味から、呼出し関係と変更影響の候補を調べた。",
+        "layer": "publication",
+        "title": "03. コード探索と人間の確認で、変更箇所と実現方法を絞る",
+        "kind": "case",
+        "section": "cases",
+        "status": "published",
+        "last_updated": "2026-10-04",
+        "tags": [
+          "ソフトウェア設計",
+          "生成AI",
+          "オーケストレーション",
+          "hitl",
+          "保守開発"
+        ],
+        "published_at": "2026-08",
+        "canonical": "https://zenn.dev/nullcontroller/books/b9a9feaefb4001/view/49e444",
+        "source": {
+          "type": "zenn",
+          "original_type": "chapter",
+          "slug": "49e444",
+          "book_slug": "b9a9feaefb4001",
+          "chapter_slug": "49e444",
+          "url": "https://zenn.dev/nullcontroller/books/b9a9feaefb4001/view/49e444",
+          "published_at": null,
+          "publication_month": "2026-08",
+          "topics": [
+            "ソフトウェア設計",
+            "生成ai",
+            "オーケストレーション",
+            "hitl",
+            "保守開発"
+          ],
+          "zenn_type": null,
+          "metadata": {
+            "title": "第3章　GitHub Copilotと人間で実現方法を具体化する",
+            "free": false
+          }
+        },
+        "series": "three-ai-maintenance",
+        "series_title": "複数AIを使い分けるレガシー保守",
+        "order": 3
+      },
+      "active": true,
+      "bytes": 3266,
+      "sha256": "1d926394d40e709bcfb5e119841e7150ad387723a838411f4b1af1c5e85d2e8d",
+      "images": [],
+      "embedded": [
+        "maintenance-code-investigation",
+        "maintenance-change-scope"
+      ],
+      "inlineSvg": 0,
+      "formulaBlocks": 0,
+      "visualAssessment": "既存図あり・内容/可読性の個別評価待ち"
+    },
+    {
+      "file": "src/content/cases/three-ai-maintenance/results-and-reflections.md",
+      "id": "cases/three-ai-maintenance/results-and-reflections",
+      "meta": {
+        "summary": "今回の変更では、異常条件と停止位置、再インストールの案内、OS側の問題との責務分界を整理し、正常系への変更を限定した。コード上の事実、処理構造、Excel仕様書を合わせ、承認済み仕様に基づく修正と単体テストまで実施した。",
+        "layer": "publication",
+        "title": "07. 内製化の成果と保守手法の適用条件",
+        "kind": "case",
+        "section": "cases",
+        "status": "published",
+        "last_updated": "2026-11-27",
+        "tags": [
+          "ソフトウェア設計",
+          "生成AI",
+          "オーケストレーション",
+          "hitl",
+          "保守開発"
+        ],
+        "published_at": "2026-08",
+        "canonical": "https://zenn.dev/nullcontroller/books/b9a9feaefb4001/view/c8af5c",
+        "source": {
+          "type": "zenn",
+          "original_type": "chapter",
+          "slug": "c8af5c",
+          "book_slug": "b9a9feaefb4001",
+          "chapter_slug": "c8af5c",
+          "url": "https://zenn.dev/nullcontroller/books/b9a9feaefb4001/view/c8af5c",
+          "published_at": null,
+          "publication_month": "2026-08",
+          "topics": [
+            "ソフトウェア設計",
+            "生成ai",
+            "オーケストレーション",
+            "hitl",
+            "保守開発"
+          ],
+          "zenn_type": null,
+          "metadata": {
+            "title": "第7章　成果と考察",
+            "free": false
+          }
+        },
+        "series": "three-ai-maintenance",
+        "series_title": "複数AIを使い分けるレガシー保守",
+        "order": 7
+      },
+      "active": true,
+      "bytes": 4038,
+      "sha256": "c3d74b1e922a10df8a81f2f6403a675d6cde9bd9b04bcb168d3b8847a8ef8688",
+      "images": [],
+      "embedded": [
+        "maintenance-delivery-flow"
+      ],
+      "inlineSvg": 0,
+      "formulaBlocks": 0,
+      "visualAssessment": "既存図あり・内容/可読性の個別評価待ち"
+    },
+    {
+      "file": "src/content/cases/three-ai-maintenance/reviewable-specifications.md",
+      "id": "cases/three-ai-maintenance/reviewable-specifications",
+      "meta": {
+        "summary": "設計方針、GPTとの検討、コード調査、人間が確認した事実は、別々の場所にあった。実装前に、現行仕様と変更後仕様、異常条件、処理内容、影響範囲を同じ基準でレビューできるようにする必要があった。",
+        "layer": "publication",
+        "title": "04. 分散した検討結果を、レビュー可能な仕様書へ集約する",
+        "kind": "case",
+        "section": "cases",
+        "status": "published",
+        "last_updated": "2026-09-28",
+        "tags": [
+          "ソフトウェア設計",
+          "生成AI",
+          "オーケストレーション",
+          "hitl",
+          "保守開発"
+        ],
+        "published_at": "2026-08",
+        "canonical": "https://zenn.dev/nullcontroller/books/b9a9feaefb4001/view/40f445",
+        "source": {
+          "type": "zenn",
+          "original_type": "chapter",
+          "slug": "40f445",
+          "book_slug": "b9a9feaefb4001",
+          "chapter_slug": "40f445",
+          "url": "https://zenn.dev/nullcontroller/books/b9a9feaefb4001/view/40f445",
+          "published_at": null,
+          "publication_month": "2026-08",
+          "topics": [
+            "ソフトウェア設計",
+            "生成ai",
+            "オーケストレーション",
+            "hitl",
+            "保守開発"
+          ],
+          "zenn_type": null,
+          "metadata": {
+            "title": "第4章　Microsoft 365 Copilotでレビュー可能な仕様書へ変換する",
+            "free": false
+          }
+        },
+        "series": "three-ai-maintenance",
+        "series_title": "複数AIを使い分けるレガシー保守",
+        "order": 4
+      },
+      "active": true,
+      "bytes": 3061,
+      "sha256": "fcf5a08e831596a4d6e3a574cd1bb5dbaf5198b9a5d6bddfc7e931207e429719",
+      "images": [],
+      "embedded": [
+        "maintenance-specification-review"
+      ],
+      "inlineSvg": 0,
+      "formulaBlocks": 0,
+      "visualAssessment": "既存図あり・内容/可読性の個別評価待ち"
+    },
+    {
+      "file": "src/content/cases/three-ai-maintenance/sharing-current-specifications.md",
+      "id": "cases/three-ai-maintenance/sharing-current-specifications",
+      "meta": {
+        "summary": "Excel仕様書のレビューで現行仕様の認識違いが見つかった。Microsoft 365 Copilotへ各行を説明し直すだけでは、処理の前後関係まで伝えるやり取りが増える。そこで、コードを参照できるGitHub Copilotで必",
+        "layer": "publication",
+        "title": "05. 確認した現行仕様をAI間で渡し、仕様書へ反映する",
+        "kind": "case",
+        "section": "cases",
+        "status": "published",
+        "last_updated": "2026-10-04",
+        "tags": [
+          "ソフトウェア設計",
+          "生成AI",
+          "オーケストレーション",
+          "hitl",
+          "保守開発"
+        ],
+        "published_at": "2026-08",
+        "canonical": "https://zenn.dev/nullcontroller/books/b9a9feaefb4001/view/b2b1c6",
+        "source": {
+          "type": "zenn",
+          "original_type": "chapter",
+          "slug": "b2b1c6",
+          "book_slug": "b9a9feaefb4001",
+          "chapter_slug": "b2b1c6",
+          "url": "https://zenn.dev/nullcontroller/books/b9a9feaefb4001/view/b2b1c6",
+          "published_at": null,
+          "publication_month": "2026-08",
+          "topics": [
+            "ソフトウェア設計",
+            "生成ai",
+            "オーケストレーション",
+            "hitl",
+            "保守開発"
+          ],
+          "zenn_type": null,
+          "metadata": {
+            "title": "第5章　AI間で現在の仕様を受け渡し、Excel仕様書を修正する",
+            "free": false
+          }
+        },
+        "series": "three-ai-maintenance",
+        "series_title": "複数AIを使い分けるレガシー保守",
+        "order": 5
+      },
+      "active": true,
+      "bytes": 3512,
+      "sha256": "7862b42926c730c42fb39aa20cb996eb79a1019f0051ac7260c82c30e563e92b",
+      "images": [],
+      "embedded": [
+        "maintenance-reviewed-handoff"
+      ],
+      "inlineSvg": 0,
+      "formulaBlocks": 0,
+      "visualAssessment": "既存図あり・内容/可読性の個別評価待ち"
+    },
+    {
+      "file": "src/content/cases/three-ai-maintenance/structuring-failure-handling.md",
+      "id": "cases/three-ai-maintenance/structuring-failure-handling",
+      "meta": {
+        "summary": "異常系を網羅しようとすれば、再試行や自動修復を含む多くの実装が考えられる。しかし、今回の目的は既存ソフトウェアの暗号方式変更であり、正常系を全面的に作り直すことではなかった。発生頻度、工数、安全性、変更範囲、保守性、アプリケーショ",
+        "layer": "publication",
+        "title": "02. 安全停止と責務範囲を定める異常系設計",
+        "kind": "case",
+        "section": "cases",
+        "status": "published",
+        "last_updated": "2026-11-27",
+        "tags": [
+          "ソフトウェア設計",
+          "生成AI",
+          "オーケストレーション",
+          "hitl",
+          "保守開発"
+        ],
+        "published_at": "2026-08",
+        "canonical": "https://zenn.dev/nullcontroller/books/b9a9feaefb4001/view/e68b04",
+        "source": {
+          "type": "zenn",
+          "original_type": "chapter",
+          "slug": "e68b04",
+          "book_slug": "b9a9feaefb4001",
+          "chapter_slug": "e68b04",
+          "url": "https://zenn.dev/nullcontroller/books/b9a9feaefb4001/view/e68b04",
+          "published_at": null,
+          "publication_month": "2026-08",
+          "topics": [
+            "ソフトウェア設計",
+            "生成ai",
+            "オーケストレーション",
+            "hitl",
+            "保守開発"
+          ],
+          "zenn_type": null,
+          "metadata": {
+            "title": "第2章　異常系の構造を整理し、設計方針を確定する",
+            "free": false
+          }
+        },
+        "series": "three-ai-maintenance",
+        "series_title": "複数AIを使い分けるレガシー保守",
+        "order": 2
+      },
+      "active": true,
+      "bytes": 3321,
+      "sha256": "baba1ae32fb25dd270e854f666b45fdabfe85d4f223bffa8b291ad5b81d0a6e0",
+      "images": [],
+      "embedded": [
+        "maintenance-policy-choice"
+      ],
+      "inlineSvg": 0,
+      "formulaBlocks": 0,
+      "visualAssessment": "既存図あり・内容/可読性の個別評価待ち"
+    },
+    {
+      "file": "src/content/cases/three-ai-maintenance.md",
+      "id": "cases/three-ai-maintenance",
+      "meta": {
+        "summary": "要件整理から単体テストまで内製し、外部委託を不要にした保守事例です。開発期間は当初想定との比較で約7割短縮。複数AIの調査支援と、人間の仕様・異常系の判断をつなぎました。",
+        "publication_format": "book",
+        "layer": "publication",
+        "title": "複数AIを使い分けるレガシー保守",
+        "kind": "case",
+        "section": "cases",
+        "status": "published",
+        "last_updated": "2026-11-27",
+        "entry_points": [
+          "ai",
+          "dx"
+        ],
+        "primaryCategory": "system-transformation",
+        "secondaryCategories": [],
+        "tags": [
+          "ソフトウェア設計",
+          "生成AI",
+          "オーケストレーション",
+          "hitl",
+          "保守開発"
+        ],
+        "published_at": "2026-07",
+        "updated_at": "2026-10-19",
+        "canonical": "https://zenn.dev/nullcontroller/books/b9a9feaefb4001",
+        "source": {
+          "type": "zenn",
+          "original_type": "book",
+          "slug": "b9a9feaefb4001",
+          "book_slug": "b9a9feaefb4001",
+          "chapter_slug": null,
+          "url": "https://zenn.dev/nullcontroller/books/b9a9feaefb4001",
+          "published_at": null,
+          "publication_month": "2026-07",
+          "topics": [
+            "ソフトウェア設計",
+            "生成ai",
+            "オーケストレーション",
+            "hitl",
+            "保守開発"
+          ],
+          "zenn_type": null,
+          "metadata": {
+            "title": "3つのAIをオーケストレーションしたレガシー保守",
+            "summary": "本書では、CRA対応に伴うセキュリティ要件の強化を契機として、レガシーシステムの暗号処理と異常系を見直した事例を扱う。\n\n既存システムでは、暗号化したパスワードをレジストリへ保存し、利用時に復号していた。暗号方式をCNG APIおよびDPAPIへ変更したことで、暗号APIのエラー処理が生じた。また、レジストリ値の破損、読出し失敗といった異常系も整理する必要があり、完全化保守を行う事になった。\n\nそこで、GitHub Copilot、GPT、Microsoft 365 Copilotを役割分担させた。\n\nGPT：制約条件と要件案の整理、処理構造の図作成\nGitHub Copilot：コード調査、実現方法の具体化、コード修正\nMicrosoft 365 Copilot：検討結果のExcel仕様書化\n\n時には、処理構造の図で動的構造を補完するなど、AIの特性を生かした補完を用いた。\nサブ審議で承認を得た後、関数単位で実装と単体テストを進めた。\n\nその結果、開発工数の兼ね合いから従来委託していた外部委託を不要とし、\n想定開発期間も7割短縮できた。\n\n本書で扱うのは、AIへの丸投げではない。人間が前提と判断基準を定め、AIの出力をリスクに応じて利用しながら、要件検討から仕様化、実装、承認までをつなぐ方法である。",
+            "topics": [
+              "ソフトウェア設計",
+              "生成ai",
+              "オーケストレーション",
+              "hitl",
+              "保守開発"
+            ],
+            "published": true,
+            "price": 0,
+            "toc_depth": 2,
+            "chapters": [
+              "c90225",
+              "e68b04",
+              "49e444",
+              "40f445",
+              "b2b1c6",
+              "147fb6",
+              "c8af5c"
+            ]
+          }
+        },
+        "series": "three-ai-maintenance",
+        "series_title": "複数AIを使い分けるレガシー保守",
+        "order": 0,
+        "cover": "/assets/cases/three-ai-maintenance-hero.jpg",
+        "show_cover": false,
+        "cover_alt": "複数AIを仕様調査・コード探索・実装支援へ分担し、人間がレビューと最終判断を行う保守フロー"
+      },
+      "active": true,
+      "bytes": 10001,
+      "sha256": "fa9aa5a30ec12ccd0edad23a08d05c4a0d57d939d5b8b9388a79090ff76152f4",
+      "images": [],
+      "embedded": [
+        "three-ai-maintenance"
+      ],
+      "inlineSvg": 0,
+      "formulaBlocks": 0,
+      "visualAssessment": "既存図あり・内容/可読性の個別評価待ち"
+    },
+    {
+      "file": "src/content/essays/ai-adoption-success-and-value.md",
+      "id": "essays/ai-adoption-success-and-value",
+      "meta": {
+        "title": "AI導入の成功は、何をもって定義するべきか",
+        "summary": "AIの導入・利用・業務改善・事業成果を区別し、企業が得る価値をどう確かめるかを考える。事前の成功条件、非金銭的な価値、継続・改善・撤退の判断を論じる。",
+        "layer": "publication",
+        "publication_format": "essay",
+        "kind": "essay",
+        "section": "essays",
+        "status": "published",
+        "public": true,
+        "primaryCategory": "value-design",
+        "entry_points": [
+          "ai",
+          "dx"
+        ],
+        "tags": [
+          "AI活用",
+          "価値設計",
+          "効果検証",
+          "判断"
+        ],
+        "last_updated": "2026-11-25",
+        "published_at": "2026-11-25",
+        "series": "ai-essence",
+        "series_title": "AI活用の本質を問う",
+        "order": 5
+      },
+      "active": true,
+      "bytes": 9151,
+      "sha256": "4a62d6b9a6c5e3eda6f7ccd68f0ddb6c292ec2dda321c63578f916fd38f154ed",
+      "images": [],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 0,
+      "visualAssessment": "図なし・追加必要性の個別評価待ち"
+    },
+    {
+      "file": "src/content/essays/ai-capability-and-organization.md",
+      "id": "essays/ai-capability-and-organization",
+      "meta": {
+        "title": "AIの能力と、人間のAI活用能力はなぜ一致しないのか",
+        "summary": "AIの性能向上と組織の成果を区別し、技術と組織の更新周期差、判断能力の見えにくさ、運用負担集中の可能性を考える。情報・権限・責任・教育とECRSを含む業務再設計の条件を論じる。",
+        "layer": "publication",
+        "publication_format": "essay",
+        "kind": "essay",
+        "section": "essays",
+        "status": "published",
+        "public": true,
+        "primaryCategory": "business-transformation",
+        "entry_points": [
+          "ai",
+          "dx"
+        ],
+        "tags": [
+          "AI活用",
+          "業務設計",
+          "組織設計",
+          "判断"
+        ],
+        "last_updated": "2026-11-26",
+        "published_at": "2026-11-25",
+        "series": "ai-essence",
+        "series_title": "AI活用の本質を問う",
+        "order": 6
+      },
+      "active": true,
+      "bytes": 14894,
+      "sha256": "e9286f1324337c562b67738eca3e339242d33bd4549e09c0d300b6aab4b716c2",
+      "images": [],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 0,
+      "visualAssessment": "図なし・追加必要性の個別評価待ち"
+    },
+    {
+      "file": "src/content/essays/ai-case-sharing-and-judgment.md",
+      "id": "essays/ai-case-sharing-and-judgment",
+      "meta": {
+        "title": "AI活用事例は、なぜノウハウにならないのか",
+        "summary": "約1時間の社内共有会の経験を起点に、成功した作業の紹介と再利用できる判断知識の共有を区別する。異なる業務へ移す際の情報・責任・品質条件と、横展開後の再評価を考える。",
+        "layer": "publication",
+        "publication_format": "essay",
+        "kind": "essay",
+        "section": "essays",
+        "status": "published",
+        "public": true,
+        "primaryCategory": "continuous-value",
+        "entry_points": [
+          "ai",
+          "dx"
+        ],
+        "tags": [
+          "AI活用",
+          "知識共有",
+          "判断",
+          "検証"
+        ],
+        "last_updated": "2026-11-26",
+        "published_at": "2026-11-25",
+        "series": "ai-essence",
+        "series_title": "AI活用の本質を問う",
+        "order": 3
+      },
+      "active": true,
+      "bytes": 10213,
+      "sha256": "3f50d63ec8925d22568d92bfb75d6504a020ecfa93b0c8d2850857b96e385066",
+      "images": [],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 0,
+      "visualAssessment": "図なし・追加必要性の個別評価待ち"
+    },
+    {
+      "file": "src/content/essays/ai-essence.md",
+      "id": "essays/ai-essence",
+      "meta": {
+        "title": "AI活用の本質を問う",
+        "summary": "AIを使うことと、成果を生み出すことはなぜ違うのか。操作・運用・改善、知的協働、知識共有、検証コスト、経営成果、組織再設計という六つの観点から、AI活用の本質を考察する。",
+        "layer": "publication",
+        "publication_format": "series",
+        "kind": "essay",
+        "section": "essays",
+        "status": "published",
+        "public": true,
+        "primaryCategory": "continuous-value",
+        "entry_points": [
+          "ai",
+          "dx"
+        ],
+        "tags": [
+          "AI活用",
+          "業務設計",
+          "判断"
+        ],
+        "last_updated": "2026-11-26",
+        "published_at": "2026-11-25",
+        "series": "ai-essence",
+        "series_title": "AI活用の本質を問う",
+        "order": 0
+      },
+      "active": true,
+      "bytes": 1812,
+      "sha256": "c0654c403000db331bf64629833229f741907b4b93f26125ea44d24739e41b92",
+      "images": [],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 0,
+      "visualAssessment": "図なし・追加必要性の個別評価待ち"
+    },
+    {
+      "file": "src/content/essays/ai-intellectual-collaboration.md",
+      "id": "essays/ai-intellectual-collaboration",
+      "meta": {
+        "title": "AIを効率化ツールとして捉えることの限界",
+        "summary": "作業の実行だけでなく、検討・指摘・修正を支援する対話型AIとの協働を考える。誤りと異論を扱い、信頼と検証、役割と責任をどう設計するかを論じる。",
+        "layer": "publication",
+        "publication_format": "essay",
+        "kind": "essay",
+        "section": "essays",
+        "status": "published",
+        "public": true,
+        "primaryCategory": "business-transformation",
+        "entry_points": [
+          "ai",
+          "dx"
+        ],
+        "tags": [
+          "AI活用",
+          "知性拡張",
+          "人間とAI",
+          "判断"
+        ],
+        "last_updated": "2026-11-25",
+        "published_at": "2026-11-25",
+        "series": "ai-essence",
+        "series_title": "AI活用の本質を問う",
+        "order": 2
+      },
+      "active": true,
+      "bytes": 8228,
+      "sha256": "a8c992aaf5a3fafccc4673b1b72f8b86e881fd8b11d67367eef896a6cf2950d9",
+      "images": [],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 0,
+      "visualAssessment": "図なし・追加必要性の個別評価待ち"
+    },
+    {
+      "file": "src/content/essays/ai-investment-value-cost-evolution.md",
+      "id": "essays/ai-investment-value-cost-evolution",
+      "meta": {
+        "title": "AIシステムへの投資をどう評価するか――価値、コスト、技術進化",
+        "summary": "自律化率ではなく、得られる価値と総コストからAI投資を判断する。標準AI環境を比較基準に、追加開発の便益、人間の判断、技術進化への追随と撤退の負担を考える。",
+        "layer": "publication",
+        "publication_format": "essay",
+        "kind": "essay",
+        "section": "essays",
+        "status": "published",
+        "primaryCategory": "value-design",
+        "secondaryCategories": [
+          "selection-retirement"
+        ],
+        "published_at": "2026-10-30",
+        "updated_at": "2026-10-30",
+        "last_updated": "2026-10-30",
+        "entry_points": [
+          "ai",
+          "dx"
+        ],
+        "tags": [
+          "AI投資",
+          "費用対効果",
+          "業務設計",
+          "技術進化"
+        ],
+        "update_type": "new"
+      },
+      "active": true,
+      "bytes": 9517,
+      "sha256": "ca9c7c5a187a186aa75f40ce2c8c39bfe0c6fe9257fe53b75f7c848c350f6a98",
+      "images": [],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 0,
+      "visualAssessment": "図なし・追加必要性の個別評価待ち"
+    },
+    {
+      "file": "src/content/essays/ai-operation-management-improvement.md",
+      "id": "essays/ai-operation-management-improvement",
+      "meta": {
+        "title": "AIを使うことと、成果を生むことはなぜ違うのか",
+        "summary": "AI活用を操作・運用・改善の三段階から考え、システムの完成と業務改善の成果を区別する。改善目的を起点に、操作と運用を見直す循環を論じる。",
+        "layer": "publication",
+        "publication_format": "essay",
+        "kind": "essay",
+        "section": "essays",
+        "status": "published",
+        "public": true,
+        "primaryCategory": "continuous-value",
+        "entry_points": [
+          "ai",
+          "dx"
+        ],
+        "tags": [
+          "AI活用",
+          "業務設計",
+          "効果検証",
+          "継続改善"
+        ],
+        "last_updated": "2026-11-25",
+        "published_at": "2026-11-25",
+        "series": "ai-essence",
+        "series_title": "AI活用の本質を問う",
+        "order": 1
+      },
+      "active": true,
+      "bytes": 6760,
+      "sha256": "900d17f84f27b41cc3014ddf9ec53cfd102613811967aee342aaddf1bbe56ace",
+      "images": [],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 0,
+      "visualAssessment": "図なし・追加必要性の個別評価待ち"
+    },
+    {
+      "file": "src/content/essays/ai-verification-cost-and-learning.md",
+      "id": "essays/ai-verification-cost-and-learning",
+      "meta": {
+        "title": "AIを使えば、本当に工数は削減されるのか",
+        "summary": "AI利用の調査・指示・確認・修正を含む総工数と、検証の機会費用を考える。技術が変化しても次の判断に残る学習価値と、試す前に決める条件を論じる。",
+        "layer": "publication",
+        "publication_format": "essay",
+        "kind": "essay",
+        "section": "essays",
+        "status": "published",
+        "public": true,
+        "primaryCategory": "value-design",
+        "entry_points": [
+          "ai",
+          "dx"
+        ],
+        "tags": [
+          "AI活用",
+          "費用対効果",
+          "検証",
+          "技術進化"
+        ],
+        "last_updated": "2026-11-25",
+        "published_at": "2026-11-25",
+        "series": "ai-essence",
+        "series_title": "AI活用の本質を問う",
+        "order": 4
+      },
+      "active": true,
+      "bytes": 10208,
+      "sha256": "490e58aba78fdbad7f26f6c2a2638b5d30fca84c7ca5015761cfb7adb20407a9",
+      "images": [],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 0,
+      "visualAssessment": "図なし・追加必要性の個別評価待ち"
+    },
+    {
+      "file": "src/content/essays/from-ai-efficiency-to-value.md",
+      "id": "essays/from-ai-efficiency-to-value",
+      "meta": {
+        "title": "AIによる時間削減はゴールではない。生まれた時間をどう使うか",
+        "summary": "AIで削減できた時間を、誰の判断で何に使うのか。効率化と業務追加を同一視せず、品質・学習・顧客価値・負荷の適正化へ余力を配分する意思決定と、成果を確かめて見直す条件を考える。",
+        "section": "essays",
+        "layer": "publication",
+        "kind": "essay",
+        "publication_format": "essay",
+        "status": "published",
+        "published_at": "2026-10-16",
+        "last_updated": "2026-10-16",
+        "update_type": "revised",
+        "update_note": "余力の使途を決める問いを軸に、業務追加と価値の区別、責任ある再配分と評価の論旨を明確化",
+        "ai_theme": "ai-design",
+        "entry_points": [
+          "ai",
+          "dx"
+        ],
+        "primaryCategory": "continuous-value",
+        "tags": [
+          "業務設計",
+          "業務改善",
+          "価値創造",
+          "IT戦略"
+        ]
+      },
+      "active": true,
+      "bytes": 14847,
+      "sha256": "c26ea81550c48242de496c9992b88e96b8db289992985db3642fafd4a61ff2da",
+      "images": [],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 0,
+      "visualAssessment": "図なし・追加必要性の個別評価待ち"
+    },
+    {
+      "file": "src/content/essays/it-strategy-and-not-building.md",
+      "id": "essays/it-strategy-and-not-building",
+      "meta": {
+        "title": "IT戦略では「何を作らないか」も設計する",
+        "summary": "システムを新しく作る前に、保守・変更・移行・廃止までの負担を考えます。既存の仕組みを使う選択も含め、作るものと作らないものを判断します。",
+        "layer": "publication",
+        "publication_format": "essay",
+        "kind": "essay",
+        "section": "essays",
+        "status": "published",
+        "primaryCategory": "selection-retirement",
+        "secondaryCategories": [
+          "value-design",
+          "system-transformation"
+        ],
+        "featuredInCategory": true,
+        "published_at": "2026-10-03",
+        "updated_at": "2026-10-08",
+        "last_updated": "2026-10-08",
+        "entry_points": [
+          "ai",
+          "dx"
+        ],
+        "tags": [
+          "IT戦略",
+          "システム企画",
+          "ライフサイクル"
+        ],
+        "update_type": "revised",
+        "source": {
+          "type": "repository",
+          "url": "https://github.com/nullcontroller/Rosarium/blob/master/src/content/essays/it-strategy-and-not-building.md"
+        }
+      },
+      "active": true,
+      "bytes": 13347,
+      "sha256": "4ce1a518347e69890cc87f904b4398965a6cbc525c5fadb31760ec540fd1d7bf",
+      "images": [],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 0,
+      "visualAssessment": "図なし・追加必要性の個別評価待ち"
+    },
+    {
+      "file": "src/content/essays/legacy-change-and-retirement.md",
+      "id": "essays/legacy-change-and-retirement",
+      "meta": {
+        "title": "レガシーシステムは、変えやすくしながら終わらせる",
+        "summary": "廃止予定でも変更要求が続く既存システムを、どう保守しながら終わらせるか考えます。依存や変更箇所を減らし、役割を段階的に移す判断を整理します。",
+        "layer": "publication",
+        "publication_format": "essay",
+        "kind": "essay",
+        "section": "essays",
+        "status": "published",
+        "primaryCategory": "system-transformation",
+        "secondaryCategories": [
+          "selection-retirement"
+        ],
+        "featuredInCategory": true,
+        "published_at": "2026-10-03",
+        "updated_at": "2026-10-08",
+        "last_updated": "2026-10-08",
+        "entry_points": [
+          "dx"
+        ],
+        "tags": [
+          "レガシーモダナイゼーション",
+          "ライフサイクル",
+          "変更容易性"
+        ],
+        "update_type": "new",
+        "source": {
+          "type": "repository",
+          "url": "https://github.com/nullcontroller/Rosarium/blob/master/src/content/essays/legacy-change-and-retirement.md"
+        }
+      },
+      "active": true,
+      "bytes": 7240,
+      "sha256": "dabb9dddc370748c91c51bb18c229fa34ed3b17df84a6001ef0842d6ceb9bbd8",
+      "images": [],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 0,
+      "visualAssessment": "図なし・追加必要性の個別評価待ち"
+    },
+    {
+      "file": "src/content/essays/rethink-work-before-ai.md",
+      "id": "essays/rethink-work-before-ai",
+      "meta": {
+        "title": "AI化する前に、業務そのものを疑う",
+        "summary": "AIへ任せる前に、その仕事をなくす・まとめる・変える・単純化できないか考えます。業務改善の手順（ECRS）を踏まえ、残る仕事を人間・既存ソフトウェア・AIのどれへ任せるか判断します。",
+        "layer": "publication",
+        "publication_format": "essay",
+        "kind": "essay",
+        "section": "essays",
+        "status": "published",
+        "primaryCategory": "business-transformation",
+        "secondaryCategories": [
+          "value-design",
+          "selection-retirement"
+        ],
+        "featuredInCategory": true,
+        "published_at": "2026-10-03",
+        "updated_at": "2026-10-03",
+        "last_updated": "2026-10-04",
+        "entry_points": [
+          "ai",
+          "dx"
+        ],
+        "tags": [
+          "業務設計",
+          "ECRS",
+          "ai適用判断"
+        ],
+        "update_type": "new",
+        "source": {
+          "type": "repository",
+          "url": "https://github.com/nullcontroller/Rosarium/blob/master/src/content/essays/rethink-work-before-ai.md"
+        }
+      },
+      "active": true,
+      "bytes": 10377,
+      "sha256": "3b55e9c5a9eed4db6605e7b4fba59c470312e3b6e3df9ffa7c2522072cf9e7e2",
+      "images": [],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 0,
+      "visualAssessment": "図なし・追加必要性の個別評価待ち"
+    },
+    {
+      "file": "src/content/essays/trust-in-ai-generated-content.md",
+      "id": "essays/trust-in-ai-generated-content",
+      "meta": {
+        "summary": "業務でAI生成文を使う経験から、文章の信頼を生成主体ではなく理解・検証・レビュー・確定の工程で考える。根拠へ戻り、採用可否を判断する人間の役割を整理する。",
+        "publication_format": "essay",
+        "layer": "publication",
+        "title": "AI生成コンテンツは、なぜ信頼されにくいのか",
+        "kind": "essay",
+        "section": "essays",
+        "status": "published",
+        "lifecycle": "active",
+        "last_updated": "2026-09-28",
+        "tags": [
+          "レビュー",
+          "生成AI",
+          "情報発信",
+          "AI活用",
+          "文書術"
+        ],
+        "published_at": "2026-08-23 11:47",
+        "canonical": "https://zenn.dev/nullcontroller/articles/dfd99f00db85d7",
+        "source": {
+          "type": "zenn",
+          "original_type": "article",
+          "slug": "dfd99f00db85d7",
+          "book_slug": null,
+          "chapter_slug": null,
+          "url": "https://zenn.dev/nullcontroller/articles/dfd99f00db85d7",
+          "published_at": "2026-08-23 11:47",
+          "publication_month": null,
+          "topics": [
+            "レビュー",
+            "生成ai",
+            "情報発信",
+            "ai活用",
+            "文書術"
+          ],
+          "zenn_type": "tech",
+          "metadata": {
+            "title": "AI生成コンテンツは、なぜ信頼されにくいのか",
+            "emoji": "🔍",
+            "type": "tech",
+            "topics": [
+              "レビュー",
+              "生成ai",
+              "情報発信",
+              "ai活用",
+              "文書術"
+            ],
+            "published": true,
+            "published_at": "2026-08-23 11:47"
+          }
+        }
+      },
+      "active": true,
+      "bytes": 7532,
+      "sha256": "3bd001b0c9342371234e37a9a730ba087942a0b48b330c6d5ee875a1521e454b",
+      "images": [],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 0,
+      "visualAssessment": "図なし・追加必要性の個別評価待ち"
+    },
+    {
+      "file": "src/content/evaluation-hitl/code-evaluation-acceptance.md",
+      "id": "evaluation-hitl/code-evaluation-acceptance",
+      "meta": {
+        "summary": "AIが書いたコードを、安全に採用できる変更かどうか確認する工程を設計します。コンパイラ・テスト・静的解析・人間のレビューを組み合わせ、未確認の変更を本番へ流しません。",
+        "layer": "ai-design",
+        "design_topic": "evaluation-hitl",
+        "title": "コード生成AIの評価と採用設計",
+        "kind": "guide",
+        "section": "evaluation-hitl",
+        "status": "published",
+        "last_updated": "2026-10-04",
+        "tags": [
+          "evaluation-hitl"
+        ],
+        "published_at": "2026-09-23",
+        "updated_at": "2026-09-22",
+        "source": {
+          "type": "wiki",
+          "url": "https://github.com/nullcontroller/Rosarium/wiki/%E3%82%B3%E3%83%BC%E3%83%89%E7%94%9F%E6%88%90AI%E3%81%AE%E8%A9%95%E4%BE%A1%E3%81%A8%E6%8E%A1%E7%94%A8%E8%A8%AD%E8%A8%88",
+          "original_type": "wiki",
+          "slug": "コード生成AIの評価と採用設計",
+          "topics": []
+        },
+        "publication_date_basis": "fallback"
+      },
+      "active": true,
+      "bytes": 27946,
+      "sha256": "e75e2801da67fa093b63d859fd5fad0b8f202fd6beb6fc18f27c76238896a532",
+      "images": [
+        {
+          "alt": null,
+          "src": "/Rosarium/diagrams/static/evaluation-hitl--code-evaluation-acceptance-1-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/Rosarium/diagrams/static/evaluation-hitl--code-evaluation-acceptance-1-dark.svg"
+        }
+      ],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 22,
+      "visualAssessment": "既存図あり・内容/可読性の個別評価待ち"
+    },
+    {
+      "file": "src/content/evaluation-hitl/datasets-and-regression.md",
+      "id": "evaluation-hitl/datasets-and-regression",
+      "meta": {
+        "summary": "通常・曖昧・情報不足・拒否すべき入力と期待動作を評価データセットに記録する。システム全体の版管理、回帰比較、AI採点の確認、本番の失敗を評価へ戻す運用を扱う。",
+        "layer": "ai-design",
+        "design_topic": "evaluation-hitl",
+        "title": "AI評価データセットと回帰評価設計",
+        "kind": "guide",
+        "section": "evaluation-hitl",
+        "status": "published",
+        "last_updated": "2026-09-28",
+        "tags": [
+          "evaluation-hitl"
+        ],
+        "published_at": "2026-09-23",
+        "source": {
+          "type": "wiki",
+          "url": "https://github.com/nullcontroller/Rosarium/wiki/AI%E8%A9%95%E4%BE%A1%E3%83%87%E3%83%BC%E3%82%BF%E3%82%BB%E3%83%83%E3%83%88%E3%81%A8%E5%9B%9E%E5%B8%B0%E8%A9%95%E4%BE%A1%E8%A8%AD%E8%A8%88",
+          "original_type": "wiki",
+          "slug": "AI評価データセットと回帰評価設計",
+          "topics": []
+        },
+        "publication_date_basis": "fallback"
+      },
+      "active": true,
+      "bytes": 7701,
+      "sha256": "b207aff8005b76536c666363561b659b3a50155acd808e383afb69f18b149c07",
+      "images": [],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 0,
+      "visualAssessment": "図なし・追加必要性の個別評価待ち"
+    },
+    {
+      "file": "src/content/evaluation-hitl/qa-evaluation.md",
+      "id": "evaluation-hitl/qa-evaluation",
+      "meta": {
+        "summary": "AIの回答が正しいかだけでなく、根拠の提示、回答を控える判断、人への引き継ぎも評価します。検索から業務効果までを分けて測り、QAの改善箇所を見つけます。",
+        "layer": "ai-design",
+        "design_topic": "evaluation-hitl",
+        "title": "QAチャットの品質評価設計",
+        "kind": "guide",
+        "section": "evaluation-hitl",
+        "status": "published",
+        "last_updated": "2026-11-27",
+        "tags": [
+          "evaluation-hitl"
+        ],
+        "published_at": "2026-09-23",
+        "source": {
+          "type": "wiki",
+          "url": "https://github.com/nullcontroller/Rosarium/wiki/QA%E3%83%81%E3%83%A3%E3%83%83%E3%83%88%E8%A9%95%E4%BE%A1%E8%A8%AD%E8%A8%88%E6%80%9D%E6%83%B3",
+          "original_type": "wiki",
+          "slug": "QAチャット評価設計思想",
+          "topics": []
+        },
+        "publication_date_basis": "fallback"
+      },
+      "active": true,
+      "bytes": 21686,
+      "sha256": "2c64cccf9a3c0c00c85184e0a98efe91a53874189bc0339a25dacd4a0e3e2952",
+      "images": [],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 9,
+      "visualAssessment": "図なし・追加必要性の個別評価待ち"
+    },
+    {
+      "file": "src/content/evaluation-hitl/responsibility-and-hitl.md",
+      "id": "evaluation-hitl/responsibility-and-hitl",
+      "meta": {
+        "summary": "AIが答えや作業案を出した後、誰が確認し、採用し、実行を承認するかを決めます。人への引き継ぎ条件・根拠・記録まで含めてHuman in the Loopを設計します。",
+        "layer": "ai-design",
+        "design_topic": "responsibility-control",
+        "title": "AI出力の責任境界とHITL",
+        "kind": "guide",
+        "section": "evaluation-hitl",
+        "status": "published",
+        "last_updated": "2026-10-08",
+        "entry_points": [
+          "ai",
+          "dx"
+        ],
+        "primaryCategory": "system-transformation",
+        "secondaryCategories": [],
+        "tags": [
+          "evaluation-hitl"
+        ],
+        "published_at": "2026-09-23",
+        "source": {
+          "type": "wiki",
+          "url": "https://github.com/nullcontroller/Rosarium/wiki/AI%E5%87%BA%E5%8A%9B%E3%81%AE%E8%B2%AC%E4%BB%BB%E5%A2%83%E7%95%8C%E3%81%A8HITL",
+          "original_type": "wiki",
+          "slug": "AI出力の責任境界とHITL",
+          "topics": []
+        },
+        "updated_at": "2026-10-08",
+        "update_type": "revised",
+        "publication_date_basis": "fallback"
+      },
+      "active": true,
+      "bytes": 30445,
+      "sha256": "21906d5de3d3de34b70f163ebc49abbd97d458e650507a588b4519307fdc54af",
+      "images": [
+        {
+          "alt": null,
+          "src": "/Rosarium/diagrams/static/evaluation-hitl--responsibility-and-hitl-1-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/Rosarium/diagrams/static/evaluation-hitl--responsibility-and-hitl-1-dark.svg"
+        },
+        {
+          "alt": null,
+          "src": "/Rosarium/diagrams/static/evaluation-hitl--responsibility-and-hitl-2-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/Rosarium/diagrams/static/evaluation-hitl--responsibility-and-hitl-2-dark.svg"
+        },
+        {
+          "alt": null,
+          "src": "/Rosarium/diagrams/static/evaluation-hitl--responsibility-and-hitl-3-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/Rosarium/diagrams/static/evaluation-hitl--responsibility-and-hitl-3-dark.svg"
+        }
+      ],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 19,
+      "visualAssessment": "既存図あり・内容/可読性の個別評価待ち"
+    },
+    {
+      "file": "src/content/foundations/ai-business-design/asking-versus-delegating.md",
+      "id": "foundations/ai-business-design/asking-versus-delegating",
+      "meta": {
+        "summary": "資格学習でAIへ聞くことと、組織固有の仕事を任せることの違いを、必要な知識から考える。必要な情報をAIへ届け、不足する場合は人間へ戻す設計を扱う。",
+        "layer": "publication",
+        "title": "03. AIに聞くことと、AIに仕事を任せることは違う",
+        "kind": "principle",
+        "section": "foundations",
+        "status": "published",
+        "last_updated": "2026-10-08",
+        "entry_points": [
+          "ai",
+          "dx"
+        ],
+        "primaryCategory": "business-transformation",
+        "secondaryCategories": [],
+        "tags": [
+          "システム設計",
+          "生成AI",
+          "aiエージェント",
+          "hitl",
+          "aiガバナンス"
+        ],
+        "published_at": "2026-08",
+        "canonical": "https://zenn.dev/nullcontroller/books/76ed12dcc7e5d7/view/10802f",
+        "source": {
+          "type": "zenn",
+          "original_type": "chapter",
+          "slug": "10802f",
+          "book_slug": "76ed12dcc7e5d7",
+          "chapter_slug": "10802f",
+          "url": "https://zenn.dev/nullcontroller/books/76ed12dcc7e5d7/view/10802f",
+          "published_at": null,
+          "publication_month": "2026-08",
+          "topics": [
+            "システム設計",
+            "生成ai",
+            "aiエージェント",
+            "hitl",
+            "aiガバナンス"
+          ],
+          "zenn_type": null,
+          "metadata": {
+            "title": "第3章　AIに聞くことと、AIに仕事を任せることは違う",
+            "free": false
+          }
+        },
+        "series": "ai-business-design",
+        "series_title": "『生成AIを業務へ組み込む設計原則 ― AI・人間・既存システムの責任をどう分けるか』",
+        "order": 3,
+        "updated_at": "2026-10-08",
+        "update_type": "revised"
+      },
+      "active": true,
+      "bytes": 11326,
+      "sha256": "d662fb0fc4bf42fe44a649760a96a0fe93587eb0f5edf035480aa087d27bf51e",
+      "images": [
+        {
+          "alt": null,
+          "src": "/Rosarium/diagrams/static/foundations--ai-business-design--asking-versus-delegating-1-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/Rosarium/diagrams/static/foundations--ai-business-design--asking-versus-delegating-1-dark.svg"
+        }
+      ],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 0,
+      "visualAssessment": "既存図あり・内容/可読性の個別評価待ち"
+    },
+    {
+      "file": "src/content/foundations/ai-business-design/delegation-and-responsibility.md",
+      "id": "foundations/ai-business-design/delegation-and-responsibility",
+      "meta": {
+        "summary": "AIへ作業を移しても残る、判断・承認・例外処理・監査・最終責任を整理する。AI・人間・既存システムを一つの系として、責任が途切れない業務を設計する。",
+        "layer": "publication",
+        "title": "01. AIに仕事を任せても、責任は消えない",
+        "kind": "principle",
+        "section": "foundations",
+        "status": "published",
+        "last_updated": "2026-10-08",
+        "entry_points": [
+          "ai",
+          "dx"
+        ],
+        "primaryCategory": "business-transformation",
+        "secondaryCategories": [],
+        "tags": [
+          "システム設計",
+          "生成AI",
+          "aiエージェント",
+          "hitl",
+          "aiガバナンス"
+        ],
+        "published_at": "2026-08",
+        "canonical": "https://zenn.dev/nullcontroller/books/76ed12dcc7e5d7/view/412d8b",
+        "source": {
+          "type": "zenn",
+          "original_type": "chapter",
+          "slug": "412d8b",
+          "book_slug": "76ed12dcc7e5d7",
+          "chapter_slug": "412d8b",
+          "url": "https://zenn.dev/nullcontroller/books/76ed12dcc7e5d7/view/412d8b",
+          "published_at": null,
+          "publication_month": "2026-08",
+          "topics": [
+            "システム設計",
+            "生成ai",
+            "aiエージェント",
+            "hitl",
+            "aiガバナンス"
+          ],
+          "zenn_type": null,
+          "metadata": {
+            "title": "第1章　AIに仕事を任せても、責任は消えない",
+            "free": false
+          }
+        },
+        "series": "ai-business-design",
+        "series_title": "『生成AIを業務へ組み込む設計原則 ― AI・人間・既存システムの責任をどう分けるか』",
+        "order": 1,
+        "updated_at": "2026-10-08",
+        "update_type": "revised"
+      },
+      "active": true,
+      "bytes": 10720,
+      "sha256": "edb134c8b9b6a7751728eabd5c8aaf5d40ca4633482ad1a5a380e7e9a14c18dc",
+      "images": [
+        {
+          "alt": null,
+          "src": "/Rosarium/diagrams/static/foundations--ai-business-design--delegation-and-responsibility-1-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/Rosarium/diagrams/static/foundations--ai-business-design--delegation-and-responsibility-1-dark.svg"
+        },
+        {
+          "alt": null,
+          "src": "/Rosarium/diagrams/static/foundations--ai-business-design--delegation-and-responsibility-2-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/Rosarium/diagrams/static/foundations--ai-business-design--delegation-and-responsibility-2-dark.svg"
+        }
+      ],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 0,
+      "visualAssessment": "既存図あり・内容/可読性の個別評価待ち"
+    },
+    {
+      "file": "src/content/foundations/ai-business-design/evaluating-business-efficiency.md",
+      "id": "foundations/ai-business-design/evaluating-business-efficiency",
+      "meta": {
+        "summary": "要件をAIで文章化した後、理解・説明・合意形成が不足して手戻りになった経験から、業務全体の効率を考えます。レビューしやすさ、確認コスト、総工数と経過時間を区別した評価、改善後の業務の流れを扱います。",
+        "layer": "publication",
+        "title": "02. AI導入は効率化とは限らない",
+        "kind": "principle",
+        "section": "foundations",
+        "status": "published",
+        "last_updated": "2026-10-08",
+        "entry_points": [
+          "ai",
+          "dx"
+        ],
+        "primaryCategory": "business-transformation",
+        "secondaryCategories": [],
+        "tags": [
+          "システム設計",
+          "生成AI",
+          "aiエージェント",
+          "hitl",
+          "aiガバナンス"
+        ],
+        "published_at": "2026-08",
+        "canonical": "https://zenn.dev/nullcontroller/books/76ed12dcc7e5d7/view/62ecee",
+        "source": {
+          "type": "zenn",
+          "original_type": "chapter",
+          "slug": "62ecee",
+          "book_slug": "76ed12dcc7e5d7",
+          "chapter_slug": "62ecee",
+          "url": "https://zenn.dev/nullcontroller/books/76ed12dcc7e5d7/view/62ecee",
+          "published_at": null,
+          "publication_month": "2026-08",
+          "topics": [
+            "システム設計",
+            "生成ai",
+            "aiエージェント",
+            "hitl",
+            "aiガバナンス"
+          ],
+          "zenn_type": null,
+          "metadata": {
+            "title": "第2章　AI導入は効率化とは限らない",
+            "free": false
+          }
+        },
+        "series": "ai-business-design",
+        "series_title": "『生成AIを業務へ組み込む設計原則 ― AI・人間・既存システムの責任をどう分けるか』",
+        "order": 2,
+        "updated_at": "2026-10-08",
+        "update_type": "revised"
+      },
+      "active": true,
+      "bytes": 8785,
+      "sha256": "c7aae8bf90b0d9761b1da651d90ef892f8d817abe048cdd6c2fe19efc82a4fd4",
+      "images": [],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 0,
+      "visualAssessment": "図なし・追加必要性の個別評価待ち"
+    },
+    {
+      "file": "src/content/foundations/ai-business-design/explainable-delegation.md",
+      "id": "foundations/ai-business-design/explainable-delegation",
+      "meta": {
+        "summary": "AI出力を業務で採用する人間が、採用理由と誤りへの対応を説明できる範囲に委任を限定する。説明できない場合の役割縮小、停止・エスカレーション条件を扱う。",
+        "layer": "publication",
+        "title": "04. AIに任せない条件を、先に決める",
+        "kind": "principle",
+        "section": "foundations",
+        "status": "published",
+        "last_updated": "2026-10-08",
+        "entry_points": [
+          "ai",
+          "dx"
+        ],
+        "primaryCategory": "business-transformation",
+        "secondaryCategories": [],
+        "tags": [
+          "システム設計",
+          "生成AI",
+          "aiエージェント",
+          "hitl",
+          "aiガバナンス"
+        ],
+        "published_at": "2026-09-23",
+        "canonical": "https://zenn.dev/nullcontroller/books/76ed12dcc7e5d7/view/146efb",
+        "source": {
+          "type": "zenn",
+          "original_type": "chapter",
+          "slug": "146efb",
+          "book_slug": "76ed12dcc7e5d7",
+          "chapter_slug": "146efb",
+          "url": "https://zenn.dev/nullcontroller/books/76ed12dcc7e5d7/view/146efb",
+          "published_at": null,
+          "publication_month": null,
+          "topics": [
+            "システム設計",
+            "生成ai",
+            "aiエージェント",
+            "hitl",
+            "aiガバナンス"
+          ],
+          "zenn_type": null,
+          "metadata": {
+            "title": "第4章　AIに任せない条件を、先に決める",
+            "free": false
+          }
+        },
+        "series": "ai-business-design",
+        "series_title": "『生成AIを業務へ組み込む設計原則 ― AI・人間・既存システムの責任をどう分けるか』",
+        "order": 4,
+        "updated_at": "2026-10-08",
+        "update_type": "revised",
+        "publication_date_basis": "fallback"
+      },
+      "active": true,
+      "bytes": 10099,
+      "sha256": "6edb94766879d91b330d8ae283ebe3fcf7e059941ca4739d98fdd327fb2e07b0",
+      "images": [],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 0,
+      "visualAssessment": "図なし・追加必要性の個別評価待ち"
+    },
+    {
+      "file": "src/content/foundations/ai-business-design/human-judgment-capability.md",
+      "id": "foundations/ai-business-design/human-judgment-capability",
+      "meta": {
+        "summary": "AIが定型作業を担った後に残る難しい判断を、人間が根拠・影響・権限をもって行うための能力を整理する。Human in the Loopと教育をAI導入の一部として扱う。",
+        "layer": "publication",
+        "title": "05. AI時代、人間には「判断する力」が求められる",
+        "kind": "principle",
+        "section": "foundations",
+        "status": "published",
+        "last_updated": "2026-10-08",
+        "entry_points": [
+          "ai",
+          "dx"
+        ],
+        "primaryCategory": "business-transformation",
+        "secondaryCategories": [],
+        "tags": [
+          "システム設計",
+          "生成AI",
+          "aiエージェント",
+          "hitl",
+          "aiガバナンス"
+        ],
+        "published_at": "2026-09-23",
+        "canonical": "https://zenn.dev/nullcontroller/books/76ed12dcc7e5d7/view/b165bb",
+        "source": {
+          "type": "zenn",
+          "original_type": "chapter",
+          "slug": "b165bb",
+          "book_slug": "76ed12dcc7e5d7",
+          "chapter_slug": "b165bb",
+          "url": "https://zenn.dev/nullcontroller/books/76ed12dcc7e5d7/view/b165bb",
+          "published_at": null,
+          "publication_month": null,
+          "topics": [
+            "システム設計",
+            "生成ai",
+            "aiエージェント",
+            "hitl",
+            "aiガバナンス"
+          ],
+          "zenn_type": null,
+          "metadata": {
+            "title": "第5章　AI時代、人間には「判断する力」が求められる",
+            "free": false
+          }
+        },
+        "series": "ai-business-design",
+        "series_title": "『生成AIを業務へ組み込む設計原則 ― AI・人間・既存システムの責任をどう分けるか』",
+        "order": 5,
+        "updated_at": "2026-10-08",
+        "update_type": "revised",
+        "publication_date_basis": "fallback"
+      },
+      "active": true,
+      "bytes": 10911,
+      "sha256": "3aacecfab6ada43baf59060cb7cc458a629e2518ce7031a2ba9715354b86828d",
+      "images": [],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 0,
+      "visualAssessment": "図なし・追加必要性の個別評価待ち"
+    },
+    {
+      "file": "src/content/foundations/ai-business-design.md",
+      "id": "foundations/ai-business-design",
+      "meta": {
+        "summary": "AIへ仕事を任せても、人間の判断や責任は残ります。必要な情報、確認の手間、例外対応を含めて、AI・人間・既存システムの仕事をどう分けるか考える連載です。",
+        "layer": "publication",
+        "publication_format": "series",
+        "title": "『生成AIを業務へ組み込む設計原則 ― AI・人間・既存システムの責任をどう分けるか』",
+        "kind": "principle",
+        "section": "foundations",
+        "status": "published",
+        "last_updated": "2026-10-08",
+        "entry_points": [
+          "ai",
+          "dx"
+        ],
+        "primaryCategory": "business-transformation",
+        "secondaryCategories": [
+          "value-design"
+        ],
+        "tags": [
+          "システム設計",
+          "生成AI",
+          "aiエージェント",
+          "hitl",
+          "aiガバナンス"
+        ],
+        "published_at": "2026-02",
+        "canonical": "https://zenn.dev/nullcontroller/books/76ed12dcc7e5d7",
+        "source": {
+          "type": "zenn",
+          "original_type": "book",
+          "slug": "76ed12dcc7e5d7",
+          "book_slug": "76ed12dcc7e5d7",
+          "chapter_slug": null,
+          "url": "https://zenn.dev/nullcontroller/books/76ed12dcc7e5d7",
+          "published_at": null,
+          "publication_month": "2026-02",
+          "topics": [
+            "システム設計",
+            "生成ai",
+            "aiエージェント",
+            "hitl",
+            "aiガバナンス"
+          ],
+          "zenn_type": null,
+          "metadata": {
+            "title": "『生成AIを業務へ組み込む設計原則 ― AI・人間・既存システムの責任をどう分けるか』",
+            "summary": "生成AIは、文章作成、情報検索、判断支援、コード生成、既存システムの操作まで、さまざまな作業を自動化できるようになりました。\n\nしかし、AIが実行できることと、業務として任せられることは同じではありません。\n\nAIを本番業務へ組み込むには、次のような設計が必要です。\n\n* AIにどこまで任せるのか\n* どの条件で人間へ処理を戻すのか\n* 誰が結果を確認し、承認するのか\n* AIの品質をどう評価するのか\n* 既存システムとどう接続するのか\n* 問題が起きたとき、誰が責任を持つのか\n\nこれらは、モデルの性能やプロンプトの工夫だけでは解決できません。\n\n本書では、生成AIの操作方法ではなく、\n\n> **AI・人間・既存システムを、一つの業務システムとしてどう設計するか**\n\nを考えます。\n\n第1章では、AIに作業を任せた後も、判断・承認・記録・責任を途切れさせないための設計を扱います。\n\n第2章では、AIによる生成速度ではなく、確認・修正・レビュー・合意形成まで含めた業務全体で、導入効果を評価する必要性を扱います。\n\n今後は、Human in the Loop、責任分界、回答しない条件、RAG、AI評価、コンテキスト設計、複数AIの役割分担など、私自身が生成AIを実務へ適用する中で考えてきたテーマを追加していく予定です。\n\n特定の製品やモデルの操作方法ではなく、技術が変化しても比較的残り続ける設計原則を中心に整理します。\n\n本書は執筆中です。原則として週1章のペースで更新します。\n\nAIを「とりあえず使う」段階から、\n\n> **AIを安全かつ継続的に業務へ組み込める状態を設計する段階へ。**\n\nそのために必要な設計を、一つずつ考えていきます。",
+            "topics": [
+              "システム設計",
+              "生成ai",
+              "aiエージェント",
+              "hitl",
+              "aiガバナンス"
+            ],
+            "published": true,
+            "price": 0,
+            "toc_depth": 2,
+            "chapters": [
+              "412d8b",
+              "62ecee",
+              "10802f",
+              "146efb",
+              "b165bb"
+            ]
+          }
+        },
+        "series": "ai-business-design",
+        "series_title": "『生成AIを業務へ組み込む設計原則 ― AI・人間・既存システムの責任をどう分けるか』",
+        "order": 0,
+        "cover": "/assets/imported/zenn/76ed12dcc7e5d7-cover.jpg"
+      },
+      "active": true,
+      "bytes": 6920,
+      "sha256": "6cc24512575c1ee7caec46590289596cb4146b3548d8297caae3559013aece97",
+      "images": [],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 0,
+      "visualAssessment": "図なし・追加必要性の個別評価待ち"
+    },
+    {
+      "file": "src/content/foundations/answer-scope.md",
+      "id": "foundations/answer-scope",
+      "meta": {
+        "summary": "AIが答えてよい質問と、人へ渡すべき質問の範囲を決めます。対象・版・根拠・入力条件を明示し、回答・拒否・引き継ぎの品質を継続して測ります。",
+        "layer": "ai-design",
+        "design_topic": "responsibility-control",
+        "title": "AIの回答範囲と回答可否の設計",
+        "kind": "principle",
+        "section": "foundations",
+        "status": "published",
+        "last_updated": "2026-11-27",
+        "tags": [
+          "foundations"
+        ],
+        "published_at": "2026-09-23",
+        "source": {
+          "type": "wiki",
+          "url": "https://github.com/nullcontroller/Rosarium/wiki/%E3%81%AA%E3%81%9C%E5%9B%9E%E7%AD%94%E7%AF%84%E5%9B%B2%E3%82%92%E5%88%B6%E9%99%90%E3%81%97%E3%81%9F%E6%96%B9%E3%81%8C%E3%82%88%E3%81%84%E3%81%AE%E3%81%8B",
+          "original_type": "wiki",
+          "slug": "なぜ回答範囲を制限した方がよいのか",
+          "topics": []
+        },
+        "publication_date_basis": "fallback"
+      },
+      "active": true,
+      "bytes": 12947,
+      "sha256": "5052ffd6afbb983e45f08f7b0437358df6da8a3283a8c80da5351e996e9fc98a",
+      "images": [],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 7,
+      "visualAssessment": "図なし・追加必要性の個別評価待ち"
+    },
+    {
+      "file": "src/content/foundations/applicability-and-delegation.md",
+      "id": "foundations/applicability-and-delegation",
+      "meta": {
+        "summary": "生み出したい価値と業務変化から、AI・人間・既存システムの役割を逆算する。誤りの影響や検証可能性を踏まえ、AIを使わない選択も含む最小の委任範囲を決める。",
+        "layer": "ai-design",
+        "design_topic": "applicability",
+        "title": "AI適用可否と委任レベルの設計",
+        "kind": "principle",
+        "section": "foundations",
+        "status": "published",
+        "last_updated": "2026-10-08",
+        "entry_points": [
+          "ai",
+          "dx"
+        ],
+        "primaryCategory": "value-design",
+        "secondaryCategories": [
+          "selection-retirement"
+        ],
+        "tags": [
+          "foundations"
+        ],
+        "published_at": "2026-09-23",
+        "updated_at": "2026-10-08",
+        "update_type": "revised",
+        "update_note": "価値・リスク・検証可能性・権限・復旧から、必要な最小の委任範囲を選ぶ観点を整理した",
+        "source": {
+          "type": "wiki",
+          "url": "https://github.com/nullcontroller/Rosarium/wiki/AI%E9%81%A9%E7%94%A8%E5%8F%AF%E5%90%A6%E3%81%A8%E5%A7%94%E4%BB%BB%E3%83%AC%E3%83%99%E3%83%AB%E3%81%AE%E8%A8%AD%E8%A8%88",
+          "original_type": "wiki",
+          "slug": "AI適用可否と委任レベルの設計",
+          "topics": []
+        },
+        "publication_date_basis": "fallback"
+      },
+      "active": true,
+      "bytes": 11697,
+      "sha256": "3253924cf039dab45203b47d85196b0d1c5de1955527e876522da67b45626ba3",
+      "images": [],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 0,
+      "visualAssessment": "図なし・追加必要性の個別評価待ち"
+    },
+    {
+      "file": "src/content/foundations/attention-efficiency.md",
+      "id": "foundations/attention-efficiency",
+      "meta": {
+        "title": "Attentionの計算効率",
+        "summary": "LLMで長い入力を処理する負担から、Attentionの演算回数・保存容量・メモリ転送を区別する。オンラインsoftmaxを導き、入力処理と逐次生成で異なる費用と成立条件を示す。",
+        "layer": "ai-mathematics",
+        "ai_theme": "ai-mathematics",
+        "kind": "principle",
+        "section": "foundations",
+        "status": "published",
+        "public": true,
+        "lifecycle": "active",
+        "published_at": "2026-11-26",
+        "last_updated": "2026-11-27",
+        "tags": [
+          "数理基礎",
+          "第1段階"
+        ]
+      },
+      "active": true,
+      "bytes": 9172,
+      "sha256": "15369c3c0c845a5e473edd08e43d360f5a61de12060b7a9df52e4747a649c91d",
+      "images": [
+        {
+          "alt": null,
+          "src": "/diagrams/math-phase-one/efficiency-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/diagrams/math-phase-one/efficiency-dark.svg"
+        }
+      ],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 2,
+      "visualAssessment": "既存図あり・内容/可読性の個別評価待ち"
+    },
+    {
+      "file": "src/content/foundations/attention-information-flow.md",
+      "id": "foundations/attention-information-flow",
+      "meta": {
+        "title": "Attentionは系列からどのように情報を集めるのか",
+        "summary": "文章中のトークンが他の位置の情報を受け取る処理を、Query・Key・Valueから説明する。内積・加重和・スケーリング係数を導き、人工例からマスクと計算量の意味を確認する。",
+        "layer": "ai-mathematics",
+        "ai_theme": "ai-mathematics",
+        "kind": "principle",
+        "section": "foundations",
+        "status": "published",
+        "public": true,
+        "lifecycle": "active",
+        "published_at": "2026-11-26",
+        "last_updated": "2026-11-26",
+        "tags": [
+          "数理基礎",
+          "第1段階"
+        ]
+      },
+      "active": true,
+      "bytes": 9111,
+      "sha256": "cceb19d5cb57c57d9435b69628d25049c9a66756c60f3b0052edcdd9cf764fd0",
+      "images": [
+        {
+          "alt": null,
+          "src": "/diagrams/math-phase-one/attention-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/diagrams/math-phase-one/attention-dark.svg"
+        }
+      ],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 6,
+      "visualAssessment": "既存図あり・内容/可読性の個別評価待ち"
+    },
+    {
+      "file": "src/content/foundations/compute-optimal-scaling.md",
+      "id": "foundations/compute-optimal-scaling",
+      "meta": {
+        "title": "言語モデルのスケーリング則",
+        "summary": "LLM開発でモデル規模と学習トークン数へ予算を配る問題を起点に、経験的な損失式から最適解を導く。推論需要を含む費用と外挿の限界を、人工曲面と数値最適化で区別する。",
+        "layer": "ai-mathematics",
+        "ai_theme": "ai-mathematics",
+        "kind": "principle",
+        "section": "foundations",
+        "status": "published",
+        "public": true,
+        "lifecycle": "active",
+        "published_at": "2026-11-26",
+        "last_updated": "2026-11-27",
+        "tags": [
+          "数理基礎",
+          "スケーリング則",
+          "第2段階"
+        ]
+      },
+      "active": true,
+      "bytes": 14215,
+      "sha256": "181115c6bf64ace148c12720ef30352e53fe100c5ae3dfada93c1301d7a173e3",
+      "images": [
+        {
+          "alt": null,
+          "src": "/diagrams/ai-math-connections/lm-scaling-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/diagrams/ai-math-connections/lm-scaling-dark.svg"
+        },
+        {
+          "alt": null,
+          "src": "/diagrams/math-phase-two/scaling-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/diagrams/math-phase-two/scaling-dark.svg"
+        }
+      ],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 7,
+      "visualAssessment": "既存図あり・内容/可読性の個別評価待ち"
+    },
+    {
+      "file": "src/content/foundations/conditional-probability.md",
+      "id": "foundations/conditional-probability",
+      "meta": {
+        "summary": "自己回帰型言語モデルの生成を条件付き確率と連鎖律から説明する。分布の数学的分解と生成算法、RAGの周辺化と決定的検索を区別し、説明モデルの適用範囲を整理する。",
+        "layer": "ai-mathematics",
+        "ai_theme": "ai-mathematics",
+        "title": "自己回帰型生成AIの条件付き確率モデル",
+        "kind": "principle",
+        "section": "foundations",
+        "status": "published",
+        "last_updated": "2026-11-27",
+        "tags": [
+          "foundations"
+        ],
+        "published_at": "2026-09-23",
+        "updated_at": "2026-09-22",
+        "source": {
+          "type": "wiki",
+          "url": "https://github.com/nullcontroller/Rosarium/wiki/%E7%94%9F%E6%88%90AI%E3%81%AE%E6%9D%A1%E4%BB%B6%E4%BB%98%E3%81%8D%E7%A2%BA%E7%8E%87%E3%83%A2%E3%83%87%E3%83%AB%E5%9F%BA%E7%A4%8E",
+          "original_type": "wiki",
+          "slug": "生成AIの条件付き確率モデル基礎",
+          "topics": []
+        },
+        "publication_date_basis": "fallback"
+      },
+      "active": true,
+      "bytes": 16641,
+      "sha256": "06dd0f662da6fd1d6578fbb46592cb13c0b4bd85e08d194906ade1067f56ae5f",
+      "images": [
+        {
+          "alt": null,
+          "src": "/diagrams/math-phase-one/conditioning-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/diagrams/math-phase-one/conditioning-dark.svg"
+        }
+      ],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 6,
+      "visualAssessment": "既存図あり・内容/可読性の個別評価待ち"
+    },
+    {
+      "file": "src/content/foundations/diffusion-language-models.md",
+      "id": "foundations/diffusion-language-models",
+      "meta": {
+        "title": "拡散言語モデルは、なぜ左から順番に生成しなくても文章を作れるのか",
+        "summary": "自己回帰生成とマスク復元を文章の模式例で比較する。離散吸収マスク過程の遷移・逆確率・ELBOと復元損失を導き、人工分布を検算しながら並列更新、再マスク、生成費用の条件を整理する。",
+        "layer": "ai-mathematics",
+        "ai_theme": "ai-mathematics",
+        "kind": "principle",
+        "section": "foundations",
+        "status": "published",
+        "public": true,
+        "lifecycle": "active",
+        "published_at": "2026-11-26",
+        "last_updated": "2026-11-26",
+        "tags": [
+          "数理基礎",
+          "言語モデル",
+          "第3段階"
+        ]
+      },
+      "active": true,
+      "bytes": 17378,
+      "sha256": "45bcfbda8796f0c6412188b4586f811f022b90e4e3bf2a2bc24f5cba359d2ec0",
+      "images": [
+        {
+          "alt": null,
+          "src": "/diagrams/math-phase-three/diffusion-generation-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/diagrams/math-phase-three/diffusion-generation-dark.svg"
+        },
+        {
+          "alt": null,
+          "src": "/diagrams/math-phase-three/diffusion-mask-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/diagrams/math-phase-three/diffusion-mask-dark.svg"
+        }
+      ],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 10,
+      "visualAssessment": "既存図あり・内容/可読性の個別評価待ち"
+    },
+    {
+      "file": "src/content/foundations/guardrail-models.md",
+      "id": "foundations/guardrail-models",
+      "meta": {
+        "summary": "指示による誘導、生成時制約、検証、実行認可を分ける。受理集合と意図した許容集合を定義し、健全性・完全性と、構文検査だけでは保証できない範囲を説明する。",
+        "layer": "ai-design",
+        "design_topic": "responsibility-control",
+        "title": "ガードレールの数理モデル",
+        "kind": "principle",
+        "section": "foundations",
+        "status": "published",
+        "last_updated": "2026-11-27",
+        "tags": [
+          "foundations"
+        ],
+        "published_at": "2026-09-23",
+        "source": {
+          "type": "wiki",
+          "url": "https://github.com/nullcontroller/Rosarium/wiki/%E3%82%AC%E3%83%BC%E3%83%89%E3%83%AC%E3%83%BC%E3%83%AB%E3%81%AE%E6%95%B0%E5%AD%A6%E7%9A%84%E8%AA%AC%E6%98%8E",
+          "original_type": "wiki",
+          "slug": "ガードレールの数学的説明",
+          "topics": []
+        },
+        "publication_date_basis": "fallback"
+      },
+      "active": true,
+      "bytes": 25046,
+      "sha256": "6d0b42c6ca37ea88c3c6e277750ce462c478d1d59d02d493eacef6664149360f",
+      "images": [
+        {
+          "alt": null,
+          "src": "/Rosarium/diagrams/static/foundations--guardrail-models-1-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/Rosarium/diagrams/static/foundations--guardrail-models-1-dark.svg"
+        },
+        {
+          "alt": null,
+          "src": "/diagrams/math-phase-one/guardrail-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/diagrams/math-phase-one/guardrail-dark.svg"
+        }
+      ],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 21,
+      "visualAssessment": "既存図あり・内容/可読性の個別評価待ち"
+    },
+    {
+      "file": "src/content/foundations/hallucination-mechanisms.md",
+      "id": "foundations/hallucination-mechanisms",
+      "meta": {
+        "summary": "もっともらしさと事実性を区別し、最尤学習が合わせるデータ分布と真偽評価の違いを説明する。情報不足、検索失敗、根拠の誤読、未検証の採用を分けて考える。",
+        "layer": "ai-theory",
+        "ai_theme": "ai-theory",
+        "title": "ハルシネーションの発生原理",
+        "kind": "principle",
+        "section": "foundations",
+        "status": "published",
+        "last_updated": "2026-11-26",
+        "tags": [
+          "foundations"
+        ],
+        "published_at": "2026-09-23",
+        "source": {
+          "type": "wiki",
+          "url": "https://github.com/nullcontroller/Rosarium/wiki/%E3%83%8F%E3%83%AB%E3%82%B7%E3%83%8D%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E7%99%BA%E7%94%9F%E5%8E%9F%E7%90%86",
+          "original_type": "wiki",
+          "slug": "ハルシネーションの発生原理",
+          "topics": []
+        },
+        "publication_date_basis": "fallback"
+      },
+      "active": true,
+      "bytes": 20300,
+      "sha256": "a5e941505921ddebebc0cc54c4fce4c30eb7f9c3e1d09a7d8bbd05098b81e833",
+      "images": [
+        {
+          "alt": null,
+          "src": "/diagrams/math-phase-one/truth-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/diagrams/math-phase-one/truth-dark.svg"
+        }
+      ],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 11,
+      "visualAssessment": "既存図あり・内容/可読性の個別評価待ち"
+    },
+    {
+      "file": "src/content/foundations/in-context-learning.md",
+      "id": "foundations/in-context-learning",
+      "meta": {
+        "title": "In-Context Learningの原理",
+        "summary": "指示や例示で回答が変わる現象から、文脈内学習の条件付け・潜在タスク推定・Attentionによる参照を整理する。ベイズ更新の人工例と、暗黙的最適化・Induction Headの研究が説明できる範囲を区別する。",
+        "layer": "ai-mathematics",
+        "ai_theme": "ai-mathematics",
+        "kind": "principle",
+        "section": "foundations",
+        "status": "published",
+        "public": true,
+        "lifecycle": "active",
+        "published_at": "2026-11-26",
+        "last_updated": "2026-11-27",
+        "tags": [
+          "数理基礎",
+          "言語モデル",
+          "第3段階"
+        ]
+      },
+      "active": true,
+      "bytes": 16107,
+      "sha256": "b6fbe3ce370609c9773fd7fc90fc946d4c80fa534879267de9dae183edb48114",
+      "images": [
+        {
+          "alt": null,
+          "src": "/diagrams/math-phase-three/icl-context-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/diagrams/math-phase-three/icl-context-dark.svg"
+        },
+        {
+          "alt": null,
+          "src": "/diagrams/math-phase-three/icl-posterior-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/diagrams/math-phase-three/icl-posterior-dark.svg"
+        }
+      ],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 9,
+      "visualAssessment": "既存図あり・内容/可読性の個別評価待ち"
+    },
+    {
+      "file": "src/content/foundations/language-model-loss.md",
+      "id": "foundations/language-model-loss",
+      "meta": {
+        "title": "言語モデルは何を損失として学習するのか",
+        "summary": "自己回帰モデルの最尤学習を、負の対数尤度・交差エントロピー・KL・softmaxの勾配から導く。小さな計算例で、学習損失と事実性の違いを説明する。",
+        "layer": "ai-mathematics",
+        "ai_theme": "ai-mathematics",
+        "kind": "principle",
+        "section": "foundations",
+        "status": "published",
+        "public": true,
+        "lifecycle": "active",
+        "published_at": "2026-11-26",
+        "last_updated": "2026-11-26",
+        "tags": [
+          "数理基礎",
+          "第1段階"
+        ]
+      },
+      "active": true,
+      "bytes": 10701,
+      "sha256": "6bf41c1ba0f0b4ceed4fa42d1ab31bc1909a0b55d11baee3128b95d517efaec7",
+      "images": [
+        {
+          "alt": null,
+          "src": "/diagrams/math-phase-one/loss-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/diagrams/math-phase-one/loss-dark.svg"
+        }
+      ],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 6,
+      "visualAssessment": "既存図あり・内容/可読性の個別評価待ち"
+    },
+    {
+      "file": "src/content/foundations/layered-hallucination-controls.md",
+      "id": "foundations/layered-hallucination-controls",
+      "meta": {
+        "summary": "誤答の生成、見逃し、採用・実行を分け、業務への流出リスクを多層で制御する。根拠取得・検証・回答拒否・人への移管・実行権限を組み合わせた設計を示す。",
+        "layer": "ai-design",
+        "design_topic": "responsibility-control",
+        "title": "ハルシネーションの多層制御設計",
+        "kind": "principle",
+        "section": "foundations",
+        "status": "published",
+        "last_updated": "2026-10-08",
+        "tags": [
+          "foundations"
+        ],
+        "published_at": "2026-09-23",
+        "source": {
+          "type": "wiki",
+          "url": "https://github.com/nullcontroller/Rosarium/wiki/%E3%83%8F%E3%83%AB%E3%82%B7%E3%83%8D%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E5%A4%9A%E5%B1%A4%E5%88%B6%E5%BE%A1%E8%A8%AD%E8%A8%88",
+          "original_type": "wiki",
+          "slug": "ハルシネーションの多層制御設計",
+          "topics": []
+        },
+        "updated_at": "2026-10-08",
+        "update_type": "revised",
+        "publication_date_basis": "fallback"
+      },
+      "active": true,
+      "bytes": 17016,
+      "sha256": "ab3886dca8d9cbbf46035ae89a920c8821cb04e6ddb77890d8dcd7a8d2f3335b",
+      "images": [],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 11,
+      "visualAssessment": "図なし・追加必要性の個別評価待ち"
+    },
+    {
+      "file": "src/content/foundations/mechanistic-interpretability.md",
+      "id": "foundations/mechanistic-interpretability",
+      "meta": {
+        "title": "機構的解釈可能性",
+        "summary": "活性化の可視化から、重ね合わせ・SAE・活性化置換へ進む。人工辞書と介入例を検算し、相関、再構成、条件付きの因果的証拠と説明の限界を分ける。",
+        "layer": "ai-mathematics",
+        "ai_theme": "ai-mathematics",
+        "kind": "principle",
+        "section": "foundations",
+        "status": "published",
+        "public": true,
+        "lifecycle": "active",
+        "published_at": "2026-11-26",
+        "last_updated": "2026-11-27",
+        "tags": [
+          "数理基礎",
+          "言語モデル",
+          "第4段階"
+        ]
+      },
+      "active": true,
+      "bytes": 14051,
+      "sha256": "4b7c256bfdb3a5974a80e969cd136b6edd9efb388bc77748714900df81a714aa",
+      "images": [
+        {
+          "alt": null,
+          "src": "/diagrams/math-phase-four/interpretation-flow-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/diagrams/math-phase-four/interpretation-flow-dark.svg"
+        },
+        {
+          "alt": null,
+          "src": "/diagrams/math-phase-four/patching-comparison-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/diagrams/math-phase-four/patching-comparison-dark.svg"
+        }
+      ],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 6,
+      "visualAssessment": "既存図あり・内容/可読性の個別評価待ち"
+    },
+    {
+      "file": "src/content/foundations/mixture-of-experts.md",
+      "id": "foundations/mixture-of-experts",
+      "meta": {
+        "title": "Mixture of Expertsは、なぜ一部のネットワークだけを使って計算するのか",
+        "summary": "Dense層と疎なMoE層を比べ、Router・Top-k・Expertの加重和から条件付き計算を説明する。人工ルーティングで出力と負荷を検算し、総パラメータ・活性パラメータ・通信・実測性能を分ける。",
+        "layer": "ai-mathematics",
+        "ai_theme": "ai-mathematics",
+        "kind": "principle",
+        "section": "foundations",
+        "status": "published",
+        "public": true,
+        "lifecycle": "active",
+        "published_at": "2026-11-26",
+        "last_updated": "2026-11-26",
+        "tags": [
+          "数理基礎",
+          "言語モデル",
+          "第3段階"
+        ]
+      },
+      "active": true,
+      "bytes": 14548,
+      "sha256": "323ac18e78aa1dd58457b07a912be681fb78ad5fa132ac797a17142a58e81829",
+      "images": [
+        {
+          "alt": null,
+          "src": "/diagrams/math-phase-three/moe-routing-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/diagrams/math-phase-three/moe-routing-dark.svg"
+        },
+        {
+          "alt": null,
+          "src": "/diagrams/math-phase-three/moe-load-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/diagrams/math-phase-three/moe-load-dark.svg"
+        }
+      ],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 7,
+      "visualAssessment": "既存図あり・内容/可読性の個別評価待ち"
+    },
+    {
+      "file": "src/content/foundations/neural-symbolic-proof.md",
+      "id": "foundations/neural-symbolic-proof",
+      "meta": {
+        "title": "神経記号推論と形式的検証",
+        "summary": "LLMによる証明候補の生成と、記号的な検査の責務を分ける。有限命題の証明書・SATを検算し、健全性、完全性、前提と現実世界の対応を整理する。",
+        "layer": "ai-mathematics",
+        "ai_theme": "ai-mathematics",
+        "kind": "principle",
+        "section": "foundations",
+        "status": "published",
+        "public": true,
+        "lifecycle": "active",
+        "published_at": "2026-11-26",
+        "last_updated": "2026-11-27",
+        "tags": [
+          "数理基礎",
+          "言語モデル",
+          "第4段階"
+        ]
+      },
+      "active": true,
+      "bytes": 17678,
+      "sha256": "42eb907088505eb11faf1f4d76879853b530213d65980ec2dcb89fa674fd57c5",
+      "images": [
+        {
+          "alt": null,
+          "src": "/diagrams/math-phase-four/proof-pipeline-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/diagrams/math-phase-four/proof-pipeline-dark.svg"
+        },
+        {
+          "alt": null,
+          "src": "/diagrams/math-phase-four/proof-steps-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/diagrams/math-phase-four/proof-steps-dark.svg"
+        }
+      ],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 4,
+      "visualAssessment": "既存図あり・内容/可読性の個別評価待ち"
+    },
+    {
+      "file": "src/content/foundations/policy-gradient-learning.md",
+      "id": "foundations/policy-gradient-learning",
+      "meta": {
+        "title": "強化学習は、報酬からどのように方策を改善するのか",
+        "summary": "言語モデルの回答生成・採点・重み更新を対応付け、軌跡の確率から方策勾配を導く。REINFORCE、ベースライン、重要度サンプリング、PPOの成立条件と限界を人工例で確認する。",
+        "layer": "ai-mathematics",
+        "ai_theme": "ai-mathematics",
+        "kind": "principle",
+        "section": "foundations",
+        "status": "published",
+        "public": true,
+        "lifecycle": "active",
+        "published_at": "2026-11-26",
+        "last_updated": "2026-11-26",
+        "tags": [
+          "数理基礎",
+          "強化学習",
+          "第2段階"
+        ]
+      },
+      "active": true,
+      "bytes": 19569,
+      "sha256": "c3bdc20115a50317344c9a21c067d14c5fa3f1ee2257ab5c5d56f3ebd7b96eff",
+      "images": [
+        {
+          "alt": null,
+          "src": "/diagrams/ai-math-connections/lm-policy-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/diagrams/ai-math-connections/lm-policy-dark.svg"
+        },
+        {
+          "alt": null,
+          "src": "/diagrams/math-phase-two/policy-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/diagrams/math-phase-two/policy-dark.svg"
+        },
+        {
+          "alt": null,
+          "src": "/diagrams/math-phase-two/policy-clip-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/diagrams/math-phase-two/policy-clip-dark.svg"
+        }
+      ],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 11,
+      "visualAssessment": "既存図あり・内容/可読性の個別評価待ち"
+    },
+    {
+      "file": "src/content/foundations/preference-learning-dpo.md",
+      "id": "foundations/preference-learning-dpo",
+      "meta": {
+        "title": "言語モデルは、人間の選好をどのように学習するのか",
+        "summary": "回答の比較をBradley–Terryモデルへ写し、KL正則化付き報酬最大化の最適方策からDPO損失を導く。正規化定数の相殺、RLHFとの関係、選好と正しさの違いを人工例で確認する。",
+        "layer": "ai-mathematics",
+        "ai_theme": "ai-mathematics",
+        "kind": "principle",
+        "section": "foundations",
+        "status": "published",
+        "public": true,
+        "lifecycle": "active",
+        "published_at": "2026-11-26",
+        "last_updated": "2026-11-26",
+        "tags": [
+          "数理基礎",
+          "選好学習",
+          "第2段階"
+        ]
+      },
+      "active": true,
+      "bytes": 13858,
+      "sha256": "2fa8c79b7643b9d688a602f9fd8eeb096d86880b3c9be2ba1413acf208fc99e5",
+      "images": [
+        {
+          "alt": null,
+          "src": "/diagrams/math-phase-two/preference-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/diagrams/math-phase-two/preference-dark.svg"
+        }
+      ],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 8,
+      "visualAssessment": "既存図あり・内容/可読性の個別評価待ち"
+    },
+    {
+      "file": "src/content/foundations/speculative-decoding.md",
+      "id": "foundations/speculative-decoding",
+      "meta": {
+        "title": "投機的復号の分布保存と高速化条件",
+        "summary": "提案分布と目標分布から受理確率・棄却時の補正を導き、単一トークンと条件付き系列で分布保存を確認する。期待生成数、検証費用、バッチ依存性を分け、人工分布の列挙と乱数実験で検算する。",
+        "layer": "ai-mathematics",
+        "ai_theme": "ai-mathematics",
+        "kind": "principle",
+        "section": "foundations",
+        "status": "published",
+        "public": true,
+        "lifecycle": "active",
+        "published_at": "2026-11-26",
+        "last_updated": "2026-11-27",
+        "tags": [
+          "数理基礎",
+          "投機的復号",
+          "第2段階"
+        ]
+      },
+      "active": true,
+      "bytes": 12486,
+      "sha256": "2a043a162cc5fa760d9c526ee11c70838f38d49c83f7e4495fa023306ae6eff8",
+      "images": [
+        {
+          "alt": null,
+          "src": "/diagrams/math-phase-two/speculation-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/diagrams/math-phase-two/speculation-dark.svg"
+        }
+      ],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 6,
+      "visualAssessment": "既存図あり・内容/可読性の個別評価待ち"
+    },
+    {
+      "file": "src/content/foundations/state-space-sequence-models.md",
+      "id": "foundations/state-space-sequence-models",
+      "meta": {
+        "title": "状態空間モデル（SSM）の計算原理",
+        "summary": "文章の過去情報を参照するAttentionと、内部状態へ集約するSSMを比較する。連続系の離散化から再帰・畳み込み・並列走査を導き、S4・Mambaの発想、計算条件と記憶の限界を人工系列で検算する。",
+        "layer": "ai-mathematics",
+        "ai_theme": "ai-mathematics",
+        "kind": "principle",
+        "section": "foundations",
+        "status": "published",
+        "public": true,
+        "lifecycle": "active",
+        "published_at": "2026-11-26",
+        "last_updated": "2026-11-27",
+        "tags": [
+          "数理基礎",
+          "言語モデル",
+          "第3段階"
+        ]
+      },
+      "active": true,
+      "bytes": 15432,
+      "sha256": "7d8168c02f1052a9a50a6715ed8bdcbc2317d1b8f222ef231a98417d54733515",
+      "images": [
+        {
+          "alt": null,
+          "src": "/diagrams/math-phase-three/ssm-structure-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/diagrams/math-phase-three/ssm-structure-dark.svg"
+        },
+        {
+          "alt": null,
+          "src": "/diagrams/math-phase-three/ssm-memory-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/diagrams/math-phase-three/ssm-memory-dark.svg"
+        }
+      ],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 9,
+      "visualAssessment": "既存図あり・内容/可読性の個別評価待ち"
+    },
+    {
+      "file": "src/content/foundations/temperature-design.md",
+      "id": "foundations/temperature-design",
+      "meta": {
+        "summary": "固定logitと正のTemperatureを前提に、softmax、確率比、エントロピーの微分を途中式から導く。top-pの再正規化と数値例を示し、分布の広がりと文章の正しさを区別する。",
+        "layer": "ai-mathematics",
+        "ai_theme": "ai-mathematics",
+        "title": "Temperatureの数理原理",
+        "kind": "principle",
+        "section": "foundations",
+        "status": "published",
+        "last_updated": "2026-11-27",
+        "tags": [
+          "foundations"
+        ],
+        "published_at": "2026-09-23",
+        "source": {
+          "type": "wiki",
+          "url": "https://github.com/nullcontroller/Rosarium/wiki/Temperature%E8%A8%AD%E8%A8%88%E6%8C%87%E9%87%9D",
+          "original_type": "wiki",
+          "slug": "Temperature設計指針",
+          "topics": []
+        },
+        "publication_date_basis": "fallback"
+      },
+      "active": true,
+      "bytes": 16513,
+      "sha256": "402ff72bd957549603c1e787217202294a68034f889f604e79bf89bed7b81824",
+      "images": [
+        {
+          "alt": null,
+          "src": "/diagrams/math-phase-one/temperature-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/diagrams/math-phase-one/temperature-dark.svg"
+        }
+      ],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 14,
+      "visualAssessment": "既存図あり・内容/可読性の個別評価待ち"
+    },
+    {
+      "file": "src/content/foundations/test-time-compute-allocation.md",
+      "id": "foundations/test-time-compute-allocation",
+      "meta": {
+        "title": "推論時計算の予算配分",
+        "summary": "推論時計算を生成・探索・検証へ分け、候補中の成功と選択後の成功を区別する。独立候補モデルの導出と人工例から、予算配分の条件と限界を考える。",
+        "layer": "ai-mathematics",
+        "ai_theme": "ai-mathematics",
+        "kind": "principle",
+        "section": "foundations",
+        "status": "published",
+        "public": true,
+        "lifecycle": "active",
+        "published_at": "2026-11-26",
+        "last_updated": "2026-11-27",
+        "tags": [
+          "数理基礎",
+          "第1段階"
+        ]
+      },
+      "active": true,
+      "bytes": 11632,
+      "sha256": "4eb680efe888b9e071f9df0c565cede3d8bc70810425b6ac0535fa0079bfce27",
+      "images": [
+        {
+          "alt": null,
+          "src": "/diagrams/math-phase-one/search-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/diagrams/math-phase-one/search-dark.svg"
+        }
+      ],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 4,
+      "visualAssessment": "既存図あり・内容/可読性の個別評価待ち"
+    },
+    {
+      "file": "src/content/foundations/transformer-computational-limits.md",
+      "id": "foundations/transformer-computational-limits",
+      "meta": {
+        "title": "Transformerの計算能力と理論的限界",
+        "summary": "層数、精度、文脈窓、中間生成を条件として、Transformerの計算能力に関する理論を読み分ける。有限状態の計算例を検算し、計算可能性と学習・汎化を区別する。",
+        "layer": "ai-mathematics",
+        "ai_theme": "ai-mathematics",
+        "kind": "principle",
+        "section": "foundations",
+        "status": "published",
+        "public": true,
+        "lifecycle": "active",
+        "published_at": "2026-11-26",
+        "last_updated": "2026-11-27",
+        "tags": [
+          "数理基礎",
+          "言語モデル",
+          "第4段階"
+        ]
+      },
+      "active": true,
+      "bytes": 16808,
+      "sha256": "44f46b5771943ca004341fc226123542bbdb29c0f3a1bd624bafc24bd8ac3405",
+      "images": [
+        {
+          "alt": null,
+          "src": "/diagrams/math-phase-four/computation-contract-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/diagrams/math-phase-four/computation-contract-dark.svg"
+        },
+        {
+          "alt": null,
+          "src": "/diagrams/math-phase-four/state-composition-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/diagrams/math-phase-four/state-composition-dark.svg"
+        }
+      ],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 4,
+      "visualAssessment": "既存図あり・内容/可読性の個別評価待ち"
+    },
+    {
+      "file": "src/content/foundations/verifiable-reward-reasoning.md",
+      "id": "foundations/verifiable-reward-reasoning",
+      "meta": {
+        "title": "検証可能な報酬は、言語モデルの推論能力をどう変えるのか",
+        "summary": "検証器による報酬とGRPOの方策更新を結び、グループ正規化・疎な報酬・採点誤りを人工タスクで確認する。学習時の改善、推論時の探索、能力獲得に関する研究上の議論を分離する。",
+        "layer": "ai-mathematics",
+        "ai_theme": "ai-mathematics",
+        "kind": "principle",
+        "section": "foundations",
+        "status": "published",
+        "public": true,
+        "lifecycle": "active",
+        "published_at": "2026-11-26",
+        "last_updated": "2026-11-26",
+        "tags": [
+          "数理基礎",
+          "RLVR",
+          "第2段階"
+        ]
+      },
+      "active": true,
+      "bytes": 15956,
+      "sha256": "6b30b622f2fdb4be9d025b5d9cee38ea18fe5f1d84ddfd75e0d2deba14aac9cd",
+      "images": [
+        {
+          "alt": null,
+          "src": "/diagrams/math-phase-two/rlvr-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/diagrams/math-phase-two/rlvr-dark.svg"
+        }
+      ],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 6,
+      "visualAssessment": "既存図あり・内容/可読性の個別評価待ち"
+    },
+    {
+      "file": "src/content/knowledge-context/context-before-model-performance.md",
+      "id": "knowledge-context/context-before-model-performance",
+      "meta": {
+        "summary": "複数AIを実務で使った経験から、モデル性能とともに情報へアクセスできる条件を重視する。必要なContextを特定し、適切なAIへ渡し、役割を分担させる考え方を整理する。",
+        "publication_format": "article",
+        "layer": "publication",
+        "title": "コンテキストに基づくAIと調査経路の選択",
+        "kind": "guide",
+        "section": "knowledge-context",
+        "status": "published",
+        "lifecycle": "active",
+        "last_updated": "2026-11-27",
+        "tags": [
+          "githubcopilot",
+          "コンテキスト",
+          "chatgpt",
+          "生成AI"
+        ],
+        "published_at": "2026-08-22 10:28",
+        "canonical": "https://zenn.dev/nullcontroller/articles/1c9ec1d7e01206",
+        "source": {
+          "type": "zenn",
+          "original_type": "article",
+          "slug": "1c9ec1d7e01206",
+          "book_slug": null,
+          "chapter_slug": null,
+          "url": "https://zenn.dev/nullcontroller/articles/1c9ec1d7e01206",
+          "published_at": "2026-08-22 10:28",
+          "publication_month": null,
+          "topics": [
+            "githubcopilot",
+            "コンテキスト",
+            "chatgpt",
+            "生成ai"
+          ],
+          "zenn_type": "tech",
+          "metadata": {
+            "title": "AIを使い分ける基準は、モデル性能よりコンテキストではないか",
+            "emoji": "🔀",
+            "type": "tech",
+            "topics": [
+              "githubcopilot",
+              "コンテキスト",
+              "chatgpt",
+              "生成ai"
+            ],
+            "published": true,
+            "published_at": "2026-08-22 10:28"
+          }
+        }
+      },
+      "active": true,
+      "bytes": 19238,
+      "sha256": "63cb7d983744f88af1f47b95aafb99a54e87bba6d6bc5354187a9c94c2ce0119",
+      "images": [],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 0,
+      "visualAssessment": "図なし・追加必要性の個別評価待ち"
+    },
+    {
+      "file": "src/content/knowledge-context/human-and-ai-documentation.md",
+      "id": "knowledge-context/human-and-ai-documentation",
+      "meta": {
+        "summary": "人が全体を理解する資料と、AIが根拠を検索する資料は、読み方が異なります。知識の正本は一つに保ち、版・条件・例外を共有しながら、表示と取得単位を分けて設計します。",
+        "layer": "ai-design",
+        "design_topic": "knowledge-context",
+        "title": "単一の正本から設計する人向け資料とAI向け資料",
+        "kind": "guide",
+        "section": "knowledge-context",
+        "status": "published",
+        "last_updated": "2026-11-27",
+        "tags": [
+          "knowledge-context"
+        ],
+        "published_at": "2026-09-23",
+        "source": {
+          "type": "wiki",
+          "url": "https://github.com/nullcontroller/Rosarium/wiki/%E4%BA%BA%E5%90%91%E3%81%91%E8%B3%87%E6%96%99%E3%81%A8AI%E5%90%91%E3%81%91%E8%B3%87%E6%96%99%E3%81%AE%E5%88%86%E9%9B%A2%E8%A8%AD%E8%A8%88",
+          "original_type": "wiki",
+          "slug": "人向け資料とAI向け資料の分離設計",
+          "topics": []
+        },
+        "publication_date_basis": "fallback"
+      },
+      "active": true,
+      "bytes": 20607,
+      "sha256": "a8cbc0f3f230c7028d4111d1742bace82c45b0cd81bbf80d099774ce750dc211",
+      "images": [
+        {
+          "alt": null,
+          "src": "/Rosarium/diagrams/static/knowledge-context--human-and-ai-documentation-1-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/Rosarium/diagrams/static/knowledge-context--human-and-ai-documentation-1-dark.svg"
+        },
+        {
+          "alt": null,
+          "src": "/Rosarium/diagrams/static/knowledge-context--human-and-ai-documentation-2-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/Rosarium/diagrams/static/knowledge-context--human-and-ai-documentation-2-dark.svg"
+        }
+      ],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 7,
+      "visualAssessment": "既存図あり・内容/可読性の個別評価待ち"
+    },
+    {
+      "file": "src/content/knowledge-context/instruction-knowledge-evidence.md",
+      "id": "knowledge-context/instruction-knowledge-evidence",
+      "meta": {
+        "summary": "AIへの作業指示、継続して参照する知識、今回の回答を支える根拠を分けます。Instruction・Knowledge・Evidenceの役割を明確にし、更新や失敗原因の確認を個別に行える構成を考えます。",
+        "layer": "ai-design",
+        "design_topic": "knowledge-context",
+        "title": "Instruction・Knowledge・Evidenceの責務分離",
+        "kind": "guide",
+        "section": "knowledge-context",
+        "status": "published",
+        "last_updated": "2026-10-04",
+        "tags": [
+          "knowledge-context"
+        ],
+        "published_at": "2026-09-23",
+        "source": {
+          "type": "wiki",
+          "url": "https://github.com/nullcontroller/Rosarium/wiki/Instruction%E3%83%BBKnowledge%E3%83%BBEvidence%E3%81%AE%E8%B2%AC%E5%8B%99%E5%88%86%E9%9B%A2",
+          "original_type": "wiki",
+          "slug": "Instruction・Knowledge・Evidenceの責務分離",
+          "topics": []
+        },
+        "publication_date_basis": "fallback"
+      },
+      "active": true,
+      "bytes": 11458,
+      "sha256": "853bc88553221395fea090984f67518a239fc4abf702f0a0d069692dd9a65a96",
+      "images": [],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 4,
+      "visualAssessment": "図なし・追加必要性の個別評価待ち"
+    },
+    {
+      "file": "src/content/knowledge-context/prompt-failure-modes.md",
+      "id": "knowledge-context/prompt-failure-modes",
+      "meta": {
+        "summary": "指示を長くしても、必要な情報が足りなかったり、指示同士が矛盾していたりすればAIは失敗します。Context不足・情報の混在・検証基準の欠如を分けて、直すべき箇所を判断します。",
+        "layer": "ai-design",
+        "design_topic": "knowledge-context",
+        "title": "プロンプト設計の失敗モード",
+        "kind": "guide",
+        "section": "knowledge-context",
+        "status": "published",
+        "last_updated": "2026-10-04",
+        "tags": [
+          "knowledge-context"
+        ],
+        "published_at": "2026-09-23",
+        "source": {
+          "type": "wiki",
+          "url": "https://github.com/nullcontroller/Rosarium/wiki/%E3%83%97%E3%83%AD%E3%83%B3%E3%83%97%E3%83%88%E8%A8%AD%E8%A8%88%E3%81%AE%E5%A4%B1%E6%95%97%E3%83%A2%E3%83%BC%E3%83%89",
+          "original_type": "wiki",
+          "slug": "プロンプト設計の失敗モード",
+          "topics": []
+        },
+        "publication_date_basis": "fallback"
+      },
+      "active": true,
+      "bytes": 12773,
+      "sha256": "36b3e161f4de5519750633702910d247161a252e0742d2f9b4377fe21cac3cf4",
+      "images": [],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 7,
+      "visualAssessment": "図なし・追加必要性の個別評価待ち"
+    },
+    {
+      "file": "src/content/knowledge-context/prompt-structure.md",
+      "id": "knowledge-context/prompt-structure",
+      "meta": {
+        "summary": "AIへ何を頼み、何を根拠にし、どの形で返してほしいかを分けて伝えます。Role・Task・Contextなどからプロンプトを構成し、権限や承認はシステム側の制御と区別します。",
+        "layer": "ai-design",
+        "design_topic": "knowledge-context",
+        "title": "プロンプト設計の基本構造",
+        "kind": "guide",
+        "section": "knowledge-context",
+        "status": "published",
+        "last_updated": "2026-10-08",
+        "tags": [
+          "knowledge-context"
+        ],
+        "published_at": "2026-09-23",
+        "updated_at": "2026-09-22",
+        "source": {
+          "type": "wiki",
+          "url": "https://github.com/nullcontroller/Rosarium/wiki/%E3%83%97%E3%83%AD%E3%83%B3%E3%83%97%E3%83%88%E8%A8%AD%E8%A8%88%E3%81%AE%E5%9F%BA%E6%9C%AC%E6%A7%8B%E9%80%A0",
+          "original_type": "wiki",
+          "slug": "プロンプト設計の基本構造",
+          "topics": []
+        },
+        "publication_date_basis": "fallback"
+      },
+      "active": true,
+      "bytes": 21828,
+      "sha256": "560bb11453855fdde79821ac48c8d11e429967800ace98016c35e64b5e668bff",
+      "images": [
+        {
+          "alt": null,
+          "src": "/Rosarium/diagrams/static/knowledge-context--prompt-structure-1-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/Rosarium/diagrams/static/knowledge-context--prompt-structure-1-dark.svg"
+        }
+      ],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 6,
+      "visualAssessment": "既存図あり・内容/可読性の個別評価待ち"
+    },
+    {
+      "file": "src/content/knowledge-context/qa-behavior-constraints.md",
+      "id": "knowledge-context/qa-behavior-constraints",
+      "meta": {
+        "summary": "問い合わせに何を答え、何を開示せず、どこで人へ渡すかを決めます。対応規則をKnowledgeとして管理し、指示に書くだけでなく、実行時の検証・認可で業務への流出を防ぎます。",
+        "layer": "ai-design",
+        "design_topic": "knowledge-context",
+        "title": "QAチャットの回答・停止・移管設計",
+        "kind": "guide",
+        "section": "knowledge-context",
+        "status": "published",
+        "last_updated": "2026-11-27",
+        "tags": [
+          "knowledge-context"
+        ],
+        "published_at": "2026-09-23",
+        "source": {
+          "type": "wiki",
+          "url": "https://github.com/nullcontroller/Rosarium/wiki/QA%E8%A1%8C%E5%8B%95%E5%88%B6%E7%B4%84Knowledge",
+          "original_type": "wiki",
+          "slug": "QA行動制約Knowledge",
+          "topics": []
+        },
+        "publication_date_basis": "fallback"
+      },
+      "active": true,
+      "bytes": 24704,
+      "sha256": "7fc5e2203ab8ce1bde1322e1b5d51ef92a22ec4abc76f6cdad6531acaf9dd66d",
+      "images": [
+        {
+          "alt": null,
+          "src": "/Rosarium/diagrams/static/knowledge-context--qa-behavior-constraints-1-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/Rosarium/diagrams/static/knowledge-context--qa-behavior-constraints-1-dark.svg"
+        }
+      ],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 10,
+      "visualAssessment": "既存図あり・内容/可読性の個別評価待ち"
+    },
+    {
+      "file": "src/content/knowledge-context/qa-operations.md",
+      "id": "knowledge-context/qa-operations",
+      "meta": {
+        "summary": "問い合わせAIを、回答して終わる道具ではなく、知識を確認・更新し続ける仕組みとして設計します。検索・回答・拒否・人への引き継ぎ・記録を、QAとKnowledgeの運用としてつなぎます。",
+        "layer": "ai-design",
+        "design_topic": "lifecycle-operations",
+        "title": "QAチャットの運用設計",
+        "kind": "guide",
+        "section": "knowledge-context",
+        "status": "published",
+        "last_updated": "2026-11-27",
+        "tags": [
+          "knowledge-context"
+        ],
+        "published_at": "2026-09-23",
+        "source": {
+          "type": "wiki",
+          "url": "https://github.com/nullcontroller/Rosarium/wiki/QA%E3%83%81%E3%83%A3%E3%83%83%E3%83%88%E9%81%8B%E7%94%A8%E6%80%9D%E6%83%B3",
+          "original_type": "wiki",
+          "slug": "QAチャット運用思想",
+          "topics": []
+        },
+        "updated_at": "2026-10-08",
+        "update_type": "revised",
+        "publication_date_basis": "fallback"
+      },
+      "active": true,
+      "bytes": 14843,
+      "sha256": "12f64e5cc05b807faf25ff45b643daa757da38069ffc3dbd674367b4efdd5a7e",
+      "images": [],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 2,
+      "visualAssessment": "図なし・追加必要性の個別評価待ち"
+    },
+    {
+      "file": "src/content/practices/adoption-governance.md",
+      "id": "practices/adoption-governance",
+      "meta": {
+        "title": "AI導入を業務へ定着させる",
+        "summary": "AIツールを配るだけでなく、日々の仕事で使い続けられる条件を考えます。人が確認する場面、失敗時の対応、運用結果を改善へ戻す方法を整理します。",
+        "layer": "practice",
+        "kind": "guide",
+        "section": "practices",
+        "status": "published",
+        "last_updated": "2026-10-08",
+        "order": 10,
+        "entry_points": [
+          "ai",
+          "dx"
+        ],
+        "primaryCategory": "continuous-value",
+        "secondaryCategories": [
+          "business-transformation"
+        ],
+        "featuredInCategory": true,
+        "tags": [
+          "AI導入",
+          "Governance"
+        ],
+        "updated_at": "2026-10-08",
+        "update_type": "revised",
+        "published_at": "2026-09-23",
+        "publication_date_basis": "fallback"
+      },
+      "active": true,
+      "bytes": 4810,
+      "sha256": "4762e3fc0ae2edb49b359e5dbe799ae244082c4b5866ac7b2a54c41ea7a7c83b",
+      "images": [],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 0,
+      "visualAssessment": "図なし・追加必要性の個別評価待ち"
+    },
+    {
+      "file": "src/content/practices/education-and-capability.md",
+      "id": "practices/education-and-capability",
+      "meta": {
+        "title": "AI教育を原則と実践に分ける",
+        "summary": "変化しにくい設計原則、更新の速い製品知識、業務固有の判断を分ける。AIの出力を評価し、使うか、戻すか、止めるかを判断できる人間の能力までAI導入の一部として設計する。",
+        "layer": "practice",
+        "kind": "guide",
+        "section": "practices",
+        "status": "published",
+        "last_updated": "2026-10-08",
+        "order": 20,
+        "entry_points": [
+          "ai",
+          "dx"
+        ],
+        "primaryCategory": "continuous-value",
+        "secondaryCategories": [
+          "business-transformation"
+        ],
+        "tags": [
+          "AI教育",
+          "Capability"
+        ],
+        "updated_at": "2026-10-08",
+        "update_type": "revised",
+        "published_at": "2026-09-23",
+        "publication_date_basis": "fallback"
+      },
+      "active": true,
+      "bytes": 3732,
+      "sha256": "9e246f2af10a4796be1b206bed414a747005c0f016bea42b1038cfcae889e5be",
+      "images": [],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 0,
+      "visualAssessment": "図なし・追加必要性の個別評価待ち"
+    },
+    {
+      "file": "src/content/reference/evaluation-metrics.md",
+      "id": "reference/evaluation-metrics",
+      "meta": {
+        "title": "評価指標集",
+        "summary": "検索・回答・受理判断・運用品質の指標を、対象集合、分子・分母、単位、値域とともに定義する。理論確率、観測比率、目標値と、分母がゼロになる場合の扱いを区別する。",
+        "layer": "reference",
+        "kind": "principle",
+        "section": "evaluation-hitl",
+        "status": "stable",
+        "last_updated": "2026-11-29",
+        "order": 30,
+        "tags": [
+          "Evaluation",
+          "RAG"
+        ],
+        "updated_at": "2026-09-22",
+        "published_at": "2026-09-23",
+        "publication_date_basis": "fallback"
+      },
+      "active": true,
+      "bytes": 8942,
+      "sha256": "231149600602a423ce58339da3339de1e4282f54c93d460dcfc23b2d1c989839",
+      "images": [],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 3,
+      "visualAssessment": "図なし・追加必要性の個別評価待ち"
+    },
+    {
+      "file": "src/content/reference/glossary.md",
+      "id": "reference/glossary",
+      "meta": {
+        "title": "基本用語集",
+        "summary": "IT・情報科学・経営戦略・AI・数理の基本用語を、定義と適用条件から確認する参照資料。日本語名・英語名・略語を使って、必要な概念を検索できる。",
+        "layer": "reference",
+        "kind": "principle",
+        "section": "foundations",
+        "status": "stable",
+        "last_updated": "2026-12-02",
+        "order": 10,
+        "tags": [
+          "用語",
+          "AI Design"
+        ],
+        "updated_at": "2026-09-22",
+        "published_at": "2026-09-23",
+        "publication_date_basis": "fallback"
+      },
+      "active": true,
+      "bytes": 307003,
+      "sha256": "9401e0eca3868e6a2b76031f4f227f8590b911d4d7dab932357596a548b11c28",
+      "images": [],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 0,
+      "visualAssessment": "図なし・追加必要性の個別評価待ち"
+    },
+    {
+      "file": "src/content/reference/mathematical-reference.md",
+      "id": "reference/mathematical-reference",
+      "meta": {
+        "title": "数式・記号集",
+        "summary": "確率・学習・モデル構造・計算効率・形式的検証で共用する記号と式を定義する。定義域、次元、成立条件を併記し、数学上の恒等式、学習目的、近似モデルを区別する。",
+        "layer": "reference",
+        "kind": "principle",
+        "section": "foundations",
+        "status": "stable",
+        "last_updated": "2026-11-29",
+        "order": 20,
+        "tags": [
+          "数学",
+          "確率"
+        ],
+        "updated_at": "2026-09-22",
+        "published_at": "2026-09-23",
+        "publication_date_basis": "fallback"
+      },
+      "active": true,
+      "bytes": 20705,
+      "sha256": "077efd7810a10d88ed12efe9754e0792d90708aba5067e01617d0739d7120140",
+      "images": [],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 17,
+      "visualAssessment": "図なし・追加必要性の個別評価待ち"
+    },
+    {
+      "file": "src/content/reference/responsibility-state-model.md",
+      "id": "reference/responsibility-state-model",
+      "meta": {
+        "title": "責任境界・状態モデル",
+        "summary": "能力・権限・説明責任を区別し、候補生成・検証・レビュー・承認・実行・監視の状態と確認条件を定義する。版、適用範囲、失敗・失効を含む共通の参照モデル。",
+        "layer": "reference",
+        "kind": "principle",
+        "section": "evaluation-hitl",
+        "status": "stable",
+        "last_updated": "2026-11-29",
+        "order": 40,
+        "tags": [
+          "責任境界",
+          "HITL"
+        ],
+        "updated_at": "2026-09-22",
+        "published_at": "2026-09-23",
+        "publication_date_basis": "fallback"
+      },
+      "active": true,
+      "bytes": 7729,
+      "sha256": "4a71d371774d01e1c76db3ad57747b15e983a3a54d93cd28382c6d86a93c8614",
+      "images": [],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 0,
+      "visualAssessment": "図なし・追加必要性の個別評価待ち"
+    },
+    {
+      "file": "src/content/software-engineering/code-generation-models.md",
+      "id": "software-engineering/code-generation-models",
+      "meta": {
+        "summary": "コード生成AIは、文章を出すモデルだけで成り立つわけではありません。必要情報（Context）、編集ツール、権限、テストを分け、生成から採用までの仕組みと失敗箇所を説明します。",
+        "layer": "ai-theory",
+        "ai_theme": "ai-theory",
+        "title": "コード生成AIの構成と動作原理",
+        "kind": "guide",
+        "section": "software-engineering",
+        "status": "published",
+        "last_updated": "2026-11-27",
+        "tags": [
+          "software-engineering"
+        ],
+        "published_at": "2026-09-23",
+        "updated_at": "2026-09-22",
+        "source": {
+          "type": "wiki",
+          "url": "https://github.com/nullcontroller/Rosarium/wiki/%E3%82%B3%E3%83%BC%E3%83%89%E7%94%9F%E6%88%90AI%E3%81%AE%E6%AD%A3%E4%BD%93",
+          "original_type": "wiki",
+          "slug": "コード生成AIの正体",
+          "topics": []
+        },
+        "publication_date_basis": "fallback"
+      },
+      "active": true,
+      "bytes": 26002,
+      "sha256": "a8a9d8d136695176e810112920dbe11cdc11d38e65ce031a491c83fcf2c2e05b",
+      "images": [
+        {
+          "alt": null,
+          "src": "/Rosarium/diagrams/static/software-engineering--code-generation-models-1-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/Rosarium/diagrams/static/software-engineering--code-generation-models-1-dark.svg"
+        }
+      ],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 13,
+      "visualAssessment": "既存図あり・内容/可読性の個別評価待ち"
+    },
+    {
+      "file": "src/content/software-engineering/code-maintenance-context.md",
+      "id": "software-engineering/code-maintenance-context",
+      "meta": {
+        "summary": "既存コード・テスト・差分が、AIの生成条件と検証根拠になる理由を整理する。保守が常に容易とはせず、依存関係や検索コストを踏まえて調査・局所変更・検証へ分解する。",
+        "layer": "ai-design",
+        "design_topic": "software-engineering",
+        "title": "AIによるコード保守を支える情報と検証条件",
+        "kind": "guide",
+        "section": "software-engineering",
+        "status": "published",
+        "last_updated": "2026-11-27",
+        "tags": [
+          "software-engineering"
+        ],
+        "published_at": "2026-09-23",
+        "source": {
+          "type": "wiki",
+          "url": "https://github.com/nullcontroller/Rosarium/wiki/%E3%81%AA%E3%81%9CAI%E3%81%AF%E6%96%B0%E8%A6%8F%E3%82%B3%E3%83%BC%E3%83%89%E3%82%88%E3%82%8A%E3%82%B3%E3%83%BC%E3%83%89%E4%BF%9D%E5%AE%88%E3%81%AB%E5%BC%B7%E3%81%84%E3%81%AE%E3%81%8B",
+          "original_type": "wiki",
+          "slug": "なぜAIは新規コードよりコード保守に強いのか",
+          "topics": []
+        },
+        "publication_date_basis": "fallback"
+      },
+      "active": true,
+      "bytes": 22931,
+      "sha256": "61987ad864b6f32e69aa9716f72a855e66cad36210b1fad3db8ab1a3d5a7ef4e",
+      "images": [
+        {
+          "alt": null,
+          "src": "/Rosarium/diagrams/static/software-engineering--code-maintenance-context-1-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/Rosarium/diagrams/static/software-engineering--code-maintenance-context-1-dark.svg"
+        }
+      ],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 12,
+      "visualAssessment": "既存図あり・内容/可読性の個別評価待ち"
+    },
+    {
+      "file": "src/content/software-engineering/development-workflow.md",
+      "id": "software-engineering/development-workflow",
+      "meta": {
+        "summary": "AIが受け取る入力、出力成果物、根拠、検証、停止条件、承認者を開発工程として定義する。検証済みの成果物だけを次へ渡すための契約・Gate・記録・手動経路を整理する。",
+        "layer": "ai-design",
+        "design_topic": "software-engineering",
+        "title": "AIを開発工程に組み込む",
+        "kind": "guide",
+        "section": "software-engineering",
+        "status": "published",
+        "last_updated": "2026-10-08",
+        "updated_at": "2026-10-08",
+        "update_type": "revised",
+        "tags": [
+          "software-engineering"
+        ],
+        "published_at": "2026-09-23",
+        "source": {
+          "type": "wiki",
+          "url": "https://github.com/nullcontroller/Rosarium/wiki/AI%E3%82%92%E9%96%8B%E7%99%BA%E5%B7%A5%E7%A8%8B%E3%81%AB%E7%B5%84%E3%81%BF%E8%BE%BC%E3%82%80",
+          "original_type": "wiki",
+          "slug": "AIを開発工程に組み込む",
+          "topics": []
+        },
+        "publication_date_basis": "fallback"
+      },
+      "active": true,
+      "bytes": 29437,
+      "sha256": "7abbf6c47e66af0a4dc195735d1cef03d11a713dac12017f9c77ab9ddecd11f2",
+      "images": [
+        {
+          "alt": null,
+          "src": "/Rosarium/diagrams/static/software-engineering--development-workflow-1-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/Rosarium/diagrams/static/software-engineering--development-workflow-1-dark.svg"
+        }
+      ],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 13,
+      "visualAssessment": "既存図あり・内容/可読性の個別評価待ち"
+    },
+    {
+      "file": "src/content/software-engineering/multi-ai-orchestration.md",
+      "id": "software-engineering/multi-ai-orchestration",
+      "meta": {
+        "summary": "複数のAIを使うとき、誰に何を渡し、どの成果物を確認して次へ進むかを決めます。Task・Context・Tool・権限を役割ごとに整理し、工程全体の品質と費用を管理します。",
+        "layer": "ai-design",
+        "design_topic": "software-engineering",
+        "title": "複数AIの役割分担と工程設計",
+        "kind": "guide",
+        "section": "software-engineering",
+        "status": "published",
+        "last_updated": "2026-10-08",
+        "tags": [
+          "software-engineering"
+        ],
+        "published_at": "2026-09-23",
+        "source": {
+          "type": "wiki",
+          "url": "https://github.com/nullcontroller/Rosarium/wiki/%E8%A4%87%E6%95%B0AI%E3%81%AE%E5%BD%B9%E5%89%B2%E5%88%86%E6%8B%85%E3%81%A8%E5%B7%A5%E7%A8%8B%E8%A8%AD%E8%A8%88",
+          "original_type": "wiki",
+          "slug": "複数AIの役割分担と工程設計",
+          "topics": []
+        },
+        "updated_at": "2026-10-08",
+        "update_type": "revised",
+        "publication_date_basis": "fallback"
+      },
+      "active": true,
+      "bytes": 30535,
+      "sha256": "70286627e4cf41196351aa9fc3958d5edc1e202e15c6bec841e13a129f4c5e7e",
+      "images": [
+        {
+          "alt": null,
+          "src": "/Rosarium/diagrams/static/software-engineering--multi-ai-orchestration-1-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/Rosarium/diagrams/static/software-engineering--multi-ai-orchestration-1-dark.svg"
+        },
+        {
+          "alt": null,
+          "src": "/Rosarium/diagrams/static/software-engineering--multi-ai-orchestration-2-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/Rosarium/diagrams/static/software-engineering--multi-ai-orchestration-2-dark.svg"
+        },
+        {
+          "alt": null,
+          "src": "/Rosarium/diagrams/static/software-engineering--multi-ai-orchestration-3-light.svg"
+        },
+        {
+          "alt": null,
+          "src": "/Rosarium/diagrams/static/software-engineering--multi-ai-orchestration-3-dark.svg"
+        }
+      ],
+      "embedded": [],
+      "inlineSvg": 0,
+      "formulaBlocks": 18,
+      "visualAssessment": "既存図あり・内容/可読性の個別評価待ち"
+    }
+  ]
+}

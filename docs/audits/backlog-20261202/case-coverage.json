@@ -1,0 +1,4385 @@
+{
+  "method": "独立FAQの名称/別名と本文/図ラベルの使用証跡。部分語一致や一般語の誤検出は逐項精査対象。値は網羅率の分子ではない",
+  "rows": [
+    {
+      "id": "cases/ai-technical-investigation/background",
+      "title": "01. 対象システムと障害調査の背景",
+      "definitions": [
+        {
+          "title": "AI（人工知能）",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIシステム",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "前提条件（Assumption）",
+          "url": "/reference/glossary/#%E5%89%8D%E6%8F%90%E6%9D%A1%E4%BB%B6assumption",
+          "decision": "維持案"
+        },
+        {
+          "title": "メモリリーク（Memory Leak）",
+          "url": "/reference/glossary/#%E3%83%A1%E3%83%A2%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%AFmemory-leak",
+          "decision": "維持案"
+        },
+        {
+          "title": "ARIA（Accessible Rich Internet Applications）",
+          "url": "/reference/glossary/#ariaaccessible-rich-internet-applications",
+          "decision": "維持案"
+        },
+        {
+          "title": "SVG（Scalable Vector Graphics）",
+          "url": "/reference/glossary/#svgscalable-vector-graphics",
+          "decision": "維持案"
+        },
+        {
+          "title": "ラベル（Label）",
+          "url": "/reference/glossary/#%E3%83%A9%E3%83%99%E3%83%ABlabel",
+          "decision": "維持案"
+        },
+        {
+          "title": "説明可能AI（Explainable AI／XAI）",
+          "url": "/reference/glossary/#%E8%AA%AC%E6%98%8E%E5%8F%AF%E8%83%BDaiexplainable-aixai",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIガバナンス（AI Governance）",
+          "url": "/reference/glossary/#ai%E3%82%AC%E3%83%90%E3%83%8A%E3%83%B3%E3%82%B9ai-governance",
+          "decision": "維持案"
+        },
+        {
+          "title": "プロジェクト（Project）",
+          "url": "/reference/glossary/#%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88project",
+          "decision": "維持案"
+        },
+        {
+          "title": "Microsoft 365 Copilot（マイクロソフト365コパイロット）",
+          "url": "/reference/glossary/#microsoft-365-copilot%E3%83%9E%E3%82%A4%E3%82%AF%E3%83%AD%E3%82%BD%E3%83%95%E3%83%88365%E3%82%B3%E3%83%91%E3%82%A4%E3%83%AD%E3%83%83%E3%83%88",
+          "decision": "維持案"
+        },
+        {
+          "title": "クラッシュ（Program Crash; 異常終了）",
+          "url": "/reference/glossary/#%E3%82%AF%E3%83%A9%E3%83%83%E3%82%B7%E3%83%A5program-crash-%E7%95%B0%E5%B8%B8%E7%B5%82%E4%BA%86",
+          "decision": "維持案"
+        },
+        {
+          "title": "メモリダンプ（Memory Dump; クラッシュダンプ; ダンプ）",
+          "url": "/reference/glossary/#%E3%83%A1%E3%83%A2%E3%83%AA%E3%83%80%E3%83%B3%E3%83%97memory-dump-%E3%82%AF%E3%83%A9%E3%83%83%E3%82%B7%E3%83%A5%E3%83%80%E3%83%B3%E3%83%97-%E3%83%80%E3%83%B3%E3%83%97",
+          "decision": "維持案"
+        },
+        {
+          "title": "初期化（Initialization）",
+          "url": "/reference/glossary/#%E5%88%9D%E6%9C%9F%E5%8C%96initialization",
+          "decision": "維持案"
+        },
+        {
+          "title": "検証済み Verified",
+          "url": "/reference/responsibility-state-model/#%E6%88%90%E6%9E%9C%E7%89%A9%E3%81%AE%E7%8A%B6%E6%85%8B",
+          "decision": "維持案"
+        }
+      ],
+      "coverageRate": null,
+      "reason": "用語単位の全専門語分母は未確定。自動使用証跡と独立定義の対応を掲載し、率100%は主張しない"
+    },
+    {
+      "id": "cases/ai-technical-investigation/crash-resolution",
+      "title": "06. クラッシュの解消と残存するメモリリーク",
+      "definitions": [
+        {
+          "title": "メモリリーク（Memory Leak）",
+          "url": "/reference/glossary/#%E3%83%A1%E3%83%A2%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%AFmemory-leak",
+          "decision": "維持案"
+        },
+        {
+          "title": "ARIA（Accessible Rich Internet Applications）",
+          "url": "/reference/glossary/#ariaaccessible-rich-internet-applications",
+          "decision": "維持案"
+        },
+        {
+          "title": "SVG（Scalable Vector Graphics）",
+          "url": "/reference/glossary/#svgscalable-vector-graphics",
+          "decision": "維持案"
+        },
+        {
+          "title": "ラベル（Label）",
+          "url": "/reference/glossary/#%E3%83%A9%E3%83%99%E3%83%ABlabel",
+          "decision": "維持案"
+        },
+        {
+          "title": "変数（Variable）",
+          "url": "/reference/glossary/#%E5%A4%89%E6%95%B0variable",
+          "decision": "維持案"
+        },
+        {
+          "title": "クラッシュ（Program Crash; 異常終了）",
+          "url": "/reference/glossary/#%E3%82%AF%E3%83%A9%E3%83%83%E3%82%B7%E3%83%A5program-crash-%E7%95%B0%E5%B8%B8%E7%B5%82%E4%BA%86",
+          "decision": "維持案"
+        },
+        {
+          "title": "ロック（Lock）",
+          "url": "/reference/glossary/#%E3%83%AD%E3%83%83%E3%82%AFlock",
+          "decision": "維持案"
+        },
+        {
+          "title": "メモリ解放（Memory Deallocation）",
+          "url": "/reference/glossary/#%E3%83%A1%E3%83%A2%E3%83%AA%E8%A7%A3%E6%94%BEmemory-deallocation",
+          "decision": "維持案"
+        },
+        {
+          "title": "スイムレーン（Swimlane）",
+          "url": "/reference/glossary/#%E3%82%B9%E3%82%A4%E3%83%A0%E3%83%AC%E3%83%BC%E3%83%B3swimlane",
+          "decision": "維持案"
+        },
+        {
+          "title": "引継ぎ（Handoff; ハンドオフ）",
+          "url": "/reference/glossary/#%E5%BC%95%E7%B6%99%E3%81%8Ehandoff-%E3%83%8F%E3%83%B3%E3%83%89%E3%82%AA%E3%83%95",
+          "decision": "維持案"
+        },
+        {
+          "title": "観測事実（Observation; 観測）",
+          "url": "/reference/glossary/#%E8%A6%B3%E6%B8%AC%E4%BA%8B%E5%AE%9Fobservation-%E8%A6%B3%E6%B8%AC",
+          "decision": "維持案"
+        }
+      ],
+      "coverageRate": null,
+      "reason": "用語単位の全専門語分母は未確定。自動使用証跡と独立定義の対応を掲載し、率100%は主張しない"
+    },
+    {
+      "id": "cases/ai-technical-investigation/findings-and-evaluation",
+      "title": "08. 障害調査の成果と評価範囲",
+      "definitions": [
+        {
+          "title": "AI（人工知能）",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIシステム",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "メモリリーク（Memory Leak）",
+          "url": "/reference/glossary/#%E3%83%A1%E3%83%A2%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%AFmemory-leak",
+          "decision": "維持案"
+        },
+        {
+          "title": "説明可能AI（Explainable AI／XAI）",
+          "url": "/reference/glossary/#%E8%AA%AC%E6%98%8E%E5%8F%AF%E8%83%BDaiexplainable-aixai",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIガバナンス（AI Governance）",
+          "url": "/reference/glossary/#ai%E3%82%AC%E3%83%90%E3%83%8A%E3%83%B3%E3%82%B9ai-governance",
+          "decision": "維持案"
+        },
+        {
+          "title": "所有権（Ownership）",
+          "url": "/reference/glossary/#%E6%89%80%E6%9C%89%E6%A8%A9ownership",
+          "decision": "維持案"
+        },
+        {
+          "title": "Microsoft 365 Copilot（マイクロソフト365コパイロット）",
+          "url": "/reference/glossary/#microsoft-365-copilot%E3%83%9E%E3%82%A4%E3%82%AF%E3%83%AD%E3%82%BD%E3%83%95%E3%83%88365%E3%82%B3%E3%83%91%E3%82%A4%E3%83%AD%E3%83%83%E3%83%88",
+          "decision": "維持案"
+        },
+        {
+          "title": "クラッシュ（Program Crash; 異常終了）",
+          "url": "/reference/glossary/#%E3%82%AF%E3%83%A9%E3%83%83%E3%82%B7%E3%83%A5program-crash-%E7%95%B0%E5%B8%B8%E7%B5%82%E4%BA%86",
+          "decision": "維持案"
+        },
+        {
+          "title": "ロック（Lock）",
+          "url": "/reference/glossary/#%E3%83%AD%E3%83%83%E3%82%AFlock",
+          "decision": "維持案"
+        },
+        {
+          "title": "同期オブジェクト（Synchronization Object）",
+          "url": "/reference/glossary/#%E5%90%8C%E6%9C%9F%E3%82%AA%E3%83%96%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88synchronization-object",
+          "decision": "維持案"
+        },
+        {
+          "title": "引継ぎ（Handoff; ハンドオフ）",
+          "url": "/reference/glossary/#%E5%BC%95%E7%B6%99%E3%81%8Ehandoff-%E3%83%8F%E3%83%B3%E3%83%89%E3%82%AA%E3%83%95",
+          "decision": "維持案"
+        },
+        {
+          "title": "版間差分（Version Diff; バージョン差分）",
+          "url": "/reference/glossary/#%E7%89%88%E9%96%93%E5%B7%AE%E5%88%86version-diff-%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%E5%B7%AE%E5%88%86",
+          "decision": "維持案"
+        }
+      ],
+      "coverageRate": null,
+      "reason": "用語単位の全専門語分母は未確定。自動使用証跡と独立定義の対応を掲載し、率100%は主張しない"
+    },
+    {
+      "id": "cases/ai-technical-investigation/initial-investigation",
+      "title": "04. 潜在不具合の発見と修正後の検証",
+      "definitions": [
+        {
+          "title": "AI（人工知能）",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIシステム",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "API契約（API Contract）",
+          "url": "/reference/glossary/#api%E5%A5%91%E7%B4%84api-contract",
+          "decision": "維持案"
+        },
+        {
+          "title": "排他制御（Mutual Exclusion）",
+          "url": "/reference/glossary/#%E6%8E%92%E4%BB%96%E5%88%B6%E5%BE%A1mutual-exclusion",
+          "decision": "維持案"
+        },
+        {
+          "title": "メモリリーク（Memory Leak）",
+          "url": "/reference/glossary/#%E3%83%A1%E3%83%A2%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%AFmemory-leak",
+          "decision": "維持案"
+        },
+        {
+          "title": "第一正規形（First Normal Form／1NF）",
+          "url": "/reference/glossary/#%E7%AC%AC%E4%B8%80%E6%AD%A3%E8%A6%8F%E5%BD%A2first-normal-form1nf",
+          "decision": "維持案"
+        },
+        {
+          "title": "第二正規形（Second Normal Form／2NF）",
+          "url": "/reference/glossary/#%E7%AC%AC%E4%BA%8C%E6%AD%A3%E8%A6%8F%E5%BD%A2second-normal-form2nf",
+          "decision": "維持案"
+        },
+        {
+          "title": "第三正規形（Third Normal Form／3NF）",
+          "url": "/reference/glossary/#%E7%AC%AC%E4%B8%89%E6%AD%A3%E8%A6%8F%E5%BD%A2third-normal-form3nf",
+          "decision": "維持案"
+        },
+        {
+          "title": "ARIA（Accessible Rich Internet Applications）",
+          "url": "/reference/glossary/#ariaaccessible-rich-internet-applications",
+          "decision": "維持案"
+        },
+        {
+          "title": "SVG（Scalable Vector Graphics）",
+          "url": "/reference/glossary/#svgscalable-vector-graphics",
+          "decision": "維持案"
+        },
+        {
+          "title": "HTTPS（HTTP over TLS）",
+          "url": "/reference/glossary/#httpshttp-over-tls",
+          "decision": "維持案"
+        },
+        {
+          "title": "ラベル（Label）",
+          "url": "/reference/glossary/#%E3%83%A9%E3%83%99%E3%83%ABlabel",
+          "decision": "維持案"
+        },
+        {
+          "title": "説明可能AI（Explainable AI／XAI）",
+          "url": "/reference/glossary/#%E8%AA%AC%E6%98%8E%E5%8F%AF%E8%83%BDaiexplainable-aixai",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIガバナンス（AI Governance）",
+          "url": "/reference/glossary/#ai%E3%82%AC%E3%83%90%E3%83%8A%E3%83%B3%E3%82%B9ai-governance",
+          "decision": "維持案"
+        },
+        {
+          "title": "API（Application Programming Interface）",
+          "url": "/reference/glossary/#apiapplication-programming-interface",
+          "decision": "維持案"
+        },
+        {
+          "title": "所有権（Ownership）",
+          "url": "/reference/glossary/#%E6%89%80%E6%9C%89%E6%A8%A9ownership",
+          "decision": "維持案"
+        },
+        {
+          "title": "Windows（Microsoft Windows）",
+          "url": "/reference/glossary/#windowsmicrosoft-windows",
+          "decision": "維持案"
+        },
+        {
+          "title": "Microsoft 365 Copilot（マイクロソフト365コパイロット）",
+          "url": "/reference/glossary/#microsoft-365-copilot%E3%83%9E%E3%82%A4%E3%82%AF%E3%83%AD%E3%82%BD%E3%83%95%E3%83%88365%E3%82%B3%E3%83%91%E3%82%A4%E3%83%AD%E3%83%83%E3%83%88",
+          "decision": "維持案"
+        },
+        {
+          "title": "Windowsレジストリ（Windows Registry; レジストリ）",
+          "url": "/reference/glossary/#windows%E3%83%AC%E3%82%B8%E3%82%B9%E3%83%88%E3%83%AAwindows-registry-%E3%83%AC%E3%82%B8%E3%82%B9%E3%83%88%E3%83%AA",
+          "decision": "維持案"
+        },
+        {
+          "title": "クラッシュ（Program Crash; 異常終了）",
+          "url": "/reference/glossary/#%E3%82%AF%E3%83%A9%E3%83%83%E3%82%B7%E3%83%A5program-crash-%E7%95%B0%E5%B8%B8%E7%B5%82%E4%BA%86",
+          "decision": "維持案"
+        },
+        {
+          "title": "ロック（Lock）",
+          "url": "/reference/glossary/#%E3%83%AD%E3%83%83%E3%82%AFlock",
+          "decision": "維持案"
+        },
+        {
+          "title": "同期オブジェクト（Synchronization Object）",
+          "url": "/reference/glossary/#%E5%90%8C%E6%9C%9F%E3%82%AA%E3%83%96%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88synchronization-object",
+          "decision": "維持案"
+        },
+        {
+          "title": "観測事実（Observation; 観測）",
+          "url": "/reference/glossary/#%E8%A6%B3%E6%B8%AC%E4%BA%8B%E5%AE%9Fobservation-%E8%A6%B3%E6%B8%AC",
+          "decision": "維持案"
+        }
+      ],
+      "coverageRate": null,
+      "reason": "用語単位の全専門語分母は未確定。自動使用証跡と独立定義の対応を掲載し、率100%は主張しない"
+    },
+    {
+      "id": "cases/ai-technical-investigation/investigation-input",
+      "title": "03. 生成AIへの情報提供と調査方法の改善",
+      "definitions": [
+        {
+          "title": "AI（人工知能）",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIシステム",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "入力（Input）",
+          "url": "/reference/glossary/#%E6%83%85%E5%A0%B1%E3%81%A8%E6%A0%B9%E6%8B%A0",
+          "decision": "維持・補強候補"
+        },
+        {
+          "title": "指示（Instruction）",
+          "url": "/reference/glossary/#%E6%83%85%E5%A0%B1%E3%81%A8%E6%A0%B9%E6%8B%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "知識（Knowledge）",
+          "url": "/reference/glossary/#%E6%83%85%E5%A0%B1%E3%81%A8%E6%A0%B9%E6%8B%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "根拠（Evidence）",
+          "url": "/reference/glossary/#%E6%83%85%E5%A0%B1%E3%81%A8%E6%A0%B9%E6%8B%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "コンテキスト（Context）",
+          "url": "/reference/glossary/#%E3%82%B3%E3%83%B3%E3%83%86%E3%82%AD%E3%82%B9%E3%83%88context",
+          "decision": "維持案"
+        },
+        {
+          "title": "責務分離（Separation of Responsibilities）",
+          "url": "/reference/glossary/#%E8%B2%AC%E5%8B%99%E5%88%86%E9%9B%A2separation-of-responsibilities",
+          "decision": "維持案"
+        },
+        {
+          "title": "ARIA（Accessible Rich Internet Applications）",
+          "url": "/reference/glossary/#ariaaccessible-rich-internet-applications",
+          "decision": "維持案"
+        },
+        {
+          "title": "SVG（Scalable Vector Graphics）",
+          "url": "/reference/glossary/#svgscalable-vector-graphics",
+          "decision": "維持案"
+        },
+        {
+          "title": "ラベル（Label）",
+          "url": "/reference/glossary/#%E3%83%A9%E3%83%99%E3%83%ABlabel",
+          "decision": "維持案"
+        },
+        {
+          "title": "説明可能AI（Explainable AI／XAI）",
+          "url": "/reference/glossary/#%E8%AA%AC%E6%98%8E%E5%8F%AF%E8%83%BDaiexplainable-aixai",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIガバナンス（AI Governance）",
+          "url": "/reference/glossary/#ai%E3%82%AC%E3%83%90%E3%83%8A%E3%83%B3%E3%82%B9ai-governance",
+          "decision": "維持案"
+        },
+        {
+          "title": "プロジェクト（Project）",
+          "url": "/reference/glossary/#%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88project",
+          "decision": "維持案"
+        },
+        {
+          "title": "Microsoft 365 Copilot（マイクロソフト365コパイロット）",
+          "url": "/reference/glossary/#microsoft-365-copilot%E3%83%9E%E3%82%A4%E3%82%AF%E3%83%AD%E3%82%BD%E3%83%95%E3%83%88365%E3%82%B3%E3%83%91%E3%82%A4%E3%83%AD%E3%83%83%E3%83%88",
+          "decision": "維持案"
+        },
+        {
+          "title": "クラッシュ（Program Crash; 異常終了）",
+          "url": "/reference/glossary/#%E3%82%AF%E3%83%A9%E3%83%83%E3%82%B7%E3%83%A5program-crash-%E7%95%B0%E5%B8%B8%E7%B5%82%E4%BA%86",
+          "decision": "維持案"
+        },
+        {
+          "title": "再現条件（Reproduction Conditions）",
+          "url": "/reference/glossary/#%E5%86%8D%E7%8F%BE%E6%9D%A1%E4%BB%B6reproduction-conditions",
+          "decision": "維持案"
+        },
+        {
+          "title": "観測事実（Observation; 観測）",
+          "url": "/reference/glossary/#%E8%A6%B3%E6%B8%AC%E4%BA%8B%E5%AE%9Fobservation-%E8%A6%B3%E6%B8%AC",
+          "decision": "維持案"
+        }
+      ],
+      "coverageRate": null,
+      "reason": "用語単位の全専門語分母は未確定。自動使用証跡と独立定義の対応を掲載し、率100%は主張しない"
+    },
+    {
+      "id": "cases/ai-technical-investigation/investigation-scope",
+      "title": "02. 初期調査範囲の決定",
+      "definitions": [
+        {
+          "title": "AI（人工知能）",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIシステム",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "対象範囲（Scope／スコープ）",
+          "url": "/reference/glossary/#%E5%AF%BE%E8%B1%A1%E7%AF%84%E5%9B%B2scope%E3%82%B9%E3%82%B3%E3%83%BC%E3%83%97",
+          "decision": "維持案"
+        },
+        {
+          "title": "ARIA（Accessible Rich Internet Applications）",
+          "url": "/reference/glossary/#ariaaccessible-rich-internet-applications",
+          "decision": "維持案"
+        },
+        {
+          "title": "SVG（Scalable Vector Graphics）",
+          "url": "/reference/glossary/#svgscalable-vector-graphics",
+          "decision": "維持案"
+        },
+        {
+          "title": "ラベル（Label）",
+          "url": "/reference/glossary/#%E3%83%A9%E3%83%99%E3%83%ABlabel",
+          "decision": "維持案"
+        },
+        {
+          "title": "説明可能AI（Explainable AI／XAI）",
+          "url": "/reference/glossary/#%E8%AA%AC%E6%98%8E%E5%8F%AF%E8%83%BDaiexplainable-aixai",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIガバナンス（AI Governance）",
+          "url": "/reference/glossary/#ai%E3%82%AC%E3%83%90%E3%83%8A%E3%83%B3%E3%82%B9ai-governance",
+          "decision": "維持案"
+        },
+        {
+          "title": "プロジェクト（Project）",
+          "url": "/reference/glossary/#%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88project",
+          "decision": "維持案"
+        },
+        {
+          "title": "Microsoft 365 Copilot（マイクロソフト365コパイロット）",
+          "url": "/reference/glossary/#microsoft-365-copilot%E3%83%9E%E3%82%A4%E3%82%AF%E3%83%AD%E3%82%BD%E3%83%95%E3%83%88365%E3%82%B3%E3%83%91%E3%82%A4%E3%83%AD%E3%83%83%E3%83%88",
+          "decision": "維持案"
+        },
+        {
+          "title": "クラッシュ（Program Crash; 異常終了）",
+          "url": "/reference/glossary/#%E3%82%AF%E3%83%A9%E3%83%83%E3%82%B7%E3%83%A5program-crash-%E7%95%B0%E5%B8%B8%E7%B5%82%E4%BA%86",
+          "decision": "維持案"
+        },
+        {
+          "title": "観測事実（Observation; 観測）",
+          "url": "/reference/glossary/#%E8%A6%B3%E6%B8%AC%E4%BA%8B%E5%AE%9Fobservation-%E8%A6%B3%E6%B8%AC",
+          "decision": "維持案"
+        }
+      ],
+      "coverageRate": null,
+      "reason": "用語単位の全専門語分母は未確定。自動使用証跡と独立定義の対応を掲載し、率100%は主張しない"
+    },
+    {
+      "id": "cases/ai-technical-investigation/memory-leak-investigation",
+      "title": "07. 残存メモリリークの仮説検証と解決",
+      "definitions": [
+        {
+          "title": "AI（人工知能）",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIシステム",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "人間参加型の制御（Human in the Loop; HITL）",
+          "url": "/reference/glossary/#%E6%A4%9C%E8%A8%BC%E3%81%A8%E5%88%B6%E5%BE%A1",
+          "decision": "維持案"
+        },
+        {
+          "title": "優位性（Advantage）",
+          "url": "/reference/glossary/#%E5%84%AA%E4%BD%8D%E6%80%A7advantage",
+          "decision": "維持案"
+        },
+        {
+          "title": "対象範囲（Scope／スコープ）",
+          "url": "/reference/glossary/#%E5%AF%BE%E8%B1%A1%E7%AF%84%E5%9B%B2scope%E3%82%B9%E3%82%B3%E3%83%BC%E3%83%97",
+          "decision": "維持案"
+        },
+        {
+          "title": "メモリリーク（Memory Leak）",
+          "url": "/reference/glossary/#%E3%83%A1%E3%83%A2%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%AFmemory-leak",
+          "decision": "維持案"
+        },
+        {
+          "title": "ARIA（Accessible Rich Internet Applications）",
+          "url": "/reference/glossary/#ariaaccessible-rich-internet-applications",
+          "decision": "維持案"
+        },
+        {
+          "title": "SVG（Scalable Vector Graphics）",
+          "url": "/reference/glossary/#svgscalable-vector-graphics",
+          "decision": "維持案"
+        },
+        {
+          "title": "ラベル（Label）",
+          "url": "/reference/glossary/#%E3%83%A9%E3%83%99%E3%83%ABlabel",
+          "decision": "維持案"
+        },
+        {
+          "title": "説明可能AI（Explainable AI／XAI）",
+          "url": "/reference/glossary/#%E8%AA%AC%E6%98%8E%E5%8F%AF%E8%83%BDaiexplainable-aixai",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIガバナンス（AI Governance）",
+          "url": "/reference/glossary/#ai%E3%82%AC%E3%83%90%E3%83%8A%E3%83%B3%E3%82%B9ai-governance",
+          "decision": "維持案"
+        },
+        {
+          "title": "課題管理（Issue Management）",
+          "url": "/reference/glossary/#%E8%AA%B2%E9%A1%8C%E7%AE%A1%E7%90%86issue-management",
+          "decision": "維持案"
+        },
+        {
+          "title": "所有権（Ownership）",
+          "url": "/reference/glossary/#%E6%89%80%E6%9C%89%E6%A8%A9ownership",
+          "decision": "維持案"
+        },
+        {
+          "title": "Microsoft 365 Copilot（マイクロソフト365コパイロット）",
+          "url": "/reference/glossary/#microsoft-365-copilot%E3%83%9E%E3%82%A4%E3%82%AF%E3%83%AD%E3%82%BD%E3%83%95%E3%83%88365%E3%82%B3%E3%83%91%E3%82%A4%E3%83%AD%E3%83%83%E3%83%88",
+          "decision": "維持案"
+        },
+        {
+          "title": "クラッシュ（Program Crash; 異常終了）",
+          "url": "/reference/glossary/#%E3%82%AF%E3%83%A9%E3%83%83%E3%82%B7%E3%83%A5program-crash-%E7%95%B0%E5%B8%B8%E7%B5%82%E4%BA%86",
+          "decision": "維持案"
+        },
+        {
+          "title": "仮説検証（Hypothesis Validation）",
+          "url": "/reference/glossary/#%E4%BB%AE%E8%AA%AC%E6%A4%9C%E8%A8%BChypothesis-validation",
+          "decision": "維持案"
+        },
+        {
+          "title": "二重解放（Double Free）",
+          "url": "/reference/glossary/#%E4%BA%8C%E9%87%8D%E8%A7%A3%E6%94%BEdouble-free",
+          "decision": "維持案"
+        },
+        {
+          "title": "解放後使用（Use After Free; UAF）",
+          "url": "/reference/glossary/#%E8%A7%A3%E6%94%BE%E5%BE%8C%E4%BD%BF%E7%94%A8use-after-free-uaf",
+          "decision": "維持案"
+        },
+        {
+          "title": "引継ぎ（Handoff; ハンドオフ）",
+          "url": "/reference/glossary/#%E5%BC%95%E7%B6%99%E3%81%8Ehandoff-%E3%83%8F%E3%83%B3%E3%83%89%E3%82%AA%E3%83%95",
+          "decision": "維持案"
+        },
+        {
+          "title": "観測事実（Observation; 観測）",
+          "url": "/reference/glossary/#%E8%A6%B3%E6%B8%AC%E4%BA%8B%E5%AE%9Fobservation-%E8%A6%B3%E6%B8%AC",
+          "decision": "維持案"
+        },
+        {
+          "title": "版間差分（Version Diff; バージョン差分）",
+          "url": "/reference/glossary/#%E7%89%88%E9%96%93%E5%B7%AE%E5%88%86version-diff-%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%E5%B7%AE%E5%88%86",
+          "decision": "維持案"
+        },
+        {
+          "title": "版数（Version Number; バージョン番号）",
+          "url": "/reference/glossary/#%E7%89%88%E6%95%B0version-number-%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%E7%95%AA%E5%8F%B7",
+          "decision": "維持案"
+        }
+      ],
+      "coverageRate": null,
+      "reason": "用語単位の全専門語分母は未確定。自動使用証跡と独立定義の対応を掲載し、率100%は主張しない"
+    },
+    {
+      "id": "cases/ai-technical-investigation/reusable-method",
+      "title": "09. 生成AIへの調査指示と判断基準",
+      "definitions": [
+        {
+          "title": "AI（人工知能）",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIシステム",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "指示（Instruction）",
+          "url": "/reference/glossary/#%E6%83%85%E5%A0%B1%E3%81%A8%E6%A0%B9%E6%8B%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "方策／モデル",
+          "url": "/reference/glossary/#%E4%BC%BC%E3%81%A6%E3%81%84%E3%82%8B%E7%94%A8%E8%AA%9E%E3%82%92%E8%AA%AD%E3%81%BF%E5%88%86%E3%81%91%E3%82%8B",
+          "decision": "統合候補"
+        },
+        {
+          "title": "対象範囲（Scope／スコープ）",
+          "url": "/reference/glossary/#%E5%AF%BE%E8%B1%A1%E7%AF%84%E5%9B%B2scope%E3%82%B9%E3%82%B3%E3%83%BC%E3%83%97",
+          "decision": "維持案"
+        },
+        {
+          "title": "スタック（Stack／LIFO）",
+          "url": "/reference/glossary/#%E3%82%B9%E3%82%BF%E3%83%83%E3%82%AFstacklifo",
+          "decision": "維持案"
+        },
+        {
+          "title": "メモリリーク（Memory Leak）",
+          "url": "/reference/glossary/#%E3%83%A1%E3%83%A2%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%AFmemory-leak",
+          "decision": "維持案"
+        },
+        {
+          "title": "スタック領域（Call Stack; コールスタック）",
+          "url": "/reference/glossary/#%E3%82%B9%E3%82%BF%E3%83%83%E3%82%AF%E9%A0%98%E5%9F%9Fcall-stack-%E3%82%B3%E3%83%BC%E3%83%AB%E3%82%B9%E3%82%BF%E3%83%83%E3%82%AF",
+          "decision": "維持案"
+        },
+        {
+          "title": "ARIA（Accessible Rich Internet Applications）",
+          "url": "/reference/glossary/#ariaaccessible-rich-internet-applications",
+          "decision": "維持案"
+        },
+        {
+          "title": "SVG（Scalable Vector Graphics）",
+          "url": "/reference/glossary/#svgscalable-vector-graphics",
+          "decision": "維持案"
+        },
+        {
+          "title": "ラベル（Label）",
+          "url": "/reference/glossary/#%E3%83%A9%E3%83%99%E3%83%ABlabel",
+          "decision": "維持案"
+        },
+        {
+          "title": "説明可能AI（Explainable AI／XAI）",
+          "url": "/reference/glossary/#%E8%AA%AC%E6%98%8E%E5%8F%AF%E8%83%BDaiexplainable-aixai",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIガバナンス（AI Governance）",
+          "url": "/reference/glossary/#ai%E3%82%AC%E3%83%90%E3%83%8A%E3%83%B3%E3%82%B9ai-governance",
+          "decision": "維持案"
+        },
+        {
+          "title": "プロジェクト（Project）",
+          "url": "/reference/glossary/#%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88project",
+          "decision": "維持案"
+        },
+        {
+          "title": "Microsoft 365 Copilot（マイクロソフト365コパイロット）",
+          "url": "/reference/glossary/#microsoft-365-copilot%E3%83%9E%E3%82%A4%E3%82%AF%E3%83%AD%E3%82%BD%E3%83%95%E3%83%88365%E3%82%B3%E3%83%91%E3%82%A4%E3%83%AD%E3%83%83%E3%83%88",
+          "decision": "維持案"
+        },
+        {
+          "title": "クラッシュ（Program Crash; 異常終了）",
+          "url": "/reference/glossary/#%E3%82%AF%E3%83%A9%E3%83%83%E3%82%B7%E3%83%A5program-crash-%E7%95%B0%E5%B8%B8%E7%B5%82%E4%BA%86",
+          "decision": "維持案"
+        },
+        {
+          "title": "責任分界（Responsibility Boundary; 責任境界）",
+          "url": "/reference/glossary/#%E8%B2%AC%E4%BB%BB%E5%88%86%E7%95%8Cresponsibility-boundary-%E8%B2%AC%E4%BB%BB%E5%A2%83%E7%95%8C",
+          "decision": "維持案"
+        },
+        {
+          "title": "ポインタ（Pointer）",
+          "url": "/reference/glossary/#%E3%83%9D%E3%82%A4%E3%83%B3%E3%82%BFpointer",
+          "decision": "維持案"
+        },
+        {
+          "title": "観測事実（Observation; 観測）",
+          "url": "/reference/glossary/#%E8%A6%B3%E6%B8%AC%E4%BA%8B%E5%AE%9Fobservation-%E8%A6%B3%E6%B8%AC",
+          "decision": "維持案"
+        }
+      ],
+      "coverageRate": null,
+      "reason": "用語単位の全専門語分母は未確定。自動使用証跡と独立定義の対応を掲載し、率100%は主張しない"
+    },
+    {
+      "id": "cases/ai-technical-investigation/shared-library-investigation",
+      "title": "05. 実行時情報の取得とソフトウェアCへの調査移行",
+      "definitions": [
+        {
+          "title": "AI（人工知能）",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIシステム",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "人間参加型の制御（Human in the Loop; HITL）",
+          "url": "/reference/glossary/#%E6%A4%9C%E8%A8%BC%E3%81%A8%E5%88%B6%E5%BE%A1",
+          "decision": "維持案"
+        },
+        {
+          "title": "前提条件（Assumption）",
+          "url": "/reference/glossary/#%E5%89%8D%E6%8F%90%E6%9D%A1%E4%BB%B6assumption",
+          "decision": "維持案"
+        },
+        {
+          "title": "スタック（Stack／LIFO）",
+          "url": "/reference/glossary/#%E3%82%B9%E3%82%BF%E3%83%83%E3%82%AFstacklifo",
+          "decision": "維持案"
+        },
+        {
+          "title": "メモリリーク（Memory Leak）",
+          "url": "/reference/glossary/#%E3%83%A1%E3%83%A2%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%AFmemory-leak",
+          "decision": "維持案"
+        },
+        {
+          "title": "スタック領域（Call Stack; コールスタック）",
+          "url": "/reference/glossary/#%E3%82%B9%E3%82%BF%E3%83%83%E3%82%AF%E9%A0%98%E5%9F%9Fcall-stack-%E3%82%B3%E3%83%BC%E3%83%AB%E3%82%B9%E3%82%BF%E3%83%83%E3%82%AF",
+          "decision": "維持案"
+        },
+        {
+          "title": "ARIA（Accessible Rich Internet Applications）",
+          "url": "/reference/glossary/#ariaaccessible-rich-internet-applications",
+          "decision": "維持案"
+        },
+        {
+          "title": "SVG（Scalable Vector Graphics）",
+          "url": "/reference/glossary/#svgscalable-vector-graphics",
+          "decision": "維持案"
+        },
+        {
+          "title": "ラベル（Label）",
+          "url": "/reference/glossary/#%E3%83%A9%E3%83%99%E3%83%ABlabel",
+          "decision": "維持案"
+        },
+        {
+          "title": "説明可能AI（Explainable AI／XAI）",
+          "url": "/reference/glossary/#%E8%AA%AC%E6%98%8E%E5%8F%AF%E8%83%BDaiexplainable-aixai",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIガバナンス（AI Governance）",
+          "url": "/reference/glossary/#ai%E3%82%AC%E3%83%90%E3%83%8A%E3%83%B3%E3%82%B9ai-governance",
+          "decision": "維持案"
+        },
+        {
+          "title": "Microsoft 365 Copilot（マイクロソフト365コパイロット）",
+          "url": "/reference/glossary/#microsoft-365-copilot%E3%83%9E%E3%82%A4%E3%82%AF%E3%83%AD%E3%82%BD%E3%83%95%E3%83%88365%E3%82%B3%E3%83%91%E3%82%A4%E3%83%AD%E3%83%83%E3%83%88",
+          "decision": "維持案"
+        },
+        {
+          "title": "クラッシュ（Program Crash; 異常終了）",
+          "url": "/reference/glossary/#%E3%82%AF%E3%83%A9%E3%83%83%E3%82%B7%E3%83%A5program-crash-%E7%95%B0%E5%B8%B8%E7%B5%82%E4%BA%86",
+          "decision": "維持案"
+        },
+        {
+          "title": "メモリダンプ（Memory Dump; クラッシュダンプ; ダンプ）",
+          "url": "/reference/glossary/#%E3%83%A1%E3%83%A2%E3%83%AA%E3%83%80%E3%83%B3%E3%83%97memory-dump-%E3%82%AF%E3%83%A9%E3%83%83%E3%82%B7%E3%83%A5%E3%83%80%E3%83%B3%E3%83%97-%E3%83%80%E3%83%B3%E3%83%97",
+          "decision": "維持案"
+        },
+        {
+          "title": "再現条件（Reproduction Conditions）",
+          "url": "/reference/glossary/#%E5%86%8D%E7%8F%BE%E6%9D%A1%E4%BB%B6reproduction-conditions",
+          "decision": "維持案"
+        },
+        {
+          "title": "責任分界（Responsibility Boundary; 責任境界）",
+          "url": "/reference/glossary/#%E8%B2%AC%E4%BB%BB%E5%88%86%E7%95%8Cresponsibility-boundary-%E8%B2%AC%E4%BB%BB%E5%A2%83%E7%95%8C",
+          "decision": "維持案"
+        },
+        {
+          "title": "アクセス違反（Access Violation）",
+          "url": "/reference/glossary/#%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E9%81%95%E5%8F%8Daccess-violation",
+          "decision": "維持案"
+        },
+        {
+          "title": "ポインタ（Pointer）",
+          "url": "/reference/glossary/#%E3%83%9D%E3%82%A4%E3%83%B3%E3%82%BFpointer",
+          "decision": "維持案"
+        },
+        {
+          "title": "ロック（Lock）",
+          "url": "/reference/glossary/#%E3%83%AD%E3%83%83%E3%82%AFlock",
+          "decision": "維持案"
+        },
+        {
+          "title": "初期化（Initialization）",
+          "url": "/reference/glossary/#%E5%88%9D%E6%9C%9F%E5%8C%96initialization",
+          "decision": "維持案"
+        },
+        {
+          "title": "引継ぎ（Handoff; ハンドオフ）",
+          "url": "/reference/glossary/#%E5%BC%95%E7%B6%99%E3%81%8Ehandoff-%E3%83%8F%E3%83%B3%E3%83%89%E3%82%AA%E3%83%95",
+          "decision": "維持案"
+        },
+        {
+          "title": "観測事実（Observation; 観測）",
+          "url": "/reference/glossary/#%E8%A6%B3%E6%B8%AC%E4%BA%8B%E5%AE%9Fobservation-%E8%A6%B3%E6%B8%AC",
+          "decision": "維持案"
+        },
+        {
+          "title": "版間差分（Version Diff; バージョン差分）",
+          "url": "/reference/glossary/#%E7%89%88%E9%96%93%E5%B7%AE%E5%88%86version-diff-%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%E5%B7%AE%E5%88%86",
+          "decision": "維持案"
+        }
+      ],
+      "coverageRate": null,
+      "reason": "用語単位の全専門語分母は未確定。自動使用証跡と独立定義の対応を掲載し、率100%は主張しない"
+    },
+    {
+      "id": "cases/ai-technical-investigation",
+      "title": "複数のソフトウェアにまたがる障害調査の設計",
+      "definitions": [
+        {
+          "title": "AI（人工知能）",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIシステム",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "メモリリーク（Memory Leak）",
+          "url": "/reference/glossary/#%E3%83%A1%E3%83%A2%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%AFmemory-leak",
+          "decision": "維持案"
+        },
+        {
+          "title": "説明可能AI（Explainable AI／XAI）",
+          "url": "/reference/glossary/#%E8%AA%AC%E6%98%8E%E5%8F%AF%E8%83%BDaiexplainable-aixai",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIガバナンス（AI Governance）",
+          "url": "/reference/glossary/#ai%E3%82%AC%E3%83%90%E3%83%8A%E3%83%B3%E3%82%B9ai-governance",
+          "decision": "維持案"
+        },
+        {
+          "title": "クラッシュ（Program Crash; 異常終了）",
+          "url": "/reference/glossary/#%E3%82%AF%E3%83%A9%E3%83%83%E3%82%B7%E3%83%A5program-crash-%E7%95%B0%E5%B8%B8%E7%B5%82%E4%BA%86",
+          "decision": "維持案"
+        },
+        {
+          "title": "メモリダンプ（Memory Dump; クラッシュダンプ; ダンプ）",
+          "url": "/reference/glossary/#%E3%83%A1%E3%83%A2%E3%83%AA%E3%83%80%E3%83%B3%E3%83%97memory-dump-%E3%82%AF%E3%83%A9%E3%83%83%E3%82%B7%E3%83%A5%E3%83%80%E3%83%B3%E3%83%97-%E3%83%80%E3%83%B3%E3%83%97",
+          "decision": "維持案"
+        },
+        {
+          "title": "仮説検証（Hypothesis Validation）",
+          "url": "/reference/glossary/#%E4%BB%AE%E8%AA%AC%E6%A4%9C%E8%A8%BChypothesis-validation",
+          "decision": "維持案"
+        },
+        {
+          "title": "スイムレーン（Swimlane）",
+          "url": "/reference/glossary/#%E3%82%B9%E3%82%A4%E3%83%A0%E3%83%AC%E3%83%BC%E3%83%B3swimlane",
+          "decision": "維持案"
+        },
+        {
+          "title": "引継ぎ（Handoff; ハンドオフ）",
+          "url": "/reference/glossary/#%E5%BC%95%E7%B6%99%E3%81%8Ehandoff-%E3%83%8F%E3%83%B3%E3%83%89%E3%82%AA%E3%83%95",
+          "decision": "維持案"
+        },
+        {
+          "title": "観測事実（Observation; 観測）",
+          "url": "/reference/glossary/#%E8%A6%B3%E6%B8%AC%E4%BA%8B%E5%AE%9Fobservation-%E8%A6%B3%E6%B8%AC",
+          "decision": "維持案"
+        },
+        {
+          "title": "版間差分（Version Diff; バージョン差分）",
+          "url": "/reference/glossary/#%E7%89%88%E9%96%93%E5%B7%AE%E5%88%86version-diff-%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%E5%B7%AE%E5%88%86",
+          "decision": "維持案"
+        }
+      ],
+      "coverageRate": null,
+      "reason": "用語単位の全専門語分母は未確定。自動使用証跡と独立定義の対応を掲載し、率100%は主張しない"
+    },
+    {
+      "id": "cases/asset-management-app-a-architecture/architecture",
+      "title": "02. システム全体構成と技術選定",
+      "definitions": [
+        {
+          "title": "対象外（Out of Scope）",
+          "url": "/reference/glossary/#%E5%AF%BE%E8%B1%A1%E5%A4%96out-of-scope",
+          "decision": "維持案"
+        },
+        {
+          "title": "HDD（Hard Disk Drive）",
+          "url": "/reference/glossary/#hddhard-disk-drive",
+          "decision": "維持案"
+        },
+        {
+          "title": "データベース（Database／DB）",
+          "url": "/reference/glossary/#%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%83%BC%E3%82%B9databasedb",
+          "decision": "維持案"
+        },
+        {
+          "title": "HTML（Hypertext Markup Language）",
+          "url": "/reference/glossary/#htmlhypertext-markup-language",
+          "decision": "維持案"
+        },
+        {
+          "title": "CSS（Cascading Style Sheets）",
+          "url": "/reference/glossary/#csscascading-style-sheets",
+          "decision": "維持案"
+        },
+        {
+          "title": "JavaScript（JS／ECMAScript）",
+          "url": "/reference/glossary/#javascriptjsecmascript",
+          "decision": "維持案"
+        },
+        {
+          "title": "PWA（Progressive Web App）",
+          "url": "/reference/glossary/#pwaprogressive-web-app",
+          "decision": "維持案"
+        },
+        {
+          "title": "セマンティックHTML（Semantic HTML）",
+          "url": "/reference/glossary/#%E3%82%BB%E3%83%9E%E3%83%B3%E3%83%86%E3%82%A3%E3%83%83%E3%82%AFhtmlsemantic-html",
+          "decision": "維持案"
+        },
+        {
+          "title": "JSON（JavaScript Object Notation）",
+          "url": "/reference/glossary/#jsonjavascript-object-notation",
+          "decision": "維持案"
+        },
+        {
+          "title": "Markdown（Markdown Markup）",
+          "url": "/reference/glossary/#markdownmarkdown-markup",
+          "decision": "維持案"
+        },
+        {
+          "title": "SVG（Scalable Vector Graphics）",
+          "url": "/reference/glossary/#svgscalable-vector-graphics",
+          "decision": "維持案"
+        },
+        {
+          "title": "二相コミット（Two-phase Commit／2PC）",
+          "url": "/reference/glossary/#%E4%BA%8C%E7%9B%B8%E3%82%B3%E3%83%9F%E3%83%83%E3%83%88two-phase-commit2pc",
+          "decision": "維持案"
+        },
+        {
+          "title": "バックアップ（Backup）",
+          "url": "/reference/glossary/#%E3%83%90%E3%83%83%E3%82%AF%E3%82%A2%E3%83%83%E3%83%97backup",
+          "decision": "維持案"
+        },
+        {
+          "title": "Python（パイソン）",
+          "url": "/reference/glossary/#python%E3%83%91%E3%82%A4%E3%82%BD%E3%83%B3",
+          "decision": "維持案"
+        },
+        {
+          "title": "Tailscale（テイルスケール）",
+          "url": "/reference/glossary/#tailscale%E3%83%86%E3%82%A4%E3%83%AB%E3%82%B9%E3%82%B1%E3%83%BC%E3%83%AB",
+          "decision": "維持案"
+        },
+        {
+          "title": "Windows（Microsoft Windows）",
+          "url": "/reference/glossary/#windowsmicrosoft-windows",
+          "decision": "維持案"
+        },
+        {
+          "title": "Android（アンドロイド）",
+          "url": "/reference/glossary/#android%E3%82%A2%E3%83%B3%E3%83%89%E3%83%AD%E3%82%A4%E3%83%89",
+          "decision": "維持案"
+        },
+        {
+          "title": "Windowsレジストリ（Windows Registry; レジストリ）",
+          "url": "/reference/glossary/#windows%E3%83%AC%E3%82%B8%E3%82%B9%E3%83%88%E3%83%AAwindows-registry-%E3%83%AC%E3%82%B8%E3%82%B9%E3%83%88%E3%83%AA",
+          "decision": "維持案"
+        },
+        {
+          "title": "資産評価（Asset Valuation）",
+          "url": "/reference/glossary/#%E8%B3%87%E7%94%A3%E8%A9%95%E4%BE%A1asset-valuation",
+          "decision": "維持案"
+        }
+      ],
+      "coverageRate": null,
+      "reason": "用語単位の全専門語分母は未確定。自動使用証跡と独立定義の対応を掲載し、率100%は主張しない"
+    },
+    {
+      "id": "cases/asset-management-app-a-architecture/backup-and-recovery",
+      "title": "05. データ保全とバックアップ",
+      "definitions": [
+        {
+          "title": "AI（人工知能）",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIシステム",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "HDD（Hard Disk Drive）",
+          "url": "/reference/glossary/#hddhard-disk-drive",
+          "decision": "維持案"
+        },
+        {
+          "title": "SVG（Scalable Vector Graphics）",
+          "url": "/reference/glossary/#svgscalable-vector-graphics",
+          "decision": "維持案"
+        },
+        {
+          "title": "説明可能AI（Explainable AI／XAI）",
+          "url": "/reference/glossary/#%E8%AA%AC%E6%98%8E%E5%8F%AF%E8%83%BDaiexplainable-aixai",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIガバナンス（AI Governance）",
+          "url": "/reference/glossary/#ai%E3%82%AC%E3%83%90%E3%83%8A%E3%83%B3%E3%82%B9ai-governance",
+          "decision": "維持案"
+        },
+        {
+          "title": "バックアップ（Backup）",
+          "url": "/reference/glossary/#%E3%83%90%E3%83%83%E3%82%AF%E3%82%A2%E3%83%83%E3%83%97backup",
+          "decision": "維持案"
+        }
+      ],
+      "coverageRate": null,
+      "reason": "用語単位の全専門語分母は未確定。自動使用証跡と独立定義の対応を掲載し、率100%は主張しない"
+    },
+    {
+      "id": "cases/asset-management-app-a-architecture/cashflow-and-input",
+      "title": "04. 収支管理と入力業務の設計",
+      "definitions": [
+        {
+          "title": "入力（Input）",
+          "url": "/reference/glossary/#%E6%83%85%E5%A0%B1%E3%81%A8%E6%A0%B9%E6%8B%A0",
+          "decision": "維持・補強候補"
+        },
+        {
+          "title": "API契約（API Contract）",
+          "url": "/reference/glossary/#api%E5%A5%91%E7%B4%84api-contract",
+          "decision": "維持案"
+        },
+        {
+          "title": "SVG（Scalable Vector Graphics）",
+          "url": "/reference/glossary/#svgscalable-vector-graphics",
+          "decision": "維持案"
+        },
+        {
+          "title": "バックアップ（Backup）",
+          "url": "/reference/glossary/#%E3%83%90%E3%83%83%E3%82%AF%E3%82%A2%E3%83%83%E3%83%97backup",
+          "decision": "維持案"
+        },
+        {
+          "title": "API（Application Programming Interface）",
+          "url": "/reference/glossary/#apiapplication-programming-interface",
+          "decision": "維持案"
+        },
+        {
+          "title": "固定額と変動額（Fixed Amount; Variable Amount）",
+          "url": "/reference/glossary/#%E5%9B%BA%E5%AE%9A%E9%A1%8D%E3%81%A8%E5%A4%89%E5%8B%95%E9%A1%8Dfixed-amount-variable-amount",
+          "decision": "維持案"
+        }
+      ],
+      "coverageRate": null,
+      "reason": "用語単位の全専門語分母は未確定。自動使用証跡と独立定義の対応を掲載し、率100%は主張しない"
+    },
+    {
+      "id": "cases/asset-management-app-a-architecture/development-management",
+      "title": "06. 生成AIへの開発管理の委任",
+      "definitions": [
+        {
+          "title": "AI（人工知能）",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIシステム",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "成果物（Artifact）",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "ボトルネック（Bottleneck）",
+          "url": "/reference/glossary/#%E3%83%9C%E3%83%88%E3%83%AB%E3%83%8D%E3%83%83%E3%82%AFbottleneck",
+          "decision": "維持案"
+        },
+        {
+          "title": "ビュー（View）",
+          "url": "/reference/glossary/#%E3%83%93%E3%83%A5%E3%83%BCview",
+          "decision": "維持案"
+        },
+        {
+          "title": "リファクタリング（Refactoring）",
+          "url": "/reference/glossary/#%E3%83%AA%E3%83%95%E3%82%A1%E3%82%AF%E3%82%BF%E3%83%AA%E3%83%B3%E3%82%B0refactoring",
+          "decision": "維持案"
+        },
+        {
+          "title": "SVG（Scalable Vector Graphics）",
+          "url": "/reference/glossary/#svgscalable-vector-graphics",
+          "decision": "維持案"
+        },
+        {
+          "title": "説明可能AI（Explainable AI／XAI）",
+          "url": "/reference/glossary/#%E8%AA%AC%E6%98%8E%E5%8F%AF%E8%83%BDaiexplainable-aixai",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIガバナンス（AI Governance）",
+          "url": "/reference/glossary/#ai%E3%82%AC%E3%83%90%E3%83%8A%E3%83%B3%E3%82%B9ai-governance",
+          "decision": "維持案"
+        },
+        {
+          "title": "品質保証（Quality Assurance／QA）",
+          "url": "/reference/glossary/#%E5%93%81%E8%B3%AA%E4%BF%9D%E8%A8%BCquality-assuranceqa",
+          "decision": "維持案"
+        },
+        {
+          "title": "Codex（コーデックス）",
+          "url": "/reference/glossary/#codex%E3%82%B3%E3%83%BC%E3%83%87%E3%83%83%E3%82%AF%E3%82%B9",
+          "decision": "維持案"
+        },
+        {
+          "title": "ChatGPT（チャットジーピーティー）",
+          "url": "/reference/glossary/#chatgpt%E3%83%81%E3%83%A3%E3%83%83%E3%83%88%E3%82%B8%E3%83%BC%E3%83%94%E3%83%BC%E3%83%86%E3%82%A3%E3%83%BC",
+          "decision": "維持案"
+        },
+        {
+          "title": "ステージング（Staging; ステージング環境）",
+          "url": "/reference/glossary/#%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B8%E3%83%B3%E3%82%B0staging-%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B8%E3%83%B3%E3%82%B0%E7%92%B0%E5%A2%83",
+          "decision": "維持案"
+        },
+        {
+          "title": "責任分界（Responsibility Boundary; 責任境界）",
+          "url": "/reference/glossary/#%E8%B2%AC%E4%BB%BB%E5%88%86%E7%95%8Cresponsibility-boundary-%E8%B2%AC%E4%BB%BB%E5%A2%83%E7%95%8C",
+          "decision": "維持案"
+        },
+        {
+          "title": "ZIP（ZIP Archive; ZIPファイル）",
+          "url": "/reference/glossary/#zipzip-archive-zip%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB",
+          "decision": "維持案"
+        }
+      ],
+      "coverageRate": null,
+      "reason": "用語単位の全専門語分母は未確定。自動使用証跡と独立定義の対応を掲載し、率100%は主張しない"
+    },
+    {
+      "id": "cases/asset-management-app-a-architecture/market-data",
+      "title": "03. 資産価格の取得方式",
+      "definitions": [
+        {
+          "title": "入力（Input）",
+          "url": "/reference/glossary/#%E6%83%85%E5%A0%B1%E3%81%A8%E6%A0%B9%E6%8B%A0",
+          "decision": "維持・補強候補"
+        },
+        {
+          "title": "API契約（API Contract）",
+          "url": "/reference/glossary/#api%E5%A5%91%E7%B4%84api-contract",
+          "decision": "維持案"
+        },
+        {
+          "title": "SVG（Scalable Vector Graphics）",
+          "url": "/reference/glossary/#svgscalable-vector-graphics",
+          "decision": "維持案"
+        },
+        {
+          "title": "API（Application Programming Interface）",
+          "url": "/reference/glossary/#apiapplication-programming-interface",
+          "decision": "維持案"
+        },
+        {
+          "title": "基準価額（Net Asset Value per Unit; NAV）",
+          "url": "/reference/glossary/#%E5%9F%BA%E6%BA%96%E4%BE%A1%E9%A1%8Dnet-asset-value-per-unit-nav",
+          "decision": "維持案"
+        },
+        {
+          "title": "資産評価（Asset Valuation）",
+          "url": "/reference/glossary/#%E8%B3%87%E7%94%A3%E8%A9%95%E4%BE%A1asset-valuation",
+          "decision": "維持案"
+        }
+      ],
+      "coverageRate": null,
+      "reason": "用語単位の全専門語分母は未確定。自動使用証跡と独立定義の対応を掲載し、率100%は主張しない"
+    },
+    {
+      "id": "cases/asset-management-app-a-architecture/requirements",
+      "title": "01. システム化の背景と対象範囲の定義",
+      "definitions": [
+        {
+          "title": "AI（人工知能）",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIシステム",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "方策／モデル",
+          "url": "/reference/glossary/#%E4%BC%BC%E3%81%A6%E3%81%84%E3%82%8B%E7%94%A8%E8%AA%9E%E3%82%92%E8%AA%AD%E3%81%BF%E5%88%86%E3%81%91%E3%82%8B",
+          "decision": "統合候補"
+        },
+        {
+          "title": "対象範囲（Scope／スコープ）",
+          "url": "/reference/glossary/#%E5%AF%BE%E8%B1%A1%E7%AF%84%E5%9B%B2scope%E3%82%B9%E3%82%B3%E3%83%BC%E3%83%97",
+          "decision": "維持案"
+        },
+        {
+          "title": "要求定義（Needs Definition）",
+          "url": "/reference/glossary/#%E8%A6%81%E6%B1%82%E5%AE%9A%E7%BE%A9needs-definition",
+          "decision": "維持案"
+        },
+        {
+          "title": "ビュー（View）",
+          "url": "/reference/glossary/#%E3%83%93%E3%83%A5%E3%83%BCview",
+          "decision": "維持案"
+        },
+        {
+          "title": "API契約（API Contract）",
+          "url": "/reference/glossary/#api%E5%A5%91%E7%B4%84api-contract",
+          "decision": "維持案"
+        },
+        {
+          "title": "SVG（Scalable Vector Graphics）",
+          "url": "/reference/glossary/#svgscalable-vector-graphics",
+          "decision": "維持案"
+        },
+        {
+          "title": "二相コミット（Two-phase Commit／2PC）",
+          "url": "/reference/glossary/#%E4%BA%8C%E7%9B%B8%E3%82%B3%E3%83%9F%E3%83%83%E3%83%88two-phase-commit2pc",
+          "decision": "維持案"
+        },
+        {
+          "title": "可用性（Availability）",
+          "url": "/reference/glossary/#%E5%8F%AF%E7%94%A8%E6%80%A7availability",
+          "decision": "維持案"
+        },
+        {
+          "title": "説明可能AI（Explainable AI／XAI）",
+          "url": "/reference/glossary/#%E8%AA%AC%E6%98%8E%E5%8F%AF%E8%83%BDaiexplainable-aixai",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIガバナンス（AI Governance）",
+          "url": "/reference/glossary/#ai%E3%82%AC%E3%83%90%E3%83%8A%E3%83%B3%E3%82%B9ai-governance",
+          "decision": "維持案"
+        },
+        {
+          "title": "ストレス試験（Stress Testing; ストレステスト）",
+          "url": "/reference/glossary/#%E3%82%B9%E3%83%88%E3%83%AC%E3%82%B9%E8%A9%A6%E9%A8%93stress-testing-%E3%82%B9%E3%83%88%E3%83%AC%E3%82%B9%E3%83%86%E3%82%B9%E3%83%88",
+          "decision": "維持案"
+        },
+        {
+          "title": "バックアップ（Backup）",
+          "url": "/reference/glossary/#%E3%83%90%E3%83%83%E3%82%AF%E3%82%A2%E3%83%83%E3%83%97backup",
+          "decision": "維持案"
+        },
+        {
+          "title": "API（Application Programming Interface）",
+          "url": "/reference/glossary/#apiapplication-programming-interface",
+          "decision": "維持案"
+        },
+        {
+          "title": "Codex（コーデックス）",
+          "url": "/reference/glossary/#codex%E3%82%B3%E3%83%BC%E3%83%87%E3%83%83%E3%82%AF%E3%82%B9",
+          "decision": "維持案"
+        },
+        {
+          "title": "Excel（Microsoft Excel）",
+          "url": "/reference/glossary/#excelmicrosoft-excel",
+          "decision": "維持案"
+        },
+        {
+          "title": "基準価額（Net Asset Value per Unit; NAV）",
+          "url": "/reference/glossary/#%E5%9F%BA%E6%BA%96%E4%BE%A1%E9%A1%8Dnet-asset-value-per-unit-nav",
+          "decision": "維持案"
+        },
+        {
+          "title": "リバランス（Rebalancing）",
+          "url": "/reference/glossary/#%E3%83%AA%E3%83%90%E3%83%A9%E3%83%B3%E3%82%B9rebalancing",
+          "decision": "維持案"
+        },
+        {
+          "title": "Windows（Microsoft Windows）",
+          "url": "/reference/glossary/#windowsmicrosoft-windows",
+          "decision": "維持案"
+        },
+        {
+          "title": "Android（アンドロイド）",
+          "url": "/reference/glossary/#android%E3%82%A2%E3%83%B3%E3%83%89%E3%83%AD%E3%82%A4%E3%83%89",
+          "decision": "維持案"
+        },
+        {
+          "title": "ChatGPT（チャットジーピーティー）",
+          "url": "/reference/glossary/#chatgpt%E3%83%81%E3%83%A3%E3%83%83%E3%83%88%E3%82%B8%E3%83%BC%E3%83%94%E3%83%BC%E3%83%86%E3%82%A3%E3%83%BC",
+          "decision": "維持案"
+        },
+        {
+          "title": "Windowsレジストリ（Windows Registry; レジストリ）",
+          "url": "/reference/glossary/#windows%E3%83%AC%E3%82%B8%E3%82%B9%E3%83%88%E3%83%AAwindows-registry-%E3%83%AC%E3%82%B8%E3%82%B9%E3%83%88%E3%83%AA",
+          "decision": "維持案"
+        },
+        {
+          "title": "資産評価（Asset Valuation）",
+          "url": "/reference/glossary/#%E8%B3%87%E7%94%A3%E8%A9%95%E4%BE%A1asset-valuation",
+          "decision": "維持案"
+        },
+        {
+          "title": "長期資産予測（Asset Projection）",
+          "url": "/reference/glossary/#%E9%95%B7%E6%9C%9F%E8%B3%87%E7%94%A3%E4%BA%88%E6%B8%ACasset-projection",
+          "decision": "維持案"
+        },
+        {
+          "title": "検証済み Verified",
+          "url": "/reference/responsibility-state-model/#%E6%88%90%E6%9E%9C%E7%89%A9%E3%81%AE%E7%8A%B6%E6%85%8B",
+          "decision": "維持案"
+        }
+      ],
+      "coverageRate": null,
+      "reason": "用語単位の全専門語分母は未確定。自動使用証跡と独立定義の対応を掲載し、率100%は主張しない"
+    },
+    {
+      "id": "cases/asset-management-app-a-architecture/review-and-quality",
+      "title": "07. レビュー方式と品質保証",
+      "definitions": [
+        {
+          "title": "AI（人工知能）",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIシステム",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "成果物（Artifact）",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "対象外（Out of Scope）",
+          "url": "/reference/glossary/#%E5%AF%BE%E8%B1%A1%E5%A4%96out-of-scope",
+          "decision": "維持案"
+        },
+        {
+          "title": "ビュー（View）",
+          "url": "/reference/glossary/#%E3%83%93%E3%83%A5%E3%83%BCview",
+          "decision": "維持案"
+        },
+        {
+          "title": "SVG（Scalable Vector Graphics）",
+          "url": "/reference/glossary/#svgscalable-vector-graphics",
+          "decision": "維持案"
+        },
+        {
+          "title": "説明可能AI（Explainable AI／XAI）",
+          "url": "/reference/glossary/#%E8%AA%AC%E6%98%8E%E5%8F%AF%E8%83%BDaiexplainable-aixai",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIガバナンス（AI Governance）",
+          "url": "/reference/glossary/#ai%E3%82%AC%E3%83%90%E3%83%8A%E3%83%B3%E3%82%B9ai-governance",
+          "decision": "維持案"
+        },
+        {
+          "title": "Codex（コーデックス）",
+          "url": "/reference/glossary/#codex%E3%82%B3%E3%83%BC%E3%83%87%E3%83%83%E3%82%AF%E3%82%B9",
+          "decision": "維持案"
+        },
+        {
+          "title": "ChatGPT（チャットジーピーティー）",
+          "url": "/reference/glossary/#chatgpt%E3%83%81%E3%83%A3%E3%83%83%E3%83%88%E3%82%B8%E3%83%BC%E3%83%94%E3%83%BC%E3%83%86%E3%82%A3%E3%83%BC",
+          "decision": "維持案"
+        },
+        {
+          "title": "ステージング（Staging; ステージング環境）",
+          "url": "/reference/glossary/#%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B8%E3%83%B3%E3%82%B0staging-%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B8%E3%83%B3%E3%82%B0%E7%92%B0%E5%A2%83",
+          "decision": "維持案"
+        },
+        {
+          "title": "ZIP（ZIP Archive; ZIPファイル）",
+          "url": "/reference/glossary/#zipzip-archive-zip%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB",
+          "decision": "維持案"
+        }
+      ],
+      "coverageRate": null,
+      "reason": "用語単位の全専門語分母は未確定。自動使用証跡と独立定義の対応を掲載し、率100%は主張しない"
+    },
+    {
+      "id": "cases/asset-management-app-a-architecture",
+      "title": "個人資産管理Webアプリの設計と開発 ― 低コスト・低保守負担を目指したシステム構築",
+      "definitions": [
+        {
+          "title": "AI（人工知能）",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIシステム",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "入力（Input）",
+          "url": "/reference/glossary/#%E6%83%85%E5%A0%B1%E3%81%A8%E6%A0%B9%E6%8B%A0",
+          "decision": "維持・補強候補"
+        },
+        {
+          "title": "対象範囲（Scope／スコープ）",
+          "url": "/reference/glossary/#%E5%AF%BE%E8%B1%A1%E7%AF%84%E5%9B%B2scope%E3%82%B9%E3%82%B3%E3%83%BC%E3%83%97",
+          "decision": "維持案"
+        },
+        {
+          "title": "対象外（Out of Scope）",
+          "url": "/reference/glossary/#%E5%AF%BE%E8%B1%A1%E5%A4%96out-of-scope",
+          "decision": "維持案"
+        },
+        {
+          "title": "ビュー（View）",
+          "url": "/reference/glossary/#%E3%83%93%E3%83%A5%E3%83%BCview",
+          "decision": "維持案"
+        },
+        {
+          "title": "説明可能AI（Explainable AI／XAI）",
+          "url": "/reference/glossary/#%E8%AA%AC%E6%98%8E%E5%8F%AF%E8%83%BDaiexplainable-aixai",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIガバナンス（AI Governance）",
+          "url": "/reference/glossary/#ai%E3%82%AC%E3%83%90%E3%83%8A%E3%83%B3%E3%82%B9ai-governance",
+          "decision": "維持案"
+        },
+        {
+          "title": "品質保証（Quality Assurance／QA）",
+          "url": "/reference/glossary/#%E5%93%81%E8%B3%AA%E4%BF%9D%E8%A8%BCquality-assuranceqa",
+          "decision": "維持案"
+        },
+        {
+          "title": "バックアップ（Backup）",
+          "url": "/reference/glossary/#%E3%83%90%E3%83%83%E3%82%AF%E3%82%A2%E3%83%83%E3%83%97backup",
+          "decision": "維持案"
+        },
+        {
+          "title": "Codex（コーデックス）",
+          "url": "/reference/glossary/#codex%E3%82%B3%E3%83%BC%E3%83%87%E3%83%83%E3%82%AF%E3%82%B9",
+          "decision": "維持案"
+        },
+        {
+          "title": "Excel（Microsoft Excel）",
+          "url": "/reference/glossary/#excelmicrosoft-excel",
+          "decision": "維持案"
+        },
+        {
+          "title": "ChatGPT（チャットジーピーティー）",
+          "url": "/reference/glossary/#chatgpt%E3%83%81%E3%83%A3%E3%83%83%E3%83%88%E3%82%B8%E3%83%BC%E3%83%94%E3%83%BC%E3%83%86%E3%82%A3%E3%83%BC",
+          "decision": "維持案"
+        }
+      ],
+      "coverageRate": null,
+      "reason": "用語単位の全専門語分母は未確定。自動使用証跡と独立定義の対応を掲載し、率100%は主張しない"
+    },
+    {
+      "id": "cases/customer-support-ai-dx/customer-experience",
+      "title": "06. 自己解決と有人対応をつなぐ顧客体験設計",
+      "definitions": [
+        {
+          "title": "AI（人工知能）",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIシステム",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "支持集合（Support）",
+          "url": "/reference/glossary/#%E6%94%AF%E6%8C%81%E9%9B%86%E5%90%88support",
+          "decision": "維持案"
+        },
+        {
+          "title": "デジタルトランスフォーメーション（Digital Transformation／DX）",
+          "url": "/reference/glossary/#%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E3%83%88%E3%83%A9%E3%83%B3%E3%82%B9%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3digital-transformationdx",
+          "decision": "維持案"
+        },
+        {
+          "title": "説明可能AI（Explainable AI／XAI）",
+          "url": "/reference/glossary/#%E8%AA%AC%E6%98%8E%E5%8F%AF%E8%83%BDaiexplainable-aixai",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIガバナンス（AI Governance）",
+          "url": "/reference/glossary/#ai%E3%82%AC%E3%83%90%E3%83%8A%E3%83%B3%E3%82%B9ai-governance",
+          "decision": "維持案"
+        },
+        {
+          "title": "品質保証（Quality Assurance／QA）",
+          "url": "/reference/glossary/#%E5%93%81%E8%B3%AA%E4%BF%9D%E8%A8%BCquality-assuranceqa",
+          "decision": "維持案"
+        },
+        {
+          "title": "自己解決（Self-service Resolution）",
+          "url": "/reference/glossary/#%E8%87%AA%E5%B7%B1%E8%A7%A3%E6%B1%BAself-service-resolution",
+          "decision": "維持案"
+        },
+        {
+          "title": "問い合わせ（Customer Inquiry; Inquiry）",
+          "url": "/reference/glossary/#%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9Bcustomer-inquiry-inquiry",
+          "decision": "維持案"
+        },
+        {
+          "title": "有人対応（Human-assisted Support）",
+          "url": "/reference/glossary/#%E6%9C%89%E4%BA%BA%E5%AF%BE%E5%BF%9Chuman-assisted-support",
+          "decision": "維持案"
+        },
+        {
+          "title": "引継ぎ（Handoff; ハンドオフ）",
+          "url": "/reference/glossary/#%E5%BC%95%E7%B6%99%E3%81%8Ehandoff-%E3%83%8F%E3%83%B3%E3%83%89%E3%82%AA%E3%83%95",
+          "decision": "維持案"
+        },
+        {
+          "title": "質問応答（Question Answering; QA）",
+          "url": "/reference/glossary/#%E8%B3%AA%E5%95%8F%E5%BF%9C%E7%AD%94question-answering-qa",
+          "decision": "維持案"
+        }
+      ],
+      "coverageRate": null,
+      "reason": "用語単位の全専門語分母は未確定。自動使用証跡と独立定義の対応を掲載し、率100%は主張しない"
+    },
+    {
+      "id": "cases/customer-support-ai-dx/design-principles",
+      "title": "11. 検索対象制御と回答許可の設計判断",
+      "definitions": [
+        {
+          "title": "AI（人工知能）",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIシステム",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "知識（Knowledge）",
+          "url": "/reference/glossary/#%E6%83%85%E5%A0%B1%E3%81%A8%E6%A0%B9%E6%8B%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "検索拡張生成（RAG）",
+          "url": "/reference/glossary/#%E6%83%85%E5%A0%B1%E3%81%A8%E6%A0%B9%E6%8B%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "人間参加型の制御（Human in the Loop; HITL）",
+          "url": "/reference/glossary/#%E6%A4%9C%E8%A8%BC%E3%81%A8%E5%88%B6%E5%BE%A1",
+          "decision": "維持案"
+        },
+        {
+          "title": "ユーザー体験（User Experience／UX）",
+          "url": "/reference/glossary/#%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E4%BD%93%E9%A8%93user-experienceux",
+          "decision": "維持案"
+        },
+        {
+          "title": "概念実証（Proof of Concept／PoC）",
+          "url": "/reference/glossary/#%E6%A6%82%E5%BF%B5%E5%AE%9F%E8%A8%BCproof-of-conceptpoc",
+          "decision": "維持案"
+        },
+        {
+          "title": "ビュー（View）",
+          "url": "/reference/glossary/#%E3%83%93%E3%83%A5%E3%83%BCview",
+          "decision": "維持案"
+        },
+        {
+          "title": "停止条件（Base Case）",
+          "url": "/reference/glossary/#%E5%81%9C%E6%AD%A2%E6%9D%A1%E4%BB%B6base-case",
+          "decision": "維持案"
+        },
+        {
+          "title": "ARIA（Accessible Rich Internet Applications）",
+          "url": "/reference/glossary/#ariaaccessible-rich-internet-applications",
+          "decision": "維持案"
+        },
+        {
+          "title": "脅威（Threat）",
+          "url": "/reference/glossary/#%E8%84%85%E5%A8%81threat",
+          "decision": "維持案"
+        },
+        {
+          "title": "脅威モデリング（Threat Modeling）",
+          "url": "/reference/glossary/#%E8%84%85%E5%A8%81%E3%83%A2%E3%83%87%E3%83%AA%E3%83%B3%E3%82%B0threat-modeling",
+          "decision": "維持案"
+        },
+        {
+          "title": "説明可能AI（Explainable AI／XAI）",
+          "url": "/reference/glossary/#%E8%AA%AC%E6%98%8E%E5%8F%AF%E8%83%BDaiexplainable-aixai",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIガバナンス（AI Governance）",
+          "url": "/reference/glossary/#ai%E3%82%AC%E3%83%90%E3%83%8A%E3%83%B3%E3%82%B9ai-governance",
+          "decision": "維持案"
+        },
+        {
+          "title": "品質保証（Quality Assurance／QA）",
+          "url": "/reference/glossary/#%E5%93%81%E8%B3%AA%E4%BF%9D%E8%A8%BCquality-assuranceqa",
+          "decision": "維持案"
+        },
+        {
+          "title": "メタデータ（Metadata）",
+          "url": "/reference/glossary/#%E3%83%A1%E3%82%BF%E3%83%87%E3%83%BC%E3%82%BFmetadata",
+          "decision": "維持案"
+        },
+        {
+          "title": "自己解決（Self-service Resolution）",
+          "url": "/reference/glossary/#%E8%87%AA%E5%B7%B1%E8%A7%A3%E6%B1%BAself-service-resolution",
+          "decision": "維持案"
+        },
+        {
+          "title": "問い合わせ（Customer Inquiry; Inquiry）",
+          "url": "/reference/glossary/#%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9Bcustomer-inquiry-inquiry",
+          "decision": "維持案"
+        },
+        {
+          "title": "検索対象制御（Retrieval Scope Control）",
+          "url": "/reference/glossary/#%E6%A4%9C%E7%B4%A2%E5%AF%BE%E8%B1%A1%E5%88%B6%E5%BE%A1retrieval-scope-control",
+          "decision": "維持案"
+        },
+        {
+          "title": "回答許可（Answer Authorization）",
+          "url": "/reference/glossary/#%E5%9B%9E%E7%AD%94%E8%A8%B1%E5%8F%AFanswer-authorization",
+          "decision": "維持案"
+        },
+        {
+          "title": "責任分界（Responsibility Boundary; 責任境界）",
+          "url": "/reference/glossary/#%E8%B2%AC%E4%BB%BB%E5%88%86%E7%95%8Cresponsibility-boundary-%E8%B2%AC%E4%BB%BB%E5%A2%83%E7%95%8C",
+          "decision": "維持案"
+        },
+        {
+          "title": "有人対応（Human-assisted Support）",
+          "url": "/reference/glossary/#%E6%9C%89%E4%BA%BA%E5%AF%BE%E5%BF%9Chuman-assisted-support",
+          "decision": "維持案"
+        },
+        {
+          "title": "質問応答（Question Answering; QA）",
+          "url": "/reference/glossary/#%E8%B3%AA%E5%95%8F%E5%BF%9C%E7%AD%94question-answering-qa",
+          "decision": "維持案"
+        },
+        {
+          "title": "適用条件（Applicability Conditions）",
+          "url": "/reference/glossary/#%E9%81%A9%E7%94%A8%E6%9D%A1%E4%BB%B6applicability-conditions",
+          "decision": "維持案"
+        },
+        {
+          "title": "周辺化とRAGの二段階モデル",
+          "url": "/reference/mathematical-reference/#%E5%91%A8%E8%BE%BA%E5%8C%96%E3%81%A8rag%E3%81%AE%E4%BA%8C%E6%AE%B5%E9%9A%8E%E3%83%A2%E3%83%87%E3%83%AB",
+          "decision": "維持案"
+        },
+        {
+          "title": "正答率（Correctness）",
+          "url": "/reference/evaluation-metrics/#%E5%9B%9E%E7%AD%94%E3%81%A8%E6%A0%B9%E6%8B%A0",
+          "decision": "維持案"
+        }
+      ],
+      "coverageRate": null,
+      "reason": "用語単位の全専門語分母は未確定。自動使用証跡と独立定義の対応を掲載し、率100%は主張しない"
+    },
+    {
+      "id": "cases/customer-support-ai-dx/executive-summary",
+      "title": "01. 顧客サポートの課題と設計範囲",
+      "definitions": [
+        {
+          "title": "AI（人工知能）",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIシステム",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "検索拡張生成（RAG）",
+          "url": "/reference/glossary/#%E6%83%85%E5%A0%B1%E3%81%A8%E6%A0%B9%E6%8B%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "スカラー・ベクトル・行列（Scalar, Vector, Matrix）",
+          "url": "/reference/glossary/#%E3%82%B9%E3%82%AB%E3%83%A9%E3%83%BC%E3%83%99%E3%82%AF%E3%83%88%E3%83%AB%E8%A1%8C%E5%88%97scalar-vector-matrix",
+          "decision": "維持案"
+        },
+        {
+          "title": "支持集合（Support）",
+          "url": "/reference/glossary/#%E6%94%AF%E6%8C%81%E9%9B%86%E5%90%88support",
+          "decision": "維持案"
+        },
+        {
+          "title": "デジタルトランスフォーメーション（Digital Transformation／DX）",
+          "url": "/reference/glossary/#%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E3%83%88%E3%83%A9%E3%83%B3%E3%82%B9%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3digital-transformationdx",
+          "decision": "維持案"
+        },
+        {
+          "title": "概念実証（Proof of Concept／PoC）",
+          "url": "/reference/glossary/#%E6%A6%82%E5%BF%B5%E5%AE%9F%E8%A8%BCproof-of-conceptpoc",
+          "decision": "維持案"
+        },
+        {
+          "title": "業務要求（Business Requirement）",
+          "url": "/reference/glossary/#%E6%A5%AD%E5%8B%99%E8%A6%81%E6%B1%82business-requirement",
+          "decision": "維持案"
+        },
+        {
+          "title": "説明可能AI（Explainable AI／XAI）",
+          "url": "/reference/glossary/#%E8%AA%AC%E6%98%8E%E5%8F%AF%E8%83%BDaiexplainable-aixai",
+          "decision": "維持案"
+        },
+        {
+          "title": "ベクトル検索（Vector Search）",
+          "url": "/reference/glossary/#%E3%83%99%E3%82%AF%E3%83%88%E3%83%AB%E6%A4%9C%E7%B4%A2vector-search",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIガバナンス（AI Governance）",
+          "url": "/reference/glossary/#ai%E3%82%AC%E3%83%90%E3%83%8A%E3%83%B3%E3%82%B9ai-governance",
+          "decision": "維持案"
+        },
+        {
+          "title": "品質保証（Quality Assurance／QA）",
+          "url": "/reference/glossary/#%E5%93%81%E8%B3%AA%E4%BF%9D%E8%A8%BCquality-assuranceqa",
+          "decision": "維持案"
+        },
+        {
+          "title": "メタデータ（Metadata）",
+          "url": "/reference/glossary/#%E3%83%A1%E3%82%BF%E3%83%87%E3%83%BC%E3%82%BFmetadata",
+          "decision": "維持案"
+        },
+        {
+          "title": "問い合わせ（Customer Inquiry; Inquiry）",
+          "url": "/reference/glossary/#%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9Bcustomer-inquiry-inquiry",
+          "decision": "維持案"
+        },
+        {
+          "title": "検索対象制御（Retrieval Scope Control）",
+          "url": "/reference/glossary/#%E6%A4%9C%E7%B4%A2%E5%AF%BE%E8%B1%A1%E5%88%B6%E5%BE%A1retrieval-scope-control",
+          "decision": "維持案"
+        },
+        {
+          "title": "責任分界（Responsibility Boundary; 責任境界）",
+          "url": "/reference/glossary/#%E8%B2%AC%E4%BB%BB%E5%88%86%E7%95%8Cresponsibility-boundary-%E8%B2%AC%E4%BB%BB%E5%A2%83%E7%95%8C",
+          "decision": "維持案"
+        },
+        {
+          "title": "有人対応（Human-assisted Support）",
+          "url": "/reference/glossary/#%E6%9C%89%E4%BA%BA%E5%AF%BE%E5%BF%9Chuman-assisted-support",
+          "decision": "維持案"
+        },
+        {
+          "title": "質問応答（Question Answering; QA）",
+          "url": "/reference/glossary/#%E8%B3%AA%E5%95%8F%E5%BF%9C%E7%AD%94question-answering-qa",
+          "decision": "維持案"
+        },
+        {
+          "title": "周辺化とRAGの二段階モデル",
+          "url": "/reference/mathematical-reference/#%E5%91%A8%E8%BE%BA%E5%8C%96%E3%81%A8rag%E3%81%AE%E4%BA%8C%E6%AE%B5%E9%9A%8E%E3%83%A2%E3%83%87%E3%83%AB",
+          "decision": "維持案"
+        }
+      ],
+      "coverageRate": null,
+      "reason": "用語単位の全専門語分母は未確定。自動使用証跡と独立定義の対応を掲載し、率100%は主張しない"
+    },
+    {
+      "id": "cases/customer-support-ai-dx/human-handoff",
+      "title": "05. 有人対応への引継ぎと責務分担",
+      "definitions": [
+        {
+          "title": "AI（人工知能）",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIシステム",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "支持集合（Support）",
+          "url": "/reference/glossary/#%E6%94%AF%E6%8C%81%E9%9B%86%E5%90%88support",
+          "decision": "維持案"
+        },
+        {
+          "title": "パケット（Packet）",
+          "url": "/reference/glossary/#%E3%83%91%E3%82%B1%E3%83%83%E3%83%88packet",
+          "decision": "維持案"
+        },
+        {
+          "title": "保存期間（Retention Period）",
+          "url": "/reference/glossary/#%E4%BF%9D%E5%AD%98%E6%9C%9F%E9%96%93retention-period",
+          "decision": "維持案"
+        },
+        {
+          "title": "説明可能AI（Explainable AI／XAI）",
+          "url": "/reference/glossary/#%E8%AA%AC%E6%98%8E%E5%8F%AF%E8%83%BDaiexplainable-aixai",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIガバナンス（AI Governance）",
+          "url": "/reference/glossary/#ai%E3%82%AC%E3%83%90%E3%83%8A%E3%83%B3%E3%82%B9ai-governance",
+          "decision": "維持案"
+        },
+        {
+          "title": "品質保証（Quality Assurance／QA）",
+          "url": "/reference/glossary/#%E5%93%81%E8%B3%AA%E4%BF%9D%E8%A8%BCquality-assuranceqa",
+          "decision": "維持案"
+        },
+        {
+          "title": "切り分け（Fault Isolation; 切分け）",
+          "url": "/reference/glossary/#%E5%88%87%E3%82%8A%E5%88%86%E3%81%91fault-isolation-%E5%88%87%E5%88%86%E3%81%91",
+          "decision": "維持案"
+        },
+        {
+          "title": "自己解決（Self-service Resolution）",
+          "url": "/reference/glossary/#%E8%87%AA%E5%B7%B1%E8%A7%A3%E6%B1%BAself-service-resolution",
+          "decision": "維持案"
+        },
+        {
+          "title": "問い合わせ（Customer Inquiry; Inquiry）",
+          "url": "/reference/glossary/#%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9Bcustomer-inquiry-inquiry",
+          "decision": "維持案"
+        },
+        {
+          "title": "引継ぎ（Handoff; ハンドオフ）",
+          "url": "/reference/glossary/#%E5%BC%95%E7%B6%99%E3%81%8Ehandoff-%E3%83%8F%E3%83%B3%E3%83%89%E3%82%AA%E3%83%95",
+          "decision": "維持案"
+        },
+        {
+          "title": "質問応答（Question Answering; QA）",
+          "url": "/reference/glossary/#%E8%B3%AA%E5%95%8F%E5%BF%9C%E7%AD%94question-answering-qa",
+          "decision": "維持案"
+        }
+      ],
+      "coverageRate": null,
+      "reason": "用語単位の全専門語分母は未確定。自動使用証跡と独立定義の対応を掲載し、率100%は主張しない"
+    },
+    {
+      "id": "cases/customer-support-ai-dx/knowledge-design",
+      "title": "08. RAG管理システムのアーキテクチャ",
+      "definitions": [
+        {
+          "title": "AI（人工知能）",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIシステム",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "指示（Instruction）",
+          "url": "/reference/glossary/#%E6%83%85%E5%A0%B1%E3%81%A8%E6%A0%B9%E6%8B%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "知識（Knowledge）",
+          "url": "/reference/glossary/#%E6%83%85%E5%A0%B1%E3%81%A8%E6%A0%B9%E6%8B%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "根拠（Evidence）",
+          "url": "/reference/glossary/#%E6%83%85%E5%A0%B1%E3%81%A8%E6%A0%B9%E6%8B%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "検索拡張生成（RAG）",
+          "url": "/reference/glossary/#%E6%83%85%E5%A0%B1%E3%81%A8%E6%A0%B9%E6%8B%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "スカラー・ベクトル・行列（Scalar, Vector, Matrix）",
+          "url": "/reference/glossary/#%E3%82%B9%E3%82%AB%E3%83%A9%E3%83%BC%E3%83%99%E3%82%AF%E3%83%88%E3%83%AB%E8%A1%8C%E5%88%97scalar-vector-matrix",
+          "decision": "維持案"
+        },
+        {
+          "title": "支持集合（Support）",
+          "url": "/reference/glossary/#%E6%94%AF%E6%8C%81%E9%9B%86%E5%90%88support",
+          "decision": "維持案"
+        },
+        {
+          "title": "コンテキスト（Context）",
+          "url": "/reference/glossary/#%E3%82%B3%E3%83%B3%E3%83%86%E3%82%AD%E3%82%B9%E3%83%88context",
+          "decision": "維持案"
+        },
+        {
+          "title": "デジタルトランスフォーメーション（Digital Transformation／DX）",
+          "url": "/reference/glossary/#%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E3%83%88%E3%83%A9%E3%83%B3%E3%82%B9%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3digital-transformationdx",
+          "decision": "維持案"
+        },
+        {
+          "title": "概念実証（Proof of Concept／PoC）",
+          "url": "/reference/glossary/#%E6%A6%82%E5%BF%B5%E5%AE%9F%E8%A8%BCproof-of-conceptpoc",
+          "decision": "維持案"
+        },
+        {
+          "title": "ビュー（View）",
+          "url": "/reference/glossary/#%E3%83%93%E3%83%A5%E3%83%BCview",
+          "decision": "維持案"
+        },
+        {
+          "title": "データベース（Database／DB）",
+          "url": "/reference/glossary/#%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%83%BC%E3%82%B9databasedb",
+          "decision": "維持案"
+        },
+        {
+          "title": "ARIA（Accessible Rich Internet Applications）",
+          "url": "/reference/glossary/#ariaaccessible-rich-internet-applications",
+          "decision": "維持案"
+        },
+        {
+          "title": "説明可能AI（Explainable AI／XAI）",
+          "url": "/reference/glossary/#%E8%AA%AC%E6%98%8E%E5%8F%AF%E8%83%BDaiexplainable-aixai",
+          "decision": "維持案"
+        },
+        {
+          "title": "ベクトル検索（Vector Search）",
+          "url": "/reference/glossary/#%E3%83%99%E3%82%AF%E3%83%88%E3%83%AB%E6%A4%9C%E7%B4%A2vector-search",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIガバナンス（AI Governance）",
+          "url": "/reference/glossary/#ai%E3%82%AC%E3%83%90%E3%83%8A%E3%83%B3%E3%82%B9ai-governance",
+          "decision": "維持案"
+        },
+        {
+          "title": "品質保証（Quality Assurance／QA）",
+          "url": "/reference/glossary/#%E5%93%81%E8%B3%AA%E4%BF%9D%E8%A8%BCquality-assuranceqa",
+          "decision": "維持案"
+        },
+        {
+          "title": "メタデータ（Metadata）",
+          "url": "/reference/glossary/#%E3%83%A1%E3%82%BF%E3%83%87%E3%83%BC%E3%82%BFmetadata",
+          "decision": "維持案"
+        },
+        {
+          "title": "回答許可（Answer Authorization）",
+          "url": "/reference/glossary/#%E5%9B%9E%E7%AD%94%E8%A8%B1%E5%8F%AFanswer-authorization",
+          "decision": "維持案"
+        },
+        {
+          "title": "引継ぎ（Handoff; ハンドオフ）",
+          "url": "/reference/glossary/#%E5%BC%95%E7%B6%99%E3%81%8Ehandoff-%E3%83%8F%E3%83%B3%E3%83%89%E3%82%AA%E3%83%95",
+          "decision": "維持案"
+        },
+        {
+          "title": "質問応答（Question Answering; QA）",
+          "url": "/reference/glossary/#%E8%B3%AA%E5%95%8F%E5%BF%9C%E7%AD%94question-answering-qa",
+          "decision": "維持案"
+        },
+        {
+          "title": "適用条件（Applicability Conditions）",
+          "url": "/reference/glossary/#%E9%81%A9%E7%94%A8%E6%9D%A1%E4%BB%B6applicability-conditions",
+          "decision": "維持案"
+        },
+        {
+          "title": "周辺化とRAGの二段階モデル",
+          "url": "/reference/mathematical-reference/#%E5%91%A8%E8%BE%BA%E5%8C%96%E3%81%A8rag%E3%81%AE%E4%BA%8C%E6%AE%B5%E9%9A%8E%E3%83%A2%E3%83%87%E3%83%AB",
+          "decision": "維持案"
+        }
+      ],
+      "coverageRate": null,
+      "reason": "用語単位の全専門語分母は未確定。自動使用証跡と独立定義の対応を掲載し、率100%は主張しない"
+    },
+    {
+      "id": "cases/customer-support-ai-dx/poc-effect-evaluation",
+      "title": "07. 第1回PoCの課題分析",
+      "definitions": [
+        {
+          "title": "AI（人工知能）",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIシステム",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "検索拡張生成（RAG）",
+          "url": "/reference/glossary/#%E6%83%85%E5%A0%B1%E3%81%A8%E6%A0%B9%E6%8B%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "スカラー・ベクトル・行列（Scalar, Vector, Matrix）",
+          "url": "/reference/glossary/#%E3%82%B9%E3%82%AB%E3%83%A9%E3%83%BC%E3%83%99%E3%82%AF%E3%83%88%E3%83%AB%E8%A1%8C%E5%88%97scalar-vector-matrix",
+          "decision": "維持案"
+        },
+        {
+          "title": "支持集合（Support）",
+          "url": "/reference/glossary/#%E6%94%AF%E6%8C%81%E9%9B%86%E5%90%88support",
+          "decision": "維持案"
+        },
+        {
+          "title": "デジタルトランスフォーメーション（Digital Transformation／DX）",
+          "url": "/reference/glossary/#%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E3%83%88%E3%83%A9%E3%83%B3%E3%82%B9%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3digital-transformationdx",
+          "decision": "維持案"
+        },
+        {
+          "title": "概念実証（Proof of Concept／PoC）",
+          "url": "/reference/glossary/#%E6%A6%82%E5%BF%B5%E5%AE%9F%E8%A8%BCproof-of-conceptpoc",
+          "decision": "維持案"
+        },
+        {
+          "title": "ARIA（Accessible Rich Internet Applications）",
+          "url": "/reference/glossary/#ariaaccessible-rich-internet-applications",
+          "decision": "維持案"
+        },
+        {
+          "title": "説明可能AI（Explainable AI／XAI）",
+          "url": "/reference/glossary/#%E8%AA%AC%E6%98%8E%E5%8F%AF%E8%83%BDaiexplainable-aixai",
+          "decision": "維持案"
+        },
+        {
+          "title": "ベクトル検索（Vector Search）",
+          "url": "/reference/glossary/#%E3%83%99%E3%82%AF%E3%83%88%E3%83%AB%E6%A4%9C%E7%B4%A2vector-search",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIガバナンス（AI Governance）",
+          "url": "/reference/glossary/#ai%E3%82%AC%E3%83%90%E3%83%8A%E3%83%B3%E3%82%B9ai-governance",
+          "decision": "維持案"
+        },
+        {
+          "title": "品質保証（Quality Assurance／QA）",
+          "url": "/reference/glossary/#%E5%93%81%E8%B3%AA%E4%BF%9D%E8%A8%BCquality-assuranceqa",
+          "decision": "維持案"
+        },
+        {
+          "title": "メタデータ（Metadata）",
+          "url": "/reference/glossary/#%E3%83%A1%E3%82%BF%E3%83%87%E3%83%BC%E3%82%BFmetadata",
+          "decision": "維持案"
+        },
+        {
+          "title": "問い合わせ（Customer Inquiry; Inquiry）",
+          "url": "/reference/glossary/#%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9Bcustomer-inquiry-inquiry",
+          "decision": "維持案"
+        },
+        {
+          "title": "回答許可（Answer Authorization）",
+          "url": "/reference/glossary/#%E5%9B%9E%E7%AD%94%E8%A8%B1%E5%8F%AFanswer-authorization",
+          "decision": "維持案"
+        },
+        {
+          "title": "質問応答（Question Answering; QA）",
+          "url": "/reference/glossary/#%E8%B3%AA%E5%95%8F%E5%BF%9C%E7%AD%94question-answering-qa",
+          "decision": "維持案"
+        },
+        {
+          "title": "適用条件（Applicability Conditions）",
+          "url": "/reference/glossary/#%E9%81%A9%E7%94%A8%E6%9D%A1%E4%BB%B6applicability-conditions",
+          "decision": "維持案"
+        },
+        {
+          "title": "周辺化とRAGの二段階モデル",
+          "url": "/reference/mathematical-reference/#%E5%91%A8%E8%BE%BA%E5%8C%96%E3%81%A8rag%E3%81%AE%E4%BA%8C%E6%AE%B5%E9%9A%8E%E3%83%A2%E3%83%87%E3%83%AB",
+          "decision": "維持案"
+        },
+        {
+          "title": "正答率（Correctness）",
+          "url": "/reference/evaluation-metrics/#%E5%9B%9E%E7%AD%94%E3%81%A8%E6%A0%B9%E6%8B%A0",
+          "decision": "維持案"
+        }
+      ],
+      "coverageRate": null,
+      "reason": "用語単位の全専門語分母は未確定。自動使用証跡と独立定義の対応を掲載し、率100%は主張しない"
+    },
+    {
+      "id": "cases/customer-support-ai-dx/poc-evaluation",
+      "title": "04. 第1回PoC：初期方式の評価",
+      "definitions": [
+        {
+          "title": "AI（人工知能）",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIシステム",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "検索拡張生成（RAG）",
+          "url": "/reference/glossary/#%E6%83%85%E5%A0%B1%E3%81%A8%E6%A0%B9%E6%8B%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "スカラー・ベクトル・行列（Scalar, Vector, Matrix）",
+          "url": "/reference/glossary/#%E3%82%B9%E3%82%AB%E3%83%A9%E3%83%BC%E3%83%99%E3%82%AF%E3%83%88%E3%83%AB%E8%A1%8C%E5%88%97scalar-vector-matrix",
+          "decision": "維持案"
+        },
+        {
+          "title": "支持集合（Support）",
+          "url": "/reference/glossary/#%E6%94%AF%E6%8C%81%E9%9B%86%E5%90%88support",
+          "decision": "維持案"
+        },
+        {
+          "title": "デジタルトランスフォーメーション（Digital Transformation／DX）",
+          "url": "/reference/glossary/#%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E3%83%88%E3%83%A9%E3%83%B3%E3%82%B9%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3digital-transformationdx",
+          "decision": "維持案"
+        },
+        {
+          "title": "概念実証（Proof of Concept／PoC）",
+          "url": "/reference/glossary/#%E6%A6%82%E5%BF%B5%E5%AE%9F%E8%A8%BCproof-of-conceptpoc",
+          "decision": "維持案"
+        },
+        {
+          "title": "ARIA（Accessible Rich Internet Applications）",
+          "url": "/reference/glossary/#ariaaccessible-rich-internet-applications",
+          "decision": "維持案"
+        },
+        {
+          "title": "説明可能AI（Explainable AI／XAI）",
+          "url": "/reference/glossary/#%E8%AA%AC%E6%98%8E%E5%8F%AF%E8%83%BDaiexplainable-aixai",
+          "decision": "維持案"
+        },
+        {
+          "title": "ベクトル検索（Vector Search）",
+          "url": "/reference/glossary/#%E3%83%99%E3%82%AF%E3%83%88%E3%83%AB%E6%A4%9C%E7%B4%A2vector-search",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIガバナンス（AI Governance）",
+          "url": "/reference/glossary/#ai%E3%82%AC%E3%83%90%E3%83%8A%E3%83%B3%E3%82%B9ai-governance",
+          "decision": "維持案"
+        },
+        {
+          "title": "メタデータ（Metadata）",
+          "url": "/reference/glossary/#%E3%83%A1%E3%82%BF%E3%83%87%E3%83%BC%E3%82%BFmetadata",
+          "decision": "維持案"
+        },
+        {
+          "title": "周辺化とRAGの二段階モデル",
+          "url": "/reference/mathematical-reference/#%E5%91%A8%E8%BE%BA%E5%8C%96%E3%81%A8rag%E3%81%AE%E4%BA%8C%E6%AE%B5%E9%9A%8E%E3%83%A2%E3%83%87%E3%83%AB",
+          "decision": "維持案"
+        },
+        {
+          "title": "正答率（Correctness）",
+          "url": "/reference/evaluation-metrics/#%E5%9B%9E%E7%AD%94%E3%81%A8%E6%A0%B9%E6%8B%A0",
+          "decision": "維持案"
+        }
+      ],
+      "coverageRate": null,
+      "reason": "用語単位の全専門語分母は未確定。自動使用証跡と独立定義の対応を掲載し、率100%は主張しない"
+    },
+    {
+      "id": "cases/customer-support-ai-dx/poc-metadata-improvement",
+      "title": "10. 第2回PoC：改善方式の評価",
+      "definitions": [
+        {
+          "title": "AI（人工知能）",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIシステム",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "知識（Knowledge）",
+          "url": "/reference/glossary/#%E6%83%85%E5%A0%B1%E3%81%A8%E6%A0%B9%E6%8B%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "検索拡張生成（RAG）",
+          "url": "/reference/glossary/#%E6%83%85%E5%A0%B1%E3%81%A8%E6%A0%B9%E6%8B%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "支持集合（Support）",
+          "url": "/reference/glossary/#%E6%94%AF%E6%8C%81%E9%9B%86%E5%90%88support",
+          "decision": "維持案"
+        },
+        {
+          "title": "デジタルトランスフォーメーション（Digital Transformation／DX）",
+          "url": "/reference/glossary/#%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E3%83%88%E3%83%A9%E3%83%B3%E3%82%B9%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3digital-transformationdx",
+          "decision": "維持案"
+        },
+        {
+          "title": "概念実証（Proof of Concept／PoC）",
+          "url": "/reference/glossary/#%E6%A6%82%E5%BF%B5%E5%AE%9F%E8%A8%BCproof-of-conceptpoc",
+          "decision": "維持案"
+        },
+        {
+          "title": "ARIA（Accessible Rich Internet Applications）",
+          "url": "/reference/glossary/#ariaaccessible-rich-internet-applications",
+          "decision": "維持案"
+        },
+        {
+          "title": "説明可能AI（Explainable AI／XAI）",
+          "url": "/reference/glossary/#%E8%AA%AC%E6%98%8E%E5%8F%AF%E8%83%BDaiexplainable-aixai",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIガバナンス（AI Governance）",
+          "url": "/reference/glossary/#ai%E3%82%AC%E3%83%90%E3%83%8A%E3%83%B3%E3%82%B9ai-governance",
+          "decision": "維持案"
+        },
+        {
+          "title": "メタデータ（Metadata）",
+          "url": "/reference/glossary/#%E3%83%A1%E3%82%BF%E3%83%87%E3%83%BC%E3%82%BFmetadata",
+          "decision": "維持案"
+        },
+        {
+          "title": "エスカレーション（Escalation）",
+          "url": "/reference/glossary/#%E3%82%A8%E3%82%B9%E3%82%AB%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3escalation",
+          "decision": "維持案"
+        },
+        {
+          "title": "自己解決（Self-service Resolution）",
+          "url": "/reference/glossary/#%E8%87%AA%E5%B7%B1%E8%A7%A3%E6%B1%BAself-service-resolution",
+          "decision": "維持案"
+        },
+        {
+          "title": "問い合わせ（Customer Inquiry; Inquiry）",
+          "url": "/reference/glossary/#%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9Bcustomer-inquiry-inquiry",
+          "decision": "維持案"
+        },
+        {
+          "title": "検索対象制御（Retrieval Scope Control）",
+          "url": "/reference/glossary/#%E6%A4%9C%E7%B4%A2%E5%AF%BE%E8%B1%A1%E5%88%B6%E5%BE%A1retrieval-scope-control",
+          "decision": "維持案"
+        },
+        {
+          "title": "回答許可（Answer Authorization）",
+          "url": "/reference/glossary/#%E5%9B%9E%E7%AD%94%E8%A8%B1%E5%8F%AFanswer-authorization",
+          "decision": "維持案"
+        },
+        {
+          "title": "有人対応（Human-assisted Support）",
+          "url": "/reference/glossary/#%E6%9C%89%E4%BA%BA%E5%AF%BE%E5%BF%9Chuman-assisted-support",
+          "decision": "維持案"
+        },
+        {
+          "title": "引継ぎ（Handoff; ハンドオフ）",
+          "url": "/reference/glossary/#%E5%BC%95%E7%B6%99%E3%81%8Ehandoff-%E3%83%8F%E3%83%B3%E3%83%89%E3%82%AA%E3%83%95",
+          "decision": "維持案"
+        },
+        {
+          "title": "適用条件（Applicability Conditions）",
+          "url": "/reference/glossary/#%E9%81%A9%E7%94%A8%E6%9D%A1%E4%BB%B6applicability-conditions",
+          "decision": "維持案"
+        },
+        {
+          "title": "自己解決率（Self-service Resolution Rate）",
+          "url": "/reference/glossary/#%E8%87%AA%E5%B7%B1%E8%A7%A3%E6%B1%BA%E7%8E%87self-service-resolution-rate",
+          "decision": "維持案"
+        },
+        {
+          "title": "パーセントポイント（Percentage Point; 百分率の差）",
+          "url": "/reference/glossary/#%E3%83%91%E3%83%BC%E3%82%BB%E3%83%B3%E3%83%88%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88percentage-point-%E7%99%BE%E5%88%86%E7%8E%87%E3%81%AE%E5%B7%AE",
+          "decision": "維持案"
+        },
+        {
+          "title": "周辺化とRAGの二段階モデル",
+          "url": "/reference/mathematical-reference/#%E5%91%A8%E8%BE%BA%E5%8C%96%E3%81%A8rag%E3%81%AE%E4%BA%8C%E6%AE%B5%E9%9A%8E%E3%83%A2%E3%83%87%E3%83%AB",
+          "decision": "維持案"
+        },
+        {
+          "title": "正答率（Correctness）",
+          "url": "/reference/evaluation-metrics/#%E5%9B%9E%E7%AD%94%E3%81%A8%E6%A0%B9%E6%8B%A0",
+          "decision": "維持案"
+        }
+      ],
+      "coverageRate": null,
+      "reason": "用語単位の全専門語分母は未確定。自動使用証跡と独立定義の対応を掲載し、率100%は主張しない"
+    },
+    {
+      "id": "cases/customer-support-ai-dx/responsibility-boundary",
+      "title": "03. 何をAIに任せ、何を人間に残したか",
+      "definitions": [
+        {
+          "title": "AI（人工知能）",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIシステム",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "知識（Knowledge）",
+          "url": "/reference/glossary/#%E6%83%85%E5%A0%B1%E3%81%A8%E6%A0%B9%E6%8B%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "検索拡張生成（RAG）",
+          "url": "/reference/glossary/#%E6%83%85%E5%A0%B1%E3%81%A8%E6%A0%B9%E6%8B%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "スカラー・ベクトル・行列（Scalar, Vector, Matrix）",
+          "url": "/reference/glossary/#%E3%82%B9%E3%82%AB%E3%83%A9%E3%83%BC%E3%83%99%E3%82%AF%E3%83%88%E3%83%AB%E8%A1%8C%E5%88%97scalar-vector-matrix",
+          "decision": "維持案"
+        },
+        {
+          "title": "支持集合（Support）",
+          "url": "/reference/glossary/#%E6%94%AF%E6%8C%81%E9%9B%86%E5%90%88support",
+          "decision": "維持案"
+        },
+        {
+          "title": "デジタルトランスフォーメーション（Digital Transformation／DX）",
+          "url": "/reference/glossary/#%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E3%83%88%E3%83%A9%E3%83%B3%E3%82%B9%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3digital-transformationdx",
+          "decision": "維持案"
+        },
+        {
+          "title": "概念実証（Proof of Concept／PoC）",
+          "url": "/reference/glossary/#%E6%A6%82%E5%BF%B5%E5%AE%9F%E8%A8%BCproof-of-conceptpoc",
+          "decision": "維持案"
+        },
+        {
+          "title": "API契約（API Contract）",
+          "url": "/reference/glossary/#api%E5%A5%91%E7%B4%84api-contract",
+          "decision": "維持案"
+        },
+        {
+          "title": "説明可能AI（Explainable AI／XAI）",
+          "url": "/reference/glossary/#%E8%AA%AC%E6%98%8E%E5%8F%AF%E8%83%BDaiexplainable-aixai",
+          "decision": "維持案"
+        },
+        {
+          "title": "ベクトル検索（Vector Search）",
+          "url": "/reference/glossary/#%E3%83%99%E3%82%AF%E3%83%88%E3%83%AB%E6%A4%9C%E7%B4%A2vector-search",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIガバナンス（AI Governance）",
+          "url": "/reference/glossary/#ai%E3%82%AC%E3%83%90%E3%83%8A%E3%83%B3%E3%82%B9ai-governance",
+          "decision": "維持案"
+        },
+        {
+          "title": "品質保証（Quality Assurance／QA）",
+          "url": "/reference/glossary/#%E5%93%81%E8%B3%AA%E4%BF%9D%E8%A8%BCquality-assuranceqa",
+          "decision": "維持案"
+        },
+        {
+          "title": "メタデータ（Metadata）",
+          "url": "/reference/glossary/#%E3%83%A1%E3%82%BF%E3%83%87%E3%83%BC%E3%82%BFmetadata",
+          "decision": "維持案"
+        },
+        {
+          "title": "自動化率（Automation Rate）",
+          "url": "/reference/glossary/#%E8%87%AA%E5%8B%95%E5%8C%96%E7%8E%87automation-rate",
+          "decision": "維持案"
+        },
+        {
+          "title": "API（Application Programming Interface）",
+          "url": "/reference/glossary/#apiapplication-programming-interface",
+          "decision": "維持案"
+        },
+        {
+          "title": "問い合わせ（Customer Inquiry; Inquiry）",
+          "url": "/reference/glossary/#%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9Bcustomer-inquiry-inquiry",
+          "decision": "維持案"
+        },
+        {
+          "title": "検索対象制御（Retrieval Scope Control）",
+          "url": "/reference/glossary/#%E6%A4%9C%E7%B4%A2%E5%AF%BE%E8%B1%A1%E5%88%B6%E5%BE%A1retrieval-scope-control",
+          "decision": "維持案"
+        },
+        {
+          "title": "責任分界（Responsibility Boundary; 責任境界）",
+          "url": "/reference/glossary/#%E8%B2%AC%E4%BB%BB%E5%88%86%E7%95%8Cresponsibility-boundary-%E8%B2%AC%E4%BB%BB%E5%A2%83%E7%95%8C",
+          "decision": "維持案"
+        },
+        {
+          "title": "引継ぎ（Handoff; ハンドオフ）",
+          "url": "/reference/glossary/#%E5%BC%95%E7%B6%99%E3%81%8Ehandoff-%E3%83%8F%E3%83%B3%E3%83%89%E3%82%AA%E3%83%95",
+          "decision": "維持案"
+        },
+        {
+          "title": "質問応答（Question Answering; QA）",
+          "url": "/reference/glossary/#%E8%B3%AA%E5%95%8F%E5%BF%9C%E7%AD%94question-answering-qa",
+          "decision": "維持案"
+        },
+        {
+          "title": "周辺化とRAGの二段階モデル",
+          "url": "/reference/mathematical-reference/#%E5%91%A8%E8%BE%BA%E5%8C%96%E3%81%A8rag%E3%81%AE%E4%BA%8C%E6%AE%B5%E9%9A%8E%E3%83%A2%E3%83%87%E3%83%AB",
+          "decision": "維持案"
+        }
+      ],
+      "coverageRate": null,
+      "reason": "用語単位の全専門語分母は未確定。自動使用証跡と独立定義の対応を掲載し、率100%は主張しない"
+    },
+    {
+      "id": "cases/customer-support-ai-dx/stopping-conditions",
+      "title": "09. メタデータ管理方式の設計",
+      "definitions": [
+        {
+          "title": "AI（人工知能）",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIシステム",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "人間参加型の制御（Human in the Loop; HITL）",
+          "url": "/reference/glossary/#%E6%A4%9C%E8%A8%BC%E3%81%A8%E5%88%B6%E5%BE%A1",
+          "decision": "維持案"
+        },
+        {
+          "title": "支持集合（Support）",
+          "url": "/reference/glossary/#%E6%94%AF%E6%8C%81%E9%9B%86%E5%90%88support",
+          "decision": "維持案"
+        },
+        {
+          "title": "状態（State）",
+          "url": "/reference/glossary/#%E7%8A%B6%E6%85%8Bstate",
+          "decision": "維持案"
+        },
+        {
+          "title": "状態遷移（State Transition）",
+          "url": "/reference/glossary/#%E7%8A%B6%E6%85%8B%E9%81%B7%E7%A7%BBstate-transition",
+          "decision": "維持案"
+        },
+        {
+          "title": "デジタルトランスフォーメーション（Digital Transformation／DX）",
+          "url": "/reference/glossary/#%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E3%83%88%E3%83%A9%E3%83%B3%E3%82%B9%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3digital-transformationdx",
+          "decision": "維持案"
+        },
+        {
+          "title": "ビュー（View）",
+          "url": "/reference/glossary/#%E3%83%93%E3%83%A5%E3%83%BCview",
+          "decision": "維持案"
+        },
+        {
+          "title": "停止条件（Base Case）",
+          "url": "/reference/glossary/#%E5%81%9C%E6%AD%A2%E6%9D%A1%E4%BB%B6base-case",
+          "decision": "維持案"
+        },
+        {
+          "title": "データベース（Database／DB）",
+          "url": "/reference/glossary/#%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%83%BC%E3%82%B9databasedb",
+          "decision": "維持案"
+        },
+        {
+          "title": "ARIA（Accessible Rich Internet Applications）",
+          "url": "/reference/glossary/#ariaaccessible-rich-internet-applications",
+          "decision": "維持案"
+        },
+        {
+          "title": "説明可能AI（Explainable AI／XAI）",
+          "url": "/reference/glossary/#%E8%AA%AC%E6%98%8E%E5%8F%AF%E8%83%BDaiexplainable-aixai",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIガバナンス（AI Governance）",
+          "url": "/reference/glossary/#ai%E3%82%AC%E3%83%90%E3%83%8A%E3%83%B3%E3%82%B9ai-governance",
+          "decision": "維持案"
+        },
+        {
+          "title": "フェイルセーフ（Fail-safe）",
+          "url": "/reference/glossary/#%E3%83%95%E3%82%A7%E3%82%A4%E3%83%AB%E3%82%BB%E3%83%BC%E3%83%95fail-safe",
+          "decision": "維持案"
+        },
+        {
+          "title": "メタデータ（Metadata）",
+          "url": "/reference/glossary/#%E3%83%A1%E3%82%BF%E3%83%87%E3%83%BC%E3%82%BFmetadata",
+          "decision": "維持案"
+        },
+        {
+          "title": "問い合わせ（Customer Inquiry; Inquiry）",
+          "url": "/reference/glossary/#%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9Bcustomer-inquiry-inquiry",
+          "decision": "維持案"
+        },
+        {
+          "title": "回答許可（Answer Authorization）",
+          "url": "/reference/glossary/#%E5%9B%9E%E7%AD%94%E8%A8%B1%E5%8F%AFanswer-authorization",
+          "decision": "維持案"
+        },
+        {
+          "title": "責任分界（Responsibility Boundary; 責任境界）",
+          "url": "/reference/glossary/#%E8%B2%AC%E4%BB%BB%E5%88%86%E7%95%8Cresponsibility-boundary-%E8%B2%AC%E4%BB%BB%E5%A2%83%E7%95%8C",
+          "decision": "維持案"
+        },
+        {
+          "title": "有人対応（Human-assisted Support）",
+          "url": "/reference/glossary/#%E6%9C%89%E4%BA%BA%E5%AF%BE%E5%BF%9Chuman-assisted-support",
+          "decision": "維持案"
+        },
+        {
+          "title": "引継ぎ（Handoff; ハンドオフ）",
+          "url": "/reference/glossary/#%E5%BC%95%E7%B6%99%E3%81%8Ehandoff-%E3%83%8F%E3%83%B3%E3%83%89%E3%82%AA%E3%83%95",
+          "decision": "維持案"
+        },
+        {
+          "title": "適用条件（Applicability Conditions）",
+          "url": "/reference/glossary/#%E9%81%A9%E7%94%A8%E6%9D%A1%E4%BB%B6applicability-conditions",
+          "decision": "維持案"
+        },
+        {
+          "title": "Aˉ（状態遷移）",
+          "url": "/reference/mathematical-reference/#%E7%8A%B6%E6%85%8B%E7%A9%BA%E9%96%93%E3%83%A2%E3%83%87%E3%83%AB",
+          "decision": "維持案"
+        },
+        {
+          "title": "承認済み Approved",
+          "url": "/reference/responsibility-state-model/#%E6%88%90%E6%9E%9C%E7%89%A9%E3%81%AE%E7%8A%B6%E6%85%8B",
+          "decision": "維持案"
+        }
+      ],
+      "coverageRate": null,
+      "reason": "用語単位の全専門語分母は未確定。自動使用証跡と独立定義の対応を掲載し、率100%は主張しない"
+    },
+    {
+      "id": "cases/customer-support-ai-dx/why-ai",
+      "title": "02. 業務要求と方式選定",
+      "definitions": [
+        {
+          "title": "AI（人工知能）",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIシステム",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "検索拡張生成（RAG）",
+          "url": "/reference/glossary/#%E6%83%85%E5%A0%B1%E3%81%A8%E6%A0%B9%E6%8B%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "支持集合（Support）",
+          "url": "/reference/glossary/#%E6%94%AF%E6%8C%81%E9%9B%86%E5%90%88support",
+          "decision": "維持案"
+        },
+        {
+          "title": "業務要求（Business Requirement）",
+          "url": "/reference/glossary/#%E6%A5%AD%E5%8B%99%E8%A6%81%E6%B1%82business-requirement",
+          "decision": "維持案"
+        },
+        {
+          "title": "オペレーティングシステム（Operating System／OS）",
+          "url": "/reference/glossary/#%E3%82%AA%E3%83%9A%E3%83%AC%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0operating-systemos",
+          "decision": "維持案"
+        },
+        {
+          "title": "説明可能AI（Explainable AI／XAI）",
+          "url": "/reference/glossary/#%E8%AA%AC%E6%98%8E%E5%8F%AF%E8%83%BDaiexplainable-aixai",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIガバナンス（AI Governance）",
+          "url": "/reference/glossary/#ai%E3%82%AC%E3%83%90%E3%83%8A%E3%83%B3%E3%82%B9ai-governance",
+          "decision": "維持案"
+        },
+        {
+          "title": "品質保証（Quality Assurance／QA）",
+          "url": "/reference/glossary/#%E5%93%81%E8%B3%AA%E4%BF%9D%E8%A8%BCquality-assuranceqa",
+          "decision": "維持案"
+        },
+        {
+          "title": "切り分け（Fault Isolation; 切分け）",
+          "url": "/reference/glossary/#%E5%88%87%E3%82%8A%E5%88%86%E3%81%91fault-isolation-%E5%88%87%E5%88%86%E3%81%91",
+          "decision": "維持案"
+        },
+        {
+          "title": "自己解決（Self-service Resolution）",
+          "url": "/reference/glossary/#%E8%87%AA%E5%B7%B1%E8%A7%A3%E6%B1%BAself-service-resolution",
+          "decision": "維持案"
+        },
+        {
+          "title": "顧客サポート（Customer Support; カスタマーサポート）",
+          "url": "/reference/glossary/#%E9%A1%A7%E5%AE%A2%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88customer-support-%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%9E%E3%83%BC%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88",
+          "decision": "維持案"
+        },
+        {
+          "title": "問い合わせ（Customer Inquiry; Inquiry）",
+          "url": "/reference/glossary/#%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9Bcustomer-inquiry-inquiry",
+          "decision": "維持案"
+        },
+        {
+          "title": "有人対応（Human-assisted Support）",
+          "url": "/reference/glossary/#%E6%9C%89%E4%BA%BA%E5%AF%BE%E5%BF%9Chuman-assisted-support",
+          "decision": "維持案"
+        },
+        {
+          "title": "引継ぎ（Handoff; ハンドオフ）",
+          "url": "/reference/glossary/#%E5%BC%95%E7%B6%99%E3%81%8Ehandoff-%E3%83%8F%E3%83%B3%E3%83%89%E3%82%AA%E3%83%95",
+          "decision": "維持案"
+        },
+        {
+          "title": "質問応答（Question Answering; QA）",
+          "url": "/reference/glossary/#%E8%B3%AA%E5%95%8F%E5%BF%9C%E7%AD%94question-answering-qa",
+          "decision": "維持案"
+        },
+        {
+          "title": "複合機（Multifunction Printer; MFP）",
+          "url": "/reference/glossary/#%E8%A4%87%E5%90%88%E6%A9%9Fmultifunction-printer-mfp",
+          "decision": "維持案"
+        },
+        {
+          "title": "周辺化とRAGの二段階モデル",
+          "url": "/reference/mathematical-reference/#%E5%91%A8%E8%BE%BA%E5%8C%96%E3%81%A8rag%E3%81%AE%E4%BA%8C%E6%AE%B5%E9%9A%8E%E3%83%A2%E3%83%87%E3%83%AB",
+          "decision": "維持案"
+        }
+      ],
+      "coverageRate": null,
+      "reason": "用語単位の全専門語分母は未確定。自動使用証跡と独立定義の対応を掲載し、率100%は主張しない"
+    },
+    {
+      "id": "cases/customer-support-ai-dx",
+      "title": "生成AI / RAGによる顧客サポートDX",
+      "definitions": [
+        {
+          "title": "AI（人工知能）",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIシステム",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "検索拡張生成（RAG）",
+          "url": "/reference/glossary/#%E6%83%85%E5%A0%B1%E3%81%A8%E6%A0%B9%E6%8B%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "デジタルトランスフォーメーション（Digital Transformation／DX）",
+          "url": "/reference/glossary/#%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E3%83%88%E3%83%A9%E3%83%B3%E3%82%B9%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3digital-transformationdx",
+          "decision": "維持案"
+        },
+        {
+          "title": "顧客体験（Customer Experience／CX）",
+          "url": "/reference/glossary/#%E9%A1%A7%E5%AE%A2%E4%BD%93%E9%A8%93customer-experiencecx",
+          "decision": "維持案"
+        },
+        {
+          "title": "概念実証（Proof of Concept／PoC）",
+          "url": "/reference/glossary/#%E6%A6%82%E5%BF%B5%E5%AE%9F%E8%A8%BCproof-of-conceptpoc",
+          "decision": "維持案"
+        },
+        {
+          "title": "ARIA（Accessible Rich Internet Applications）",
+          "url": "/reference/glossary/#ariaaccessible-rich-internet-applications",
+          "decision": "維持案"
+        },
+        {
+          "title": "説明可能AI（Explainable AI／XAI）",
+          "url": "/reference/glossary/#%E8%AA%AC%E6%98%8E%E5%8F%AF%E8%83%BDaiexplainable-aixai",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIガバナンス（AI Governance）",
+          "url": "/reference/glossary/#ai%E3%82%AC%E3%83%90%E3%83%8A%E3%83%B3%E3%82%B9ai-governance",
+          "decision": "維持案"
+        },
+        {
+          "title": "品質保証（Quality Assurance／QA）",
+          "url": "/reference/glossary/#%E5%93%81%E8%B3%AA%E4%BF%9D%E8%A8%BCquality-assuranceqa",
+          "decision": "維持案"
+        },
+        {
+          "title": "メタデータ（Metadata）",
+          "url": "/reference/glossary/#%E3%83%A1%E3%82%BF%E3%83%87%E3%83%BC%E3%82%BFmetadata",
+          "decision": "維持案"
+        },
+        {
+          "title": "自己解決（Self-service Resolution）",
+          "url": "/reference/glossary/#%E8%87%AA%E5%B7%B1%E8%A7%A3%E6%B1%BAself-service-resolution",
+          "decision": "維持案"
+        },
+        {
+          "title": "顧客サポート（Customer Support; カスタマーサポート）",
+          "url": "/reference/glossary/#%E9%A1%A7%E5%AE%A2%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88customer-support-%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%9E%E3%83%BC%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88",
+          "decision": "維持案"
+        },
+        {
+          "title": "問い合わせ（Customer Inquiry; Inquiry）",
+          "url": "/reference/glossary/#%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9Bcustomer-inquiry-inquiry",
+          "decision": "維持案"
+        },
+        {
+          "title": "検索対象制御（Retrieval Scope Control）",
+          "url": "/reference/glossary/#%E6%A4%9C%E7%B4%A2%E5%AF%BE%E8%B1%A1%E5%88%B6%E5%BE%A1retrieval-scope-control",
+          "decision": "維持案"
+        },
+        {
+          "title": "回答許可（Answer Authorization）",
+          "url": "/reference/glossary/#%E5%9B%9E%E7%AD%94%E8%A8%B1%E5%8F%AFanswer-authorization",
+          "decision": "維持案"
+        },
+        {
+          "title": "引継ぎ（Handoff; ハンドオフ）",
+          "url": "/reference/glossary/#%E5%BC%95%E7%B6%99%E3%81%8Ehandoff-%E3%83%8F%E3%83%B3%E3%83%89%E3%82%AA%E3%83%95",
+          "decision": "維持案"
+        },
+        {
+          "title": "質問応答（Question Answering; QA）",
+          "url": "/reference/glossary/#%E8%B3%AA%E5%95%8F%E5%BF%9C%E7%AD%94question-answering-qa",
+          "decision": "維持案"
+        },
+        {
+          "title": "複合機（Multifunction Printer; MFP）",
+          "url": "/reference/glossary/#%E8%A4%87%E5%90%88%E6%A9%9Fmultifunction-printer-mfp",
+          "decision": "維持案"
+        },
+        {
+          "title": "パーセントポイント（Percentage Point; 百分率の差）",
+          "url": "/reference/glossary/#%E3%83%91%E3%83%BC%E3%82%BB%E3%83%B3%E3%83%88%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88percentage-point-%E7%99%BE%E5%88%86%E7%8E%87%E3%81%AE%E5%B7%AE",
+          "decision": "維持案"
+        },
+        {
+          "title": "周辺化とRAGの二段階モデル",
+          "url": "/reference/mathematical-reference/#%E5%91%A8%E8%BE%BA%E5%8C%96%E3%81%A8rag%E3%81%AE%E4%BA%8C%E6%AE%B5%E9%9A%8E%E3%83%A2%E3%83%87%E3%83%AB",
+          "decision": "維持案"
+        },
+        {
+          "title": "正答率（Correctness）",
+          "url": "/reference/evaluation-metrics/#%E5%9B%9E%E7%AD%94%E3%81%A8%E6%A0%B9%E6%8B%A0",
+          "decision": "維持案"
+        }
+      ],
+      "coverageRate": null,
+      "reason": "用語単位の全専門語分母は未確定。自動使用証跡と独立定義の対応を掲載し、率100%は主張しない"
+    },
+    {
+      "id": "cases/design-studies/data-migration",
+      "title": "文書から節へ構造を変えるRAGデータ移行の設計",
+      "definitions": [
+        {
+          "title": "AI（人工知能）",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIシステム",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "検索拡張生成（RAG）",
+          "url": "/reference/glossary/#%E6%83%85%E5%A0%B1%E3%81%A8%E6%A0%B9%E6%8B%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "ロールバック（Rollback; 切戻し; 切り戻し）",
+          "url": "/reference/glossary/#%E6%A4%9C%E8%A8%BC%E3%81%A8%E5%88%B6%E5%BE%A1",
+          "decision": "維持案"
+        },
+        {
+          "title": "支持集合（Support）",
+          "url": "/reference/glossary/#%E6%94%AF%E6%8C%81%E9%9B%86%E5%90%88support",
+          "decision": "維持案"
+        },
+        {
+          "title": "デジタルトランスフォーメーション（Digital Transformation／DX）",
+          "url": "/reference/glossary/#%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E3%83%88%E3%83%A9%E3%83%B3%E3%82%B9%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3digital-transformationdx",
+          "decision": "維持案"
+        },
+        {
+          "title": "制約理論（Theory of Constraints／TOC）",
+          "url": "/reference/glossary/#%E5%88%B6%E7%B4%84%E7%90%86%E8%AB%96theory-of-constraintstoc",
+          "decision": "維持案"
+        },
+        {
+          "title": "ビュー（View）",
+          "url": "/reference/glossary/#%E3%83%93%E3%83%A5%E3%83%BCview",
+          "decision": "維持案"
+        },
+        {
+          "title": "ARIA（Accessible Rich Internet Applications）",
+          "url": "/reference/glossary/#ariaaccessible-rich-internet-applications",
+          "decision": "維持案"
+        },
+        {
+          "title": "説明可能AI（Explainable AI／XAI）",
+          "url": "/reference/glossary/#%E8%AA%AC%E6%98%8E%E5%8F%AF%E8%83%BDaiexplainable-aixai",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIガバナンス（AI Governance）",
+          "url": "/reference/glossary/#ai%E3%82%AC%E3%83%90%E3%83%8A%E3%83%B3%E3%82%B9ai-governance",
+          "decision": "維持案"
+        },
+        {
+          "title": "品質保証（Quality Assurance／QA）",
+          "url": "/reference/glossary/#%E5%93%81%E8%B3%AA%E4%BF%9D%E8%A8%BCquality-assuranceqa",
+          "decision": "維持案"
+        },
+        {
+          "title": "メタデータ（Metadata）",
+          "url": "/reference/glossary/#%E3%83%A1%E3%82%BF%E3%83%87%E3%83%BC%E3%82%BFmetadata",
+          "decision": "維持案"
+        },
+        {
+          "title": "問い合わせ（Customer Inquiry; Inquiry）",
+          "url": "/reference/glossary/#%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9Bcustomer-inquiry-inquiry",
+          "decision": "維持案"
+        },
+        {
+          "title": "差分移行（Incremental Migration; 差分データ移行）",
+          "url": "/reference/glossary/#%E5%B7%AE%E5%88%86%E7%A7%BB%E8%A1%8Cincremental-migration-%E5%B7%AE%E5%88%86%E3%83%87%E3%83%BC%E3%82%BF%E7%A7%BB%E8%A1%8C",
+          "decision": "維持案"
+        },
+        {
+          "title": "引継ぎ（Handoff; ハンドオフ）",
+          "url": "/reference/glossary/#%E5%BC%95%E7%B6%99%E3%81%8Ehandoff-%E3%83%8F%E3%83%B3%E3%83%89%E3%82%AA%E3%83%95",
+          "decision": "維持案"
+        },
+        {
+          "title": "質問応答（Question Answering; QA）",
+          "url": "/reference/glossary/#%E8%B3%AA%E5%95%8F%E5%BF%9C%E7%AD%94question-answering-qa",
+          "decision": "維持案"
+        },
+        {
+          "title": "無線LAN（Wireless LAN; WLAN）",
+          "url": "/reference/glossary/#%E7%84%A1%E7%B7%9Alanwireless-lan-wlan",
+          "decision": "維持案"
+        },
+        {
+          "title": "USB（Universal Serial Bus）",
+          "url": "/reference/glossary/#usbuniversal-serial-bus",
+          "decision": "維持案"
+        },
+        {
+          "title": "周辺化とRAGの二段階モデル",
+          "url": "/reference/mathematical-reference/#%E5%91%A8%E8%BE%BA%E5%8C%96%E3%81%A8rag%E3%81%AE%E4%BA%8C%E6%AE%B5%E9%9A%8E%E3%83%A2%E3%83%87%E3%83%AB",
+          "decision": "維持案"
+        },
+        {
+          "title": "承認済み Approved",
+          "url": "/reference/responsibility-state-model/#%E6%88%90%E6%9E%9C%E7%89%A9%E3%81%AE%E7%8A%B6%E6%85%8B",
+          "decision": "維持案"
+        },
+        {
+          "title": "版・前提・権限の変更",
+          "url": "/reference/responsibility-state-model/#%E7%8A%B6%E6%85%8B%E9%81%B7%E7%A7%BB%E3%81%A8%E5%A4%B1%E5%8A%B9",
+          "decision": "維持案"
+        }
+      ],
+      "coverageRate": null,
+      "reason": "用語単位の全専門語分母は未確定。自動使用証跡と独立定義の対応を掲載し、率100%は主張しない"
+    },
+    {
+      "id": "cases/design-studies/document-lifecycle",
+      "title": "文書改訂に伴うRAGの更新・承認設計",
+      "definitions": [
+        {
+          "title": "AI（人工知能）",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIシステム",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "検索拡張生成（RAG）",
+          "url": "/reference/glossary/#%E6%83%85%E5%A0%B1%E3%81%A8%E6%A0%B9%E6%8B%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "支持集合（Support）",
+          "url": "/reference/glossary/#%E6%94%AF%E6%8C%81%E9%9B%86%E5%90%88support",
+          "decision": "維持案"
+        },
+        {
+          "title": "デジタルトランスフォーメーション（Digital Transformation／DX）",
+          "url": "/reference/glossary/#%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E3%83%88%E3%83%A9%E3%83%B3%E3%82%B9%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3digital-transformationdx",
+          "decision": "維持案"
+        },
+        {
+          "title": "ビュー（View）",
+          "url": "/reference/glossary/#%E3%83%93%E3%83%A5%E3%83%BCview",
+          "decision": "維持案"
+        },
+        {
+          "title": "データベース（Database／DB）",
+          "url": "/reference/glossary/#%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%83%BC%E3%82%B9databasedb",
+          "decision": "維持案"
+        },
+        {
+          "title": "ARIA（Accessible Rich Internet Applications）",
+          "url": "/reference/glossary/#ariaaccessible-rich-internet-applications",
+          "decision": "維持案"
+        },
+        {
+          "title": "説明可能AI（Explainable AI／XAI）",
+          "url": "/reference/glossary/#%E8%AA%AC%E6%98%8E%E5%8F%AF%E8%83%BDaiexplainable-aixai",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIガバナンス（AI Governance）",
+          "url": "/reference/glossary/#ai%E3%82%AC%E3%83%90%E3%83%8A%E3%83%B3%E3%82%B9ai-governance",
+          "decision": "維持案"
+        },
+        {
+          "title": "メタデータ（Metadata）",
+          "url": "/reference/glossary/#%E3%83%A1%E3%82%BF%E3%83%87%E3%83%BC%E3%82%BFmetadata",
+          "decision": "維持案"
+        },
+        {
+          "title": "問い合わせ（Customer Inquiry; Inquiry）",
+          "url": "/reference/glossary/#%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9Bcustomer-inquiry-inquiry",
+          "decision": "維持案"
+        },
+        {
+          "title": "適用条件（Applicability Conditions）",
+          "url": "/reference/glossary/#%E9%81%A9%E7%94%A8%E6%9D%A1%E4%BB%B6applicability-conditions",
+          "decision": "維持案"
+        },
+        {
+          "title": "無線LAN（Wireless LAN; WLAN）",
+          "url": "/reference/glossary/#%E7%84%A1%E7%B7%9Alanwireless-lan-wlan",
+          "decision": "維持案"
+        },
+        {
+          "title": "SSID（Service Set Identifier）",
+          "url": "/reference/glossary/#ssidservice-set-identifier",
+          "decision": "維持案"
+        },
+        {
+          "title": "USB（Universal Serial Bus）",
+          "url": "/reference/glossary/#usbuniversal-serial-bus",
+          "decision": "維持案"
+        },
+        {
+          "title": "ファームウェア（Firmware）",
+          "url": "/reference/glossary/#%E3%83%95%E3%82%A1%E3%83%BC%E3%83%A0%E3%82%A6%E3%82%A7%E3%82%A2firmware",
+          "decision": "維持案"
+        },
+        {
+          "title": "周辺化とRAGの二段階モデル",
+          "url": "/reference/mathematical-reference/#%E5%91%A8%E8%BE%BA%E5%8C%96%E3%81%A8rag%E3%81%AE%E4%BA%8C%E6%AE%B5%E9%9A%8E%E3%83%A2%E3%83%87%E3%83%AB",
+          "decision": "維持案"
+        },
+        {
+          "title": "承認済み Approved",
+          "url": "/reference/responsibility-state-model/#%E6%88%90%E6%9E%9C%E7%89%A9%E3%81%AE%E7%8A%B6%E6%85%8B",
+          "decision": "維持案"
+        }
+      ],
+      "coverageRate": null,
+      "reason": "用語単位の全専門語分母は未確定。自動使用証跡と独立定義の対応を掲載し、率100%は主張しない"
+    },
+    {
+      "id": "cases/design-studies/inquiry-analysis",
+      "title": "問い合わせ履歴から自動化対象と業務要件を決める",
+      "definitions": [
+        {
+          "title": "AI（人工知能）",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIシステム",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "ARIA（Accessible Rich Internet Applications）",
+          "url": "/reference/glossary/#ariaaccessible-rich-internet-applications",
+          "decision": "維持案"
+        },
+        {
+          "title": "説明可能AI（Explainable AI／XAI）",
+          "url": "/reference/glossary/#%E8%AA%AC%E6%98%8E%E5%8F%AF%E8%83%BDaiexplainable-aixai",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIガバナンス（AI Governance）",
+          "url": "/reference/glossary/#ai%E3%82%AC%E3%83%90%E3%83%8A%E3%83%B3%E3%82%B9ai-governance",
+          "decision": "維持案"
+        },
+        {
+          "title": "問い合わせ（Customer Inquiry; Inquiry）",
+          "url": "/reference/glossary/#%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9Bcustomer-inquiry-inquiry",
+          "decision": "維持案"
+        },
+        {
+          "title": "無線LAN（Wireless LAN; WLAN）",
+          "url": "/reference/glossary/#%E7%84%A1%E7%B7%9Alanwireless-lan-wlan",
+          "decision": "維持案"
+        }
+      ],
+      "coverageRate": null,
+      "reason": "用語単位の全専門語分母は未確定。自動使用証跡と独立定義の対応を掲載し、率100%は主張しない"
+    },
+    {
+      "id": "cases/design-studies/metadata-batch",
+      "title": "RAGメタデータを大量登録するバッチ処理の設計",
+      "definitions": [
+        {
+          "title": "AI（人工知能）",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIシステム",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "知識（Knowledge）",
+          "url": "/reference/glossary/#%E6%83%85%E5%A0%B1%E3%81%A8%E6%A0%B9%E6%8B%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "検索拡張生成（RAG）",
+          "url": "/reference/glossary/#%E6%83%85%E5%A0%B1%E3%81%A8%E6%A0%B9%E6%8B%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "支持集合（Support）",
+          "url": "/reference/glossary/#%E6%94%AF%E6%8C%81%E9%9B%86%E5%90%88support",
+          "decision": "維持案"
+        },
+        {
+          "title": "状態（State）",
+          "url": "/reference/glossary/#%E7%8A%B6%E6%85%8Bstate",
+          "decision": "維持案"
+        },
+        {
+          "title": "バッチ処理（Batching）",
+          "url": "/reference/glossary/#%E3%83%90%E3%83%83%E3%83%81%E5%87%A6%E7%90%86batching",
+          "decision": "維持案"
+        },
+        {
+          "title": "デジタルトランスフォーメーション（Digital Transformation／DX）",
+          "url": "/reference/glossary/#%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E3%83%88%E3%83%A9%E3%83%B3%E3%82%B9%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3digital-transformationdx",
+          "decision": "維持案"
+        },
+        {
+          "title": "ビュー（View）",
+          "url": "/reference/glossary/#%E3%83%93%E3%83%A5%E3%83%BCview",
+          "decision": "維持案"
+        },
+        {
+          "title": "API契約（API Contract）",
+          "url": "/reference/glossary/#api%E5%A5%91%E7%B4%84api-contract",
+          "decision": "維持案"
+        },
+        {
+          "title": "データベース（Database／DB）",
+          "url": "/reference/glossary/#%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%83%BC%E3%82%B9databasedb",
+          "decision": "維持案"
+        },
+        {
+          "title": "トランザクション（Transaction）",
+          "url": "/reference/glossary/#%E3%83%88%E3%83%A9%E3%83%B3%E3%82%B6%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3transaction",
+          "decision": "維持案"
+        },
+        {
+          "title": "ARIA（Accessible Rich Internet Applications）",
+          "url": "/reference/glossary/#ariaaccessible-rich-internet-applications",
+          "decision": "維持案"
+        },
+        {
+          "title": "HTTPS（HTTP over TLS）",
+          "url": "/reference/glossary/#httpshttp-over-tls",
+          "decision": "維持案"
+        },
+        {
+          "title": "冪等性（Idempotency）",
+          "url": "/reference/glossary/#%E5%86%AA%E7%AD%89%E6%80%A7idempotency",
+          "decision": "維持案"
+        },
+        {
+          "title": "説明可能AI（Explainable AI／XAI）",
+          "url": "/reference/glossary/#%E8%AA%AC%E6%98%8E%E5%8F%AF%E8%83%BDaiexplainable-aixai",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIガバナンス（AI Governance）",
+          "url": "/reference/glossary/#ai%E3%82%AC%E3%83%90%E3%83%8A%E3%83%B3%E3%82%B9ai-governance",
+          "decision": "維持案"
+        },
+        {
+          "title": "品質保証（Quality Assurance／QA）",
+          "url": "/reference/glossary/#%E5%93%81%E8%B3%AA%E4%BF%9D%E8%A8%BCquality-assuranceqa",
+          "decision": "維持案"
+        },
+        {
+          "title": "メタデータ（Metadata）",
+          "url": "/reference/glossary/#%E3%83%A1%E3%82%BF%E3%83%87%E3%83%BC%E3%82%BFmetadata",
+          "decision": "維持案"
+        },
+        {
+          "title": "API（Application Programming Interface）",
+          "url": "/reference/glossary/#apiapplication-programming-interface",
+          "decision": "維持案"
+        },
+        {
+          "title": "Microsoft 365 Copilot（マイクロソフト365コパイロット）",
+          "url": "/reference/glossary/#microsoft-365-copilot%E3%83%9E%E3%82%A4%E3%82%AF%E3%83%AD%E3%82%BD%E3%83%95%E3%83%88365%E3%82%B3%E3%83%91%E3%82%A4%E3%83%AD%E3%83%83%E3%83%88",
+          "decision": "維持案"
+        },
+        {
+          "title": "クラッシュ（Program Crash; 異常終了）",
+          "url": "/reference/glossary/#%E3%82%AF%E3%83%A9%E3%83%83%E3%82%B7%E3%83%A5program-crash-%E7%95%B0%E5%B8%B8%E7%B5%82%E4%BA%86",
+          "decision": "維持案"
+        },
+        {
+          "title": "再試行（Retry）",
+          "url": "/reference/glossary/#%E5%86%8D%E8%A9%A6%E8%A1%8Cretry",
+          "decision": "維持案"
+        },
+        {
+          "title": "ロック（Lock）",
+          "url": "/reference/glossary/#%E3%83%AD%E3%83%83%E3%82%AFlock",
+          "decision": "維持案"
+        },
+        {
+          "title": "質問応答（Question Answering; QA）",
+          "url": "/reference/glossary/#%E8%B3%AA%E5%95%8F%E5%BF%9C%E7%AD%94question-answering-qa",
+          "decision": "維持案"
+        },
+        {
+          "title": "無線LAN（Wireless LAN; WLAN）",
+          "url": "/reference/glossary/#%E7%84%A1%E7%B7%9Alanwireless-lan-wlan",
+          "decision": "維持案"
+        },
+        {
+          "title": "USB（Universal Serial Bus）",
+          "url": "/reference/glossary/#usbuniversal-serial-bus",
+          "decision": "維持案"
+        },
+        {
+          "title": "周辺化とRAGの二段階モデル",
+          "url": "/reference/mathematical-reference/#%E5%91%A8%E8%BE%BA%E5%8C%96%E3%81%A8rag%E3%81%AE%E4%BA%8C%E6%AE%B5%E9%9A%8E%E3%83%A2%E3%83%87%E3%83%AB",
+          "decision": "維持案"
+        },
+        {
+          "title": "承認済み Approved",
+          "url": "/reference/responsibility-state-model/#%E6%88%90%E6%9E%9C%E7%89%A9%E3%81%AE%E7%8A%B6%E6%85%8B",
+          "decision": "維持案"
+        }
+      ],
+      "coverageRate": null,
+      "reason": "用語単位の全専門語分母は未確定。自動使用証跡と独立定義の対応を掲載し、率100%は主張しない"
+    },
+    {
+      "id": "cases/design-studies/qualification-testing",
+      "title": "RAGシステムの品質をどうテストするか",
+      "definitions": [
+        {
+          "title": "AI（人工知能）",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIシステム",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "検索拡張生成（RAG）",
+          "url": "/reference/glossary/#%E6%83%85%E5%A0%B1%E3%81%A8%E6%A0%B9%E6%8B%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "期待値（Expectation）",
+          "url": "/reference/glossary/#%E6%9C%9F%E5%BE%85%E5%80%A4expectation",
+          "decision": "維持案"
+        },
+        {
+          "title": "支持集合（Support）",
+          "url": "/reference/glossary/#%E6%94%AF%E6%8C%81%E9%9B%86%E5%90%88support",
+          "decision": "維持案"
+        },
+        {
+          "title": "方策／モデル",
+          "url": "/reference/glossary/#%E4%BC%BC%E3%81%A6%E3%81%84%E3%82%8B%E7%94%A8%E8%AA%9E%E3%82%92%E8%AA%AD%E3%81%BF%E5%88%86%E3%81%91%E3%82%8B",
+          "decision": "統合候補"
+        },
+        {
+          "title": "デジタルトランスフォーメーション（Digital Transformation／DX）",
+          "url": "/reference/glossary/#%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E3%83%88%E3%83%A9%E3%83%B3%E3%82%B9%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3digital-transformationdx",
+          "decision": "維持案"
+        },
+        {
+          "title": "概念実証（Proof of Concept／PoC）",
+          "url": "/reference/glossary/#%E6%A6%82%E5%BF%B5%E5%AE%9F%E8%A8%BCproof-of-conceptpoc",
+          "decision": "維持案"
+        },
+        {
+          "title": "ビュー（View）",
+          "url": "/reference/glossary/#%E3%83%93%E3%83%A5%E3%83%BCview",
+          "decision": "維持案"
+        },
+        {
+          "title": "API契約（API Contract）",
+          "url": "/reference/glossary/#api%E5%A5%91%E7%B4%84api-contract",
+          "decision": "維持案"
+        },
+        {
+          "title": "キュー（Queue／FIFO）",
+          "url": "/reference/glossary/#%E3%82%AD%E3%83%A5%E3%83%BCqueuefifo",
+          "decision": "維持案"
+        },
+        {
+          "title": "ARIA（Accessible Rich Internet Applications）",
+          "url": "/reference/glossary/#ariaaccessible-rich-internet-applications",
+          "decision": "維持案"
+        },
+        {
+          "title": "タイムアウト（Timeout）",
+          "url": "/reference/glossary/#%E3%82%BF%E3%82%A4%E3%83%A0%E3%82%A2%E3%82%A6%E3%83%88timeout",
+          "decision": "維持案"
+        },
+        {
+          "title": "保存期間（Retention Period）",
+          "url": "/reference/glossary/#%E4%BF%9D%E5%AD%98%E6%9C%9F%E9%96%93retention-period",
+          "decision": "維持案"
+        },
+        {
+          "title": "説明可能AI（Explainable AI／XAI）",
+          "url": "/reference/glossary/#%E8%AA%AC%E6%98%8E%E5%8F%AF%E8%83%BDaiexplainable-aixai",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIガバナンス（AI Governance）",
+          "url": "/reference/glossary/#ai%E3%82%AC%E3%83%90%E3%83%8A%E3%83%B3%E3%82%B9ai-governance",
+          "decision": "維持案"
+        },
+        {
+          "title": "品質保証（Quality Assurance／QA）",
+          "url": "/reference/glossary/#%E5%93%81%E8%B3%AA%E4%BF%9D%E8%A8%BCquality-assuranceqa",
+          "decision": "維持案"
+        },
+        {
+          "title": "メタデータ（Metadata）",
+          "url": "/reference/glossary/#%E3%83%A1%E3%82%BF%E3%83%87%E3%83%BC%E3%82%BFmetadata",
+          "decision": "維持案"
+        },
+        {
+          "title": "API（Application Programming Interface）",
+          "url": "/reference/glossary/#apiapplication-programming-interface",
+          "decision": "維持案"
+        },
+        {
+          "title": "問い合わせ（Customer Inquiry; Inquiry）",
+          "url": "/reference/glossary/#%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9Bcustomer-inquiry-inquiry",
+          "decision": "維持案"
+        },
+        {
+          "title": "検索対象制御（Retrieval Scope Control）",
+          "url": "/reference/glossary/#%E6%A4%9C%E7%B4%A2%E5%AF%BE%E8%B1%A1%E5%88%B6%E5%BE%A1retrieval-scope-control",
+          "decision": "維持案"
+        },
+        {
+          "title": "再試行（Retry）",
+          "url": "/reference/glossary/#%E5%86%8D%E8%A9%A6%E8%A1%8Cretry",
+          "decision": "維持案"
+        },
+        {
+          "title": "有人対応（Human-assisted Support）",
+          "url": "/reference/glossary/#%E6%9C%89%E4%BA%BA%E5%AF%BE%E5%BF%9Chuman-assisted-support",
+          "decision": "維持案"
+        },
+        {
+          "title": "引継ぎ（Handoff; ハンドオフ）",
+          "url": "/reference/glossary/#%E5%BC%95%E7%B6%99%E3%81%8Ehandoff-%E3%83%8F%E3%83%B3%E3%83%89%E3%82%AA%E3%83%95",
+          "decision": "維持案"
+        },
+        {
+          "title": "質問応答（Question Answering; QA）",
+          "url": "/reference/glossary/#%E8%B3%AA%E5%95%8F%E5%BF%9C%E7%AD%94question-answering-qa",
+          "decision": "維持案"
+        },
+        {
+          "title": "適用条件（Applicability Conditions）",
+          "url": "/reference/glossary/#%E9%81%A9%E7%94%A8%E6%9D%A1%E4%BB%B6applicability-conditions",
+          "decision": "維持案"
+        },
+        {
+          "title": "無線LAN（Wireless LAN; WLAN）",
+          "url": "/reference/glossary/#%E7%84%A1%E7%B7%9Alanwireless-lan-wlan",
+          "decision": "維持案"
+        },
+        {
+          "title": "USB（Universal Serial Bus）",
+          "url": "/reference/glossary/#usbuniversal-serial-bus",
+          "decision": "維持案"
+        },
+        {
+          "title": "周辺化とRAGの二段階モデル",
+          "url": "/reference/mathematical-reference/#%E5%91%A8%E8%BE%BA%E5%8C%96%E3%81%A8rag%E3%81%AE%E4%BA%8C%E6%AE%B5%E9%9A%8E%E3%83%A2%E3%83%87%E3%83%AB",
+          "decision": "維持案"
+        },
+        {
+          "title": "期待値・経験平均・期待損失",
+          "url": "/reference/mathematical-reference/#%E6%9C%9F%E5%BE%85%E5%80%A4%E7%B5%8C%E9%A8%93%E5%B9%B3%E5%9D%87%E6%9C%9F%E5%BE%85%E6%90%8D%E5%A4%B1",
+          "decision": "維持案"
+        },
+        {
+          "title": "理論確率・期待値",
+          "url": "/reference/evaluation-metrics/#%E7%90%86%E8%AB%96%E5%80%A4%E5%AE%9F%E6%B8%AC%E5%80%A4%E7%9B%AE%E6%A8%99%E5%80%A4",
+          "decision": "維持案"
+        },
+        {
+          "title": "正答率（Correctness）",
+          "url": "/reference/evaluation-metrics/#%E5%9B%9E%E7%AD%94%E3%81%A8%E6%A0%B9%E6%8B%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "承認済み Approved",
+          "url": "/reference/responsibility-state-model/#%E6%88%90%E6%9E%9C%E7%89%A9%E3%81%AE%E7%8A%B6%E6%85%8B",
+          "decision": "維持案"
+        }
+      ],
+      "coverageRate": null,
+      "reason": "用語単位の全専門語分母は未確定。自動使用証跡と独立定義の対応を掲載し、率100%は主張しない"
+    },
+    {
+      "id": "cases/design-studies/rag-security",
+      "title": "顧客向けRAGの情報境界を取得段階で設計する",
+      "definitions": [
+        {
+          "title": "AI（人工知能）",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIシステム",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "検索拡張生成（RAG）",
+          "url": "/reference/glossary/#%E6%83%85%E5%A0%B1%E3%81%A8%E6%A0%B9%E6%8B%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "支持集合（Support）",
+          "url": "/reference/glossary/#%E6%94%AF%E6%8C%81%E9%9B%86%E5%90%88support",
+          "decision": "維持案"
+        },
+        {
+          "title": "デジタルトランスフォーメーション（Digital Transformation／DX）",
+          "url": "/reference/glossary/#%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E3%83%88%E3%83%A9%E3%83%B3%E3%82%B9%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3digital-transformationdx",
+          "decision": "維持案"
+        },
+        {
+          "title": "対象外（Out of Scope）",
+          "url": "/reference/glossary/#%E5%AF%BE%E8%B1%A1%E5%A4%96out-of-scope",
+          "decision": "維持案"
+        },
+        {
+          "title": "ビュー（View）",
+          "url": "/reference/glossary/#%E3%83%93%E3%83%A5%E3%83%BCview",
+          "decision": "維持案"
+        },
+        {
+          "title": "停止条件（Base Case）",
+          "url": "/reference/glossary/#%E5%81%9C%E6%AD%A2%E6%9D%A1%E4%BB%B6base-case",
+          "decision": "維持案"
+        },
+        {
+          "title": "データベース（Database／DB）",
+          "url": "/reference/glossary/#%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%83%BC%E3%82%B9databasedb",
+          "decision": "維持案"
+        },
+        {
+          "title": "ARIA（Accessible Rich Internet Applications）",
+          "url": "/reference/glossary/#ariaaccessible-rich-internet-applications",
+          "decision": "維持案"
+        },
+        {
+          "title": "保存期間（Retention Period）",
+          "url": "/reference/glossary/#%E4%BF%9D%E5%AD%98%E6%9C%9F%E9%96%93retention-period",
+          "decision": "維持案"
+        },
+        {
+          "title": "説明可能AI（Explainable AI／XAI）",
+          "url": "/reference/glossary/#%E8%AA%AC%E6%98%8E%E5%8F%AF%E8%83%BDaiexplainable-aixai",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIガバナンス（AI Governance）",
+          "url": "/reference/glossary/#ai%E3%82%AC%E3%83%90%E3%83%8A%E3%83%B3%E3%82%B9ai-governance",
+          "decision": "維持案"
+        },
+        {
+          "title": "品質保証（Quality Assurance／QA）",
+          "url": "/reference/glossary/#%E5%93%81%E8%B3%AA%E4%BF%9D%E8%A8%BCquality-assuranceqa",
+          "decision": "維持案"
+        },
+        {
+          "title": "メタデータ（Metadata）",
+          "url": "/reference/glossary/#%E3%83%A1%E3%82%BF%E3%83%87%E3%83%BC%E3%82%BFmetadata",
+          "decision": "維持案"
+        },
+        {
+          "title": "資格情報（Credential; Credentials）",
+          "url": "/reference/glossary/#%E8%B3%87%E6%A0%BC%E6%83%85%E5%A0%B1credential-credentials",
+          "decision": "維持案"
+        },
+        {
+          "title": "問い合わせ（Customer Inquiry; Inquiry）",
+          "url": "/reference/glossary/#%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9Bcustomer-inquiry-inquiry",
+          "decision": "維持案"
+        },
+        {
+          "title": "回答許可（Answer Authorization）",
+          "url": "/reference/glossary/#%E5%9B%9E%E7%AD%94%E8%A8%B1%E5%8F%AFanswer-authorization",
+          "decision": "維持案"
+        },
+        {
+          "title": "引継ぎ（Handoff; ハンドオフ）",
+          "url": "/reference/glossary/#%E5%BC%95%E7%B6%99%E3%81%8Ehandoff-%E3%83%8F%E3%83%B3%E3%83%89%E3%82%AA%E3%83%95",
+          "decision": "維持案"
+        },
+        {
+          "title": "質問応答（Question Answering; QA）",
+          "url": "/reference/glossary/#%E8%B3%AA%E5%95%8F%E5%BF%9C%E7%AD%94question-answering-qa",
+          "decision": "維持案"
+        },
+        {
+          "title": "無線LAN（Wireless LAN; WLAN）",
+          "url": "/reference/glossary/#%E7%84%A1%E7%B7%9Alanwireless-lan-wlan",
+          "decision": "維持案"
+        },
+        {
+          "title": "周辺化とRAGの二段階モデル",
+          "url": "/reference/mathematical-reference/#%E5%91%A8%E8%BE%BA%E5%8C%96%E3%81%A8rag%E3%81%AE%E4%BA%8C%E6%AE%B5%E9%9A%8E%E3%83%A2%E3%83%87%E3%83%AB",
+          "decision": "維持案"
+        },
+        {
+          "title": "承認済み Approved",
+          "url": "/reference/responsibility-state-model/#%E6%88%90%E6%9E%9C%E7%89%A9%E3%81%AE%E7%8A%B6%E6%85%8B",
+          "decision": "維持案"
+        }
+      ],
+      "coverageRate": null,
+      "reason": "用語単位の全専門語分母は未確定。自動使用証跡と独立定義の対応を掲載し、率100%は主張しない"
+    },
+    {
+      "id": "cases/specification-debt-review",
+      "title": "仕様書と実装の不整合をどう解消するか",
+      "definitions": [
+        {
+          "title": "AI（人工知能）",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIシステム",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "ワークフロー（Workflow）",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "知識（Knowledge）",
+          "url": "/reference/glossary/#%E6%83%85%E5%A0%B1%E3%81%A8%E6%A0%B9%E6%8B%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "人間参加型の制御（Human in the Loop; HITL）",
+          "url": "/reference/glossary/#%E6%A4%9C%E8%A8%BC%E3%81%A8%E5%88%B6%E5%BE%A1",
+          "decision": "維持案"
+        },
+        {
+          "title": "コンテキスト（Context）",
+          "url": "/reference/glossary/#%E3%82%B3%E3%83%B3%E3%83%86%E3%82%AD%E3%82%B9%E3%83%88context",
+          "decision": "維持案"
+        },
+        {
+          "title": "優位性（Advantage）",
+          "url": "/reference/glossary/#%E5%84%AA%E4%BD%8D%E6%80%A7advantage",
+          "decision": "維持案"
+        },
+        {
+          "title": "方策／モデル",
+          "url": "/reference/glossary/#%E4%BC%BC%E3%81%A6%E3%81%84%E3%82%8B%E7%94%A8%E8%AA%9E%E3%82%92%E8%AA%AD%E3%81%BF%E5%88%86%E3%81%91%E3%82%8B",
+          "decision": "統合候補"
+        },
+        {
+          "title": "投資利益率（Return on Investment／ROI）",
+          "url": "/reference/glossary/#%E6%8A%95%E8%B3%87%E5%88%A9%E7%9B%8A%E7%8E%87return-on-investmentroi",
+          "decision": "維持案"
+        },
+        {
+          "title": "対象外（Out of Scope）",
+          "url": "/reference/glossary/#%E5%AF%BE%E8%B1%A1%E5%A4%96out-of-scope",
+          "decision": "維持案"
+        },
+        {
+          "title": "仕様（Specification）",
+          "url": "/reference/glossary/#%E4%BB%95%E6%A7%98specification",
+          "decision": "維持案"
+        },
+        {
+          "title": "ビュー（View）",
+          "url": "/reference/glossary/#%E3%83%93%E3%83%A5%E3%83%BCview",
+          "decision": "維持案"
+        },
+        {
+          "title": "リポジトリ（Repository）",
+          "url": "/reference/glossary/#%E3%83%AA%E3%83%9D%E3%82%B8%E3%83%88%E3%83%AArepository",
+          "decision": "維持案"
+        },
+        {
+          "title": "コマンド（Command）",
+          "url": "/reference/glossary/#%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89command",
+          "decision": "維持案"
+        },
+        {
+          "title": "ARIA（Accessible Rich Internet Applications）",
+          "url": "/reference/glossary/#ariaaccessible-rich-internet-applications",
+          "decision": "維持案"
+        },
+        {
+          "title": "Markdown（Markdown Markup）",
+          "url": "/reference/glossary/#markdownmarkdown-markup",
+          "decision": "維持案"
+        },
+        {
+          "title": "SVG（Scalable Vector Graphics）",
+          "url": "/reference/glossary/#svgscalable-vector-graphics",
+          "decision": "維持案"
+        },
+        {
+          "title": "ラベル（Label）",
+          "url": "/reference/glossary/#%E3%83%A9%E3%83%99%E3%83%ABlabel",
+          "decision": "維持案"
+        },
+        {
+          "title": "説明可能AI（Explainable AI／XAI）",
+          "url": "/reference/glossary/#%E8%AA%AC%E6%98%8E%E5%8F%AF%E8%83%BDaiexplainable-aixai",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIガバナンス（AI Governance）",
+          "url": "/reference/glossary/#ai%E3%82%AC%E3%83%90%E3%83%8A%E3%83%B3%E3%82%B9ai-governance",
+          "decision": "維持案"
+        },
+        {
+          "title": "プロジェクト（Project）",
+          "url": "/reference/glossary/#%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88project",
+          "decision": "維持案"
+        },
+        {
+          "title": "Python（パイソン）",
+          "url": "/reference/glossary/#python%E3%83%91%E3%82%A4%E3%82%BD%E3%83%B3",
+          "decision": "維持案"
+        },
+        {
+          "title": "GitHub Copilot（ギットハブ・コパイロット）",
+          "url": "/reference/glossary/#github-copilot%E3%82%AE%E3%83%83%E3%83%88%E3%83%8F%E3%83%96%E3%82%B3%E3%83%91%E3%82%A4%E3%83%AD%E3%83%83%E3%83%88",
+          "decision": "維持案"
+        },
+        {
+          "title": "Windows（Microsoft Windows）",
+          "url": "/reference/glossary/#windowsmicrosoft-windows",
+          "decision": "維持案"
+        },
+        {
+          "title": "Word（Microsoft Word）",
+          "url": "/reference/glossary/#wordmicrosoft-word",
+          "decision": "維持案"
+        },
+        {
+          "title": "Microsoft 365 Copilot（マイクロソフト365コパイロット）",
+          "url": "/reference/glossary/#microsoft-365-copilot%E3%83%9E%E3%82%A4%E3%82%AF%E3%83%AD%E3%82%BD%E3%83%95%E3%83%88365%E3%82%B3%E3%83%91%E3%82%A4%E3%83%AD%E3%83%83%E3%83%88",
+          "decision": "維持案"
+        },
+        {
+          "title": "Windowsレジストリ（Windows Registry; レジストリ）",
+          "url": "/reference/glossary/#windows%E3%83%AC%E3%82%B8%E3%82%B9%E3%83%88%E3%83%AAwindows-registry-%E3%83%AC%E3%82%B8%E3%82%B9%E3%83%88%E3%83%AA",
+          "decision": "維持案"
+        },
+        {
+          "title": "責任分界（Responsibility Boundary; 責任境界）",
+          "url": "/reference/glossary/#%E8%B2%AC%E4%BB%BB%E5%88%86%E7%95%8Cresponsibility-boundary-%E8%B2%AC%E4%BB%BB%E5%A2%83%E7%95%8C",
+          "decision": "維持案"
+        }
+      ],
+      "coverageRate": null,
+      "reason": "用語単位の全専門語分母は未確定。自動使用証跡と独立定義の対応を掲載し、率100%は主張しない"
+    },
+    {
+      "id": "cases/three-ai-maintenance/code-generation-and-unit-tests",
+      "title": "06. 全体像を共有しながら、コード生成と単体テストを進める",
+      "definitions": [
+        {
+          "title": "AI（人工知能）",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIシステム",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "ビュー（View）",
+          "url": "/reference/glossary/#%E3%83%93%E3%83%A5%E3%83%BCview",
+          "decision": "維持案"
+        },
+        {
+          "title": "依存関係（Dependency）",
+          "url": "/reference/glossary/#%E4%BE%9D%E5%AD%98%E9%96%A2%E4%BF%82dependency",
+          "decision": "維持案"
+        },
+        {
+          "title": "リファクタリング（Refactoring）",
+          "url": "/reference/glossary/#%E3%83%AA%E3%83%95%E3%82%A1%E3%82%AF%E3%82%BF%E3%83%AA%E3%83%B3%E3%82%B0refactoring",
+          "decision": "維持案"
+        },
+        {
+          "title": "API契約（API Contract）",
+          "url": "/reference/glossary/#api%E5%A5%91%E7%B4%84api-contract",
+          "decision": "維持案"
+        },
+        {
+          "title": "説明可能AI（Explainable AI／XAI）",
+          "url": "/reference/glossary/#%E8%AA%AC%E6%98%8E%E5%8F%AF%E8%83%BDaiexplainable-aixai",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIガバナンス（AI Governance）",
+          "url": "/reference/glossary/#ai%E3%82%AC%E3%83%90%E3%83%8A%E3%83%B3%E3%82%B9ai-governance",
+          "decision": "維持案"
+        },
+        {
+          "title": "単体テスト（Unit Test）",
+          "url": "/reference/glossary/#%E5%8D%98%E4%BD%93%E3%83%86%E3%82%B9%E3%83%88unit-test",
+          "decision": "維持案"
+        },
+        {
+          "title": "API（Application Programming Interface）",
+          "url": "/reference/glossary/#apiapplication-programming-interface",
+          "decision": "維持案"
+        },
+        {
+          "title": "GitHub Copilot（ギットハブ・コパイロット）",
+          "url": "/reference/glossary/#github-copilot%E3%82%AE%E3%83%83%E3%83%88%E3%83%8F%E3%83%96%E3%82%B3%E3%83%91%E3%82%A4%E3%83%AD%E3%83%83%E3%83%88",
+          "decision": "維持案"
+        },
+        {
+          "title": "Microsoft 365 Copilot（マイクロソフト365コパイロット）",
+          "url": "/reference/glossary/#microsoft-365-copilot%E3%83%9E%E3%82%A4%E3%82%AF%E3%83%AD%E3%82%BD%E3%83%95%E3%83%88365%E3%82%B3%E3%83%91%E3%82%A4%E3%83%AD%E3%83%83%E3%83%88",
+          "decision": "維持案"
+        },
+        {
+          "title": "Windowsレジストリ（Windows Registry; レジストリ）",
+          "url": "/reference/glossary/#windows%E3%83%AC%E3%82%B8%E3%82%B9%E3%83%88%E3%83%AAwindows-registry-%E3%83%AC%E3%82%B8%E3%82%B9%E3%83%88%E3%83%AA",
+          "decision": "維持案"
+        },
+        {
+          "title": "正常系（Normal Path; Happy Path）",
+          "url": "/reference/glossary/#%E6%AD%A3%E5%B8%B8%E7%B3%BBnormal-path-happy-path",
+          "decision": "維持案"
+        },
+        {
+          "title": "異常系（Exceptional Path; Error Path）",
+          "url": "/reference/glossary/#%E7%95%B0%E5%B8%B8%E7%B3%BBexceptional-path-error-path",
+          "decision": "維持案"
+        },
+        {
+          "title": "承認済み Approved",
+          "url": "/reference/responsibility-state-model/#%E6%88%90%E6%9E%9C%E7%89%A9%E3%81%AE%E7%8A%B6%E6%85%8B",
+          "decision": "維持案"
+        }
+      ],
+      "coverageRate": null,
+      "reason": "用語単位の全専門語分母は未確定。自動使用証跡と独立定義の対応を掲載し、率100%は主張しない"
+    },
+    {
+      "id": "cases/three-ai-maintenance/cryptography-and-failure-modes",
+      "title": "01. 暗号方式の変更で見直すべき異常系を特定する",
+      "definitions": [
+        {
+          "title": "API契約（API Contract）",
+          "url": "/reference/glossary/#api%E5%A5%91%E7%B4%84api-contract",
+          "decision": "維持案"
+        },
+        {
+          "title": "暗号化（Encryption）",
+          "url": "/reference/glossary/#%E6%9A%97%E5%8F%B7%E5%8C%96encryption",
+          "decision": "維持案"
+        },
+        {
+          "title": "API（Application Programming Interface）",
+          "url": "/reference/glossary/#apiapplication-programming-interface",
+          "decision": "維持案"
+        },
+        {
+          "title": "CNG（Cryptography API: Next Generation）",
+          "url": "/reference/glossary/#cngcryptography-api-next-generation",
+          "decision": "維持案"
+        },
+        {
+          "title": "DPAPI（Data Protection API）",
+          "url": "/reference/glossary/#dpapidata-protection-api",
+          "decision": "維持案"
+        },
+        {
+          "title": "CRA（Cyber Resilience Act; サイバーレジリエンス法）",
+          "url": "/reference/glossary/#cracyber-resilience-act-%E3%82%B5%E3%82%A4%E3%83%90%E3%83%BC%E3%83%AC%E3%82%B8%E3%83%AA%E3%82%A8%E3%83%B3%E3%82%B9%E6%B3%95",
+          "decision": "維持案"
+        },
+        {
+          "title": "MD5（Message-Digest Algorithm 5）",
+          "url": "/reference/glossary/#md5message-digest-algorithm-5",
+          "decision": "維持案"
+        },
+        {
+          "title": "Windowsレジストリ（Windows Registry; レジストリ）",
+          "url": "/reference/glossary/#windows%E3%83%AC%E3%82%B8%E3%82%B9%E3%83%88%E3%83%AAwindows-registry-%E3%83%AC%E3%82%B8%E3%82%B9%E3%83%88%E3%83%AA",
+          "decision": "維持案"
+        },
+        {
+          "title": "資格情報（Credential; Credentials）",
+          "url": "/reference/glossary/#%E8%B3%87%E6%A0%BC%E6%83%85%E5%A0%B1credential-credentials",
+          "decision": "維持案"
+        },
+        {
+          "title": "異常系（Exceptional Path; Error Path）",
+          "url": "/reference/glossary/#%E7%95%B0%E5%B8%B8%E7%B3%BBexceptional-path-error-path",
+          "decision": "維持案"
+        }
+      ],
+      "coverageRate": null,
+      "reason": "用語単位の全専門語分母は未確定。自動使用証跡と独立定義の対応を掲載し、率100%は主張しない"
+    },
+    {
+      "id": "cases/three-ai-maintenance/implementation-design",
+      "title": "03. コード探索と人間の確認で、変更箇所と実現方法を絞る",
+      "definitions": [
+        {
+          "title": "AI（人工知能）",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIシステム",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "コンテキスト（Context）",
+          "url": "/reference/glossary/#%E3%82%B3%E3%83%B3%E3%83%86%E3%82%AD%E3%82%B9%E3%83%88context",
+          "decision": "維持案"
+        },
+        {
+          "title": "対象範囲（Scope／スコープ）",
+          "url": "/reference/glossary/#%E5%AF%BE%E8%B1%A1%E7%AF%84%E5%9B%B2scope%E3%82%B9%E3%82%B3%E3%83%BC%E3%83%97",
+          "decision": "維持案"
+        },
+        {
+          "title": "API契約（API Contract）",
+          "url": "/reference/glossary/#api%E5%A5%91%E7%B4%84api-contract",
+          "decision": "維持案"
+        },
+        {
+          "title": "オペレーティングシステム（Operating System／OS）",
+          "url": "/reference/glossary/#%E3%82%AA%E3%83%9A%E3%83%AC%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0operating-systemos",
+          "decision": "維持案"
+        },
+        {
+          "title": "暗号化（Encryption）",
+          "url": "/reference/glossary/#%E6%9A%97%E5%8F%B7%E5%8C%96encryption",
+          "decision": "維持案"
+        },
+        {
+          "title": "説明可能AI（Explainable AI／XAI）",
+          "url": "/reference/glossary/#%E8%AA%AC%E6%98%8E%E5%8F%AF%E8%83%BDaiexplainable-aixai",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIガバナンス（AI Governance）",
+          "url": "/reference/glossary/#ai%E3%82%AC%E3%83%90%E3%83%8A%E3%83%B3%E3%82%B9ai-governance",
+          "decision": "維持案"
+        },
+        {
+          "title": "API（Application Programming Interface）",
+          "url": "/reference/glossary/#apiapplication-programming-interface",
+          "decision": "維持案"
+        },
+        {
+          "title": "GitHub Copilot（ギットハブ・コパイロット）",
+          "url": "/reference/glossary/#github-copilot%E3%82%AE%E3%83%83%E3%83%88%E3%83%8F%E3%83%96%E3%82%B3%E3%83%91%E3%82%A4%E3%83%AD%E3%83%83%E3%83%88",
+          "decision": "維持案"
+        },
+        {
+          "title": "GPT（Generative Pre-trained Transformer）",
+          "url": "/reference/glossary/#gptgenerative-pre-trained-transformer",
+          "decision": "維持案"
+        },
+        {
+          "title": "Microsoft 365 Copilot（マイクロソフト365コパイロット）",
+          "url": "/reference/glossary/#microsoft-365-copilot%E3%83%9E%E3%82%A4%E3%82%AF%E3%83%AD%E3%82%BD%E3%83%95%E3%83%88365%E3%82%B3%E3%83%91%E3%82%A4%E3%83%AD%E3%83%83%E3%83%88",
+          "decision": "維持案"
+        },
+        {
+          "title": "Windowsレジストリ（Windows Registry; レジストリ）",
+          "url": "/reference/glossary/#windows%E3%83%AC%E3%82%B8%E3%82%B9%E3%83%88%E3%83%AAwindows-registry-%E3%83%AC%E3%82%B8%E3%82%B9%E3%83%88%E3%83%AA",
+          "decision": "維持案"
+        },
+        {
+          "title": "正常系（Normal Path; Happy Path）",
+          "url": "/reference/glossary/#%E6%AD%A3%E5%B8%B8%E7%B3%BBnormal-path-happy-path",
+          "decision": "維持案"
+        }
+      ],
+      "coverageRate": null,
+      "reason": "用語単位の全専門語分母は未確定。自動使用証跡と独立定義の対応を掲載し、率100%は主張しない"
+    },
+    {
+      "id": "cases/three-ai-maintenance/results-and-reflections",
+      "title": "07. 内製化の成果と保守手法の適用条件",
+      "definitions": [
+        {
+          "title": "AI（人工知能）",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIシステム",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "成果物（Artifact）",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "コンテキスト（Context）",
+          "url": "/reference/glossary/#%E3%82%B3%E3%83%B3%E3%83%86%E3%82%AD%E3%82%B9%E3%83%88context",
+          "decision": "維持案"
+        },
+        {
+          "title": "アウトソーシング（Outsourcing; 外部委託）",
+          "url": "/reference/glossary/#%E3%82%A2%E3%82%A6%E3%83%88%E3%82%BD%E3%83%BC%E3%82%B7%E3%83%B3%E3%82%B0outsourcing-%E5%A4%96%E9%83%A8%E5%A7%94%E8%A8%97",
+          "decision": "維持案"
+        },
+        {
+          "title": "内製化（Insourcing）",
+          "url": "/reference/glossary/#%E5%86%85%E8%A3%BD%E5%8C%96insourcing",
+          "decision": "維持案"
+        },
+        {
+          "title": "業務フロー（Business Flow）",
+          "url": "/reference/glossary/#%E6%A5%AD%E5%8B%99%E3%83%95%E3%83%AD%E3%83%BCbusiness-flow",
+          "decision": "維持案"
+        },
+        {
+          "title": "ビュー（View）",
+          "url": "/reference/glossary/#%E3%83%93%E3%83%A5%E3%83%BCview",
+          "decision": "維持案"
+        },
+        {
+          "title": "高可用性（High Availability／HA）",
+          "url": "/reference/glossary/#%E9%AB%98%E5%8F%AF%E7%94%A8%E6%80%A7high-availabilityha",
+          "decision": "維持案"
+        },
+        {
+          "title": "オペレーティングシステム（Operating System／OS）",
+          "url": "/reference/glossary/#%E3%82%AA%E3%83%9A%E3%83%AC%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0operating-systemos",
+          "decision": "維持案"
+        },
+        {
+          "title": "可用性（Availability）",
+          "url": "/reference/glossary/#%E5%8F%AF%E7%94%A8%E6%80%A7availability",
+          "decision": "維持案"
+        },
+        {
+          "title": "説明可能AI（Explainable AI／XAI）",
+          "url": "/reference/glossary/#%E8%AA%AC%E6%98%8E%E5%8F%AF%E8%83%BDaiexplainable-aixai",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIガバナンス（AI Governance）",
+          "url": "/reference/glossary/#ai%E3%82%AC%E3%83%90%E3%83%8A%E3%83%B3%E3%82%B9ai-governance",
+          "decision": "維持案"
+        },
+        {
+          "title": "単体テスト（Unit Test）",
+          "url": "/reference/glossary/#%E5%8D%98%E4%BD%93%E3%83%86%E3%82%B9%E3%83%88unit-test",
+          "decision": "維持案"
+        },
+        {
+          "title": "Excel（Microsoft Excel）",
+          "url": "/reference/glossary/#excelmicrosoft-excel",
+          "decision": "維持案"
+        },
+        {
+          "title": "正常系（Normal Path; Happy Path）",
+          "url": "/reference/glossary/#%E6%AD%A3%E5%B8%B8%E7%B3%BBnormal-path-happy-path",
+          "decision": "維持案"
+        },
+        {
+          "title": "異常系（Exceptional Path; Error Path）",
+          "url": "/reference/glossary/#%E7%95%B0%E5%B8%B8%E7%B3%BBexceptional-path-error-path",
+          "decision": "維持案"
+        },
+        {
+          "title": "適用条件（Applicability Conditions）",
+          "url": "/reference/glossary/#%E9%81%A9%E7%94%A8%E6%9D%A1%E4%BB%B6applicability-conditions",
+          "decision": "維持案"
+        },
+        {
+          "title": "承認済み Approved",
+          "url": "/reference/responsibility-state-model/#%E6%88%90%E6%9E%9C%E7%89%A9%E3%81%AE%E7%8A%B6%E6%85%8B",
+          "decision": "維持案"
+        }
+      ],
+      "coverageRate": null,
+      "reason": "用語単位の全専門語分母は未確定。自動使用証跡と独立定義の対応を掲載し、率100%は主張しない"
+    },
+    {
+      "id": "cases/three-ai-maintenance/reviewable-specifications",
+      "title": "04. 分散した検討結果を、レビュー可能な仕様書へ集約する",
+      "definitions": [
+        {
+          "title": "AI（人工知能）",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIシステム",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "仕様（Specification）",
+          "url": "/reference/glossary/#%E4%BB%95%E6%A7%98specification",
+          "decision": "維持案"
+        },
+        {
+          "title": "ビュー（View）",
+          "url": "/reference/glossary/#%E3%83%93%E3%83%A5%E3%83%BCview",
+          "decision": "維持案"
+        },
+        {
+          "title": "停止条件（Base Case）",
+          "url": "/reference/glossary/#%E5%81%9C%E6%AD%A2%E6%9D%A1%E4%BB%B6base-case",
+          "decision": "維持案"
+        },
+        {
+          "title": "説明可能AI（Explainable AI／XAI）",
+          "url": "/reference/glossary/#%E8%AA%AC%E6%98%8E%E5%8F%AF%E8%83%BDaiexplainable-aixai",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIガバナンス（AI Governance）",
+          "url": "/reference/glossary/#ai%E3%82%AC%E3%83%90%E3%83%8A%E3%83%B3%E3%82%B9ai-governance",
+          "decision": "維持案"
+        },
+        {
+          "title": "Excel（Microsoft Excel）",
+          "url": "/reference/glossary/#excelmicrosoft-excel",
+          "decision": "維持案"
+        },
+        {
+          "title": "GPT（Generative Pre-trained Transformer）",
+          "url": "/reference/glossary/#gptgenerative-pre-trained-transformer",
+          "decision": "維持案"
+        },
+        {
+          "title": "Microsoft 365 Copilot（マイクロソフト365コパイロット）",
+          "url": "/reference/glossary/#microsoft-365-copilot%E3%83%9E%E3%82%A4%E3%82%AF%E3%83%AD%E3%82%BD%E3%83%95%E3%83%88365%E3%82%B3%E3%83%91%E3%82%A4%E3%83%AD%E3%83%83%E3%83%88",
+          "decision": "維持案"
+        },
+        {
+          "title": "正常系（Normal Path; Happy Path）",
+          "url": "/reference/glossary/#%E6%AD%A3%E5%B8%B8%E7%B3%BBnormal-path-happy-path",
+          "decision": "維持案"
+        },
+        {
+          "title": "異常系（Exceptional Path; Error Path）",
+          "url": "/reference/glossary/#%E7%95%B0%E5%B8%B8%E7%B3%BBexceptional-path-error-path",
+          "decision": "維持案"
+        },
+        {
+          "title": "承認済み Approved",
+          "url": "/reference/responsibility-state-model/#%E6%88%90%E6%9E%9C%E7%89%A9%E3%81%AE%E7%8A%B6%E6%85%8B",
+          "decision": "維持案"
+        }
+      ],
+      "coverageRate": null,
+      "reason": "用語単位の全専門語分母は未確定。自動使用証跡と独立定義の対応を掲載し、率100%は主張しない"
+    },
+    {
+      "id": "cases/three-ai-maintenance/sharing-current-specifications",
+      "title": "05. 確認した現行仕様をAI間で渡し、仕様書へ反映する",
+      "definitions": [
+        {
+          "title": "AI（人工知能）",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIシステム",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "成果物（Artifact）",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "ビュー（View）",
+          "url": "/reference/glossary/#%E3%83%93%E3%83%A5%E3%83%BCview",
+          "decision": "維持案"
+        },
+        {
+          "title": "API契約（API Contract）",
+          "url": "/reference/glossary/#api%E5%A5%91%E7%B4%84api-contract",
+          "decision": "維持案"
+        },
+        {
+          "title": "暗号化（Encryption）",
+          "url": "/reference/glossary/#%E6%9A%97%E5%8F%B7%E5%8C%96encryption",
+          "decision": "維持案"
+        },
+        {
+          "title": "説明可能AI（Explainable AI／XAI）",
+          "url": "/reference/glossary/#%E8%AA%AC%E6%98%8E%E5%8F%AF%E8%83%BDaiexplainable-aixai",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIガバナンス（AI Governance）",
+          "url": "/reference/glossary/#ai%E3%82%AC%E3%83%90%E3%83%8A%E3%83%B3%E3%82%B9ai-governance",
+          "decision": "維持案"
+        },
+        {
+          "title": "単体テスト（Unit Test）",
+          "url": "/reference/glossary/#%E5%8D%98%E4%BD%93%E3%83%86%E3%82%B9%E3%83%88unit-test",
+          "decision": "維持案"
+        },
+        {
+          "title": "API（Application Programming Interface）",
+          "url": "/reference/glossary/#apiapplication-programming-interface",
+          "decision": "維持案"
+        },
+        {
+          "title": "Excel（Microsoft Excel）",
+          "url": "/reference/glossary/#excelmicrosoft-excel",
+          "decision": "維持案"
+        },
+        {
+          "title": "GitHub Copilot（ギットハブ・コパイロット）",
+          "url": "/reference/glossary/#github-copilot%E3%82%AE%E3%83%83%E3%83%88%E3%83%8F%E3%83%96%E3%82%B3%E3%83%91%E3%82%A4%E3%83%AD%E3%83%83%E3%83%88",
+          "decision": "維持案"
+        },
+        {
+          "title": "GPT（Generative Pre-trained Transformer）",
+          "url": "/reference/glossary/#gptgenerative-pre-trained-transformer",
+          "decision": "維持案"
+        },
+        {
+          "title": "Microsoft 365 Copilot（マイクロソフト365コパイロット）",
+          "url": "/reference/glossary/#microsoft-365-copilot%E3%83%9E%E3%82%A4%E3%82%AF%E3%83%AD%E3%82%BD%E3%83%95%E3%83%88365%E3%82%B3%E3%83%91%E3%82%A4%E3%83%AD%E3%83%83%E3%83%88",
+          "decision": "維持案"
+        },
+        {
+          "title": "Windowsレジストリ（Windows Registry; レジストリ）",
+          "url": "/reference/glossary/#windows%E3%83%AC%E3%82%B8%E3%82%B9%E3%83%88%E3%83%AAwindows-registry-%E3%83%AC%E3%82%B8%E3%82%B9%E3%83%88%E3%83%AA",
+          "decision": "維持案"
+        },
+        {
+          "title": "正常系（Normal Path; Happy Path）",
+          "url": "/reference/glossary/#%E6%AD%A3%E5%B8%B8%E7%B3%BBnormal-path-happy-path",
+          "decision": "維持案"
+        },
+        {
+          "title": "異常系（Exceptional Path; Error Path）",
+          "url": "/reference/glossary/#%E7%95%B0%E5%B8%B8%E7%B3%BBexceptional-path-error-path",
+          "decision": "維持案"
+        },
+        {
+          "title": "引継ぎ（Handoff; ハンドオフ）",
+          "url": "/reference/glossary/#%E5%BC%95%E7%B6%99%E3%81%8Ehandoff-%E3%83%8F%E3%83%B3%E3%83%89%E3%82%AA%E3%83%95",
+          "decision": "維持案"
+        },
+        {
+          "title": "レビュー済み Reviewed",
+          "url": "/reference/responsibility-state-model/#%E6%88%90%E6%9E%9C%E7%89%A9%E3%81%AE%E7%8A%B6%E6%85%8B",
+          "decision": "維持案"
+        }
+      ],
+      "coverageRate": null,
+      "reason": "用語単位の全専門語分母は未確定。自動使用証跡と独立定義の対応を掲載し、率100%は主張しない"
+    },
+    {
+      "id": "cases/three-ai-maintenance/structuring-failure-handling",
+      "title": "02. 安全停止と責務範囲を定める異常系設計",
+      "definitions": [
+        {
+          "title": "AI（人工知能）",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIシステム",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "コンテキスト（Context）",
+          "url": "/reference/glossary/#%E3%82%B3%E3%83%B3%E3%83%86%E3%82%AD%E3%82%B9%E3%83%88context",
+          "decision": "維持案"
+        },
+        {
+          "title": "方策（Policy）",
+          "url": "/reference/glossary/#%E6%96%B9%E7%AD%96policy",
+          "decision": "維持案"
+        },
+        {
+          "title": "ビュー（View）",
+          "url": "/reference/glossary/#%E3%83%93%E3%83%A5%E3%83%BCview",
+          "decision": "維持案"
+        },
+        {
+          "title": "オペレーティングシステム（Operating System／OS）",
+          "url": "/reference/glossary/#%E3%82%AA%E3%83%9A%E3%83%AC%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0operating-systemos",
+          "decision": "維持案"
+        },
+        {
+          "title": "説明可能AI（Explainable AI／XAI）",
+          "url": "/reference/glossary/#%E8%AA%AC%E6%98%8E%E5%8F%AF%E8%83%BDaiexplainable-aixai",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIガバナンス（AI Governance）",
+          "url": "/reference/glossary/#ai%E3%82%AC%E3%83%90%E3%83%8A%E3%83%B3%E3%82%B9ai-governance",
+          "decision": "維持案"
+        },
+        {
+          "title": "GitHub Copilot（ギットハブ・コパイロット）",
+          "url": "/reference/glossary/#github-copilot%E3%82%AE%E3%83%83%E3%83%88%E3%83%8F%E3%83%96%E3%82%B3%E3%83%91%E3%82%A4%E3%83%AD%E3%83%83%E3%83%88",
+          "decision": "維持案"
+        },
+        {
+          "title": "GPT（Generative Pre-trained Transformer）",
+          "url": "/reference/glossary/#gptgenerative-pre-trained-transformer",
+          "decision": "維持案"
+        },
+        {
+          "title": "Microsoft 365 Copilot（マイクロソフト365コパイロット）",
+          "url": "/reference/glossary/#microsoft-365-copilot%E3%83%9E%E3%82%A4%E3%82%AF%E3%83%AD%E3%82%BD%E3%83%95%E3%83%88365%E3%82%B3%E3%83%91%E3%82%A4%E3%83%AD%E3%83%83%E3%83%88",
+          "decision": "維持案"
+        },
+        {
+          "title": "ユーザープロファイル（User Profile）",
+          "url": "/reference/glossary/#%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E3%83%97%E3%83%AD%E3%83%95%E3%82%A1%E3%82%A4%E3%83%ABuser-profile",
+          "decision": "維持案"
+        },
+        {
+          "title": "資格情報（Credential; Credentials）",
+          "url": "/reference/glossary/#%E8%B3%87%E6%A0%BC%E6%83%85%E5%A0%B1credential-credentials",
+          "decision": "維持案"
+        },
+        {
+          "title": "正常系（Normal Path; Happy Path）",
+          "url": "/reference/glossary/#%E6%AD%A3%E5%B8%B8%E7%B3%BBnormal-path-happy-path",
+          "decision": "維持案"
+        },
+        {
+          "title": "異常系（Exceptional Path; Error Path）",
+          "url": "/reference/glossary/#%E7%95%B0%E5%B8%B8%E7%B3%BBexceptional-path-error-path",
+          "decision": "維持案"
+        },
+        {
+          "title": "再試行（Retry）",
+          "url": "/reference/glossary/#%E5%86%8D%E8%A9%A6%E8%A1%8Cretry",
+          "decision": "維持案"
+        }
+      ],
+      "coverageRate": null,
+      "reason": "用語単位の全専門語分母は未確定。自動使用証跡と独立定義の対応を掲載し、率100%は主張しない"
+    },
+    {
+      "id": "cases/three-ai-maintenance",
+      "title": "複数AIを使い分けるレガシー保守",
+      "definitions": [
+        {
+          "title": "AI（人工知能）",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIシステム",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "成果物（Artifact）",
+          "url": "/reference/glossary/#%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8%E5%AE%9F%E8%A1%8C%E6%A7%8B%E9%80%A0",
+          "decision": "維持案"
+        },
+        {
+          "title": "コンテキスト（Context）",
+          "url": "/reference/glossary/#%E3%82%B3%E3%83%B3%E3%83%86%E3%82%AD%E3%82%B9%E3%83%88context",
+          "decision": "維持案"
+        },
+        {
+          "title": "アウトソーシング（Outsourcing; 外部委託）",
+          "url": "/reference/glossary/#%E3%82%A2%E3%82%A6%E3%83%88%E3%82%BD%E3%83%BC%E3%82%B7%E3%83%B3%E3%82%B0outsourcing-%E5%A4%96%E9%83%A8%E5%A7%94%E8%A8%97",
+          "decision": "維持案"
+        },
+        {
+          "title": "ビュー（View）",
+          "url": "/reference/glossary/#%E3%83%93%E3%83%A5%E3%83%BCview",
+          "decision": "維持案"
+        },
+        {
+          "title": "API契約（API Contract）",
+          "url": "/reference/glossary/#api%E5%A5%91%E7%B4%84api-contract",
+          "decision": "維持案"
+        },
+        {
+          "title": "オペレーティングシステム（Operating System／OS）",
+          "url": "/reference/glossary/#%E3%82%AA%E3%83%9A%E3%83%AC%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0operating-systemos",
+          "decision": "維持案"
+        },
+        {
+          "title": "暗号化（Encryption）",
+          "url": "/reference/glossary/#%E6%9A%97%E5%8F%B7%E5%8C%96encryption",
+          "decision": "維持案"
+        },
+        {
+          "title": "説明可能AI（Explainable AI／XAI）",
+          "url": "/reference/glossary/#%E8%AA%AC%E6%98%8E%E5%8F%AF%E8%83%BDaiexplainable-aixai",
+          "decision": "維持案"
+        },
+        {
+          "title": "AIガバナンス（AI Governance）",
+          "url": "/reference/glossary/#ai%E3%82%AC%E3%83%90%E3%83%8A%E3%83%B3%E3%82%B9ai-governance",
+          "decision": "維持案"
+        },
+        {
+          "title": "単体テスト（Unit Test）",
+          "url": "/reference/glossary/#%E5%8D%98%E4%BD%93%E3%83%86%E3%82%B9%E3%83%88unit-test",
+          "decision": "維持案"
+        },
+        {
+          "title": "API（Application Programming Interface）",
+          "url": "/reference/glossary/#apiapplication-programming-interface",
+          "decision": "維持案"
+        },
+        {
+          "title": "CNG（Cryptography API: Next Generation）",
+          "url": "/reference/glossary/#cngcryptography-api-next-generation",
+          "decision": "維持案"
+        },
+        {
+          "title": "DPAPI（Data Protection API）",
+          "url": "/reference/glossary/#dpapidata-protection-api",
+          "decision": "維持案"
+        },
+        {
+          "title": "Excel（Microsoft Excel）",
+          "url": "/reference/glossary/#excelmicrosoft-excel",
+          "decision": "維持案"
+        },
+        {
+          "title": "GitHub Copilot（ギットハブ・コパイロット）",
+          "url": "/reference/glossary/#github-copilot%E3%82%AE%E3%83%83%E3%83%88%E3%83%8F%E3%83%96%E3%82%B3%E3%83%91%E3%82%A4%E3%83%AD%E3%83%83%E3%83%88",
+          "decision": "維持案"
+        },
+        {
+          "title": "Windows（Microsoft Windows）",
+          "url": "/reference/glossary/#windowsmicrosoft-windows",
+          "decision": "維持案"
+        },
+        {
+          "title": "GPT（Generative Pre-trained Transformer）",
+          "url": "/reference/glossary/#gptgenerative-pre-trained-transformer",
+          "decision": "維持案"
+        },
+        {
+          "title": "Microsoft 365 Copilot（マイクロソフト365コパイロット）",
+          "url": "/reference/glossary/#microsoft-365-copilot%E3%83%9E%E3%82%A4%E3%82%AF%E3%83%AD%E3%82%BD%E3%83%95%E3%83%88365%E3%82%B3%E3%83%91%E3%82%A4%E3%83%AD%E3%83%83%E3%83%88",
+          "decision": "維持案"
+        },
+        {
+          "title": "CRA（Cyber Resilience Act; サイバーレジリエンス法）",
+          "url": "/reference/glossary/#cracyber-resilience-act-%E3%82%B5%E3%82%A4%E3%83%90%E3%83%BC%E3%83%AC%E3%82%B8%E3%83%AA%E3%82%A8%E3%83%B3%E3%82%B9%E6%B3%95",
+          "decision": "維持案"
+        },
+        {
+          "title": "Windowsレジストリ（Windows Registry; レジストリ）",
+          "url": "/reference/glossary/#windows%E3%83%AC%E3%82%B8%E3%82%B9%E3%83%88%E3%83%AAwindows-registry-%E3%83%AC%E3%82%B8%E3%82%B9%E3%83%88%E3%83%AA",
+          "decision": "維持案"
+        },
+        {
+          "title": "ユーザープロファイル（User Profile）",
+          "url": "/reference/glossary/#%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E3%83%97%E3%83%AD%E3%83%95%E3%82%A1%E3%82%A4%E3%83%ABuser-profile",
+          "decision": "維持案"
+        },
+        {
+          "title": "正常系（Normal Path; Happy Path）",
+          "url": "/reference/glossary/#%E6%AD%A3%E5%B8%B8%E7%B3%BBnormal-path-happy-path",
+          "decision": "維持案"
+        },
+        {
+          "title": "異常系（Exceptional Path; Error Path）",
+          "url": "/reference/glossary/#%E7%95%B0%E5%B8%B8%E7%B3%BBexceptional-path-error-path",
+          "decision": "維持案"
+        },
+        {
+          "title": "切り分け（Fault Isolation; 切分け）",
+          "url": "/reference/glossary/#%E5%88%87%E3%82%8A%E5%88%86%E3%81%91fault-isolation-%E5%88%87%E5%88%86%E3%81%91",
+          "decision": "維持案"
+        },
+        {
+          "title": "工期（Duration; 開発期間）",
+          "url": "/reference/glossary/#%E5%B7%A5%E6%9C%9Fduration-%E9%96%8B%E7%99%BA%E6%9C%9F%E9%96%93",
+          "decision": "維持案"
+        },
+        {
+          "title": "完全化保守（Perfective Maintenance）",
+          "url": "/reference/glossary/#%E5%AE%8C%E5%85%A8%E5%8C%96%E4%BF%9D%E5%AE%88perfective-maintenance",
+          "decision": "維持案"
+        }
+      ],
+      "coverageRate": null,
+      "reason": "用語単位の全専門語分母は未確定。自動使用証跡と独立定義の対応を掲載し、率100%は主張しない"
+    }
+  ]
+}
