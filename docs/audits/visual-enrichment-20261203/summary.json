@@ -1,0 +1,66 @@
+{
+  "baseline": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+  "routes": 126,
+  "existingVisibleFigures": 98,
+  "additional": 179,
+  "modifications": 70,
+  "noAddition": [
+    {
+      "route": "/garden-notes/",
+      "reason": "更新履歴の日時・トピックを探す一覧。説明対象となる新しい中心概念がなく、概念図は各リンク先で示す。履歴の先読みを妨げない。"
+    },
+    {
+      "route": "/reference/",
+      "reason": "検索入口と4資料への導線を優先。概念の説明図は該当FAQへ限定し、入口で同じ説明を重複させない。"
+    },
+    {
+      "route": "/reference/glossary/",
+      "reason": "全定義への到達性と表示性能を優先。一律追加をせず、個別FAQの候補は数学記号・評価指標の今回の選定と分離して扱う。"
+    }
+  ],
+  "previousHolds": 67,
+  "reconsideredHoldsWithAddition": 64,
+  "domains": [
+    {
+      "domain": "サイト共通",
+      "routes": 4,
+      "additional": 5
+    },
+    {
+      "domain": "AI・数理",
+      "routes": 20,
+      "additional": 21
+    },
+    {
+      "domain": "システム設計",
+      "routes": 34,
+      "additional": 52
+    },
+    {
+      "domain": "キャリア",
+      "routes": 1,
+      "additional": 2
+    },
+    {
+      "domain": "事例",
+      "routes": 46,
+      "additional": 64
+    },
+    {
+      "domain": "DX",
+      "routes": 13,
+      "additional": 26
+    },
+    {
+      "domain": "IT戦略・企画",
+      "routes": 3,
+      "additional": 6
+    },
+    {
+      "domain": "用語・数式集",
+      "routes": 5,
+      "additional": 3
+    }
+  ],
+  "note": "説明対象と形式は企画案。追加数は制作見積りでノルマではない。試作以外は未制作。既存のテーマ/レイアウト出力196と可視図98を区別する。"
+}

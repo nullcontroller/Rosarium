@@ -1,0 +1,410 @@
+{
+  "scope": "Prototype measurements; production article assets unchanged",
+  "assets": 56,
+  "totalVariantStorageBytes": 149294,
+  "mobile14RawBytes": 37540,
+  "mobile14GzipBytes": 15508,
+  "desktop14RawBytes": 37107,
+  "galleryHtmlRawBytes": 26774,
+  "galleryHtmlGzipBytes": 5397,
+  "maxSvgNodes": 63,
+  "projection": {
+    "notMeasurement": true,
+    "condition": "179 proposed additions at prototype mean raw size; one chosen responsive/theme variant per figure; not an actual site build or transfer measurement",
+    "additionalSelectedVariantRawBytes": 479976
+  },
+  "rows": [
+    {
+      "file": "about-knowledge-desktop-dark.svg",
+      "bytes": 3021,
+      "gzip": 1159,
+      "nodes": 41,
+      "sha256": "487301fc816eb44c12a30ab483a4386110edecb401555deb170d126c18b8ee36"
+    },
+    {
+      "file": "about-knowledge-desktop-light.svg",
+      "bytes": 3021,
+      "gzip": 1160,
+      "nodes": 41,
+      "sha256": "e33e451957b2c239281d4e90613e1008b953b7eff3a10c959de069b2e39bcbf6"
+    },
+    {
+      "file": "about-knowledge-mobile-dark.svg",
+      "bytes": 3019,
+      "gzip": 1129,
+      "nodes": 41,
+      "sha256": "56c8507bbf405cc54197c81e5dbb161c9a4ae4ff3fedabaca2d51dabce8b4be1"
+    },
+    {
+      "file": "about-knowledge-mobile-light.svg",
+      "bytes": 3019,
+      "gzip": 1131,
+      "nodes": 41,
+      "sha256": "99b06519600858fe33533b4ac4f632883e0123a4e0aba01d92815d1a4071274f"
+    },
+    {
+      "file": "asset-responsibility-desktop-dark.svg",
+      "bytes": 2122,
+      "gzip": 1043,
+      "nodes": 24,
+      "sha256": "d84c4bbc78d9c883d3e933d503590480b59aa228095956ab15212f554498a8cc"
+    },
+    {
+      "file": "asset-responsibility-desktop-light.svg",
+      "bytes": 2122,
+      "gzip": 1043,
+      "nodes": 24,
+      "sha256": "a83e1f79016210f2e6bbb1ebc3ecda732f2f7ed019b6699b179fec39204f49fc"
+    },
+    {
+      "file": "asset-responsibility-mobile-dark.svg",
+      "bytes": 2120,
+      "gzip": 1021,
+      "nodes": 24,
+      "sha256": "e11ded7d639177609e79fcf5fdb031b523aad8898f91b7ad38346d7d60b0b702"
+    },
+    {
+      "file": "asset-responsibility-mobile-light.svg",
+      "bytes": 2120,
+      "gzip": 1023,
+      "nodes": 24,
+      "sha256": "bb1a4a1b1522990edd40310f4a09e4f0dff8642970fd6e3d075b186bc8a90d0d"
+    },
+    {
+      "file": "asset-system-desktop-dark.svg",
+      "bytes": 2898,
+      "gzip": 1289,
+      "nodes": 38,
+      "sha256": "9114aacf4a6097aadfa18f656a4c1de9a0ca99c5085be8d995b7b186b543b7a3"
+    },
+    {
+      "file": "asset-system-desktop-light.svg",
+      "bytes": 2898,
+      "gzip": 1290,
+      "nodes": 38,
+      "sha256": "faffc0b05e1ca0a755cc3710ae60218c50dde295fdbf77b9db4a27c27359fbb5"
+    },
+    {
+      "file": "asset-system-mobile-dark.svg",
+      "bytes": 2959,
+      "gzip": 1273,
+      "nodes": 39,
+      "sha256": "b2ca696baf1bb373b8bda0888b48b662d2122416433ada7858a185e4dd6aaaa7"
+    },
+    {
+      "file": "asset-system-mobile-light.svg",
+      "bytes": 2959,
+      "gzip": 1274,
+      "nodes": 39,
+      "sha256": "f1499e469d1db3bf071df712df66f5e69d759a2bb71c08f876958f0564fea598"
+    },
+    {
+      "file": "attention-matrix-desktop-dark.svg",
+      "bytes": 2666,
+      "gzip": 1057,
+      "nodes": 36,
+      "sha256": "deb8ad60378e17c298208d6c981190cef24eccba894baa59b41208938f692f7c"
+    },
+    {
+      "file": "attention-matrix-desktop-light.svg",
+      "bytes": 2666,
+      "gzip": 1059,
+      "nodes": 36,
+      "sha256": "5d26f7796055eae70b15601fd04fb1e51c84aa5f2905f6616fe5b4ffc93ab69e"
+    },
+    {
+      "file": "attention-matrix-mobile-dark.svg",
+      "bytes": 2624,
+      "gzip": 1046,
+      "nodes": 36,
+      "sha256": "ce1699f81eec11c4a4dabd527497e8083c9dd838042d1b4e99752b6b2a1ecc62"
+    },
+    {
+      "file": "attention-matrix-mobile-light.svg",
+      "bytes": 2624,
+      "gzip": 1046,
+      "nodes": 36,
+      "sha256": "fa4dedcd22275899d14565310448abbe8869f193d1cc939c615b2aee4d839ff8"
+    },
+    {
+      "file": "attention-mixture-desktop-dark.svg",
+      "bytes": 2042,
+      "gzip": 985,
+      "nodes": 25,
+      "sha256": "459f6b0edb219755d5df67a1317e303220b435ef12427b5d4d18dd93cb0371f2"
+    },
+    {
+      "file": "attention-mixture-desktop-light.svg",
+      "bytes": 2042,
+      "gzip": 985,
+      "nodes": 25,
+      "sha256": "09d784e2edf5418fbc7e4de057315c82c9025ad28ce1f3a14f904e5695b57f13"
+    },
+    {
+      "file": "attention-mixture-mobile-dark.svg",
+      "bytes": 2042,
+      "gzip": 985,
+      "nodes": 25,
+      "sha256": "e30a875d0c4a0e2d8500bf19288f2e15dc63995c312b62575517e79f48e9fc81"
+    },
+    {
+      "file": "attention-mixture-mobile-light.svg",
+      "bytes": 2042,
+      "gzip": 985,
+      "nodes": 25,
+      "sha256": "c359478d095945077321943b9e206e4ca2088d7006efd9190fca1706799e85f7"
+    },
+    {
+      "file": "career-evidence-desktop-dark.svg",
+      "bytes": 2616,
+      "gzip": 1155,
+      "nodes": 35,
+      "sha256": "412d25f8749cb7471ba100cf8a2eea1cde4efce0f1becae467f79b590eecf079"
+    },
+    {
+      "file": "career-evidence-desktop-light.svg",
+      "bytes": 2616,
+      "gzip": 1156,
+      "nodes": 35,
+      "sha256": "d12a2d193040a1abd3924b346dafe3adc9fd42ad5772f69e6e1356a89af96c1c"
+    },
+    {
+      "file": "career-evidence-mobile-dark.svg",
+      "bytes": 2616,
+      "gzip": 1119,
+      "nodes": 35,
+      "sha256": "6f080071edabbe7b1557c155d9162ff678a6f5bb3073be26d3c4e785875e6f8e"
+    },
+    {
+      "file": "career-evidence-mobile-light.svg",
+      "bytes": 2616,
+      "gzip": 1120,
+      "nodes": 35,
+      "sha256": "b3238a80f7dffa961353cb0fb2d9deaf232046086be4149f4643e038dff59741"
+    },
+    {
+      "file": "dx-assignment-desktop-dark.svg",
+      "bytes": 2001,
+      "gzip": 982,
+      "nodes": 24,
+      "sha256": "5011d84f60398c633d2651a117942bb9ed51d6ef945e3eab304ba8e9d86d65b1"
+    },
+    {
+      "file": "dx-assignment-desktop-light.svg",
+      "bytes": 2001,
+      "gzip": 982,
+      "nodes": 24,
+      "sha256": "bc13345c328c42225aa0b1a59ecb12ce7a37a78792319f5539e680ef04c9bc89"
+    },
+    {
+      "file": "dx-assignment-mobile-dark.svg",
+      "bytes": 2001,
+      "gzip": 961,
+      "nodes": 24,
+      "sha256": "294cd0f632d20a1b36ccd6af5d030eecd233ad80fe2c166f521eee47bed656cb"
+    },
+    {
+      "file": "dx-assignment-mobile-light.svg",
+      "bytes": 2001,
+      "gzip": 962,
+      "nodes": 24,
+      "sha256": "a6c05e3123676e8721551e95ef0de907c3f2a5a91662a44078e24c0c20bead30"
+    },
+    {
+      "file": "dx-ecrs-desktop-dark.svg",
+      "bytes": 2586,
+      "gzip": 1075,
+      "nodes": 38,
+      "sha256": "680a585004d3319ed384efba95ab5a599c2cc2d297437c670cfcb70618cb4ea6"
+    },
+    {
+      "file": "dx-ecrs-desktop-light.svg",
+      "bytes": 2586,
+      "gzip": 1075,
+      "nodes": 38,
+      "sha256": "d1c43e34330cc86a0036080b1c43cc8aa1c1483531c760c220992ec49b889888"
+    },
+    {
+      "file": "dx-ecrs-mobile-dark.svg",
+      "bytes": 2570,
+      "gzip": 1053,
+      "nodes": 38,
+      "sha256": "debf3b345a802bf26a104e6c2930333cd09bc7767560af9c63cda4fb82a2c1db"
+    },
+    {
+      "file": "dx-ecrs-mobile-light.svg",
+      "bytes": 2570,
+      "gzip": 1051,
+      "nodes": 38,
+      "sha256": "fb954213174b93e5fcbb2074da4f92b37df99a6f98bbaeaf92f6d5bc23e316ed"
+    },
+    {
+      "file": "planning-choice-desktop-dark.svg",
+      "bytes": 2479,
+      "gzip": 1077,
+      "nodes": 33,
+      "sha256": "3851c5c0addbbe093c38f34bdba1fee5cccb87acd71f30fcc2c7bbe8652a5f02"
+    },
+    {
+      "file": "planning-choice-desktop-light.svg",
+      "bytes": 2479,
+      "gzip": 1077,
+      "nodes": 33,
+      "sha256": "0cce050b9f4ba6bdaecb592b37e90e7b3bbb9860f73a40c29777e698598b83bb"
+    },
+    {
+      "file": "planning-choice-mobile-dark.svg",
+      "bytes": 2479,
+      "gzip": 1051,
+      "nodes": 33,
+      "sha256": "f0ad230b80310ca559232c5f633046f9700b82af4dcdd15a33c763fc4e75f17c"
+    },
+    {
+      "file": "planning-choice-mobile-light.svg",
+      "bytes": 2479,
+      "gzip": 1050,
+      "nodes": 33,
+      "sha256": "c85b46457d0503087b50c7c76a0050fb773761e89f6a2b4276c53b1f6020a8b9"
+    },
+    {
+      "file": "planning-lifecycle-desktop-dark.svg",
+      "bytes": 2081,
+      "gzip": 991,
+      "nodes": 29,
+      "sha256": "e5bfe543982c54ec3a86c854b278e145073baaa55ac76704ff037c1c68ca86db"
+    },
+    {
+      "file": "planning-lifecycle-desktop-light.svg",
+      "bytes": 2081,
+      "gzip": 992,
+      "nodes": 29,
+      "sha256": "087a73870f39347ff3ba65404193d970411fea5f0ffcdf7f19a917e36bf4384a"
+    },
+    {
+      "file": "planning-lifecycle-mobile-dark.svg",
+      "bytes": 2251,
+      "gzip": 994,
+      "nodes": 32,
+      "sha256": "0bf9c49315034df19289b994fd81e8338d2cdca545abd1f01d90be1592867a33"
+    },
+    {
+      "file": "planning-lifecycle-mobile-light.svg",
+      "bytes": 2251,
+      "gzip": 995,
+      "nodes": 32,
+      "sha256": "471fbdfd839d01a64131680722d57f6e0c28084c8daa38a0f9d215aec0a965ca"
+    },
+    {
+      "file": "system-matrix-desktop-dark.svg",
+      "bytes": 2417,
+      "gzip": 1071,
+      "nodes": 33,
+      "sha256": "03a95302d4bd4ea823bb0d1af66e4b79b14cd0fe7ab3675fbb0d778327e86c5f"
+    },
+    {
+      "file": "system-matrix-desktop-light.svg",
+      "bytes": 2417,
+      "gzip": 1071,
+      "nodes": 33,
+      "sha256": "00bc21e258c43058e41ae53398360601976bb09d0833257cec4b023f51dd1342"
+    },
+    {
+      "file": "system-matrix-mobile-dark.svg",
+      "bytes": 2318,
+      "gzip": 1023,
+      "nodes": 29,
+      "sha256": "0af56540902ca9f3489fc1a228df0036e0459ef306edc8675f2b51b054cbceff"
+    },
+    {
+      "file": "system-matrix-mobile-light.svg",
+      "bytes": 2318,
+      "gzip": 1024,
+      "nodes": 29,
+      "sha256": "28aff445f13a6e4f910265c2cc7fdc79098500806233a96ed9d29e91408218ce"
+    },
+    {
+      "file": "system-trace-desktop-dark.svg",
+      "bytes": 2457,
+      "gzip": 1027,
+      "nodes": 32,
+      "sha256": "7264d201c95b541230047d12c9345e8d9d029f27ab53479fd80484c246ee9b94"
+    },
+    {
+      "file": "system-trace-desktop-light.svg",
+      "bytes": 2457,
+      "gzip": 1027,
+      "nodes": 32,
+      "sha256": "572417caf315f20cdf1904bfb798d608290ef72f5dd1cbd718282db70d54c976"
+    },
+    {
+      "file": "system-trace-mobile-dark.svg",
+      "bytes": 2425,
+      "gzip": 1006,
+      "nodes": 32,
+      "sha256": "8e27851fd88de74281e666efe8dda8beccd1fc730a70217bf3f64de7c8dbc080"
+    },
+    {
+      "file": "system-trace-mobile-light.svg",
+      "bytes": 2425,
+      "gzip": 1005,
+      "nodes": 32,
+      "sha256": "a0c1df76178c092267dba97559cd02806bff66197cba349bd9be6203a90bd738"
+    },
+    {
+      "file": "temperature-bars-desktop-dark.svg",
+      "bytes": 4355,
+      "gzip": 1413,
+      "nodes": 63,
+      "sha256": "cc07de0be1b39918b58bbd9b59ebd1e6ce47085589c78f80907c27fa7fd22c14"
+    },
+    {
+      "file": "temperature-bars-desktop-light.svg",
+      "bytes": 4355,
+      "gzip": 1414,
+      "nodes": 63,
+      "sha256": "7ca1b3bfd1cfbe88ee858751bc67cd8778607972555554783fc96a3b0dc31d44"
+    },
+    {
+      "file": "temperature-bars-mobile-dark.svg",
+      "bytes": 4739,
+      "gzip": 1348,
+      "nodes": 63,
+      "sha256": "741865c660e589d3e1b85110c722f1d8569c2b957e6682d27afe4cefe4220c03"
+    },
+    {
+      "file": "temperature-bars-mobile-light.svg",
+      "bytes": 4739,
+      "gzip": 1350,
+      "nodes": 63,
+      "sha256": "510eedb36441151f828e4ffde156d41a20bc05faf4bf3263489692f3404c154f"
+    },
+    {
+      "file": "temperature-entropy-desktop-dark.svg",
+      "bytes": 3366,
+      "gzip": 1487,
+      "nodes": 30,
+      "sha256": "2fd1f15c87179275c3d2ee763283723c0a00ba9d44e7f8833941438599a21fed"
+    },
+    {
+      "file": "temperature-entropy-desktop-light.svg",
+      "bytes": 3366,
+      "gzip": 1489,
+      "nodes": 30,
+      "sha256": "3bf13ab4d9d5a86cc5d50a184dbee6cde3bf5c843e3e4dafe4f9fa52540fcef5"
+    },
+    {
+      "file": "temperature-entropy-mobile-dark.svg",
+      "bytes": 3377,
+      "gzip": 1491,
+      "nodes": 30,
+      "sha256": "0764c9dc01444b1f6964e7170a6a70dc626c155a9c51adc7e1ef747a9b0513f5"
+    },
+    {
+      "file": "temperature-entropy-mobile-light.svg",
+      "bytes": 3377,
+      "gzip": 1492,
+      "nodes": 30,
+      "sha256": "c9835771c2b1cc9b91053787aeb2f3a052d112c3a8825bd1f694571da34c89fb"
+    }
+  ]
+}
