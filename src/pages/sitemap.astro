@@ -1,5 +1,6 @@
 ---
 import Site from "../layouts/Site.astro";
+import VisualFigure from "../components/VisualFigure.astro";
 import PageHeader from "../components/PageHeader.astro";
 import NavIcon from "../components/NavIcon.astro";
 import { navigationItemForPath } from "../lib/navigation";
@@ -28,19 +29,7 @@ const headings = [
   <div class="architecture-map" data-architecture-guide>
     <section aria-labelledby="domain-relationships">
       <h2 id="domain-relationships">専門領域の関係</h2>
-      <figure class="domain-relationships" aria-labelledby="relationship-caption">
-        <div class="relationship-purpose"><NavIcon name={domains[0].icon} /><strong>{domains[0].title}</strong><span>目的・価値・実現する範囲を定める</span></div>
-        <p class="relationship-connector">↓ 目的と範囲を共有する</p>
-        <div class="relationship-pair">
-          <div><NavIcon name={domains[1].icon} /><strong>{domains[1].title}</strong><span>業務・組織・価値を変える</span></div>
-          <span class="relationship-align">相互に整合</span>
-          <div><NavIcon name={domains[2].icon} /><strong>{domains[2].title}</strong><span>要件・方式・品質を具体化する</span></div>
-        </div>
-        <p class="relationship-feedback">成果と制約を、次の構想・業務・設計へ戻す</p>
-        <div class="relationship-foundation"><NavIcon name={domains[3].icon} /><strong>{domains[3].title}</strong><span>AIを使う設計を、数学的・計算的原理から支える</span></div>
-        <div class="relationship-cases"><NavIcon name={cases.icon} /><strong>{cases.title}</strong><span>各領域を横断し、具体的な判断と検証から学ぶ</span></div>
-        <figcaption id="relationship-caption">四つの専門領域は上下の優劣や一方向の工程ではありません。業務とシステムを照合し、結果を構想へ戻します。AIは実現手段の一つであり、採用を前提としません。</figcaption>
-      </figure>
+      <VisualFigure id="sitemap-relations" />
     </section>
     <section aria-labelledby="choose-domain">
       <h2 id="choose-domain">関心に応じて読む領域</h2>

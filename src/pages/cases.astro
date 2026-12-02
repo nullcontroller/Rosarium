@@ -1,6 +1,7 @@
 ---
 import { getCollection } from "astro:content";
 import Site from "../layouts/Site.astro";
+import VisualFigure from "../components/VisualFigure.astro";
 import DesignStudiesGateway from "../components/DesignStudiesGateway.astro";
 import SeriesIndex from "../components/SeriesIndex.astro";
 import { caseStudies, type Entry } from "../lib/navigation";
@@ -28,6 +29,8 @@ const headings = [
 <Site title="事例" section="cases" headings={headings} toc="never">
   <PageHeader alignHero navigationPath="cases" title="事例" />
   <p>業務上の実務経験と個人開発を区別し、課題に対する設計判断と確認できた結果を示します。業務実務事例では、Bookとそこから派生した仮想設計も確認できます。</p>
+  <VisualFigure id="case-families" />
+  <VisualFigure id="case-reading" />
   {caseGroups
     .filter((group) => group.studies.length > 0)
     .map((group) => (

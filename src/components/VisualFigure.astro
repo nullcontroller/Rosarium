@@ -1,0 +1,8 @@
+---
+import figures from "../data/visual-enrichment.json";
+import { visualFigure } from "../lib/visual-figures.mjs";
+interface Props { id: string; }
+const spec=figures.find(figure=>figure.id===Astro.props.id);
+if(!spec)throw new Error(`Unknown visual figure: ${Astro.props.id}`);
+---
+<Fragment set:html={visualFigure(spec)} />
