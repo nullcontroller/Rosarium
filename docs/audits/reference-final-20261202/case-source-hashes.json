@@ -1,0 +1,182 @@
+[
+  {
+    "id": "cases/ai-technical-investigation/background",
+    "sha256": "e75fe76a07961c94991b522e000c73adf4b87e75e82b9976c2238580b422f21d"
+  },
+  {
+    "id": "cases/ai-technical-investigation/crash-resolution",
+    "sha256": "13613752c63ef7f38abc31c899e9b30f4aa0181c6917475eb14a960c7035350b"
+  },
+  {
+    "id": "cases/ai-technical-investigation/findings-and-evaluation",
+    "sha256": "13f2bd30c4b236b7b7eecb74ff81b7cfe9237c9404580f5c4a2a9a7584318340"
+  },
+  {
+    "id": "cases/ai-technical-investigation/initial-investigation",
+    "sha256": "a2c740443f8cde60b1545e2b4c2063cd1921a25932c143cfc2339ec2c4ceb854"
+  },
+  {
+    "id": "cases/ai-technical-investigation/investigation-input",
+    "sha256": "0d4a37202f3082b58796242ca7634827ab20737be9596b526935a1dbbfed2ba8"
+  },
+  {
+    "id": "cases/ai-technical-investigation/investigation-scope",
+    "sha256": "9653f5c9baa9fa88fcccf4684416ec9806b7be010b57487f1e34f8c17426d133"
+  },
+  {
+    "id": "cases/ai-technical-investigation/memory-leak-investigation",
+    "sha256": "877151ddbc006fd3c0266d9ba9f423b32ada5b9184d14aa4eb1a8dd04b51940f"
+  },
+  {
+    "id": "cases/ai-technical-investigation/reusable-method",
+    "sha256": "284d5234a3022264fc2499f8556cf508d6ccbaeb8ab11baed83a6a28105350d4"
+  },
+  {
+    "id": "cases/ai-technical-investigation/shared-library-investigation",
+    "sha256": "2b789eab3ace0d3e590149a4d32ab514c89e209653679db31f71285d20df7ee1"
+  },
+  {
+    "id": "cases/ai-technical-investigation",
+    "sha256": "5cc3aff6986a171d0fb8b35162d00f38ee95aeacf119001acd2bc2bf8dffcb0f"
+  },
+  {
+    "id": "cases/asset-management-app-a-architecture/architecture",
+    "sha256": "0124d59a82e758b027de4a35480ce6f4e3e443a61e69c643d951fe59157f0259"
+  },
+  {
+    "id": "cases/asset-management-app-a-architecture/backup-and-recovery",
+    "sha256": "2f54d38ee15a5fef2e3803a3ffc9b971a4e8c0149a3cfb7c077558b183ae60e3"
+  },
+  {
+    "id": "cases/asset-management-app-a-architecture/cashflow-and-input",
+    "sha256": "df02b8f3fa7da1d8b02d3e8c4a8c87c818070f3eb55a9a52af3f8f710a4b0f20"
+  },
+  {
+    "id": "cases/asset-management-app-a-architecture/development-management",
+    "sha256": "ba32e7f88197b860d82643caf17a6ab97d7573cb8e8c413bc558b4a98e55ba54"
+  },
+  {
+    "id": "cases/asset-management-app-a-architecture/market-data",
+    "sha256": "1238dab052e41b0d4060ea39cc69bc7f1ddc4da74da7836e597ae6241cd0fad2"
+  },
+  {
+    "id": "cases/asset-management-app-a-architecture/requirements",
+    "sha256": "da3784741c3ca8ffe4d36a5f5ffe50758ba646dd17f59627beab278f79e92dd4"
+  },
+  {
+    "id": "cases/asset-management-app-a-architecture/review-and-quality",
+    "sha256": "0f1539e70e2c638001d4232c7436ec6d0a462b6412b2cc6432da99f787597dae"
+  },
+  {
+    "id": "cases/asset-management-app-a-architecture",
+    "sha256": "10c9a4e21d49e939253b233179727c5fdd7cdef35cb0a12b7c032510801da960"
+  },
+  {
+    "id": "cases/customer-support-ai-dx/customer-experience",
+    "sha256": "82d2c733214b781b0b556d9b45d8f5d78459edd709f72b33304300de654190b9"
+  },
+  {
+    "id": "cases/customer-support-ai-dx/design-principles",
+    "sha256": "c31cef388022a23a221a0554fffed87ac29d5c932140e8f156ef6a0d746005f2"
+  },
+  {
+    "id": "cases/customer-support-ai-dx/executive-summary",
+    "sha256": "ce9f66b2d33b73585ec0d557933b6d8cc99e9503f2aa7f2b3ef8807291346e59"
+  },
+  {
+    "id": "cases/customer-support-ai-dx/human-handoff",
+    "sha256": "c24aeb77c27b99b80dcafeaf565fecba8b9f84b72c46f2130bc3222c5a4840be"
+  },
+  {
+    "id": "cases/customer-support-ai-dx/knowledge-design",
+    "sha256": "1af223b540a5f905ab4cf86689e1f3dafe6af00dd1d86abcc93ed3bb438de37c"
+  },
+  {
+    "id": "cases/customer-support-ai-dx/poc-effect-evaluation",
+    "sha256": "c00a3af319355fe514c573b635904e9f55b4d87119396970b4a7a146220fb525"
+  },
+  {
+    "id": "cases/customer-support-ai-dx/poc-evaluation",
+    "sha256": "40218691b86d8f599df70e5bd639e3a87b415562f455995ae080be0e9952d36e"
+  },
+  {
+    "id": "cases/customer-support-ai-dx/poc-metadata-improvement",
+    "sha256": "c087c43b7df782ceabdd3a92327f36b02ba01a9c8ff753afc02f74ad1cbd4e31"
+  },
+  {
+    "id": "cases/customer-support-ai-dx/responsibility-boundary",
+    "sha256": "dc8402a05627ca61ccf6b0bb39ad375ba38f989a8776fb31a88c4c398b327c26"
+  },
+  {
+    "id": "cases/customer-support-ai-dx/stopping-conditions",
+    "sha256": "6db4202af4d11104b069edce31ae12d89b847abcec795bf05f56a0c70ff4618a"
+  },
+  {
+    "id": "cases/customer-support-ai-dx/why-ai",
+    "sha256": "eb063a06446ea9e0bbe2274ee53e43c640530ec898fe2478cbb63119f425b972"
+  },
+  {
+    "id": "cases/customer-support-ai-dx",
+    "sha256": "da718175259267bb23e932bf5528fc5111755af8812b8b4893348915e20f8b2f"
+  },
+  {
+    "id": "cases/design-studies/data-migration",
+    "sha256": "01065606b2b5c194bce39157c790cadb092fcf83d4a47a9fee5567e87ecb4123"
+  },
+  {
+    "id": "cases/design-studies/document-lifecycle",
+    "sha256": "93cd9753304723a23f688c1a21197f89fd5dafd3f5f422225fcd36f5754fe051"
+  },
+  {
+    "id": "cases/design-studies/inquiry-analysis",
+    "sha256": "1e23bc6e27d3a910d21e552604de5921ffc88a54f44f78a5979ec6603badaf52"
+  },
+  {
+    "id": "cases/design-studies/metadata-batch",
+    "sha256": "0560deebad6113643719fed973df625332c369a40cd81fe95b8065702fa014f7"
+  },
+  {
+    "id": "cases/design-studies/qualification-testing",
+    "sha256": "a4730e97921630e708346baa0a7ffed63fe9c4d49682e079fdeb2ee0ef93826f"
+  },
+  {
+    "id": "cases/design-studies/rag-security",
+    "sha256": "dc9006b94cf20c6494867bb47bed0c3ccf9ea0bf9c2a38b7db4039ff9011e2a0"
+  },
+  {
+    "id": "cases/specification-debt-review",
+    "sha256": "7dde9e2bd066c7825efdcb9201585dbc9c522e887c2beca88490e15ee2e1ec2e"
+  },
+  {
+    "id": "cases/three-ai-maintenance/code-generation-and-unit-tests",
+    "sha256": "04d31fdccbf71e0e839921783a86f6038a6d84dcbb7c579ab73cbcdca551e975"
+  },
+  {
+    "id": "cases/three-ai-maintenance/cryptography-and-failure-modes",
+    "sha256": "72e631b795fc7528903adc24744513663e25e5b952146ddc77fffa782a8cb418"
+  },
+  {
+    "id": "cases/three-ai-maintenance/implementation-design",
+    "sha256": "1d926394d40e709bcfb5e119841e7150ad387723a838411f4b1af1c5e85d2e8d"
+  },
+  {
+    "id": "cases/three-ai-maintenance/results-and-reflections",
+    "sha256": "c3d74b1e922a10df8a81f2f6403a675d6cde9bd9b04bcb168d3b8847a8ef8688"
+  },
+  {
+    "id": "cases/three-ai-maintenance/reviewable-specifications",
+    "sha256": "fcf5a08e831596a4d6e3a574cd1bb5dbaf5198b9a5d6bddfc7e931207e429719"
+  },
+  {
+    "id": "cases/three-ai-maintenance/sharing-current-specifications",
+    "sha256": "7862b42926c730c42fb39aa20cb996eb79a1019f0051ac7260c82c30e563e92b"
+  },
+  {
+    "id": "cases/three-ai-maintenance/structuring-failure-handling",
+    "sha256": "baba1ae32fb25dd270e854f666b45fdabfe85d4f223bffa8b291ad5b81d0a6e0"
+  },
+  {
+    "id": "cases/three-ai-maintenance",
+    "sha256": "fa9aa5a30ec12ccd0edad23a08d05c4a0d57d939d5b8b9388a79090ff76152f4"
+  }
+]

@@ -1,0 +1,236 @@
+{
+  "candidateItems": 20,
+  "groups": 16,
+  "merged": 0,
+  "deleted": 0,
+  "decisions": [
+    {
+      "id": "M1",
+      "items": [
+        {
+          "title": "自己回帰（Autoregression）",
+          "key": "reference/glossary:自己回帰autoregression:68",
+          "url": "/reference/glossary/#%E8%87%AA%E5%B7%B1%E5%9B%9E%E5%B8%B0autoregression"
+        },
+        {
+          "title": "自己回帰モデル（Autoregressive Model）",
+          "key": "reference/glossary:自己回帰モデルautoregressive-model:866",
+          "url": "/reference/glossary/#%E8%87%AA%E5%B7%B1%E5%9B%9E%E5%B8%B0%E3%83%A2%E3%83%87%E3%83%ABautoregressive-model"
+        }
+      ],
+      "decision": "独立定義を維持",
+      "reason": "条件付けの方式と、その方式を用いるモデルを区別",
+      "merged": false
+    },
+    {
+      "id": "M2",
+      "items": [
+        {
+          "title": "計算量（Computational Complexity）",
+          "key": "reference/glossary:計算量computational-complexity:157",
+          "url": "/reference/glossary/#%E8%A8%88%E7%AE%97%E9%87%8Fcomputational-complexity"
+        },
+        {
+          "title": "計算複雑性（Computational Complexity）",
+          "key": "reference/glossary:計算複雑性computational-complexity:178",
+          "url": "/reference/glossary/#%E8%A8%88%E7%AE%97%E8%A4%87%E9%9B%91%E6%80%A7computational-complexity"
+        }
+      ],
+      "decision": "独立定義を維持",
+      "reason": "資源量の評価と計算複雑性の分野を区別。旧本文の同一概念との記述を修正",
+      "merged": false
+    },
+    {
+      "id": "M3",
+      "items": [
+        {
+          "title": "対象範囲（Scope／スコープ）",
+          "key": "reference/glossary:対象範囲scopeスコープ:286",
+          "url": "/reference/glossary/#%E5%AF%BE%E8%B1%A1%E7%AF%84%E5%9B%B2scope%E3%82%B9%E3%82%B3%E3%83%BC%E3%83%97"
+        },
+        {
+          "title": "対象外（Out of Scope）",
+          "key": "reference/glossary:対象外out-of-scope:287",
+          "url": "/reference/glossary/#%E5%AF%BE%E8%B1%A1%E5%A4%96out-of-scope"
+        }
+      ],
+      "decision": "独立定義を維持",
+      "reason": "責務に含める範囲と含めない領域は異なる定義",
+      "merged": false
+    },
+    {
+      "id": "M4",
+      "items": [
+        {
+          "title": "説明責任（Accountability for Decisions）",
+          "key": "reference/glossary:説明責任accountability-for-decisions:1180",
+          "url": "/reference/glossary/#%E8%AA%AC%E6%98%8E%E8%B2%AC%E4%BB%BBaccountability-for-decisions"
+        },
+        {
+          "title": "説明責任（Accountability）",
+          "key": "reference/responsibility-state-model:能力権限説明責任:3",
+          "url": "/reference/responsibility-state-model/#%E8%83%BD%E5%8A%9B%E6%A8%A9%E9%99%90%E8%AA%AC%E6%98%8E%E8%B2%AC%E4%BB%BB"
+        }
+      ],
+      "decision": "独立定義を維持",
+      "reason": "判断の説明責任と、結果・是正・責任主体の状態モデル上の定義は適用範囲が異なる。2資料の役割を保って参照する",
+      "merged": false
+    },
+    {
+      "id": "M5",
+      "items": [
+        {
+          "title": "報酬／累積報酬",
+          "key": "reference/glossary:似ている用語を読み分ける:195",
+          "url": "/reference/glossary/#%E4%BC%BC%E3%81%A6%E3%81%84%E3%82%8B%E7%94%A8%E8%AA%9E%E3%82%92%E8%AA%AD%E3%81%BF%E5%88%86%E3%81%91%E3%82%8B"
+        }
+      ],
+      "decision": "独立定義を維持",
+      "reason": "比較項目は異なる概念の識別を扱う。共通語を含むだけで重複とはしない。各概念と比較の意味を維持",
+      "merged": false
+    },
+    {
+      "id": "M6",
+      "items": [
+        {
+          "title": "報酬／損失",
+          "key": "reference/glossary:似ている用語を読み分ける:196",
+          "url": "/reference/glossary/#%E4%BC%BC%E3%81%A6%E3%81%84%E3%82%8B%E7%94%A8%E8%AA%9E%E3%82%92%E8%AA%AD%E3%81%BF%E5%88%86%E3%81%91%E3%82%8B"
+        }
+      ],
+      "decision": "独立定義を維持",
+      "reason": "比較項目は異なる概念の識別を扱う。共通語を含むだけで重複とはしない。各概念と比較の意味を維持",
+      "merged": false
+    },
+    {
+      "id": "M7",
+      "items": [
+        {
+          "title": "方策／モデル",
+          "key": "reference/glossary:似ている用語を読み分ける:197",
+          "url": "/reference/glossary/#%E4%BC%BC%E3%81%A6%E3%81%84%E3%82%8B%E7%94%A8%E8%AA%9E%E3%82%92%E8%AA%AD%E3%81%BF%E5%88%86%E3%81%91%E3%82%8B"
+        }
+      ],
+      "decision": "独立定義を維持",
+      "reason": "比較項目は異なる概念の識別を扱う。共通語を含むだけで重複とはしない。各概念と比較の意味を維持",
+      "merged": false
+    },
+    {
+      "id": "M8",
+      "items": [
+        {
+          "title": "価値／行動価値",
+          "key": "reference/glossary:似ている用語を読み分ける:198",
+          "url": "/reference/glossary/#%E4%BC%BC%E3%81%A6%E3%81%84%E3%82%8B%E7%94%A8%E8%AA%9E%E3%82%92%E8%AA%AD%E3%81%BF%E5%88%86%E3%81%91%E3%82%8B"
+        }
+      ],
+      "decision": "独立定義を維持",
+      "reason": "比較項目は異なる概念の識別を扱う。共通語を含むだけで重複とはしない。各概念と比較の意味を維持",
+      "merged": false
+    },
+    {
+      "id": "M9",
+      "items": [
+        {
+          "title": "確率／logit",
+          "key": "reference/glossary:似ている用語を読み分ける:199",
+          "url": "/reference/glossary/#%E4%BC%BC%E3%81%A6%E3%81%84%E3%82%8B%E7%94%A8%E8%AA%9E%E3%82%92%E8%AA%AD%E3%81%BF%E5%88%86%E3%81%91%E3%82%8B"
+        }
+      ],
+      "decision": "独立定義を維持",
+      "reason": "比較項目は異なる概念の識別を扱う。共通語を含むだけで重複とはしない。各概念と比較の意味を維持",
+      "merged": false
+    },
+    {
+      "id": "M10",
+      "items": [
+        {
+          "title": "エントロピー／交差エントロピー",
+          "key": "reference/glossary:似ている用語を読み分ける:200",
+          "url": "/reference/glossary/#%E4%BC%BC%E3%81%A6%E3%81%84%E3%82%8B%E7%94%A8%E8%AA%9E%E3%82%92%E8%AA%AD%E3%81%BF%E5%88%86%E3%81%91%E3%82%8B"
+        }
+      ],
+      "decision": "独立定義を維持",
+      "reason": "比較項目は異なる概念の識別を扱う。共通語を含むだけで重複とはしない。各概念と比較の意味を維持",
+      "merged": false
+    },
+    {
+      "id": "M11",
+      "items": [
+        {
+          "title": "パラメータ／ハイパーパラメータ",
+          "key": "reference/glossary:似ている用語を読み分ける:201",
+          "url": "/reference/glossary/#%E4%BC%BC%E3%81%A6%E3%81%84%E3%82%8B%E7%94%A8%E8%AA%9E%E3%82%92%E8%AA%AD%E3%81%BF%E5%88%86%E3%81%91%E3%82%8B"
+        }
+      ],
+      "decision": "独立定義を維持",
+      "reason": "比較項目は異なる概念の識別を扱う。共通語を含むだけで重複とはしない。各概念と比較の意味を維持",
+      "merged": false
+    },
+    {
+      "id": "M12",
+      "items": [
+        {
+          "title": "学習／推論",
+          "key": "reference/glossary:似ている用語を読み分ける:202",
+          "url": "/reference/glossary/#%E4%BC%BC%E3%81%A6%E3%81%84%E3%82%8B%E7%94%A8%E8%AA%9E%E3%82%92%E8%AA%AD%E3%81%BF%E5%88%86%E3%81%91%E3%82%8B"
+        }
+      ],
+      "decision": "独立定義を維持",
+      "reason": "比較項目は異なる概念の識別を扱う。共通語を含むだけで重複とはしない。各概念と比較の意味を維持",
+      "merged": false
+    },
+    {
+      "id": "M13",
+      "items": [
+        {
+          "title": "Inference／Reasoning",
+          "key": "reference/glossary:似ている用語を読み分ける:203",
+          "url": "/reference/glossary/#%E4%BC%BC%E3%81%A6%E3%81%84%E3%82%8B%E7%94%A8%E8%AA%9E%E3%82%92%E8%AA%AD%E3%81%BF%E5%88%86%E3%81%91%E3%82%8B"
+        }
+      ],
+      "decision": "独立定義を維持",
+      "reason": "比較項目は異なる概念の識別を扱う。共通語を含むだけで重複とはしない。各概念と比較の意味を維持",
+      "merged": false
+    },
+    {
+      "id": "M14",
+      "items": [
+        {
+          "title": "FLOPs／FLOPS",
+          "key": "reference/glossary:似ている用語を読み分ける:204",
+          "url": "/reference/glossary/#%E4%BC%BC%E3%81%A6%E3%81%84%E3%82%8B%E7%94%A8%E8%AA%9E%E3%82%92%E8%AA%AD%E3%81%BF%E5%88%86%E3%81%91%E3%82%8B"
+        }
+      ],
+      "decision": "独立定義を維持",
+      "reason": "比較項目は異なる概念の識別を扱う。共通語を含むだけで重複とはしない。各概念と比較の意味を維持",
+      "merged": false
+    },
+    {
+      "id": "M15",
+      "items": [
+        {
+          "title": "レイテンシ／スループット",
+          "key": "reference/glossary:似ている用語を読み分ける:205",
+          "url": "/reference/glossary/#%E4%BC%BC%E3%81%A6%E3%81%84%E3%82%8B%E7%94%A8%E8%AA%9E%E3%82%92%E8%AA%AD%E3%81%BF%E5%88%86%E3%81%91%E3%82%8B"
+        }
+      ],
+      "decision": "独立定義を維持",
+      "reason": "比較項目は異なる概念の識別を扱う。共通語を含むだけで重複とはしない。各概念と比較の意味を維持",
+      "merged": false
+    },
+    {
+      "id": "M16",
+      "items": [
+        {
+          "title": "出力分布／生成結果",
+          "key": "reference/glossary:似ている用語を読み分ける:206",
+          "url": "/reference/glossary/#%E4%BC%BC%E3%81%A6%E3%81%84%E3%82%8B%E7%94%A8%E8%AA%9E%E3%82%92%E8%AA%AD%E3%81%BF%E5%88%86%E3%81%91%E3%82%8B"
+        }
+      ],
+      "decision": "独立定義を維持",
+      "reason": "比較項目は異なる概念の識別を扱う。共通語を含むだけで重複とはしない。各概念と比較の意味を維持",
+      "merged": false
+    }
+  ]
+}

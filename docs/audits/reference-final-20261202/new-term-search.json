@@ -1,0 +1,293 @@
+{
+  "rows": [
+    {
+      "term": "FAQ",
+      "key": "reference/glossary:faqfrequently-asked-questions:1381",
+      "queries": [
+        "FAQ",
+        "Frequently Asked Questions"
+      ],
+      "search": true,
+      "suggestions": true
+    },
+    {
+      "term": "Competing Consumers",
+      "key": "reference/glossary:competing-consumers:1382",
+      "queries": [
+        "Competing Consumers"
+      ],
+      "search": true,
+      "suggestions": true
+    },
+    {
+      "term": "OSS",
+      "key": "reference/glossary:ossopen-source-software:1383",
+      "queries": [
+        "OSS",
+        "Open Source Software"
+      ],
+      "search": true,
+      "suggestions": true
+    },
+    {
+      "term": "識別子",
+      "key": "reference/glossary:識別子id-identifier:1384",
+      "queries": [
+        "識別子",
+        "ID",
+        "Identifier"
+      ],
+      "search": true,
+      "suggestions": true
+    },
+    {
+      "term": "UI",
+      "key": "reference/glossary:uiuser-interface-ユーザーインターフェース:1385",
+      "queries": [
+        "UI",
+        "User Interface",
+        "ユーザーインターフェース"
+      ],
+      "search": true,
+      "suggestions": true
+    },
+    {
+      "term": "Webアプリケーション",
+      "key": "reference/glossary:webアプリケーションwebアプリ-web-application:1386",
+      "queries": [
+        "Webアプリ",
+        "Webアプリケーション",
+        "Web Application"
+      ],
+      "search": true,
+      "suggestions": true
+    },
+    {
+      "term": "モジュール",
+      "key": "reference/glossary:モジュールmodule:1387",
+      "queries": [
+        "モジュール",
+        "Module"
+      ],
+      "search": true,
+      "suggestions": true
+    },
+    {
+      "term": "ビルド",
+      "key": "reference/glossary:ビルドbuild:1388",
+      "queries": [
+        "ビルド",
+        "Build"
+      ],
+      "search": true,
+      "suggestions": true
+    },
+    {
+      "term": "テストの期待結果",
+      "key": "reference/glossary:テストの期待結果期待結果-期待値-expected-result:1389",
+      "queries": [
+        "期待結果",
+        "期待値",
+        "Expected Result"
+      ],
+      "search": true,
+      "suggestions": true
+    },
+    {
+      "term": "業務バッチ処理",
+      "key": "reference/glossary:業務バッチ処理batch-processing-バッチ処理:1390",
+      "queries": [
+        "バッチ処理",
+        "Batch Processing"
+      ],
+      "search": true,
+      "suggestions": true
+    },
+    {
+      "term": "処理状態",
+      "key": "reference/glossary:処理状態job-state:1391",
+      "queries": [
+        "処理状態",
+        "Job State"
+      ],
+      "search": true,
+      "suggestions": true
+    },
+    {
+      "term": "実行時状態",
+      "key": "reference/glossary:実行時状態runtime-state:1392",
+      "queries": [
+        "実行時状態",
+        "Runtime State"
+      ],
+      "search": true,
+      "suggestions": true
+    },
+    {
+      "term": "属性の継承",
+      "key": "reference/glossary:属性の継承継承-metadata-inheritance:1393",
+      "queries": [
+        "属性の継承",
+        "継承",
+        "Metadata Inheritance"
+      ],
+      "search": true,
+      "suggestions": true
+    },
+    {
+      "term": "操作コマンド",
+      "key": "reference/glossary:操作コマンドコマンド-操作命令-command:1394",
+      "queries": [
+        "コマンド",
+        "操作命令",
+        "Command"
+      ],
+      "search": true,
+      "suggestions": true
+    },
+    {
+      "term": "ログ",
+      "key": "reference/glossary:ログlog:1395",
+      "queries": [
+        "ログ",
+        "Log"
+      ],
+      "search": true,
+      "suggestions": true
+    },
+    {
+      "term": "ワーカー",
+      "key": "reference/glossary:ワーカーworker:1396",
+      "queries": [
+        "ワーカー",
+        "Worker"
+      ],
+      "search": true,
+      "suggestions": true
+    },
+    {
+      "term": "メモリアドレス",
+      "key": "reference/glossary:メモリアドレスアドレス-memory-address:1397",
+      "queries": [
+        "アドレス",
+        "メモリアドレス",
+        "Memory Address"
+      ],
+      "search": true,
+      "suggestions": true
+    },
+    {
+      "term": "例外",
+      "key": "reference/glossary:例外exception:1398",
+      "queries": [
+        "例外",
+        "Exception"
+      ],
+      "search": true,
+      "suggestions": true
+    },
+    {
+      "term": "処理エラー",
+      "key": "reference/glossary:処理エラーエラー-processing-error:1399",
+      "queries": [
+        "エラー",
+        "Processing Error"
+      ],
+      "search": true,
+      "suggestions": true
+    },
+    {
+      "term": "場中価格",
+      "key": "reference/glossary:場中価格場中-intraday-price:1400",
+      "queries": [
+        "場中",
+        "場中価格",
+        "Intraday Price"
+      ],
+      "search": true,
+      "suggestions": true
+    },
+    {
+      "term": "データ保全",
+      "key": "reference/glossary:データ保全data-preservation:1401",
+      "queries": [
+        "データ保全",
+        "Data Preservation"
+      ],
+      "search": true,
+      "suggestions": true
+    },
+    {
+      "term": "類似度",
+      "key": "reference/glossary:類似度similarity:1402",
+      "queries": [
+        "類似度",
+        "Similarity"
+      ],
+      "search": true,
+      "suggestions": true
+    },
+    {
+      "term": "検索スコア",
+      "key": "reference/glossary:検索スコアスコア-retrieval-score:1403",
+      "queries": [
+        "検索スコア",
+        "スコア",
+        "Retrieval Score"
+      ],
+      "search": true,
+      "suggestions": true
+    },
+    {
+      "term": "サーバー",
+      "key": "reference/glossary:サーバーserver:1404",
+      "queries": [
+        "サーバー",
+        "Server"
+      ],
+      "search": true,
+      "suggestions": true
+    },
+    {
+      "term": "情報の完全性",
+      "key": "reference/glossary:情報の完全性integrity:1405",
+      "queries": [
+        "情報の完全性",
+        "Integrity"
+      ],
+      "search": true,
+      "suggestions": true
+    },
+    {
+      "term": "スーパーキー",
+      "key": "reference/glossary:スーパーキーsuperkey:1406",
+      "queries": [
+        "スーパーキー",
+        "Superkey"
+      ],
+      "search": true,
+      "suggestions": true
+    },
+    {
+      "term": "生成AI",
+      "key": "reference/glossary:生成aigenerative-ai:1407",
+      "queries": [
+        "生成AI",
+        "Generative AI"
+      ],
+      "search": true,
+      "suggestions": true
+    },
+    {
+      "term": "検索インデックス",
+      "key": "reference/glossary:検索インデックスsearch-index:1408",
+      "queries": [
+        "検索インデックス",
+        "Search Index"
+      ],
+      "search": true,
+      "suggestions": true
+    }
+  ],
+  "typoAndShortTokenProtection": true
+}

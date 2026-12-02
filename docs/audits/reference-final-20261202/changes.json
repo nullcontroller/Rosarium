@@ -1,0 +1,276 @@
+{
+  "base": "3de8123",
+  "added": 32,
+  "supplemented": 8,
+  "aliasStrengthening": 3,
+  "merged": 0,
+  "changes": [
+    {
+      "type": "補強",
+      "title": "入力（Input）",
+      "oldAnchors": [
+        "情報と根拠"
+      ],
+      "applied": true
+    },
+    {
+      "type": "補強",
+      "title": "知識（Knowledge）",
+      "oldAnchors": [],
+      "applied": true
+    },
+    {
+      "type": "補強",
+      "title": "負荷分散（Load Balancing）",
+      "oldAnchors": [
+        "load-balancing",
+        "負荷分散load-balancing"
+      ],
+      "applied": true
+    },
+    {
+      "type": "補強",
+      "title": "停止条件（Base Case）",
+      "oldAnchors": [
+        "停止条件base-case"
+      ],
+      "applied": true
+    },
+    {
+      "type": "補強",
+      "title": "写像（Mapping／Function）",
+      "oldAnchors": [
+        "写像mappingfunction"
+      ],
+      "applied": true
+    },
+    {
+      "type": "補強",
+      "title": "正常系（Normal Path; Happy Path）",
+      "oldAnchors": [
+        "正常系normal-path-happy-path"
+      ],
+      "applied": true
+    },
+    {
+      "type": "補強",
+      "title": "メモリダンプ（Memory Dump; クラッシュダンプ; ダンプ）",
+      "oldAnchors": [
+        "メモリダンプmemory-dump-クラッシュダンプ-ダンプ"
+      ],
+      "applied": true
+    },
+    {
+      "type": "別名補強",
+      "oldTitle": "Markdown（Markdown Markup）",
+      "newTitle": "Markdown（Markdown Markup; MD）",
+      "oldAnchor": "markdownmarkdown-markup"
+    },
+    {
+      "type": "別名補強",
+      "oldTitle": "顧客サポート（Customer Support; カスタマーサポート）",
+      "newTitle": "顧客サポート（Customer Support; カスタマーサポート; CS）",
+      "oldAnchor": "顧客サポートcustomer-support-カスタマーサポート"
+    },
+    {
+      "type": "別名補強",
+      "oldTitle": "停止条件（Base Case）",
+      "newTitle": "停止条件（Termination Condition; Base Case）",
+      "oldAnchor": "停止条件base-case"
+    },
+    {
+      "type": "追加",
+      "title": "FAQ（Frequently Asked Questions）",
+      "category": "business",
+      "source": "https://www.w3.org/WAI/WCAG22/Techniques/general/G71"
+    },
+    {
+      "type": "追加",
+      "title": "Competing Consumers",
+      "category": "architecture",
+      "source": "https://learn.microsoft.com/en-us/azure/architecture/patterns/competing-consumers"
+    },
+    {
+      "type": "追加",
+      "title": "OSS（Open Source Software）",
+      "category": "software",
+      "source": "https://opensource.org/osd"
+    },
+    {
+      "type": "追加",
+      "title": "識別子（ID; Identifier）",
+      "category": "computer-science",
+      "source": "https://developer.mozilla.org/en-US/docs/Glossary/Identifier"
+    },
+    {
+      "type": "追加",
+      "title": "UI（User Interface; ユーザーインターフェース）",
+      "category": "web",
+      "source": "https://developer.mozilla.org/en-US/docs/Glossary/UI"
+    },
+    {
+      "type": "追加",
+      "title": "Webアプリケーション（Webアプリ; Web Application）",
+      "category": "web",
+      "source": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side/First_steps/Client-Server_overview"
+    },
+    {
+      "type": "追加",
+      "title": "モジュール（Module）",
+      "category": "software",
+      "source": "https://docs.python.org/3/tutorial/modules.html"
+    },
+    {
+      "type": "追加",
+      "title": "ビルド（Build）",
+      "category": "software",
+      "source": "https://www.gnu.org/software/make/manual/html_node/Overview.html"
+    },
+    {
+      "type": "追加",
+      "title": "テストの期待結果（期待結果; 期待値; Expected Result）",
+      "category": "quality",
+      "source": "/cases/three-ai-maintenance/code-generation-and-unit-tests/"
+    },
+    {
+      "type": "追加",
+      "title": "バッチ処理（業務処理）（バッチ処理; Batch Processing）",
+      "category": "operations",
+      "source": "/cases/design-studies/metadata-batch/"
+    },
+    {
+      "type": "追加",
+      "title": "処理状態（Job State）",
+      "category": "operations",
+      "source": "/cases/design-studies/metadata-batch/"
+    },
+    {
+      "type": "追加",
+      "title": "実行時状態（Runtime State）",
+      "category": "computer-science",
+      "source": "/cases/ai-technical-investigation/background/"
+    },
+    {
+      "type": "追加",
+      "title": "属性の継承（継承; Metadata Inheritance）",
+      "category": "architecture",
+      "source": "/cases/customer-support-ai-dx/stopping-conditions/"
+    },
+    {
+      "type": "追加",
+      "title": "操作コマンド（コマンド; 操作命令; Command）",
+      "category": "software",
+      "source": "/cases/specification-debt-review/"
+    },
+    {
+      "type": "追加",
+      "title": "ログ（Log）",
+      "category": "operations",
+      "source": "https://docs.python.org/3/library/logging.html"
+    },
+    {
+      "type": "追加",
+      "title": "ワーカー（Worker）",
+      "category": "architecture",
+      "source": "https://learn.microsoft.com/en-us/azure/architecture/patterns/competing-consumers"
+    },
+    {
+      "type": "追加",
+      "title": "メモリアドレス（アドレス; Memory Address）",
+      "category": "computer-science",
+      "source": "https://learn.microsoft.com/en-us/cpp/cpp/raw-pointers?view=msvc-170"
+    },
+    {
+      "type": "追加",
+      "title": "例外（Exception）",
+      "category": "software",
+      "source": "https://docs.python.org/3/tutorial/errors.html"
+    },
+    {
+      "type": "追加",
+      "title": "処理エラー（エラー; Processing Error）",
+      "category": "software",
+      "source": "/cases/three-ai-maintenance/cryptography-and-failure-modes/"
+    },
+    {
+      "type": "追加",
+      "title": "場中価格（場中; Intraday Price）",
+      "category": "business",
+      "source": "/cases/asset-management-app-a-architecture/market-data/"
+    },
+    {
+      "type": "追加",
+      "title": "データ保全（Data Preservation）",
+      "category": "operations",
+      "source": "/cases/asset-management-app-a-architecture/backup-and-recovery/"
+    },
+    {
+      "type": "追加",
+      "title": "類似度（Similarity）",
+      "category": "mathematics",
+      "source": "https://nlp.stanford.edu/IR-book/html/htmledition/dot-products-1.html"
+    },
+    {
+      "type": "追加",
+      "title": "検索スコア（スコア; Retrieval Score）",
+      "category": "gen-ai",
+      "source": "https://www.postgresql.org/docs/current/textsearch-controls.html#TEXTSEARCH-RANKING"
+    },
+    {
+      "type": "追加",
+      "title": "サーバー（Server）",
+      "category": "network",
+      "source": "https://developer.mozilla.org/en-US/docs/Glossary/Server"
+    },
+    {
+      "type": "追加",
+      "title": "情報の完全性（Integrity）",
+      "category": "security",
+      "source": "https://csrc.nist.gov/glossary/term/integrity"
+    },
+    {
+      "type": "追加",
+      "title": "スーパーキー（Superkey）",
+      "category": "database",
+      "source": "https://www.postgresql.org/docs/current/ddl-constraints.html"
+    },
+    {
+      "type": "追加",
+      "title": "生成AI（Generative AI）",
+      "category": "gen-ai",
+      "source": "https://doi.org/10.6028/NIST.AI.600-1"
+    },
+    {
+      "type": "追加",
+      "title": "検索インデックス（Search Index）",
+      "category": "web",
+      "source": "https://lucene.apache.org/core/10_3_1/core/org/apache/lucene/index/package-summary.html"
+    },
+    {
+      "type": "用法確定",
+      "terms": [
+        "GPT→ChatGPT（保守・内製化事例）",
+        "Copilot→GitHub Copilot（技術調査Book）"
+      ],
+      "source": "著者回答 2026-12-02。モデル群/他製品の意味を変更しない"
+    }
+  ],
+  "additionalDefinitions": [
+    "技術選定",
+    "システム方式設計",
+    "承認状態",
+    "変数状態"
+  ],
+  "additionalStrengthening": [
+    "資産配分（目標/実績の意味）",
+    "計算量と計算複雑性の区別",
+    "ChatGPT/GitHub Copilotの事例上の用法"
+  ],
+  "aliasMetadata": "正本見出し直下のreference-aliases JSON配列で旧正式名称を保全。別辞書は作らない",
+  "coverage": {
+    "baselinePairs": 920,
+    "addedRequiredPairs": 2,
+    "total": 922,
+    "covered": 922
+  }
+}

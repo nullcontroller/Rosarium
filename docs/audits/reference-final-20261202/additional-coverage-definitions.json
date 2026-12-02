@@ -1,0 +1,31 @@
+[
+  {
+    "term": "技術選定",
+    "category": "architecture",
+    "english": "Technology Selection",
+    "definition": "要求と制約に対し、候補技術の適合性、導入・継続費用、保守負担、依存関係などを比較し、採用する技術を決める活動。方式比較はその判断材料となるが、比較表の作成と採用判断は区別する。",
+    "source": "/cases/asset-management-app-a-architecture/architecture/"
+  },
+  {
+    "term": "システム方式設計",
+    "category": "architecture",
+    "english": "System Architecture Design",
+    "definition": "機能・非機能要求と制約を基に、システム全体の構成、機能の配置、構成要素の責務や接続、データ・処理の分担を定める設計活動。個別の実装手順に先立ち、採用方式と代替案の適用条件を判断する。",
+    "source": "/cases/asset-management-app-a-architecture/requirements/"
+  },
+  {
+    "term": "承認状態",
+    "category": "governance",
+    "english": "Approval Status",
+    "definition": "対象の内容や版について、必要な承認が未了か、有効か、失効したか等を示す状態。承認者、対象版、条件、期限を対応付けて扱う。内容の変更時は承認の有効性を再確認し、検査への合格と区別する。",
+    "source": "/cases/design-studies/document-lifecycle/"
+  },
+  {
+    "term": "変数状態",
+    "category": "software",
+    "english": "Variable State",
+    "definition": "ある時点における変数の値や初期化の状況。参照を扱う場合は参照先の有効性も確認し、どの実行位置・操作履歴で観測したかを対応付ける。実行時状態のうち変数に関する部分であり、資源の所有や処理の進捗等を含む実行時状態全体とは区別する。 事例での用法。",
+    "source": "/cases/ai-technical-investigation/shared-library-investigation/",
+    "reason": "実行時状態全体の別名とせず、原稿で必要な観測対象として独立定義"
+  }
+]

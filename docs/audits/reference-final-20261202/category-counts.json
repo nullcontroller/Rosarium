@@ -1,0 +1,100 @@
+{
+  "total": 1478,
+  "categories": [
+    {
+      "id": "strategy",
+      "label": "IT戦略・経営戦略",
+      "count": 60
+    },
+    {
+      "id": "business",
+      "label": "DX・業務設計",
+      "count": 70
+    },
+    {
+      "id": "requirements",
+      "label": "要求定義・要件定義",
+      "count": 36
+    },
+    {
+      "id": "architecture",
+      "label": "システムアーキテクチャ",
+      "count": 46
+    },
+    {
+      "id": "software",
+      "label": "ソフトウェア工学",
+      "count": 100
+    },
+    {
+      "id": "computer-science",
+      "label": "コンピュータ科学",
+      "count": 108
+    },
+    {
+      "id": "algorithms",
+      "label": "アルゴリズム・データ構造",
+      "count": 59
+    },
+    {
+      "id": "database",
+      "label": "データベース",
+      "count": 71
+    },
+    {
+      "id": "web",
+      "label": "Web技術",
+      "count": 66
+    },
+    {
+      "id": "network",
+      "label": "ネットワーク・インフラ",
+      "count": 78
+    },
+    {
+      "id": "security",
+      "label": "セキュリティ",
+      "count": 90
+    },
+    {
+      "id": "ai-ml",
+      "label": "AI・機械学習",
+      "count": 149
+    },
+    {
+      "id": "gen-ai",
+      "label": "生成AI・AIエージェント",
+      "count": 108
+    },
+    {
+      "id": "mathematics",
+      "label": "数学・数式",
+      "count": 117
+    },
+    {
+      "id": "statistics",
+      "label": "確率・統計",
+      "count": 87
+    },
+    {
+      "id": "quality",
+      "label": "品質保証・テスト",
+      "count": 85
+    },
+    {
+      "id": "project",
+      "label": "プロジェクト管理",
+      "count": 31
+    },
+    {
+      "id": "operations",
+      "label": "開発・運用保守",
+      "count": 75
+    },
+    {
+      "id": "governance",
+      "label": "組織設計・ガバナンス",
+      "count": 42
+    }
+  ]
+}

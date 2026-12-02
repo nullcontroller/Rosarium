@@ -1,0 +1,187 @@
+[
+  {
+    "term": "FAQ",
+    "url": "https://www.w3.org/WAI/WCAG22/Techniques/general/G71",
+    "status": 200,
+    "finalUrl": "https://www.w3.org/WAI/WCAG22/Techniques/general/G71",
+    "kind": "公開一次資料URL到達性。意味の照合とは区別"
+  },
+  {
+    "term": "Competing Consumers",
+    "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/competing-consumers",
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/azure/architecture/patterns/competing-consumers",
+    "kind": "公開一次資料URL到達性。意味の照合とは区別"
+  },
+  {
+    "term": "OSS",
+    "url": "https://opensource.org/osd",
+    "status": 200,
+    "finalUrl": "https://opensource.org/osd",
+    "kind": "公開一次資料URL到達性。意味の照合とは区別"
+  },
+  {
+    "term": "識別子",
+    "url": "https://developer.mozilla.org/en-US/docs/Glossary/Identifier",
+    "status": 200,
+    "finalUrl": "https://developer.mozilla.org/en-US/docs/Glossary/Identifier",
+    "kind": "公開一次資料URL到達性。意味の照合とは区別"
+  },
+  {
+    "term": "UI",
+    "url": "https://developer.mozilla.org/en-US/docs/Glossary/UI",
+    "status": 200,
+    "finalUrl": "https://developer.mozilla.org/en-US/docs/Glossary/UI",
+    "kind": "公開一次資料URL到達性。意味の照合とは区別"
+  },
+  {
+    "term": "Webアプリケーション",
+    "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side/First_steps/Client-Server_overview",
+    "status": 200,
+    "finalUrl": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side/First_steps/Client-Server_overview",
+    "kind": "公開一次資料URL到達性。意味の照合とは区別"
+  },
+  {
+    "term": "モジュール",
+    "url": "https://docs.python.org/3/tutorial/modules.html",
+    "status": 200,
+    "finalUrl": "https://docs.python.org/3/tutorial/modules.html",
+    "kind": "公開一次資料URL到達性。意味の照合とは区別"
+  },
+  {
+    "term": "ビルド",
+    "url": "https://www.gnu.org/software/make/manual/html_node/Overview.html",
+    "status": 403,
+    "finalUrl": "https://www.gnu.org/software/make/manual/html_node/Overview.html",
+    "kind": "公開一次資料URL到達性。意味の照合とは区別"
+  },
+  {
+    "term": "テストの期待結果",
+    "url": "/cases/three-ai-maintenance/code-generation-and-unit-tests/",
+    "status": 200,
+    "kind": "既存公開事例・用法の根拠"
+  },
+  {
+    "term": "バッチ処理（業務処理）",
+    "url": "/cases/design-studies/metadata-batch/",
+    "status": 200,
+    "kind": "既存公開事例・用法の根拠"
+  },
+  {
+    "term": "処理状態",
+    "url": "/cases/design-studies/metadata-batch/",
+    "status": 200,
+    "kind": "既存公開事例・用法の根拠"
+  },
+  {
+    "term": "実行時状態",
+    "url": "/cases/ai-technical-investigation/background/",
+    "status": 200,
+    "kind": "既存公開事例・用法の根拠"
+  },
+  {
+    "term": "属性の継承",
+    "url": "/cases/customer-support-ai-dx/stopping-conditions/",
+    "status": 200,
+    "kind": "既存公開事例・用法の根拠"
+  },
+  {
+    "term": "操作コマンド",
+    "url": "/cases/specification-debt-review/",
+    "status": 200,
+    "kind": "既存公開事例・用法の根拠"
+  },
+  {
+    "term": "ログ",
+    "url": "https://docs.python.org/3/library/logging.html",
+    "status": 200,
+    "finalUrl": "https://docs.python.org/3/library/logging.html",
+    "kind": "公開一次資料URL到達性。意味の照合とは区別"
+  },
+  {
+    "term": "ワーカー",
+    "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/competing-consumers",
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/azure/architecture/patterns/competing-consumers",
+    "kind": "公開一次資料URL到達性。意味の照合とは区別"
+  },
+  {
+    "term": "メモリアドレス",
+    "url": "https://learn.microsoft.com/en-us/cpp/cpp/raw-pointers?view=msvc-170",
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/cpp/cpp/raw-pointers?view=msvc-170",
+    "kind": "公開一次資料URL到達性。意味の照合とは区別"
+  },
+  {
+    "term": "例外",
+    "url": "https://docs.python.org/3/tutorial/errors.html",
+    "status": 200,
+    "finalUrl": "https://docs.python.org/3/tutorial/errors.html",
+    "kind": "公開一次資料URL到達性。意味の照合とは区別"
+  },
+  {
+    "term": "処理エラー",
+    "url": "/cases/three-ai-maintenance/cryptography-and-failure-modes/",
+    "status": 200,
+    "kind": "既存公開事例・用法の根拠"
+  },
+  {
+    "term": "場中価格",
+    "url": "/cases/asset-management-app-a-architecture/market-data/",
+    "status": 200,
+    "kind": "既存公開事例・用法の根拠"
+  },
+  {
+    "term": "データ保全",
+    "url": "/cases/asset-management-app-a-architecture/backup-and-recovery/",
+    "status": 200,
+    "kind": "既存公開事例・用法の根拠"
+  },
+  {
+    "term": "類似度",
+    "url": "https://nlp.stanford.edu/IR-book/html/htmledition/dot-products-1.html",
+    "error": "TypeError: fetch failed"
+  },
+  {
+    "term": "検索スコア",
+    "url": "https://www.postgresql.org/docs/current/textsearch-controls.html#TEXTSEARCH-RANKING",
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/textsearch-controls.html",
+    "kind": "公開一次資料URL到達性。意味の照合とは区別"
+  },
+  {
+    "term": "サーバー",
+    "url": "https://developer.mozilla.org/en-US/docs/Glossary/Server",
+    "status": 200,
+    "finalUrl": "https://developer.mozilla.org/en-US/docs/Glossary/Server",
+    "kind": "公開一次資料URL到達性。意味の照合とは区別"
+  },
+  {
+    "term": "情報の完全性",
+    "url": "https://csrc.nist.gov/glossary/term/integrity",
+    "status": 200,
+    "finalUrl": "https://csrc.nist.gov/glossary/term/integrity",
+    "kind": "公開一次資料URL到達性。意味の照合とは区別"
+  },
+  {
+    "term": "スーパーキー",
+    "url": "https://www.postgresql.org/docs/current/ddl-constraints.html",
+    "status": 200,
+    "finalUrl": "https://www.postgresql.org/docs/current/ddl-constraints.html",
+    "kind": "公開一次資料URL到達性。意味の照合とは区別"
+  },
+  {
+    "term": "生成AI",
+    "url": "https://doi.org/10.6028/NIST.AI.600-1",
+    "status": 200,
+    "finalUrl": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+    "kind": "公開一次資料URL到達性。意味の照合とは区別"
+  },
+  {
+    "term": "検索インデックス",
+    "url": "https://lucene.apache.org/core/10_3_1/core/org/apache/lucene/index/package-summary.html",
+    "status": 200,
+    "finalUrl": "https://lucene.apache.org/core/10_3_1/core/org/apache/lucene/index/package-summary.html",
+    "kind": "公開一次資料URL到達性。意味の照合とは区別"
+  }
+]

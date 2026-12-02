@@ -1,0 +1,306 @@
+{
+  "baseline": "a4c6dff; nested KaTeX0.16.47, direct0.18.7",
+  "trial": "all KaTeX0.18.7 via two scoped overrides",
+  "sourceDocuments": "unchanged 1,446-item branch; not mixed with terminology edit",
+  "formulas": 2015,
+  "sourceLatexIdentical": true,
+  "katexErrors": 0,
+  "mathmlDifferences": 0,
+  "visibleTextDifferences": 0,
+  "rows": [
+    {
+      "page": "architecture\\change-and-reevaluation\\index.html",
+      "formulas": 22,
+      "mathmlDifferences": 0,
+      "visibleTextDifferences": 0,
+      "htmlDifferences": 22
+    },
+    {
+      "page": "architecture\\cost-latency-routing\\index.html",
+      "formulas": 11,
+      "mathmlDifferences": 0,
+      "visibleTextDifferences": 0,
+      "htmlDifferences": 11
+    },
+    {
+      "page": "architecture\\prompts-as-interfaces\\index.html",
+      "formulas": 38,
+      "mathmlDifferences": 0,
+      "visibleTextDifferences": 0,
+      "htmlDifferences": 38
+    },
+    {
+      "page": "architecture\\reference-architecture\\index.html",
+      "formulas": 19,
+      "mathmlDifferences": 0,
+      "visibleTextDifferences": 0,
+      "htmlDifferences": 19
+    },
+    {
+      "page": "evaluation-hitl\\code-evaluation-acceptance\\index.html",
+      "formulas": 60,
+      "mathmlDifferences": 0,
+      "visibleTextDifferences": 0,
+      "htmlDifferences": 60
+    },
+    {
+      "page": "evaluation-hitl\\qa-evaluation\\index.html",
+      "formulas": 34,
+      "mathmlDifferences": 0,
+      "visibleTextDifferences": 0,
+      "htmlDifferences": 34
+    },
+    {
+      "page": "evaluation-hitl\\responsibility-and-hitl\\index.html",
+      "formulas": 41,
+      "mathmlDifferences": 0,
+      "visibleTextDifferences": 0,
+      "htmlDifferences": 41
+    },
+    {
+      "page": "foundations\\answer-scope\\index.html",
+      "formulas": 18,
+      "mathmlDifferences": 0,
+      "visibleTextDifferences": 0,
+      "htmlDifferences": 18
+    },
+    {
+      "page": "foundations\\attention-efficiency\\index.html",
+      "formulas": 39,
+      "mathmlDifferences": 0,
+      "visibleTextDifferences": 0,
+      "htmlDifferences": 39
+    },
+    {
+      "page": "foundations\\attention-information-flow\\index.html",
+      "formulas": 45,
+      "mathmlDifferences": 0,
+      "visibleTextDifferences": 0,
+      "htmlDifferences": 45
+    },
+    {
+      "page": "foundations\\compute-optimal-scaling\\index.html",
+      "formulas": 55,
+      "mathmlDifferences": 0,
+      "visibleTextDifferences": 0,
+      "htmlDifferences": 55
+    },
+    {
+      "page": "foundations\\conditional-probability\\index.html",
+      "formulas": 41,
+      "mathmlDifferences": 0,
+      "visibleTextDifferences": 0,
+      "htmlDifferences": 41
+    },
+    {
+      "page": "foundations\\diffusion-language-models\\index.html",
+      "formulas": 73,
+      "mathmlDifferences": 0,
+      "visibleTextDifferences": 0,
+      "htmlDifferences": 73
+    },
+    {
+      "page": "foundations\\guardrail-models\\index.html",
+      "formulas": 94,
+      "mathmlDifferences": 0,
+      "visibleTextDifferences": 0,
+      "htmlDifferences": 94
+    },
+    {
+      "page": "foundations\\hallucination-mechanisms\\index.html",
+      "formulas": 44,
+      "mathmlDifferences": 0,
+      "visibleTextDifferences": 0,
+      "htmlDifferences": 44
+    },
+    {
+      "page": "foundations\\in-context-learning\\index.html",
+      "formulas": 62,
+      "mathmlDifferences": 0,
+      "visibleTextDifferences": 0,
+      "htmlDifferences": 62
+    },
+    {
+      "page": "foundations\\language-model-loss\\index.html",
+      "formulas": 45,
+      "mathmlDifferences": 0,
+      "visibleTextDifferences": 0,
+      "htmlDifferences": 45
+    },
+    {
+      "page": "foundations\\layered-hallucination-controls\\index.html",
+      "formulas": 24,
+      "mathmlDifferences": 0,
+      "visibleTextDifferences": 0,
+      "htmlDifferences": 24
+    },
+    {
+      "page": "foundations\\mechanistic-interpretability\\index.html",
+      "formulas": 60,
+      "mathmlDifferences": 0,
+      "visibleTextDifferences": 0,
+      "htmlDifferences": 60
+    },
+    {
+      "page": "foundations\\mixture-of-experts\\index.html",
+      "formulas": 69,
+      "mathmlDifferences": 0,
+      "visibleTextDifferences": 0,
+      "htmlDifferences": 69
+    },
+    {
+      "page": "foundations\\neural-symbolic-proof\\index.html",
+      "formulas": 85,
+      "mathmlDifferences": 0,
+      "visibleTextDifferences": 0,
+      "htmlDifferences": 85
+    },
+    {
+      "page": "foundations\\policy-gradient-learning\\index.html",
+      "formulas": 95,
+      "mathmlDifferences": 0,
+      "visibleTextDifferences": 0,
+      "htmlDifferences": 95
+    },
+    {
+      "page": "foundations\\preference-learning-dpo\\index.html",
+      "formulas": 55,
+      "mathmlDifferences": 0,
+      "visibleTextDifferences": 0,
+      "htmlDifferences": 55
+    },
+    {
+      "page": "foundations\\speculative-decoding\\index.html",
+      "formulas": 72,
+      "mathmlDifferences": 0,
+      "visibleTextDifferences": 0,
+      "htmlDifferences": 72
+    },
+    {
+      "page": "foundations\\state-space-sequence-models\\index.html",
+      "formulas": 80,
+      "mathmlDifferences": 0,
+      "visibleTextDifferences": 0,
+      "htmlDifferences": 80
+    },
+    {
+      "page": "foundations\\temperature-design\\index.html",
+      "formulas": 54,
+      "mathmlDifferences": 0,
+      "visibleTextDifferences": 0,
+      "htmlDifferences": 54
+    },
+    {
+      "page": "foundations\\test-time-compute-allocation\\index.html",
+      "formulas": 56,
+      "mathmlDifferences": 0,
+      "visibleTextDifferences": 0,
+      "htmlDifferences": 56
+    },
+    {
+      "page": "foundations\\transformer-computational-limits\\index.html",
+      "formulas": 62,
+      "mathmlDifferences": 0,
+      "visibleTextDifferences": 0,
+      "htmlDifferences": 62
+    },
+    {
+      "page": "foundations\\verifiable-reward-reasoning\\index.html",
+      "formulas": 63,
+      "mathmlDifferences": 0,
+      "visibleTextDifferences": 0,
+      "htmlDifferences": 63
+    },
+    {
+      "page": "knowledge-context\\human-and-ai-documentation\\index.html",
+      "formulas": 20,
+      "mathmlDifferences": 0,
+      "visibleTextDifferences": 0,
+      "htmlDifferences": 20
+    },
+    {
+      "page": "knowledge-context\\instruction-knowledge-evidence\\index.html",
+      "formulas": 14,
+      "mathmlDifferences": 0,
+      "visibleTextDifferences": 0,
+      "htmlDifferences": 14
+    },
+    {
+      "page": "knowledge-context\\prompt-failure-modes\\index.html",
+      "formulas": 31,
+      "mathmlDifferences": 0,
+      "visibleTextDifferences": 0,
+      "htmlDifferences": 31
+    },
+    {
+      "page": "knowledge-context\\prompt-structure\\index.html",
+      "formulas": 31,
+      "mathmlDifferences": 0,
+      "visibleTextDifferences": 0,
+      "htmlDifferences": 31
+    },
+    {
+      "page": "knowledge-context\\qa-behavior-constraints\\index.html",
+      "formulas": 34,
+      "mathmlDifferences": 0,
+      "visibleTextDifferences": 0,
+      "htmlDifferences": 34
+    },
+    {
+      "page": "knowledge-context\\qa-operations\\index.html",
+      "formulas": 5,
+      "mathmlDifferences": 0,
+      "visibleTextDifferences": 0,
+      "htmlDifferences": 5
+    },
+    {
+      "page": "reference\\evaluation-metrics\\index.html",
+      "formulas": 26,
+      "mathmlDifferences": 0,
+      "visibleTextDifferences": 0,
+      "htmlDifferences": 26
+    },
+    {
+      "page": "reference\\glossary\\index.html",
+      "formulas": 37,
+      "mathmlDifferences": 0,
+      "visibleTextDifferences": 0,
+      "htmlDifferences": 37
+    },
+    {
+      "page": "reference\\mathematical-reference\\index.html",
+      "formulas": 97,
+      "mathmlDifferences": 0,
+      "visibleTextDifferences": 0,
+      "htmlDifferences": 97
+    },
+    {
+      "page": "software-engineering\\code-generation-models\\index.html",
+      "formulas": 30,
+      "mathmlDifferences": 0,
+      "visibleTextDifferences": 0,
+      "htmlDifferences": 30
+    },
+    {
+      "page": "software-engineering\\code-maintenance-context\\index.html",
+      "formulas": 34,
+      "mathmlDifferences": 0,
+      "visibleTextDifferences": 0,
+      "htmlDifferences": 34
+    },
+    {
+      "page": "software-engineering\\development-workflow\\index.html",
+      "formulas": 64,
+      "mathmlDifferences": 0,
+      "visibleTextDifferences": 0,
+      "htmlDifferences": 64
+    },
+    {
+      "page": "software-engineering\\multi-ai-orchestration\\index.html",
+      "formulas": 76,
+      "mathmlDifferences": 0,
+      "visibleTextDifferences": 0,
+      "htmlDifferences": 76
+    }
+  ]
+}

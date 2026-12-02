@@ -1,0 +1,187 @@
+{
+  "oldItems": 1446,
+  "newItems": 1478,
+  "added": 32,
+  "removed": 0,
+  "allLegacyNamesRetained": true,
+  "allLegacyAnchorsRetained": true,
+  "allFormulasRetained": true,
+  "plannedAnswerChanges": [
+    "入力（Input）",
+    "知識（Knowledge）",
+    "計算量（Computational Complexity）",
+    "負荷分散（Load Balancing）",
+    "停止条件（Base Case）",
+    "写像（Mapping／Function）",
+    "GitHub Copilot（ギットハブ・コパイロット）",
+    "資産配分（Asset Allocation; アセット・アロケーション）",
+    "ChatGPT（チャットジーピーティー）",
+    "正常系（Normal Path; Happy Path）",
+    "メモリダンプ（Memory Dump; クラッシュダンプ; ダンプ）"
+  ],
+  "metrics": [
+    {
+      "document": "reference/glossary",
+      "before": {
+        "html": 748704,
+        "gzip": 137253,
+        "dom": 8906
+      },
+      "after": {
+        "html": 591776,
+        "gzip": 126382,
+        "dom": 9104
+      },
+      "formulas": 37
+    },
+    {
+      "document": "reference/mathematical-reference",
+      "before": {
+        "html": 254505,
+        "gzip": 30089,
+        "dom": 6098
+      },
+      "after": {
+        "html": 249896,
+        "gzip": 29733,
+        "dom": 6098
+      },
+      "formulas": 97
+    },
+    {
+      "document": "reference/evaluation-metrics",
+      "before": {
+        "html": 79001,
+        "gzip": 14951,
+        "dom": 1458
+      },
+      "after": {
+        "html": 77068,
+        "gzip": 14866,
+        "dom": 1459
+      },
+      "formulas": 26
+    },
+    {
+      "document": "reference/responsibility-state-model",
+      "before": {
+        "html": 41422,
+        "gzip": 11433,
+        "dom": 416
+      },
+      "after": {
+        "html": 37773,
+        "gzip": 11242,
+        "dom": 416
+      },
+      "formulas": 0
+    }
+  ],
+  "index": {
+    "before": {
+      "compressed": 255574,
+      "decoded": 1648565
+    },
+    "after": {
+      "compressed": 255540,
+      "decoded": 1615340
+    }
+  },
+  "categories": [
+    {
+      "id": "strategy",
+      "label": "IT戦略・経営戦略",
+      "count": 60
+    },
+    {
+      "id": "business",
+      "label": "DX・業務設計",
+      "count": 70
+    },
+    {
+      "id": "requirements",
+      "label": "要求定義・要件定義",
+      "count": 36
+    },
+    {
+      "id": "architecture",
+      "label": "システムアーキテクチャ",
+      "count": 46
+    },
+    {
+      "id": "software",
+      "label": "ソフトウェア工学",
+      "count": 100
+    },
+    {
+      "id": "computer-science",
+      "label": "コンピュータ科学",
+      "count": 108
+    },
+    {
+      "id": "algorithms",
+      "label": "アルゴリズム・データ構造",
+      "count": 59
+    },
+    {
+      "id": "database",
+      "label": "データベース",
+      "count": 71
+    },
+    {
+      "id": "web",
+      "label": "Web技術",
+      "count": 66
+    },
+    {
+      "id": "network",
+      "label": "ネットワーク・インフラ",
+      "count": 78
+    },
+    {
+      "id": "security",
+      "label": "セキュリティ",
+      "count": 90
+    },
+    {
+      "id": "ai-ml",
+      "label": "AI・機械学習",
+      "count": 149
+    },
+    {
+      "id": "gen-ai",
+      "label": "生成AI・AIエージェント",
+      "count": 108
+    },
+    {
+      "id": "mathematics",
+      "label": "数学・数式",
+      "count": 117
+    },
+    {
+      "id": "statistics",
+      "label": "確率・統計",
+      "count": 87
+    },
+    {
+      "id": "quality",
+      "label": "品質保証・テスト",
+      "count": 85
+    },
+    {
+      "id": "project",
+      "label": "プロジェクト管理",
+      "count": 31
+    },
+    {
+      "id": "operations",
+      "label": "開発・運用保守",
+      "count": 75
+    },
+    {
+      "id": "governance",
+      "label": "組織設計・ガバナンス",
+      "count": 42
+    }
+  ]
+}

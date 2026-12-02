@@ -1,0 +1,161 @@
+[
+  {
+    "url": "https://www.w3.org/WAI/WCAG22/Techniques/general/G71",
+    "status": 200,
+    "finalUrl": "https://www.w3.org/WAI/WCAG22/Techniques/general/G71",
+    "method": "HTTP reachability; not a proof of definition quality"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/competing-consumers",
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/azure/architecture/patterns/competing-consumers",
+    "method": "HTTP reachability; not a proof of definition quality"
+  },
+  {
+    "url": "https://opensource.org/osd",
+    "status": 200,
+    "finalUrl": "https://opensource.org/osd",
+    "method": "HTTP reachability; not a proof of definition quality"
+  },
+  {
+    "url": "https://developer.mozilla.org/en-US/docs/Glossary/Identifier",
+    "status": 200,
+    "finalUrl": "https://developer.mozilla.org/en-US/docs/Glossary/Identifier",
+    "method": "HTTP reachability; not a proof of definition quality"
+  },
+  {
+    "url": "https://developer.mozilla.org/en-US/docs/Glossary/UI",
+    "status": 200,
+    "finalUrl": "https://developer.mozilla.org/en-US/docs/Glossary/UI",
+    "method": "HTTP reachability; not a proof of definition quality"
+  },
+  {
+    "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side/First_steps/Client-Server_overview",
+    "status": 200,
+    "finalUrl": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side/First_steps/Client-Server_overview",
+    "method": "HTTP reachability; not a proof of definition quality"
+  },
+  {
+    "url": "https://docs.python.org/3/tutorial/modules.html",
+    "status": 200,
+    "finalUrl": "https://docs.python.org/3/tutorial/modules.html",
+    "method": "HTTP reachability; not a proof of definition quality"
+  },
+  {
+    "url": "https://cmake.org/cmake/help/latest/manual/cmake-buildsystem.7.html",
+    "status": 200,
+    "finalUrl": "https://cmake.org/cmake/help/latest/manual/cmake-buildsystem.7.html",
+    "method": "HTTP reachability; not a proof of definition quality"
+  },
+  {
+    "url": "/cases/three-ai-maintenance/code-generation-and-unit-tests/",
+    "status": 200,
+    "method": "generated local route"
+  },
+  {
+    "url": "/cases/design-studies/metadata-batch/",
+    "status": 200,
+    "method": "generated local route"
+  },
+  {
+    "url": "/cases/ai-technical-investigation/background/",
+    "status": 200,
+    "method": "generated local route"
+  },
+  {
+    "url": "/cases/customer-support-ai-dx/stopping-conditions/",
+    "status": 200,
+    "method": "generated local route"
+  },
+  {
+    "url": "/cases/specification-debt-review/",
+    "status": 200,
+    "method": "generated local route"
+  },
+  {
+    "url": "https://docs.python.org/3/library/logging.html",
+    "status": 200,
+    "finalUrl": "https://docs.python.org/3/library/logging.html",
+    "method": "HTTP reachability; not a proof of definition quality"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/cpp/cpp/raw-pointers?view=msvc-170",
+    "status": 200,
+    "finalUrl": "https://learn.microsoft.com/en-us/cpp/cpp/raw-pointers?view=msvc-170",
+    "method": "HTTP reachability; not a proof of definition quality"
+  },
+  {
+    "url": "https://docs.python.org/3/tutorial/errors.html",
+    "status": 200,
+    "finalUrl": "https://docs.python.org/3/tutorial/errors.html",
+    "method": "HTTP reachability; not a proof of definition quality"
+  },
+  {
+    "url": "/cases/three-ai-maintenance/cryptography-and-failure-modes/",
+    "status": 200,
+    "method": "generated local route"
+  },
+  {
+    "url": "/cases/asset-management-app-a-architecture/market-data/",
+    "status": 200,
+    "method": "generated local route"
+  },
+  {
+    "url": "/cases/asset-management-app-a-architecture/backup-and-recovery/",
+    "status": 200,
+    "method": "generated local route"
+  },
+  {
+    "url": "https://scikit-learn.org/stable/modules/generated/sklearn.metrics.pairwise.cosine_similarity.html",
+    "status": 200,
+    "finalUrl": "https://scikit-learn.org/stable/modules/generated/sklearn.metrics.pairwise.cosine_similarity.html",
+    "method": "HTTP reachability; not a proof of definition quality"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/current/textsearch-controls.html#TEXTSEARCH-RANKING",
+    "error": "TypeError: fetch failed"
+  },
+  {
+    "url": "https://developer.mozilla.org/en-US/docs/Glossary/Server",
+    "status": 200,
+    "finalUrl": "https://developer.mozilla.org/en-US/docs/Glossary/Server",
+    "method": "HTTP reachability; not a proof of definition quality"
+  },
+  {
+    "url": "https://csrc.nist.gov/glossary/term/integrity",
+    "status": 200,
+    "finalUrl": "https://csrc.nist.gov/glossary/term/integrity",
+    "method": "HTTP reachability; not a proof of definition quality"
+  },
+  {
+    "url": "https://codex.cs.yale.edu/avi/db-book/slides-dir/PDF-dir/ch2.pdf",
+    "error": "TypeError: fetch failed"
+  },
+  {
+    "url": "https://doi.org/10.6028/NIST.AI.600-1",
+    "status": 200,
+    "finalUrl": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+    "method": "HTTP reachability; not a proof of definition quality"
+  },
+  {
+    "url": "https://lucene.apache.org/core/10_3_1/core/org/apache/lucene/index/package-summary.html",
+    "status": 200,
+    "finalUrl": "https://lucene.apache.org/core/10_3_1/core/org/apache/lucene/index/package-summary.html",
+    "method": "HTTP reachability; not a proof of definition quality"
+  },
+  {
+    "url": "/cases/asset-management-app-a-architecture/architecture/",
+    "status": 200,
+    "method": "generated local route"
+  },
+  {
+    "url": "/cases/asset-management-app-a-architecture/requirements/",
+    "status": 200,
+    "method": "generated local route"
+  },
+  {
+    "url": "/cases/design-studies/document-lifecycle/",
+    "status": 200,
+    "method": "generated local route"
+  }
+]
