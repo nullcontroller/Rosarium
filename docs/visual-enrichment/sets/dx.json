@@ -1,0 +1,617 @@
+[
+  {
+    "id": "dx-success-stages",
+    "source": "src/content/essays/ai-adoption-success-and-value.md",
+    "route": "/essays/ai-adoption-success-and-value/",
+    "afterHeading": "1. AI導入の成功には、異なる段階がある",
+    "title": "導入と、成果の評価対象を分ける",
+    "alt": "導入できたこと、継続利用されたこと、業務が変わったこと、価値が得られたことは異なる確認対象。自動的に次の成果へ進むという意味ではない。",
+    "kind": "compare",
+    "nodes": [
+      {
+        "icon": "computer",
+        "label": "導入",
+        "detail": "利用できる状態"
+      },
+      {
+        "icon": "person",
+        "label": "利用",
+        "detail": "業務で使う"
+      },
+      {
+        "icon": "gear",
+        "label": "業務改善",
+        "detail": "品質・生産性"
+      },
+      {
+        "icon": "target",
+        "label": "事業成果",
+        "detail": "目指した価値"
+      }
+    ],
+    "graphicTitle": "導入と成果を分けて評価"
+  },
+  {
+    "id": "dx-time-and-value",
+    "source": "src/content/essays/ai-adoption-success-and-value.md",
+    "route": "/essays/ai-adoption-success-and-value/",
+    "afterHeading": "2. 工数削減が、利益の増加につながるとは限らない",
+    "title": "短縮した作業と、業務全体の負担",
+    "alt": "生成だけでなく、確認・修正・採用までを同じ仕事の範囲で見る。時間短縮と支出・利益の変化は別に評価する。",
+    "kind": "chain",
+    "nodes": [
+      {
+        "icon": "gear",
+        "label": "生成",
+        "detail": "中間の候補"
+      },
+      {
+        "icon": "search",
+        "label": "確認・修正",
+        "detail": "必要な追加作業"
+      },
+      {
+        "icon": "check",
+        "label": "採用",
+        "detail": "完成条件の確認"
+      }
+    ]
+  },
+  {
+    "id": "dx-capability-boundary",
+    "source": "src/content/essays/ai-capability-and-organization.md",
+    "route": "/essays/ai-capability-and-organization/",
+    "afterHeading": "1. AIの能力と、組織の活用能力は違う",
+    "title": "AIの能力と、組織の実行能力",
+    "alt": "AIが提案できることと、組織が目的を定めて採用・実行できることを区別する。担当や権限の設計が成果の条件となる。",
+    "kind": "compare",
+    "nodes": [
+      {
+        "icon": "computer",
+        "label": "AIができること",
+        "detail": [
+          "分析・候補生成",
+          "情報の整理"
+        ]
+      },
+      {
+        "icon": "person",
+        "label": "組織が担うこと",
+        "detail": [
+          "目的・採否・権限",
+          "仕事としての実行"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dx-work-and-organization",
+    "source": "src/content/essays/ai-capability-and-organization.md",
+    "route": "/essays/ai-capability-and-organization/",
+    "afterHeading": "4. AI時代に見直すべき五つの設計",
+    "title": "技術だけでなく、仕事の仕組みを設計する",
+    "alt": "業務、役割、権限、評価、教育に関する本文の設計観点を並べ、個別ツールの操作教育とは区別する。",
+    "kind": "ring",
+    "nodes": [
+      {
+        "icon": "gear",
+        "label": "業務",
+        "detail": "工程の必要性"
+      },
+      {
+        "icon": "person",
+        "label": "役割",
+        "detail": "人間とAIの担当"
+      },
+      {
+        "icon": "check",
+        "label": "権限",
+        "detail": "実行と承認"
+      },
+      {
+        "icon": "target",
+        "label": "評価",
+        "detail": "成果の確認"
+      },
+      {
+        "icon": "book",
+        "label": "教育",
+        "detail": "役割に必要な能力"
+      }
+    ]
+  },
+  {
+    "id": "dx-procedure-judgment",
+    "source": "src/content/essays/ai-case-sharing-and-judgment.md",
+    "route": "/essays/ai-case-sharing-and-judgment/",
+    "afterHeading": "1. 作業手順と判断過程は違う",
+    "title": "手順の再現と、判断の理解を分ける",
+    "alt": "実施した操作の一覧と、なぜその回答や修正案を採用したかという根拠を区別する。別の条件へ応用するには判断過程が必要になる。",
+    "kind": "compare",
+    "nodes": [
+      {
+        "icon": "computer",
+        "label": "作業手順",
+        "detail": "何を行ったか"
+      },
+      {
+        "icon": "search",
+        "label": "判断過程",
+        "detail": "なぜ採用したか"
+      }
+    ]
+  },
+  {
+    "id": "dx-share-conditions",
+    "source": "src/content/essays/ai-case-sharing-and-judgment.md",
+    "route": "/essays/ai-case-sharing-and-judgment/",
+    "afterHeading": "3. 成功条件と失敗した仮説も残す",
+    "title": "成功の条件と、採用しなかった仮説を残す",
+    "alt": "最終的な方法だけでなく、前提、根拠、採否と失敗した仮説を記録する。事例の操作をそのまま他の条件へ適用しない。",
+    "kind": "ring",
+    "nodes": [
+      {
+        "icon": "data",
+        "label": "前提",
+        "detail": "使えた情報・条件"
+      },
+      {
+        "icon": "search",
+        "label": "仮説と根拠",
+        "detail": "確認した理由"
+      },
+      {
+        "icon": "check",
+        "label": "採否",
+        "detail": "成功・失敗の評価"
+      }
+    ]
+  },
+  {
+    "id": "dx-essay-questions",
+    "source": "src/content/essays/ai-essence.md",
+    "route": "/essays/ai-essence/",
+    "afterHeading": "シリーズ一覧",
+    "title": "AI活用を、仕事と組織の問いから読む",
+    "alt": "この連載で扱う操作・運用・改善、費用、組織、判断、知的協働、成功、信頼を、読書の観点として示す。",
+    "kind": "ring",
+    "nodes": [
+      {
+        "icon": "computer",
+        "label": "利用と運用",
+        "detail": "仕事へ組み込む"
+      },
+      {
+        "icon": "person",
+        "label": "組織と判断",
+        "detail": "役割を見直す"
+      },
+      {
+        "icon": "target",
+        "label": "成功と価値",
+        "detail": "成果を確かめる"
+      },
+      {
+        "icon": "check",
+        "label": "信頼と検証",
+        "detail": "根拠を確認する"
+      }
+    ]
+  },
+  {
+    "id": "dx-essay-knowledge",
+    "source": "src/content/essays/ai-essence.md",
+    "route": "/essays/ai-essence/",
+    "afterHeading": "シリーズ一覧",
+    "title": "操作方法と、判断の知識をつなぐ",
+    "alt": "利用の手順と、その条件で採用する理由を行き来しながら読む。連載の記事を一本道の成熟段階として扱わない。",
+    "kind": "compare",
+    "nodes": [
+      {
+        "icon": "computer",
+        "label": "操作方法",
+        "detail": "どう使ったか"
+      },
+      {
+        "icon": "search",
+        "label": "設計判断",
+        "detail": "なぜ選んだか"
+      },
+      {
+        "icon": "book",
+        "label": "共有する知見",
+        "detail": "どこで使えるか"
+      }
+    ]
+  },
+  {
+    "id": "dx-collaboration",
+    "source": "src/content/essays/ai-intellectual-collaboration.md",
+    "route": "/essays/ai-intellectual-collaboration/",
+    "afterHeading": "1. AIには、作業の実行以外の役割がある",
+    "title": "AIを、考えを検討する相手として使う",
+    "alt": "作業の実行に加え、前提の点検、論点整理、代替案の検討へAIを利用するという本文の考え方を示す。",
+    "kind": "ring",
+    "nodes": [
+      {
+        "icon": "search",
+        "label": "前提の点検",
+        "detail": "見落とした条件"
+      },
+      {
+        "icon": "book",
+        "label": "論点整理",
+        "detail": "問いを明確にする"
+      },
+      {
+        "icon": "gear",
+        "label": "代替案",
+        "detail": "別の進め方"
+      }
+    ]
+  },
+  {
+    "id": "dx-trust-verification",
+    "source": "src/content/essays/ai-intellectual-collaboration.md",
+    "route": "/essays/ai-intellectual-collaboration/",
+    "afterHeading": "4. 信頼と検証は両立できる",
+    "title": "提案を受け取り、根拠から採用する",
+    "alt": "AIの提案を参考にしながら、前提と根拠を確認して採否を判断する。信頼と検証を対立する二択にしない。",
+    "kind": "chain",
+    "nodes": [
+      {
+        "icon": "computer",
+        "label": "提案を受け取る",
+        "detail": "候補として扱う"
+      },
+      {
+        "icon": "search",
+        "label": "根拠を確認",
+        "detail": "前提・不確実性"
+      },
+      {
+        "icon": "person",
+        "label": "採否を判断",
+        "detail": "目的へ照らす"
+      }
+    ]
+  },
+  {
+    "id": "dx-three-capabilities",
+    "source": "src/content/essays/ai-operation-management-improvement.md",
+    "route": "/essays/ai-operation-management-improvement/",
+    "afterHeading": "1. AI活用の三段階",
+    "title": "操作・運用・改善は、異なる能力",
+    "alt": "操作はAIを使うこと、運用は仕事へ組み込むこと、改善は変えるべき業務を定めること。順番に自動昇格する段階ではない。",
+    "kind": "compare",
+    "nodes": [
+      {
+        "icon": "computer",
+        "label": "操作",
+        "detail": "どう使うか"
+      },
+      {
+        "icon": "gear",
+        "label": "運用",
+        "detail": "どう使わせるか"
+      },
+      {
+        "icon": "target",
+        "label": "改善",
+        "detail": "何を変えるか"
+      }
+    ]
+  },
+  {
+    "id": "dx-improvement-origin",
+    "source": "src/content/essays/ai-operation-management-improvement.md",
+    "route": "/essays/ai-operation-management-improvement/",
+    "afterHeading": "3. 改善を起点に、操作と運用を設計する",
+    "title": "改善の目的から、利用と運用を考える",
+    "alt": "改善したい業務を定め、その目的に応じて必要な操作と運用を設計する。システムを作ること自体を成果にしない。",
+    "kind": "chain",
+    "nodes": [
+      {
+        "icon": "target",
+        "label": "改善目的",
+        "detail": "変えたい業務"
+      },
+      {
+        "icon": "person",
+        "label": "運用の設計",
+        "detail": "役割と例外"
+      },
+      {
+        "icon": "computer",
+        "label": "必要な操作",
+        "detail": "手段として使う"
+      }
+    ]
+  },
+  {
+    "id": "dx-total-work",
+    "source": "src/content/essays/ai-verification-cost-and-learning.md",
+    "route": "/essays/ai-verification-cost-and-learning/",
+    "afterHeading": "1. AIによる工数削減には、見落とされやすい作業がある",
+    "title": "生成の後にも、仕事が残る",
+    "alt": "準備、生成、確認・修正、採用までの仕事を含めて評価する。各工程の幅は実測時間を示さない。",
+    "kind": "chain",
+    "nodes": [
+      {
+        "icon": "data",
+        "label": "準備",
+        "detail": "必要な情報"
+      },
+      {
+        "icon": "computer",
+        "label": "生成",
+        "detail": "候補を作る"
+      },
+      {
+        "icon": "search",
+        "label": "確認・修正",
+        "detail": "適合性を確かめる"
+      },
+      {
+        "icon": "check",
+        "label": "採用",
+        "detail": "完成条件へ"
+      }
+    ]
+  },
+  {
+    "id": "dx-learning-update",
+    "source": "src/content/essays/ai-verification-cost-and-learning.md",
+    "route": "/essays/ai-verification-cost-and-learning/",
+    "afterHeading": "3. AIの進化によって、学んだ技術が不要になる",
+    "title": "原則と、更新される実践を区別する",
+    "alt": "技術や製品の更新で変化する実践と、目的・検証・責任の原則を区別し、必要な学習を見直す。",
+    "kind": "compare",
+    "nodes": [
+      {
+        "icon": "book",
+        "label": "原則",
+        "detail": "目的・検証・責任"
+      },
+      {
+        "icon": "computer",
+        "label": "実践",
+        "detail": "製品・設定・手順"
+      },
+      {
+        "icon": "search",
+        "label": "見直し",
+        "detail": "現在の仕事へ適合"
+      }
+    ]
+  },
+  {
+    "id": "dx-time-example",
+    "source": "src/content/essays/from-ai-efficiency-to-value.md",
+    "route": "/essays/from-ai-efficiency-to-value/",
+    "afterHeading": "10時間から2時間になるという仮定で比べる",
+    "title": "短縮した8時間と、使える余力は違う",
+    "alt": "本文の説明用仮定では、同じ完成条件の仕事が10時間から2時間になり、差分は8時間。これは実測成果でも、全てを再配分できる時間の保証でもない。",
+    "kind": "time-bars",
+    "nodes": [],
+    "values": [
+      10,
+      2
+    ],
+    "labels": [
+      "変更前",
+      "変更後"
+    ],
+    "unit": "時間",
+    "caption": "同じ完成条件で10時間→2時間と仮定。差分8時間の使途は、別の判断。"
+  },
+  {
+    "id": "dx-time-allocation",
+    "source": "src/content/essays/from-ai-efficiency-to-value.md",
+    "route": "/essays/from-ai-efficiency-to-value/",
+    "afterHeading": "再配分先を、活動と確認条件で選ぶ",
+    "title": "余力の使途ごとに、成果を確かめる",
+    "alt": "費用削減・負荷軽減、品質改善、新しい価値の創造という選択肢を区別する。同じ余力を重複して計上せず、技能・時間・権限の制約も確認する。",
+    "kind": "compare",
+    "nodes": [
+      {
+        "icon": "person",
+        "label": "負荷軽減",
+        "detail": "余裕と安定性"
+      },
+      {
+        "icon": "check",
+        "label": "品質改善",
+        "detail": "設計・評価・保守"
+      },
+      {
+        "icon": "target",
+        "label": "新しい価値",
+        "detail": "調査・試作・学習"
+      }
+    ]
+  },
+  {
+    "id": "dx-ecrs",
+    "source": "src/content/essays/rethink-work-before-ai.md",
+    "route": "/essays/rethink-work-before-ai/",
+    "afterHeading": "AI化する前に、業務そのものを疑う",
+    "title": "AI化する前に、仕事を見直す",
+    "alt": "なくす、まとめる、順序や役割を変える、単純化するというECRSの問いを示す。残る仕事に適した手段を選ぶ。",
+    "kind": "authored",
+    "nodes": [],
+    "assetMode": "authored"
+  },
+  {
+    "id": "dx-task-assignment",
+    "source": "src/content/essays/rethink-work-before-ai.md",
+    "route": "/essays/rethink-work-before-ai/",
+    "afterHeading": "その後で「何を自動化するか」を考える",
+    "title": "残る仕事を、適した担当へ渡す",
+    "alt": "ECRSで見直してから、人間、既存ソフトウェア、AIを用途と条件に応じて使い分ける。",
+    "kind": "compare",
+    "nodes": [
+      {
+        "icon": "person",
+        "label": "人間",
+        "detail": "判断・例外"
+      },
+      {
+        "icon": "gear",
+        "label": "既存ソフト",
+        "detail": "定型の処理"
+      },
+      {
+        "icon": "computer",
+        "label": "AI",
+        "detail": "探索・候補生成"
+      }
+    ]
+  },
+  {
+    "id": "dx-author-review",
+    "source": "src/content/essays/trust-in-ai-generated-content.md",
+    "route": "/essays/trust-in-ai-generated-content/",
+    "afterHeading": "人間が書いても、未レビューなら完成品ではない",
+    "title": "作ることと、完成させる責任を分ける",
+    "alt": "人間が書いた文章もAIが生成した文章も、未レビューなら完成品としての確認が残る。内容の点検と完成責任を、執筆主体から分けて考える。",
+    "kind": "compare",
+    "nodes": [
+      {
+        "icon": "person",
+        "label": "人間の原稿",
+        "detail": "内容の確認が必要"
+      },
+      {
+        "icon": "computer",
+        "label": "AIの原稿",
+        "detail": "内容の確認が必要"
+      },
+      {
+        "icon": "check",
+        "label": "完成責任",
+        "detail": "誰が採用したか"
+      }
+    ]
+  },
+  {
+    "id": "dx-reader-value",
+    "source": "src/content/essays/trust-in-ai-generated-content.md",
+    "route": "/essays/trust-in-ai-generated-content/",
+    "afterHeading": "誰が書いたかより、誰が完成させたか",
+    "title": "読者が確かめる、有用性と根拠",
+    "alt": "執筆手段だけでなく、公開された内容の根拠、適用条件、読者にとっての有用性を確認する。",
+    "kind": "ring",
+    "nodes": [
+      {
+        "icon": "search",
+        "label": "根拠",
+        "detail": "何に基づくか"
+      },
+      {
+        "icon": "data",
+        "label": "適用条件",
+        "detail": "どこで使えるか"
+      },
+      {
+        "icon": "target",
+        "label": "有用性",
+        "detail": "何が分かるか"
+      }
+    ]
+  },
+  {
+    "id": "dx-operation-cycle",
+    "source": "src/content/practices/adoption-governance.md",
+    "route": "/practices/adoption-governance/",
+    "afterHeading": "5. 運用結果を設計へ戻す",
+    "title": "例外と結果を、次の運用へ戻す",
+    "alt": "小さな運用で成功・誤り・例外を記録し、結果から対象範囲や委任の条件を見直す。",
+    "kind": "chain",
+    "nodes": [
+      {
+        "icon": "data",
+        "label": "記録",
+        "detail": "成功・誤り・例外"
+      },
+      {
+        "icon": "search",
+        "label": "評価",
+        "detail": "前提とのずれ"
+      },
+      {
+        "icon": "gear",
+        "label": "設計へ戻す",
+        "detail": "範囲・条件を更新"
+      }
+    ]
+  },
+  {
+    "id": "dx-operation-responsibility",
+    "source": "src/content/practices/adoption-governance.md",
+    "route": "/practices/adoption-governance/",
+    "afterHeading": "2. 委任範囲を決める",
+    "title": "候補生成と、承認・実行を分ける",
+    "alt": "AIへ任せる単位を定義し、承認・確定・実行へは影響と可逆性に応じた追加制御を設ける。",
+    "kind": "compare",
+    "nodes": [
+      {
+        "icon": "computer",
+        "label": "AIへの委任",
+        "detail": "候補・分類・要約"
+      },
+      {
+        "icon": "person",
+        "label": "承認・実行",
+        "detail": "責務と追加制御"
+      }
+    ]
+  },
+  {
+    "id": "dx-learning-layers",
+    "source": "src/content/practices/education-and-capability.md",
+    "route": "/practices/education-and-capability/",
+    "afterHeading": "実践として学ぶもの",
+    "title": "変わりにくい原則と、更新する実践",
+    "alt": "原則として責任と検証を学び、実践として製品・業務データ・承認手順・評価方法を学ぶ。",
+    "kind": "compare",
+    "nodes": [
+      {
+        "icon": "book",
+        "label": "原則",
+        "detail": "責任・根拠・検証"
+      },
+      {
+        "icon": "computer",
+        "label": "実践",
+        "detail": "製品・業務・手順"
+      }
+    ]
+  },
+  {
+    "id": "dx-learning-application",
+    "source": "src/content/practices/education-and-capability.md",
+    "route": "/practices/education-and-capability/",
+    "afterHeading": "学習成果を業務で確認する",
+    "title": "学んだことを、業務の判断へつなぐ",
+    "alt": "用語や操作を知ることに加え、対象・情報・根拠・承認を業務の中で判断できるか確認する。",
+    "kind": "chain",
+    "nodes": [
+      {
+        "icon": "book",
+        "label": "学ぶ",
+        "detail": "原則と実践"
+      },
+      {
+        "icon": "gear",
+        "label": "適用する",
+        "detail": "対象と条件"
+      },
+      {
+        "icon": "check",
+        "label": "評価する",
+        "detail": "判断の根拠"
+      }
+    ]
+  }
+]

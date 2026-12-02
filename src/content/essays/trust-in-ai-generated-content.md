@@ -7,7 +7,7 @@ kind: essay
 section: essays
 status: published
 lifecycle: active
-last_updated: "2026-09-28"
+last_updated: "2026-12-03"
 tags:
   - レビュー
   - 生成AI
@@ -92,6 +92,8 @@ AIは前提条件が不足していても、不足部分を推測し、自然な
 構成が整っていることと、書き手が内容を理解していることも別です。
 
 ---
+
+<figure class="diagram diagram-static" data-visual-enrichment="dx-author-review"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/dx-author-review-mobile-light.svg" width="320" height="443"><img class="diagram-light" src="/assets/visual-enrichment/dx-author-review-desktop-light.svg" width="800" height="330" alt="人間が書いた文章もAIが生成した文章も、未レビューなら完成品としての確認が残る。内容の点検と完成責任を、執筆主体から分けて考える。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/dx-author-review-mobile-dark.svg" width="320" height="443"><img class="diagram-dark" src="/assets/visual-enrichment/dx-author-review-desktop-dark.svg" width="800" height="330" alt="人間が書いた文章もAIが生成した文章も、未レビューなら完成品としての確認が残る。内容の点検と完成責任を、執筆主体から分けて考える。" loading="lazy" decoding="async"></picture><figcaption>作ることと、完成させる責任を分ける</figcaption></figure>
 
 ### 仕事と公開コンテンツでは、読む理由が違う
 
@@ -187,3 +189,5 @@ AIによって文章を作ることが容易になるほど、最後に問われ
 > **誰がその文章を完成させ、誰が責任を持って世に出したのか**
 
 ではないでしょうか。
+
+<figure class="diagram diagram-static" data-visual-enrichment="dx-reader-value"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/dx-reader-value-mobile-light.svg" width="320" height="379"><img class="diagram-light" src="/assets/visual-enrichment/dx-reader-value-desktop-light.svg" width="800" height="460" alt="執筆手段だけでなく、公開された内容の根拠、適用条件、読者にとっての有用性を確認する。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/dx-reader-value-mobile-dark.svg" width="320" height="379"><img class="diagram-dark" src="/assets/visual-enrichment/dx-reader-value-desktop-dark.svg" width="800" height="460" alt="執筆手段だけでなく、公開された内容の根拠、適用条件、読者にとっての有用性を確認する。" loading="lazy" decoding="async"></picture><figcaption>読者が確かめる、有用性と根拠</figcaption></figure>

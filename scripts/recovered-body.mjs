@@ -3,6 +3,19 @@ import crypto from "node:crypto";
 const digest = (body) => crypto.createHash("sha256").update(body).digest("hex");
 // A local appendix never replaces the immutable recovered text or its import checksum.
 export function verifyRecoveredBody(body, record, lastUpdated) {
+  const visual = record.visual_revision;
+  if (visual) {
+    assert.equal(lastUpdated, visual.date);
+    assert.ok(visual.reason?.trim());
+    assert.ok(visual.insertions.length > 0);
+    for (const entry of visual.insertions.toReversed()) {
+      assert.match(entry.markup, /data-visual-enrichment=/);
+      assert.equal(digest(entry.markup), entry.sha256);
+      assert.equal(body.slice(entry.offset, entry.offset + entry.markup.length), entry.markup, "Recorded figure changed");
+      body = body.slice(0, entry.offset) + body.slice(entry.offset + entry.markup.length);
+    }
+    lastUpdated = visual.previous_last_updated;
+  }
   const titleRevision = record.title_revision;
   if (titleRevision) {
     assert.equal(lastUpdated, titleRevision.date);

@@ -10,7 +10,7 @@ public: true
 primaryCategory: continuous-value
 entry_points: [ai, dx]
 tags: [AI活用, 知識共有, 判断, 検証]
-last_updated: "2026-11-26"
+last_updated: "2026-12-03"
 published_at: "2026-11-25"
 series: ai-essence
 series_title: "AI活用の本質を問う"
@@ -62,6 +62,8 @@ AIを使って問題を解決したという報告を聞いても、別の担当
 
 定型業務では、手順の共有だけで十分な場合もある。一方、不具合調査のように条件が変わる業務では、判断過程の理解が重要になる。
 
+<figure class="diagram diagram-static" data-visual-enrichment="dx-procedure-judgment"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/dx-procedure-judgment-mobile-light.svg" width="320" height="327"><img class="diagram-light" src="/assets/visual-enrichment/dx-procedure-judgment-desktop-light.svg" width="800" height="330" alt="実施した操作の一覧と、なぜその回答や修正案を採用したかという根拠を区別する。別の条件へ応用するには判断過程が必要になる。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/dx-procedure-judgment-mobile-dark.svg" width="320" height="327"><img class="diagram-dark" src="/assets/visual-enrichment/dx-procedure-judgment-desktop-dark.svg" width="800" height="330" alt="実施した操作の一覧と、なぜその回答や修正案を採用したかという根拠を区別する。別の条件へ応用するには判断過程が必要になる。" loading="lazy" decoding="async"></picture><figcaption>手順の再現と、判断の理解を分ける</figcaption></figure>
+
 ## 2. AIが示した答えを、なぜ採用したのか
 
 AIは、不具合の原因としてもっともらしい候補を提示できる。
@@ -107,6 +109,8 @@ AIは、不具合の原因としてもっともらしい候補を提示できる
 ただし、すべての試行錯誤を詳細に記録する必要はない。
 
 残すべきなのは、次に似た問題を扱う人の判断に役立つ情報である。
+
+<figure class="diagram diagram-static" data-visual-enrichment="dx-share-conditions"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/dx-share-conditions-mobile-light.svg" width="320" height="379"><img class="diagram-light" src="/assets/visual-enrichment/dx-share-conditions-desktop-light.svg" width="800" height="460" alt="最終的な方法だけでなく、前提、根拠、採否と失敗した仮説を記録する。事例の操作をそのまま他の条件へ適用しない。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/dx-share-conditions-mobile-dark.svg" width="320" height="379"><img class="diagram-dark" src="/assets/visual-enrichment/dx-share-conditions-desktop-dark.svg" width="800" height="460" alt="最終的な方法だけでなく、前提、根拠、採否と失敗した仮説を記録する。事例の操作をそのまま他の条件へ適用しない。" loading="lazy" decoding="async"></picture><figcaption>成功の条件と、採用しなかった仮説を残す</figcaption></figure>
 
 ## 4. ノウハウとして共有するために
 

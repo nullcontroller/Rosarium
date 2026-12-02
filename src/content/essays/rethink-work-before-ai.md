@@ -11,7 +11,7 @@ secondaryCategories: [value-design, selection-retirement]
 featuredInCategory: true
 published_at: "2026-10-03"
 updated_at: "2026-10-03"
-last_updated: "2026-10-04"
+last_updated: "2026-12-03"
 entry_points: ["ai", "dx"]
 tags: ["業務設計", "ECRS", "ai適用判断"]
 update_type: new
@@ -76,6 +76,8 @@ AI活用を考えるときも、この順序は重要だと思います。
 もし資料自体をなくせるのであれば、AIによる資料生成も不要になります。
 
 **不要な業務を高速化しても、不要な業務であることは変わりません。**
+
+<figure class="diagram diagram-static" data-visual-enrichment="dx-ecrs"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/dx-ecrs-mobile-light.svg" width="320" height="710"><img class="diagram-light" src="/assets/visual-enrichment/dx-ecrs-desktop-light.svg" width="880" height="245" alt="なくす、まとめる、順序や役割を変える、単純化するというECRSの問いを示す。残る仕事に適した手段を選ぶ。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/dx-ecrs-mobile-dark.svg" width="320" height="710"><img class="diagram-dark" src="/assets/visual-enrichment/dx-ecrs-desktop-dark.svg" width="880" height="245" alt="なくす、まとめる、順序や役割を変える、単純化するというECRSの問いを示す。残る仕事に適した手段を選ぶ。" loading="lazy" decoding="async"></picture><figcaption>AI化する前に、仕事を見直す</figcaption></figure>
 
 ## Eliminate — まず、消せないか
 
@@ -237,6 +239,8 @@ AIは確率的なシステムです。
 といった手段を選びます。
 
 ここで初めて、AIが選択肢の一つになります。
+
+<figure class="diagram diagram-static" data-visual-enrichment="dx-task-assignment"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/dx-task-assignment-mobile-light.svg" width="320" height="443"><img class="diagram-light" src="/assets/visual-enrichment/dx-task-assignment-desktop-light.svg" width="800" height="330" alt="ECRSで見直してから、人間、既存ソフトウェア、AIを用途と条件に応じて使い分ける。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/dx-task-assignment-mobile-dark.svg" width="320" height="443"><img class="diagram-dark" src="/assets/visual-enrichment/dx-task-assignment-desktop-dark.svg" width="800" height="330" alt="ECRSで見直してから、人間、既存ソフトウェア、AIを用途と条件に応じて使い分ける。" loading="lazy" decoding="async"></picture><figcaption>残る仕事を、適した担当へ渡す</figcaption></figure>
 
 ## AIが向いている仕事、既存ソフトウェアが向いている仕事
 

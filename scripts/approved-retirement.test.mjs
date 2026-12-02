@@ -22,7 +22,12 @@ test("unique knowledge is integrated into the existing argument rather than appe
  for(const phrase of ["約1時間の社内共有会","情報環境","承認者、許容誤差","品質、時間、コスト、レビュー負荷、例外率","今後の評価方法としての提案"])assert(third.includes(phrase),phrase);
  for(const phrase of ["異なる周期","判断能力の不足を隠し","少数の担当者へ集中する可能性","仮説である","ECRS"])assert(sixth.includes(phrase),phrase);
  assert(third.indexOf("約1時間の社内共有会")<third.indexOf("## 1."));assert(sixth.indexOf("少数の担当者")<sixth.indexOf("## 5."));
- for(const id of ["essays/ai-case-sharing-and-judgment","essays/ai-capability-and-organization"]){assert.equal(data(read(id)).published_at,data(before(id)).published_at);assert.equal(data(read(id)).last_updated,"2026-11-26");}
+ for(const id of ["essays/ai-case-sharing-and-judgment","essays/ai-capability-and-organization"]){assert.equal(data(read(id)).published_at,data(before(id)).published_at);const approved=execFileSync("git",["show",`fee37ff:src/content/${id}.md`],{encoding:"utf8"}).replace(/\r\n/g,"\n");
+ assert.equal(data(approved).last_updated,"2026-11-26");
+ assert.equal(data(read(id)).last_updated,"2026-12-03");
+ const withoutFigures=body(read(id)).replace(/<figure\b[^>]*data-visual-enrichment="[^"]+"[^>]*>[\s\S]*?<\/figure>\n?/g,"");
+ const normalize=value=>value.replace(/\n{3,}/g,"\n\n").trim();
+ assert.equal(normalize(withoutFigures),normalize(body(approved)),"Approved integrated argument remains unchanged by diagram additions");}
 });
 test("old URLs use the existing noindex canonical redirect pattern and same-day history is additive",()=>{
  for(const id of ids.slice(1)) assert(compatibilityFor(id)?.to);

@@ -7,7 +7,7 @@ kind: essay
 publication_format: essay
 status: published
 published_at: "2026-10-16"
-last_updated: "2026-10-16"
+last_updated: "2026-12-03"
 update_type: revised
 update_note: "余力の使途を決める問いを軸に、業務追加と価値の区別、責任ある再配分と評価の論旨を明確化"
 ai_theme: ai-design
@@ -56,6 +56,8 @@ tags: [業務設計, 業務改善, 価値創造, IT戦略]
 
 三つを同時に選ぶ場合は、同じ8時間をそれぞれに全額計上してはいけない。どの活動へどれだけ配分し、どの時間を余裕として残すかを決める。費用削減と能力形成は、成果が現れる時期も異なる。
 
+<figure class="diagram diagram-static" data-visual-enrichment="dx-time-example"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/dx-time-example-mobile-light.svg" width="320" height="440"><img class="diagram-light" src="/assets/visual-enrichment/dx-time-example-desktop-light.svg" width="800" height="440" alt="本文の説明用仮定では、同じ完成条件の仕事が10時間から2時間になり、差分は8時間。これは実測成果でも、全てを再配分できる時間の保証でもない。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/dx-time-example-mobile-dark.svg" width="320" height="440"><img class="diagram-dark" src="/assets/visual-enrichment/dx-time-example-desktop-dark.svg" width="800" height="440" alt="本文の説明用仮定では、同じ完成条件の仕事が10時間から2時間になり、差分は8時間。これは実測成果でも、全てを再配分できる時間の保証でもない。" loading="lazy" decoding="async"></picture><figcaption>同じ完成条件で10時間→2時間と仮定。差分8時間の使途は、別の判断。</figcaption></figure>
+
 ## 再配分先を、活動と確認条件で選ぶ
 
 「価値の高い仕事へ使う」という表現だけでは、現場は何を変えるべきか分からない。対象を具体化し、必要な時間・技能・費用と、期待する変化を対応付ける。
@@ -67,6 +69,8 @@ tags: [業務設計, 業務改善, 価値創造, IT戦略]
 これらには追加費用や機会費用がある。学習時間を確保すれば、その時間に別の開発はできない。試作は新たな保守負担を生む場合がある。成果を期待するだけでなく、負担と不確実性を比較する。
 
 労働負荷の適正化や、過剰な残業の削減、業務を安定して続けられる状態も正当な成果である。余力を常に新しい仕事で埋める必要はない。突発対応や繁忙に備える余裕を、未活用の時間と同一視しない。
+
+<figure class="diagram diagram-static" data-visual-enrichment="dx-time-allocation"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/dx-time-allocation-mobile-light.svg" width="320" height="443"><img class="diagram-light" src="/assets/visual-enrichment/dx-time-allocation-desktop-light.svg" width="800" height="330" alt="費用削減・負荷軽減、品質改善、新しい価値の創造という選択肢を区別する。同じ余力を重複して計上せず、技能・時間・権限の制約も確認する。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/dx-time-allocation-mobile-dark.svg" width="320" height="443"><img class="diagram-dark" src="/assets/visual-enrichment/dx-time-allocation-desktop-dark.svg" width="800" height="330" alt="費用削減・負荷軽減、品質改善、新しい価値の創造という選択肢を区別する。同じ余力を重複して計上せず、技能・時間・権限の制約も確認する。" loading="lazy" decoding="async"></picture><figcaption>余力の使途ごとに、成果を確かめる</figcaption></figure>
 
 ## 個人の生産性を組織の判断につなぐ
 

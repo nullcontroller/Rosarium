@@ -1,0 +1,110 @@
+[
+  {
+    "file": "src/content/essays/ai-adoption-success-and-value.md",
+    "status": "applied",
+    "baselineSha256": "4a62d6b9a6c5e3eda6f7ccd68f0ddb6c292ec2dda321c63578f916fd38f154ed",
+    "figures": [
+      "dx-success-stages",
+      "dx-time-and-value"
+    ]
+  },
+  {
+    "file": "src/content/essays/ai-capability-and-organization.md",
+    "status": "applied",
+    "baselineSha256": "e9286f1324337c562b67738eca3e339242d33bd4549e09c0d300b6aab4b716c2",
+    "figures": [
+      "dx-capability-boundary",
+      "dx-work-and-organization"
+    ]
+  },
+  {
+    "file": "src/content/essays/ai-case-sharing-and-judgment.md",
+    "status": "applied",
+    "baselineSha256": "3f50d63ec8925d22568d92bfb75d6504a020ecfa93b0c8d2850857b96e385066",
+    "figures": [
+      "dx-procedure-judgment",
+      "dx-share-conditions"
+    ]
+  },
+  {
+    "file": "src/content/essays/ai-essence.md",
+    "status": "applied",
+    "baselineSha256": "c0654c403000db331bf64629833229f741907b4b93f26125ea44d24739e41b92",
+    "figures": [
+      "dx-essay-questions",
+      "dx-essay-knowledge"
+    ]
+  },
+  {
+    "file": "src/content/essays/ai-intellectual-collaboration.md",
+    "status": "applied",
+    "baselineSha256": "a8c992aaf5a3fafccc4673b1b72f8b86e881fd8b11d67367eef896a6cf2950d9",
+    "figures": [
+      "dx-collaboration",
+      "dx-trust-verification"
+    ]
+  },
+  {
+    "file": "src/content/essays/ai-operation-management-improvement.md",
+    "status": "applied",
+    "baselineSha256": "900d17f84f27b41cc3014ddf9ec53cfd102613811967aee342aaddf1bbe56ace",
+    "figures": [
+      "dx-three-capabilities",
+      "dx-improvement-origin"
+    ]
+  },
+  {
+    "file": "src/content/essays/ai-verification-cost-and-learning.md",
+    "status": "applied",
+    "baselineSha256": "490e58aba78fdbad7f26f6c2a2638b5d30fca84c7ca5015761cfb7adb20407a9",
+    "figures": [
+      "dx-total-work",
+      "dx-learning-update"
+    ]
+  },
+  {
+    "file": "src/content/essays/from-ai-efficiency-to-value.md",
+    "status": "applied",
+    "baselineSha256": "c26ea81550c48242de496c9992b88e96b8db289992985db3642fafd4a61ff2da",
+    "figures": [
+      "dx-time-example",
+      "dx-time-allocation"
+    ]
+  },
+  {
+    "file": "src/content/essays/rethink-work-before-ai.md",
+    "status": "applied",
+    "baselineSha256": "3b55e9c5a9eed4db6605e7b4fba59c470312e3b6e3df9ffa7c2522072cf9e7e2",
+    "figures": [
+      "dx-ecrs",
+      "dx-task-assignment"
+    ]
+  },
+  {
+    "file": "src/content/essays/trust-in-ai-generated-content.md",
+    "status": "applied",
+    "baselineSha256": "3bd001b0c9342371234e37a9a730ba087942a0b48b330c6d5ee875a1521e454b",
+    "figures": [
+      "dx-author-review",
+      "dx-reader-value"
+    ]
+  },
+  {
+    "file": "src/content/practices/adoption-governance.md",
+    "status": "applied",
+    "baselineSha256": "4762e3fc0ae2edb49b359e5dbe799ae244082c4b5866ac7b2a54c41ea7a7c83b",
+    "figures": [
+      "dx-operation-cycle",
+      "dx-operation-responsibility"
+    ]
+  },
+  {
+    "file": "src/content/practices/education-and-capability.md",
+    "status": "applied",
+    "baselineSha256": "9e246f2af10a4796be1b206bed414a747005c0f016bea42b1038cfcae889e5be",
+    "figures": [
+      "dx-learning-layers",
+      "dx-learning-application"
+    ]
+  }
+]

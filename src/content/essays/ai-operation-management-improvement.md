@@ -10,7 +10,7 @@ public: true
 primaryCategory: continuous-value
 entry_points: [ai, dx]
 tags: [AI活用, 業務設計, 効果検証, 継続改善]
-last_updated: "2026-11-25"
+last_updated: "2026-12-03"
 published_at: "2026-11-25"
 series: ai-essence
 series_title: "AI活用の本質を問う"
@@ -77,6 +77,8 @@ AIを導入する前後で、問い合わせ対応の時間や品質を比較す
 
 操作は作業を実行する能力、運用は仕組みを成立させる能力、改善は成果を高めるために仕組みを見直す能力である。
 
+<figure class="diagram diagram-static" data-visual-enrichment="dx-three-capabilities"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/dx-three-capabilities-mobile-light.svg" width="320" height="443"><img class="diagram-light" src="/assets/visual-enrichment/dx-three-capabilities-desktop-light.svg" width="800" height="330" alt="操作はAIを使うこと、運用は仕事へ組み込むこと、改善は変えるべき業務を定めること。順番に自動昇格する段階ではない。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/dx-three-capabilities-mobile-dark.svg" width="320" height="443"><img class="diagram-dark" src="/assets/visual-enrichment/dx-three-capabilities-desktop-dark.svg" width="800" height="330" alt="操作はAIを使うこと、運用は仕事へ組み込むこと、改善は変えるべき業務を定めること。順番に自動昇格する段階ではない。" loading="lazy" decoding="async"></picture><figcaption>操作・運用・改善は、異なる能力</figcaption></figure>
+
 ## 2. AIシステムを作ることが目的になっていないか
 
 私の周囲では、AI活用というと、AIを利用したシステム開発に関心が集まる場面がある。
@@ -124,6 +126,8 @@ AIエージェントやRAGを利用したQAシステムなどが、その例で�
 改善の目的が操作と運用を方向づけ、運用の結果が次の改善につながる。
 
 この循環を成立させることが重要である。
+
+<figure class="diagram diagram-static" data-visual-enrichment="dx-improvement-origin"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/dx-improvement-origin-mobile-light.svg" width="320" height="427"><img class="diagram-light" src="/assets/visual-enrichment/dx-improvement-origin-desktop-light.svg" width="800" height="300" alt="改善したい業務を定め、その目的に応じて必要な操作と運用を設計する。システムを作ること自体を成果にしない。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/dx-improvement-origin-mobile-dark.svg" width="320" height="427"><img class="diagram-dark" src="/assets/visual-enrichment/dx-improvement-origin-desktop-dark.svg" width="800" height="300" alt="改善したい業務を定め、その目的に応じて必要な操作と運用を設計する。システムを作ること自体を成果にしない。" loading="lazy" decoding="async"></picture><figcaption>改善の目的から、利用と運用を考える</figcaption></figure>
 
 ## おわりに｜AI活用の成果は、何で判断するのか
 

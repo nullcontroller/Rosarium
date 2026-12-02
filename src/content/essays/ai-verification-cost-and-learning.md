@@ -10,7 +10,7 @@ public: true
 primaryCategory: value-design
 entry_points: [ai, dx]
 tags: [AI活用, 費用対効果, 検証, 技術進化]
-last_updated: "2026-11-25"
+last_updated: "2026-12-03"
 published_at: "2026-11-25"
 series: ai-essence
 series_title: "AI活用の本質を問う"
@@ -66,6 +66,8 @@ AIによって実装時間が短縮されても、指示の調整や修正作業
 
 重要なのは、AIの利用を前提として効率化を語るのではなく、従来の方法と比較して、実際に何が変わったかを確かめることである。
 
+<figure class="diagram diagram-static" data-visual-enrichment="dx-total-work"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/dx-total-work-mobile-light.svg" width="320" height="531"><img class="diagram-light" src="/assets/visual-enrichment/dx-total-work-desktop-light.svg" width="800" height="300" alt="準備、生成、確認・修正、採用までの仕事を含めて評価する。各工程の幅は実測時間を示さない。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/dx-total-work-mobile-dark.svg" width="320" height="531"><img class="diagram-dark" src="/assets/visual-enrichment/dx-total-work-desktop-dark.svg" width="800" height="300" alt="準備、生成、確認・修正、採用までの仕事を含めて評価する。各工程の幅は実測時間を示さない。" loading="lazy" decoding="async"></picture><figcaption>生成の後にも、仕事が残る</figcaption></figure>
+
 ## 2. AIの検証そのものが負担になる
 
 AIの活用方法を検討する際には、さまざまな技術を試すことがある。
@@ -113,6 +115,8 @@ AIツールの操作方法や、特定のモデルの制約を回避する技術
 技術が変化するたびに操作方法を学び直しているだけでは、学習に費やす工数が増え続ける可能性もある。
 
 そこで重要になるのが、個別の技術に依存する知識と、技術が変わっても応用できる知識を区別することである。
+
+<figure class="diagram diagram-static" data-visual-enrichment="dx-learning-update"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/dx-learning-update-mobile-light.svg" width="320" height="443"><img class="diagram-light" src="/assets/visual-enrichment/dx-learning-update-desktop-light.svg" width="800" height="330" alt="技術や製品の更新で変化する実践と、目的・検証・責任の原則を区別し、必要な学習を見直す。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/dx-learning-update-mobile-dark.svg" width="320" height="443"><img class="diagram-dark" src="/assets/visual-enrichment/dx-learning-update-desktop-dark.svg" width="800" height="330" alt="技術や製品の更新で変化する実践と、目的・検証・責任の原則を区別し、必要な学習を見直す。" loading="lazy" decoding="async"></picture><figcaption>原則と、更新される実践を区別する</figcaption></figure>
 
 ## 4. 何を学べば、技術が変わっても役立つのか
 

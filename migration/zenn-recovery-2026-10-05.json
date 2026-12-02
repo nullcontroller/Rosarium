@@ -377,7 +377,24 @@
       "source_snapshot": "migration/zenn-recovery-2026-10-05/articles/dfd99f00db85d7.md",
       "source_sha256": "d14f3ab5d5f8082f3ede2b49f7494d9fa188755cb3ad4914fabf5a77e9cb7d94",
       "destination_body_sha256": "fcc0824b0800e4d28512b2a3f61f4e49f2cf9bf88fb1651554b9455bbaaf9aaf",
-      "restoration": "Existing Rosarium body retained; exact original snapshot saved"
+      "restoration": "Existing Rosarium body retained; exact original snapshot saved",
+      "visual_revision": {
+        "date": "2026-12-03",
+        "previous_last_updated": "2026-09-28",
+        "reason": "Approved visual enrichment; reversible figure-only insertions preserve recovered prose checksum",
+        "insertions": [
+          {
+            "offset": 800,
+            "markup": "\n\n<figure class=\"diagram diagram-static\" data-visual-enrichment=\"dx-author-review\"><picture><source media=\"(max-width:700px)\" srcset=\"/assets/visual-enrichment/dx-author-review-mobile-light.svg\" width=\"320\" height=\"443\"><img class=\"diagram-light\" src=\"/assets/visual-enrichment/dx-author-review-desktop-light.svg\" width=\"800\" height=\"330\" alt=\"人間が書いた文章もAIが生成した文章も、未レビューなら完成品としての確認が残る。内容の点検と完成責任を、執筆主体から分けて考える。\" loading=\"lazy\" decoding=\"async\"></picture><picture><source media=\"(max-width:700px)\" srcset=\"/assets/visual-enrichment/dx-author-review-mobile-dark.svg\" width=\"320\" height=\"443\"><img class=\"diagram-dark\" src=\"/assets/visual-enrichment/dx-author-review-desktop-dark.svg\" width=\"800\" height=\"330\" alt=\"人間が書いた文章もAIが生成した文章も、未レビューなら完成品としての確認が残る。内容の点検と完成責任を、執筆主体から分けて考える。\" loading=\"lazy\" decoding=\"async\"></picture><figcaption>作ることと、完成させる責任を分ける</figcaption></figure>",
+            "sha256": "78f1481e0d765e87344baae9ab2718052fa0623ff80687c73ebc5c43e0ff9ea1"
+          },
+          {
+            "offset": 3226,
+            "markup": "\n<figure class=\"diagram diagram-static\" data-visual-enrichment=\"dx-reader-value\"><picture><source media=\"(max-width:700px)\" srcset=\"/assets/visual-enrichment/dx-reader-value-mobile-light.svg\" width=\"320\" height=\"379\"><img class=\"diagram-light\" src=\"/assets/visual-enrichment/dx-reader-value-desktop-light.svg\" width=\"800\" height=\"460\" alt=\"執筆手段だけでなく、公開された内容の根拠、適用条件、読者にとっての有用性を確認する。\" loading=\"lazy\" decoding=\"async\"></picture><picture><source media=\"(max-width:700px)\" srcset=\"/assets/visual-enrichment/dx-reader-value-mobile-dark.svg\" width=\"320\" height=\"379\"><img class=\"diagram-dark\" src=\"/assets/visual-enrichment/dx-reader-value-desktop-dark.svg\" width=\"800\" height=\"460\" alt=\"執筆手段だけでなく、公開された内容の根拠、適用条件、読者にとっての有用性を確認する。\" loading=\"lazy\" decoding=\"async\"></picture><figcaption>読者が確かめる、有用性と根拠</figcaption></figure>\n",
+            "sha256": "300bb93b36e29e046c18c8c66d9eb554d394b3b98b31c7fc31d0853454b0c747"
+          }
+        ]
+      }
     },
     {
       "title": "コード生成AIはなぜ業務を変えないのか — 設計支援として使うべき理由",
