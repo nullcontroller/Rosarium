@@ -6,7 +6,7 @@ title: AI出力の責任境界とHITL
 kind: guide
 section: evaluation-hitl
 status: published
-last_updated: "2026-12-03"
+last_updated: "2026-12-04"
 entry_points:
   - ai
   - dx

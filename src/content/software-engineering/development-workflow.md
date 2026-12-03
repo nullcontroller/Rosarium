@@ -6,7 +6,7 @@ title: AIを開発工程に組み込む
 kind: guide
 section: software-engineering
 status: published
-last_updated: "2026-12-03"
+last_updated: "2026-12-04"
 updated_at: "2026-10-08"
 update_type: revised
 tags:

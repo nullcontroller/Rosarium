@@ -6,7 +6,7 @@ title: AI業務システムの参照アーキテクチャ
 kind: architecture
 section: architecture
 status: published
-last_updated: "2026-12-03"
+last_updated: "2026-12-04"
 entry_points:
   - ai
   - dx

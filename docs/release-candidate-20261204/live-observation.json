@@ -1,0 +1,42 @@
+{
+  "at": "2026-12-03T23:00:48.425Z",
+  "readOnly": true,
+  "rows": [
+    {
+      "route": "",
+      "status": 200,
+      "title": "Rosarium",
+      "lastUpdated": "2026-11-29",
+      "oldBatch": 0,
+      "editorial": 0,
+      "canonical": "https://rosarium-tech.com/"
+    },
+    {
+      "route": "essays/it-strategy-and-not-building/",
+      "status": 200,
+      "title": "IT戦略では「何を作らないか」も設計する",
+      "lastUpdated": "2026-10-08",
+      "oldBatch": 0,
+      "editorial": 0,
+      "canonical": "https://rosarium-tech.com/essays/it-strategy-and-not-building/"
+    },
+    {
+      "route": "foundations/temperature-design/",
+      "status": 200,
+      "title": "Temperatureの数理原理",
+      "lastUpdated": "2026-11-27",
+      "oldBatch": 0,
+      "editorial": 0,
+      "canonical": "https://rosarium-tech.com/foundations/temperature-design/"
+    },
+    {
+      "route": "cases/asset-management-app-a-architecture/architecture/",
+      "status": 200,
+      "title": "02. システム全体構成と技術選定",
+      "lastUpdated": "2026-11-29",
+      "oldBatch": 0,
+      "editorial": 0,
+      "canonical": "https://rosarium-tech.com/cases/asset-management-app-a-architecture/architecture/"
+    }
+  ]
+}

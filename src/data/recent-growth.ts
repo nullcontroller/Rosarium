@@ -100,6 +100,10 @@ const curatedRecentGrowth = [
           "title": "生成AIの出力はどう決まるか ― 条件付き確率と生成設定の数理"
         }
       ]
+    },
+    {
+      "title": "図解と本文の統合・可読性の改善",
+      "summary": "図解の役割と配置を見直し、本文との重複を整理しました。数理グラフや構成図の狭幅表示、日本語ラベル、図解と前後の説明のつながりを改善しました。"
     }
   ],
   "changes": [
@@ -128,9 +132,43 @@ const curatedRecentGrowth = [
         "foundations/attention-efficiency",
         "foundations/temperature-design"
       ]
+    },
+    {
+      "action": "revised",
+      "text": "図解と本文の統合・可読性の改善",
+      "contentIds": [
+        "architecture/cost-latency-routing",
+        "architecture/prompts-as-interfaces",
+        "architecture/reference-architecture",
+        "architecture/security-threat-modeling",
+        "cases/specification-debt-review",
+        "cases/ai-technical-investigation/crash-resolution",
+        "cases/ai-technical-investigation/memory-leak-investigation",
+        "cases/ai-technical-investigation/reusable-method",
+        "cases/asset-management-app-a-architecture/architecture",
+        "cases/asset-management-app-a-architecture/development-management",
+        "cases/asset-management-app-a-architecture/market-data",
+        "essays/rethink-work-before-ai",
+        "evaluation-hitl/code-evaluation-acceptance",
+        "evaluation-hitl/responsibility-and-hitl",
+        "foundations/answer-scope",
+        "foundations/applicability-and-delegation",
+        "foundations/guardrail-models",
+        "foundations/hallucination-mechanisms",
+        "foundations/layered-hallucination-controls",
+        "knowledge-context/human-and-ai-documentation",
+        "knowledge-context/prompt-failure-modes",
+        "knowledge-context/qa-behavior-constraints",
+        "knowledge-context/qa-operations",
+        "software-engineering/code-generation-models",
+        "software-engineering/code-maintenance-context",
+        "software-engineering/development-workflow",
+        "software-engineering/multi-ai-orchestration"
+      ]
     }
   ]
 },
+
 {
   date: "2026-11-29",
   type: "revised",

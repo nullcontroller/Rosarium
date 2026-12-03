@@ -1,0 +1,1573 @@
+{
+  "at": "2026-12-03T23:07:58.097Z",
+  "pass": true,
+  "legacyRoutes": [
+    {
+      "source": "essays/ai-investment-value-cost-evolution",
+      "fragment": "",
+      "actual": "/essays/it-strategy-and-not-building/#former-ai-investment-value-cost-evolution"
+    },
+    {
+      "source": "essays/ai-investment-value-cost-evolution",
+      "fragment": "人間の介在を負担と価値の両面から見る",
+      "actual": "/essays/it-strategy-and-not-building/#former-ai-investment-value-cost-evolution--%E4%BA%BA%E9%96%93%E3%81%AE%E4%BB%8B%E5%9C%A8%E3%82%92%E8%B2%A0%E6%8B%85%E3%81%A8%E4%BE%A1%E5%80%A4%E3%81%AE%E4%B8%A1%E9%9D%A2%E3%81%8B%E3%82%89%E8%A6%8B%E3%82%8B"
+    },
+    {
+      "source": "essays/ai-investment-value-cost-evolution",
+      "fragment": "最適化するのは価値と総コストの関係",
+      "actual": "/essays/it-strategy-and-not-building/#former-ai-investment-value-cost-evolution--%E6%9C%80%E9%81%A9%E5%8C%96%E3%81%99%E3%82%8B%E3%81%AE%E3%81%AF%E4%BE%A1%E5%80%A4%E3%81%A8%E7%B7%8F%E3%82%B3%E3%82%B9%E3%83%88%E3%81%AE%E9%96%A2%E4%BF%82"
+    },
+    {
+      "source": "practices/education-and-capability",
+      "fragment": "",
+      "actual": "/practices/adoption-governance/#former-education-and-capability"
+    },
+    {
+      "source": "practices/education-and-capability",
+      "fragment": "学習成果を業務で確認する",
+      "actual": "/practices/adoption-governance/#former-education-and-capability--%E5%AD%A6%E7%BF%92%E6%88%90%E6%9E%9C%E3%82%92%E6%A5%AD%E5%8B%99%E3%81%A7%E7%A2%BA%E8%AA%8D%E3%81%99%E3%82%8B"
+    },
+    {
+      "source": "practices/education-and-capability",
+      "fragment": "更新サイクル",
+      "actual": "/practices/adoption-governance/#former-education-and-capability--%E6%9B%B4%E6%96%B0%E3%82%B5%E3%82%A4%E3%82%AF%E3%83%AB"
+    },
+    {
+      "source": "knowledge-context/instruction-knowledge-evidence",
+      "fragment": "",
+      "actual": "/knowledge-context/prompt-structure/#former-instruction-knowledge-evidence"
+    },
+    {
+      "source": "knowledge-context/instruction-knowledge-evidence",
+      "fragment": "qaチャットで考える",
+      "actual": "/knowledge-context/prompt-structure/#former-instruction-knowledge-evidence--qa%E3%83%81%E3%83%A3%E3%83%83%E3%83%88%E3%81%A7%E8%80%83%E3%81%88%E3%82%8B"
+    },
+    {
+      "source": "knowledge-context/instruction-knowledge-evidence",
+      "fragment": "参考資料",
+      "actual": "/knowledge-context/prompt-structure/#former-instruction-knowledge-evidence--%E5%8F%82%E8%80%83%E8%B3%87%E6%96%99"
+    },
+    {
+      "source": "evaluation-hitl/datasets-and-regression",
+      "fragment": "",
+      "actual": "/evaluation-hitl/qa-evaluation/#former-datasets-and-regression"
+    },
+    {
+      "source": "evaluation-hitl/datasets-and-regression",
+      "fragment": "危険ケース",
+      "actual": "/evaluation-hitl/qa-evaluation/#former-datasets-and-regression--%E5%8D%B1%E9%99%BA%E3%82%B1%E3%83%BC%E3%82%B9"
+    },
+    {
+      "source": "evaluation-hitl/datasets-and-regression",
+      "fragment": "参考資料",
+      "actual": "/evaluation-hitl/qa-evaluation/#former-datasets-and-regression--%E5%8F%82%E8%80%83%E8%B3%87%E6%96%99"
+    },
+    {
+      "source": "architecture/observability-and-slo",
+      "fragment": "",
+      "actual": "/architecture/change-and-reevaluation/#former-observability-and-slo"
+    },
+    {
+      "source": "architecture/observability-and-slo",
+      "fragment": "トレース",
+      "actual": "/architecture/change-and-reevaluation/#former-observability-and-slo--%E3%83%88%E3%83%AC%E3%83%BC%E3%82%B9"
+    },
+    {
+      "source": "architecture/observability-and-slo",
+      "fragment": "参考資料",
+      "actual": "/architecture/change-and-reevaluation/#former-observability-and-slo--%E5%8F%82%E8%80%83%E8%B3%87%E6%96%99"
+    },
+    {
+      "source": "foundations/attention-efficiency",
+      "fragment": "",
+      "actual": "/foundations/attention-information-flow/#former-attention-efficiency"
+    },
+    {
+      "source": "foundations/attention-efficiency",
+      "fragment": "同じ節約でも保証が異なる",
+      "actual": "/foundations/attention-information-flow/#former-attention-efficiency--%E5%90%8C%E3%81%98%E7%AF%80%E7%B4%84%E3%81%A7%E3%82%82%E4%BF%9D%E8%A8%BC%E3%81%8C%E7%95%B0%E3%81%AA%E3%82%8B"
+    },
+    {
+      "source": "foundations/attention-efficiency",
+      "fragment": "一次資料と研究の境界",
+      "actual": "/foundations/attention-information-flow/#former-attention-efficiency--%E4%B8%80%E6%AC%A1%E8%B3%87%E6%96%99%E3%81%A8%E7%A0%94%E7%A9%B6%E3%81%AE%E5%A2%83%E7%95%8C"
+    },
+    {
+      "source": "foundations/temperature-design",
+      "fragment": "",
+      "actual": "/foundations/conditional-probability/#former-temperature-design"
+    },
+    {
+      "source": "foundations/temperature-design",
+      "fragment": "top-k",
+      "actual": "/foundations/conditional-probability/#former-temperature-design--top-k"
+    },
+    {
+      "source": "foundations/temperature-design",
+      "fragment": "参考資料",
+      "actual": "/foundations/conditional-probability/#former-temperature-design--%E5%8F%82%E8%80%83%E8%B3%87%E6%96%99"
+    }
+  ],
+  "legacyBookmarkCount": 7,
+  "savedObjectsUnchanged": true,
+  "search": [
+    {
+      "q": {
+        "q": "IT",
+        "rows": [
+          {
+            "url": "/essays/it-strategy-and-not-building/",
+            "title": "IT投資をどう選ぶか ― 作る・使う・作らないをライフサイクルで判断する"
+          },
+          {
+            "url": "/reference/glossary/",
+            "title": "基本用語集"
+          },
+          {
+            "url": "/architecture/requirements-to-system-method/",
+            "title": "業務要求からシステム方式を設計する"
+          },
+          {
+            "url": "/essays/rethink-work-before-ai/",
+            "title": "AI化する前に、業務そのものを疑う"
+          },
+          {
+            "url": "/foundations/verifiable-reward-reasoning/",
+            "title": "検証可能な報酬は、言語モデルの推論能力をどう変えるのか"
+          },
+          {
+            "url": "/career/",
+            "title": "Career"
+          },
+          {
+            "url": "/about/",
+            "title": "Rosariumとは？"
+          },
+          {
+            "url": "/essays/from-ai-efficiency-to-value/",
+            "title": "AIによる時間削減はゴールではない。生まれた時間をどう使うか"
+          },
+          {
+            "url": "/essays/legacy-change-and-retirement/",
+            "title": "レガシーシステムは、変えやすくしながら終わらせる"
+          },
+          {
+            "url": "/essays/ai-career-market/",
+            "title": "採用される側から見たAI人材の転職概況"
+          },
+          {
+            "url": "/software-engineering/code-generation-models/",
+            "title": "コード生成AIの構成と動作原理"
+          },
+          {
+            "url": "/software-engineering/multi-ai-orchestration/",
+            "title": "複数AIの役割分担と工程設計"
+          },
+          {
+            "url": "/software-engineering/code-maintenance-context/",
+            "title": "AIによるコード保守を支える情報と検証条件"
+          }
+        ]
+      },
+      "count": 13,
+      "urls": [
+        "/essays/it-strategy-and-not-building/",
+        "/reference/glossary/",
+        "/architecture/requirements-to-system-method/",
+        "/essays/rethink-work-before-ai/",
+        "/foundations/verifiable-reward-reasoning/",
+        "/career/",
+        "/about/",
+        "/essays/from-ai-efficiency-to-value/",
+        "/essays/legacy-change-and-retirement/",
+        "/essays/ai-career-market/",
+        "/software-engineering/code-generation-models/",
+        "/software-engineering/multi-ai-orchestration/",
+        "/software-engineering/code-maintenance-context/"
+      ]
+    },
+    {
+      "q": {
+        "q": "AI",
+        "rows": [
+          {
+            "url": "/software-engineering/ai-design-assistance/",
+            "title": "設計支援AIは消えない。コード生成の次に残る領域"
+          },
+          {
+            "url": "/foundations/llm-as-probabilistic-model/",
+            "title": "LLMを確率モデルとして設計するという立場"
+          },
+          {
+            "url": "/software-engineering/multi-ai-orchestration/",
+            "title": "複数AIの役割分担と工程設計"
+          },
+          {
+            "url": "/evaluation-hitl/human-review-capability/",
+            "title": "AI時代において「レビューできる人」が価値を持つ理由"
+          },
+          {
+            "url": "/cases/system-understanding/human-and-ai-knowledge/",
+            "title": "06. 人が読む仕様とAIが使うKnowledgeを分ける"
+          },
+          {
+            "url": "/cases/system-understanding/",
+            "title": "理解しにくいレガシーシステムを、変更判断できる状態へ変える"
+          },
+          {
+            "url": "/cases/system-understanding/recovering-code-structure/",
+            "title": "04. コードから仕様と依存関係を復元する"
+          },
+          {
+            "url": "/foundations/conditional-probability/",
+            "title": "生成AIの出力はどう決まるか ― 条件付き確率と生成設定の数理"
+          },
+          {
+            "url": "/foundations/neural-symbolic-proof/",
+            "title": "神経記号推論と形式的検証"
+          },
+          {
+            "url": "/foundations/compute-optimal-scaling/",
+            "title": "言語モデルのスケーリング則"
+          },
+          {
+            "url": "/cases/system-understanding/rag-implementation/",
+            "title": "08. 復元したKnowledgeを、根拠を確認できるQAへつなぐ"
+          },
+          {
+            "url": "/cases/system-understanding/qa-case-study-revisited/",
+            "title": "12. QAで暗号処理を調査し、人間の変更判断へつなぐ"
+          },
+          {
+            "url": "/cases/system-understanding/project-structure/",
+            "title": "03. 調査の起点を作るため、ファイルとクラスの役割を整理する"
+          },
+          {
+            "url": "/foundations/test-time-compute-allocation/",
+            "title": "推論時計算の予算配分"
+          },
+          {
+            "url": "/cases/system-understanding/qa-case-study/",
+            "title": "02. 対象システムの変更を妨げる構造と知識の不足を整理する"
+          },
+          {
+            "url": "/cases/system-understanding/connecting-ui-and-internals/",
+            "title": "07. UI操作と内部処理を結び付け、操作結果を追えるようにする"
+          },
+          {
+            "url": "/cases/system-understanding/rag-improvement/",
+            "title": "10. 評価結果をKnowledgeと回答範囲の改善へ戻す"
+          },
+          {
+            "url": "/cases/system-understanding/qa-operations/",
+            "title": "11. 仕様変更に追従できるKnowledge更新フローを作る"
+          },
+          {
+            "url": "/cases/system-understanding/qa-evaluation/",
+            "title": "09. 正しさ・出典・回答拒否から、QAの利用可否を評価する"
+          },
+          {
+            "url": "/cases/system-understanding/system-understanding-problems/",
+            "title": "01. 仕様を答えられない状態から、復元すべき情報を決める"
+          },
+          {
+            "url": "/foundations/policy-gradient-learning/",
+            "title": "強化学習は、報酬からどのように方策を改善するのか"
+          },
+          {
+            "url": "/cases/system-understanding/visualizing-process-flows/",
+            "title": "05. 処理の流れを復元し、変更影響を追えるようにする"
+          },
+          {
+            "url": "/foundations/verifiable-reward-reasoning/",
+            "title": "検証可能な報酬は、言語モデルの推論能力をどう変えるのか"
+          },
+          {
+            "url": "/foundations/ai-business-design/asking-versus-delegating/",
+            "title": "03. AIに聞くことと、AIに仕事を任せることは違う"
+          },
+          {
+            "url": "/foundations/language-model-loss/",
+            "title": "言語モデルは何を損失として学習するのか"
+          },
+          {
+            "url": "/foundations/ai-business-design/delegation-and-responsibility/",
+            "title": "01. AIに仕事を任せても、責任は消えない"
+          },
+          {
+            "url": "/essays/ai-roles-beyond-fde/",
+            "title": "AI人材はFDEだけではない――これから進む専門職の細分化"
+          },
+          {
+            "url": "/essays/ai-career-market/",
+            "title": "採用される側から見たAI人材の転職概況"
+          },
+          {
+            "url": "/essays/model-competition-and-ecosystems/",
+            "title": "AIはどこへ進化しているのか — モデル競争の裏にある「構造」と「エコシステム」"
+          },
+          {
+            "url": "/software-engineering/engineering-judgment-in-ai-code-review/",
+            "title": "AIがコードを読めても、違和感に気づくには技術力がいる"
+          },
+          {
+            "url": "/knowledge-context/context-before-model-performance/",
+            "title": "コンテキストに基づくAIと調査経路の選択"
+          },
+          {
+            "url": "/software-engineering/development-workflow/",
+            "title": "AIを開発工程に組み込む"
+          },
+          {
+            "url": "/knowledge-context/human-and-ai-documentation/",
+            "title": "単一の正本から設計する人向け資料とAI向け資料"
+          },
+          {
+            "url": "/cases/three-ai-maintenance/",
+            "title": "複数AIを使い分けるレガシー保守"
+          },
+          {
+            "url": "/foundations/state-space-sequence-models/",
+            "title": "状態空間モデル（SSM）の計算原理"
+          },
+          {
+            "url": "/cases/customer-support-ai-dx/responsibility-boundary/",
+            "title": "03. 何をAIに任せ、何を人間に残したか"
+          },
+          {
+            "url": "/cases/three-ai-maintenance/sharing-current-specifications/",
+            "title": "05. 確認した現行仕様をAI間で渡し、仕様書へ反映する"
+          },
+          {
+            "url": "/software-engineering/code-maintenance-context/",
+            "title": "AIによるコード保守を支える情報と検証条件"
+          },
+          {
+            "url": "/cases/specification-debt-review/",
+            "title": "仕様書と実装の不整合をどう解消するか"
+          },
+          {
+            "url": "/software-engineering/code-generation-models/",
+            "title": "コード生成AIの構成と動作原理"
+          },
+          {
+            "url": "/cases/asset-management-app-a-architecture/development-management/",
+            "title": "06. 生成AIへの開発管理の委任"
+          },
+          {
+            "url": "/cases/customer-support-ai-dx/why-ai/",
+            "title": "02. 業務要求と方式選定"
+          },
+          {
+            "url": "/cases/three-ai-maintenance/results-and-reflections/",
+            "title": "07. 内製化の成果と保守手法の適用条件"
+          },
+          {
+            "url": "/foundations/mixture-of-experts/",
+            "title": "Mixture of Expertsは、なぜ一部のネットワークだけを使って計算するのか"
+          },
+          {
+            "url": "/cases/three-ai-maintenance/implementation-design/",
+            "title": "03. コード探索と人間の確認で、変更箇所と実現方法を絞る"
+          },
+          {
+            "url": "/cases/customer-support-ai-dx/stopping-conditions/",
+            "title": "09. メタデータ管理方式の設計"
+          },
+          {
+            "url": "/cases/customer-support-ai-dx/",
+            "title": "生成AI / RAGによる顧客サポートDX"
+          },
+          {
+            "url": "/foundations/hallucination-mechanisms/",
+            "title": "ハルシネーションの発生原理"
+          },
+          {
+            "url": "/cases/three-ai-maintenance/structuring-failure-handling/",
+            "title": "02. 安全停止と責務範囲を定める異常系設計"
+          },
+          {
+            "url": "/foundations/mechanistic-interpretability/",
+            "title": "機構的解釈可能性"
+          },
+          {
+            "url": "/cases/three-ai-maintenance/reviewable-specifications/",
+            "title": "04. 分散した検討結果を、レビュー可能な仕様書へ集約する"
+          },
+          {
+            "url": "/cases/three-ai-maintenance/code-generation-and-unit-tests/",
+            "title": "06. 全体像を共有しながら、コード生成と単体テストを進める"
+          },
+          {
+            "url": "/foundations/speculative-decoding/",
+            "title": "投機的復号の分布保存と高速化条件"
+          },
+          {
+            "url": "/foundations/transformer-computational-limits/",
+            "title": "Transformerの計算能力と理論的限界"
+          },
+          {
+            "url": "/foundations/in-context-learning/",
+            "title": "In-Context Learningの原理"
+          },
+          {
+            "url": "/foundations/preference-learning-dpo/",
+            "title": "言語モデルは、人間の選好をどのように学習するのか"
+          },
+          {
+            "url": "/foundations/attention-information-flow/",
+            "title": "Attentionの計算原理と効率化 ― 情報の集約からメモリ転送まで"
+          },
+          {
+            "url": "/cases/customer-support-ai-dx/design-principles/",
+            "title": "11. 検索対象制御と回答許可の設計判断"
+          },
+          {
+            "url": "/cases/customer-support-ai-dx/executive-summary/",
+            "title": "01. 顧客サポートの課題と設計範囲"
+          },
+          {
+            "url": "/foundations/diffusion-language-models/",
+            "title": "拡散言語モデルは、なぜ左から順番に生成しなくても文章を作れるのか"
+          },
+          {
+            "url": "/cases/customer-support-ai-dx/poc-evaluation/",
+            "title": "04. 第1回PoC：初期方式の評価"
+          },
+          {
+            "url": "/cases/three-ai-maintenance/cryptography-and-failure-modes/",
+            "title": "01. 暗号方式の変更で見直すべき異常系を特定する"
+          },
+          {
+            "url": "/essays/ai-operation-management-improvement/",
+            "title": "AIを使うことと、成果を生むことはなぜ違うのか"
+          },
+          {
+            "url": "/essays/ai-intellectual-collaboration/",
+            "title": "AIを効率化ツールとして捉えることの限界"
+          },
+          {
+            "url": "/essays/ai-capability-and-organization/",
+            "title": "AIの能力と、人間のAI活用能力はなぜ一致しないのか"
+          },
+          {
+            "url": "/foundations/ai-business-design/human-judgment-capability/",
+            "title": "05. AI時代、人間には「判断する力」が求められる"
+          },
+          {
+            "url": "/architecture/security-threat-modeling/",
+            "title": "生成AIセキュリティと脅威モデリング"
+          },
+          {
+            "url": "/foundations/ai-business-design/explainable-delegation/",
+            "title": "04. AIに任せない条件を、先に決める"
+          },
+          {
+            "url": "/essays/ai-verification-cost-and-learning/",
+            "title": "AIを使えば、本当に工数は削減されるのか"
+          },
+          {
+            "url": "/essays/rethink-work-before-ai/",
+            "title": "AI化する前に、業務そのものを疑う"
+          },
+          {
+            "url": "/foundations/ai-business-design/",
+            "title": "『生成AIを業務へ組み込む設計原則 ― AI・人間・既存システムの責任をどう分けるか』"
+          },
+          {
+            "url": "/essays/ai-adoption-success-and-value/",
+            "title": "AI導入の成功は、何をもって定義するべきか"
+          },
+          {
+            "url": "/essays/ai-essence/",
+            "title": "AI活用の本質を問う"
+          },
+          {
+            "url": "/architecture/prompts-as-interfaces/",
+            "title": "AI間インターフェースとしてのプロンプト"
+          },
+          {
+            "url": "/foundations/applicability-and-delegation/",
+            "title": "AI適用可否と委任レベルの設計"
+          },
+          {
+            "url": "/essays/dx-and-value/",
+            "title": "DXを学んで、「価値」という言葉が気になるようになった"
+          },
+          {
+            "url": "/foundations/ai-business-design/evaluating-business-efficiency/",
+            "title": "02. AI導入は効率化とは限らない"
+          },
+          {
+            "url": "/essays/trust-in-ai-generated-content/",
+            "title": "AI生成コンテンツは、なぜ信頼されにくいのか"
+          },
+          {
+            "url": "/reference/glossary/",
+            "title": "基本用語集"
+          },
+          {
+            "url": "/evaluation-hitl/responsibility-and-hitl/",
+            "title": "AI出力の責任境界とHITL"
+          },
+          {
+            "url": "/essays/ai-case-sharing-and-judgment/",
+            "title": "AI活用事例は、なぜノウハウにならないのか"
+          },
+          {
+            "url": "/cases/ai-technical-investigation/reusable-method/",
+            "title": "09. 生成AIへの調査指示と判断基準"
+          },
+          {
+            "url": "/practices/adoption-governance/",
+            "title": "AIを業務へ定着させる ― 役割・教育・評価を一つの運用にする"
+          },
+          {
+            "url": "/architecture/reference-architecture/",
+            "title": "AI業務システムの参照アーキテクチャ"
+          },
+          {
+            "url": "/cases/design-studies/rag-security/",
+            "title": "顧客向けRAGの情報境界を取得段階で設計する"
+          },
+          {
+            "url": "/evaluation-hitl/code-evaluation-acceptance/",
+            "title": "コード生成AIの評価と採用設計"
+          },
+          {
+            "url": "/cases/customer-support-ai-dx/poc-effect-evaluation/",
+            "title": "07. 第1回PoCの課題分析"
+          },
+          {
+            "url": "/foundations/answer-scope/",
+            "title": "AIの回答範囲と回答可否の設計"
+          },
+          {
+            "url": "/essays/from-ai-efficiency-to-value/",
+            "title": "AIによる時間削減はゴールではない。生まれた時間をどう使うか"
+          },
+          {
+            "url": "/cases/ai-technical-investigation/investigation-input/",
+            "title": "03. 生成AIへの情報提供と調査方法の改善"
+          },
+          {
+            "url": "/cases/customer-support-ai-dx/human-handoff/",
+            "title": "05. 有人対応への引継ぎと責務分担"
+          },
+          {
+            "url": "/cases/ai-technical-investigation/findings-and-evaluation/",
+            "title": "08. 障害調査の成果と評価範囲"
+          },
+          {
+            "url": "/essays/it-strategy-and-not-building/",
+            "title": "IT投資をどう選ぶか ― 作る・使う・作らないをライフサイクルで判断する"
+          },
+          {
+            "url": "/cases/ai-technical-investigation/",
+            "title": "複数のソフトウェアにまたがる障害調査の設計"
+          },
+          {
+            "url": "/cases/customer-support-ai-dx/poc-metadata-improvement/",
+            "title": "10. 第2回PoC：改善方式の評価"
+          },
+          {
+            "url": "/about/",
+            "title": "Rosariumとは？"
+          },
+          {
+            "url": "/evaluation-hitl/qa-evaluation/",
+            "title": "生成AIの評価設計 ― QAを例に、評価データ・指標・回帰検証をつなぐ"
+          },
+          {
+            "url": "/career/",
+            "title": "Career"
+          },
+          {
+            "url": "/cases/ai-technical-investigation/initial-investigation/",
+            "title": "04. 潜在不具合の発見と修正後の検証"
+          },
+          {
+            "url": "/knowledge-context/qa-behavior-constraints/",
+            "title": "QAチャットの回答・停止・移管設計"
+          },
+          {
+            "url": "/cases/design-studies/metadata-batch/",
+            "title": "RAGメタデータを大量登録するバッチ処理の設計"
+          },
+          {
+            "url": "/architecture/cost-latency-routing/",
+            "title": "AIのモデルルーティング設計"
+          },
+          {
+            "url": "/architecture/change-and-reevaluation/",
+            "title": "AIシステムの運用・変更管理 ― 観測、SLO、再評価、復旧をつなぐ"
+          },
+          {
+            "url": "/cases/asset-management-app-a-architecture/review-and-quality/",
+            "title": "07. レビュー方式と品質保証"
+          },
+          {
+            "url": "/knowledge-context/prompt-structure/",
+            "title": "業務プロンプトの設計 ― 指示・知識・根拠を分け、出力契約まで組み立てる"
+          },
+          {
+            "url": "/foundations/layered-hallucination-controls/",
+            "title": "ハルシネーションの多層制御設計"
+          },
+          {
+            "url": "/cases/ai-technical-investigation/memory-leak-investigation/",
+            "title": "07. 残存メモリリークの仮説検証と解決"
+          },
+          {
+            "url": "/knowledge-context/prompt-failure-modes/",
+            "title": "プロンプト設計の失敗モード"
+          },
+          {
+            "url": "/cases/design-studies/inquiry-analysis/",
+            "title": "問い合わせ履歴から自動化対象と業務要件を決める"
+          },
+          {
+            "url": "/architecture/requirements-to-system-method/",
+            "title": "業務要求からシステム方式を設計する"
+          },
+          {
+            "url": "/cases/ai-technical-investigation/shared-library-investigation/",
+            "title": "05. 実行時情報の取得とソフトウェアCへの調査移行"
+          },
+          {
+            "url": "/cases/customer-support-ai-dx/knowledge-design/",
+            "title": "08. RAG管理システムのアーキテクチャ"
+          },
+          {
+            "url": "/foundations/guardrail-models/",
+            "title": "ガードレールの数理モデル"
+          },
+          {
+            "url": "/cases/asset-management-app-a-architecture/",
+            "title": "個人資産管理Webアプリの設計と開発 ― 低コスト・低保守負担を目指したシステム構築"
+          },
+          {
+            "url": "/cases/ai-technical-investigation/investigation-scope/",
+            "title": "02. 初期調査範囲の決定"
+          },
+          {
+            "url": "/cases/ai-technical-investigation/background/",
+            "title": "01. 対象システムと障害調査の背景"
+          },
+          {
+            "url": "/knowledge-context/qa-operations/",
+            "title": "QAチャットの運用設計"
+          },
+          {
+            "url": "/cases/design-studies/document-lifecycle/",
+            "title": "文書改訂に伴うRAGの更新・承認設計"
+          },
+          {
+            "url": "/cases/design-studies/data-migration/",
+            "title": "文書から節へ構造を変えるRAGデータ移行の設計"
+          },
+          {
+            "url": "/cases/asset-management-app-a-architecture/backup-and-recovery/",
+            "title": "05. データ保全とバックアップ"
+          },
+          {
+            "url": "/reference/responsibility-state-model/",
+            "title": "責任境界・状態モデル"
+          },
+          {
+            "url": "/cases/ai-technical-investigation/crash-resolution/",
+            "title": "06. クラッシュの解消と残存するメモリリーク"
+          },
+          {
+            "url": "/cases/customer-support-ai-dx/customer-experience/",
+            "title": "06. 自己解決と有人対応をつなぐ顧客体験設計"
+          },
+          {
+            "url": "/cases/design-studies/qualification-testing/",
+            "title": "RAGシステムの品質をどうテストするか"
+          },
+          {
+            "url": "/cases/asset-management-app-a-architecture/requirements/",
+            "title": "01. システム化の背景と対象範囲の定義"
+          },
+          {
+            "url": "/reference/evaluation-metrics/",
+            "title": "評価指標集"
+          },
+          {
+            "url": "/cases/asset-management-app-a-architecture/cashflow-and-input/",
+            "title": "04. 収支管理と入力業務の設計"
+          },
+          {
+            "url": "/cases/asset-management-app-a-architecture/market-data/",
+            "title": "03. 資産価格の取得方式"
+          },
+          {
+            "url": "/cases/asset-management-app-a-architecture/architecture/",
+            "title": "02. システム全体構成と技術選定"
+          },
+          {
+            "url": "/reference/mathematical-reference/",
+            "title": "数式・記号集"
+          }
+        ]
+      },
+      "count": 130,
+      "urls": [
+        "/software-engineering/ai-design-assistance/",
+        "/foundations/llm-as-probabilistic-model/",
+        "/software-engineering/multi-ai-orchestration/",
+        "/evaluation-hitl/human-review-capability/",
+        "/cases/system-understanding/human-and-ai-knowledge/",
+        "/cases/system-understanding/",
+        "/cases/system-understanding/recovering-code-structure/",
+        "/foundations/conditional-probability/",
+        "/foundations/neural-symbolic-proof/",
+        "/foundations/compute-optimal-scaling/",
+        "/cases/system-understanding/rag-implementation/",
+        "/cases/system-understanding/qa-case-study-revisited/",
+        "/cases/system-understanding/project-structure/",
+        "/foundations/test-time-compute-allocation/",
+        "/cases/system-understanding/qa-case-study/",
+        "/cases/system-understanding/connecting-ui-and-internals/",
+        "/cases/system-understanding/rag-improvement/",
+        "/cases/system-understanding/qa-operations/",
+        "/cases/system-understanding/qa-evaluation/",
+        "/cases/system-understanding/system-understanding-problems/",
+        "/foundations/policy-gradient-learning/",
+        "/cases/system-understanding/visualizing-process-flows/",
+        "/foundations/verifiable-reward-reasoning/",
+        "/foundations/ai-business-design/asking-versus-delegating/",
+        "/foundations/language-model-loss/",
+        "/foundations/ai-business-design/delegation-and-responsibility/",
+        "/essays/ai-roles-beyond-fde/",
+        "/essays/ai-career-market/",
+        "/essays/model-competition-and-ecosystems/",
+        "/software-engineering/engineering-judgment-in-ai-code-review/",
+        "/knowledge-context/context-before-model-performance/",
+        "/software-engineering/development-workflow/",
+        "/knowledge-context/human-and-ai-documentation/",
+        "/cases/three-ai-maintenance/",
+        "/foundations/state-space-sequence-models/",
+        "/cases/customer-support-ai-dx/responsibility-boundary/",
+        "/cases/three-ai-maintenance/sharing-current-specifications/",
+        "/software-engineering/code-maintenance-context/",
+        "/cases/specification-debt-review/",
+        "/software-engineering/code-generation-models/",
+        "/cases/asset-management-app-a-architecture/development-management/",
+        "/cases/customer-support-ai-dx/why-ai/",
+        "/cases/three-ai-maintenance/results-and-reflections/",
+        "/foundations/mixture-of-experts/",
+        "/cases/three-ai-maintenance/implementation-design/",
+        "/cases/customer-support-ai-dx/stopping-conditions/",
+        "/cases/customer-support-ai-dx/",
+        "/foundations/hallucination-mechanisms/",
+        "/cases/three-ai-maintenance/structuring-failure-handling/",
+        "/foundations/mechanistic-interpretability/",
+        "/cases/three-ai-maintenance/reviewable-specifications/",
+        "/cases/three-ai-maintenance/code-generation-and-unit-tests/",
+        "/foundations/speculative-decoding/",
+        "/foundations/transformer-computational-limits/",
+        "/foundations/in-context-learning/",
+        "/foundations/preference-learning-dpo/",
+        "/foundations/attention-information-flow/",
+        "/cases/customer-support-ai-dx/design-principles/",
+        "/cases/customer-support-ai-dx/executive-summary/",
+        "/foundations/diffusion-language-models/",
+        "/cases/customer-support-ai-dx/poc-evaluation/",
+        "/cases/three-ai-maintenance/cryptography-and-failure-modes/",
+        "/essays/ai-operation-management-improvement/",
+        "/essays/ai-intellectual-collaboration/",
+        "/essays/ai-capability-and-organization/",
+        "/foundations/ai-business-design/human-judgment-capability/",
+        "/architecture/security-threat-modeling/",
+        "/foundations/ai-business-design/explainable-delegation/",
+        "/essays/ai-verification-cost-and-learning/",
+        "/essays/rethink-work-before-ai/",
+        "/foundations/ai-business-design/",
+        "/essays/ai-adoption-success-and-value/",
+        "/essays/ai-essence/",
+        "/architecture/prompts-as-interfaces/",
+        "/foundations/applicability-and-delegation/",
+        "/essays/dx-and-value/",
+        "/foundations/ai-business-design/evaluating-business-efficiency/",
+        "/essays/trust-in-ai-generated-content/",
+        "/reference/glossary/",
+        "/evaluation-hitl/responsibility-and-hitl/",
+        "/essays/ai-case-sharing-and-judgment/",
+        "/cases/ai-technical-investigation/reusable-method/",
+        "/practices/adoption-governance/",
+        "/architecture/reference-architecture/",
+        "/cases/design-studies/rag-security/",
+        "/evaluation-hitl/code-evaluation-acceptance/",
+        "/cases/customer-support-ai-dx/poc-effect-evaluation/",
+        "/foundations/answer-scope/",
+        "/essays/from-ai-efficiency-to-value/",
+        "/cases/ai-technical-investigation/investigation-input/",
+        "/cases/customer-support-ai-dx/human-handoff/",
+        "/cases/ai-technical-investigation/findings-and-evaluation/",
+        "/essays/it-strategy-and-not-building/",
+        "/cases/ai-technical-investigation/",
+        "/cases/customer-support-ai-dx/poc-metadata-improvement/",
+        "/about/",
+        "/evaluation-hitl/qa-evaluation/",
+        "/career/",
+        "/cases/ai-technical-investigation/initial-investigation/",
+        "/knowledge-context/qa-behavior-constraints/",
+        "/cases/design-studies/metadata-batch/",
+        "/architecture/cost-latency-routing/",
+        "/architecture/change-and-reevaluation/",
+        "/cases/asset-management-app-a-architecture/review-and-quality/",
+        "/knowledge-context/prompt-structure/",
+        "/foundations/layered-hallucination-controls/",
+        "/cases/ai-technical-investigation/memory-leak-investigation/",
+        "/knowledge-context/prompt-failure-modes/",
+        "/cases/design-studies/inquiry-analysis/",
+        "/architecture/requirements-to-system-method/",
+        "/cases/ai-technical-investigation/shared-library-investigation/",
+        "/cases/customer-support-ai-dx/knowledge-design/",
+        "/foundations/guardrail-models/",
+        "/cases/asset-management-app-a-architecture/",
+        "/cases/ai-technical-investigation/investigation-scope/",
+        "/cases/ai-technical-investigation/background/",
+        "/knowledge-context/qa-operations/",
+        "/cases/design-studies/document-lifecycle/",
+        "/cases/design-studies/data-migration/",
+        "/cases/asset-management-app-a-architecture/backup-and-recovery/",
+        "/reference/responsibility-state-model/",
+        "/cases/ai-technical-investigation/crash-resolution/",
+        "/cases/customer-support-ai-dx/customer-experience/",
+        "/cases/design-studies/qualification-testing/",
+        "/cases/asset-management-app-a-architecture/requirements/",
+        "/reference/evaluation-metrics/",
+        "/cases/asset-management-app-a-architecture/cashflow-and-input/",
+        "/cases/asset-management-app-a-architecture/market-data/",
+        "/cases/asset-management-app-a-architecture/architecture/",
+        "/reference/mathematical-reference/"
+      ]
+    },
+    {
+      "q": {
+        "q": "プロンプト",
+        "rows": [
+          {
+            "url": "/knowledge-context/prompt-failure-modes/",
+            "title": "プロンプト設計の失敗モード"
+          },
+          {
+            "url": "/foundations/llm-as-probabilistic-model/",
+            "title": "LLMを確率モデルとして設計するという立場"
+          },
+          {
+            "url": "/knowledge-context/prompt-structure/",
+            "title": "業務プロンプトの設計 ― 指示・知識・根拠を分け、出力契約まで組み立てる"
+          },
+          {
+            "url": "/cases/customer-support-ai-dx/poc-effect-evaluation/",
+            "title": "07. 第1回PoCの課題分析"
+          },
+          {
+            "url": "/knowledge-context/context-before-model-performance/",
+            "title": "コンテキストに基づくAIと調査経路の選択"
+          },
+          {
+            "url": "/essays/ai-capability-and-organization/",
+            "title": "AIの能力と、人間のAI活用能力はなぜ一致しないのか"
+          },
+          {
+            "url": "/architecture/prompts-as-interfaces/",
+            "title": "AI間インターフェースとしてのプロンプト"
+          },
+          {
+            "url": "/foundations/conditional-probability/",
+            "title": "生成AIの出力はどう決まるか ― 条件付き確率と生成設定の数理"
+          },
+          {
+            "url": "/architecture/security-threat-modeling/",
+            "title": "生成AIセキュリティと脅威モデリング"
+          },
+          {
+            "url": "/software-engineering/development-workflow/",
+            "title": "AIを開発工程に組み込む"
+          },
+          {
+            "url": "/foundations/layered-hallucination-controls/",
+            "title": "ハルシネーションの多層制御設計"
+          },
+          {
+            "url": "/knowledge-context/qa-operations/",
+            "title": "QAチャットの運用設計"
+          },
+          {
+            "url": "/cases/ai-technical-investigation/investigation-input/",
+            "title": "03. 生成AIへの情報提供と調査方法の改善"
+          },
+          {
+            "url": "/cases/three-ai-maintenance/sharing-current-specifications/",
+            "title": "05. 確認した現行仕様をAI間で渡し、仕様書へ反映する"
+          },
+          {
+            "url": "/foundations/answer-scope/",
+            "title": "AIの回答範囲と回答可否の設計"
+          },
+          {
+            "url": "/evaluation-hitl/qa-evaluation/",
+            "title": "生成AIの評価設計 ― QAを例に、評価データ・指標・回帰検証をつなぐ"
+          },
+          {
+            "url": "/cases/system-understanding/qa-operations/",
+            "title": "11. 仕様変更に追従できるKnowledge更新フローを作る"
+          },
+          {
+            "url": "/foundations/ai-business-design/",
+            "title": "『生成AIを業務へ組み込む設計原則 ― AI・人間・既存システムの責任をどう分けるか』"
+          },
+          {
+            "url": "/cases/ai-technical-investigation/shared-library-investigation/",
+            "title": "05. 実行時情報の取得とソフトウェアCへの調査移行"
+          },
+          {
+            "url": "/cases/three-ai-maintenance/results-and-reflections/",
+            "title": "07. 内製化の成果と保守手法の適用条件"
+          },
+          {
+            "url": "/foundations/guardrail-models/",
+            "title": "ガードレールの数理モデル"
+          },
+          {
+            "url": "/architecture/change-and-reevaluation/",
+            "title": "AIシステムの運用・変更管理 ― 観測、SLO、再評価、復旧をつなぐ"
+          },
+          {
+            "url": "/essays/ai-career-market/",
+            "title": "採用される側から見たAI人材の転職概況"
+          },
+          {
+            "url": "/foundations/hallucination-mechanisms/",
+            "title": "ハルシネーションの発生原理"
+          },
+          {
+            "url": "/foundations/ai-business-design/asking-versus-delegating/",
+            "title": "03. AIに聞くことと、AIに仕事を任せることは違う"
+          },
+          {
+            "url": "/foundations/applicability-and-delegation/",
+            "title": "AI適用可否と委任レベルの設計"
+          },
+          {
+            "url": "/essays/ai-verification-cost-and-learning/",
+            "title": "AIを使えば、本当に工数は削減されるのか"
+          },
+          {
+            "url": "/reference/glossary/",
+            "title": "基本用語集"
+          },
+          {
+            "url": "/evaluation-hitl/responsibility-and-hitl/",
+            "title": "AI出力の責任境界とHITL"
+          },
+          {
+            "url": "/knowledge-context/human-and-ai-documentation/",
+            "title": "単一の正本から設計する人向け資料とAI向け資料"
+          },
+          {
+            "url": "/cases/specification-debt-review/",
+            "title": "仕様書と実装の不整合をどう解消するか"
+          },
+          {
+            "url": "/software-engineering/multi-ai-orchestration/",
+            "title": "複数AIの役割分担と工程設計"
+          }
+        ]
+      },
+      "count": 32,
+      "urls": [
+        "/knowledge-context/prompt-failure-modes/",
+        "/foundations/llm-as-probabilistic-model/",
+        "/knowledge-context/prompt-structure/",
+        "/cases/customer-support-ai-dx/poc-effect-evaluation/",
+        "/knowledge-context/context-before-model-performance/",
+        "/essays/ai-capability-and-organization/",
+        "/architecture/prompts-as-interfaces/",
+        "/foundations/conditional-probability/",
+        "/architecture/security-threat-modeling/",
+        "/software-engineering/development-workflow/",
+        "/foundations/layered-hallucination-controls/",
+        "/knowledge-context/qa-operations/",
+        "/cases/ai-technical-investigation/investigation-input/",
+        "/cases/three-ai-maintenance/sharing-current-specifications/",
+        "/foundations/answer-scope/",
+        "/evaluation-hitl/qa-evaluation/",
+        "/cases/system-understanding/qa-operations/",
+        "/foundations/ai-business-design/",
+        "/cases/ai-technical-investigation/shared-library-investigation/",
+        "/cases/three-ai-maintenance/results-and-reflections/",
+        "/foundations/guardrail-models/",
+        "/architecture/change-and-reevaluation/",
+        "/essays/ai-career-market/",
+        "/foundations/hallucination-mechanisms/",
+        "/foundations/ai-business-design/asking-versus-delegating/",
+        "/foundations/applicability-and-delegation/",
+        "/essays/ai-verification-cost-and-learning/",
+        "/reference/glossary/",
+        "/evaluation-hitl/responsibility-and-hitl/",
+        "/knowledge-context/human-and-ai-documentation/",
+        "/cases/specification-debt-review/",
+        "/software-engineering/multi-ai-orchestration/"
+      ]
+    },
+    {
+      "q": {
+        "q": "回帰",
+        "rows": [
+          {
+            "url": "/evaluation-hitl/qa-evaluation/",
+            "title": "生成AIの評価設計 ― QAを例に、評価データ・指標・回帰検証をつなぐ"
+          },
+          {
+            "url": "/foundations/in-context-learning/",
+            "title": "In-Context Learningの原理"
+          },
+          {
+            "url": "/foundations/diffusion-language-models/",
+            "title": "拡散言語モデルは、なぜ左から順番に生成しなくても文章を作れるのか"
+          },
+          {
+            "url": "/reference/mathematical-reference/",
+            "title": "数式・記号集"
+          },
+          {
+            "url": "/foundations/conditional-probability/",
+            "title": "生成AIの出力はどう決まるか ― 条件付き確率と生成設定の数理"
+          },
+          {
+            "url": "/reference/glossary/",
+            "title": "基本用語集"
+          },
+          {
+            "url": "/foundations/language-model-loss/",
+            "title": "言語モデルは何を損失として学習するのか"
+          },
+          {
+            "url": "/foundations/hallucination-mechanisms/",
+            "title": "ハルシネーションの発生原理"
+          },
+          {
+            "url": "/knowledge-context/qa-behavior-constraints/",
+            "title": "QAチャットの回答・停止・移管設計"
+          },
+          {
+            "url": "/knowledge-context/prompt-structure/",
+            "title": "業務プロンプトの設計 ― 指示・知識・根拠を分け、出力契約まで組み立てる"
+          },
+          {
+            "url": "/software-engineering/development-workflow/",
+            "title": "AIを開発工程に組み込む"
+          },
+          {
+            "url": "/knowledge-context/qa-operations/",
+            "title": "QAチャットの運用設計"
+          },
+          {
+            "url": "/evaluation-hitl/code-evaluation-acceptance/",
+            "title": "コード生成AIの評価と採用設計"
+          },
+          {
+            "url": "/essays/from-ai-efficiency-to-value/",
+            "title": "AIによる時間削減はゴールではない。生まれた時間をどう使うか"
+          },
+          {
+            "url": "/foundations/speculative-decoding/",
+            "title": "投機的復号の分布保存と高速化条件"
+          },
+          {
+            "url": "/foundations/transformer-computational-limits/",
+            "title": "Transformerの計算能力と理論的限界"
+          },
+          {
+            "url": "/foundations/preference-learning-dpo/",
+            "title": "言語モデルは、人間の選好をどのように学習するのか"
+          },
+          {
+            "url": "/foundations/attention-information-flow/",
+            "title": "Attentionの計算原理と効率化 ― 情報の集約からメモリ転送まで"
+          },
+          {
+            "url": "/software-engineering/code-maintenance-context/",
+            "title": "AIによるコード保守を支える情報と検証条件"
+          },
+          {
+            "url": "/foundations/guardrail-models/",
+            "title": "ガードレールの数理モデル"
+          }
+        ]
+      },
+      "count": 20,
+      "urls": [
+        "/evaluation-hitl/qa-evaluation/",
+        "/foundations/in-context-learning/",
+        "/foundations/diffusion-language-models/",
+        "/reference/mathematical-reference/",
+        "/foundations/conditional-probability/",
+        "/reference/glossary/",
+        "/foundations/language-model-loss/",
+        "/foundations/hallucination-mechanisms/",
+        "/knowledge-context/qa-behavior-constraints/",
+        "/knowledge-context/prompt-structure/",
+        "/software-engineering/development-workflow/",
+        "/knowledge-context/qa-operations/",
+        "/evaluation-hitl/code-evaluation-acceptance/",
+        "/essays/from-ai-efficiency-to-value/",
+        "/foundations/speculative-decoding/",
+        "/foundations/transformer-computational-limits/",
+        "/foundations/preference-learning-dpo/",
+        "/foundations/attention-information-flow/",
+        "/software-engineering/code-maintenance-context/",
+        "/foundations/guardrail-models/"
+      ]
+    },
+    {
+      "q": {
+        "q": "運用",
+        "rows": [
+          {
+            "url": "/cases/asset-management-app-a-architecture/",
+            "title": "個人資産管理Webアプリの設計と開発 ― 低コスト・低保守負担を目指したシステム構築"
+          },
+          {
+            "url": "/practices/adoption-governance/",
+            "title": "AIを業務へ定着させる ― 役割・教育・評価を一つの運用にする"
+          },
+          {
+            "url": "/knowledge-context/qa-operations/",
+            "title": "QAチャットの運用設計"
+          },
+          {
+            "url": "/essays/ai-operation-management-improvement/",
+            "title": "AIを使うことと、成果を生むことはなぜ違うのか"
+          },
+          {
+            "url": "/architecture/change-and-reevaluation/",
+            "title": "AIシステムの運用・変更管理 ― 観測、SLO、再評価、復旧をつなぐ"
+          },
+          {
+            "url": "/cases/three-ai-maintenance/implementation-design/",
+            "title": "03. コード探索と人間の確認で、変更箇所と実現方法を絞る"
+          },
+          {
+            "url": "/cases/asset-management-app-a-architecture/requirements/",
+            "title": "01. システム化の背景と対象範囲の定義"
+          },
+          {
+            "url": "/foundations/ai-business-design/human-judgment-capability/",
+            "title": "05. AI時代、人間には「判断する力」が求められる"
+          },
+          {
+            "url": "/cases/asset-management-app-a-architecture/backup-and-recovery/",
+            "title": "05. データ保全とバックアップ"
+          },
+          {
+            "url": "/essays/ai-capability-and-organization/",
+            "title": "AIの能力と、人間のAI活用能力はなぜ一致しないのか"
+          },
+          {
+            "url": "/career/",
+            "title": "Career"
+          },
+          {
+            "url": "/cases/system-understanding/qa-operations/",
+            "title": "11. 仕様変更に追従できるKnowledge更新フローを作る"
+          },
+          {
+            "url": "/essays/ai-essence/",
+            "title": "AI活用の本質を問う"
+          },
+          {
+            "url": "/essays/ai-career-market/",
+            "title": "採用される側から見たAI人材の転職概況"
+          },
+          {
+            "url": "/cases/asset-management-app-a-architecture/market-data/",
+            "title": "03. 資産価格の取得方式"
+          },
+          {
+            "url": "/cases/asset-management-app-a-architecture/development-management/",
+            "title": "06. 生成AIへの開発管理の委任"
+          },
+          {
+            "url": "/cases/asset-management-app-a-architecture/review-and-quality/",
+            "title": "07. レビュー方式と品質保証"
+          },
+          {
+            "url": "/architecture/reference-architecture/",
+            "title": "AI業務システムの参照アーキテクチャ"
+          },
+          {
+            "url": "/architecture/requirements-to-system-method/",
+            "title": "業務要求からシステム方式を設計する"
+          },
+          {
+            "url": "/about/",
+            "title": "Rosariumとは？"
+          },
+          {
+            "url": "/essays/it-strategy-and-not-building/",
+            "title": "IT投資をどう選ぶか ― 作る・使う・作らないをライフサイクルで判断する"
+          },
+          {
+            "url": "/reference/evaluation-metrics/",
+            "title": "評価指標集"
+          },
+          {
+            "url": "/evaluation-hitl/code-evaluation-acceptance/",
+            "title": "コード生成AIの評価と採用設計"
+          },
+          {
+            "url": "/essays/ai-roles-beyond-fde/",
+            "title": "AI人材はFDEだけではない――これから進む専門職の細分化"
+          },
+          {
+            "url": "/evaluation-hitl/responsibility-and-hitl/",
+            "title": "AI出力の責任境界とHITL"
+          },
+          {
+            "url": "/cases/design-studies/metadata-batch/",
+            "title": "RAGメタデータを大量登録するバッチ処理の設計"
+          },
+          {
+            "url": "/cases/customer-support-ai-dx/poc-metadata-improvement/",
+            "title": "10. 第2回PoC：改善方式の評価"
+          },
+          {
+            "url": "/foundations/applicability-and-delegation/",
+            "title": "AI適用可否と委任レベルの設計"
+          },
+          {
+            "url": "/essays/legacy-change-and-retirement/",
+            "title": "レガシーシステムは、変えやすくしながら終わらせる"
+          },
+          {
+            "url": "/software-engineering/code-generation-models/",
+            "title": "コード生成AIの構成と動作原理"
+          },
+          {
+            "url": "/foundations/test-time-compute-allocation/",
+            "title": "推論時計算の予算配分"
+          },
+          {
+            "url": "/essays/from-ai-efficiency-to-value/",
+            "title": "AIによる時間削減はゴールではない。生まれた時間をどう使うか"
+          },
+          {
+            "url": "/evaluation-hitl/qa-evaluation/",
+            "title": "生成AIの評価設計 ― QAを例に、評価データ・指標・回帰検証をつなぐ"
+          },
+          {
+            "url": "/essays/ai-adoption-success-and-value/",
+            "title": "AI導入の成功は、何をもって定義するべきか"
+          },
+          {
+            "url": "/software-engineering/code-maintenance-context/",
+            "title": "AIによるコード保守を支える情報と検証条件"
+          },
+          {
+            "url": "/cases/three-ai-maintenance/",
+            "title": "複数AIを使い分けるレガシー保守"
+          },
+          {
+            "url": "/cases/ai-technical-investigation/reusable-method/",
+            "title": "09. 生成AIへの調査指示と判断基準"
+          },
+          {
+            "url": "/foundations/ai-business-design/",
+            "title": "『生成AIを業務へ組み込む設計原則 ― AI・人間・既存システムの責任をどう分けるか』"
+          },
+          {
+            "url": "/cases/system-understanding/qa-evaluation/",
+            "title": "09. 正しさ・出典・回答拒否から、QAの利用可否を評価する"
+          },
+          {
+            "url": "/foundations/hallucination-mechanisms/",
+            "title": "ハルシネーションの発生原理"
+          },
+          {
+            "url": "/cases/customer-support-ai-dx/",
+            "title": "生成AI / RAGによる顧客サポートDX"
+          },
+          {
+            "url": "/cases/customer-support-ai-dx/poc-effect-evaluation/",
+            "title": "07. 第1回PoCの課題分析"
+          },
+          {
+            "url": "/cases/system-understanding/visualizing-process-flows/",
+            "title": "05. 処理の流れを復元し、変更影響を追えるようにする"
+          },
+          {
+            "url": "/reference/responsibility-state-model/",
+            "title": "責任境界・状態モデル"
+          },
+          {
+            "url": "/cases/three-ai-maintenance/results-and-reflections/",
+            "title": "07. 内製化の成果と保守手法の適用条件"
+          },
+          {
+            "url": "/essays/model-competition-and-ecosystems/",
+            "title": "AIはどこへ進化しているのか — モデル競争の裏にある「構造」と「エコシステム」"
+          },
+          {
+            "url": "/foundations/guardrail-models/",
+            "title": "ガードレールの数理モデル"
+          },
+          {
+            "url": "/cases/customer-support-ai-dx/knowledge-design/",
+            "title": "08. RAG管理システムのアーキテクチャ"
+          },
+          {
+            "url": "/software-engineering/development-workflow/",
+            "title": "AIを開発工程に組み込む"
+          },
+          {
+            "url": "/cases/design-studies/inquiry-analysis/",
+            "title": "問い合わせ履歴から自動化対象と業務要件を決める"
+          },
+          {
+            "url": "/cases/specification-debt-review/",
+            "title": "仕様書と実装の不整合をどう解消するか"
+          },
+          {
+            "url": "/software-engineering/multi-ai-orchestration/",
+            "title": "複数AIの役割分担と工程設計"
+          },
+          {
+            "url": "/foundations/ai-business-design/delegation-and-responsibility/",
+            "title": "01. AIに仕事を任せても、責任は消えない"
+          },
+          {
+            "url": "/cases/system-understanding/",
+            "title": "理解しにくいレガシーシステムを、変更判断できる状態へ変える"
+          },
+          {
+            "url": "/cases/design-studies/document-lifecycle/",
+            "title": "文書改訂に伴うRAGの更新・承認設計"
+          },
+          {
+            "url": "/cases/design-studies/data-migration/",
+            "title": "文書から節へ構造を変えるRAGデータ移行の設計"
+          },
+          {
+            "url": "/reference/glossary/",
+            "title": "基本用語集"
+          },
+          {
+            "url": "/knowledge-context/context-before-model-performance/",
+            "title": "コンテキストに基づくAIと調査経路の選択"
+          },
+          {
+            "url": "/knowledge-context/prompt-structure/",
+            "title": "業務プロンプトの設計 ― 指示・知識・根拠を分け、出力契約まで組み立てる"
+          },
+          {
+            "url": "/cases/asset-management-app-a-architecture/cashflow-and-input/",
+            "title": "04. 収支管理と入力業務の設計"
+          },
+          {
+            "url": "/cases/asset-management-app-a-architecture/architecture/",
+            "title": "02. システム全体構成と技術選定"
+          }
+        ]
+      },
+      "count": 61,
+      "urls": [
+        "/cases/asset-management-app-a-architecture/",
+        "/practices/adoption-governance/",
+        "/knowledge-context/qa-operations/",
+        "/essays/ai-operation-management-improvement/",
+        "/architecture/change-and-reevaluation/",
+        "/cases/three-ai-maintenance/implementation-design/",
+        "/cases/asset-management-app-a-architecture/requirements/",
+        "/foundations/ai-business-design/human-judgment-capability/",
+        "/cases/asset-management-app-a-architecture/backup-and-recovery/",
+        "/essays/ai-capability-and-organization/",
+        "/career/",
+        "/cases/system-understanding/qa-operations/",
+        "/essays/ai-essence/",
+        "/essays/ai-career-market/",
+        "/cases/asset-management-app-a-architecture/market-data/",
+        "/cases/asset-management-app-a-architecture/development-management/",
+        "/cases/asset-management-app-a-architecture/review-and-quality/",
+        "/architecture/reference-architecture/",
+        "/architecture/requirements-to-system-method/",
+        "/about/",
+        "/essays/it-strategy-and-not-building/",
+        "/reference/evaluation-metrics/",
+        "/evaluation-hitl/code-evaluation-acceptance/",
+        "/essays/ai-roles-beyond-fde/",
+        "/evaluation-hitl/responsibility-and-hitl/",
+        "/cases/design-studies/metadata-batch/",
+        "/cases/customer-support-ai-dx/poc-metadata-improvement/",
+        "/foundations/applicability-and-delegation/",
+        "/essays/legacy-change-and-retirement/",
+        "/software-engineering/code-generation-models/",
+        "/foundations/test-time-compute-allocation/",
+        "/essays/from-ai-efficiency-to-value/",
+        "/evaluation-hitl/qa-evaluation/",
+        "/essays/ai-adoption-success-and-value/",
+        "/software-engineering/code-maintenance-context/",
+        "/cases/three-ai-maintenance/",
+        "/cases/ai-technical-investigation/reusable-method/",
+        "/foundations/ai-business-design/",
+        "/cases/system-understanding/qa-evaluation/",
+        "/foundations/hallucination-mechanisms/",
+        "/cases/customer-support-ai-dx/",
+        "/cases/customer-support-ai-dx/poc-effect-evaluation/",
+        "/cases/system-understanding/visualizing-process-flows/",
+        "/reference/responsibility-state-model/",
+        "/cases/three-ai-maintenance/results-and-reflections/",
+        "/essays/model-competition-and-ecosystems/",
+        "/foundations/guardrail-models/",
+        "/cases/customer-support-ai-dx/knowledge-design/",
+        "/software-engineering/development-workflow/",
+        "/cases/design-studies/inquiry-analysis/",
+        "/cases/specification-debt-review/",
+        "/software-engineering/multi-ai-orchestration/",
+        "/foundations/ai-business-design/delegation-and-responsibility/",
+        "/cases/system-understanding/",
+        "/cases/design-studies/document-lifecycle/",
+        "/cases/design-studies/data-migration/",
+        "/reference/glossary/",
+        "/knowledge-context/context-before-model-performance/",
+        "/knowledge-context/prompt-structure/",
+        "/cases/asset-management-app-a-architecture/cashflow-and-input/",
+        "/cases/asset-management-app-a-architecture/architecture/"
+      ]
+    },
+    {
+      "q": {
+        "q": "Attention",
+        "rows": [
+          {
+            "url": "/foundations/state-space-sequence-models/",
+            "title": "状態空間モデル（SSM）の計算原理"
+          },
+          {
+            "url": "/foundations/attention-information-flow/",
+            "title": "Attentionの計算原理と効率化 ― 情報の集約からメモリ転送まで"
+          },
+          {
+            "url": "/foundations/transformer-computational-limits/",
+            "title": "Transformerの計算能力と理論的限界"
+          },
+          {
+            "url": "/reference/mathematical-reference/",
+            "title": "数式・記号集"
+          },
+          {
+            "url": "/foundations/in-context-learning/",
+            "title": "In-Context Learningの原理"
+          },
+          {
+            "url": "/reference/glossary/",
+            "title": "基本用語集"
+          },
+          {
+            "url": "/foundations/mixture-of-experts/",
+            "title": "Mixture of Expertsは、なぜ一部のネットワークだけを使って計算するのか"
+          },
+          {
+            "url": "/foundations/mechanistic-interpretability/",
+            "title": "機構的解釈可能性"
+          },
+          {
+            "url": "/knowledge-context/human-and-ai-documentation/",
+            "title": "単一の正本から設計する人向け資料とAI向け資料"
+          },
+          {
+            "url": "/software-engineering/code-generation-models/",
+            "title": "コード生成AIの構成と動作原理"
+          },
+          {
+            "url": "/foundations/compute-optimal-scaling/",
+            "title": "言語モデルのスケーリング則"
+          },
+          {
+            "url": "/foundations/speculative-decoding/",
+            "title": "投機的復号の分布保存と高速化条件"
+          },
+          {
+            "url": "/foundations/diffusion-language-models/",
+            "title": "拡散言語モデルは、なぜ左から順番に生成しなくても文章を作れるのか"
+          }
+        ]
+      },
+      "count": 13,
+      "urls": [
+        "/foundations/state-space-sequence-models/",
+        "/foundations/attention-information-flow/",
+        "/foundations/transformer-computational-limits/",
+        "/reference/mathematical-reference/",
+        "/foundations/in-context-learning/",
+        "/reference/glossary/",
+        "/foundations/mixture-of-experts/",
+        "/foundations/mechanistic-interpretability/",
+        "/knowledge-context/human-and-ai-documentation/",
+        "/software-engineering/code-generation-models/",
+        "/foundations/compute-optimal-scaling/",
+        "/foundations/speculative-decoding/",
+        "/foundations/diffusion-language-models/"
+      ]
+    },
+    {
+      "q": {
+        "q": "Temperature",
+        "rows": [
+          {
+            "url": "/foundations/conditional-probability/",
+            "title": "生成AIの出力はどう決まるか ― 条件付き確率と生成設定の数理"
+          },
+          {
+            "url": "/foundations/hallucination-mechanisms/",
+            "title": "ハルシネーションの発生原理"
+          },
+          {
+            "url": "/reference/mathematical-reference/",
+            "title": "数式・記号集"
+          },
+          {
+            "url": "/evaluation-hitl/code-evaluation-acceptance/",
+            "title": "コード生成AIの評価と採用設計"
+          },
+          {
+            "url": "/foundations/layered-hallucination-controls/",
+            "title": "ハルシネーションの多層制御設計"
+          },
+          {
+            "url": "/reference/glossary/",
+            "title": "基本用語集"
+          }
+        ]
+      },
+      "count": 6,
+      "urls": [
+        "/foundations/conditional-probability/",
+        "/foundations/hallucination-mechanisms/",
+        "/reference/mathematical-reference/",
+        "/evaluation-hitl/code-evaluation-acceptance/",
+        "/foundations/layered-hallucination-controls/",
+        "/reference/glossary/"
+      ]
+    }
+  ],
+  "offlineLegacyRoute": {
+    "status": 503,
+    "title": "オフライン | Rosarium",
+    "supported": false,
+    "reason": "既存のnoindex互換ページはPWAキャッシュ対象外。旧URLの直接利用には接続が必要。"
+  },
+  "offlineBookmarkSuccessor": {
+    "pass": true,
+    "title": "IT投資をどう選ぶか ― 作る・使う・作らないをライフサイクルで判断する"
+  },
+  "noJavaScriptTargets": 7,
+  "errors": [],
+  "environment": "Windows Chrome・隔離プロファイル。実機スマートフォン、Firefox、Safariは未検証。"
+}

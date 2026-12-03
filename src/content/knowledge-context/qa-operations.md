@@ -6,7 +6,7 @@ title: "QAチャットの運用設計"
 kind: guide
 section: knowledge-context
 status: published
-last_updated: "2026-12-03"
+last_updated: "2026-12-04"
 tags:
   - knowledge-context
 published_at: "2026-09-23"

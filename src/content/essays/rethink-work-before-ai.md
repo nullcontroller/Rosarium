@@ -11,7 +11,7 @@ secondaryCategories: [value-design, selection-retirement]
 featuredInCategory: true
 published_at: "2026-10-03"
 updated_at: "2026-10-03"
-last_updated: "2026-12-03"
+last_updated: "2026-12-04"
 entry_points: ["ai", "dx"]
 tags: ["業務設計", "ECRS", "ai適用判断"]
 update_type: new

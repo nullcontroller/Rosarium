@@ -1,0 +1,955 @@
+{
+  "pass": true,
+  "approvedContent": "66073b7037c42df37c8d4ce6eb3c91444066661d",
+  "contentFiles": 157,
+  "dateOnlyFiles": 27,
+  "allBodiesTitlesIdsPublicationDatesAndBookStructuresPreserved": true,
+  "publicAssetsComponentsStylesWorkerAndDependenciesIdentical": true,
+  "allowedSharedDifference": [
+    "src/lib/site.ts"
+  ],
+  "rows": [
+    {
+      "file": "src/content/architecture/agents-tools-and-workflows.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "ee5cc74cefad39a136b53dcc5c29272e5f5ac57196f8ac1b7a3ae36c53f7fcf5"
+    },
+    {
+      "file": "src/content/architecture/change-and-reevaluation.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "4b41220c34eaacbab02c7cab9e384deb01d42c717e0f5e1a967e89ec6dc9ddfc"
+    },
+    {
+      "file": "src/content/architecture/cost-latency-routing.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": true,
+      "sha256ExceptRevisionDate": "3120cf1c6df411bedf190be22e873c6036a0ec3693cccc36f5ded4dc84fccd44"
+    },
+    {
+      "file": "src/content/architecture/observability-and-slo.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "3b7fe3b14200aa6ca444489b4d27dc9850a858fad246cf69a93347af24283384"
+    },
+    {
+      "file": "src/content/architecture/prompts-as-interfaces.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": true,
+      "sha256ExceptRevisionDate": "2b235b190ca12890c6c778b03bdd4729f99053fa4c872eb2e76e2fc09f166c44"
+    },
+    {
+      "file": "src/content/architecture/reference-architecture.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": true,
+      "sha256ExceptRevisionDate": "9146d93040cc167a857fbcbc2bada29d4c0df6e3ebd02a0758ec04116551e12a"
+    },
+    {
+      "file": "src/content/architecture/requirements-to-system-method.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "e553706b358166337fe7d4ecf6d6ddd6fb67bc4dbd452cfad3568f6b53451c51"
+    },
+    {
+      "file": "src/content/architecture/security-threat-modeling.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": true,
+      "sha256ExceptRevisionDate": "c70aa85b8722a20701ac0a138140621a671687634ef44efbdb17465f6d597df8"
+    },
+    {
+      "file": "src/content/career/overview.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "70bc682ad1dd507c811b60db1c93d9f85bf34645cb3ff1280ef12b96bfb45f88"
+    },
+    {
+      "file": "src/content/cases/ai-development-management.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "37eebbe2a981350a119f4975a8bbd99ecc69da294750539ee110766a022b981a"
+    },
+    {
+      "file": "src/content/cases/ai-technical-investigation.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "3404664c14980624ff0c68b468954d8da49eb90b1b365c5e585dc9c62bbcb804"
+    },
+    {
+      "file": "src/content/cases/ai-technical-investigation/background.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "085014d068b183fb6f2ccc605b936e2bb95697060ba0f147234762bb67fe3c05"
+    },
+    {
+      "file": "src/content/cases/ai-technical-investigation/crash-resolution.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": true,
+      "sha256ExceptRevisionDate": "2dffda162cbfcc0cbabd96d1dda0594c664af67cec2b6d9204d8f1d4dcf57d0f"
+    },
+    {
+      "file": "src/content/cases/ai-technical-investigation/findings-and-evaluation.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "e73f590b9808f1d6d72c73b07f48002d0889c8fc8acba99d73612b166ba5c884"
+    },
+    {
+      "file": "src/content/cases/ai-technical-investigation/initial-investigation.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "07d3e27cc39ddd70f26b4fc1fd59233c39534fb06bc32fce7e3bef7a90eb41f1"
+    },
+    {
+      "file": "src/content/cases/ai-technical-investigation/investigation-input.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "07de888b8103b6ec8f87cb6c2656e68be171eb6e7970918fe6799418e2614001"
+    },
+    {
+      "file": "src/content/cases/ai-technical-investigation/investigation-principles.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "f65adcf8dbe014016a85c5198b228834bb8dae751833275ee9dbef595e525480"
+    },
+    {
+      "file": "src/content/cases/ai-technical-investigation/investigation-scope.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "099a07577f9dbe3e8d7ac18c571fa9696369f01042da170afbab00dc4db31c61"
+    },
+    {
+      "file": "src/content/cases/ai-technical-investigation/memory-leak-investigation.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": true,
+      "sha256ExceptRevisionDate": "8325f48f393bfa24064d69a3ec29867d0f92ba0c35fab82ab286cd9096deddbc"
+    },
+    {
+      "file": "src/content/cases/ai-technical-investigation/reusable-method.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": true,
+      "sha256ExceptRevisionDate": "23614b205f306816ca430ddd54af9dc7dde64f4031c58d5fe5dc5bf684bb2bfe"
+    },
+    {
+      "file": "src/content/cases/ai-technical-investigation/shared-library-investigation.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "bad0a2ad178bf68810d80a99eedbc194d80800523576d489a3bff405d75ab753"
+    },
+    {
+      "file": "src/content/cases/asset-management-app-a-architecture.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "c557b6d75fe741fbe2741377e71babd23e031367adf71cfb8da71537d7e44650"
+    },
+    {
+      "file": "src/content/cases/asset-management-app-a-architecture/architecture.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": true,
+      "sha256ExceptRevisionDate": "e27663ec074100ca860ac100b2cbd2e6584f3d9796dc89e7d285c858a72096ff"
+    },
+    {
+      "file": "src/content/cases/asset-management-app-a-architecture/backup-and-recovery.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "0f29ed0c58411d46f9522c7a19254b1b7f3376bad7a9ae8dda42af22827bde76"
+    },
+    {
+      "file": "src/content/cases/asset-management-app-a-architecture/cashflow-and-input.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "bc6a343503c323f29276ff48de568a5810a148e4c857e6e24350e063b188b5c1"
+    },
+    {
+      "file": "src/content/cases/asset-management-app-a-architecture/development-management.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": true,
+      "sha256ExceptRevisionDate": "45a6dff55d7bdc3e561a26619a69162c1f0cb89a1948402c188ddb59dee9a9fb"
+    },
+    {
+      "file": "src/content/cases/asset-management-app-a-architecture/market-data.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": true,
+      "sha256ExceptRevisionDate": "f682394d32c9f0dd64eb6e11eae6e766432f43e447406e8da1e1753b260cf4a5"
+    },
+    {
+      "file": "src/content/cases/asset-management-app-a-architecture/requirements.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "30dcd57e2159025f0f6b345291aa765f4c2d106b0ccbffa0271a5ddcef07a4da"
+    },
+    {
+      "file": "src/content/cases/asset-management-app-a-architecture/review-and-quality.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "b172b087c2012fe438f530d46dadba1eb036901f9a8e0dc866c020d5457cb8e4"
+    },
+    {
+      "file": "src/content/cases/customer-support-ai-dx.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "ebb7da4def82e699524ed677cbf41bb4591f984caab822ed9015ea017761315e"
+    },
+    {
+      "file": "src/content/cases/customer-support-ai-dx/customer-experience.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "5c17be3a33c47753d963ca08cfcb18864eb0325c5bcf63286298d521c2bcc69c"
+    },
+    {
+      "file": "src/content/cases/customer-support-ai-dx/design-principles.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "ea03f9a87b214d7e9d4961be460f57f7ab83e90f7897f75a87724dbfdccec7e5"
+    },
+    {
+      "file": "src/content/cases/customer-support-ai-dx/executive-summary.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "0752438c4f84552746174ea22b8fa777bf6765e26ad46efdd276c6d792533620"
+    },
+    {
+      "file": "src/content/cases/customer-support-ai-dx/human-handoff.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "6586b9afa772ffbe9020661428d10e179cf93fe05b4863213069f20914d5b972"
+    },
+    {
+      "file": "src/content/cases/customer-support-ai-dx/knowledge-design.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "31159b5dd61b6e8e97ae2b8b6a4f90903edfd72dc632cc98d0c08e16ea8a46f7"
+    },
+    {
+      "file": "src/content/cases/customer-support-ai-dx/poc-effect-evaluation.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "0509e5a8b52cba36aaea949dac3da4025549379bf00252b40356e908977efa0c"
+    },
+    {
+      "file": "src/content/cases/customer-support-ai-dx/poc-evaluation.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "1748fc27d6b9637d7af3a00cec6743abdc0adaa2c715a3eceba4ea4f901311fe"
+    },
+    {
+      "file": "src/content/cases/customer-support-ai-dx/poc-metadata-improvement.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "e3f86a44449446ca9fd0761ddb448c464a2dad49c76c124b54f6506a14026399"
+    },
+    {
+      "file": "src/content/cases/customer-support-ai-dx/responsibility-boundary.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "12eee8f89a44124b4bc96088532371150eac522f2b7b554e0e0ba5f65bd39e10"
+    },
+    {
+      "file": "src/content/cases/customer-support-ai-dx/stopping-conditions.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "bc5016adac45bc546f7d67ebd5a7885305c55bde8d09265fc183031b7ef841a8"
+    },
+    {
+      "file": "src/content/cases/customer-support-ai-dx/why-ai.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "37ac34368ffdd530c60755edaa37b55c4a3cf3f9e60c4c1155be87289b04ff00"
+    },
+    {
+      "file": "src/content/cases/design-studies.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "6e2ca8a3a05d4840c89e0e9d66671f2a7799d9f1b9f9b37e320b8d9fe0acf58c"
+    },
+    {
+      "file": "src/content/cases/design-studies/data-migration.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "4a39e1ee2b7651439b80e29324d936954d9747aede4577f5767d49c5e282fd00"
+    },
+    {
+      "file": "src/content/cases/design-studies/document-lifecycle.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "95d2ffaaed48ecd07c274af441b53a490b018aabc5325969ace96da7adf03ac4"
+    },
+    {
+      "file": "src/content/cases/design-studies/inquiry-analysis.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "18c483acaa5c2e770b133c5ebf1591d0599d1ab0523322c644c39a154f128b1a"
+    },
+    {
+      "file": "src/content/cases/design-studies/metadata-batch.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "9f2dfe8ecbf5cf85506747500baab79194762b31beb35c15ed1d77dd7ab4cc38"
+    },
+    {
+      "file": "src/content/cases/design-studies/qualification-testing.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "543352c0f4b496fdd441867a3aa87107a5f01c567f1d6f726da32c5dac200383"
+    },
+    {
+      "file": "src/content/cases/design-studies/rag-security.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "d9ca86b29fa2ca41604cb3395abe9cde2c9363cd3fddd5c1d7da69c67b338a52"
+    },
+    {
+      "file": "src/content/cases/specification-debt-review.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": true,
+      "sha256ExceptRevisionDate": "6593f94768aaad525793954ff66af2cf03e48a09c5fb755fa60ad4d846b44b5b"
+    },
+    {
+      "file": "src/content/cases/system-understanding.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "b6677291024310cd87a2b648d82a11f39365dba9fd560fe0f54d5393385a3c02"
+    },
+    {
+      "file": "src/content/cases/system-understanding/connecting-ui-and-internals.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "4d22e948840463287a80d1b3395b2b3ffe664d15d01dd43aeac54c60ae53e96d"
+    },
+    {
+      "file": "src/content/cases/system-understanding/human-and-ai-knowledge.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "0bf6674f421d33d156bc4e98e41a4656916bb4372ae42cf42b9bf7769f8a49d0"
+    },
+    {
+      "file": "src/content/cases/system-understanding/project-structure.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "b7b1761c8029c1b54022b2017f081f8ee04e7038851221fb3e74fdba4b2c3ed1"
+    },
+    {
+      "file": "src/content/cases/system-understanding/qa-case-study-revisited.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "012d1850f4876d71211757d2b1b6bf8f37d63c6da224be79070f95863d3ebfcf"
+    },
+    {
+      "file": "src/content/cases/system-understanding/qa-case-study.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "480c3c7271bbd91c9aeae54ebe5653a224b4dc6d0962b0c92c2375a7cdc0ca0d"
+    },
+    {
+      "file": "src/content/cases/system-understanding/qa-evaluation.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "6b8334291e1be64d97675de37314b599b12c4aff181ef5bb7126be7cd466f862"
+    },
+    {
+      "file": "src/content/cases/system-understanding/qa-operations.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "cc7e7a09d93d11b2f17c218f58519ad3f62d1601cf916c7afc5a1d71c0697ab3"
+    },
+    {
+      "file": "src/content/cases/system-understanding/rag-implementation.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "72000e90ebb8683240df20ab02fa509b9a32ae32fe0bc491683b7070f69ef0a2"
+    },
+    {
+      "file": "src/content/cases/system-understanding/rag-improvement.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "43c770f3616dcf15883aec9d4bf218f6ea03498bcbb374e5a11823a76b5078a2"
+    },
+    {
+      "file": "src/content/cases/system-understanding/recovering-code-structure.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "68d09611307638d9801bb6e6da0f7dd8fcd8b14e49dee10f31139446178afaa0"
+    },
+    {
+      "file": "src/content/cases/system-understanding/system-understanding-problems.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "b89c937f22da971939cca03194620eafbb077ce21322b7789846e6a182ecb1e7"
+    },
+    {
+      "file": "src/content/cases/system-understanding/visualizing-process-flows.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "bd6f82dd0f6b97fff80173ec20b80d6c0649e6c875debc08906bbc04215871ba"
+    },
+    {
+      "file": "src/content/cases/three-ai-maintenance.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "dcc9e8c85171c1812e4142edb8734149d2c52b287bbb4b5f68f6219332f5793a"
+    },
+    {
+      "file": "src/content/cases/three-ai-maintenance/code-generation-and-unit-tests.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "66a41f8549b0f75abc43b3238d8f4a78680d1d850aa976a2308e517e622cc862"
+    },
+    {
+      "file": "src/content/cases/three-ai-maintenance/cryptography-and-failure-modes.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "5f7efdda010abc0620272b7fde1b01c6f6e9aa4ace4c89db3681dfce0f9247ab"
+    },
+    {
+      "file": "src/content/cases/three-ai-maintenance/implementation-design.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "f34f41f1dfcf27f7bee4f38c7acc19af0b3458966a48cdcd4396025a93b88efd"
+    },
+    {
+      "file": "src/content/cases/three-ai-maintenance/results-and-reflections.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "7058ff95cbfbc39a3ecd2dd833fd81fe10df9d0bc138cd6b9b75eade32f6f614"
+    },
+    {
+      "file": "src/content/cases/three-ai-maintenance/reviewable-specifications.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "abcd249ef99e47b67b0a39f39264464db8f42a98ed8a0fdd45ddce22198e3e84"
+    },
+    {
+      "file": "src/content/cases/three-ai-maintenance/sharing-current-specifications.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "441936eb29150824d721f044ef69536e844afd3a5fdf27e7a709f87ac200a721"
+    },
+    {
+      "file": "src/content/cases/three-ai-maintenance/structuring-failure-handling.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "d5e9647340e7ec1438cc6569dd8ed7aa9285c336ac3a26058e29ea27b24e7a3c"
+    },
+    {
+      "file": "src/content/cases/understanding-systems-as-capability.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "3bfb951de3ae1f4065c24c43ede8399da7108558f11576464440f091f70ad058"
+    },
+    {
+      "file": "src/content/essays/ai-adoption-success-and-value.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "9883a623593d3c2a48b1436f0743e1db15e5f7766656eaec30c18b0615fcfc74"
+    },
+    {
+      "file": "src/content/essays/ai-capability-and-organization.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "53680799da0b63ae4d702745bfd2a5c69ffeab62e0cec722964e58388c30259a"
+    },
+    {
+      "file": "src/content/essays/ai-career-market.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "ac295b80c20f364e2474af6fd48a554e9c73a78da241fa77dd2d99ed2a70156b"
+    },
+    {
+      "file": "src/content/essays/ai-case-sharing-and-judgment.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "cf790e6bd33506b417fdf6c7d6af7d7b8b2e92cd57a816016963deb871bd7b60"
+    },
+    {
+      "file": "src/content/essays/ai-essence.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "89b14b37bc293fbb2edf4dcd92071fb7b0aaa0962379ad24e024ac60c0edc3af"
+    },
+    {
+      "file": "src/content/essays/ai-intellectual-collaboration.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "3c9aa2e696827eaaa82cc7976336c981482574c20126c11273962a4108abd4d8"
+    },
+    {
+      "file": "src/content/essays/ai-investment-value-cost-evolution.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "3fe32b2d6450127314575f396e2781bcfb0071e35302706655510ec18e0a711d"
+    },
+    {
+      "file": "src/content/essays/ai-operation-management-improvement.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "7f1082ace96e1a7884ed2a31370a7c11a4dabe6a65deb0fa56964564ec1bf625"
+    },
+    {
+      "file": "src/content/essays/ai-roles-beyond-fde.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "75ce89ddea075fed583604f8126f63e97dfc4ba967c0e8cbc6d0bdc713a34fb0"
+    },
+    {
+      "file": "src/content/essays/ai-use-and-operation.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "198144089bc5dc1d9a9484e0a0b5b30bce549f76025be5580251f158bf8a8642"
+    },
+    {
+      "file": "src/content/essays/ai-verification-cost-and-learning.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "7a1d5f9c27bd54228763cd6c56f4abb808d65b4db11b080117a2e4e6b09fcb7f"
+    },
+    {
+      "file": "src/content/essays/dx-and-value.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "941dd5c9acb9b8caa978b54ad4b2e00724772bcc89745b5280582aacb3643f6e"
+    },
+    {
+      "file": "src/content/essays/from-ai-efficiency-to-value.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "96ec31cd5d2cc1989bbba328d69df7a476dde669132914748f10c5b17ed0f1ea"
+    },
+    {
+      "file": "src/content/essays/it-strategy-and-not-building.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "bc041fed25594749313d2a8ab887461249926ba0211e5d639509ce53cc923be2"
+    },
+    {
+      "file": "src/content/essays/legacy-change-and-retirement.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "4aa3c1c6adb68a70a77ffbc43fee88c5194b00e538ed80762770e7b0b2000ee7"
+    },
+    {
+      "file": "src/content/essays/model-competition-and-ecosystems.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "ccdb3df39383fca9a39d5628b0b25d87329382ce8e3492d1370b2dd5b2579394"
+    },
+    {
+      "file": "src/content/essays/rethink-work-before-ai.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": true,
+      "sha256ExceptRevisionDate": "a025727947073a98a042e0b2de3a98dc302b7225b919a7b028e9c2e2720aae7d"
+    },
+    {
+      "file": "src/content/essays/trust-in-ai-generated-content.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "52568ca9c9bd7b19bf1477c8c8cd0b3cdb4689316d63831a596be66e485b9a23"
+    },
+    {
+      "file": "src/content/essays/what-not-to-build-with-ai.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "f62c33df756fd38ef723530eb22f7b26b33c91655c53df2550db0c3cce9c5791"
+    },
+    {
+      "file": "src/content/evaluation-hitl/code-evaluation-acceptance.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": true,
+      "sha256ExceptRevisionDate": "167bc31e9807bb3c5f868e72c71fc83249debab5c30187d09e4981faf4ee2f85"
+    },
+    {
+      "file": "src/content/evaluation-hitl/customer-support-qa-poc.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "624a4aed2817fbbf4f097976f6a4754f3a907fd2a43bfc6d7bda3f0f630bfdc5"
+    },
+    {
+      "file": "src/content/evaluation-hitl/datasets-and-regression.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "d43161e12191b0463e82ed5cf30dcec3b824e371e01bbb7010ddb34d356a25ee"
+    },
+    {
+      "file": "src/content/evaluation-hitl/human-review-capability.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "5793320ddc13f0174bf6989ffed23bf107b5b7f25177104b7a6c140ee19ceed8"
+    },
+    {
+      "file": "src/content/evaluation-hitl/qa-evaluation.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "3c534c3cd3e3541b95af213d01a72ad1477ef8898cb065d92446afd619df35e7"
+    },
+    {
+      "file": "src/content/evaluation-hitl/responsibility-and-hitl.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": true,
+      "sha256ExceptRevisionDate": "0c364f8b2d25511ba7542ac966304771d00c2dcfbb01d331c166f39ed2062cda"
+    },
+    {
+      "file": "src/content/foundations/ai-business-design.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "4ff5607c9a94c941080bd83b325692e5e845383b9e9db366511b171e944274e3"
+    },
+    {
+      "file": "src/content/foundations/ai-business-design/asking-versus-delegating.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "de49928241ade9092ba82f7401e08bd3f6631f6433a5a5b0a6171d338776d292"
+    },
+    {
+      "file": "src/content/foundations/ai-business-design/delegation-and-responsibility.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "88e4a6aa617ea50b0760a74f2c2b4f94b4d7f6ce19abf8d482e0fc713af174f0"
+    },
+    {
+      "file": "src/content/foundations/ai-business-design/evaluating-business-efficiency.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "6f855ce2dd05170777020ce96d1dc719af1ee4d75e2387e986744665ac977c84"
+    },
+    {
+      "file": "src/content/foundations/ai-business-design/explainable-delegation.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "dfb695aaeea6fdc6ab94cf378ed4f62130938ab57d6da4711c12db9d0a70eaa4"
+    },
+    {
+      "file": "src/content/foundations/ai-business-design/human-judgment-capability.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "e166dc324362efc8f30b5341f3073aac2ea5d9e80c539318398413062632e519"
+    },
+    {
+      "file": "src/content/foundations/answer-scope.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": true,
+      "sha256ExceptRevisionDate": "ce33d3fc52a41d3902aaca96065a72948a8999d01b7c2fb476277f79d1d514f8"
+    },
+    {
+      "file": "src/content/foundations/applicability-and-delegation.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": true,
+      "sha256ExceptRevisionDate": "cf8b564b07bd1c9d3d5521380ca2c9c378f11953650aca5fe8baddbc0d27e580"
+    },
+    {
+      "file": "src/content/foundations/attention-efficiency.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "da888b91cb2c824ea800efd2833a0163192cdf7f4e1627478c58d462e3ee975c"
+    },
+    {
+      "file": "src/content/foundations/attention-information-flow.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "0d551e57ccf8efdbf04410a93e766a590716dfce9b7585031a0a02944debd534"
+    },
+    {
+      "file": "src/content/foundations/compute-optimal-scaling.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "ce5a65872b9cc71bbc5896c363897c9058ff9d4346d5b1f8f834eff88b174edc"
+    },
+    {
+      "file": "src/content/foundations/conditional-probability.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "4ce7154809ef75221fb10104e11201069ab2ac5b6ab48f26c0a3396797dfd7ab"
+    },
+    {
+      "file": "src/content/foundations/design-system-overview.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "6eec9668f6915cd88fed4e2a17875223e2d9088316fdefc75db0d38428db9390"
+    },
+    {
+      "file": "src/content/foundations/diffusion-language-models.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "bf92886ffb27be55f5d1333359870d4a87f1498c90382a539ad17494b9c1b1f8"
+    },
+    {
+      "file": "src/content/foundations/generation-and-acceptance.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "21041f837111a4df2c18940b54bcf8bd181564d683dd745ce8e9eaa625bb869d"
+    },
+    {
+      "file": "src/content/foundations/glossary.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "7b6155718f4a69563a87db45ed0fdfea8e61d03d968888e906938ef33c589935"
+    },
+    {
+      "file": "src/content/foundations/guardrail-models.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": true,
+      "sha256ExceptRevisionDate": "64afcd61d85d517ff4fde457c28ede925f89ac7f54dc6ec8f34c9ff2dd6c5b91"
+    },
+    {
+      "file": "src/content/foundations/hallucination-mechanisms.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": true,
+      "sha256ExceptRevisionDate": "33a624bd41c67fbc252c396416086e1a126fc70e527c2fa20f616403f189cba6"
+    },
+    {
+      "file": "src/content/foundations/in-context-learning.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "1550058a13683d47bc3076a89e3a22d65f0d6eb141da4b6ec2e1ca4b27d25fc0"
+    },
+    {
+      "file": "src/content/foundations/language-model-loss.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "ff100eb9c5a952282c9d47666c46445514891f847296c170beda2e1f8d8bca6f"
+    },
+    {
+      "file": "src/content/foundations/layered-hallucination-controls.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": true,
+      "sha256ExceptRevisionDate": "d10f9f3870ebb1cda0193d20e65296efc53261416b3c0e0ebc811f91824aa76a"
+    },
+    {
+      "file": "src/content/foundations/llm-as-probabilistic-model.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "f84826a94ec05482e346e18aac930b29a8236492addc24c05a392ed79a7f91cf"
+    },
+    {
+      "file": "src/content/foundations/mechanistic-interpretability.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "e38348725289644a9ad47ce446bc3f423619ce6bda19cd5c64e338f0be1a48ed"
+    },
+    {
+      "file": "src/content/foundations/mixture-of-experts.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "d6fe4fe06884bd0ea140f2a2ce9ac9000479d50cf11aca16ff0e09e2deda8659"
+    },
+    {
+      "file": "src/content/foundations/neural-symbolic-proof.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "03dcb4c376f54207686bcb280e47d4900e27eec841aae188f63031819b291d87"
+    },
+    {
+      "file": "src/content/foundations/policy-gradient-learning.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "2b39759e3284e495bea03f7292e6af95db3cca1fbd13b7b730560eec7044f19e"
+    },
+    {
+      "file": "src/content/foundations/preference-learning-dpo.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "cd59c2e27c793e2e7eca4e43d0edae2828904a960974a1a344f6577b0403e471"
+    },
+    {
+      "file": "src/content/foundations/speculative-decoding.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "2e91ee728d0c7595447d1aaf7140433d1dcfdc9f553a6de4a9f34c23e2de6190"
+    },
+    {
+      "file": "src/content/foundations/state-space-sequence-models.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "42a1705edbc3d8861d2c2871c91d1c7e0e7a81b6677841869c51d88ad30a9af8"
+    },
+    {
+      "file": "src/content/foundations/temperature-design.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "f237da5ed8bdc0dc86fec4f4cbbba6b1c97db135d55da7a4f4eeb6768c7a9605"
+    },
+    {
+      "file": "src/content/foundations/test-time-compute-allocation.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "f9d90a5d6098b90e71de6fd3a9672ab6f1f60c9e22648661682ab7184b5b3888"
+    },
+    {
+      "file": "src/content/foundations/transformer-computational-limits.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "bdd9a08ef10ca57d01d99b1a77c7d9c7604a470d27f5807dccca8140bf522c02"
+    },
+    {
+      "file": "src/content/foundations/verifiable-reward-reasoning.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "5783b7b997eefe3ab46ad4853a2241ff890a675a610dcac65e70e8f3c0b83bf3"
+    },
+    {
+      "file": "src/content/foundations/wiki-overview.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "75d68444f181fcd527b8256121276127ab3a58838ec3377bfaa418ee24dc3119"
+    },
+    {
+      "file": "src/content/knowledge-context/context-before-model-performance.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "d97c17236bbbaeed3285934ff4183d0e3ba669c71024af3459943b727bf30441"
+    },
+    {
+      "file": "src/content/knowledge-context/human-and-ai-documentation.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": true,
+      "sha256ExceptRevisionDate": "086086f4d86fbbcf7141f464c87079757970b8a6cdaec469fb01636428f0c5ca"
+    },
+    {
+      "file": "src/content/knowledge-context/instruction-knowledge-evidence.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "c9659d49b5f26bff4ab1ad72cda2af2675a78f6d73914ba3c093cd5c4d6d472d"
+    },
+    {
+      "file": "src/content/knowledge-context/prompt-failure-modes.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": true,
+      "sha256ExceptRevisionDate": "9a7a5081ce0357dcfc3d4d54125eb8665de796a51fad143f55cec009d8f97cd2"
+    },
+    {
+      "file": "src/content/knowledge-context/prompt-structure.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "c93fdd0b2f4db1b4a4ad12e952e1c970a9b9c214ae3133d8f5a3b99635b0b2df"
+    },
+    {
+      "file": "src/content/knowledge-context/qa-behavior-constraints.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": true,
+      "sha256ExceptRevisionDate": "c3e011702b13fa59464fc1edd28aed6eee96dca6411a47c8aa64697e06f21e4d"
+    },
+    {
+      "file": "src/content/knowledge-context/qa-operations.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": true,
+      "sha256ExceptRevisionDate": "d84a5d32deaa37ec6cb244d34590f61ba39e3a09141c9b84acda9ced99e0d783"
+    },
+    {
+      "file": "src/content/practices/adoption-governance.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "5a7348ea9e4dca1837cb5600f5ae8032ba9936066b9394729880fd68ad01c5c1"
+    },
+    {
+      "file": "src/content/practices/ai-adoption-and-effective-use.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "bec540646559f70a01cd5bedf9f5db4860a2b666cb066d8fe8b29e850fff6ad1"
+    },
+    {
+      "file": "src/content/practices/ai-education-principles.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "a4a49ea37b7764a95cb9fac92aaa92e7a1568c9515ff8a7cdfd4c3a2ca11f8ca"
+    },
+    {
+      "file": "src/content/practices/education-and-capability.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "3c15634f250be96aab9e26ed45327f1e8fae3d7f8d9c05bf6a2fa87f8360dcbd"
+    },
+    {
+      "file": "src/content/practices/transferring-ai-practices.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "2efaa2c9f570ef49b0448a9ebfcbb21a4b09adbab2cf57e015360bde3f14411b"
+    },
+    {
+      "file": "src/content/practices/transferring-practices.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "e56e075b8b9b1dabf34157fee80aa519dd92fa227a2b7a9302b70bb1d32ce553"
+    },
+    {
+      "file": "src/content/reference/evaluation-metrics.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "0ddd6abcb04b8c86611afd561a6cab97256c141fb49345475b0e78d6860ee070"
+    },
+    {
+      "file": "src/content/reference/glossary.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "b85c1ba0d539416ac50db305c219fb210c1c0d6d76d8f7d4f7efa029d0868ce7"
+    },
+    {
+      "file": "src/content/reference/mathematical-reference.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "8ce98cd677a0d9f64cbb0b7feae2287fd109a8db58ad0032c976869a8dfb5bb2"
+    },
+    {
+      "file": "src/content/reference/responsibility-state-model.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "d0b31367ac3311a386c559125e79756db5fc7dd5e5de1497996708cb86a3d960"
+    },
+    {
+      "file": "src/content/software-engineering/ai-design-assistance.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "4f44d7ccebcca356f5ec10be5f4e2fa7c1766133f4392b41ee6e4cf44f9825f4"
+    },
+    {
+      "file": "src/content/software-engineering/ai-driven-development.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "81cdb69b3f4541cf025d07eaca17574726e7b7f7f4bb28425dc13ecf76d2ad35"
+    },
+    {
+      "file": "src/content/software-engineering/ai-technical-investigation-design.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "6b2b7393efaffbdb1c5027854f308d2c9be240c8f996ee6d6c1ac6d38ad9dbef"
+    },
+    {
+      "file": "src/content/software-engineering/code-generation-and-work-design.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "f61cdfec5bb86e784867664eb0728376cbc4291e333689d6d496ecc9401591fc"
+    },
+    {
+      "file": "src/content/software-engineering/code-generation-boundaries.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "0acbd05b86854e3c0fefcee0bc40e5faa53506aedd29eb87257669bae59e081e"
+    },
+    {
+      "file": "src/content/software-engineering/code-generation-models.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": true,
+      "sha256ExceptRevisionDate": "33d23a11700d0a2fbef558a9ba009e62f7622c68eaf979418caa3a1e13edcd21"
+    },
+    {
+      "file": "src/content/software-engineering/code-maintenance-context.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": true,
+      "sha256ExceptRevisionDate": "a5bc172d2758316c27881ee3942859ac1b98d0f2643c6453ace69bd7d0bd1a5e"
+    },
+    {
+      "file": "src/content/software-engineering/development-workflow.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": true,
+      "sha256ExceptRevisionDate": "bd4f0bd4713912e70a5eda7b5652bbb551a06bd16a7c2868030e3d83669d1dde"
+    },
+    {
+      "file": "src/content/software-engineering/engineering-judgment-in-ai-code-review.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": false,
+      "sha256ExceptRevisionDate": "aa05410a696992d089515779fef0a84fb413d3098646e0e6e1f1a8964963d1cc"
+    },
+    {
+      "file": "src/content/software-engineering/multi-ai-orchestration.md",
+      "contentAndOtherMetadataIdentical": true,
+      "revisionDateChanged": true,
+      "sha256ExceptRevisionDate": "29f531b8ae23ef2df40adbde22ab64527a67da4b55bc25dfa0da86b32ae87302"
+    }
+  ]
+}

@@ -6,7 +6,7 @@ title: "コード生成AIの構成と動作原理"
 kind: guide
 section: software-engineering
 status: published
-last_updated: "2026-12-03"
+last_updated: "2026-12-04"
 tags:
   - software-engineering
 published_at: "2026-09-23"

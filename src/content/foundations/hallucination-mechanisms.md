@@ -6,7 +6,7 @@ title: ハルシネーションの発生原理
 kind: principle
 section: foundations
 status: published
-last_updated: "2026-12-03"
+last_updated: "2026-12-04"
 tags:
   - foundations
 published_at: "2026-09-23"

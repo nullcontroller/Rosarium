@@ -1,0 +1,133 @@
+{
+  "at": "2026-12-03T23:07:18.144Z",
+  "pass": true,
+  "origin": "https://nullcontroller.tail8bbb3b.ts.net:8453",
+  "landing": "https://nullcontroller.tail8bbb3b.ts.net:8453/reviews/standalone-integration-20261204/",
+  "rows": [
+    {
+      "id": "essays/it-strategy-and-not-building",
+      "status": 200,
+      "identical": true
+    },
+    {
+      "id": "practices/adoption-governance",
+      "status": 200,
+      "identical": true
+    },
+    {
+      "id": "knowledge-context/prompt-structure",
+      "status": 200,
+      "identical": true
+    },
+    {
+      "id": "evaluation-hitl/qa-evaluation",
+      "status": 200,
+      "identical": true
+    },
+    {
+      "id": "architecture/change-and-reevaluation",
+      "status": 200,
+      "identical": true
+    },
+    {
+      "id": "foundations/attention-information-flow",
+      "status": 200,
+      "identical": true
+    },
+    {
+      "id": "foundations/conditional-probability",
+      "status": 200,
+      "identical": true
+    }
+  ],
+  "bookmarkAddRestoreRemove": true,
+  "search": [
+    {
+      "url": "/knowledge-context/prompt-structure/",
+      "title": "業務プロンプトの設計 ― 指示・知識・根拠を分け、出力契約まで組み立てる"
+    },
+    {
+      "url": "/architecture/prompts-as-interfaces/",
+      "title": "AI間インターフェースとしてのプロンプト"
+    },
+    {
+      "url": "/software-engineering/development-workflow/",
+      "title": "AIを開発工程に組み込む"
+    },
+    {
+      "url": "/knowledge-context/prompt-failure-modes/",
+      "title": "プロンプト設計の失敗モード"
+    },
+    {
+      "url": "/architecture/change-and-reevaluation/",
+      "title": "AIシステムの運用・変更管理 ― 観測、SLO、再評価、復旧をつなぐ"
+    },
+    {
+      "url": "/essays/ai-roles-beyond-fde/",
+      "title": "AI人材はFDEだけではない――これから進む専門職の細分化"
+    },
+    {
+      "url": "/software-engineering/multi-ai-orchestration/",
+      "title": "複数AIの役割分担と工程設計"
+    },
+    {
+      "url": "/foundations/ai-business-design/explainable-delegation/",
+      "title": "04. AIに任せない条件を、先に決める"
+    },
+    {
+      "url": "/evaluation-hitl/responsibility-and-hitl/",
+      "title": "AI出力の責任境界とHITL"
+    },
+    {
+      "url": "/knowledge-context/context-before-model-performance/",
+      "title": "コンテキストに基づくAIと調査経路の選択"
+    },
+    {
+      "url": "/software-engineering/code-generation-models/",
+      "title": "コード生成AIの構成と動作原理"
+    },
+    {
+      "url": "/reference/glossary/",
+      "title": "基本用語集"
+    },
+    {
+      "url": "/cases/design-studies/rag-security/",
+      "title": "顧客向けRAGの情報境界を取得段階で設計する"
+    },
+    {
+      "url": "/software-engineering/code-maintenance-context/",
+      "title": "AIによるコード保守を支える情報と検証条件"
+    },
+    {
+      "url": "/foundations/applicability-and-delegation/",
+      "title": "AI適用可否と委任レベルの設計"
+    },
+    {
+      "url": "/foundations/hallucination-mechanisms/",
+      "title": "ハルシネーションの発生原理"
+    },
+    {
+      "url": "/foundations/layered-hallucination-controls/",
+      "title": "ハルシネーションの多層制御設計"
+    },
+    {
+      "url": "/knowledge-context/qa-operations/",
+      "title": "QAチャットの運用設計"
+    },
+    {
+      "url": "/knowledge-context/qa-behavior-constraints/",
+      "title": "QAチャットの回答・停止・移管設計"
+    },
+    {
+      "url": "/evaluation-hitl/code-evaluation-acceptance/",
+      "title": "コード生成AIの評価と採用設計"
+    }
+  ],
+  "offline": {
+    "status": 200,
+    "title": "Attentionの計算原理と効率化 ― 情報の集約からメモリ転送まで"
+  },
+  "errors": [],
+  "environment": "Windows上のChrome自動操作。スマートフォン実機試験ではない。",
+  "production": false
+}

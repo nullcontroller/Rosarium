@@ -6,7 +6,7 @@ title: "AIによるコード保守を支える情報と検証条件"
 kind: guide
 section: software-engineering
 status: published
-last_updated: "2026-12-03"
+last_updated: "2026-12-04"
 tags:
   - software-engineering
 published_at: "2026-09-23"

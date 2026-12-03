@@ -6,7 +6,7 @@ title: コード生成AIの評価と採用設計
 kind: guide
 section: evaluation-hitl
 status: published
-last_updated: "2026-12-03"
+last_updated: "2026-12-04"
 tags:
   - evaluation-hitl
 published_at: "2026-09-23"

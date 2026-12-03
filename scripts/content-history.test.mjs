@@ -19,7 +19,10 @@ test("publication starts history and preserves original date precision", () => {
 
 test("new publication is not duplicated as a revision; revisions stay chronological", () => {
   const events = contentHistory("cases/specification-debt-review", { published_at: "2026-10-07" });
-  assert.equal(events.length, 5);
+  assert.equal(events.length, 6);
+  assert.equal(events[5].date, "2026-12-04");
+  assert.equal(events[5].type, "revised");
+  assert(events[5].text.includes("図解と本文"));
   assert.equal(events[2].date, "2026-10-19");
   assert.equal(events[2].type, "revised");
   assert.equal(events[0].type, "published");
@@ -51,7 +54,8 @@ test("update_note is preserved in the dated revision without duplicating an even
   const data = { updated_at: "2026-10-08", update_note: "価値・Riskに加え、検証・修正・復旧の負担を含む委任判断を追加" };
   const events = contentHistory(id, data);
   assert.equal(events.filter(event => event.date === "2026-10-08").length, 1);
-  assert(events.at(-1).text.includes(data.update_note));
+  assert(events.find(event => event.date === "2026-10-08").text.includes(data.update_note));
+  assert.equal(events.at(-1).date, "2026-12-04");
   assert.equal(contentHistory("example/article", data).at(-1).type, "revised");
   const long = contentHistory("practices/adoption-governance", { updated_at: "2026-10-09", update_note: "追加の実質改訂" });
   assert.equal(long.length, 5);

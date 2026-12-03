@@ -6,7 +6,7 @@ title: 生成AIセキュリティと脅威モデリング
 kind: architecture
 section: architecture
 status: published
-last_updated: "2026-12-03"
+last_updated: "2026-12-04"
 tags:
   - architecture
 published_at: "2026-09-23"
