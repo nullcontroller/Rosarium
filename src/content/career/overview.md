@@ -4,7 +4,7 @@ seo_title: "Career | 立林裕太朗のソフトウェア開発・保守とAI活
 summary: "立林裕太朗の専門性、技術的バックグラウンド、代表実績と担当範囲、今後のキャリアを紹介します。詳細な経歴・資格・スキルセットはLinkedInにまとめています。"
 layer: career
 status: stable
-last_updated: "2026-11-26"
+last_updated: "2026-12-03"
 source:
   type: repository
   url: https://github.com/nullcontroller/Rosarium/blob/master/src/content/career/overview.md
@@ -22,6 +22,9 @@ publication_date_basis: fallback
 - **既存システムの理解・保守・改善：** コード・仕様・動作を照合し、仮説と根拠、互換性、異常系、変更影響を確認します。
 - **要件定義・システム設計：** 要求と制約を整理し、処理方式と責任分担、品質・評価条件を具体化します。
 - **AIの業務適用：** 調査に必要な情報へアクセスできるAI環境を選び、探索・比較を支援させます。AI・検索・人間の役割と停止条件を設計します。
+
+<figure class="diagram diagram-static" data-visual-enrichment="career-evidence"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/career-evidence-mobile-light.svg" width="320" height="580"><img class="diagram-light" src="/assets/visual-enrichment/career-evidence-desktop-light.svg" width="800" height="500" alt="保守理解、要件設計、AIの業務適用を並べ、公開事例を根拠として結ぶ。経験年数、能力点数、新しい担当実績を追加しない。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/career-evidence-mobile-dark.svg" width="320" height="580"><img class="diagram-dark" src="/assets/visual-enrichment/career-evidence-desktop-dark.svg" width="800" height="500" alt="保守理解、要件設計、AIの業務適用を並べ、公開事例を根拠として結ぶ。経験年数、能力点数、新しい担当実績を追加しない。" loading="lazy" decoding="async"></picture><figcaption>専門性を、確認できる実務へつなぐ</figcaption></figure>
+
 
 ## 技術的バックグラウンド
 
@@ -104,3 +107,6 @@ ITストラテジストとして、経営や業務の課題を捉え、どのよ
 一つのシステムやサービスに継続して関わり、要件・方式・実装・評価・運用をつなぐ働き方が希望です。
 
 **職歴・在籍期間・資格・詳細なスキルセットは[LinkedInプロフィール](https://www.linkedin.com/in/%E8%A3%95%E5%A4%AA%E6%9C%97-%E7%AB%8B%E6%9E%97-99076b352/)を参照してください。**
+
+<figure class="diagram diagram-static" data-visual-enrichment="career-direction"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/career-direction-mobile-light.svg" width="320" height="322"><img class="diagram-light" src="/assets/visual-enrichment/career-direction-desktop-light.svg" width="800" height="307" alt="現在の保守・要件・設計・AI適用の経験と、今後広げたいシステム企画・IT戦略・価値発見の判断を分けて示す。ITストラテジストとシステムアーキテクトの双方を目指すという著者の志向を表す。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/career-direction-mobile-dark.svg" width="320" height="322"><img class="diagram-dark" src="/assets/visual-enrichment/career-direction-desktop-dark.svg" width="800" height="307" alt="現在の保守・要件・設計・AI適用の経験と、今後広げたいシステム企画・IT戦略・価値発見の判断を分けて示す。ITストラテジストとシステムアーキテクトの双方を目指すという著者の志向を表す。" loading="lazy" decoding="async"></picture><figcaption>現在の経験を土台に、構想と実現をつなぐ</figcaption></figure>
+

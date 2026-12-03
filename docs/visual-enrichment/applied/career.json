@@ -1,0 +1,12 @@
+[
+  {
+    "file": "src/content/career/overview.md",
+    "status": "applied",
+    "baselineSha256": "39ee34308339410235702e8fe1a88a4c7dd6cb20b9bc3f3e779c38f8508d373e",
+    "beforeAuthoringSha256": "d8817acdc46f509b6bae0281b296fb79e9fb13c56578d991dbc65fc30f16a64e",
+    "figures": [
+      "career-evidence",
+      "career-direction"
+    ]
+  }
+]
