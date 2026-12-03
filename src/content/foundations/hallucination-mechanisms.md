@@ -6,7 +6,7 @@ title: ハルシネーションの発生原理
 kind: principle
 section: foundations
 status: published
-last_updated: "2026-11-26"
+last_updated: "2026-12-03"
 tags:
   - foundations
 published_at: "2026-09-23"
@@ -274,6 +274,9 @@ $$
 この仮定の下では、主張を一つ増やしたときの後者の増分は $p^n(1-p)\ge0$ です。例えば $p=0.95,n=10$ なら全主張が正しい確率は約0.60ですが、実モデルの測定値ではありません。
 
 実際の主張には依存関係があり、内容や長さを変えた回答で正答確率が一定とも限りません。元の回答へ固定した主張を追加する場合の事象の包含関係と、別々に生成された短い回答・長い回答の性能比較も区別します。この人工計算だけで、後者に一般的な優劣を付けることはできません。実際の比較には同じ条件と判定基準による測定が必要です。
+
+<figure class="diagram diagram-static" data-visual-enrichment="math-iid-claims"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/math-iid-claims-mobile-light.svg" width="320" height="520"><img class="diagram-light" src="/assets/visual-enrichment/math-iid-claims-desktop-light.svg" width="800" height="520" alt="各主張が独立で正答確率p=0.95と固定した人工モデルの1−p^n。実際の生成結果の長さと誤りの一般法則ではない。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/math-iid-claims-mobile-dark.svg" width="320" height="520"><img class="diagram-dark" src="/assets/visual-enrichment/math-iid-claims-desktop-dark.svg" width="800" height="520" alt="各主張が独立で正答確率p=0.95と固定した人工モデルの1−p^n。実際の生成結果の長さと誤りの一般法則ではない。" loading="lazy" decoding="async"></picture><figcaption>独立・同じ正答確率という仮定で比べる</figcaption></figure>
+
 
 ---
 

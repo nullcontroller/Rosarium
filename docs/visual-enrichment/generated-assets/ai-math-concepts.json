@@ -1,0 +1,362 @@
+[
+  {
+    "id": "math-attention-tiles",
+    "route": "/foundations/attention-efficiency/",
+    "assets": [
+      {
+        "name": "math-attention-tiles-desktop-light.svg",
+        "width": 800,
+        "height": 380,
+        "bytes": 11193
+      },
+      {
+        "name": "math-attention-tiles-desktop-dark.svg",
+        "width": 800,
+        "height": 380,
+        "bytes": 11193
+      },
+      {
+        "name": "math-attention-tiles-mobile-light.svg",
+        "width": 320,
+        "height": 620,
+        "bytes": 11232
+      },
+      {
+        "name": "math-attention-tiles-mobile-dark.svg",
+        "width": 320,
+        "height": 620,
+        "bytes": 11232
+      }
+    ]
+  },
+  {
+    "id": "math-sequence-product",
+    "route": "/foundations/conditional-probability/",
+    "assets": [
+      {
+        "name": "math-sequence-product-desktop-light.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2158
+      },
+      {
+        "name": "math-sequence-product-desktop-dark.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2158
+      },
+      {
+        "name": "math-sequence-product-mobile-light.svg",
+        "width": 320,
+        "height": 426,
+        "bytes": 2277
+      },
+      {
+        "name": "math-sequence-product-mobile-dark.svg",
+        "width": 320,
+        "height": 426,
+        "bytes": 2277
+      }
+    ]
+  },
+  {
+    "id": "math-mask-process",
+    "route": "/foundations/diffusion-language-models/",
+    "assets": [
+      {
+        "name": "math-mask-process-desktop-light.svg",
+        "width": 800,
+        "height": 610,
+        "bytes": 3991
+      },
+      {
+        "name": "math-mask-process-desktop-dark.svg",
+        "width": 800,
+        "height": 610,
+        "bytes": 3991
+      },
+      {
+        "name": "math-mask-process-mobile-light.svg",
+        "width": 320,
+        "height": 610,
+        "bytes": 4077
+      },
+      {
+        "name": "math-mask-process-mobile-dark.svg",
+        "width": 320,
+        "height": 610,
+        "bytes": 4077
+      }
+    ]
+  },
+  {
+    "id": "math-icl-conditioning",
+    "route": "/foundations/in-context-learning/",
+    "assets": [
+      {
+        "name": "math-icl-conditioning-desktop-light.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 1733
+      },
+      {
+        "name": "math-icl-conditioning-desktop-dark.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 1733
+      },
+      {
+        "name": "math-icl-conditioning-mobile-light.svg",
+        "width": 320,
+        "height": 375,
+        "bytes": 1839
+      },
+      {
+        "name": "math-icl-conditioning-mobile-dark.svg",
+        "width": 320,
+        "height": 375,
+        "bytes": 1839
+      }
+    ]
+  },
+  {
+    "id": "math-correlation-intervention",
+    "route": "/foundations/mechanistic-interpretability/",
+    "assets": [
+      {
+        "name": "math-correlation-intervention-desktop-light.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2201
+      },
+      {
+        "name": "math-correlation-intervention-desktop-dark.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2201
+      },
+      {
+        "name": "math-correlation-intervention-mobile-light.svg",
+        "width": 320,
+        "height": 515,
+        "bytes": 2211
+      },
+      {
+        "name": "math-correlation-intervention-mobile-dark.svg",
+        "width": 320,
+        "height": 515,
+        "bytes": 2211
+      }
+    ]
+  },
+  {
+    "id": "math-moe-counts",
+    "route": "/foundations/mixture-of-experts/",
+    "assets": [
+      {
+        "name": "math-moe-counts-desktop-light.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2286
+      },
+      {
+        "name": "math-moe-counts-desktop-dark.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2286
+      },
+      {
+        "name": "math-moe-counts-mobile-light.svg",
+        "width": 320,
+        "height": 515,
+        "bytes": 2296
+      },
+      {
+        "name": "math-moe-counts-mobile-dark.svg",
+        "width": 320,
+        "height": 515,
+        "bytes": 2296
+      }
+    ]
+  },
+  {
+    "id": "math-proof-boundary",
+    "route": "/foundations/neural-symbolic-proof/",
+    "assets": [
+      {
+        "name": "math-proof-boundary-desktop-light.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2247
+      },
+      {
+        "name": "math-proof-boundary-desktop-dark.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2247
+      },
+      {
+        "name": "math-proof-boundary-mobile-light.svg",
+        "width": 320,
+        "height": 515,
+        "bytes": 2257
+      },
+      {
+        "name": "math-proof-boundary-mobile-dark.svg",
+        "width": 320,
+        "height": 515,
+        "bytes": 2257
+      }
+    ]
+  },
+  {
+    "id": "math-baseline-variance",
+    "route": "/foundations/policy-gradient-learning/",
+    "assets": [
+      {
+        "name": "math-baseline-variance-desktop-light.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2205
+      },
+      {
+        "name": "math-baseline-variance-desktop-dark.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2205
+      },
+      {
+        "name": "math-baseline-variance-mobile-light.svg",
+        "width": 320,
+        "height": 515,
+        "bytes": 2215
+      },
+      {
+        "name": "math-baseline-variance-mobile-dark.svg",
+        "width": 320,
+        "height": 515,
+        "bytes": 2215
+      }
+    ]
+  },
+  {
+    "id": "math-dpo-probabilities",
+    "route": "/foundations/preference-learning-dpo/",
+    "assets": [
+      {
+        "name": "math-dpo-probabilities-desktop-light.svg",
+        "width": 800,
+        "height": 500,
+        "bytes": 4582
+      },
+      {
+        "name": "math-dpo-probabilities-desktop-dark.svg",
+        "width": 800,
+        "height": 500,
+        "bytes": 4582
+      },
+      {
+        "name": "math-dpo-probabilities-mobile-light.svg",
+        "width": 320,
+        "height": 500,
+        "bytes": 4611
+      },
+      {
+        "name": "math-dpo-probabilities-mobile-dark.svg",
+        "width": 320,
+        "height": 500,
+        "bytes": 4611
+      }
+    ]
+  },
+  {
+    "id": "math-speculation-mass",
+    "route": "/foundations/speculative-decoding/",
+    "assets": [
+      {
+        "name": "math-speculation-mass-desktop-light.svg",
+        "width": 800,
+        "height": 500,
+        "bytes": 4594
+      },
+      {
+        "name": "math-speculation-mass-desktop-dark.svg",
+        "width": 800,
+        "height": 500,
+        "bytes": 4594
+      },
+      {
+        "name": "math-speculation-mass-mobile-light.svg",
+        "width": 320,
+        "height": 500,
+        "bytes": 4628
+      },
+      {
+        "name": "math-speculation-mass-mobile-dark.svg",
+        "width": 320,
+        "height": 500,
+        "bytes": 4628
+      }
+    ]
+  },
+  {
+    "id": "math-external-state",
+    "route": "/foundations/transformer-computational-limits/",
+    "assets": [
+      {
+        "name": "math-external-state-desktop-light.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 1700
+      },
+      {
+        "name": "math-external-state-desktop-dark.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 1700
+      },
+      {
+        "name": "math-external-state-mobile-light.svg",
+        "width": 320,
+        "height": 375,
+        "bytes": 1806
+      },
+      {
+        "name": "math-external-state-mobile-dark.svg",
+        "width": 320,
+        "height": 375,
+        "bytes": 1806
+      }
+    ]
+  },
+  {
+    "id": "math-reward-observation",
+    "route": "/foundations/verifiable-reward-reasoning/",
+    "assets": [
+      {
+        "name": "math-reward-observation-desktop-light.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2199
+      },
+      {
+        "name": "math-reward-observation-desktop-dark.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2199
+      },
+      {
+        "name": "math-reward-observation-mobile-light.svg",
+        "width": 320,
+        "height": 515,
+        "bytes": 2209
+      },
+      {
+        "name": "math-reward-observation-mobile-dark.svg",
+        "width": 320,
+        "height": 515,
+        "bytes": 2209
+      }
+    ]
+  }
+]

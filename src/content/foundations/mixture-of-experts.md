@@ -9,7 +9,7 @@ status: published
 public: true
 lifecycle: active
 published_at: "2026-11-26"
-last_updated: "2026-11-26"
+last_updated: "2026-12-03"
 tags: [数理基礎, 言語モデル, 第3段階]
 ---
 
@@ -132,6 +132,9 @@ Router自体は全Expertのスコアを計算するので$Ed$を残す。全重�
 例えば$E=4,k=1,d=2,h=3$なら、単一FFNは24、Router込みTop-1は40、全ExpertとRouterは112 FLOPsという人工概算になる。Attention、活性化、重み転送、Top-k費用は含まない。実GPUの高速化率ではない。
 
 分散Expertでは、All-to-All Communication（全相互通信）により、各装置のトークン表現を担当装置へ送り、結果を戻す。送信される実数の数は割当数・$d$・配置に関係し、同じ装置内にあるExpertなら転送条件も異なる。通信待ち、負荷偏り、小バッチでの非効率、全重みのメモリ容量が律速になり得る。学習では逆伝播の通信・勾配・optimizer（重み更新の算法）の状態も加わり、推論ではバッチサイズとトークンごとの割当が影響する。
+
+<figure class="diagram diagram-static" data-visual-enrichment="math-moe-counts"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/math-moe-counts-mobile-light.svg" width="320" height="515"><img class="diagram-light" src="/assets/visual-enrichment/math-moe-counts-desktop-light.svg" width="800" height="300" alt="一トークンが選ぶExpert数と、バッチ全体で利用するExpertの数は異なる。総パラメータの保持、通信、負荷分散も残るため、活性数の削減だけで速度を決めない。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/math-moe-counts-mobile-dark.svg" width="320" height="515"><img class="diagram-dark" src="/assets/visual-enrichment/math-moe-counts-desktop-dark.svg" width="800" height="300" alt="一トークンが選ぶExpert数と、バッチ全体で利用するExpertの数は異なる。総パラメータの保持、通信、負荷分散も残るため、活性数の削減だけで速度を決めない。" loading="lazy" decoding="async"></picture><figcaption>一入力の活性数と、バッチ全体の利用を分ける</figcaption></figure>
+
 
 ## 研究の発展と、この説明の境界
 

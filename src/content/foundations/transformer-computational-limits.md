@@ -9,7 +9,7 @@ status: published
 public: true
 lifecycle: active
 published_at: "2026-11-26"
-last_updated: "2026-11-27"
+last_updated: "2026-12-03"
 tags: [数理基礎, 言語モデル, 第4段階]
 ---
 
@@ -92,6 +92,9 @@ $$
 で求められる。関数合成は結合的なので、隣接する遷移関数を木状に合成できる。この3状態の例のように状態表の大きさが固定され、一回の合成を定数コストとみなせるなら、$n\ge1$ 個の遷移を合成する総演算量は $O(n)$ である。十分な並列演算資源があり、独立した合成を同時に実行できる場合の計算深さは $O(\log n)$ となる。最初の段には $O(n)$ 個の演算器が必要であり、同じ処理を一つの演算器で逐次実行する時間は $O(n)$ である。直列の状態更新も $O(n)$ 演算・$O(n)$ 段であり、木状合成の深さを逐次実行時間と読み替えてはならない。順序の交換はできず、実際に `ab` の最終状態は0、`ba` は2である。
 
 この構成を一層のAttentionで実装できると主張しているわけではない。計算の段数、同時に使う演算、途中状態の保存を区別するための例である。
+
+<figure class="diagram diagram-static" data-visual-enrichment="math-external-state"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/math-external-state-mobile-light.svg" width="320" height="375"><img class="diagram-light" src="/assets/visual-enrichment/math-external-state-desktop-light.svg" width="800" height="300" alt="固定した窓と有限精度で保持できる情報を限定した場合と、中間状態を出力へ書き次の計算で利用する場合では、数える資源が異なる。理論上の計算条件と、実モデルが手順を実行できるかは別に確認する。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/math-external-state-mobile-dark.svg" width="320" height="375"><img class="diagram-dark" src="/assets/visual-enrichment/math-external-state-desktop-dark.svg" width="800" height="300" alt="固定した窓と有限精度で保持できる情報を限定した場合と、中間状態を出力へ書き次の計算で利用する場合では、数える資源が異なる。理論上の計算条件と、実モデルが手順を実行できるかは別に確認する。" loading="lazy" decoding="async"></picture><figcaption>固定窓の制約と、外に書く中間状態を区別する</figcaption></figure>
+
 
 ## 理論上の「上限」と「計算可能」を条件付きで読む
 

@@ -9,7 +9,7 @@ status: published
 public: true
 lifecycle: active
 published_at: "2026-11-26"
-last_updated: "2026-11-26"
+last_updated: "2026-12-03"
 tags: [数理基礎, 第1段階]
 ---
 
@@ -76,6 +76,12 @@ o_1\approx(6.697615,6.604769).
 $$
 
 第2行は逆の重みになり、$o_2\approx(3.302385,13.395231)$ となる。どの値をどれだけ混ぜたかは行ごとに決まる。因果マスクを付けると、第1行は未来の第2位置を読めないため $(1,0)$ の重みとなり、出力は $(10,0)$ になる。数値は説明用の人工例であり、日本語や意味を学習したモデルではない。
+
+<figure class="diagram diagram-static" data-visual-enrichment="attention-matrix"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/attention-matrix-mobile-light.svg" width="320" height="454"><img class="diagram-light" src="/assets/visual-enrichment/attention-matrix-desktop-light.svg" width="880" height="532" alt="本文の人工例Q=K=I2、dk=2、マスクなし。重み行列の第1行は0.669762と0.330238、第2行は逆。濃淡に加え数値と位置で意味を示す。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/attention-matrix-mobile-dark.svg" width="320" height="454"><img class="diagram-dark" src="/assets/visual-enrichment/attention-matrix-desktop-dark.svg" width="880" height="532" alt="本文の人工例Q=K=I2、dk=2、マスクなし。重み行列の第1行は0.669762と0.330238、第2行は逆。濃淡に加え数値と位置で意味を示す。" loading="lazy" decoding="async"></picture><figcaption>行ごとに、混ぜる重みを決める</figcaption></figure>
+
+<figure class="diagram diagram-static" data-visual-enrichment="attention-mixture"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/attention-mixture-mobile-light.svg" width="320" height="510"><img class="diagram-light" src="/assets/visual-enrichment/attention-mixture-desktop-light.svg" width="880" height="510" alt="同じ人工例の第1行。0.669762×(10,0)と0.330238×(0,20)を加え、(6.697615,6.604769)を得る。因果マスク時には(10,0)となる。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/attention-mixture-mobile-dark.svg" width="320" height="510"><img class="diagram-dark" src="/assets/visual-enrichment/attention-mixture-desktop-dark.svg" width="880" height="510" alt="同じ人工例の第1行。0.669762×(10,0)と0.330238×(0,20)を加え、(6.697615,6.604769)を得る。因果マスク時には(10,0)となる。" loading="lazy" decoding="async"></picture><figcaption>重みを使って、Vを混ぜる</figcaption></figure>
+
+
 
 ### 多頭化と位置情報
 

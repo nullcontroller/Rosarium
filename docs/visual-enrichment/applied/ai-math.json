@@ -1,0 +1,20 @@
+[
+  {
+    "file": "src/content/foundations/attention-information-flow.md",
+    "status": "applied",
+    "baselineSha256": "32c32a40399652df16812d1565ab267bd79f9669acbdfdff7c2cf83e78da90b5",
+    "figures": [
+      "attention-matrix",
+      "attention-mixture"
+    ]
+  },
+  {
+    "file": "src/content/foundations/temperature-design.md",
+    "status": "applied",
+    "baselineSha256": "2ba19aacb81abaf9e04f8230de35efd21316a3034ddb7c09ef7b50827246fa8b",
+    "figures": [
+      "temperature-bars",
+      "temperature-entropy"
+    ]
+  }
+]

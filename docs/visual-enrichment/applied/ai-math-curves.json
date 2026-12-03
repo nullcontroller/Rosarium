@@ -1,0 +1,42 @@
+[
+  {
+    "file": "src/content/foundations/language-model-loss.md",
+    "status": "applied",
+    "baselineSha256": "44ecf5d8c6a33db2513c9570e93f8728fceac81330fca9ebec8ffb9831a51b2f",
+    "figures": [
+      "math-negative-log"
+    ]
+  },
+  {
+    "file": "src/content/foundations/hallucination-mechanisms.md",
+    "status": "applied",
+    "baselineSha256": "9067f8c1cdea1203e510f3a0e1c4923566b25a07f012b3d10c89f3be8ea74dc4",
+    "figures": [
+      "math-iid-claims"
+    ]
+  },
+  {
+    "file": "src/content/foundations/test-time-compute-allocation.md",
+    "status": "applied",
+    "baselineSha256": "5f68e3ba56a97068f02030bb70efc965d4114423aca0b781d952d15e736864c8",
+    "figures": [
+      "math-oracle-and-selection"
+    ]
+  },
+  {
+    "file": "src/content/foundations/compute-optimal-scaling.md",
+    "status": "applied",
+    "baselineSha256": "e37c302dcbcb89c0a32f1ab68869fab240a310775dc50663abba5624d6b8e408",
+    "figures": [
+      "math-scaling-slice"
+    ]
+  },
+  {
+    "file": "src/content/foundations/state-space-sequence-models.md",
+    "status": "applied",
+    "baselineSha256": "e33141bb5579114fdb64087a76c279078e23e4fe2276e2d8e169dcdf41852b1e",
+    "figures": [
+      "math-ssm-state"
+    ]
+  }
+]

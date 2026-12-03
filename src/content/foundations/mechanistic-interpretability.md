@@ -9,7 +9,7 @@ status: published
 public: true
 lifecycle: active
 published_at: "2026-11-26"
-last_updated: "2026-11-27"
+last_updated: "2026-12-03"
 tags: [数理基礎, 言語モデル, 第4段階]
 ---
 
@@ -115,6 +115,9 @@ R_S=\frac{M(h^{patch})-M(h^{corr})}{M(h^{clean})-M(h^{corr})}.
 $$
 
 分母が0なら未定義である。この人工例では$u$の置換で1、$v$で0になるが、一般には0未満や1超もあり、確率ではない。さらに、cleanとcorruptedの間にない不自然な内部状態を作る可能性がある。特定の対照・位置・出力についての介入結果を、人間の意思決定全体への因果説明へ拡張しない。
+
+<figure class="diagram diagram-static" data-visual-enrichment="math-correlation-intervention"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/math-correlation-intervention-mobile-light.svg" width="320" height="515"><img class="diagram-light" src="/assets/visual-enrichment/math-correlation-intervention-desktop-light.svg" width="800" height="300" alt="人工モデルM(u,v)=2u−0.5。観測ではuとvが同時に動くが、corrupted=(0,0)からuだけを1へ戻すとlogit1.5、vだけなら−0.5のまま。実モデルの実測ではない。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/math-correlation-intervention-mobile-dark.svg" width="320" height="515"><img class="diagram-dark" src="/assets/visual-enrichment/math-correlation-intervention-desktop-dark.svg" width="800" height="300" alt="人工モデルM(u,v)=2u−0.5。観測ではuとvが同時に動くが、corrupted=(0,0)からuだけを1へ戻すとlogit1.5、vだけなら−0.5のまま。実モデルの実測ではない。" loading="lazy" decoding="async"></picture><figcaption>相関した二要素を、介入で区別する</figcaption></figure>
+
 
 ## 回路を描いた後、説明をどう評価するのか
 

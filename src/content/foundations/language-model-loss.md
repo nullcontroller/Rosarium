@@ -9,7 +9,7 @@ status: published
 public: true
 lifecycle: active
 published_at: "2026-11-26"
-last_updated: "2026-11-26"
+last_updated: "2026-12-03"
 tags: [数理基礎, 第1段階]
 ---
 
@@ -54,6 +54,9 @@ $$
 $$
 
 である。複数系列の予測位置を合計し、$N$ で割るとトークン平均損失になる。系列同士を独立な標本とみなすことは統計的なモデル化である。長さの異なる系列を系列単位で平均する場合は、トークン単位の平均とは重みが異なる。どちらを報告するかも評価条件である。
+
+<figure class="diagram diagram-static" data-visual-enrichment="math-negative-log"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/math-negative-log-mobile-light.svg" width="320" height="520"><img class="diagram-light" src="/assets/visual-enrichment/math-negative-log-desktop-light.svg" width="800" height="520" alt="一位置の損失−ln pを描く。自然対数、0&lt;p≤1。確率0.2なら約1.609、0.8なら約0.223となる本文の人工例。回答の事実性の測定値ではない。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/math-negative-log-mobile-dark.svg" width="320" height="520"><img class="diagram-dark" src="/assets/visual-enrichment/math-negative-log-desktop-dark.svg" width="800" height="520" alt="一位置の損失−ln pを描く。自然対数、0&lt;p≤1。確率0.2なら約1.609、0.8なら約0.223となる本文の人工例。回答の事実性の測定値ではない。" loading="lazy" decoding="async"></picture><figcaption>正解候補へ置く確率が、損失を変える</figcaption></figure>
+
 
 ### 交差エントロピーとKLの関係を導く
 

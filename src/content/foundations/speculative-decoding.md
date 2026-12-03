@@ -9,7 +9,7 @@ status: published
 public: true
 lifecycle: active
 published_at: "2026-11-26"
-last_updated: "2026-11-27"
+last_updated: "2026-12-03"
 tags: [数理基礎, 投機的復号, 第2段階]
 ---
 
@@ -102,6 +102,9 @@ $p=(0.5,0.3,0.2)$、$q=(0.2,0.5,0.3)$ とする。受理率は0.7、不足質量
 検算 `python scripts/math-phase-two/n14_speculation.py` は全経路を列挙して恒等式を確認する。さらに乱数シード20261126、標本数200,000で経験分布を比較する。各確率の絶対誤差許容を0.005とし、Hoeffdingの不等式とunion boundから、3カテゴリのいずれかがこの誤差を超える確率は $6e^{-2n(0.005)^2}\approx0.0002724$ 以下である。これは独立標本という人工実験の条件に対する上界で、実装の正しさを統計検定だけで証明するものではない。
 
 条件付き分布を位置で変える二値・長さ2の例も用意し、先読み2と棄却後の再開を実装した生成分布を、Targetの連鎖律から直接得る4系列の確率と比較する。$p=q$、支持集合が重ならない場合、$q(x)=0$ の端点は全経路の厳密計算で確認する。Python標準ライブラリのみ、解析恒等式の誤差 $10^{-12}$、系列実験100,000本・許容0.008である。
+
+<figure class="diagram diagram-static" data-visual-enrichment="math-speculation-mass"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/math-speculation-mass-mobile-light.svg" width="320" height="500"><img class="diagram-light" src="/assets/visual-enrichment/math-speculation-mass-desktop-light.svg" width="800" height="500" alt="本文の人工分布p=(0.5,0.3,0.2)、q=(0.2,0.5,0.3)。受理質量min(p,q)=(0.2,0.3,0.2)、不足質量(p−q)+=(0.3,0,0)。不足を棄却時の確率0.3で補うと各列でpになる。補正条件付き分布は(1,0,0)。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/math-speculation-mass-mobile-dark.svg" width="320" height="500"><img class="diagram-dark" src="/assets/visual-enrichment/math-speculation-mass-desktop-dark.svg" width="800" height="500" alt="本文の人工分布p=(0.5,0.3,0.2)、q=(0.2,0.5,0.3)。受理質量min(p,q)=(0.2,0.3,0.2)、不足質量(p−q)+=(0.3,0,0)。不足を棄却時の確率0.3で補うと各列でpになる。補正条件付き分布は(1,0,0)。" loading="lazy" decoding="async"></picture><figcaption>受理の質量と不足を足し、目標の分布へ戻す</figcaption></figure>
+
 
 ## 受理率から期待生成数を求める
 

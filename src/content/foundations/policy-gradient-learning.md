@@ -9,7 +9,7 @@ status: published
 public: true
 lifecycle: active
 published_at: "2026-11-26"
-last_updated: "2026-11-26"
+last_updated: "2026-12-03"
 tags: [数理基礎, 強化学習, 第2段階]
 ---
 
@@ -190,6 +190,9 @@ $$
 |同じ分散、$b=0.5$|0|この対称な一手問題に限る|
 
 分散0という結果を多段の強化学習へ一般化してはいけない。検算スクリプト `python scripts/math-phase-two/n03_policy.py` は、解析式、全行動の列挙、有限差分、反復更新を比較する。乱数を使わず、許容絶対誤差は勾配で $10^{-8}$。20回の期待勾配更新を記録するが、実モデルの学習曲線ではない。
+
+<figure class="diagram diagram-static" data-visual-enrichment="math-baseline-variance"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/math-baseline-variance-mobile-light.svg" width="320" height="515"><img class="diagram-light" src="/assets/visual-enrichment/math-baseline-variance-desktop-light.svg" width="800" height="300" alt="本文の対称な一状態一手の人工例。初期p=0.5、報酬は行動1で1、0で0。期待勾配は0.25、b=0の推定分散は0.0625、b=0.5では0。多段学習の一般結果ではない。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/math-baseline-variance-mobile-dark.svg" width="320" height="515"><img class="diagram-dark" src="/assets/visual-enrichment/math-baseline-variance-desktop-dark.svg" width="800" height="300" alt="本文の対称な一状態一手の人工例。初期p=0.5、報酬は行動1で1、0で0。期待勾配は0.25、b=0の推定分散は0.0625、b=0.5では0。多段学習の一般結果ではない。" loading="lazy" decoding="async"></picture><figcaption>同じ期待勾配でも、推定の揺れは変わる</figcaption></figure>
+
 
 ## 言語モデルへの対応と限界
 

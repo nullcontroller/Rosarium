@@ -9,7 +9,7 @@ status: published
 public: true
 lifecycle: active
 published_at: "2026-11-26"
-last_updated: "2026-11-26"
+last_updated: "2026-12-03"
 tags: [数理基礎, RLVR, 第2段階]
 ---
 
@@ -36,6 +36,9 @@ RLVR（Reinforcement Learning with Verifiable Rewards）は、例えば正解照
 |選好に基づく報酬|人が好む相対評価|事実性や形式的正当性との一致は別に確認|
 
 途中過程を採点するモデルを使ったからといって、全過程が機械的に検証可能になるわけではない。最終解だけが合えば報酬1となる仕組みは、正しい説明過程そのものを保証しない。
+
+<figure class="diagram diagram-static" data-visual-enrichment="math-reward-observation"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/math-reward-observation-mobile-light.svg" width="320" height="515"><img class="diagram-light" src="/assets/visual-enrichment/math-reward-observation-desktop-light.svg" width="800" height="300" alt="結果報酬は最終回答や実行結果、過程報酬は途中段階、選好報酬は人が好む相対評価を見る。採点条件とその限界を区別し、検証器自体の不備も評価する。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/math-reward-observation-mobile-dark.svg" width="320" height="515"><img class="diagram-dark" src="/assets/visual-enrichment/math-reward-observation-desktop-dark.svg" width="800" height="300" alt="結果報酬は最終回答や実行結果、過程報酬は途中段階、選好報酬は人が好む相対評価を見る。採点条件とその限界を区別し、検証器自体の不備も評価する。" loading="lazy" decoding="async"></picture><figcaption>どこを採点するかで、学習信号の意味が変わる</figcaption></figure>
+
 
 ## GRPOのグループ評価
 

@@ -9,7 +9,7 @@ status: published
 public: true
 lifecycle: active
 published_at: "2026-11-26"
-last_updated: "2026-11-27"
+last_updated: "2026-12-03"
 tags: [数理基礎, 言語モデル, 第3段階]
 ---
 
@@ -61,6 +61,9 @@ a_j=\frac{\exp(q^\top k_j/\sqrt{d_k})}{\sum_{r\in J}\exp(q^\top k_r/\sqrt{d_k})}
 $$
 
 $J$は因果マスクで許された参照位置の空でない集合である。例のトークンも$J$へ入り得る。これは文脈へアクセスする計算であり、重みの値だけから「規則を理解した」「最も重要な例を特定した」と結論することはできない。複数層での表現変換も必要になる。
+
+<figure class="diagram diagram-static" data-visual-enrichment="math-icl-conditioning"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/math-icl-conditioning-mobile-light.svg" width="320" height="375"><img class="diagram-light" src="/assets/visual-enrichment/math-icl-conditioning-desktop-light.svg" width="800" height="300" alt="ICLでは推論時の文脈に例を加えて生成を条件付ける。学習でパラメータを更新することとは異なる。潜在タスクのベイズ更新は本文の説明モデルであり、実装内部の断定ではない。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/math-icl-conditioning-mobile-dark.svg" width="320" height="375"><img class="diagram-dark" src="/assets/visual-enrichment/math-icl-conditioning-desktop-dark.svg" width="800" height="300" alt="ICLでは推論時の文脈に例を加えて生成を条件付ける。学習でパラメータを更新することとは異なる。潜在タスクのベイズ更新は本文の説明モデルであり、実装内部の断定ではない。" loading="lazy" decoding="async"></picture><figcaption>入力例で条件を変えることと、重みの更新を分ける</figcaption></figure>
+
 
 ## 潜在タスクを推定する、という説明モデル
 

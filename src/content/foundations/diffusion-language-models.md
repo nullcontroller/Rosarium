@@ -9,7 +9,7 @@ status: published
 public: true
 lifecycle: active
 published_at: "2026-11-26"
-last_updated: "2026-11-26"
+last_updated: "2026-12-03"
 tags: [数理基礎, 言語モデル, 第3段階]
 ---
 
@@ -84,6 +84,9 @@ q(x_t^i=b\mid x_0^i=a)
 $$
 
 前の時刻まで残る確率へ$1-\beta_t$を掛ければ帰納的に導ける。全系列の順方向遷移確率は、各位置の遷移確率の積である（行列として表すなら位置ごとの行列のKronecker積になる）。[D3PM](https://arxiv.org/html/2107.03006v3)は、吸収型を含む離散状態での設計を扱う。語彙番号へガウスノイズをそのまま足しているのではない。
+
+<figure class="diagram diagram-static" data-visual-enrichment="math-mask-process"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/math-mask-process-mobile-light.svg" width="320" height="610"><img class="diagram-light" src="/assets/visual-enrichment/math-mask-process-desktop-light.svg" width="800" height="610" alt="A・B・Cを三位置へ置いた模式図。順方向の一つの実現例としてマスクを増やし、逆方向はモデルが候補を生成する処理として区別する。元の列を必ず復元する保証や、実モデルのサンプリング結果ではない。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/math-mask-process-mobile-dark.svg" width="320" height="610"><img class="diagram-dark" src="/assets/visual-enrichment/math-mask-process-desktop-dark.svg" width="800" height="610" alt="A・B・Cを三位置へ置いた模式図。順方向の一つの実現例としてマスクを増やし、逆方向はモデルが候補を生成する処理として区別する。元の列を必ず復元する保証や、実モデルのサンプリング結果ではない。" loading="lazy" decoding="async"></picture><figcaption>内容をマスクし、手掛かりから復元候補を作る</figcaption></figure>
+
 
 ## 何を手掛かりに逆方向へ戻すのか
 

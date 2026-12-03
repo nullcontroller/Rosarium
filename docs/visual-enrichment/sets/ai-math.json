@@ -1,0 +1,46 @@
+[
+  {
+    "id": "attention-matrix",
+    "route": "/foundations/attention-information-flow/",
+    "source": "src/content/foundations/attention-information-flow.md",
+    "afterHeading": "2位置の計算を手で追う",
+    "title": "行ごとに、混ぜる重みを決める",
+    "alt": "本文の人工例Q=K=I2、dk=2、マスクなし。重み行列の第1行は0.669762と0.330238、第2行は逆。濃淡に加え数値と位置で意味を示す。",
+    "assetMode": "authored",
+    "kind": "authored",
+    "nodes": []
+  },
+  {
+    "id": "attention-mixture",
+    "route": "/foundations/attention-information-flow/",
+    "source": "src/content/foundations/attention-information-flow.md",
+    "afterHeading": "2位置の計算を手で追う",
+    "title": "重みを使って、Vを混ぜる",
+    "alt": "同じ人工例の第1行。0.669762×(10,0)と0.330238×(0,20)を加え、(6.697615,6.604769)を得る。因果マスク時には(10,0)となる。",
+    "assetMode": "authored",
+    "kind": "authored",
+    "nodes": []
+  },
+  {
+    "id": "temperature-bars",
+    "route": "/foundations/temperature-design/",
+    "source": "src/content/foundations/temperature-design.md",
+    "afterHeading": "Temperatureは候補の順位ではなく、確率差を変える",
+    "title": "同じスコアから、異なる確率分布へ",
+    "alt": "本文の人工logit z=(2,1,0)を固定した確率。Temperature0.5、1、2を比較。候補の順位は同じまま確率差が変わる。",
+    "assetMode": "authored",
+    "kind": "authored",
+    "nodes": []
+  },
+  {
+    "id": "temperature-entropy",
+    "route": "/foundations/temperature-design/",
+    "source": "src/content/foundations/temperature-design.md",
+    "afterHeading": "エントロピーで分布の広がりを見る",
+    "title": "分布の広がりをエントロピーで見る",
+    "alt": "本文と同じ有限固定logitと正のTを使う。自然対数でH=-Σp log p。T=0.2から3の計算値を描く。知識量や回答の正しさのグラフではない。",
+    "assetMode": "authored",
+    "kind": "authored",
+    "nodes": []
+  }
+]
