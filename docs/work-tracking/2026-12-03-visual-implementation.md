@@ -104,3 +104,10 @@ PWA隔離試験のscripts/preview-switchable.py と test-visual-pwa-update.mjs�
 成果物の正本はdocs/visual-enrichment/FINAL-REVIEW.md、final-inventory、source-diagram-traceability、existing-candidate-dispositions、performance-final、public-safety-audit、staging-result。古い途中ログを最終合格証跡と混同しない。
 
 本番未反映。残件は著者の最終図解・デザイン・PNG資材移管レビューと本番公開承認。物理端末/全ブラウザー/フィールドCWVを成功と報告しない。用語候補・依存更新・MCP・金融情報外部連携原稿改訂は混在させていない。
+
+
+## 最終提出状態
+
+実装コミット ec51f3b773a19bd34fee6a6da905c36942507aaf。最終再実行 check/test/build/review 全0、241件成功。指定名の最終レビューZIPをreview-artifacts直下に作成、CRC確認済み・実記事スクリーンショット2436枚。私設8453表示40条件成功、Pagefind実取得14結果確認。専用ブランチpushは自動承認レビューで内部資料の外部送信承認/公開範囲未確認を理由に拒否され未実行。GitHub pushと本番公開は別々の承認事項。ZIP提出・ステージングは完了。最終ZIPのハッシュ/容量はartifactのfinal-package.json。
+
+著者から『コミットしてレビューできる状態にして、マージはダメ』との指示を受領。既存GitHubリポジトリの専用レビュー用ブランチで共有し、masterへのマージ・本番反映・自動マージ設定は行わない。実装コミットとZIPの対応は上記のまま維持する。
