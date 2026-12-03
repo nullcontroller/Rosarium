@@ -1,7 +1,7 @@
 from pathlib import Path
 import json,subprocess,zipfile,hashlib,datetime
 W=Path.cwd(); A=W.parent/'review-artifacts/visual-enrichment-implementation-20261203';out=A.parent/'Rosarium-visual-enrichment-final-review-20261203.zip';D=Path('docs/visual-enrichment');B='fee37ff1142140f82816cd207e35bf9ab24049c7';head=subprocess.check_output(['git','rev-parse','HEAD']).decode().strip()
-exits=json.loads((A/'release-exits.json').read_text(encoding='utf8-sig'));assert all(v==0 for v in exits.values()) and len(exits)==4,exits
+exits=json.loads((A/'release-exits.json').read_text(encoding='utf-8-sig'));assert all(v==0 for v in exits.values()) and len(exits)==4,exits
 inv=json.loads((D/'final-inventory.json').read_text(encoding='utf8'));stg=json.loads((D/'staging-result.json').read_text(encoding='utf8'));display=json.loads((D/'display-acceptance-summary.json').read_text(encoding='utf8'));assert sum(r['conditions'] for r in display)==756 and all(r['failures']==0 for r in display)
 assert json.loads((D/'public-safety-audit.json').read_text(encoding='utf8'))['pass']
 files={p for p in subprocess.check_output(['git','diff','--name-only',B,head,'-z']).decode().split('\0') if p and Path(p).is_file()};files|={r['source'] for r in inv['rows'] if r.get('source') and Path(r['source']).is_file()};files|={str(p).replace('\\','/') for p in D.rglob('*') if p.is_file()};files.discard('docs/work-tracking/2026-12-03-asset-security-design.md');files.discard('docs/toc-audit.md')
@@ -22,4 +22,5 @@ with zipfile.ZipFile(out) as z:
  assert z.testzip() is None;assert len(z.namelist())==len(set(z.namelist()));assert len([n for n in z.namelist() if n.startswith('evidence/accepted-pages-') and n.endswith('.png')])==2436
 result={'file':str(out),'bytes':out.stat().st_size,'sha256':hashlib.sha256(out.read_bytes()).hexdigest(),'implementationCommit':head,'validatedZipCrc':True}
 (A/'final-package.json').write_text(json.dumps(result,indent=2),encoding='utf8');print(json.dumps(result,indent=2))
+
 
