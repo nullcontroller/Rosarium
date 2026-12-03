@@ -128,10 +128,10 @@ const bookNavigation = series.length
   headings={headings.filter((heading) => content.body.includes(`id="${heading.slug}"`)).map((heading) => ({ ...heading, text: heading.text.replace("Related Design Principles", "関連する設計原則").replace("Related Design", "関連する設計") }))}
   bookNavigation={bookNavigation}
 >
-  {content.body.includes('editorial-figure') && <link slot="head" rel="stylesheet" href={`${base}/diagrams/editorial/figures.css`} />}
+  {(content.body.includes('editorial-figure') || content.body.includes('/diagrams/')) && <link slot="head" rel="stylesheet" href={`${base}/diagrams/editorial/figures.css`} />}
   {d.layer === "reference" && <ReferenceSearch />}
   {d.status === "draft" && <p class="meta" role="note">レビュー用初稿：内容・公開可否は所有者の確認前です。</p>}
-  <article id={d.layer === "reference" ? "reference-main-browse" : undefined} data-lifecycle={d.lifecycle} data-archive-kind={getArchiveGroup(entry)} data-pagefind-body>
+  <article data-editorial-reviewed={content.body.includes('editorial-figure') || undefined} id={d.layer === "reference" ? "reference-main-browse" : undefined} data-lifecycle={d.lifecycle} data-archive-kind={getArchiveGroup(entry)} data-pagefind-body>
     <header class="document-header">
       <DesignArea id={entry.id} />
       <p class="eyebrow" hidden={!!designAreaFor(entry.id)}>

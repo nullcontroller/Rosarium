@@ -1,0 +1,2765 @@
+{
+  "baseline": "8dbd326c980ae4c703aa294d0c5f056ce702f3c9",
+  "manuscripts": [
+    {
+      "file": "src/content/architecture/agents-tools-and-workflows.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/architecture/change-and-reevaluation.md",
+      "changed": true,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/architecture/cost-latency-routing.md",
+      "changed": true,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/architecture/observability-and-slo.md",
+      "changed": true,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/architecture/prompts-as-interfaces.md",
+      "changed": true,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/architecture/reference-architecture.md",
+      "changed": true,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/architecture/requirements-to-system-method.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/architecture/security-threat-modeling.md",
+      "changed": true,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/career/overview.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/cases/ai-development-management.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/cases/ai-technical-investigation.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/cases/ai-technical-investigation/background.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/cases/ai-technical-investigation/crash-resolution.md",
+      "changed": true,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/cases/ai-technical-investigation/findings-and-evaluation.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/cases/ai-technical-investigation/initial-investigation.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/cases/ai-technical-investigation/investigation-input.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/cases/ai-technical-investigation/investigation-principles.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/cases/ai-technical-investigation/investigation-scope.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/cases/ai-technical-investigation/memory-leak-investigation.md",
+      "changed": true,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/cases/ai-technical-investigation/reusable-method.md",
+      "changed": true,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/cases/ai-technical-investigation/shared-library-investigation.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/cases/asset-management-app-a-architecture.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/cases/asset-management-app-a-architecture/architecture.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/cases/asset-management-app-a-architecture/backup-and-recovery.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/cases/asset-management-app-a-architecture/cashflow-and-input.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/cases/asset-management-app-a-architecture/development-management.md",
+      "changed": true,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/cases/asset-management-app-a-architecture/market-data.md",
+      "changed": true,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/cases/asset-management-app-a-architecture/requirements.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/cases/asset-management-app-a-architecture/review-and-quality.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/cases/customer-support-ai-dx.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/cases/customer-support-ai-dx/customer-experience.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/cases/customer-support-ai-dx/design-principles.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/cases/customer-support-ai-dx/executive-summary.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/cases/customer-support-ai-dx/human-handoff.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/cases/customer-support-ai-dx/knowledge-design.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/cases/customer-support-ai-dx/poc-effect-evaluation.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/cases/customer-support-ai-dx/poc-evaluation.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/cases/customer-support-ai-dx/poc-metadata-improvement.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/cases/customer-support-ai-dx/responsibility-boundary.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/cases/customer-support-ai-dx/stopping-conditions.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/cases/customer-support-ai-dx/why-ai.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/cases/design-studies.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/cases/design-studies/data-migration.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/cases/design-studies/document-lifecycle.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/cases/design-studies/inquiry-analysis.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/cases/design-studies/metadata-batch.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/cases/design-studies/qualification-testing.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/cases/design-studies/rag-security.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/cases/specification-debt-review.md",
+      "changed": true,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/cases/system-understanding.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/cases/system-understanding/connecting-ui-and-internals.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/cases/system-understanding/human-and-ai-knowledge.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/cases/system-understanding/project-structure.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/cases/system-understanding/qa-case-study-revisited.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/cases/system-understanding/qa-case-study.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/cases/system-understanding/qa-evaluation.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/cases/system-understanding/qa-operations.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/cases/system-understanding/rag-implementation.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/cases/system-understanding/rag-improvement.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/cases/system-understanding/recovering-code-structure.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/cases/system-understanding/system-understanding-problems.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/cases/system-understanding/visualizing-process-flows.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/cases/three-ai-maintenance.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/cases/three-ai-maintenance/code-generation-and-unit-tests.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/cases/three-ai-maintenance/cryptography-and-failure-modes.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/cases/three-ai-maintenance/implementation-design.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/cases/three-ai-maintenance/results-and-reflections.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/cases/three-ai-maintenance/reviewable-specifications.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/cases/three-ai-maintenance/sharing-current-specifications.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/cases/three-ai-maintenance/structuring-failure-handling.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/cases/understanding-systems-as-capability.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/essays/ai-adoption-success-and-value.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/essays/ai-capability-and-organization.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/essays/ai-career-market.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/essays/ai-case-sharing-and-judgment.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/essays/ai-essence.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/essays/ai-intellectual-collaboration.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/essays/ai-investment-value-cost-evolution.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/essays/ai-operation-management-improvement.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/essays/ai-roles-beyond-fde.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/essays/ai-use-and-operation.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/essays/ai-verification-cost-and-learning.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/essays/dx-and-value.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/essays/from-ai-efficiency-to-value.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/essays/it-strategy-and-not-building.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/essays/legacy-change-and-retirement.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/essays/model-competition-and-ecosystems.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/essays/rethink-work-before-ai.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/essays/trust-in-ai-generated-content.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/essays/what-not-to-build-with-ai.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/evaluation-hitl/code-evaluation-acceptance.md",
+      "changed": true,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/evaluation-hitl/customer-support-qa-poc.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/evaluation-hitl/datasets-and-regression.md",
+      "changed": true,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/evaluation-hitl/human-review-capability.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/evaluation-hitl/qa-evaluation.md",
+      "changed": true,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/evaluation-hitl/responsibility-and-hitl.md",
+      "changed": true,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/foundations/ai-business-design.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/foundations/ai-business-design/asking-versus-delegating.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/foundations/ai-business-design/delegation-and-responsibility.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/foundations/ai-business-design/evaluating-business-efficiency.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/foundations/ai-business-design/explainable-delegation.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/foundations/ai-business-design/human-judgment-capability.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/foundations/answer-scope.md",
+      "changed": true,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/foundations/applicability-and-delegation.md",
+      "changed": true,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/foundations/attention-efficiency.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/foundations/attention-information-flow.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/foundations/compute-optimal-scaling.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/foundations/conditional-probability.md",
+      "changed": true,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/foundations/design-system-overview.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/foundations/diffusion-language-models.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/foundations/generation-and-acceptance.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/foundations/glossary.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/foundations/guardrail-models.md",
+      "changed": true,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/foundations/hallucination-mechanisms.md",
+      "changed": true,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/foundations/in-context-learning.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/foundations/language-model-loss.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/foundations/layered-hallucination-controls.md",
+      "changed": true,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/foundations/llm-as-probabilistic-model.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/foundations/mechanistic-interpretability.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/foundations/mixture-of-experts.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/foundations/neural-symbolic-proof.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/foundations/policy-gradient-learning.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/foundations/preference-learning-dpo.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/foundations/speculative-decoding.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/foundations/state-space-sequence-models.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/foundations/temperature-design.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/foundations/test-time-compute-allocation.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/foundations/transformer-computational-limits.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/foundations/verifiable-reward-reasoning.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/foundations/wiki-overview.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/knowledge-context/context-before-model-performance.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/knowledge-context/human-and-ai-documentation.md",
+      "changed": true,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/knowledge-context/instruction-knowledge-evidence.md",
+      "changed": true,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/knowledge-context/prompt-failure-modes.md",
+      "changed": true,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/knowledge-context/prompt-structure.md",
+      "changed": true,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/knowledge-context/qa-behavior-constraints.md",
+      "changed": true,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/knowledge-context/qa-operations.md",
+      "changed": true,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/practices/adoption-governance.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/practices/ai-adoption-and-effective-use.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/practices/ai-education-principles.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/practices/education-and-capability.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/practices/transferring-ai-practices.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/practices/transferring-practices.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/reference/evaluation-metrics.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/reference/glossary.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/reference/mathematical-reference.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/reference/responsibility-state-model.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/software-engineering/ai-design-assistance.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/software-engineering/ai-driven-development.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/software-engineering/ai-technical-investigation-design.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/software-engineering/code-generation-and-work-design.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/software-engineering/code-generation-boundaries.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/software-engineering/code-generation-models.md",
+      "changed": true,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/software-engineering/code-maintenance-context.md",
+      "changed": true,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/software-engineering/development-workflow.md",
+      "changed": true,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/software-engineering/engineering-judgment-in-ai-code-review.md",
+      "changed": false,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    },
+    {
+      "file": "src/content/software-engineering/multi-ai-orchestration.md",
+      "changed": true,
+      "firstPublicationPreserved": true,
+      "mathAndCodePreserved": true,
+      "externalReferencesPreserved": true
+    }
+  ],
+  "nativeGeometry": [
+    {
+      "file": "public/diagrams/ai-development-management/bottleneck-dark.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "判断をどこへ集めるか"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/ai-development-management/bottleneck-light.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "判断をどこへ集めるか"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/ai-math-connections/lm-policy-dark.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "回答を作る処理と学習の更新"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/ai-math-connections/lm-policy-light.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "回答を作る処理と学習の更新"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/ai-math-connections/lm-scaling-dark.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "LLMの学習と利用へ予算を配る"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/ai-math-connections/lm-scaling-light.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "LLMの学習と利用へ予算を配る"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/asset-management-app-a-architecture/development-cycle-dark.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "開発サイクルと役割分担"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/asset-management-app-a-architecture/development-cycle-light.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "開発サイクルと役割分担"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/asset-management-app-a-architecture/monthly-backup-dark.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "月末バックアップ"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/asset-management-app-a-architecture/monthly-backup-light.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "月末バックアップ"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/asset-management-app-a-architecture/monthly-input-dark.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "月末の入力業務"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/asset-management-app-a-architecture/monthly-input-light.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "月末の入力業務"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/asset-management-app-a-architecture/scope-dark.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "対応範囲の決定"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/asset-management-app-a-architecture/scope-light.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "対応範囲の決定"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/investigation/architecture-dark.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "構成と担当範囲（概念図）"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/investigation/architecture-light.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "構成と担当範囲（概念図）"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/investigation/handoff-dark.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "証拠と候補の引継ぎ"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/investigation/handoff-light.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "証拠と候補の引継ぎ"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/investigation/input-dark.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "情報と依頼作業の見直し"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/investigation/input-light.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "情報と依頼作業の見直し"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/investigation/leak-investigation-dark.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "残存リークの仮説検証"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/investigation/leak-investigation-light.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "残存リークの仮説検証"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/investigation/lock-paths-dark.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "終了経路の比較（概念図）"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/investigation/lock-paths-light.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "終了経路の比較（概念図）"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/investigation/method-dark.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "結果から調査方針へ戻る"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/investigation/method-light.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "結果から調査方針へ戻る"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/investigation/scope-comparison-dark.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "初期調査と再調査の範囲"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/investigation/scope-comparison-light.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "初期調査と再調査の範囲"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/investigation/scope-dark.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "初期調査範囲の選択"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/investigation/scope-light.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "初期調査範囲の選択"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/investigation/separate-problems-dark.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "問題と修正結果を分ける"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/investigation/separate-problems-light.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "問題と修正結果を分ける"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/investigation/swimlanes-dark.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "三段階の調査スイムレーン"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/investigation/swimlanes-light.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "三段階の調査スイムレーン"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/investigation/variable-management-dark.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "変数管理方式の変化（概念図）",
+        "著者自身の原因確定・修正ではない",
+        "実クラス名・変数名・コードは非掲載",
+        "残存リークの原因を示す図ではない"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/investigation/variable-management-light.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "変数管理方式の変化（概念図）",
+        "著者自身の原因確定・修正ではない",
+        "実クラス名・変数名・コードは非掲載",
+        "残存リークの原因を示す図ではない"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/investigation/version-diff-dark.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "正常版・異常版から候補を調べる"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/investigation/version-diff-light.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "正常版・異常版から候補を調べる"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/math-phase-four/computation-contract-dark.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "どの計算条件を比べるか"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/math-phase-four/computation-contract-light.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "どの計算条件を比べるか"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/math-phase-four/interpretation-flow-dark.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "内部を観測し、介入で確かめる"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/math-phase-four/interpretation-flow-light.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "内部を観測し、介入で確かめる"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/math-phase-four/patching-comparison-dark.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "相関と介入の効果を分ける"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/math-phase-four/patching-comparison-light.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "相関と介入の効果を分ける"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/math-phase-four/proof-pipeline-dark.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "生成と検査の責務を分ける"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/math-phase-four/proof-pipeline-light.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "生成と検査の責務を分ける"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/math-phase-four/proof-steps-dark.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "既に得られた式から次へ進む"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/math-phase-four/proof-steps-light.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "既に得られた式から次へ進む"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/math-phase-four/state-composition-dark.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "3状態を、入力順に更新する"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/math-phase-four/state-composition-light.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "3状態を、入力順に更新する"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/math-phase-one/attention-dark.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "注意機構の情報の流れ"
+      ],
+      "svgTitlePreserved": false,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/math-phase-one/attention-light.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "注意機構の情報の流れ"
+      ],
+      "svgTitlePreserved": false,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/math-phase-one/conditioning-dark.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "確率式と実装の範囲"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/math-phase-one/conditioning-light.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "確率式と実装の範囲"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/math-phase-one/efficiency-dark.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "巨大な中間行列を保存しない"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/math-phase-one/efficiency-light.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "巨大な中間行列を保存しない"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/math-phase-one/guardrail-dark.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "許容集合と受理集合を分ける"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/math-phase-one/guardrail-light.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "許容集合と受理集合を分ける"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/math-phase-one/loss-dark.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "損失を小さくする計算"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/math-phase-one/loss-light.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "損失を小さくする計算"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/math-phase-one/search-dark.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "候補を作ることと選ぶこと"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/math-phase-one/search-light.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "候補を作ることと選ぶこと"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/math-phase-one/truth-dark.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "学習と真偽の基準"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/math-phase-one/truth-light.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "学習と真偽の基準"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/math-phase-three/diffusion-generation-dark.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "文章を確定する順序を変える"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/math-phase-three/diffusion-generation-light.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "文章を確定する順序を変える"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/math-phase-three/diffusion-mask-dark.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "マスクして壊し、逆確率で戻す"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/math-phase-three/diffusion-mask-light.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "マスクして壊し、逆確率で戻す"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/math-phase-three/icl-context-dark.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "例示を入力へ、重みは固定"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/math-phase-three/icl-context-light.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "例示を入力へ、重みは固定"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/math-phase-three/icl-posterior-dark.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "例示で変わる、タスクAの確率"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/math-phase-three/icl-posterior-light.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "例示で変わる、タスクAの確率"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/math-phase-three/moe-load-dark.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "4トークンの割当を比較する"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/math-phase-three/moe-load-light.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "4トークンの割当を比較する"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/math-phase-three/moe-routing-dark.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "共通のFFNと選択したエキスパート"
+      ],
+      "svgTitlePreserved": false,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/math-phase-three/moe-routing-light.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "共通のFFNと選択したエキスパート"
+      ],
+      "svgTitlePreserved": false,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/math-phase-three/ssm-memory-dark.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "一入力の寄与はどう残るか"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/math-phase-three/ssm-memory-light.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "一入力の寄与はどう残るか"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/math-phase-three/ssm-structure-dark.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "過去を参照するか、集約するか"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/math-phase-three/ssm-structure-light.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "過去を参照するか、集約するか"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/math-phase-two/policy-clip-dark.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "PPO：単項のクリップ目的"
+      ],
+      "svgTitlePreserved": false,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/math-phase-two/policy-clip-light.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "PPO：単項のクリップ目的"
+      ],
+      "svgTitlePreserved": false,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/math-phase-two/policy-dark.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "報酬から方策更新へ"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/math-phase-two/policy-light.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "報酬から方策更新へ"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/math-phase-two/preference-dark.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "同じ比較から、二つの学習経路"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/math-phase-two/preference-light.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "同じ比較から、二つの学習経路"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/math-phase-two/rlvr-dark.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "グループを使った報酬評価"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/math-phase-two/rlvr-light.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "グループを使った報酬評価"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/math-phase-two/scaling-dark.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/math-phase-two/scaling-light.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/math-phase-two/speculation-dark.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "受理と補正で分布を保存"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/math-phase-two/speculation-light.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "受理と補正で分布を保存"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/spec-reference/architecture-dark.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "採用したレビュー方式（概念図）"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/spec-reference/architecture-light.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "採用したレビュー方式（概念図）"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/spec-reference/comparison-dark.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "三つの参照方式（模式図）"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    },
+    {
+      "file": "public/diagrams/spec-reference/comparison-light.svg",
+      "pathsAndLinesPreserved": true,
+      "removedVisibleLabels": [
+        "三つの参照方式（模式図）"
+      ],
+      "svgTitlePreserved": true,
+      "svgDescriptionPreserved": true
+    }
+  ],
+  "anchors": [
+    {
+      "route": "/",
+      "missing": [],
+      "baselineCount": 19,
+      "currentCount": 19
+    },
+    {
+      "route": "/about/",
+      "missing": [],
+      "baselineCount": 19,
+      "currentCount": 19
+    },
+    {
+      "route": "/ai/",
+      "missing": [],
+      "baselineCount": 23,
+      "currentCount": 23
+    },
+    {
+      "route": "/architecture/change-and-reevaluation/",
+      "missing": [],
+      "baselineCount": 43,
+      "currentCount": 43
+    },
+    {
+      "route": "/architecture/cost-latency-routing/",
+      "missing": [],
+      "baselineCount": 37,
+      "currentCount": 37
+    },
+    {
+      "route": "/architecture/observability-and-slo/",
+      "missing": [],
+      "baselineCount": 32,
+      "currentCount": 32
+    },
+    {
+      "route": "/architecture/prompts-as-interfaces/",
+      "missing": [],
+      "baselineCount": 46,
+      "currentCount": 46
+    },
+    {
+      "route": "/architecture/reference-architecture/",
+      "missing": [],
+      "baselineCount": 41,
+      "currentCount": 41
+    },
+    {
+      "route": "/architecture/requirements-to-system-method/",
+      "missing": [],
+      "baselineCount": 25,
+      "currentCount": 25
+    },
+    {
+      "route": "/architecture/security-threat-modeling/",
+      "missing": [],
+      "baselineCount": 28,
+      "currentCount": 28
+    },
+    {
+      "route": "/career/",
+      "missing": [],
+      "baselineCount": 28,
+      "currentCount": 28
+    },
+    {
+      "route": "/cases/",
+      "missing": [],
+      "baselineCount": 25,
+      "currentCount": 25
+    },
+    {
+      "route": "/cases/ai-technical-investigation/",
+      "missing": [],
+      "baselineCount": 19,
+      "currentCount": 19
+    },
+    {
+      "route": "/cases/ai-technical-investigation/background/",
+      "missing": [],
+      "baselineCount": 22,
+      "currentCount": 22
+    },
+    {
+      "route": "/cases/ai-technical-investigation/crash-resolution/",
+      "missing": [],
+      "baselineCount": 26,
+      "currentCount": 26
+    },
+    {
+      "route": "/cases/ai-technical-investigation/findings-and-evaluation/",
+      "missing": [],
+      "baselineCount": 20,
+      "currentCount": 20
+    },
+    {
+      "route": "/cases/ai-technical-investigation/initial-investigation/",
+      "missing": [],
+      "baselineCount": 27,
+      "currentCount": 27
+    },
+    {
+      "route": "/cases/ai-technical-investigation/investigation-input/",
+      "missing": [],
+      "baselineCount": 21,
+      "currentCount": 21
+    },
+    {
+      "route": "/cases/ai-technical-investigation/investigation-scope/",
+      "missing": [],
+      "baselineCount": 22,
+      "currentCount": 22
+    },
+    {
+      "route": "/cases/ai-technical-investigation/memory-leak-investigation/",
+      "missing": [],
+      "baselineCount": 31,
+      "currentCount": 31
+    },
+    {
+      "route": "/cases/ai-technical-investigation/reusable-method/",
+      "missing": [],
+      "baselineCount": 32,
+      "currentCount": 32
+    },
+    {
+      "route": "/cases/ai-technical-investigation/shared-library-investigation/",
+      "missing": [],
+      "baselineCount": 26,
+      "currentCount": 26
+    },
+    {
+      "route": "/cases/asset-management-app-a-architecture/",
+      "missing": [],
+      "baselineCount": 18,
+      "currentCount": 18
+    },
+    {
+      "route": "/cases/asset-management-app-a-architecture/architecture/",
+      "missing": [],
+      "baselineCount": 21,
+      "currentCount": 21
+    },
+    {
+      "route": "/cases/asset-management-app-a-architecture/backup-and-recovery/",
+      "missing": [],
+      "baselineCount": 20,
+      "currentCount": 20
+    },
+    {
+      "route": "/cases/asset-management-app-a-architecture/cashflow-and-input/",
+      "missing": [],
+      "baselineCount": 21,
+      "currentCount": 21
+    },
+    {
+      "route": "/cases/asset-management-app-a-architecture/development-management/",
+      "missing": [],
+      "baselineCount": 22,
+      "currentCount": 22
+    },
+    {
+      "route": "/cases/asset-management-app-a-architecture/market-data/",
+      "missing": [],
+      "baselineCount": 21,
+      "currentCount": 21
+    },
+    {
+      "route": "/cases/asset-management-app-a-architecture/requirements/",
+      "missing": [],
+      "baselineCount": 27,
+      "currentCount": 27
+    },
+    {
+      "route": "/cases/asset-management-app-a-architecture/review-and-quality/",
+      "missing": [],
+      "baselineCount": 20,
+      "currentCount": 20
+    },
+    {
+      "route": "/cases/customer-support-ai-dx/",
+      "missing": [],
+      "baselineCount": 25,
+      "currentCount": 25
+    },
+    {
+      "route": "/cases/customer-support-ai-dx/customer-experience/",
+      "missing": [],
+      "baselineCount": 21,
+      "currentCount": 21
+    },
+    {
+      "route": "/cases/customer-support-ai-dx/design-principles/",
+      "missing": [],
+      "baselineCount": 38,
+      "currentCount": 38
+    },
+    {
+      "route": "/cases/customer-support-ai-dx/executive-summary/",
+      "missing": [],
+      "baselineCount": 22,
+      "currentCount": 22
+    },
+    {
+      "route": "/cases/customer-support-ai-dx/human-handoff/",
+      "missing": [],
+      "baselineCount": 29,
+      "currentCount": 29
+    },
+    {
+      "route": "/cases/customer-support-ai-dx/knowledge-design/",
+      "missing": [],
+      "baselineCount": 34,
+      "currentCount": 34
+    },
+    {
+      "route": "/cases/customer-support-ai-dx/poc-effect-evaluation/",
+      "missing": [],
+      "baselineCount": 29,
+      "currentCount": 29
+    },
+    {
+      "route": "/cases/customer-support-ai-dx/poc-evaluation/",
+      "missing": [],
+      "baselineCount": 22,
+      "currentCount": 22
+    },
+    {
+      "route": "/cases/customer-support-ai-dx/poc-metadata-improvement/",
+      "missing": [],
+      "baselineCount": 26,
+      "currentCount": 26
+    },
+    {
+      "route": "/cases/customer-support-ai-dx/responsibility-boundary/",
+      "missing": [],
+      "baselineCount": 27,
+      "currentCount": 27
+    },
+    {
+      "route": "/cases/customer-support-ai-dx/stopping-conditions/",
+      "missing": [],
+      "baselineCount": 45,
+      "currentCount": 45
+    },
+    {
+      "route": "/cases/customer-support-ai-dx/why-ai/",
+      "missing": [],
+      "baselineCount": 26,
+      "currentCount": 26
+    },
+    {
+      "route": "/cases/design-studies/data-migration/",
+      "missing": [],
+      "baselineCount": 97,
+      "currentCount": 97
+    },
+    {
+      "route": "/cases/design-studies/document-lifecycle/",
+      "missing": [],
+      "baselineCount": 72,
+      "currentCount": 72
+    },
+    {
+      "route": "/cases/design-studies/inquiry-analysis/",
+      "missing": [],
+      "baselineCount": 46,
+      "currentCount": 46
+    },
+    {
+      "route": "/cases/design-studies/metadata-batch/",
+      "missing": [],
+      "baselineCount": 107,
+      "currentCount": 107
+    },
+    {
+      "route": "/cases/design-studies/qualification-testing/",
+      "missing": [],
+      "baselineCount": 52,
+      "currentCount": 52
+    },
+    {
+      "route": "/cases/design-studies/rag-security/",
+      "missing": [],
+      "baselineCount": 69,
+      "currentCount": 69
+    },
+    {
+      "route": "/cases/specification-debt-review/",
+      "missing": [],
+      "baselineCount": 81,
+      "currentCount": 81
+    },
+    {
+      "route": "/cases/three-ai-maintenance/",
+      "missing": [],
+      "baselineCount": 45,
+      "currentCount": 45
+    },
+    {
+      "route": "/cases/three-ai-maintenance/code-generation-and-unit-tests/",
+      "missing": [],
+      "baselineCount": 39,
+      "currentCount": 39
+    },
+    {
+      "route": "/cases/three-ai-maintenance/cryptography-and-failure-modes/",
+      "missing": [],
+      "baselineCount": 97,
+      "currentCount": 97
+    },
+    {
+      "route": "/cases/three-ai-maintenance/implementation-design/",
+      "missing": [],
+      "baselineCount": 57,
+      "currentCount": 57
+    },
+    {
+      "route": "/cases/three-ai-maintenance/results-and-reflections/",
+      "missing": [],
+      "baselineCount": 42,
+      "currentCount": 42
+    },
+    {
+      "route": "/cases/three-ai-maintenance/reviewable-specifications/",
+      "missing": [],
+      "baselineCount": 35,
+      "currentCount": 35
+    },
+    {
+      "route": "/cases/three-ai-maintenance/sharing-current-specifications/",
+      "missing": [],
+      "baselineCount": 40,
+      "currentCount": 40
+    },
+    {
+      "route": "/cases/three-ai-maintenance/structuring-failure-handling/",
+      "missing": [],
+      "baselineCount": 37,
+      "currentCount": 37
+    },
+    {
+      "route": "/dx/",
+      "missing": [],
+      "baselineCount": 28,
+      "currentCount": 28
+    },
+    {
+      "route": "/essays/ai-adoption-success-and-value/",
+      "missing": [],
+      "baselineCount": 23,
+      "currentCount": 23
+    },
+    {
+      "route": "/essays/ai-capability-and-organization/",
+      "missing": [],
+      "baselineCount": 26,
+      "currentCount": 26
+    },
+    {
+      "route": "/essays/ai-case-sharing-and-judgment/",
+      "missing": [],
+      "baselineCount": 23,
+      "currentCount": 23
+    },
+    {
+      "route": "/essays/ai-essence/",
+      "missing": [],
+      "baselineCount": 17,
+      "currentCount": 17
+    },
+    {
+      "route": "/essays/ai-intellectual-collaboration/",
+      "missing": [],
+      "baselineCount": 23,
+      "currentCount": 23
+    },
+    {
+      "route": "/essays/ai-investment-value-cost-evolution/",
+      "missing": [],
+      "baselineCount": 22,
+      "currentCount": 22
+    },
+    {
+      "route": "/essays/ai-operation-management-improvement/",
+      "missing": [],
+      "baselineCount": 24,
+      "currentCount": 24
+    },
+    {
+      "route": "/essays/ai-verification-cost-and-learning/",
+      "missing": [],
+      "baselineCount": 23,
+      "currentCount": 23
+    },
+    {
+      "route": "/essays/from-ai-efficiency-to-value/",
+      "missing": [],
+      "baselineCount": 24,
+      "currentCount": 24
+    },
+    {
+      "route": "/essays/it-strategy-and-not-building/",
+      "missing": [],
+      "baselineCount": 26,
+      "currentCount": 26
+    },
+    {
+      "route": "/essays/legacy-change-and-retirement/",
+      "missing": [],
+      "baselineCount": 23,
+      "currentCount": 23
+    },
+    {
+      "route": "/essays/rethink-work-before-ai/",
+      "missing": [],
+      "baselineCount": 27,
+      "currentCount": 27
+    },
+    {
+      "route": "/essays/trust-in-ai-generated-content/",
+      "missing": [],
+      "baselineCount": 21,
+      "currentCount": 21
+    },
+    {
+      "route": "/evaluation-hitl/code-evaluation-acceptance/",
+      "missing": [],
+      "baselineCount": 65,
+      "currentCount": 65
+    },
+    {
+      "route": "/evaluation-hitl/datasets-and-regression/",
+      "missing": [],
+      "baselineCount": 34,
+      "currentCount": 34
+    },
+    {
+      "route": "/evaluation-hitl/qa-evaluation/",
+      "missing": [],
+      "baselineCount": 38,
+      "currentCount": 38
+    },
+    {
+      "route": "/evaluation-hitl/responsibility-and-hitl/",
+      "missing": [],
+      "baselineCount": 66,
+      "currentCount": 66
+    },
+    {
+      "route": "/foundations/ai-business-design/",
+      "missing": [],
+      "baselineCount": 16,
+      "currentCount": 16
+    },
+    {
+      "route": "/foundations/ai-business-design/asking-versus-delegating/",
+      "missing": [],
+      "baselineCount": 23,
+      "currentCount": 23
+    },
+    {
+      "route": "/foundations/ai-business-design/delegation-and-responsibility/",
+      "missing": [],
+      "baselineCount": 25,
+      "currentCount": 25
+    },
+    {
+      "route": "/foundations/ai-business-design/evaluating-business-efficiency/",
+      "missing": [],
+      "baselineCount": 25,
+      "currentCount": 25
+    },
+    {
+      "route": "/foundations/ai-business-design/explainable-delegation/",
+      "missing": [],
+      "baselineCount": 26,
+      "currentCount": 26
+    },
+    {
+      "route": "/foundations/ai-business-design/human-judgment-capability/",
+      "missing": [],
+      "baselineCount": 25,
+      "currentCount": 25
+    },
+    {
+      "route": "/foundations/answer-scope/",
+      "missing": [],
+      "baselineCount": 29,
+      "currentCount": 29
+    },
+    {
+      "route": "/foundations/applicability-and-delegation/",
+      "missing": [],
+      "baselineCount": 33,
+      "currentCount": 33
+    },
+    {
+      "route": "/foundations/attention-efficiency/",
+      "missing": [],
+      "baselineCount": 24,
+      "currentCount": 24
+    },
+    {
+      "route": "/foundations/attention-information-flow/",
+      "missing": [],
+      "baselineCount": 24,
+      "currentCount": 24
+    },
+    {
+      "route": "/foundations/compute-optimal-scaling/",
+      "missing": [],
+      "baselineCount": 24,
+      "currentCount": 24
+    },
+    {
+      "route": "/foundations/conditional-probability/",
+      "missing": [],
+      "baselineCount": 32,
+      "currentCount": 32
+    },
+    {
+      "route": "/foundations/diffusion-language-models/",
+      "missing": [],
+      "baselineCount": 37,
+      "currentCount": 37
+    },
+    {
+      "route": "/foundations/guardrail-models/",
+      "missing": [],
+      "baselineCount": 37,
+      "currentCount": 37
+    },
+    {
+      "route": "/foundations/hallucination-mechanisms/",
+      "missing": [],
+      "baselineCount": 31,
+      "currentCount": 31
+    },
+    {
+      "route": "/foundations/in-context-learning/",
+      "missing": [],
+      "baselineCount": 35,
+      "currentCount": 35
+    },
+    {
+      "route": "/foundations/language-model-loss/",
+      "missing": [],
+      "baselineCount": 24,
+      "currentCount": 24
+    },
+    {
+      "route": "/foundations/layered-hallucination-controls/",
+      "missing": [],
+      "baselineCount": 34,
+      "currentCount": 34
+    },
+    {
+      "route": "/foundations/mechanistic-interpretability/",
+      "missing": [],
+      "baselineCount": 31,
+      "currentCount": 31
+    },
+    {
+      "route": "/foundations/mixture-of-experts/",
+      "missing": [],
+      "baselineCount": 32,
+      "currentCount": 32
+    },
+    {
+      "route": "/foundations/neural-symbolic-proof/",
+      "missing": [],
+      "baselineCount": 32,
+      "currentCount": 32
+    },
+    {
+      "route": "/foundations/policy-gradient-learning/",
+      "missing": [],
+      "baselineCount": 24,
+      "currentCount": 24
+    },
+    {
+      "route": "/foundations/preference-learning-dpo/",
+      "missing": [],
+      "baselineCount": 25,
+      "currentCount": 25
+    },
+    {
+      "route": "/foundations/speculative-decoding/",
+      "missing": [],
+      "baselineCount": 24,
+      "currentCount": 24
+    },
+    {
+      "route": "/foundations/state-space-sequence-models/",
+      "missing": [],
+      "baselineCount": 36,
+      "currentCount": 36
+    },
+    {
+      "route": "/foundations/temperature-design/",
+      "missing": [],
+      "baselineCount": 32,
+      "currentCount": 32
+    },
+    {
+      "route": "/foundations/test-time-compute-allocation/",
+      "missing": [],
+      "baselineCount": 26,
+      "currentCount": 26
+    },
+    {
+      "route": "/foundations/transformer-computational-limits/",
+      "missing": [],
+      "baselineCount": 33,
+      "currentCount": 33
+    },
+    {
+      "route": "/foundations/verifiable-reward-reasoning/",
+      "missing": [],
+      "baselineCount": 24,
+      "currentCount": 24
+    },
+    {
+      "route": "/garden-notes/",
+      "missing": [],
+      "baselineCount": 79,
+      "currentCount": 79
+    },
+    {
+      "route": "/knowledge-context/context-before-model-performance/",
+      "missing": [],
+      "baselineCount": 33,
+      "currentCount": 33
+    },
+    {
+      "route": "/knowledge-context/human-and-ai-documentation/",
+      "missing": [],
+      "baselineCount": 40,
+      "currentCount": 40
+    },
+    {
+      "route": "/knowledge-context/instruction-knowledge-evidence/",
+      "missing": [],
+      "baselineCount": 30,
+      "currentCount": 30
+    },
+    {
+      "route": "/knowledge-context/prompt-failure-modes/",
+      "missing": [],
+      "baselineCount": 39,
+      "currentCount": 39
+    },
+    {
+      "route": "/knowledge-context/prompt-structure/",
+      "missing": [],
+      "baselineCount": 39,
+      "currentCount": 39
+    },
+    {
+      "route": "/knowledge-context/qa-behavior-constraints/",
+      "missing": [],
+      "baselineCount": 39,
+      "currentCount": 39
+    },
+    {
+      "route": "/knowledge-context/qa-operations/",
+      "missing": [],
+      "baselineCount": 32,
+      "currentCount": 32
+    },
+    {
+      "route": "/planning/",
+      "missing": [],
+      "baselineCount": 23,
+      "currentCount": 23
+    },
+    {
+      "route": "/practices/adoption-governance/",
+      "missing": [],
+      "baselineCount": 23,
+      "currentCount": 23
+    },
+    {
+      "route": "/practices/education-and-capability/",
+      "missing": [],
+      "baselineCount": 22,
+      "currentCount": 22
+    },
+    {
+      "route": "/reference/",
+      "missing": [],
+      "baselineCount": 12,
+      "currentCount": 12
+    },
+    {
+      "route": "/reference/evaluation-metrics/",
+      "missing": [],
+      "baselineCount": 22,
+      "currentCount": 22
+    },
+    {
+      "route": "/reference/glossary/",
+      "missing": [],
+      "baselineCount": 1485,
+      "currentCount": 1485
+    },
+    {
+      "route": "/reference/mathematical-reference/",
+      "missing": [],
+      "baselineCount": 45,
+      "currentCount": 45
+    },
+    {
+      "route": "/reference/responsibility-state-model/",
+      "missing": [],
+      "baselineCount": 20,
+      "currentCount": 20
+    },
+    {
+      "route": "/sitemap/",
+      "missing": [],
+      "baselineCount": 25,
+      "currentCount": 25
+    },
+    {
+      "route": "/software-engineering/code-generation-models/",
+      "missing": [],
+      "baselineCount": 54,
+      "currentCount": 54
+    },
+    {
+      "route": "/software-engineering/code-maintenance-context/",
+      "missing": [],
+      "baselineCount": 66,
+      "currentCount": 66
+    },
+    {
+      "route": "/software-engineering/development-workflow/",
+      "missing": [],
+      "baselineCount": 63,
+      "currentCount": 63
+    },
+    {
+      "route": "/software-engineering/multi-ai-orchestration/",
+      "missing": [],
+      "baselineCount": 77,
+      "currentCount": 77
+    },
+    {
+      "route": "/system-design/",
+      "missing": [],
+      "baselineCount": 50,
+      "currentCount": 50
+    }
+  ],
+  "protectedFiles": [
+    {
+      "file": "package.json",
+      "equal": true
+    },
+    {
+      "file": "package-lock.json",
+      "equal": true
+    },
+    {
+      "file": "src/components/GoogleAnalytics.astro",
+      "equal": true
+    },
+    {
+      "file": "src/content/career/overview.md",
+      "equal": true
+    },
+    {
+      "file": "src/content/reference/evaluation-metrics.md",
+      "equal": true
+    },
+    {
+      "file": "src/content/reference/glossary.md",
+      "equal": true
+    },
+    {
+      "file": "src/content/reference/mathematical-reference.md",
+      "equal": true
+    },
+    {
+      "file": "src/content/reference/responsibility-state-model.md",
+      "equal": true
+    }
+  ],
+  "failures": []
+}

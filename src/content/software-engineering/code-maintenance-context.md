@@ -6,7 +6,7 @@ title: "AIによるコード保守を支える情報と検証条件"
 kind: guide
 section: software-engineering
 status: published
-last_updated: "2026-11-27"
+last_updated: "2026-12-03"
 tags:
   - software-engineering
 published_at: "2026-09-23"
@@ -18,7 +18,7 @@ source:
   topics: []
 publication_date_basis: fallback
 ---
-## AIによるコード保守を支える情報と検証条件
+<span id="aiによるコード保守を支える情報と検証条件" aria-hidden="true"></span>
 
 > 種別：設計仮説・情報理論による簡略モデル・実務指針  
 > 適用対象：既存Code調査、影響分析、局所修正、Regression Test、Legacy保守  
@@ -26,7 +26,7 @@ publication_date_basis: fallback
 
 ---
 
-### 最初に結論
+## 最初に結論
 
 「AIは新規コードよりコード保守に強い」は、一般的に証明された性能法則ではありません。
 
@@ -44,7 +44,7 @@ publication_date_basis: fallback
 
 ---
 
-### 「強い」を四つへ分解する
+## 「強い」を四つへ分解する
 
 AIが保守に強いかどうかは、何を比較するかで変わります。
 
@@ -61,7 +61,7 @@ AIが保守に強いかどうかは、何を比較するかで変わります。
 
 ---
 
-### 新規開発と保守では不確実性の位置が違う
+## 新規開発と保守では不確実性の位置が違う
 
 新規開発では、要求から設計・構造・Interfaceを決める自由度があります。
 
@@ -82,7 +82,7 @@ AIが保守に強いかどうかは、何を比較するかで変わります。
 
 ---
 
-### 既存Codeが条件付きEntropyを下げる
+## 既存Codeが条件付きEntropyを下げる
 
 要求を $R$、採用すべき変更を $Y$、既存Systemから得られる有効な情報を $B$とします。
 
@@ -134,7 +134,7 @@ $$
 
 ---
 
-### 探索空間が狭くなる条件
+## 探索空間が狭くなる条件
 
 新規実装で許される候補集合を $\Omega_{new}$とします。
 
@@ -173,7 +173,7 @@ $$
 
 ---
 
-### 「既存Codeがある」だけでは足りない
+## 「既存Codeがある」だけでは足りない
 
 AIが利用できるのは、存在する情報ではなく、取得された情報です。
 
@@ -213,7 +213,7 @@ $$
 
 ---
 
-### コードを何の基準にするかを決める
+## コードを何の基準にするかを決める
 
 長期保守されるシステムでは、現在のコードが実装の挙動を確認する重要な根拠になります。現在動く実装へ仕様書を合わせる目的なら、コードを正本にできます。[仕様書の横断レビュー](/cases/specification-debt-review/)では、この基準で照合しました。
 
@@ -253,35 +253,35 @@ AIが局所Codeを正しく説明しても、運用上の仕様を見落とす�
 
 ---
 
-### 保守でAIを使いやすい作業
+## 保守でAIを使いやすい作業
 
 AIが比較的使いやすいのは、入力・出力・対象範囲・検証方法を定義できる作業です。
 
-#### 処理説明
+### 処理説明
 
 対象Method、呼出関係、状態変化を説明させ、Sourceと照合します。
 
-#### 関連Code探索
+### 関連Code探索
 
 Symbol、Interface、設定Key、Error Codeから候補箇所を探します。
 
-#### 差分比較
+### 差分比較
 
 旧版と新版、類似Module、正常系と異常系を比較します。
 
-#### 影響範囲候補
+### 影響範囲候補
 
 呼出元、呼出先、Test、設定、Data、外部Interfaceを列挙します。
 
-#### 局所修正
+### 局所修正
 
 対象Fileと保持条件を限定してPatch候補を作ります。
 
-#### Test候補
+### Test候補
 
 既存挙動、境界値、異常系からTest Caseを提案します。
 
-#### Review支援
+### Review支援
 
 不要差分、互換性Risk、未確認事項を抽出します。
 
@@ -289,35 +289,35 @@ Symbol、Interface、設定Key、Error Codeから候補箇所を探します。
 
 ---
 
-### 保守でもAIが苦手になりやすい作業
+## 保守でもAIが苦手になりやすい作業
 
-#### 暗黙仕様の復元
+### 暗黙仕様の復元
 
 Codeに残っていない業務理由や、失われた設計意図は確定できません。
 
-#### 動的な影響分析
+### 動的な影響分析
 
 Reflection、Plugin、Dependency Injection、Configuration、Runtime Dataで関係が変わる場合があります。
 
-#### 横断的変更
+### 横断的変更
 
 複数Module、Data Migration、外部System、運用手順を同時に変えるTaskは複雑です。
 
-#### 非機能判断
+### 非機能判断
 
 性能、Security、可用性、保守性のTrade-offは、組織の基準と責任判断を必要とします。
 
-#### 長期的な設計判断
+### 長期的な設計判断
 
 現在の局所最適が、将来のArchitectureに適するとは限りません。
 
-#### 実行環境を再現できない変更
+### 実行環境を再現できない変更
 
 特殊Device、古いOS、本番Data、外部契約が必要なら、自動検証が難しくなります。
 
 ---
 
-### 実Repository修正が難しいという反証
+## 実Repository修正が難しいという反証
 
 短い関数生成Benchmarkの成績だけを見ると、AIはCode作成に強く見えます。
 
@@ -346,7 +346,7 @@ Reflection、Plugin、Dependency Injection、Configuration、Runtime Dataで関�
 
 ---
 
-### 新規開発の方がAIに向く場合もある
+## 新規開発の方がAIに向く場合もある
 
 新規開発が常に不利なわけではありません。
 
@@ -374,7 +374,7 @@ Taskの新規・保守という分類だけで、自動化可能性を決めて�
 
 ---
 
-### 「保守優位」を決める簡略モデル
+## 「保守優位」を決める簡略モデル
 
 既存成果物から得られる情報利得を $IG$、検索・整理Costを $C_r$、依存関係の複雑性を $C_d$、情報の古さによるRiskを $R_s$、検証可能性によるBenefitを $V$とします。
 
@@ -410,15 +410,15 @@ Task選定時に、情報利得だけでなくContext取得Costと依存複雑�
 
 ---
 
-### AIへ任せる単位は「保守」ではなく検証可能なSubtask
+## AIへ任せる単位は「保守」ではなく検証可能なSubtask
 
 「この製品を保守して」という単位では広すぎます。
 
 工程を分けます。
 
 <figure class="diagram diagram-static">
-  <img class="diagram-light" src="/Rosarium/diagrams/static/software-engineering--code-maintenance-context-1-light.svg" alt="AIへ任せる単位は「保守」ではなく検証可能なSubtaskの構造図" width="261.1328125" height="910" loading="lazy" />
-  <img class="diagram-dark" src="/Rosarium/diagrams/static/software-engineering--code-maintenance-context-1-dark.svg" alt="AIへ任せる単位は「保守」ではなく検証可能なSubtaskの構造図" width="261.1328125" height="910" loading="lazy" />
+  <img class="diagram-light" src="/Rosarium/diagrams/static/software-engineering--code-maintenance-context-1-light.svg" alt="AIへ任せる検証可能な作業単位の構造図" width="261.1328125" height="910" loading="lazy" />
+  <img class="diagram-dark" src="/Rosarium/diagrams/static/software-engineering--code-maintenance-context-1-dark.svg" alt="AIへ任せる検証可能な作業単位の構造図" width="261.1328125" height="910" loading="lazy" />
 </figure>
 
 各Subtaskに入力、出力、検証者、停止条件を定義します。
@@ -433,7 +433,7 @@ Task選定時に、情報利得だけでなくContext取得Costと依存複雑�
 
 ---
 
-### 最小変更を基本にする
+## 最小変更を基本にする
 
 保守では、要求外の変更を混ぜるほど検証範囲が増えます。
 
@@ -465,7 +465,7 @@ AIには次を要求します。
 
 ---
 
-### 既存Testは強いが十分ではない
+## 既存Testは強いが十分ではない
 
 既存Testには二つの価値があります。
 
@@ -490,7 +490,7 @@ AIにTestを生成させる場合も、AIの仕様誤解をTestへ複製しな�
 
 ---
 
-### 人間が保持する責任
+## 人間が保持する責任
 
 AIが保守候補を作っても、次の責任は自動移転しません。
 
@@ -510,18 +510,18 @@ Compiler、Test、Analyzerは観測可能な条件を確認します。
 
 ---
 
-### 評価指標
+## 評価指標
 
 保守支援AIは、生成行数ではなく工程別に測ります。
 
-#### 調査
+### 調査
 
 - 関連File Recall
 - 影響箇所Precision
 - 根拠の追跡可能率
 - 未確認事項の検出率
 
-#### 変更
+### 変更
 
 - 要求外差分率
 - 最小差分率
@@ -529,14 +529,14 @@ Compiler、Test、Analyzerは観測可能な条件を確認します。
 - 既存Test通過率
 - 新規受入Test通過率
 
-#### Review
+### Review
 
 - Review差戻し率
 - 人間による修正量
 - 影響範囲の見落とし率
 - 誤った根拠の採用率
 
-#### 運用
+### 運用
 
 - 本番流出欠陥率
 - Regression率
@@ -544,7 +544,7 @@ Compiler、Test、Analyzerは観測可能な条件を確認します。
 - 復旧時間
 - 再修正率
 
-#### 効率
+### 効率
 
 - 調査時間
 - Review時間
@@ -553,7 +553,7 @@ Compiler、Test、Analyzerは観測可能な条件を確認します。
 
 ---
 
-### 判断表
+## 判断表
 
 | 条件 | 委任前に整えること |
 |---|---|
@@ -570,44 +570,44 @@ Compiler、Test、Analyzerは観測可能な条件を確認します。
 
 ---
 
-### よくある誤解
+## よくある誤解
 
-#### 既存CodeがあるからAIは正解できる
+### 既存CodeがあるからAIは正解できる
 
 既存CodeはEvidenceを増やしますが、取得・解釈・検証に失敗する可能性があります。
 
-#### 保守なら新規開発より簡単である
+### 保守なら新規開発より簡単である
 
 実Repository修正は、暗黙仕様と依存関係により難しくなる場合があります。
 
-#### Codeを参照しているからハルシネーションはない
+### Codeを参照しているからハルシネーションはない
 
 存在しないAPIの生成だけでなく、関連箇所の取得漏れ、影響の見落とし、仕様誤解が残ります。
 
-#### AIにRepository全体を渡せばよい
+### AIにRepository全体を渡せばよい
 
 情報量と有効Contextは同じではありません。必要箇所の選択と版管理が必要です。
 
-#### 既存Testが通れば変更は正しい
+### 既存Testが通れば変更は正しい
 
 既存Testが今回の要求、Security、性能、未観測条件を確認するとは限りません。
 
-#### AIは保守担当者を置き換える
+### AIは保守担当者を置き換える
 
 AIは候補作成と検証支援を行えますが、暗黙仕様の確定、Trade-off、承認、責任主体までは置き換えません。
 
 ---
 
-### 事実・簡略モデル・設計仮説を分ける
+## 事実・簡略モデル・設計仮説を分ける
 
-#### 一般理論・研究から確認できること
+### 一般理論・研究から確認できること
 
 - 条件付けによってEntropyは平均的には増えない
 - Repository LevelのCode生成では関連Contextの取得が課題になる
 - 実RepositoryのIssue解決は、複数File、実行環境、長いContextを必要とし得る
 - Function Level生成とRepository修正は異なるTaskである
 
-#### このページの簡略モデル
+### このページの簡略モデル
 
 - 既存情報による不確実性低下を条件付きEntropyで表す
 - 保守の候補集合を複数制約の共通部分で表す
@@ -616,7 +616,7 @@ AIは候補作成と検証支援を行えますが、暗黙仕様の確定、Tra
 
 これらは個別Modelの性能保証ではありません。
 
-#### 設計仮説
+### 設計仮説
 
 - AIは保守そのものに本質的に強いのではなく、既存成果物が探索範囲と検証基準を与えるTaskで使いやすい
 - Legacy保守では、Code生成よりEvidence収集、比較、影響分析へ先に適用する価値が高い場合がある
@@ -627,7 +627,7 @@ AIは候補作成と検証支援を行えますが、暗黙仕様の確定、Tra
 
 ---
 
-### このページの定義
+## このページの定義
 
 「AIは新規コードよりコード保守に強い」とは、Modelが保守業務を本質的に理解しているという意味ではありません。
 
@@ -653,7 +653,7 @@ $$
 
 ---
 
-### 参考資料
+## 参考資料
 
 - Mark Chen et al., [Evaluating Large Language Models Trained on Code](https://arxiv.org/abs/2107.03374), 2021
 - Fengji Zhang et al., [RepoCoder: Repository-Level Code Completion Through Iterative Retrieval and Generation](https://arxiv.org/abs/2303.12570), EMNLP 2023

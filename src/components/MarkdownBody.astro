@@ -1,9 +1,13 @@
 ---
+import graphDiagrams from "../data/editorial-responsive-diagrams.json";
+import nativeDiagrams from "../data/editorial-native-diagrams.json";
+const responsiveDiagrams = { ...graphDiagrams, ...nativeDiagrams };
 import { resolveCompatibilityHref } from "../data/compatibility-urls.mjs";
 import { navigationLinkExclusions } from "../data/navigation-link-exclusions.mjs";
 import { load } from "cheerio";
 import { getCollection } from "astro:content";
-import { publicEntry, url } from "../lib/site";
+import { base, publicEntry, url } from "../lib/site";
+const siteBase: string = String(base);
 import { publicHtml, normalizeSourceUrl } from "../lib/public-html.mjs";
 import { imageDimensions } from "../lib/image-metadata";
 const sourceLinks = new Map<string, string>([
@@ -57,6 +61,20 @@ $("img").each((_, element) => {
   if (dimensions) {
     image.attr("width", String(dimensions.width));
     image.attr("height", String(dimensions.height));
+  }
+  const imageSource = image.attr("src") || "";
+  const sourceKey = (siteBase && imageSource.startsWith(siteBase + "/") ? imageSource.slice(siteBase.length) : imageSource).replace(/^\/Rosarium\//, "/");
+  const variant = (responsiveDiagrams as Record<string, { src: string; width: number; height: number; routes?: string[] }>)[sourceKey];
+  const currentRoute = siteBase && Astro.url.pathname.startsWith(siteBase + "/") ? Astro.url.pathname.slice(siteBase.length) : Astro.url.pathname;
+  const item = image.parent().is("a") ? image.parent() : image;
+  if (variant && (!variant.routes || variant.routes.includes(currentRoute)) && item.parent().is("figure")) {
+    const narrow = item.clone();
+    const narrowImage = narrow.is("img") ? narrow : narrow.find("img");
+    narrowImage.attr({ src: `${base}${variant.src}`, width: String(variant.width), height: String(variant.height) });
+    if (narrow.is("a")) narrow.attr("href", `${base}${variant.src}`);
+    item.closest("figure").addClass("editorial-figure").attr("data-editorial-reflow", "");
+    item.wrap('<div class="editorial-wide"></div>');
+    item.parent().after($("<div class=\"editorial-narrow\"></div>").append(narrow));
   }
 });
 const nodes = $.root().contents().toArray();

@@ -1,0 +1,724 @@
+[
+  {
+    "file": "public/diagrams/asset-management-app-a-architecture/scope-light.svg",
+    "text": "日常の管理負担を減らす",
+    "before": {
+      "y": 86,
+      "font-size": 24
+    },
+    "after": {
+      "y": 82,
+      "font-size": 22
+    },
+    "reason": "Separate primary labels and supporting labels within the existing semantic node"
+  },
+  {
+    "file": "public/diagrams/asset-management-app-a-architecture/scope-light.svg",
+    "text": "システム化の目的",
+    "before": {
+      "y": 115,
+      "font-size": 22
+    },
+    "after": {
+      "y": 118,
+      "font-size": 20
+    },
+    "reason": "Separate primary labels and supporting labels within the existing semantic node"
+  },
+  {
+    "file": "public/diagrams/asset-management-app-a-architecture/scope-light.svg",
+    "text": "費用・保守性・安全性",
+    "before": {
+      "y": 206,
+      "font-size": 24
+    },
+    "after": {
+      "y": 202,
+      "font-size": 22
+    },
+    "reason": "Separate primary labels and supporting labels within the existing semantic node"
+  },
+  {
+    "file": "public/diagrams/asset-management-app-a-architecture/scope-light.svg",
+    "text": "設計上の制約",
+    "before": {
+      "y": 235,
+      "font-size": 22
+    },
+    "after": {
+      "y": 238,
+      "font-size": 20
+    },
+    "reason": "Separate primary labels and supporting labels within the existing semantic node"
+  },
+  {
+    "file": "public/diagrams/asset-management-app-a-architecture/scope-light.svg",
+    "text": "対応する業務を選ぶ",
+    "before": {
+      "y": 326,
+      "font-size": 24
+    },
+    "after": {
+      "y": 322,
+      "font-size": 22
+    },
+    "reason": "Separate primary labels and supporting labels within the existing semantic node"
+  },
+  {
+    "file": "public/diagrams/asset-management-app-a-architecture/scope-light.svg",
+    "text": "管理・計算に責務を限定",
+    "before": {
+      "y": 355,
+      "font-size": 22
+    },
+    "after": {
+      "y": 358,
+      "font-size": 20
+    },
+    "reason": "Separate primary labels and supporting labels within the existing semantic node"
+  },
+  {
+    "file": "public/diagrams/asset-management-app-a-architecture/scope-light.svg",
+    "text": "要求と方式を決める",
+    "before": {
+      "y": 446,
+      "font-size": 24
+    },
+    "after": {
+      "y": 442,
+      "font-size": 22
+    },
+    "reason": "Separate primary labels and supporting labels within the existing semantic node"
+  },
+  {
+    "file": "public/diagrams/asset-management-app-a-architecture/scope-light.svg",
+    "text": "必要な機能と運用を設計",
+    "before": {
+      "y": 475,
+      "font-size": 22
+    },
+    "after": {
+      "y": 478,
+      "font-size": 20
+    },
+    "reason": "Separate primary labels and supporting labels within the existing semantic node"
+  },
+  {
+    "file": "public/diagrams/asset-management-app-a-architecture/scope-dark.svg",
+    "text": "日常の管理負担を減らす",
+    "before": {
+      "y": 86,
+      "font-size": 24
+    },
+    "after": {
+      "y": 82,
+      "font-size": 22
+    },
+    "reason": "Separate primary labels and supporting labels within the existing semantic node"
+  },
+  {
+    "file": "public/diagrams/asset-management-app-a-architecture/scope-dark.svg",
+    "text": "システム化の目的",
+    "before": {
+      "y": 115,
+      "font-size": 22
+    },
+    "after": {
+      "y": 118,
+      "font-size": 20
+    },
+    "reason": "Separate primary labels and supporting labels within the existing semantic node"
+  },
+  {
+    "file": "public/diagrams/asset-management-app-a-architecture/scope-dark.svg",
+    "text": "費用・保守性・安全性",
+    "before": {
+      "y": 206,
+      "font-size": 24
+    },
+    "after": {
+      "y": 202,
+      "font-size": 22
+    },
+    "reason": "Separate primary labels and supporting labels within the existing semantic node"
+  },
+  {
+    "file": "public/diagrams/asset-management-app-a-architecture/scope-dark.svg",
+    "text": "設計上の制約",
+    "before": {
+      "y": 235,
+      "font-size": 22
+    },
+    "after": {
+      "y": 238,
+      "font-size": 20
+    },
+    "reason": "Separate primary labels and supporting labels within the existing semantic node"
+  },
+  {
+    "file": "public/diagrams/asset-management-app-a-architecture/scope-dark.svg",
+    "text": "対応する業務を選ぶ",
+    "before": {
+      "y": 326,
+      "font-size": 24
+    },
+    "after": {
+      "y": 322,
+      "font-size": 22
+    },
+    "reason": "Separate primary labels and supporting labels within the existing semantic node"
+  },
+  {
+    "file": "public/diagrams/asset-management-app-a-architecture/scope-dark.svg",
+    "text": "管理・計算に責務を限定",
+    "before": {
+      "y": 355,
+      "font-size": 22
+    },
+    "after": {
+      "y": 358,
+      "font-size": 20
+    },
+    "reason": "Separate primary labels and supporting labels within the existing semantic node"
+  },
+  {
+    "file": "public/diagrams/asset-management-app-a-architecture/scope-dark.svg",
+    "text": "要求と方式を決める",
+    "before": {
+      "y": 446,
+      "font-size": 24
+    },
+    "after": {
+      "y": 442,
+      "font-size": 22
+    },
+    "reason": "Separate primary labels and supporting labels within the existing semantic node"
+  },
+  {
+    "file": "public/diagrams/asset-management-app-a-architecture/scope-dark.svg",
+    "text": "必要な機能と運用を設計",
+    "before": {
+      "y": 475,
+      "font-size": 22
+    },
+    "after": {
+      "y": 478,
+      "font-size": 20
+    },
+    "reason": "Separate primary labels and supporting labels within the existing semantic node"
+  },
+  {
+    "file": "public/diagrams/asset-management-app-a-architecture/monthly-input-light.svg",
+    "text": "固定額は事前登録",
+    "before": {
+      "y": 86,
+      "font-size": 24
+    },
+    "after": {
+      "y": 82,
+      "font-size": 22
+    },
+    "reason": "Separate primary labels and supporting labels within the existing semantic node"
+  },
+  {
+    "file": "public/diagrams/asset-management-app-a-architecture/monthly-input-light.svg",
+    "text": "繰り返し利用する情報",
+    "before": {
+      "y": 115,
+      "font-size": 22
+    },
+    "after": {
+      "y": 118,
+      "font-size": 20
+    },
+    "reason": "Separate primary labels and supporting labels within the existing semantic node"
+  },
+  {
+    "file": "public/diagrams/asset-management-app-a-architecture/monthly-input-light.svg",
+    "text": "変動額は月末入力",
+    "before": {
+      "y": 206,
+      "font-size": 24
+    },
+    "after": {
+      "y": 202,
+      "font-size": 22
+    },
+    "reason": "Separate primary labels and supporting labels within the existing semantic node"
+  },
+  {
+    "file": "public/diagrams/asset-management-app-a-architecture/monthly-input-light.svg",
+    "text": "その月の金額を利用者が確認",
+    "before": {
+      "y": 235,
+      "font-size": 22
+    },
+    "after": {
+      "y": 238,
+      "font-size": 20
+    },
+    "reason": "Separate primary labels and supporting labels within the existing semantic node"
+  },
+  {
+    "file": "public/diagrams/asset-management-app-a-architecture/monthly-input-light.svg",
+    "text": "未入力なら月末に通知",
+    "before": {
+      "y": 326,
+      "font-size": 24
+    },
+    "after": {
+      "y": 322,
+      "font-size": 22
+    },
+    "reason": "Separate primary labels and supporting labels within the existing semantic node"
+  },
+  {
+    "file": "public/diagrams/asset-management-app-a-architecture/monthly-input-light.svg",
+    "text": "月末にスマートフォンへ",
+    "before": {
+      "y": 355,
+      "font-size": 22
+    },
+    "after": {
+      "y": 358,
+      "font-size": 20
+    },
+    "reason": "Separate primary labels and supporting labels within the existing semantic node"
+  },
+  {
+    "file": "public/diagrams/asset-management-app-a-architecture/monthly-input-light.svg",
+    "text": "収支と資産状態を確認",
+    "before": {
+      "y": 446,
+      "font-size": 24
+    },
+    "after": {
+      "y": 442,
+      "font-size": 22
+    },
+    "reason": "Separate primary labels and supporting labels within the existing semantic node"
+  },
+  {
+    "file": "public/diagrams/asset-management-app-a-architecture/monthly-input-light.svg",
+    "text": "収入と利用金額の差額",
+    "before": {
+      "y": 475,
+      "font-size": 22
+    },
+    "after": {
+      "y": 478,
+      "font-size": 20
+    },
+    "reason": "Separate primary labels and supporting labels within the existing semantic node"
+  },
+  {
+    "file": "public/diagrams/asset-management-app-a-architecture/monthly-input-dark.svg",
+    "text": "固定額は事前登録",
+    "before": {
+      "y": 86,
+      "font-size": 24
+    },
+    "after": {
+      "y": 82,
+      "font-size": 22
+    },
+    "reason": "Separate primary labels and supporting labels within the existing semantic node"
+  },
+  {
+    "file": "public/diagrams/asset-management-app-a-architecture/monthly-input-dark.svg",
+    "text": "繰り返し利用する情報",
+    "before": {
+      "y": 115,
+      "font-size": 22
+    },
+    "after": {
+      "y": 118,
+      "font-size": 20
+    },
+    "reason": "Separate primary labels and supporting labels within the existing semantic node"
+  },
+  {
+    "file": "public/diagrams/asset-management-app-a-architecture/monthly-input-dark.svg",
+    "text": "変動額は月末入力",
+    "before": {
+      "y": 206,
+      "font-size": 24
+    },
+    "after": {
+      "y": 202,
+      "font-size": 22
+    },
+    "reason": "Separate primary labels and supporting labels within the existing semantic node"
+  },
+  {
+    "file": "public/diagrams/asset-management-app-a-architecture/monthly-input-dark.svg",
+    "text": "その月の金額を利用者が確認",
+    "before": {
+      "y": 235,
+      "font-size": 22
+    },
+    "after": {
+      "y": 238,
+      "font-size": 20
+    },
+    "reason": "Separate primary labels and supporting labels within the existing semantic node"
+  },
+  {
+    "file": "public/diagrams/asset-management-app-a-architecture/monthly-input-dark.svg",
+    "text": "未入力なら月末に通知",
+    "before": {
+      "y": 326,
+      "font-size": 24
+    },
+    "after": {
+      "y": 322,
+      "font-size": 22
+    },
+    "reason": "Separate primary labels and supporting labels within the existing semantic node"
+  },
+  {
+    "file": "public/diagrams/asset-management-app-a-architecture/monthly-input-dark.svg",
+    "text": "月末にスマートフォンへ",
+    "before": {
+      "y": 355,
+      "font-size": 22
+    },
+    "after": {
+      "y": 358,
+      "font-size": 20
+    },
+    "reason": "Separate primary labels and supporting labels within the existing semantic node"
+  },
+  {
+    "file": "public/diagrams/asset-management-app-a-architecture/monthly-input-dark.svg",
+    "text": "収支と資産状態を確認",
+    "before": {
+      "y": 446,
+      "font-size": 24
+    },
+    "after": {
+      "y": 442,
+      "font-size": 22
+    },
+    "reason": "Separate primary labels and supporting labels within the existing semantic node"
+  },
+  {
+    "file": "public/diagrams/asset-management-app-a-architecture/monthly-input-dark.svg",
+    "text": "収入と利用金額の差額",
+    "before": {
+      "y": 475,
+      "font-size": 22
+    },
+    "after": {
+      "y": 478,
+      "font-size": 20
+    },
+    "reason": "Separate primary labels and supporting labels within the existing semantic node"
+  },
+  {
+    "file": "public/diagrams/asset-management-app-a-architecture/monthly-backup-light.svg",
+    "text": "月末の記録を保存",
+    "before": {
+      "y": 86,
+      "font-size": 24
+    },
+    "after": {
+      "y": 82,
+      "font-size": 22
+    },
+    "reason": "Separate primary labels and supporting labels within the existing semantic node"
+  },
+  {
+    "file": "public/diagrams/asset-management-app-a-architecture/monthly-backup-light.svg",
+    "text": "バックアップを開始",
+    "before": {
+      "y": 115,
+      "font-size": 22
+    },
+    "after": {
+      "y": 118,
+      "font-size": 20
+    },
+    "reason": "Separate primary labels and supporting labels within the existing semantic node"
+  },
+  {
+    "file": "public/diagrams/asset-management-app-a-architecture/monthly-backup-light.svg",
+    "text": "新しいバックアップを作成",
+    "before": {
+      "y": 206,
+      "font-size": 24
+    },
+    "after": {
+      "y": 202,
+      "font-size": 22
+    },
+    "reason": "Separate primary labels and supporting labels within the existing semantic node"
+  },
+  {
+    "file": "public/diagrams/asset-management-app-a-architecture/monthly-backup-light.svg",
+    "text": "外付けHDDへ保存",
+    "before": {
+      "y": 235,
+      "font-size": 22
+    },
+    "after": {
+      "y": 238,
+      "font-size": 20
+    },
+    "reason": "Separate primary labels and supporting labels within the existing semantic node"
+  },
+  {
+    "file": "public/diagrams/asset-management-app-a-architecture/monthly-backup-light.svg",
+    "text": "保存成功を確認",
+    "before": {
+      "y": 326,
+      "font-size": 24
+    },
+    "after": {
+      "y": 322,
+      "font-size": 22
+    },
+    "reason": "Separate primary labels and supporting labels within the existing semantic node"
+  },
+  {
+    "file": "public/diagrams/asset-management-app-a-architecture/monthly-backup-light.svg",
+    "text": "失敗時は既存分を保持",
+    "before": {
+      "y": 355,
+      "font-size": 22
+    },
+    "after": {
+      "y": 358,
+      "font-size": 20
+    },
+    "reason": "Separate primary labels and supporting labels within the existing semantic node"
+  },
+  {
+    "file": "public/diagrams/asset-management-app-a-architecture/monthly-backup-light.svg",
+    "text": "成功後に古い分を削除",
+    "before": {
+      "y": 446,
+      "font-size": 24
+    },
+    "after": {
+      "y": 442,
+      "font-size": 22
+    },
+    "reason": "Separate primary labels and supporting labels within the existing semantic node"
+  },
+  {
+    "file": "public/diagrams/asset-management-app-a-architecture/monthly-backup-light.svg",
+    "text": "最新3回分を保持",
+    "before": {
+      "y": 475,
+      "font-size": 22
+    },
+    "after": {
+      "y": 478,
+      "font-size": 20
+    },
+    "reason": "Separate primary labels and supporting labels within the existing semantic node"
+  },
+  {
+    "file": "public/diagrams/asset-management-app-a-architecture/monthly-backup-dark.svg",
+    "text": "月末の記録を保存",
+    "before": {
+      "y": 86,
+      "font-size": 24
+    },
+    "after": {
+      "y": 82,
+      "font-size": 22
+    },
+    "reason": "Separate primary labels and supporting labels within the existing semantic node"
+  },
+  {
+    "file": "public/diagrams/asset-management-app-a-architecture/monthly-backup-dark.svg",
+    "text": "バックアップを開始",
+    "before": {
+      "y": 115,
+      "font-size": 22
+    },
+    "after": {
+      "y": 118,
+      "font-size": 20
+    },
+    "reason": "Separate primary labels and supporting labels within the existing semantic node"
+  },
+  {
+    "file": "public/diagrams/asset-management-app-a-architecture/monthly-backup-dark.svg",
+    "text": "新しいバックアップを作成",
+    "before": {
+      "y": 206,
+      "font-size": 24
+    },
+    "after": {
+      "y": 202,
+      "font-size": 22
+    },
+    "reason": "Separate primary labels and supporting labels within the existing semantic node"
+  },
+  {
+    "file": "public/diagrams/asset-management-app-a-architecture/monthly-backup-dark.svg",
+    "text": "外付けHDDへ保存",
+    "before": {
+      "y": 235,
+      "font-size": 22
+    },
+    "after": {
+      "y": 238,
+      "font-size": 20
+    },
+    "reason": "Separate primary labels and supporting labels within the existing semantic node"
+  },
+  {
+    "file": "public/diagrams/asset-management-app-a-architecture/monthly-backup-dark.svg",
+    "text": "保存成功を確認",
+    "before": {
+      "y": 326,
+      "font-size": 24
+    },
+    "after": {
+      "y": 322,
+      "font-size": 22
+    },
+    "reason": "Separate primary labels and supporting labels within the existing semantic node"
+  },
+  {
+    "file": "public/diagrams/asset-management-app-a-architecture/monthly-backup-dark.svg",
+    "text": "失敗時は既存分を保持",
+    "before": {
+      "y": 355,
+      "font-size": 22
+    },
+    "after": {
+      "y": 358,
+      "font-size": 20
+    },
+    "reason": "Separate primary labels and supporting labels within the existing semantic node"
+  },
+  {
+    "file": "public/diagrams/asset-management-app-a-architecture/monthly-backup-dark.svg",
+    "text": "成功後に古い分を削除",
+    "before": {
+      "y": 446,
+      "font-size": 24
+    },
+    "after": {
+      "y": 442,
+      "font-size": 22
+    },
+    "reason": "Separate primary labels and supporting labels within the existing semantic node"
+  },
+  {
+    "file": "public/diagrams/asset-management-app-a-architecture/monthly-backup-dark.svg",
+    "text": "最新3回分を保持",
+    "before": {
+      "y": 475,
+      "font-size": 22
+    },
+    "after": {
+      "y": 478,
+      "font-size": 20
+    },
+    "reason": "Separate primary labels and supporting labels within the existing semantic node"
+  },
+  {
+    "file": "public/diagrams/math-phase-two/policy-clip-light.svg",
+    "text": "0",
+    "before": {
+      "y": 245,
+      "font-size": 18
+    },
+    "after": {
+      "y": 235
+    },
+    "reason": "Separate the first plot axis labels from the second plot heading; plot coordinates and values unchanged"
+  },
+  {
+    "file": "public/diagrams/math-phase-two/policy-clip-light.svg",
+    "text": "1",
+    "before": {
+      "y": 245,
+      "font-size": 18
+    },
+    "after": {
+      "y": 235
+    },
+    "reason": "Separate the first plot axis labels from the second plot heading; plot coordinates and values unchanged"
+  },
+  {
+    "file": "public/diagrams/math-phase-two/policy-clip-light.svg",
+    "text": "2",
+    "before": {
+      "y": 245,
+      "font-size": 18
+    },
+    "after": {
+      "y": 235
+    },
+    "reason": "Separate the first plot axis labels from the second plot heading; plot coordinates and values unchanged"
+  },
+  {
+    "file": "public/diagrams/math-phase-two/policy-clip-light.svg",
+    "text": "優位性 = -1",
+    "before": {
+      "y": 260,
+      "font-size": 22
+    },
+    "after": {
+      "y": 270,
+      "font-size": 20
+    },
+    "reason": "Separate the first plot axis labels from the second plot heading; plot coordinates and values unchanged"
+  },
+  {
+    "file": "public/diagrams/math-phase-two/policy-clip-dark.svg",
+    "text": "0",
+    "before": {
+      "y": 245,
+      "font-size": 18
+    },
+    "after": {
+      "y": 235
+    },
+    "reason": "Separate the first plot axis labels from the second plot heading; plot coordinates and values unchanged"
+  },
+  {
+    "file": "public/diagrams/math-phase-two/policy-clip-dark.svg",
+    "text": "1",
+    "before": {
+      "y": 245,
+      "font-size": 18
+    },
+    "after": {
+      "y": 235
+    },
+    "reason": "Separate the first plot axis labels from the second plot heading; plot coordinates and values unchanged"
+  },
+  {
+    "file": "public/diagrams/math-phase-two/policy-clip-dark.svg",
+    "text": "2",
+    "before": {
+      "y": 245,
+      "font-size": 18
+    },
+    "after": {
+      "y": 235
+    },
+    "reason": "Separate the first plot axis labels from the second plot heading; plot coordinates and values unchanged"
+  },
+  {
+    "file": "public/diagrams/math-phase-two/policy-clip-dark.svg",
+    "text": "優位性 = -1",
+    "before": {
+      "y": 260,
+      "font-size": 22
+    },
+    "after": {
+      "y": 270,
+      "font-size": 20
+    },
+    "reason": "Separate the first plot axis labels from the second plot heading; plot coordinates and values unchanged"
+  }
+]

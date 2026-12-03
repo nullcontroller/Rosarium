@@ -1,0 +1,118 @@
+[
+  {
+    "file": "package-lock.json",
+    "unchanged": true
+  },
+  {
+    "file": "package.json",
+    "unchanged": true
+  },
+  {
+    "file": "src/components/BookmarkOpen.astro",
+    "unchanged": true
+  },
+  {
+    "file": "src/components/BookmarkPanel.astro",
+    "unchanged": true
+  },
+  {
+    "file": "src/components/BookmarkToggle.astro",
+    "unchanged": true
+  },
+  {
+    "file": "src/components/GoogleAnalytics.astro",
+    "unchanged": true
+  },
+  {
+    "file": "src/components/PwaStatus.astro",
+    "unchanged": true
+  },
+  {
+    "file": "src/components/ReferencePanel.astro",
+    "unchanged": true
+  },
+  {
+    "file": "src/components/ReferenceSearch.astro",
+    "unchanged": true
+  },
+  {
+    "file": "src/content/reference/evaluation-metrics.md",
+    "unchanged": true
+  },
+  {
+    "file": "src/content/reference/glossary.md",
+    "unchanged": true
+  },
+  {
+    "file": "src/content/reference/mathematical-reference.md",
+    "unchanged": true
+  },
+  {
+    "file": "src/content/reference/responsibility-state-model.md",
+    "unchanged": true
+  },
+  {
+    "file": "src/data/compatibility-urls.mjs",
+    "unchanged": true
+  },
+  {
+    "file": "src/data/recent-growth.ts",
+    "unchanged": true
+  },
+  {
+    "file": "src/lib/analytics.ts",
+    "unchanged": true
+  },
+  {
+    "file": "src/lib/bookmark-catalog.mjs",
+    "unchanged": true
+  },
+  {
+    "file": "src/lib/bookmark-store.mjs",
+    "unchanged": true
+  },
+  {
+    "file": "src/lib/bookmarks-client.ts",
+    "unchanged": true
+  },
+  {
+    "file": "src/lib/bookmarks.mjs",
+    "unchanged": true
+  },
+  {
+    "file": "src/lib/pwa-environment.mjs",
+    "unchanged": true
+  },
+  {
+    "file": "src/lib/reference-categories.mjs",
+    "unchanged": true
+  },
+  {
+    "file": "src/lib/reference-faq.mjs",
+    "unchanged": true
+  },
+  {
+    "file": "src/lib/reference-panel.mjs",
+    "unchanged": true
+  },
+  {
+    "file": "src/lib/reference-search-client.ts",
+    "unchanged": true
+  },
+  {
+    "file": "src/lib/reference-search.mjs",
+    "unchanged": true
+  },
+  {
+    "file": "src/lib/reference-suggestions.mjs",
+    "unchanged": true
+  },
+  {
+    "file": "src/pages/bookmarks.json.ts",
+    "unchanged": true
+  },
+  {
+    "file": "src/pwa/worker.js",
+    "unchanged": true
+  }
+]

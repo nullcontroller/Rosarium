@@ -1,7 +1,8 @@
 {
-  "scope": "3 selected source articles and all new public SVG/CSS only; not a new audit of untouched baseline pages",
-  "checkedFiles": 20,
-  "forbiddenNameOldDesignInternalPathCredentialPatternHits": 0,
+  "scope": "Final normal-build public deliverables and active asset-management Book. Pattern scan and editorial diff review; not a universal proof of absence.",
+  "checkedFiles": 816,
+  "forbiddenPatternHits": [],
   "privateHandoffIncluded": false,
-  "productionPublished": false
+  "productionPublished": false,
+  "oldDriveDesignInActiveBook": 0
 }

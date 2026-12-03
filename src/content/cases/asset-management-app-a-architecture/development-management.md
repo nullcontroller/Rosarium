@@ -10,7 +10,7 @@ status: "published"
 public: true
 lifecycle: "active"
 published_at: "2026-11-28"
-last_updated: "2026-11-28"
+last_updated: "2026-12-03"
 entry_points: ["ai"]
 tags: ["個人開発", "システム方式設計", "運用設計"]
 series: "asset-management-app-a-architecture"
@@ -34,11 +34,7 @@ ChatGPTとCodexを活用し、資産管理アプリAを5日間で開発した。
 |ChatGPT|要求整理、設計、実装指示、品質レビュー、改善管理|
 |Codex|実装、テスト、修正|
 
-<figure class="diagram diagram-static">
-  <img class="diagram-light" src="/diagrams/asset-management-app-a-architecture/development-responsibility-light.svg" alt="人間は目的・制約・重要判断、ステージングでの評価、最終承認を担う。ChatGPTは要求整理・指示とレビューZIPの確認を担い、Codexは実装・テストと二つの成果物の用意を担う" width="440" height="630" loading="lazy" />
-  <img class="diagram-dark" src="/diagrams/asset-management-app-a-architecture/development-responsibility-dark.svg" alt="人間は目的・制約・重要判断、ステージングでの評価、最終承認を担う。ChatGPTは要求整理・指示とレビューZIPの確認を担い、Codexは実装・テストと二つの成果物の用意を担う" width="440" height="630" loading="lazy" />
-  <figcaption>開発における責任分界。破線は人間、太線はAI支援を表す。工程の順序ではなく、担当する責務と確認対象を示す。</figcaption>
-</figure>
+
 
 ## 人間の判断がボトルネックになる構造
 

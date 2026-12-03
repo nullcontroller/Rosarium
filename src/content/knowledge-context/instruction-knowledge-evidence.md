@@ -6,7 +6,7 @@ title: Instruction・Knowledge・Evidenceの責務分離
 kind: guide
 section: knowledge-context
 status: published
-last_updated: "2026-10-04"
+last_updated: "2026-12-03"
 tags:
   - knowledge-context
 published_at: "2026-09-23"
@@ -18,7 +18,7 @@ source:
   topics: []
 publication_date_basis: fallback
 ---
-## Instruction・Knowledge・Evidenceの責務分離
+<span id="instructionknowledgeevidenceの責務分離" aria-hidden="true"></span>
 
 > 種別：設計原則 / 責務分離 / Context設計
 > 適用対象：生成AI、RAG、QAチャット、AIエージェント
@@ -40,7 +40,7 @@ AIへ渡す情報は、すべて最終的にはモデルが読み取るコンテ
 
 ---
 
-### 数式で見た三つの役割
+## 数式で見た三つの役割
 
 入力を $X$、指示を $I$、継続的な知識を $K$、検索によって取得した根拠を $Z$、出力を $Y$ とします。
 
@@ -62,7 +62,7 @@ $$
 
 ---
 
-### 1. Instruction：何をさせるか
+## 1. Instruction：何をさせるか
 
 Instructionは、AIへ今回の仕事と振る舞いを伝える情報です。
 
@@ -89,7 +89,7 @@ Instructionは重要ですが、セキュリティ機構そのものではあり
 
 ---
 
-### 2. Knowledge：何を前提とするか
+## 2. Knowledge：何を前提とするか
 
 Knowledgeは、複数の処理で継続的に利用する知識です。
 
@@ -114,7 +114,7 @@ AIが組織固有の前提を理解し、同じ基準を繰り返し利用する
 
 ---
 
-### 3. Retrieved Evidence：今回、何を根拠として使うか
+## 3. Retrieved Evidence：今回、何を根拠として使うか
 
 Retrieved Evidenceは、今回の入力に応じて検索し、回答の根拠候補として取り出した情報です。
 
@@ -151,7 +151,7 @@ Retrieved Evidenceは「真実」ではなく、**回答時に利用する根拠
 
 ---
 
-### 三つは、保存場所ではなく役割で分ける
+## 三つは、保存場所ではなく役割で分ける
 
 例えば、ある社内規程が常にAIへ与えられるなら、継続的なKnowledgeとして扱えます。
 
@@ -192,7 +192,7 @@ AIの回答
 
 ---
 
-### なぜ役割を分けるのか
+## なぜ役割を分けるのか
 
 三つを分ける目的は、AIを必ず正しく動かすことではありません。
 
@@ -232,11 +232,11 @@ Generationの問題
 
 ---
 
-### QAチャットで考える
+## QAチャットで考える
 
 社内規程に答えるQAチャットを例にします。
 
-#### Instruction
+### Instruction
 
 ```text
 質問に関係する規程を根拠として回答する。
@@ -244,7 +244,7 @@ Generationの問題
 根拠を取得できない場合は、回答を推測しない。
 ```
 
-#### Knowledge
+### Knowledge
 
 ```text
 社内用語の定義
@@ -253,7 +253,7 @@ Generationの問題
 人事部門へ移管する条件
 ```
 
-#### Retrieved Evidence
+### Retrieved Evidence
 
 ```text
 利用者の質問に応じて検索された、現在有効な規程の該当箇所
@@ -265,7 +265,7 @@ Generationの問題
 
 ---
 
-### 三つを分けても、正しさは保証されない
+## 三つを分けても、正しさは保証されない
 
 Instruction、Knowledge、Retrieved Evidenceを整理すると、AIシステムは理解しやすくなります。
 
@@ -285,7 +285,7 @@ Instruction、Knowledge、Retrieved Evidenceを整理すると、AIシステム�
 
 ---
 
-### まとめ
+## まとめ
 
 AIへ渡す情報は、設計上、次の三つの役割に整理できます。
 
@@ -305,7 +305,7 @@ RAGは「事実そのもの」ではなく、必要な根拠候補を検索し�
 
 ---
 
-### 参考資料
+## 参考資料
 
 - Brown et al., [Language Models are Few-Shot Learners](https://arxiv.org/abs/2005.14165)
 - Lewis et al., [Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks](https://arxiv.org/abs/2005.11401)

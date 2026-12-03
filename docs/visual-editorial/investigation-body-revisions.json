@@ -1,0 +1,17 @@
+[
+  {
+    "file": "src/content/cases/ai-technical-investigation/crash-resolution.md",
+    "bodySha256": "c705c4496061361796956521eb5f21ac1d8a55d9ab2687c177c22d74175ca265",
+    "reason": "同一の担当範囲を表す狭幅図説に整合"
+  },
+  {
+    "file": "src/content/cases/ai-technical-investigation/memory-leak-investigation.md",
+    "bodySha256": "27296eda25236b168977961095dbbac623ebaa2ce09336d4a0c9a5a2294987ed",
+    "reason": "重複タイムラインを省略、旧アンカー保全"
+  },
+  {
+    "file": "src/content/cases/ai-technical-investigation/reusable-method.md",
+    "bodySha256": "4a3eeeabf370a35f0ca46f352ffe9fd066c5524f403989ee724bf446599fd72b",
+    "reason": "入力要素を表に統合・説明位置を移動、旧アンカー保全"
+  }
+]

@@ -1,0 +1,1410 @@
+[
+  {
+    "file": "public/diagrams/static/architecture--change-and-reevaluation-1-light.svg",
+    "before": "Knowledge変更",
+    "after": "知識の変更",
+    "lines": [
+      "知識の変更"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/architecture--change-and-reevaluation-1-light.svg",
+    "before": "Context",
+    "after": "文脈",
+    "lines": [
+      "文脈"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/architecture--change-and-reevaluation-1-dark.svg",
+    "before": "Knowledge変更",
+    "after": "知識の変更",
+    "lines": [
+      "知識の変更"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/architecture--change-and-reevaluation-1-dark.svg",
+    "before": "Context",
+    "after": "文脈",
+    "lines": [
+      "文脈"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/architecture--cost-latency-routing-1-light.svg",
+    "before": "Task",
+    "after": "タスク",
+    "lines": [
+      "タスク"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/architecture--cost-latency-routing-1-light.svg",
+    "before": "品質Gate",
+    "after": "品質判定",
+    "lines": [
+      "品質判定"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/architecture--cost-latency-routing-1-light.svg",
+    "before": "高性能Model",
+    "after": "高性能モデル",
+    "lines": [
+      "高性能モデル"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/architecture--cost-latency-routing-1-dark.svg",
+    "before": "Task",
+    "after": "タスク",
+    "lines": [
+      "タスク"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/architecture--cost-latency-routing-1-dark.svg",
+    "before": "品質Gate",
+    "after": "品質判定",
+    "lines": [
+      "品質判定"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/architecture--cost-latency-routing-1-dark.svg",
+    "before": "高性能Model",
+    "after": "高性能モデル",
+    "lines": [
+      "高性能モデル"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/architecture--prompts-as-interfaces-1-light.svg",
+    "before": "observed・retrieved",
+    "after": "観測・取得済み",
+    "lines": [
+      "観測・取得済み"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/architecture--prompts-as-interfaces-1-light.svg",
+    "before": "inferred・proposed",
+    "after": "推論・提案済み",
+    "lines": [
+      "推論・提案済み"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/architecture--prompts-as-interfaces-1-light.svg",
+    "before": "Quality Gate",
+    "after": "品質判定",
+    "lines": [
+      "品質判定"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/architecture--prompts-as-interfaces-1-light.svg",
+    "before": "verified",
+    "after": "検証済み",
+    "lines": [
+      "検証済み"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/architecture--prompts-as-interfaces-1-light.svg",
+    "before": "repair・retrieve",
+    "after": "修正・再検索",
+    "lines": [
+      "修正・再検索"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/architecture--prompts-as-interfaces-1-light.svg",
+    "before": "Human Review",
+    "after": "人間レビュー",
+    "lines": [
+      "人間レビュー"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/architecture--prompts-as-interfaces-1-light.svg",
+    "before": "approved",
+    "after": "承認済み",
+    "lines": [
+      "承認済み"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/architecture--prompts-as-interfaces-1-dark.svg",
+    "before": "observed・retrieved",
+    "after": "観測・取得済み",
+    "lines": [
+      "観測・取得済み"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/architecture--prompts-as-interfaces-1-dark.svg",
+    "before": "inferred・proposed",
+    "after": "推論・提案済み",
+    "lines": [
+      "推論・提案済み"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/architecture--prompts-as-interfaces-1-dark.svg",
+    "before": "Quality Gate",
+    "after": "品質判定",
+    "lines": [
+      "品質判定"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/architecture--prompts-as-interfaces-1-dark.svg",
+    "before": "verified",
+    "after": "検証済み",
+    "lines": [
+      "検証済み"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/architecture--prompts-as-interfaces-1-dark.svg",
+    "before": "repair・retrieve",
+    "after": "修正・再検索",
+    "lines": [
+      "修正・再検索"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/architecture--prompts-as-interfaces-1-dark.svg",
+    "before": "Human Review",
+    "after": "人間レビュー",
+    "lines": [
+      "人間レビュー"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/architecture--prompts-as-interfaces-1-dark.svg",
+    "before": "approved",
+    "after": "承認済み",
+    "lines": [
+      "承認済み"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/architecture--reference-architecture-1-light.svg",
+    "before": "範囲・Risk判定",
+    "after": "範囲・リスク判定",
+    "lines": [
+      "範囲・リスク判定"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/architecture--reference-architecture-1-light.svg",
+    "before": "Context Assembly",
+    "after": "文脈の組み立て",
+    "lines": [
+      "文脈の組み立て"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/architecture--reference-architecture-1-light.svg",
+    "before": "検証・Decision Gate",
+    "after": "検証・実行判定",
+    "lines": [
+      "検証・実行判定"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/architecture--reference-architecture-1-light.svg",
+    "before": "業務System・外部作用",
+    "after": "業務システム・外部作用",
+    "lines": [
+      "業務システム・外部作用"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/architecture--reference-architecture-1-dark.svg",
+    "before": "範囲・Risk判定",
+    "after": "範囲・リスク判定",
+    "lines": [
+      "範囲・リスク判定"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/architecture--reference-architecture-1-dark.svg",
+    "before": "Context Assembly",
+    "after": "文脈の組み立て",
+    "lines": [
+      "文脈の組み立て"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/architecture--reference-architecture-1-dark.svg",
+    "before": "検証・Decision Gate",
+    "after": "検証・実行判定",
+    "lines": [
+      "検証・実行判定"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/architecture--reference-architecture-1-dark.svg",
+    "before": "業務System・外部作用",
+    "after": "業務システム・外部作用",
+    "lines": [
+      "業務システム・外部作用"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/evaluation-hitl--code-evaluation-acceptance-1-light.svg",
+    "before": "Build・Test・解析",
+    "after": "ビルド・テスト・解析",
+    "lines": [
+      "ビルド・テスト・解析"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/evaluation-hitl--code-evaluation-acceptance-1-dark.svg",
+    "before": "Build・Test・解析",
+    "after": "ビルド・テスト・解析",
+    "lines": [
+      "ビルド・テスト・解析"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/evaluation-hitl--responsibility-and-hitl-1-light.svg",
+    "before": "Generated",
+    "after": "生成済み",
+    "lines": [
+      "生成済み"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/evaluation-hitl--responsibility-and-hitl-1-light.svg",
+    "before": "Validated",
+    "after": "機械検証済み",
+    "lines": [
+      "機械検証",
+      "済み"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/evaluation-hitl--responsibility-and-hitl-1-light.svg",
+    "before": "Rejected",
+    "after": "却下",
+    "lines": [
+      "却下"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/evaluation-hitl--responsibility-and-hitl-1-light.svg",
+    "before": "Reviewed",
+    "after": "レビュー済み",
+    "lines": [
+      "レビュー",
+      "済み"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/evaluation-hitl--responsibility-and-hitl-1-light.svg",
+    "before": "Approved",
+    "after": "承認済み",
+    "lines": [
+      "承認済み"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/evaluation-hitl--responsibility-and-hitl-1-light.svg",
+    "before": "Escalated",
+    "after": "人間へ移管",
+    "lines": [
+      "人間へ移",
+      "管"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/evaluation-hitl--responsibility-and-hitl-1-light.svg",
+    "before": "Executed",
+    "after": "実行済み",
+    "lines": [
+      "実行済",
+      "み"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/evaluation-hitl--responsibility-and-hitl-1-light.svg",
+    "before": "Monitored",
+    "after": "監視中",
+    "lines": [
+      "監視中"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/evaluation-hitl--responsibility-and-hitl-1-light.svg",
+    "before": "RolledBack",
+    "after": "復旧済み",
+    "lines": [
+      "復旧済み"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/evaluation-hitl--responsibility-and-hitl-1-dark.svg",
+    "before": "Generated",
+    "after": "生成済み",
+    "lines": [
+      "生成済み"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/evaluation-hitl--responsibility-and-hitl-1-dark.svg",
+    "before": "Validated",
+    "after": "機械検証済み",
+    "lines": [
+      "機械検証",
+      "済み"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/evaluation-hitl--responsibility-and-hitl-1-dark.svg",
+    "before": "Rejected",
+    "after": "却下",
+    "lines": [
+      "却下"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/evaluation-hitl--responsibility-and-hitl-1-dark.svg",
+    "before": "Reviewed",
+    "after": "レビュー済み",
+    "lines": [
+      "レビュー",
+      "済み"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/evaluation-hitl--responsibility-and-hitl-1-dark.svg",
+    "before": "Approved",
+    "after": "承認済み",
+    "lines": [
+      "承認済み"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/evaluation-hitl--responsibility-and-hitl-1-dark.svg",
+    "before": "Escalated",
+    "after": "人間へ移管",
+    "lines": [
+      "人間へ移",
+      "管"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/evaluation-hitl--responsibility-and-hitl-1-dark.svg",
+    "before": "Executed",
+    "after": "実行済み",
+    "lines": [
+      "実行済",
+      "み"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/evaluation-hitl--responsibility-and-hitl-1-dark.svg",
+    "before": "Monitored",
+    "after": "監視中",
+    "lines": [
+      "監視中"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/evaluation-hitl--responsibility-and-hitl-1-dark.svg",
+    "before": "RolledBack",
+    "after": "復旧済み",
+    "lines": [
+      "復旧済み"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/evaluation-hitl--responsibility-and-hitl-2-light.svg",
+    "before": "停止・Rollback",
+    "after": "停止・復旧",
+    "lines": [
+      "停止・復旧"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/evaluation-hitl--responsibility-and-hitl-2-light.svg",
+    "before": "Incident Review",
+    "after": "障害の振り返り",
+    "lines": [
+      "障害の振り返り"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/evaluation-hitl--responsibility-and-hitl-2-dark.svg",
+    "before": "停止・Rollback",
+    "after": "停止・復旧",
+    "lines": [
+      "停止・復旧"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/evaluation-hitl--responsibility-and-hitl-2-dark.svg",
+    "before": "Incident Review",
+    "after": "障害の振り返り",
+    "lines": [
+      "障害の振り返り"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/evaluation-hitl--responsibility-and-hitl-3-light.svg",
+    "before": "Riskを分類",
+    "after": "リスクを分類",
+    "lines": [
+      "リスクを分類"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/evaluation-hitl--responsibility-and-hitl-3-dark.svg",
+    "before": "Riskを分類",
+    "after": "リスクを分類",
+    "lines": [
+      "リスクを分類"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/foundations--ai-business-design--asking-versus-delegating-1-light.svg",
+    "before": "仕事に必要なKnowledgeを確認",
+    "after": "仕事に必要な知識を確認",
+    "lines": [
+      "仕事に必要な知識を確認"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/foundations--ai-business-design--asking-versus-delegating-1-light.svg",
+    "before": "RAG・Tool・人から追加",
+    "after": "RAG・ツール・人から追加",
+    "lines": [
+      "RAG・ツール・人から追加"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/foundations--ai-business-design--asking-versus-delegating-1-dark.svg",
+    "before": "仕事に必要なKnowledgeを確認",
+    "after": "仕事に必要な知識を確認",
+    "lines": [
+      "仕事に必要な知識を確認"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/foundations--ai-business-design--asking-versus-delegating-1-dark.svg",
+    "before": "RAG・Tool・人から追加",
+    "after": "RAG・ツール・人から追加",
+    "lines": [
+      "RAG・ツール・人から追加"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/foundations--guardrail-models-1-light.svg",
+    "before": "Yes",
+    "after": "はい",
+    "lines": [
+      "はい"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/foundations--guardrail-models-1-light.svg",
+    "before": "入力・Context",
+    "after": "入力・文脈",
+    "lines": [
+      "入力・文脈"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/foundations--guardrail-models-1-dark.svg",
+    "before": "Yes",
+    "after": "はい",
+    "lines": [
+      "はい"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/foundations--guardrail-models-1-dark.svg",
+    "before": "入力・Context",
+    "after": "入力・文脈",
+    "lines": [
+      "入力・文脈"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/math-phase-three/icl-context-light.svg",
+    "before": "指示のみ → Zero-shot",
+    "after": "指示のみ → 例示なし",
+    "representation": "text only; coordinates/data unchanged"
+  },
+  {
+    "file": "public/diagrams/math-phase-three/icl-context-light.svg",
+    "before": "指示＋一例 → One-shot",
+    "after": "指示＋一例 → 一例を参照",
+    "representation": "text only; coordinates/data unchanged"
+  },
+  {
+    "file": "public/diagrams/math-phase-three/icl-context-light.svg",
+    "before": "指示＋少数例 → Few-shot",
+    "after": "指示＋少数例 → 少数例を参照",
+    "representation": "text only; coordinates/data unchanged"
+  },
+  {
+    "file": "public/diagrams/math-phase-three/icl-context-light.svg",
+    "before": "Attention → 回答の分布",
+    "after": "注意機構 → 回答の分布",
+    "representation": "text only; coordinates/data unchanged"
+  },
+  {
+    "file": "public/diagrams/math-phase-three/icl-context-dark.svg",
+    "before": "指示のみ → Zero-shot",
+    "after": "指示のみ → 例示なし",
+    "representation": "text only; coordinates/data unchanged"
+  },
+  {
+    "file": "public/diagrams/math-phase-three/icl-context-dark.svg",
+    "before": "指示＋一例 → One-shot",
+    "after": "指示＋一例 → 一例を参照",
+    "representation": "text only; coordinates/data unchanged"
+  },
+  {
+    "file": "public/diagrams/math-phase-three/icl-context-dark.svg",
+    "before": "指示＋少数例 → Few-shot",
+    "after": "指示＋少数例 → 少数例を参照",
+    "representation": "text only; coordinates/data unchanged"
+  },
+  {
+    "file": "public/diagrams/math-phase-three/icl-context-dark.svg",
+    "before": "Attention → 回答の分布",
+    "after": "注意機構 → 回答の分布",
+    "representation": "text only; coordinates/data unchanged"
+  },
+  {
+    "file": "public/diagrams/math-phase-four/patching-comparison-light.svg",
+    "before": "人工 readout：M = 2u − 0.5",
+    "after": "人工の読み出し：M = 2u − 0.5",
+    "representation": "text only; coordinates/data unchanged"
+  },
+  {
+    "file": "public/diagrams/math-phase-four/patching-comparison-light.svg",
+    "before": "clean (1,1)：1.5 ／ corrupt (0,0)：−0.5",
+    "after": "破損前 (1,1)：1.5 ／ 破損後 (0,0)：−0.5",
+    "representation": "text only; coordinates/data unchanged"
+  },
+  {
+    "file": "public/diagrams/math-phase-four/patching-comparison-dark.svg",
+    "before": "人工 readout：M = 2u − 0.5",
+    "after": "人工の読み出し：M = 2u − 0.5",
+    "representation": "text only; coordinates/data unchanged"
+  },
+  {
+    "file": "public/diagrams/math-phase-four/patching-comparison-dark.svg",
+    "before": "clean (1,1)：1.5 ／ corrupt (0,0)：−0.5",
+    "after": "破損前 (1,1)：1.5 ／ 破損後 (0,0)：−0.5",
+    "representation": "text only; coordinates/data unchanged"
+  },
+  {
+    "file": "public/diagrams/math-phase-three/moe-routing-light.svg",
+    "before": "Dense：共通のFFN",
+    "after": "密な層：共通のFFN",
+    "representation": "text only; coordinates/data unchanged"
+  },
+  {
+    "file": "public/diagrams/math-phase-three/moe-routing-light.svg",
+    "before": "MoE：一部のExpertを選ぶ",
+    "after": "MoE：一部のエキスパートを選ぶ",
+    "representation": "text only; coordinates/data unchanged"
+  },
+  {
+    "file": "public/diagrams/math-phase-three/moe-routing-light.svg",
+    "before": "入力 → Router → Top-k 選択",
+    "after": "入力 → ルーター → 上位k個を選択",
+    "representation": "text only; coordinates/data unchanged"
+  },
+  {
+    "file": "public/diagrams/math-phase-three/moe-routing-dark.svg",
+    "before": "Dense：共通のFFN",
+    "after": "密な層：共通のFFN",
+    "representation": "text only; coordinates/data unchanged"
+  },
+  {
+    "file": "public/diagrams/math-phase-three/moe-routing-dark.svg",
+    "before": "MoE：一部のExpertを選ぶ",
+    "after": "MoE：一部のエキスパートを選ぶ",
+    "representation": "text only; coordinates/data unchanged"
+  },
+  {
+    "file": "public/diagrams/math-phase-three/moe-routing-dark.svg",
+    "before": "入力 → Router → Top-k 選択",
+    "after": "入力 → ルーター → 上位k個を選択",
+    "representation": "text only; coordinates/data unchanged"
+  },
+  {
+    "file": "public/diagrams/math-phase-three/moe-load-light.svg",
+    "before": "集中したTop-1",
+    "after": "上位1個への集中",
+    "representation": "text only; coordinates/data unchanged"
+  },
+  {
+    "file": "public/diagrams/math-phase-three/moe-load-dark.svg",
+    "before": "集中したTop-1",
+    "after": "上位1個への集中",
+    "representation": "text only; coordinates/data unchanged"
+  },
+  {
+    "file": "public/diagrams/math-phase-two/policy-light.svg",
+    "before": "score ∇ log π と掛ける",
+    "after": "対数確率の勾配 ∇ log π と掛ける",
+    "representation": "text only; coordinates/data unchanged"
+  },
+  {
+    "file": "public/diagrams/math-phase-two/policy-dark.svg",
+    "before": "score ∇ log π と掛ける",
+    "after": "対数確率の勾配 ∇ log π と掛ける",
+    "representation": "text only; coordinates/data unchanged"
+  },
+  {
+    "file": "public/diagrams/math-phase-two/policy-clip-light.svg",
+    "before": "Advantage = 1",
+    "after": "優位性 = 1",
+    "representation": "text only; coordinates/data unchanged"
+  },
+  {
+    "file": "public/diagrams/math-phase-two/policy-clip-light.svg",
+    "before": "Advantage = -1",
+    "after": "優位性 = -1",
+    "representation": "text only; coordinates/data unchanged"
+  },
+  {
+    "file": "public/diagrams/math-phase-two/policy-clip-dark.svg",
+    "before": "Advantage = 1",
+    "after": "優位性 = 1",
+    "representation": "text only; coordinates/data unchanged"
+  },
+  {
+    "file": "public/diagrams/math-phase-two/policy-clip-dark.svg",
+    "before": "Advantage = -1",
+    "after": "優位性 = -1",
+    "representation": "text only; coordinates/data unchanged"
+  },
+  {
+    "file": "public/diagrams/math-phase-two/speculation-light.svg",
+    "before": "Draft 分布 q → 提案 x",
+    "after": "下書き分布 q → 提案 x",
+    "representation": "text only; coordinates/data unchanged"
+  },
+  {
+    "file": "public/diagrams/math-phase-two/speculation-light.svg",
+    "before": "Target p と比較",
+    "after": "対象分布 p と比較",
+    "representation": "text only; coordinates/data unchanged"
+  },
+  {
+    "file": "public/diagrams/math-phase-two/speculation-dark.svg",
+    "before": "Draft 分布 q → 提案 x",
+    "after": "下書き分布 q → 提案 x",
+    "representation": "text only; coordinates/data unchanged"
+  },
+  {
+    "file": "public/diagrams/math-phase-two/speculation-dark.svg",
+    "before": "Target p と比較",
+    "after": "対象分布 p と比較",
+    "representation": "text only; coordinates/data unchanged"
+  },
+  {
+    "file": "public/diagrams/math-phase-three/ssm-structure-light.svg",
+    "before": "Attention：過去を参照",
+    "after": "注意機構：過去を参照",
+    "representation": "text only; coordinates/data unchanged"
+  },
+  {
+    "file": "public/diagrams/math-phase-three/ssm-structure-light.svg",
+    "before": "現在のQuery → 過去のKey/Value",
+    "after": "現在のクエリ → 過去のキー・バリュー",
+    "representation": "text only; coordinates/data unchanged"
+  },
+  {
+    "file": "public/diagrams/math-phase-three/ssm-structure-light.svg",
+    "before": "Selective：入力で更新規則を変える",
+    "after": "選択型：入力で更新規則を変える",
+    "representation": "text only; coordinates/data unchanged"
+  },
+  {
+    "file": "public/diagrams/math-phase-three/ssm-structure-dark.svg",
+    "before": "Attention：過去を参照",
+    "after": "注意機構：過去を参照",
+    "representation": "text only; coordinates/data unchanged"
+  },
+  {
+    "file": "public/diagrams/math-phase-three/ssm-structure-dark.svg",
+    "before": "現在のQuery → 過去のKey/Value",
+    "after": "現在のクエリ → 過去のキー・バリュー",
+    "representation": "text only; coordinates/data unchanged"
+  },
+  {
+    "file": "public/diagrams/math-phase-three/ssm-structure-dark.svg",
+    "before": "Selective：入力で更新規則を変える",
+    "after": "選択型：入力で更新規則を変える",
+    "representation": "text only; coordinates/data unchanged"
+  },
+  {
+    "file": "public/diagrams/math-phase-four/computation-contract-light.svg",
+    "before": "Attention・位置表現も定義する",
+    "after": "注意機構・位置表現も定義する",
+    "representation": "text only; coordinates/data unchanged"
+  },
+  {
+    "file": "public/diagrams/math-phase-four/computation-contract-dark.svg",
+    "before": "Attention・位置表現も定義する",
+    "after": "注意機構・位置表現も定義する",
+    "representation": "text only; coordinates/data unchanged"
+  },
+  {
+    "file": "public/diagrams/static/knowledge-context--human-and-ai-documentation-1-light.svg",
+    "before": "Canonical Knowledge正本",
+    "after": "知識の正本",
+    "lines": [
+      "知識の正本"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/knowledge-context--human-and-ai-documentation-1-light.svg",
+    "before": "Human View人向けの説明・図・例",
+    "after": "人向けの説明・図・例",
+    "lines": [
+      "人向けの説明・図・例"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/knowledge-context--human-and-ai-documentation-1-light.svg",
+    "before": "AI Access LayerChunk・metadata・索引",
+    "after": "AI向けの参照層：分割・メタデータ・索引",
+    "lines": [
+      "AI向けの参照層：分割・メタ",
+      "データ・索引"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/knowledge-context--human-and-ai-documentation-1-dark.svg",
+    "before": "Canonical Knowledge正本",
+    "after": "知識の正本",
+    "lines": [
+      "知識の正本"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/knowledge-context--human-and-ai-documentation-1-dark.svg",
+    "before": "Human View人向けの説明・図・例",
+    "after": "人向けの説明・図・例",
+    "lines": [
+      "人向けの説明・図・例"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/knowledge-context--human-and-ai-documentation-1-dark.svg",
+    "before": "AI Access LayerChunk・metadata・索引",
+    "after": "AI向けの参照層：分割・メタデータ・索引",
+    "lines": [
+      "AI向けの参照層：分割・メタ",
+      "データ・索引"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/knowledge-context--prompt-structure-1-light.svg",
+    "before": "System Policy",
+    "after": "システム方針",
+    "lines": [
+      "システム方針"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/knowledge-context--prompt-structure-1-light.svg",
+    "before": "Prompt Assembly",
+    "after": "プロンプトの組み立て",
+    "lines": [
+      "プロンプトの組み立て"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/knowledge-context--prompt-structure-1-light.svg",
+    "before": "Task Template",
+    "after": "タスクテンプレート",
+    "lines": [
+      "タスクテンプレー",
+      "ト"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/knowledge-context--prompt-structure-1-light.svg",
+    "before": "Retrieved Context",
+    "after": "検索した関連情報",
+    "lines": [
+      "検索した関連情報"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/knowledge-context--prompt-structure-1-light.svg",
+    "before": "User Input",
+    "after": "ユーザー入力",
+    "lines": [
+      "ユーザー入力"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/knowledge-context--prompt-structure-1-light.svg",
+    "before": "Runtime State",
+    "after": "実行時の状態",
+    "lines": [
+      "実行時の状態"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/knowledge-context--prompt-structure-1-light.svg",
+    "before": "Validation",
+    "after": "出力の妥当性確認",
+    "lines": [
+      "出力の妥当性確",
+      "認"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/knowledge-context--prompt-structure-1-dark.svg",
+    "before": "System Policy",
+    "after": "システム方針",
+    "lines": [
+      "システム方針"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/knowledge-context--prompt-structure-1-dark.svg",
+    "before": "Prompt Assembly",
+    "after": "プロンプトの組み立て",
+    "lines": [
+      "プロンプトの組み立て"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/knowledge-context--prompt-structure-1-dark.svg",
+    "before": "Task Template",
+    "after": "タスクテンプレート",
+    "lines": [
+      "タスクテンプレー",
+      "ト"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/knowledge-context--prompt-structure-1-dark.svg",
+    "before": "Retrieved Context",
+    "after": "検索した関連情報",
+    "lines": [
+      "検索した関連情報"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/knowledge-context--prompt-structure-1-dark.svg",
+    "before": "User Input",
+    "after": "ユーザー入力",
+    "lines": [
+      "ユーザー入力"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/knowledge-context--prompt-structure-1-dark.svg",
+    "before": "Runtime State",
+    "after": "実行時の状態",
+    "lines": [
+      "実行時の状態"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/knowledge-context--prompt-structure-1-dark.svg",
+    "before": "Validation",
+    "after": "出力の妥当性確認",
+    "lines": [
+      "出力の妥当性確",
+      "認"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/software-engineering--code-generation-models-1-light.svg",
+    "before": "説明・Patch",
+    "after": "説明・修正差分",
+    "lines": [
+      "説明・修正差分"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/software-engineering--code-generation-models-1-light.svg",
+    "before": "Tool呼出候補",
+    "after": "ツール呼出候補",
+    "lines": [
+      "ツール呼出候補"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/software-engineering--code-generation-models-1-light.svg",
+    "before": "Context Builder",
+    "after": "文脈の組み立て",
+    "lines": [
+      "文脈の組み立て"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/software-engineering--code-generation-models-1-light.svg",
+    "before": "言語Model",
+    "after": "言語モデル",
+    "lines": [
+      "言語モデル"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/software-engineering--code-generation-models-1-light.svg",
+    "before": "Tool実行",
+    "after": "ツール実行",
+    "lines": [
+      "ツール実行"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/software-engineering--code-generation-models-1-light.svg",
+    "before": "実行結果・新しいEvidence",
+    "after": "実行結果・新しい証拠",
+    "lines": [
+      "実行結果・新しい証拠"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/software-engineering--code-generation-models-1-light.svg",
+    "before": "Build・Test・Review",
+    "after": "ビルド・テスト・レビュー",
+    "lines": [
+      "ビルド・テスト・レビュ",
+      "ー"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/software-engineering--code-generation-models-1-dark.svg",
+    "before": "説明・Patch",
+    "after": "説明・修正差分",
+    "lines": [
+      "説明・修正差分"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/software-engineering--code-generation-models-1-dark.svg",
+    "before": "Tool呼出候補",
+    "after": "ツール呼出候補",
+    "lines": [
+      "ツール呼出候補"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/software-engineering--code-generation-models-1-dark.svg",
+    "before": "Context Builder",
+    "after": "文脈の組み立て",
+    "lines": [
+      "文脈の組み立て"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/software-engineering--code-generation-models-1-dark.svg",
+    "before": "言語Model",
+    "after": "言語モデル",
+    "lines": [
+      "言語モデル"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/software-engineering--code-generation-models-1-dark.svg",
+    "before": "Tool実行",
+    "after": "ツール実行",
+    "lines": [
+      "ツール実行"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/software-engineering--code-generation-models-1-dark.svg",
+    "before": "実行結果・新しいEvidence",
+    "after": "実行結果・新しい証拠",
+    "lines": [
+      "実行結果・新しい証拠"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/software-engineering--code-generation-models-1-dark.svg",
+    "before": "Build・Test・Review",
+    "after": "ビルド・テスト・レビュー",
+    "lines": [
+      "ビルド・テスト・レビュ",
+      "ー"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/software-engineering--code-maintenance-context-1-light.svg",
+    "before": "Evidence収集",
+    "after": "証拠の収集",
+    "lines": [
+      "証拠の収集"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/software-engineering--code-maintenance-context-1-light.svg",
+    "before": "局所Patch候補",
+    "after": "局所的な修正候補",
+    "lines": [
+      "局所的な修正候補"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/software-engineering--code-maintenance-context-1-light.svg",
+    "before": "Build・Test・解析",
+    "after": "ビルド・テスト・解析",
+    "lines": [
+      "ビルド・テスト・解析"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/software-engineering--code-maintenance-context-1-dark.svg",
+    "before": "Evidence収集",
+    "after": "証拠の収集",
+    "lines": [
+      "証拠の収集"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/software-engineering--code-maintenance-context-1-dark.svg",
+    "before": "局所Patch候補",
+    "after": "局所的な修正候補",
+    "lines": [
+      "局所的な修正候補"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/software-engineering--code-maintenance-context-1-dark.svg",
+    "before": "Build・Test・解析",
+    "after": "ビルド・テスト・解析",
+    "lines": [
+      "ビルド・テスト・解析"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/software-engineering--multi-ai-orchestration-1-light.svg",
+    "before": "Workflow Controller",
+    "after": "作業の進行制御",
+    "lines": [
+      "作業の進行制御"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/software-engineering--multi-ai-orchestration-1-dark.svg",
+    "before": "Workflow Controller",
+    "after": "作業の進行制御",
+    "lines": [
+      "作業の進行制御"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/software-engineering--multi-ai-orchestration-3-light.svg",
+    "before": "AI A Local State",
+    "after": "AI Aの個別状態",
+    "lines": [
+      "AI Aの個別状態"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/software-engineering--multi-ai-orchestration-3-light.svg",
+    "before": "AI B Local State",
+    "after": "AI Bの個別状態",
+    "lines": [
+      "AI Bの個別状態"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/software-engineering--multi-ai-orchestration-3-light.svg",
+    "before": "Canonical State",
+    "after": "状態の正本",
+    "lines": [
+      "状態の正本"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/software-engineering--multi-ai-orchestration-3-light.svg",
+    "before": "次工程のContext",
+    "after": "次工程の文脈",
+    "lines": [
+      "次工程の文脈"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/software-engineering--multi-ai-orchestration-3-dark.svg",
+    "before": "AI A Local State",
+    "after": "AI Aの個別状態",
+    "lines": [
+      "AI Aの個別状態"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/software-engineering--multi-ai-orchestration-3-dark.svg",
+    "before": "AI B Local State",
+    "after": "AI Bの個別状態",
+    "lines": [
+      "AI Bの個別状態"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/software-engineering--multi-ai-orchestration-3-dark.svg",
+    "before": "Canonical State",
+    "after": "状態の正本",
+    "lines": [
+      "状態の正本"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/static/software-engineering--multi-ai-orchestration-3-dark.svg",
+    "before": "次工程のContext",
+    "after": "次工程の文脈",
+    "lines": [
+      "次工程の文脈"
+    ],
+    "representation": "native SVG text; existing node and edge geometry retained"
+  },
+  {
+    "file": "public/diagrams/math-phase-three/diffusion-mask-light.svg",
+    "before": "↓ 順方向   ↑ oracle逆過程",
+    "after": "↓ 順方向 ↑ 理想的な逆過程",
+    "representation": "text only; coordinates/data unchanged"
+  },
+  {
+    "file": "public/diagrams/math-phase-three/diffusion-mask-light.svg",
+    "before": "↓ 順方向   ↑ oracle逆過程",
+    "after": "↓ 順方向 ↑ 理想的な逆過程",
+    "representation": "text only; coordinates/data unchanged"
+  },
+  {
+    "file": "public/diagrams/math-phase-three/diffusion-mask-dark.svg",
+    "before": "↓ 順方向   ↑ oracle逆過程",
+    "after": "↓ 順方向 ↑ 理想的な逆過程",
+    "representation": "text only; coordinates/data unchanged"
+  },
+  {
+    "file": "public/diagrams/math-phase-three/diffusion-mask-dark.svg",
+    "before": "↓ 順方向   ↑ oracle逆過程",
+    "after": "↓ 順方向 ↑ 理想的な逆過程",
+    "representation": "text only; coordinates/data unchanged"
+  },
+  {
+    "file": "public/diagrams/static/architecture--change-and-reevaluation-1-light.svg",
+    "before": "3. 変更の影響範囲をDependency Graphで追うの構造図",
+    "after": "変更の影響範囲を依存関係グラフで追う構造図",
+    "representation": "text only; coordinates/data unchanged"
+  },
+  {
+    "file": "public/diagrams/static/architecture--change-and-reevaluation-1-dark.svg",
+    "before": "3. 変更の影響範囲をDependency Graphで追うの構造図",
+    "after": "変更の影響範囲を依存関係グラフで追う構造図",
+    "representation": "text only; coordinates/data unchanged"
+  },
+  {
+    "file": "public/diagrams/static/architecture--cost-latency-routing-1-light.svg",
+    "before": "Cascadeの構造図",
+    "after": "段階的なモデル利用の構造図",
+    "representation": "text only; coordinates/data unchanged"
+  },
+  {
+    "file": "public/diagrams/static/architecture--cost-latency-routing-1-dark.svg",
+    "before": "Cascadeの構造図",
+    "after": "段階的なモデル利用の構造図",
+    "representation": "text only; coordinates/data unchanged"
+  },
+  {
+    "file": "public/diagrams/math-phase-one/attention-light.svg",
+    "before": "Attentionの情報の流れ",
+    "after": "注意機構の情報の流れ",
+    "representation": "text only; coordinates/data unchanged"
+  },
+  {
+    "file": "public/diagrams/math-phase-one/attention-dark.svg",
+    "before": "Attentionの情報の流れ",
+    "after": "注意機構の情報の流れ",
+    "representation": "text only; coordinates/data unchanged"
+  },
+  {
+    "file": "public/diagrams/math-phase-three/moe-routing-light.svg",
+    "before": "同じFFNか、選んだExpertか",
+    "after": "共通のFFNと選択したエキスパート",
+    "representation": "text only; coordinates/data unchanged"
+  },
+  {
+    "file": "public/diagrams/math-phase-three/moe-routing-dark.svg",
+    "before": "同じFFNか、選んだExpertか",
+    "after": "共通のFFNと選択したエキスパート",
+    "representation": "text only; coordinates/data unchanged"
+  },
+  {
+    "file": "public/diagrams/math-phase-two/policy-clip-light.svg",
+    "before": "PPOの正負Advantageとクリップ",
+    "after": "PPOの正負の優位性とクリップ",
+    "representation": "text only; coordinates/data unchanged"
+  },
+  {
+    "file": "public/diagrams/math-phase-two/policy-clip-dark.svg",
+    "before": "PPOの正負Advantageとクリップ",
+    "after": "PPOの正負の優位性とクリップ",
+    "representation": "text only; coordinates/data unchanged"
+  },
+  {
+    "file": "public/diagrams/static/software-engineering--code-maintenance-context-1-light.svg",
+    "before": "AIへ任せる単位は「保守」ではなく検証可能なSubtaskの構造図",
+    "after": "AIへ任せる検証可能な作業単位の構造図",
+    "representation": "text only; coordinates/data unchanged"
+  },
+  {
+    "file": "public/diagrams/static/software-engineering--code-maintenance-context-1-dark.svg",
+    "before": "AIへ任せる単位は「保守」ではなく検証可能なSubtaskの構造図",
+    "after": "AIへ任せる検証可能な作業単位の構造図",
+    "representation": "text only; coordinates/data unchanged"
+  },
+  {
+    "file": "public/diagrams/static/software-engineering--multi-ai-orchestration-1-light.svg",
+    "before": "3. Taskを有向グラフとして設計するの構造図",
+    "after": "タスクを有向グラフとして設計する構造図",
+    "representation": "text only; coordinates/data unchanged"
+  },
+  {
+    "file": "public/diagrams/static/software-engineering--multi-ai-orchestration-1-dark.svg",
+    "before": "3. Taskを有向グラフとして設計するの構造図",
+    "after": "タスクを有向グラフとして設計する構造図",
+    "representation": "text only; coordinates/data unchanged"
+  },
+  {
+    "file": "public/diagrams/static/software-engineering--multi-ai-orchestration-3-light.svg",
+    "before": "12. Canonical Stateを一つにするの構造図",
+    "after": "状態の正本を一つにする構造図",
+    "representation": "text only; coordinates/data unchanged"
+  },
+  {
+    "file": "public/diagrams/static/software-engineering--multi-ai-orchestration-3-dark.svg",
+    "before": "12. Canonical Stateを一つにするの構造図",
+    "after": "状態の正本を一つにする構造図",
+    "representation": "text only; coordinates/data unchanged"
+  }
+]

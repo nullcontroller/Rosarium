@@ -6,7 +6,7 @@ title: AIシステムの変更・再評価設計
 kind: architecture
 section: architecture
 status: published
-last_updated: "2026-10-04"
+last_updated: "2026-12-03"
 tags:
   - architecture
 published_at: "2026-09-23"
@@ -18,13 +18,13 @@ source:
   topics: []
 publication_date_basis: fallback
 ---
-## AIシステムの変更・再評価設計
+<span id="aiシステムの変更再評価設計" aria-hidden="true"></span>
 
 > 種別：Lifecycle設計 / 変更管理 / 評価設計  
 > 適用対象：生成AI、RAG、QAチャット、AIエージェント、コード生成、業務自動化  
 > 対象工程：変更 / Test / Release / 監視 / Incident / 廃止  
 
-### 結論
+## 結論
 
 同じService名、同じ画面、同じAPIであっても、Model、Prompt、Knowledge、検索、Tool、Validator、Workflowのいずれかが変われば、Systemの挙動は変わり得る。
 
@@ -36,7 +36,7 @@ AIシステムは、一度評価して終わる成果物ではない。入力分
 
 ---
 
-### 1. System VersionをBundleで表す
+## 1. System VersionをBundleで表す
 
 処理時点 $t$ のVersionを、説明用に次の組として置く。
 
@@ -63,7 +63,7 @@ $$
 
 ---
 
-### 2. 変更の種類
+## 2. 変更の種類
 
 | 変更 | 起こり得る影響 | 代表的な再評価 |
 |---|---|---|
@@ -81,7 +81,7 @@ $$
 
 ---
 
-### 3. 変更の影響範囲をDependency Graphで追う
+## 3. 変更の影響範囲をDependency Graphで追う
 
 構成要素をNode、依存関係をEdgeとする有向Graphを置く。
 
@@ -100,17 +100,17 @@ $$
 例：
 
 <figure class="diagram diagram-static">
-  <img class="diagram-light" src="/Rosarium/diagrams/static/architecture--change-and-reevaluation-1-light.svg" alt="3. 変更の影響範囲をDependency Graphで追うの構造図" width="185.0625" height="590" loading="lazy" />
-  <img class="diagram-dark" src="/Rosarium/diagrams/static/architecture--change-and-reevaluation-1-dark.svg" alt="3. 変更の影響範囲をDependency Graphで追うの構造図" width="185.0625" height="590" loading="lazy" />
+  <img class="diagram-light" src="/Rosarium/diagrams/static/architecture--change-and-reevaluation-1-light.svg" alt="変更の影響範囲を依存関係グラフで追う構造図" width="185.0625" height="590" loading="lazy" />
+  <img class="diagram-dark" src="/Rosarium/diagrams/static/architecture--change-and-reevaluation-1-dark.svg" alt="変更の影響範囲を依存関係グラフで追う構造図" width="185.0625" height="590" loading="lazy" />
 </figure>
 
 このGraphは、全挙動を数学的に予測するものではない。Test範囲の抜けを減らすための構成管理Modelである。
 
 ---
 
-### 4. 再評価を必須にするTrigger
+## 4. 再評価を必須にするTrigger
 
-#### 変更によるTrigger
+### 変更によるTrigger
 
 - Modelまたは生成設定の変更
 - Prompt、Example、出力Schemaの変更
@@ -120,7 +120,7 @@ $$
 - Validator、Judge、Thresholdの変更
 - Workflow、停止、再試行、承認経路の変更
 
-#### 運用によるTrigger
+### 運用によるTrigger
 
 - IncidentまたはNear Miss
 - False Accept、False Rejectの増加
@@ -135,7 +135,7 @@ Calendarによる定期評価も必要だが、重大な変更を次回定例ま
 
 ---
 
-### 5. 評価Setを一枚にしない
+## 5. 評価Setを一枚にしない
 
 再評価Setを目的別に分ける。
 
@@ -161,7 +161,7 @@ Calendarによる定期評価も必要だが、重大な変更を次回定例ま
 
 ---
 
-### 6. 新旧を同じ入力で比較する
+## 6. 新旧を同じ入力で比較する
 
 評価入力 $i$ に対する旧Versionの損失を $L_{old,i}$、新Versionを $L_{new,i}$ とする。
 
@@ -203,7 +203,7 @@ $$
 
 ---
 
-### 7. Release Gate
+## 7. Release Gate
 
 変更を本番へ出す前に、合否条件を定義する。
 
@@ -223,12 +223,9 @@ $$
 
 ---
 
-### 8. 段階的にReleaseする
+## 8. 段階的にReleaseする
 
-<figure class="diagram diagram-static">
-  <img class="diagram-light" src="/Rosarium/diagrams/static/architecture--change-and-reevaluation-2-light.svg" alt="8. 段階的にReleaseするの構造図" width="873.140625" height="70" loading="lazy" />
-  <img class="diagram-dark" src="/Rosarium/diagrams/static/architecture--change-and-reevaluation-2-dark.svg" alt="8. 段階的にReleaseするの構造図" width="873.140625" height="70" loading="lazy" />
-</figure>
+
 
 | 段階 | 外部影響 | 主な確認 |
 |---|---|---|
@@ -242,27 +239,27 @@ $$
 
 ---
 
-### 9. 運用監視
+## 9. 運用監視
 
-#### 入力
+### 入力
 
 - Domain、言語、長さ、利用者区分
 - 対象外入力、攻撃的入力
 - 訓練・評価時と異なる利用方法
 
-#### RetrievalとContext
+### RetrievalとContext
 
 - 取得0件率、RecallのProxy、重複
 - 古い文書、権限外文書、Version不一致
 - Context長、Evidence位置、切捨て
 
-#### 出力とDecision
+### 出力とDecision
 
 - 回答、拒否、追加質問、移管の割合
 - Groundedness、Validation失敗
 - Human修正、差戻し、Override
 
-#### 運用
+### 運用
 
 - Error、Timeout、Latency、Cost
 - Tool Call失敗、Rate Limit、二重実行
@@ -272,7 +269,7 @@ Monitoring値が変わったことは、原因を確定したことではない�
 
 ---
 
-### 10. Rollbackを設計する
+## 10. Rollbackを設計する
 
 Rollback対象はModelだけではない。
 
@@ -297,7 +294,7 @@ Rollback可能にするため、次を保持する。
 
 ---
 
-### 11. Incidentから評価Setへ戻す
+## 11. Incidentから評価Setへ戻す
 
 Incident対応を復旧だけで終わらせない。
 
@@ -314,7 +311,7 @@ Incident Caseに個人情報や機密が含まれる場合は、再利用用Test
 
 ---
 
-### 12. 廃止もLifecycleに含める
+## 12. 廃止もLifecycleに含める
 
 再評価は、次の改良版を出すためだけに行うものではありません。残っている業務価値に対して、確認・保守・障害対応の負担が大きければ、適用範囲の縮小、既存機能への統合、別方式への移行、終了も比較します。
 
@@ -338,7 +335,7 @@ Incident Caseに個人情報や機密が含まれる場合は、再利用用Test
 
 ---
 
-### 13. 変更記録の最小項目
+## 13. 変更記録の最小項目
 
 | 項目 | 内容 |
 |---|---|
@@ -355,7 +352,7 @@ Incident Caseに個人情報や機密が含まれる場合は、再利用用Test
 
 ---
 
-### 14. 確認チェックリスト
+## 14. 確認チェックリスト
 
 - [ ] Model以外の変更もVersion Bundleへ含めた
 - [ ] Dependency Graphで下流影響を確認した
@@ -370,28 +367,28 @@ Incident Caseに個人情報や機密が含まれる場合は、再利用用Test
 
 ---
 
-### 事実・説明モデル・設計仮説
+## 事実・説明モデル・設計仮説
 
-#### 一般的なLifecycle原則
+### 一般的なLifecycle原則
 
 - 配備後Monitoring、Change Management、Incident Response、Recovery、DecommissioningをSystem管理へ含める。
 - ML SystemではData依存、外部依存、構成要素間の結合がTechnical Debtを生み得る。
 - Production ReadinessはModel評価だけでなく、Data、Infrastructure、Monitoring、Processを含む。
 
-#### このページの説明モデル
+### このページの説明モデル
 
 - Version Bundle $v_t$
 - Dependency Graphによる影響集合
 - paired difference $d_i$
 - Risk加重の期待損失
 
-#### 設計仮説
+### 設計仮説
 
 AIシステムを構成要素BundleとしてVersion管理し、変更を評価Triggerへ直接結び付けると、「いつの挙動を承認したのか」と「どの変更が悪化を生んだのか」を追跡しやすくなる。
 
 ---
 
-### 参考資料
+## 参考資料
 
 - NIST, [Artificial Intelligence Risk Management Framework 1.0](https://doi.org/10.6028/NIST.AI.100-1), 2023
 - NIST, [Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile](https://doi.org/10.6028/NIST.AI.600-1), 2024

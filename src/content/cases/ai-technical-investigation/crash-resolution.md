@@ -6,7 +6,7 @@ kind: case
 section: cases
 status: published
 published_at: "2026-10-29"
-last_updated: "2026-11-26"
+last_updated: "2026-12-03"
 updated_at: "2026-10-29"
 entry_points:
   - ai
@@ -25,14 +25,14 @@ order: 6
 
 ### 観測事実――担当チームから原因特定と修正が報告された
 
-調査情報を引き継いだ後、Cの担当者・委託先が原因調査と修正を進めた。引継ぎ後の約2週間、私は追加調査や修正作業に関与しなかった。私は、その後の原因特定や修正作業へ直接参加していない。以降の経緯は、担当者の調査・修正報告を確認したものである。
+調査情報を引き継いだ後、Cの担当者・委託先が原因調査と修正を進めた。引継ぎ後の約2週間、私は追加調査や修正作業に関与しなかった。以降の経緯は、担当者の調査・修正報告を確認したものである。
 
-この段階は、私の初期調査の継続ではなく、Cの担当者及び委託先による調査・修正である。図6では三者を分ける。共同で進めた作業について、個々の担当者がどの操作を行ったかまでは原資料から割り当てない。
+図6では、私の担当範囲と担当者側の作業を分け、Cの担当者及び委託先の共同作業はまとめて示す。
 
-<figure class="diagram diagram-static" id="investigation-figure-6" aria-label="図6 調査の三段階と担当者別スイムレーン">
+<figure class="diagram diagram-static" id="investigation-figure-6" aria-label="図6 調査の三段階と担当範囲">
   <a class="diagram-light" href="/diagrams/investigation/swimlanes-light.svg" aria-label="図6を拡大して表示"><img class="diagram-light" src="/diagrams/investigation/swimlanes-light.svg" alt="引継ぎ後の約2週間、著者は追加調査・修正に不関与。C担当者と委託先が原因特定・修正を進め、その後、著者が残存リークを再調査した。共同欄は個別の実施分担を示さない。" width="480" height="1050" /></a>
   <a class="diagram-dark" href="/diagrams/investigation/swimlanes-dark.svg" aria-label="図6をDark配色で拡大して表示"><img class="diagram-dark" src="/diagrams/investigation/swimlanes-dark.svg" alt="引継ぎ後の約2週間、著者は追加調査・修正に不関与。C担当者と委託先が原因特定・修正を進め、その後、著者が残存リークを再調査した。共同欄は個別の実施分担を示さない。" width="480" height="1050" /></a>
-  <figcaption>図6　調査の三段階と担当者別スイムレーン。引継ぎ後の約2週間、著者は追加調査・修正に不関与。C担当者と委託先が原因特定・修正を進め、その後、著者が残存リークを再調査した。共同欄は個別の実施分担を示さない。 図を選択すると拡大できる。</figcaption>
+  <figcaption>図6　調査の三段階と担当範囲。図を選択すると拡大できる。</figcaption>
 </figure>
 
 ### 報告された原因――OSS更新とCの既存カスタマイズとの不整合

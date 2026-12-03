@@ -1,0 +1,618 @@
+[
+  {
+    "file": "public/diagrams/static/architecture--change-and-reevaluation-1-light.svg",
+    "labels": [
+      "Knowledge変更",
+      "Context"
+    ]
+  },
+  {
+    "file": "public/diagrams/static/architecture--change-and-reevaluation-1-dark.svg",
+    "labels": [
+      "Knowledge変更",
+      "Context"
+    ]
+  },
+  {
+    "file": "public/diagrams/static/architecture--cost-latency-routing-1-light.svg",
+    "labels": [
+      "Task",
+      "品質Gate",
+      "高性能Model"
+    ]
+  },
+  {
+    "file": "public/diagrams/static/architecture--cost-latency-routing-1-dark.svg",
+    "labels": [
+      "Task",
+      "品質Gate",
+      "高性能Model"
+    ]
+  },
+  {
+    "file": "public/diagrams/static/architecture--prompts-as-interfaces-1-light.svg",
+    "labels": [
+      "observed・retrieved",
+      "inferred・proposed",
+      "Quality Gate",
+      "verified",
+      "repair・retrieve",
+      "Human Review",
+      "approved"
+    ]
+  },
+  {
+    "file": "public/diagrams/static/architecture--prompts-as-interfaces-1-dark.svg",
+    "labels": [
+      "observed・retrieved",
+      "inferred・proposed",
+      "Quality Gate",
+      "verified",
+      "repair・retrieve",
+      "Human Review",
+      "approved"
+    ]
+  },
+  {
+    "file": "public/diagrams/static/architecture--reference-architecture-1-light.svg",
+    "labels": [
+      "範囲・Risk判定",
+      "Context Assembly",
+      "検証・Decision Gate",
+      "業務System・外部作用"
+    ]
+  },
+  {
+    "file": "public/diagrams/static/architecture--reference-architecture-1-dark.svg",
+    "labels": [
+      "範囲・Risk判定",
+      "Context Assembly",
+      "検証・Decision Gate",
+      "業務System・外部作用"
+    ]
+  },
+  {
+    "file": "public/diagrams/investigation/architecture-light.svg",
+    "labels": [
+      "OSS｜通信ライブラリ"
+    ]
+  },
+  {
+    "file": "public/diagrams/investigation/architecture-dark.svg",
+    "labels": [
+      "OSS｜通信ライブラリ"
+    ]
+  },
+  {
+    "file": "public/diagrams/investigation/swimlanes-light.svg",
+    "labels": [
+      "OSS更新と既存実装の"
+    ]
+  },
+  {
+    "file": "public/diagrams/investigation/swimlanes-dark.svg",
+    "labels": [
+      "OSS更新と既存実装の"
+    ]
+  },
+  {
+    "file": "public/diagrams/investigation/variable-management-light.svg",
+    "labels": [
+      "更新前のOSS",
+      "更新後のOSS"
+    ]
+  },
+  {
+    "file": "public/diagrams/investigation/variable-management-dark.svg",
+    "labels": [
+      "更新前のOSS",
+      "更新後のOSS"
+    ]
+  },
+  {
+    "file": "public/diagrams/investigation/version-diff-light.svg",
+    "labels": [
+      "正常条件のOSS版",
+      "異常条件のOSS版",
+      "OSS更新・対象処理との対応を優先"
+    ]
+  },
+  {
+    "file": "public/diagrams/investigation/version-diff-dark.svg",
+    "labels": [
+      "正常条件のOSS版",
+      "異常条件のOSS版",
+      "OSS更新・対象処理との対応を優先"
+    ]
+  },
+  {
+    "file": "public/diagrams/asset-management-app-a-architecture/monthly-backup-light.svg",
+    "labels": [
+      "外付けHDDへ保存"
+    ]
+  },
+  {
+    "file": "public/diagrams/asset-management-app-a-architecture/monthly-backup-dark.svg",
+    "labels": [
+      "外付けHDDへ保存"
+    ]
+  },
+  {
+    "file": "public/diagrams/ai-development-management/bottleneck-light.svg",
+    "labels": [
+      "ChatGPT：要求・指示・レビュー",
+      "Codex：実装・テスト・修正"
+    ]
+  },
+  {
+    "file": "public/diagrams/ai-development-management/bottleneck-dark.svg",
+    "labels": [
+      "ChatGPT：要求・指示・レビュー",
+      "Codex：実装・テスト・修正"
+    ]
+  },
+  {
+    "file": "public/diagrams/asset-management-app-a-architecture/development-cycle-light.svg",
+    "labels": [
+      "ChatGPT",
+      "Codex",
+      "レビューZIP",
+      "ChatGPT：改善判断・修正指示"
+    ]
+  },
+  {
+    "file": "public/diagrams/asset-management-app-a-architecture/development-cycle-dark.svg",
+    "labels": [
+      "ChatGPT",
+      "Codex",
+      "レビューZIP",
+      "ChatGPT：改善判断・修正指示"
+    ]
+  },
+  {
+    "file": "public/diagrams/spec-reference/comparison-light.svg",
+    "labels": [
+      "方式2｜Python統合【不採用】",
+      "Pythonによる統合",
+      "Markdown文書"
+    ]
+  },
+  {
+    "file": "public/diagrams/spec-reference/comparison-dark.svg",
+    "labels": [
+      "方式2｜Python統合【不採用】",
+      "Pythonによる統合",
+      "Markdown文書"
+    ]
+  },
+  {
+    "file": "public/diagrams/spec-reference/architecture-light.svg",
+    "labels": [
+      "ファイル単位のMarkdown"
+    ]
+  },
+  {
+    "file": "public/diagrams/spec-reference/architecture-dark.svg",
+    "labels": [
+      "ファイル単位のMarkdown"
+    ]
+  },
+  {
+    "file": "public/diagrams/static/evaluation-hitl--code-evaluation-acceptance-1-light.svg",
+    "labels": [
+      "Build・Test・解析"
+    ]
+  },
+  {
+    "file": "public/diagrams/static/evaluation-hitl--code-evaluation-acceptance-1-dark.svg",
+    "labels": [
+      "Build・Test・解析"
+    ]
+  },
+  {
+    "file": "public/diagrams/static/evaluation-hitl--responsibility-and-hitl-1-light.svg",
+    "labels": [
+      "Generated",
+      "Validated",
+      "Rejected",
+      "Reviewed",
+      "Approved",
+      "Escalated",
+      "Executed",
+      "Monitored",
+      "RolledBack"
+    ]
+  },
+  {
+    "file": "public/diagrams/static/evaluation-hitl--responsibility-and-hitl-1-dark.svg",
+    "labels": [
+      "Generated",
+      "Validated",
+      "Rejected",
+      "Reviewed",
+      "Approved",
+      "Escalated",
+      "Executed",
+      "Monitored",
+      "RolledBack"
+    ]
+  },
+  {
+    "file": "public/diagrams/static/evaluation-hitl--responsibility-and-hitl-2-light.svg",
+    "labels": [
+      "停止・Rollback",
+      "Incident Review"
+    ]
+  },
+  {
+    "file": "public/diagrams/static/evaluation-hitl--responsibility-and-hitl-2-dark.svg",
+    "labels": [
+      "停止・Rollback",
+      "Incident Review"
+    ]
+  },
+  {
+    "file": "public/diagrams/static/evaluation-hitl--responsibility-and-hitl-3-light.svg",
+    "labels": [
+      "Riskを分類"
+    ]
+  },
+  {
+    "file": "public/diagrams/static/evaluation-hitl--responsibility-and-hitl-3-dark.svg",
+    "labels": [
+      "Riskを分類"
+    ]
+  },
+  {
+    "file": "public/diagrams/static/foundations--ai-business-design--asking-versus-delegating-1-light.svg",
+    "labels": [
+      "仕事に必要なKnowledgeを確認",
+      "RAG・Tool・人から追加"
+    ]
+  },
+  {
+    "file": "public/diagrams/static/foundations--ai-business-design--asking-versus-delegating-1-dark.svg",
+    "labels": [
+      "仕事に必要なKnowledgeを確認",
+      "RAG・Tool・人から追加"
+    ]
+  },
+  {
+    "file": "public/diagrams/math-phase-one/attention-light.svg",
+    "labels": [
+      "行ごとの softmax → 重み"
+    ]
+  },
+  {
+    "file": "public/diagrams/math-phase-one/attention-dark.svg",
+    "labels": [
+      "行ごとの softmax → 重み"
+    ]
+  },
+  {
+    "file": "public/diagrams/math-phase-three/diffusion-mask-light.svg",
+    "labels": [
+      "↓ 順方向 ↑ oracle逆過程"
+    ]
+  },
+  {
+    "file": "public/diagrams/math-phase-three/diffusion-mask-dark.svg",
+    "labels": [
+      "↓ 順方向 ↑ oracle逆過程"
+    ]
+  },
+  {
+    "file": "public/diagrams/static/foundations--guardrail-models-1-light.svg",
+    "labels": [
+      "Yes",
+      "入力・Context"
+    ]
+  },
+  {
+    "file": "public/diagrams/static/foundations--guardrail-models-1-dark.svg",
+    "labels": [
+      "Yes",
+      "入力・Context"
+    ]
+  },
+  {
+    "file": "public/diagrams/math-phase-three/icl-context-light.svg",
+    "labels": [
+      "指示のみ → Zero-shot",
+      "指示＋一例 → One-shot",
+      "指示＋少数例 → Few-shot",
+      "Attention → 回答の分布"
+    ]
+  },
+  {
+    "file": "public/diagrams/math-phase-three/icl-context-dark.svg",
+    "labels": [
+      "指示のみ → Zero-shot",
+      "指示＋一例 → One-shot",
+      "指示＋少数例 → Few-shot",
+      "Attention → 回答の分布"
+    ]
+  },
+  {
+    "file": "public/diagrams/math-phase-four/interpretation-flow-light.svg",
+    "labels": [
+      "SAEで表現を近似する"
+    ]
+  },
+  {
+    "file": "public/diagrams/math-phase-four/interpretation-flow-dark.svg",
+    "labels": [
+      "SAEで表現を近似する"
+    ]
+  },
+  {
+    "file": "public/diagrams/math-phase-four/patching-comparison-light.svg",
+    "labels": [
+      "人工 readout：M = 2u − 0.5",
+      "clean (1,1)：1.5 ／ corrupt (0,0)：−0.5"
+    ]
+  },
+  {
+    "file": "public/diagrams/math-phase-four/patching-comparison-dark.svg",
+    "labels": [
+      "人工 readout：M = 2u − 0.5",
+      "clean (1,1)：1.5 ／ corrupt (0,0)：−0.5"
+    ]
+  },
+  {
+    "file": "public/diagrams/math-phase-three/moe-routing-light.svg",
+    "labels": [
+      "Dense：共通のFFN",
+      "全トークン → 同じFFN → 出力",
+      "MoE：一部のExpertを選ぶ",
+      "入力 → Router → Top-k 選択"
+    ]
+  },
+  {
+    "file": "public/diagrams/math-phase-three/moe-routing-dark.svg",
+    "labels": [
+      "Dense：共通のFFN",
+      "全トークン → 同じFFN → 出力",
+      "MoE：一部のExpertを選ぶ",
+      "入力 → Router → Top-k 選択"
+    ]
+  },
+  {
+    "file": "public/diagrams/math-phase-three/moe-load-light.svg",
+    "labels": [
+      "集中したTop-1"
+    ]
+  },
+  {
+    "file": "public/diagrams/math-phase-three/moe-load-dark.svg",
+    "labels": [
+      "集中したTop-1"
+    ]
+  },
+  {
+    "file": "public/diagrams/math-phase-two/policy-light.svg",
+    "labels": [
+      "score ∇ log π と掛ける"
+    ]
+  },
+  {
+    "file": "public/diagrams/math-phase-two/policy-dark.svg",
+    "labels": [
+      "score ∇ log π と掛ける"
+    ]
+  },
+  {
+    "file": "public/diagrams/math-phase-two/policy-clip-light.svg",
+    "labels": [
+      "Advantage = 1",
+      "Advantage = -1"
+    ]
+  },
+  {
+    "file": "public/diagrams/math-phase-two/policy-clip-dark.svg",
+    "labels": [
+      "Advantage = 1",
+      "Advantage = -1"
+    ]
+  },
+  {
+    "file": "public/diagrams/math-phase-two/preference-light.svg",
+    "labels": [
+      "RLHF",
+      "DPO"
+    ]
+  },
+  {
+    "file": "public/diagrams/math-phase-two/preference-dark.svg",
+    "labels": [
+      "RLHF",
+      "DPO"
+    ]
+  },
+  {
+    "file": "public/diagrams/math-phase-two/speculation-light.svg",
+    "labels": [
+      "Draft 分布 q → 提案 x",
+      "Target p と比較",
+      "a(x) = min(1, p(x) / q(x))"
+    ]
+  },
+  {
+    "file": "public/diagrams/math-phase-two/speculation-dark.svg",
+    "labels": [
+      "Draft 分布 q → 提案 x",
+      "Target p と比較",
+      "a(x) = min(1, p(x) / q(x))"
+    ]
+  },
+  {
+    "file": "public/diagrams/math-phase-three/ssm-structure-light.svg",
+    "labels": [
+      "Attention：過去を参照",
+      "現在のQuery → 過去のKey/Value",
+      "SSM：状態を更新",
+      "LTIなら固定の核へ展開できる",
+      "Selective：入力で更新規則を変える"
+    ]
+  },
+  {
+    "file": "public/diagrams/math-phase-three/ssm-structure-dark.svg",
+    "labels": [
+      "Attention：過去を参照",
+      "現在のQuery → 過去のKey/Value",
+      "SSM：状態を更新",
+      "LTIなら固定の核へ展開できる",
+      "Selective：入力で更新規則を変える"
+    ]
+  },
+  {
+    "file": "public/diagrams/math-phase-four/computation-contract-light.svg",
+    "labels": [
+      "Attention・位置表現も定義する"
+    ]
+  },
+  {
+    "file": "public/diagrams/math-phase-four/computation-contract-dark.svg",
+    "labels": [
+      "Attention・位置表現も定義する"
+    ]
+  },
+  {
+    "file": "public/diagrams/math-phase-four/state-composition-light.svg",
+    "labels": [
+      "初期状態 0 ／ 入力 abba",
+      "深さ O(log n) ／ 総演算 O(n)"
+    ]
+  },
+  {
+    "file": "public/diagrams/math-phase-four/state-composition-dark.svg",
+    "labels": [
+      "初期状態 0 ／ 入力 abba",
+      "深さ O(log n) ／ 総演算 O(n)"
+    ]
+  },
+  {
+    "file": "public/diagrams/static/knowledge-context--human-and-ai-documentation-1-light.svg",
+    "labels": [
+      "Canonical Knowledge正本",
+      "Human View人向けの説明・図・例",
+      "AI Access LayerChunk・metadata・索引"
+    ]
+  },
+  {
+    "file": "public/diagrams/static/knowledge-context--human-and-ai-documentation-1-dark.svg",
+    "labels": [
+      "Canonical Knowledge正本",
+      "Human View人向けの説明・図・例",
+      "AI Access LayerChunk・metadata・索引"
+    ]
+  },
+  {
+    "file": "public/diagrams/static/knowledge-context--prompt-structure-1-light.svg",
+    "labels": [
+      "System Policy",
+      "Prompt Assembly",
+      "Task Template",
+      "Retrieved Context",
+      "User Input",
+      "Runtime State",
+      "LLM",
+      "Validation"
+    ]
+  },
+  {
+    "file": "public/diagrams/static/knowledge-context--prompt-structure-1-dark.svg",
+    "labels": [
+      "System Policy",
+      "Prompt Assembly",
+      "Task Template",
+      "Retrieved Context",
+      "User Input",
+      "Runtime State",
+      "LLM",
+      "Validation"
+    ]
+  },
+  {
+    "file": "public/diagrams/static/knowledge-context--qa-behavior-constraints-1-light.svg",
+    "labels": [
+      "LLMが回答・行動候補を生成"
+    ]
+  },
+  {
+    "file": "public/diagrams/static/knowledge-context--qa-behavior-constraints-1-dark.svg",
+    "labels": [
+      "LLMが回答・行動候補を生成"
+    ]
+  },
+  {
+    "file": "public/diagrams/static/software-engineering--code-generation-models-1-light.svg",
+    "labels": [
+      "説明・Patch",
+      "Tool呼出候補",
+      "Context Builder",
+      "言語Model",
+      "Tool実行",
+      "実行結果・新しいEvidence",
+      "Build・Test・Review"
+    ]
+  },
+  {
+    "file": "public/diagrams/static/software-engineering--code-generation-models-1-dark.svg",
+    "labels": [
+      "説明・Patch",
+      "Tool呼出候補",
+      "Context Builder",
+      "言語Model",
+      "Tool実行",
+      "実行結果・新しいEvidence",
+      "Build・Test・Review"
+    ]
+  },
+  {
+    "file": "public/diagrams/static/software-engineering--code-maintenance-context-1-light.svg",
+    "labels": [
+      "Evidence収集",
+      "局所Patch候補",
+      "Build・Test・解析"
+    ]
+  },
+  {
+    "file": "public/diagrams/static/software-engineering--code-maintenance-context-1-dark.svg",
+    "labels": [
+      "Evidence収集",
+      "局所Patch候補",
+      "Build・Test・解析"
+    ]
+  },
+  {
+    "file": "public/diagrams/static/software-engineering--multi-ai-orchestration-1-light.svg",
+    "labels": [
+      "Workflow Controller"
+    ]
+  },
+  {
+    "file": "public/diagrams/static/software-engineering--multi-ai-orchestration-1-dark.svg",
+    "labels": [
+      "Workflow Controller"
+    ]
+  },
+  {
+    "file": "public/diagrams/static/software-engineering--multi-ai-orchestration-3-light.svg",
+    "labels": [
+      "AI A Local State",
+      "AI B Local State",
+      "Canonical State",
+      "次工程のContext"
+    ]
+  },
+  {
+    "file": "public/diagrams/static/software-engineering--multi-ai-orchestration-3-dark.svg",
+    "labels": [
+      "AI A Local State",
+      "AI B Local State",
+      "Canonical State",
+      "次工程のContext"
+    ]
+  }
+]

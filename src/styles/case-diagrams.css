@@ -1,9 +1,9 @@
 .case-diagram {
   margin: 1.5rem 0;
-  padding: clamp(0.65rem, 2vw, 1.25rem);
-  border: 1px solid var(--line);
-  border-radius: 8px;
-  background: var(--surface);
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
   min-width: 0;
   container-type: inline-size;
   scroll-margin-top: 7rem;
@@ -202,7 +202,7 @@
 }
 
 /* Support QA uses purpose-specific HTML explanations, never a scaled-down SVG. */
-.support-explanation { padding: clamp(.75rem, 2vw, 1.25rem); }
+.support-explanation { padding: 0; }
 .support-explanation .support-purpose { margin-block: .6rem 1rem; color: var(--muted); font-size: .9rem; }
 .support-explanation .support-panels { display: grid; gap: 1.25rem; }
 .support-explanation .support-panel { min-width: 0; }

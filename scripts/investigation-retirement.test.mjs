@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {execFileSync} from 'node:child_process';
 import YAML from 'yaml';
+import {createHash} from 'node:crypto';
 import {recentGrowth} from '../src/data/recent-growth.ts';
 
 const baseline='38ccce9fb4329e472281e4a8f8c1fb69d3d0d217';
@@ -23,9 +24,11 @@ test('only the approved investigation article is retired and its original manusc
  assert(source.includes('[「複数のソフトウェアにまたがる障害調査の設計」](/cases/ai-technical-investigation/)'));
 });
 
-test('the Book bodies and publication dates remain intact after approved title-only edits',()=>{
+test('the Book preserves historical bodies outside the explicitly recorded editorial revisions and all first-publication dates',()=>{
+ const revisions=JSON.parse(read('docs/visual-editorial/investigation-body-revisions.json'));
+ assert.deepEqual(revisions.map(r=>r.file.split('/').at(-1)),['crash-resolution.md','memory-leak-investigation.md','reusable-method.md']);
  const files=execFileSync('git',['ls-tree','-r','--name-only',baseline,'src/content/cases/ai-technical-investigation.md','src/content/cases/ai-technical-investigation'],{encoding:'utf8'}).trim().split('\n');
- for(const f of files){assert.equal(body(read(f)),body(old(f)),f);assert.equal(metadata(read(f)).published_at,metadata(old(f)).published_at,f);}
+ for(const f of files){const revision=revisions.find(r=>r.file===f);if(revision)assert.equal(createHash('sha256').update(body(read(f))).digest('hex'),revision.bodySha256,f);else assert.equal(body(read(f)),body(old(f)),f);assert.equal(metadata(read(f)).published_at,metadata(old(f)).published_at,f);}
 });
 
 test('November 27 retirement is additive and prior publication and revision events remain',()=>{

@@ -6,7 +6,7 @@ title: 複数AIの役割分担と工程設計
 kind: guide
 section: software-engineering
 status: published
-last_updated: "2026-10-08"
+last_updated: "2026-12-03"
 tags:
   - software-engineering
 published_at: "2026-09-23"
@@ -20,19 +20,19 @@ updated_at: "2026-10-08"
 update_type: revised
 publication_date_basis: fallback
 ---
-## 複数AIの役割分担と工程設計
+<span id="複数aiの役割分担と工程設計" aria-hidden="true"></span>
 
 > 種別：設計原則 / 実務上の仮説 / オーケストレーション設計  
 > 適用対象：複数AI、AIエージェント、コード生成、調査、RAG、業務支援  
 > 対象工程：分解 / 配置 / 実行 / 受渡し / 検証 / 統合 / 停止  
 
-### 定型の実行を既存ツールへ残した例
+## 定型の実行を既存ツールへ残した例
 
 自宅PCのストレージ整理では、保存先が散在し、重複とバックアップ運用の不足があった。AIへ分類ルール、フォルダ構造、命名規則、同期方針の案を求め、人間が保存先の役割と運用を決めた。バックアップ用HDDを追加し、定型の同期にはFreeFileSyncとWindowsタスクスケジューラを使った。
 
 これはAIが実行できないという能力上限ではない。決まった処理は既存ツールで運用し、情報の整理や方針の比較にAIを使う構成を選んだ経験である。動的な道具選択を委任する場合も、実行権限・確認・停止条件を設計する必要がある。
 
-### 結論
+## 結論
 
 複数AIを使う目的は、同じ質問へ回答するAIを増やすことではない。
 
@@ -58,7 +58,7 @@ $$
 
 ---
 
-### 1. 複数AIは目的ではない
+## 1. 複数AIは目的ではない
 
 複数AI構成には、次の追加費用が生じる。
 
@@ -88,7 +88,7 @@ $$
 
 ---
 
-### 2. 単一AIから始める
+## 2. 単一AIから始める
 
 Taskが一つのContextと一つのTool集合で処理でき、出力も一つの基準で検証できるなら、単一AIの方が単純である。
 
@@ -113,7 +113,7 @@ Taskが一つのContextと一つのTool集合で処理でき、出力も一つ�
 
 ---
 
-### 3. Taskを有向グラフとして設計する
+## 3. Taskを有向グラフとして設計する
 
 複数AI工程を、Taskの有向グラフとして表す。
 
@@ -137,15 +137,15 @@ $$
 すべてをAIへ割り当てる必要はない。
 
 <figure class="diagram diagram-static">
-  <img class="diagram-light" src="/Rosarium/diagrams/static/software-engineering--multi-ai-orchestration-1-light.svg" alt="3. Taskを有向グラフとして設計するの構造図" width="389.78125" height="694" loading="lazy" />
-  <img class="diagram-dark" src="/Rosarium/diagrams/static/software-engineering--multi-ai-orchestration-1-dark.svg" alt="3. Taskを有向グラフとして設計するの構造図" width="389.78125" height="694" loading="lazy" />
+  <img class="diagram-light" src="/Rosarium/diagrams/static/software-engineering--multi-ai-orchestration-1-light.svg" alt="タスクを有向グラフとして設計する構造図" width="389.78125" height="694" loading="lazy" />
+  <img class="diagram-dark" src="/Rosarium/diagrams/static/software-engineering--multi-ai-orchestration-1-dark.svg" alt="タスクを有向グラフとして設計する構造図" width="389.78125" height="694" loading="lazy" />
 </figure>
 
 この図で中心にあるのはAI同士の会話ではなく、Workflow Controller、成果物、検証ゲートである。
 
 ---
 
-### 4. 役割は「情報環境」で分ける
+## 4. 役割は「情報環境」で分ける
 
 同じモデルでも、利用できるContextとToolが異なれば、実務上の能力は異なる。
 
@@ -177,7 +177,7 @@ $$
 
 ---
 
-### 5. 「専門家AI」は名前では成立しない
+## 5. 「専門家AI」は名前では成立しない
 
 AIへ「セキュリティ専門家」「設計専門家」と役名を与えるだけでは、専門化したとはいえない。
 
@@ -205,7 +205,7 @@ $$
 
 ---
 
-### 6. Taskへの配置を期待効用で考える
+## 6. Taskへの配置を期待効用で考える
 
 Task $t$ をAI $a$へ割り当てた場合の効用を、簡略化して次のように置く。
 
@@ -242,9 +242,9 @@ $$
 
 ---
 
-### 7. オーケストレーション方式を選ぶ
+## 7. オーケストレーション方式を選ぶ
 
-#### 7.1 決定論的Pipeline
+### 7.1 決定論的Pipeline
 
 <figure class="diagram diagram-static">
   <img class="diagram-light" src="/Rosarium/diagrams/static/software-engineering--multi-ai-orchestration-2-light.svg" alt="7.1 決定論的Pipelineの構造図" width="534" height="70" loading="lazy" />
@@ -267,7 +267,7 @@ $$
 
 業務工程が既知なら、まずこの方式を検討する。
 
-#### 7.2 Manager–Worker
+### 7.2 Manager–Worker
 
 Manager AIがTaskを分解し、専門Workerへ依頼し、結果を統合する。
 
@@ -285,7 +285,7 @@ Manager AIがTaskを分解し、専門Workerへ依頼し、結果を統合する
 
 ManagerはTruthを保証する存在ではない。Task分解と制御を担当する一工程であり、Managerの出力にも検証が必要である。
 
-#### 7.3 Router / Handoff
+### 7.3 Router / Handoff
 
 入力を分類し、適切な専門AIへ制御を移す。
 
@@ -303,7 +303,7 @@ ManagerはTruthを保証する存在ではない。Task分解と制御を担当�
 
 Routerの評価では、専門AIの回答品質とは別にRouting精度を測る。
 
-#### 7.4 Parallel Worker
+### 7.4 Parallel Worker
 
 独立したTaskを複数AIへ並列に割り当て、結果を統合する。
 
@@ -325,7 +325,7 @@ $$
 
 依存関係の強いTaskを無理に並列化すると、重複調査、矛盾、再作業が増える。
 
-#### 7.5 Generator–Reviewer
+### 7.5 Generator–Reviewer
 
 生成AIとReview AIを分ける。
 
@@ -345,7 +345,7 @@ Review AIの判定を自動的にApprovedへ変換しない。
 
 ---
 
-### 8. WorkflowとAgentを区別する
+## 8. WorkflowとAgentを区別する
 
 Workflowは経路をシステムが決める。Agentは状況に応じて経路やToolを選ぶ。
 
@@ -376,7 +376,7 @@ Toolの利用候補をAIが選べても、認可と上限は実行基盤が強�
 
 ---
 
-### 9. 多数決の数学的な限界
+## 9. 多数決の数学的な限界
 
 複数AIへ同じ質問を行い、多数決を取る方法を考える。
 
@@ -425,7 +425,7 @@ $\rho=0$ なら $m_{eff}=m$ だが、$\rho\rightarrow1$ なら $m_{eff}\rightarr
 
 ---
 
-### 10. 役割分担と独立検証を混同しない
+## 10. 役割分担と独立検証を混同しない
 
 複数AIには、少なくとも三つの異なる目的がある。
 
@@ -452,7 +452,7 @@ $\rho=0$ なら $m_{eff}=m$ だが、$\rho\rightarrow1$ なら $m_{eff}\rightarr
 
 ---
 
-### 11. Contextの重複と汚染を制御する
+## 11. Contextの重複と汚染を制御する
 
 すべてのAIへすべての情報を渡すと、次の問題が起きる。
 
@@ -478,7 +478,7 @@ Context最小化は、単なるToken削減ではない。権限最小化と同�
 
 ---
 
-### 12. Canonical Stateを一つにする
+## 12. Canonical Stateを一つにする
 
 各AIが独自の会話履歴だけを状態として持つと、工程の事実が分岐する。
 
@@ -489,8 +489,8 @@ Context最小化は、単なるToken削減ではない。権限最小化と同�
 - Canonical State：正式に確定した唯一の状態
 
 <figure class="diagram diagram-static">
-  <img class="diagram-light" src="/Rosarium/diagrams/static/software-engineering--multi-ai-orchestration-3-light.svg" alt="12. Canonical Stateを一つにするの構造図" width="409.9375" height="382" loading="lazy" />
-  <img class="diagram-dark" src="/Rosarium/diagrams/static/software-engineering--multi-ai-orchestration-3-dark.svg" alt="12. Canonical Stateを一つにするの構造図" width="409.9375" height="382" loading="lazy" />
+  <img class="diagram-light" src="/Rosarium/diagrams/static/software-engineering--multi-ai-orchestration-3-light.svg" alt="状態の正本を一つにする構造図" width="409.9375" height="382" loading="lazy" />
+  <img class="diagram-dark" src="/Rosarium/diagrams/static/software-engineering--multi-ai-orchestration-3-dark.svg" alt="状態の正本を一つにする構造図" width="409.9375" height="382" loading="lazy" />
 </figure>
 
 Canonical Stateへ昇格できるのは、定義した検証・承認を通過した情報だけである。
@@ -499,7 +499,7 @@ AIの会話履歴を正本にしない。成果物、版、Evidence、状態を�
 
 ---
 
-### 13. AI間インターフェースを明示する
+## 13. AI間インターフェースを明示する
 
 後工程へ渡す前に、次の開始条件を確認する。
 
@@ -512,7 +512,7 @@ AIの会話履歴を正本にしない。成果物、版、Evidence、状態を�
 
 ---
 
-### 14. Orchestratorの責務を限定する
+## 14. Orchestratorの責務を限定する
 
 Orchestratorには、次の責務を与えられる。
 
@@ -544,7 +544,7 @@ Orchestrator AIがWorkerの結果を自然な文章へ統合しても、矛盾�
 
 ---
 
-### 15. Loopには終了条件を置く
+## 15. Loopには終了条件を置く
 
 GeneratorとReviewerが修正を繰り返す構成は、収束するとは限らない。
 
@@ -570,7 +570,7 @@ $F$ が収束写像である保証はない。指摘が振動したり、修正�
 
 ---
 
-### 16. 権限はAIごとに分離する
+## 16. 権限はAIごとに分離する
 
 役割分担しても、すべてのAIへ同じ権限を与えれば、攻撃面と誤操作範囲は分離されない。
 
@@ -596,7 +596,7 @@ Prompt上で「削除しない」「本番へ反映しない」と指示する�
 
 ---
 
-### 17. 失敗を工程別に分類する
+## 17. 失敗を工程別に分類する
 
 複数AIシステムの失敗を「AIが間違えた」でまとめると、改善地点を特定できない。
 
@@ -629,7 +629,7 @@ $$
 
 ---
 
-### 18. 全体の費用を測る
+## 18. 全体の費用を測る
 
 複数AIは並列化によって時間を短縮できる一方、Tokenと統合費用を増やす場合がある。
 
@@ -648,7 +648,7 @@ $$
 
 評価指標：
 
-#### 品質
+### 品質
 
 - Task別の正確性
 - Evidence付き主張の割合
@@ -656,21 +656,21 @@ $$
 - 後工程へ流出した誤り
 - 人間による修正率
 
-#### Routing・分解
+### Routing・分解
 
 - Routing Accuracy
 - Task Coverage
 - 重複Task率
 - 分解漏れ率
 
-#### 受渡し
+### 受渡し
 
 - Schema不適合率
 - Evidence欠損率
 - Version不一致率
 - Handoff後の再質問率
 
-#### 制御
+### 制御
 
 - 平均反復回数
 - 上限停止率
@@ -678,7 +678,7 @@ $$
 - 不適切なTool実行件数
 - 人間移管の適合率
 
-#### 費用・速度
+### 費用・速度
 
 - Task当たりToken
 - 全体Latency
@@ -690,17 +690,17 @@ $$
 
 ---
 
-### 19. コード保守工程の例
+## 19. コード保守工程の例
 
 既存機能を変更する工程を考える。
 
-#### Phase 1：決定論的ControllerがTaskを開始する
+### Phase 1：決定論的ControllerがTaskを開始する
 
 - 対象リポジトリとCommitを固定
 - 要求、制約、受入条件を登録
 - AIごとのContextと権限を設定
 
-#### Phase 2：調査を並列化する
+### Phase 2：調査を並列化する
 
 コード調査AI：
 
@@ -719,20 +719,20 @@ $$
 
 両者は同じ結論を競うのではなく、異なる情報環境を担当する。
 
-#### Phase 3：Evidence Gate
+### Phase 3：Evidence Gate
 
 - Evidenceが実在する
 - 対象版が一致する
 - 仮定と事実が分かれている
 - 矛盾と未確認点が明示されている
 
-#### Phase 4：設計統合AI
+### Phase 4：設計統合AI
 
 検証済み調査成果物から、変更案、影響、選択肢、未決事項を構造化する。
 
 統合AIが新たに推論した内容は、調査済み事実へ混ぜず推論として記録する。
 
-#### Phase 5：人間が方針を決める
+### Phase 5：人間が方針を決める
 
 - 互換性
 - Risk許容度
@@ -740,11 +740,11 @@ $$
 - 実装範囲
 - 例外処理
 
-#### Phase 6：実装AI
+### Phase 6：実装AI
 
 承認済み仕様だけを入力とし、作業Branchへ変更する。
 
-#### Phase 7：異なる方式で検証する
+### Phase 7：異なる方式で検証する
 
 - コンパイル
 - 静的解析
@@ -755,73 +755,73 @@ $$
 
 ---
 
-### 20. 導入手順
+## 20. 導入手順
 
-#### Step 1：単一AIの限界を測る
+### Step 1：単一AIの限界を測る
 
 どのTaskでContext不足、Tool不足、Latency、品質低下が起きているか確認する。
 
-#### Step 2：Task Graphを作る
+### Step 2：Task Graphを作る
 
 Task、依存関係、成果物、検証地点を定義する。
 
-#### Step 3：AI以外を含めて配置する
+### Step 3：AI以外を含めて配置する
 
 AI、人間、既存システム、決定論的検証器をTaskへ割り当てる。
 
-#### Step 4：役割差分を確認する
+### Step 4：役割差分を確認する
 
 Context、Tool、Permission、出力、Verifierのどれが異なるか説明できない役割は統合を検討する。
 
-#### Step 5：決定論的制御から実装する
+### Step 5：決定論的制御から実装する
 
 既知の順序、Schema検証、権限、上限、承認をWorkflowとして実装する。
 
-#### Step 6：動的判断が必要な箇所だけAgent化する
+### Step 6：動的判断が必要な箇所だけAgent化する
 
 探索、Task分解、Routingなど、固定しにくい判断へ限定する。
 
-#### Step 7：単一AI構成と比較する
+### Step 7：単一AI構成と比較する
 
 品質、費用、Latency、流出誤り、人間負荷を同じ評価データで比較する。
 
 ---
 
-### 21. よくある失敗
+## 21. よくある失敗
 
-#### 21.1 同じTaskを複数AIへ投げれば安全だと考える
+### 21.1 同じTaskを複数AIへ投げれば安全だと考える
 
 誤りの相関と共通原因を無視している。
 
-#### 21.2 役名だけで専門化する
+### 21.2 役名だけで専門化する
 
 Context、Tool、評価基準、出力契約が同じままである。
 
-#### 21.3 Manager AIを責任者とみなす
+### 21.3 Manager AIを責任者とみなす
 
 統合能力と、業務上の承認権限を混同している。
 
-#### 21.4 AI同士の自由会話をWorkflowにする
+### 21.4 AI同士の自由会話をWorkflowにする
 
 状態、版、受理条件、停止条件を管理できない。
 
-#### 21.5 すべてのContextを全AIへ共有する
+### 21.5 すべてのContextを全AIへ共有する
 
 費用、情報漏えい、仮説汚染、責務重複を増やす。
 
-#### 21.6 既知の制御までAIへ委ねる
+### 21.6 既知の制御までAIへ委ねる
 
 通常プログラムで強制できる権限、順序、回数、Schemaを確率的判断へ変えている。
 
-#### 21.7 Workerの成功例だけを評価する
+### 21.7 Workerの成功例だけを評価する
 
 Task分解、Routing、Handoff、統合、検証の失敗を見落とす。
 
 ---
 
-### 22. 事実・簡略モデル・設計仮説の区別
+## 22. 事実・簡略モデル・設計仮説の区別
 
-#### 一般的な事実・既存技術に基づく部分
+### 一般的な事実・既存技術に基づく部分
 
 - 複数Agent Frameworkは、会話、Handoff、Manager–Workerなど複数の協調方式を実装できる
 - 並列処理には分解・統合のOverheadがある
@@ -829,7 +829,7 @@ Task分解、Routing、Handoff、統合、検証の失敗を見落とす。
 - Workflowによる事前定義経路と、Agentによる動的経路選択は異なる
 - 権限、状態、停止条件、監視はモデル外のシステム設計を必要とする
 
-#### 本ページで用いた簡略モデル
+### 本ページで用いた簡略モデル
 
 - $R_a=(T_a,C_a,K_a,U_a,P_a,O_a,V_a)$
 - Task Graph $G=(V,E)$ と配置関数 $\alpha$
@@ -841,7 +841,7 @@ Task分解、Routing、Handoff、統合、検証の失敗を見落とす。
 
 これらは設計変数の関係を説明するモデルであり、複数AIの性能保証ではない。
 
-#### 本ページの設計仮説
+### 本ページの設計仮説
 
 > 複数AIの価値はAIの人数ではなく、一つのAIへ混在させると競合するContext、Tool、Permission、出力形式、検証責任を分離し、検証済み成果物で再接続できることにある。
 
@@ -849,7 +849,7 @@ Task分解、Routing、Handoff、統合、検証の失敗を見落とす。
 
 ---
 
-### 23. 最終定義
+## 23. 最終定義
 
 複数AIの役割分担と工程設計を、次のように定義する。
 
@@ -873,7 +873,7 @@ AIを増やすのは、分けるべき責務が存在し、分けた後も検証
 
 ---
 
-### 参考資料
+## 参考資料
 
 - [OpenAI Agents SDK: Agent orchestration](https://openai.github.io/openai-agents-python/multi_agent/)
 - [OpenAI API: Orchestration and handoffs](https://developers.openai.com/api/docs/guides/agents/orchestration)

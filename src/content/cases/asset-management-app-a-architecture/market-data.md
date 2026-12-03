@@ -10,7 +10,7 @@ status: "published"
 public: true
 lifecycle: "active"
 published_at: "2026-11-28"
-last_updated: "2026-11-28"
+last_updated: "2026-12-03"
 entry_points: ["ai"]
 tags: ["個人開発", "システム方式設計", "運用設計"]
 series: "asset-management-app-a-architecture"
@@ -34,11 +34,7 @@ order: 3
 
 場中取得の見送りは費用と保守負担の判断であり、17時から夜間への変更は、実際の取得状況と必要な確認時点を踏まえた運用の判断である。
 
-<figure class="diagram diagram-static">
-  <img class="diagram-light" src="/diagrams/asset-management-app-a-architecture/price-decision-light.svg" alt="場中取得の費用を踏まえて公表値を採用し、17時の失敗と利用要求の再評価から夜間処理へ変更した。" width="480" height="600" loading="lazy" />
-  <img class="diagram-dark" src="/diagrams/asset-management-app-a-architecture/price-decision-dark.svg" alt="場中取得の費用を踏まえて公表値を採用し、17時の失敗と利用要求の再評価から夜間処理へ変更した。" width="480" height="600" loading="lazy" />
-  <figcaption>場中取得の費用を踏まえて公表値を採用し、17時の失敗と利用要求の再評価から夜間処理へ変更した。</figcaption>
-</figure>
+
 
 ## 取得失敗時の扱い
 

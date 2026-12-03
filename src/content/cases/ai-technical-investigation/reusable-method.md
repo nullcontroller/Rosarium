@@ -6,7 +6,7 @@ kind: case
 section: cases
 status: published
 published_at: "2026-11-26"
-last_updated: "2026-11-27"
+last_updated: "2026-12-03"
 entry_points:
   - ai
 tags:
@@ -49,7 +49,26 @@ AIの原因候補、私自身によるコード確認、修正案の提案、担
 
 ### AIへ任せる作業と、人間が担う判断を分離する
 
-AIへは、コード探索、差分の調査、原因候補の提示、情報の整理を依頼した。私が担ったのは、目的と範囲の設定、候補の関連性と根拠の確認、優先順位の決定、修正案の提案である。担当外の変更の採否と実装、実環境の検証は担当者へ依頼した。図14の情報モデルは、今回の指示を構成した要素を編集上整理したものであり、調査当時に運用した定型様式ではない。
+AIへは、コード探索、差分の調査、原因候補の提示、情報の整理を依頼した。私が担ったのは、目的と範囲の設定、候補の関連性と根拠の確認、優先順位の決定、修正案の提案である。担当外の変更の採否と実装、実環境の検証は担当者へ依頼した。次の表の情報モデルは、今回の指示を構成した要素を編集上整理したものであり、調査当時に運用した定型様式ではない。
+
+<span id="investigation-figure-14" aria-hidden="true"></span>
+<div class="editorial-definition-table">
+
+| 指示要素 | 今回の内容 |
+| --- | --- |
+| 目的 | 何を明らかにしたいか |
+| 対象範囲 | どの現象・処理を調べるか |
+| 既知と未確認 | 観測、試行、結果 |
+| 比較条件 | 今回の正常版と異常版 |
+| 参照先 | 調査履歴と両版のコード |
+| 作業 | コード探索・差分からの候補調査 |
+| 期待する出力 | 根拠と候補・未確認点 |
+| 判断基準 | OSS更新と現象との関連性 |
+| 責任境界 | AIの候補は確定原因ではない |
+
+</div>
+
+履歴全文の提供が適切かは、対象範囲や利用できる情報に応じて判断する。渡す情報の量よりも、調査に必要な情報を選び、人間による照合と担当者の検証へつなぐことを重視する。
 
 
 
@@ -67,11 +86,7 @@ AIへは、コード探索、差分の調査、原因候補の提示、情報の
   <figcaption>図13　実務から整理した障害調査の循環。観測、仮説、範囲選択、調査、照合、結果評価を循環させる。修正と実環境検証には、担当・権限・検証可能性を持つ人を接続する。 図を選択すると拡大できる。</figcaption>
 </figure>
 
-<figure class="diagram diagram-static" id="investigation-figure-14" aria-label="図14 生成AIへの指示を構成する情報モデル">
-  <a class="diagram-light" href="/diagrams/investigation/instruction-model-light.svg" aria-label="図14を拡大して表示"><img class="diagram-light" src="/diagrams/investigation/instruction-model-light.svg" alt="目的、範囲、既知の事実、比較条件、参照可能な資料、期待する出力、判断基準と責任境界を渡し、回答を人間が根拠と照合する。実務から整理したモデルであり、当時の定型書式ではない。" width="480" height="1020" /></a>
-  <a class="diagram-dark" href="/diagrams/investigation/instruction-model-dark.svg" aria-label="図14をDark配色で拡大して表示"><img class="diagram-dark" src="/diagrams/investigation/instruction-model-dark.svg" alt="目的、範囲、既知の事実、比較条件、参照可能な資料、期待する出力、判断基準と責任境界を渡し、回答を人間が根拠と照合する。実務から整理したモデルであり、当時の定型書式ではない。" width="480" height="1020" /></a>
-  <figcaption>図14　生成AIへの指示を構成する情報モデル。目的、範囲、既知の事実、比較条件、参照可能な資料、期待する出力、判断基準と責任境界を渡し、回答を人間が根拠と照合する。実務から整理したモデルであり、当時の定型書式ではない。 図を選択すると拡大できる。</figcaption>
-</figure>
+
 
 ### 自分が評価できる範囲を起点にする
 
