@@ -10,7 +10,7 @@ status: "published"
 public: true
 lifecycle: "active"
 published_at: "2026-11-28"
-last_updated: "2026-11-28"
+last_updated: "2026-12-03"
 entry_points: ["ai"]
 tags: ["個人開発", "システム方式設計", "運用設計"]
 series: "asset-management-app-a-architecture"
@@ -41,6 +41,9 @@ AIには実装と検証の証跡を、人間には操作できるシステムを
 </figure>
 
 双方のレビュー結果を改善判断と修正指示へつなぎ、受入れ後は実利用へ戻る。新たな課題が生じれば、次の開発サイクルへ進む。
+
+<figure class="diagram diagram-static" data-visual-enrichment="asset-review-evidence"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/asset-review-evidence-mobile-light.svg" width="320" height="515"><img class="diagram-light" src="/assets/visual-enrichment/asset-review-evidence-desktop-light.svg" width="800" height="300" alt="ChatGPTには実装と検証のレビューZIP、人間にはステージング上で操作できるシステムを渡す。双方のレビューを改善へ戻し、最終受入は本人が行う。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/asset-review-evidence-mobile-dark.svg" width="320" height="515"><img class="diagram-dark" src="/assets/visual-enrichment/asset-review-evidence-desktop-dark.svg" width="800" height="300" alt="ChatGPTには実装と検証のレビューZIP、人間にはステージング上で操作できるシステムを渡す。双方のレビューを改善へ戻し、最終受入は本人が行う。" loading="lazy" decoding="async"></picture><figcaption>同じ変更を、異なる成果物から評価する</figcaption></figure>
+
 
 ## 目的に必要な方式を選び、実現する
 

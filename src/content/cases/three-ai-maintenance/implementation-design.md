@@ -5,7 +5,7 @@ title: 03. コード探索と人間の確認で、変更箇所と実現方法を
 kind: case
 section: cases
 status: published
-last_updated: "2026-10-04"
+last_updated: "2026-12-03"
 tags:
   - ソフトウェア設計
   - 生成AI
@@ -50,6 +50,9 @@ AIが挙げた箇所は調査候補であり、そのまま修正対象ではな
 AIの回答が食い違った場合も、製品の信頼順位を固定しなかった。コード上の事実にはコード全体を参照できるGitHub Copilot、設計の検討にはGPT、過去経緯にはMicrosoft 365 Copilotを重視し、問いとContextの一致度を基準に材料を選んだ。
 
 採否は人間が決めた。
+
+<figure class="diagram diagram-static" data-visual-enrichment="case-maintenance-adoption"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-maintenance-adoption-mobile-light.svg" width="320" height="426"><img class="diagram-light" src="/assets/visual-enrichment/case-maintenance-adoption-desktop-light.svg" width="800" height="300" alt="AIが示すコード上の候補について、前段の処理、到達条件、運用条件、外部影響を人間が確認し、今回の目的に関係するものだけ採用した。製品の信頼順位で採否を固定しなかった。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-maintenance-adoption-mobile-dark.svg" width="320" height="426"><img class="diagram-dark" src="/assets/visual-enrichment/case-maintenance-adoption-desktop-dark.svg" width="800" height="300" alt="AIが示すコード上の候補について、前段の処理、到達条件、運用条件、外部影響を人間が確認し、今回の目的に関係するものだけ採用した。製品の信頼順位で採否を固定しなかった。" loading="lazy" decoding="async"></picture><figcaption>AIの指摘を、今回必要な修正へ絞る</figcaption></figure>
+
 
 ## 正常動作を保ちながら、異常時の停止を具体化する
 

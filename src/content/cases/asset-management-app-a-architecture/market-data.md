@@ -10,7 +10,7 @@ status: "published"
 public: true
 lifecycle: "active"
 published_at: "2026-11-28"
-last_updated: "2026-11-28"
+last_updated: "2026-12-03"
 entry_points: ["ai"]
 tags: ["個人開発", "システム方式設計", "運用設計"]
 series: "asset-management-app-a-architecture"
@@ -39,6 +39,9 @@ order: 3
   <img class="diagram-dark" src="/diagrams/asset-management-app-a-architecture/price-decision-dark.svg" alt="場中取得の費用を踏まえて公表値を採用し、17時の失敗と利用要求の再評価から夜間処理へ変更した。" width="480" height="600" loading="lazy" />
   <figcaption>場中取得の費用を踏まえて公表値を採用し、17時の失敗と利用要求の再評価から夜間処理へ変更した。</figcaption>
 </figure>
+
+<figure class="diagram diagram-static" data-visual-enrichment="asset-price-clock"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/asset-price-clock-mobile-light.svg" width="320" height="550"><img class="diagram-light" src="/assets/visual-enrichment/asset-price-clock-desktop-light.svg" width="800" height="350" alt="旧設定17時では取得失敗が多く、相場終了直後に資産額を確認する必要もなかったため、現設定は毎日04:00日本時間とした。取得失敗の原因や成功率の改善は図から推定しない。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/asset-price-clock-mobile-dark.svg" width="320" height="550"><img class="diagram-dark" src="/assets/visual-enrichment/asset-price-clock-desktop-dark.svg" width="800" height="350" alt="旧設定17時では取得失敗が多く、相場終了直後に資産額を確認する必要もなかったため、現設定は毎日04:00日本時間とした。取得失敗の原因や成功率の改善は図から推定しない。" loading="lazy" decoding="async"></picture><figcaption>価格取得の設定を、17時から夜間へ見直す</figcaption></figure>
+
 
 ## 取得失敗時の扱い
 

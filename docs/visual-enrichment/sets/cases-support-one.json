@@ -1,0 +1,312 @@
+[
+  {
+    "id": "case-support-book",
+    "source": "src/content/cases/customer-support-ai-dx.md",
+    "route": "/cases/customer-support-ai-dx/",
+    "afterHeading": "このBookで検討する設計判断",
+    "title": "問いの確認から、使える根拠と回答許可を設計する",
+    "alt": "生成AIの追加質問とRAGに、対象製品・版数・環境を管理するRAG管理システムを組み合わせた事例。原本、検索用データ、QAの責務を分け、PoCで確認した。",
+    "kind": "chain",
+    "nodes": [
+      {
+        "icon": "person",
+        "label": "問い合わせ",
+        "detail": "不足条件の追加確認"
+      },
+      {
+        "icon": "data",
+        "label": "根拠の管理",
+        "detail": "製品・版・環境"
+      },
+      {
+        "icon": "computer",
+        "label": "QAの回答",
+        "detail": "検索対象と許可を制御"
+      },
+      {
+        "icon": "check",
+        "label": "PoCの評価",
+        "detail": "改善・再評価"
+      }
+    ]
+  },
+  {
+    "id": "case-support-measured-estimated",
+    "source": "src/content/cases/customer-support-ai-dx.md",
+    "route": "/cases/customer-support-ai-dx/",
+    "afterHeading": "PoCの確認結果と業務効果の試算",
+    "title": "観測した値と、条件を置いた試算を分ける",
+    "alt": "回答正答率72％から96％はPoC報告値。問い合わせ月720件は実測件数だが、すべて自己解決すると仮定した月400時間から280時間は効果試算。本番の自己解決率や総工数削減の実測ではない。",
+    "kind": "compare",
+    "nodes": [
+      {
+        "icon": "check",
+        "label": "PoC観測",
+        "detail": "回答正答率 72％→96％"
+      },
+      {
+        "icon": "data",
+        "label": "業務の実測",
+        "detail": "問い合わせ 月720件"
+      },
+      {
+        "icon": "target",
+        "label": "条件付きの試算",
+        "detail": "対応工数 月400→280時間"
+      }
+    ]
+  },
+  {
+    "id": "case-support-owner",
+    "source": "src/content/cases/customer-support-ai-dx/executive-summary.md",
+    "route": "/cases/customer-support-ai-dx/executive-summary/",
+    "afterHeading": "担当範囲と事例の主題",
+    "title": "企画からの要求を、方式と評価へ具体化した",
+    "alt": "企画部門からの業務改善要求を受け、著者はシステムアーキテクトとして要件、機能分担、処理方式、責任境界、評価条件を具体化した。",
+    "kind": "chain",
+    "nodes": [
+      {
+        "icon": "target",
+        "label": "企画の要求",
+        "detail": "業務改善の目標"
+      },
+      {
+        "icon": "person",
+        "label": "著者の設計",
+        "detail": "要件・方式・責務"
+      },
+      {
+        "icon": "check",
+        "label": "評価条件",
+        "detail": "PoCと改善"
+      }
+    ]
+  },
+  {
+    "id": "case-support-design-cycle",
+    "source": "src/content/cases/customer-support-ai-dx/executive-summary.md",
+    "route": "/cases/customer-support-ai-dx/executive-summary/",
+    "afterHeading": "設計と評価の進め方",
+    "title": "初期方式の評価から、管理基盤の改善へ進む",
+    "alt": "第1回PoCで絞込み前の検索課題を分析し、RAG管理システムと節単位メタデータを整え、第2回PoCで再評価した経緯。",
+    "kind": "chain",
+    "nodes": [
+      {
+        "icon": "computer",
+        "label": "初期方式",
+        "detail": "追加質問・検索・RAG"
+      },
+      {
+        "icon": "search",
+        "label": "第1回PoC",
+        "detail": "対象違いの課題"
+      },
+      {
+        "icon": "data",
+        "label": "管理方式の改善",
+        "detail": "節・メタデータ・絞込み"
+      },
+      {
+        "icon": "check",
+        "label": "第2回PoC",
+        "detail": "回答・対応を再評価"
+      }
+    ]
+  },
+  {
+    "id": "case-support-as-is-to-be",
+    "source": "src/content/cases/customer-support-ai-dx/why-ai.md",
+    "route": "/cases/customer-support-ai-dx/why-ai/",
+    "afterHeading": "現行業務と与えられた要求",
+    "title": "人が担う一次調査を、回答と有人対応へ分ける",
+    "alt": "現行は担当者が顧客への追加確認、資料検索、回答を行う。新しい方式では条件を満たす定型案件をQAへ、専門判断や根拠不足を担当者へ引き継ぐ。人員配置の実現や本番効果を図から断定しない。",
+    "kind": "compare",
+    "nodes": [
+      {
+        "icon": "person",
+        "label": "現行",
+        "detail": "担当者が確認・調査・回答"
+      },
+      {
+        "icon": "computer",
+        "label": "方式の狙い",
+        "detail": "定型はQA、専門判断は人へ"
+      }
+    ]
+  },
+  {
+    "id": "case-support-inquiry-types",
+    "source": "src/content/cases/customer-support-ai-dx/why-ai.md",
+    "route": "/cases/customer-support-ai-dx/why-ai/",
+    "afterHeading": "問い合わせ三分類と工数構造",
+    "title": "文書があることと、自動回答できることを分ける",
+    "alt": "定型回答可能、専門判断が必要、回答根拠が不足の三分類を、必要な作業で区別する。文書の存在だけで自動回答の資格は得られない。",
+    "kind": "compare",
+    "nodes": [
+      {
+        "icon": "check",
+        "label": "定型回答可能",
+        "detail": "適合根拠・専門判断なし"
+      },
+      {
+        "icon": "person",
+        "label": "専門判断が必要",
+        "detail": "CS部が適用や採否を判断"
+      },
+      {
+        "icon": "search",
+        "label": "根拠が不足",
+        "detail": "開発担当者等へ追加確認"
+      }
+    ]
+  },
+  {
+    "id": "case-support-function-quality",
+    "source": "src/content/cases/customer-support-ai-dx/poc-evaluation.md",
+    "route": "/cases/customer-support-ai-dx/poc-evaluation/",
+    "afterHeading": "機能の動作と検索品質を分けて捉える",
+    "title": "検索できることと、今回の根拠に使えることを分ける",
+    "alt": "第1回PoCでは検索の動作と、製品・版数・利用環境に合う根拠を得る品質を別に確認した。本番環境の品質評価ではない。",
+    "kind": "compare",
+    "nodes": [
+      {
+        "icon": "gear",
+        "label": "機能の動作",
+        "detail": "検索・生成が実行される"
+      },
+      {
+        "icon": "search",
+        "label": "業務上の品質",
+        "detail": "対象に適合する根拠を得る"
+      }
+    ]
+  },
+  {
+    "id": "case-support-first-poc",
+    "source": "src/content/cases/customer-support-ai-dx/poc-evaluation.md",
+    "route": "/cases/customer-support-ai-dx/poc-evaluation/",
+    "afterHeading": "第1回PoCで絞込み前の方式を評価する",
+    "title": "第1回PoCでは、メタデータ絞込み前の方式を評価した",
+    "alt": "逆質問、ベクトル検索、RAG生成を組み合わせた初期方式。対象条件のメタデータ絞込みは未導入で、PoC回答正答率は72％。",
+    "kind": "chain",
+    "nodes": [
+      {
+        "icon": "person",
+        "label": "追加質問",
+        "detail": "条件を確かめる"
+      },
+      {
+        "icon": "data",
+        "label": "ベクトル検索",
+        "detail": "意味の近い文書を取得"
+      },
+      {
+        "icon": "computer",
+        "label": "RAG生成",
+        "detail": "根拠を使う回答候補"
+      }
+    ]
+  },
+  {
+    "id": "case-support-relevance-eligibility",
+    "source": "src/content/cases/customer-support-ai-dx/poc-effect-evaluation.md",
+    "route": "/cases/customer-support-ai-dx/poc-effect-evaluation/",
+    "afterHeading": "07.2 意味的な関連性と業務上の適合性が異なる",
+    "title": "意味の近さ・適用条件・回答許可を別に判定する",
+    "alt": "意味の近い文書でも別製品・版・環境なら適用できない。根拠が適合しても、人間の専門判断が必要なら自動回答しない。",
+    "kind": "compare",
+    "nodes": [
+      {
+        "icon": "search",
+        "label": "意味の近さ",
+        "detail": "内容や症状が関連するか"
+      },
+      {
+        "icon": "data",
+        "label": "業務上の適合",
+        "detail": "対象製品・版・環境に合うか"
+      },
+      {
+        "icon": "check",
+        "label": "自動回答の許可",
+        "detail": "専門判断を必要としないか"
+      }
+    ]
+  },
+  {
+    "id": "case-support-data-management",
+    "source": "src/content/cases/customer-support-ai-dx/poc-effect-evaluation.md",
+    "route": "/cases/customer-support-ai-dx/poc-effect-evaluation/",
+    "afterHeading": "07.3 プロンプト調整からデータ管理の課題へ捉え直す",
+    "title": "原本の適用条件を管理し、検索へ反映する",
+    "alt": "誤検索対策を指示文だけに限定せず、原本のどの節がどの製品・版・環境に適用できるかを管理し、RAG管理システムから検索対象制御へ反映した。",
+    "kind": "chain",
+    "nodes": [
+      {
+        "icon": "book",
+        "label": "原本と節",
+        "detail": "どの内容か"
+      },
+      {
+        "icon": "data",
+        "label": "適用条件",
+        "detail": "製品・版・環境"
+      },
+      {
+        "icon": "search",
+        "label": "検索対象制御",
+        "detail": "条件に合う範囲へ絞る"
+      }
+    ]
+  },
+  {
+    "id": "case-support-poc-bars",
+    "source": "src/content/cases/customer-support-ai-dx/poc-metadata-improvement.md",
+    "route": "/cases/customer-support-ai-dx/poc-metadata-improvement/",
+    "afterHeading": "10.2 回答正答率は72％から96％へ",
+    "title": "PoC回答正答率の報告値を比較する",
+    "alt": "第1回PoC72％、第2回PoC96％という既存報告値。RAG管理システムとメタデータによる検索対象制御の導入後に再評価した。検索文書だけの適合率や本番効果の実測ではない。",
+    "kind": "time-bars",
+    "nodes": [],
+    "values": [
+      72,
+      96
+    ],
+    "labels": [
+      "第1回PoC",
+      "第2回PoC"
+    ],
+    "unit": "％",
+    "max": 100,
+    "barNote": [
+      "PoC回答正答率の報告値",
+      "本番の業務効果は別に測定"
+    ]
+  },
+  {
+    "id": "case-support-separate-metrics",
+    "source": "src/content/cases/customer-support-ai-dx/poc-metadata-improvement.md",
+    "route": "/cases/customer-support-ai-dx/poc-metadata-improvement/",
+    "afterHeading": "10.3 回答と有人振り分けは独立した指標である",
+    "title": "回答正答率と、有人判断への振分けを分ける",
+    "alt": "PoCで測った回答正答率と、別指標である有人振分けの見積もりを混同しない。引継ぎ成功や対応品質も独立して確認する。",
+    "kind": "compare",
+    "nodes": [
+      {
+        "icon": "check",
+        "label": "回答正答率",
+        "detail": "PoCでの回答・対応結果"
+      },
+      {
+        "icon": "person",
+        "label": "有人振分け",
+        "detail": "別指標の見積もり"
+      },
+      {
+        "icon": "book",
+        "label": "引継ぎ後の品質",
+        "detail": "受渡しと対応を別に確認"
+      }
+    ]
+  }
+]

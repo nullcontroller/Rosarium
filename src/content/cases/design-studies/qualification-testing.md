@@ -7,7 +7,7 @@ kind: case
 section: cases
 status: published
 public: true
-last_updated: "2026-11-25"
+last_updated: "2026-12-03"
 published_at: "2026-11-25"
 entry_points: [ai, dx]
 primaryCategory: continuous-value
@@ -48,6 +48,9 @@ RAGは、文書を検索し、その根拠を使ってAIが回答する方式で
 
 Q01の環境はUSB、Q02・Q03は無線LANです。Q02で関連する手順が見つかることと、変更を勧めてよいことは別です。Q03も、似た症状の文書を取得しただけでは、回答に十分な根拠とはしません。
 
+<figure class="diagram diagram-static" data-visual-enrichment="case-virtual-three-queries"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-virtual-three-queries-mobile-light.svg" width="320" height="515"><img class="diagram-light" src="/assets/visual-enrichment/case-virtual-three-queries-desktop-light.svg" width="800" height="300" alt="仮想設計事例。Q01のUSB手順は節Aから自動回答、Q02の稼働中ネットワーク変更は専門判断としてCSへ、Q03の記載のない症状は推測せず停止しCSから必要な開発確認へつなぐ。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-virtual-three-queries-mobile-dark.svg" width="320" height="515"><img class="diagram-dark" src="/assets/visual-enrichment/case-virtual-three-queries-desktop-dark.svg" width="800" height="300" alt="仮想設計事例。Q01のUSB手順は節Aから自動回答、Q02の稼働中ネットワーク変更は専門判断としてCSへ、Q03の記載のない症状は推測せず停止しCSから必要な開発確認へつなぐ。" loading="lazy" decoding="async"></picture><figcaption>仮想設計：質問の種類で、期待する終了先を変える</figcaption></figure>
+
+
 <a id="採用する設計方式" aria-hidden="true"></a>
 <a id="システム全体の処理フロー" aria-hidden="true"></a>
 <a id="回答できた件数と止めるべき案件を止めた件数を分ける" aria-hidden="true"></a>
@@ -71,6 +74,9 @@ Q01の環境はUSB、Q02・Q03は無線LANです。Q02で関連する手順が�
 | 業務継続の確認 | CSが不足情報を確認し、Q02の影響調査やQ03の開発確認を続けられるかを確認する |
 
 登録失敗や再試行中は受付完了と案内しません。必要な有人対応は失敗ではありませんが、停止しただけで引継ぎまで成功したとは判断しません。
+
+<figure class="diagram diagram-static" data-visual-enrichment="case-virtual-handoff-verification"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-virtual-handoff-verification-mobile-light.svg" width="320" height="530"><img class="diagram-light" src="/assets/visual-enrichment/case-virtual-handoff-verification-desktop-light.svg" width="800" height="307" alt="仮想設計事例。回答内容と回答可否を別に確認し、引継ぎは必要情報とCS側の受付IDを照合する。キュー投入だけで成功とせず、未解決事項から業務を継続できるか確認する。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-virtual-handoff-verification-mobile-dark.svg" width="320" height="530"><img class="diagram-dark" src="/assets/visual-enrichment/case-virtual-handoff-verification-desktop-dark.svg" width="800" height="307" alt="仮想設計事例。回答内容と回答可否を別に確認し、引継ぎは必要情報とCS側の受付IDを照合する。キュー投入だけで成功とせず、未解決事項から業務を継続できるか確認する。" loading="lazy" decoding="async"></picture><figcaption>仮想設計：停止と、引継ぎ完了を別に確かめる</figcaption></figure>
+
 
 <a id="設計上の選択肢" aria-hidden="true"></a>
 <a id="設計上の問題と採用方式" aria-hidden="true"></a>

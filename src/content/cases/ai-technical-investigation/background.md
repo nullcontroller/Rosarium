@@ -6,7 +6,7 @@ kind: case
 section: cases
 status: published
 published_at: "2026-10-29"
-last_updated: "2026-11-26"
+last_updated: "2026-12-03"
 updated_at: "2026-10-29"
 entry_points:
   - ai
@@ -54,5 +54,8 @@ order: 1
 <p id="copilotを使い回答ではなく調査の前進を求める">人間が調査するときに持っている前提条件をCopilotにも渡し、得られた回答をコードや観測結果と照合する。Copilotが人間と同じ理解に到達したことは別の問題であり、情報を渡しただけで検証済みとは扱わない。</p>
 
 本稿の名称と構成図は、実務経験を公開用に一般化したものである。社内のコード、ダンプ、対話原文、製品名、非公開の版情報は掲載しない。
+
+<figure class="diagram diagram-static" data-visual-enrichment="case-investigation-scope"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-investigation-scope-mobile-light.svg" width="320" height="375"><img class="diagram-light" src="/assets/visual-enrichment/case-investigation-scope-desktop-light.svg" width="800" height="300" alt="著者の主担当Bではコードと終了処理を自分で確認できた。Cの内部実装と影響確認は担当者に委ね、AIの候補を断定的な修正指示として扱わなかった。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-investigation-scope-mobile-dark.svg" width="320" height="375"><img class="diagram-dark" src="/assets/visual-enrichment/case-investigation-scope-desktop-dark.svg" width="800" height="300" alt="著者の主担当Bではコードと終了処理を自分で確認できた。Cの内部実装と影響確認は担当者に委ね、AIの候補を断定的な修正指示として扱わなかった。" loading="lazy" decoding="async"></picture><figcaption>読めるコードと、権限・検証環境の境界を意識する</figcaption></figure>
+
 
 <span id="調査に役立つ情報を集めcopilotにも渡す"></span>

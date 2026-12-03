@@ -7,7 +7,7 @@ kind: case
 section: cases
 status: published
 public: true
-last_updated: "2026-11-25"
+last_updated: "2026-12-03"
 published_at: "2026-11-25"
 entry_points: [ai, dx]
 primaryCategory: system-transformation
@@ -156,6 +156,9 @@ APIの一時障害は待って再試行します。破損文書や必須属性�
 | 保存途中にDB処理が失敗した | 保存と状態更新を取り消し、同じ対象を再処理する |
 
 ワーカーは同じ節を同時に処理しないよう処理権を取得します。中断した処理は期限と実行識別子を確認して再開し、古い実行から遅れて届いた結果は保存させません。定期・臨時ジョブの重複起動も同じ仕組みで制御します。生成条件を変える再生成は別の候補版として扱い、承認済みの結果と分けます。
+
+<figure class="diagram diagram-static" data-visual-enrichment="case-virtual-retry"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-virtual-retry-mobile-light.svg" width="320" height="530"><img class="diagram-light" src="/assets/visual-enrichment/case-virtual-retry-desktop-light.svg" width="800" height="300" alt="仮想設計事例。文書・版・節・生成条件版で処理を識別する。保存済み結果を再利用し、未完了だけ再開し、同一DB内の候補保存と処理済み更新を一つのトランザクションにする。外部AI再呼出しが起こらない保証ではない。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-virtual-retry-mobile-dark.svg" width="320" height="530"><img class="diagram-dark" src="/assets/visual-enrichment/case-virtual-retry-desktop-dark.svg" width="800" height="300" alt="仮想設計事例。文書・版・節・生成条件版で処理を識別する。保存済み結果を再利用し、未完了だけ再開し、同一DB内の候補保存と処理済み更新を一つのトランザクションにする。外部AI再呼出しが起こらない保証ではない。" loading="lazy" decoding="async"></picture><figcaption>仮想設計：再試行前に、保存済みの状態を確かめる</figcaption></figure>
+
 
 <a id="評価・確認方法" aria-hidden="true"></a>
 <a id="評価確認方法" aria-hidden="true"></a>

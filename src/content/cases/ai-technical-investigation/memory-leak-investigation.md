@@ -6,7 +6,7 @@ kind: case
 section: cases
 status: published
 published_at: "2026-10-29"
-last_updated: "2026-11-26"
+last_updated: "2026-12-03"
 updated_at: "2026-10-29"
 entry_points:
   - ai
@@ -102,5 +102,8 @@ order: 7
 </figure>
 
 修正案の採否と効果確認は、[コード生成AIの評価と採用設計](/evaluation-hitl/code-evaluation-acceptance/)でも扱っている。自分が検証できる範囲を絞り、根拠を確認して引き継ぐことが、担当者の修正・検証へつながった。
+
+<figure class="diagram diagram-static" data-visual-enrichment="case-investigation-team-validation"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-investigation-team-validation-mobile-light.svg" width="320" height="530"><img class="diagram-light" src="/assets/visual-enrichment/case-investigation-team-validation-desktop-light.svg" width="800" height="300" alt="著者はAIの候補をコードと照合して修正案を提示し、変更権限と実環境を持つ担当者が問題箇所を確認・修正・検証した。著者が修正と最終試験まで単独実施したという意味ではない。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-investigation-team-validation-mobile-dark.svg" width="320" height="530"><img class="diagram-dark" src="/assets/visual-enrichment/case-investigation-team-validation-desktop-dark.svg" width="800" height="300" alt="著者はAIの候補をコードと照合して修正案を提示し、変更権限と実環境を持つ担当者が問題箇所を確認・修正・検証した。著者が修正と最終試験まで単独実施したという意味ではない。" loading="lazy" decoding="async"></picture><figcaption>調査・採否・変更・実環境での確認を分ける</figcaption></figure>
+
 
 <span id="investigation-roles-caption"></span>

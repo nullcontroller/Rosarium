@@ -1,0 +1,362 @@
+[
+  {
+    "id": "case-support-user-language",
+    "route": "/cases/customer-support-ai-dx/customer-experience/",
+    "assets": [
+      {
+        "name": "case-support-user-language-desktop-light.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2196
+      },
+      {
+        "name": "case-support-user-language-desktop-dark.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2196
+      },
+      {
+        "name": "case-support-user-language-mobile-light.svg",
+        "width": 320,
+        "height": 426,
+        "bytes": 2284
+      },
+      {
+        "name": "case-support-user-language-mobile-dark.svg",
+        "width": 320,
+        "height": 426,
+        "bytes": 2284
+      }
+    ]
+  },
+  {
+    "id": "case-support-next-action",
+    "route": "/cases/customer-support-ai-dx/customer-experience/",
+    "assets": [
+      {
+        "name": "case-support-next-action-desktop-light.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2212
+      },
+      {
+        "name": "case-support-next-action-desktop-dark.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2212
+      },
+      {
+        "name": "case-support-next-action-mobile-light.svg",
+        "width": 320,
+        "height": 515,
+        "bytes": 2222
+      },
+      {
+        "name": "case-support-next-action-mobile-dark.svg",
+        "width": 320,
+        "height": 515,
+        "bytes": 2222
+      }
+    ]
+  },
+  {
+    "id": "case-support-two-axes",
+    "route": "/cases/customer-support-ai-dx/design-principles/",
+    "assets": [
+      {
+        "name": "case-support-two-axes-desktop-light.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 1602
+      },
+      {
+        "name": "case-support-two-axes-desktop-dark.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 1602
+      },
+      {
+        "name": "case-support-two-axes-mobile-light.svg",
+        "width": 320,
+        "height": 375,
+        "bytes": 1708
+      },
+      {
+        "name": "case-support-two-axes-mobile-dark.svg",
+        "width": 320,
+        "height": 375,
+        "bytes": 1708
+      }
+    ]
+  },
+  {
+    "id": "case-support-search-permission",
+    "route": "/cases/customer-support-ai-dx/design-principles/",
+    "assets": [
+      {
+        "name": "case-support-search-permission-desktop-light.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2278
+      },
+      {
+        "name": "case-support-search-permission-desktop-dark.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2278
+      },
+      {
+        "name": "case-support-search-permission-mobile-light.svg",
+        "width": 320,
+        "height": 426,
+        "bytes": 2398
+      },
+      {
+        "name": "case-support-search-permission-mobile-dark.svg",
+        "width": 320,
+        "height": 426,
+        "bytes": 2398
+      }
+    ]
+  },
+  {
+    "id": "case-support-primary-investigation",
+    "route": "/cases/customer-support-ai-dx/human-handoff/",
+    "assets": [
+      {
+        "name": "case-support-primary-investigation-desktop-light.svg",
+        "width": 800,
+        "height": 307,
+        "bytes": 2331
+      },
+      {
+        "name": "case-support-primary-investigation-desktop-dark.svg",
+        "width": 800,
+        "height": 307,
+        "bytes": 2331
+      },
+      {
+        "name": "case-support-primary-investigation-mobile-light.svg",
+        "width": 320,
+        "height": 426,
+        "bytes": 2420
+      },
+      {
+        "name": "case-support-primary-investigation-mobile-dark.svg",
+        "width": 320,
+        "height": 426,
+        "bytes": 2420
+      }
+    ]
+  },
+  {
+    "id": "case-support-handoff-package",
+    "route": "/cases/customer-support-ai-dx/human-handoff/",
+    "assets": [
+      {
+        "name": "case-support-handoff-package-desktop-light.svg",
+        "width": 800,
+        "height": 460,
+        "bytes": 2467
+      },
+      {
+        "name": "case-support-handoff-package-desktop-dark.svg",
+        "width": 800,
+        "height": 460,
+        "bytes": 2467
+      },
+      {
+        "name": "case-support-handoff-package-mobile-light.svg",
+        "width": 320,
+        "height": 423,
+        "bytes": 2547
+      },
+      {
+        "name": "case-support-handoff-package-mobile-dark.svg",
+        "width": 320,
+        "height": 423,
+        "bytes": 2547
+      }
+    ]
+  },
+  {
+    "id": "case-support-three-systems",
+    "route": "/cases/customer-support-ai-dx/knowledge-design/",
+    "assets": [
+      {
+        "name": "case-support-three-systems-desktop-light.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2248
+      },
+      {
+        "name": "case-support-three-systems-desktop-dark.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2248
+      },
+      {
+        "name": "case-support-three-systems-mobile-light.svg",
+        "width": 320,
+        "height": 426,
+        "bytes": 2367
+      },
+      {
+        "name": "case-support-three-systems-mobile-dark.svg",
+        "width": 320,
+        "height": 426,
+        "bytes": 2367
+      }
+    ]
+  },
+  {
+    "id": "case-support-document-pipeline",
+    "route": "/cases/customer-support-ai-dx/knowledge-design/",
+    "assets": [
+      {
+        "name": "case-support-document-pipeline-desktop-light.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 3046
+      },
+      {
+        "name": "case-support-document-pipeline-desktop-dark.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 3046
+      },
+      {
+        "name": "case-support-document-pipeline-mobile-light.svg",
+        "width": 320,
+        "height": 530,
+        "bytes": 2946
+      },
+      {
+        "name": "case-support-document-pipeline-mobile-dark.svg",
+        "width": 320,
+        "height": 530,
+        "bytes": 2946
+      }
+    ]
+  },
+  {
+    "id": "case-support-responsibilities",
+    "route": "/cases/customer-support-ai-dx/responsibility-boundary/",
+    "assets": [
+      {
+        "name": "case-support-responsibilities-desktop-light.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2276
+      },
+      {
+        "name": "case-support-responsibilities-desktop-dark.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2276
+      },
+      {
+        "name": "case-support-responsibilities-mobile-light.svg",
+        "width": 320,
+        "height": 515,
+        "bytes": 2348
+      },
+      {
+        "name": "case-support-responsibilities-mobile-dark.svg",
+        "width": 320,
+        "height": 515,
+        "bytes": 2348
+      }
+    ]
+  },
+  {
+    "id": "case-support-automation-boundary",
+    "route": "/cases/customer-support-ai-dx/responsibility-boundary/",
+    "assets": [
+      {
+        "name": "case-support-automation-boundary-desktop-light.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2210
+      },
+      {
+        "name": "case-support-automation-boundary-desktop-dark.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2210
+      },
+      {
+        "name": "case-support-automation-boundary-mobile-light.svg",
+        "width": 320,
+        "height": 515,
+        "bytes": 2282
+      },
+      {
+        "name": "case-support-automation-boundary-mobile-dark.svg",
+        "width": 320,
+        "height": 515,
+        "bytes": 2282
+      }
+    ]
+  },
+  {
+    "id": "case-support-metadata-scopes",
+    "route": "/cases/customer-support-ai-dx/stopping-conditions/",
+    "assets": [
+      {
+        "name": "case-support-metadata-scopes-desktop-light.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2268
+      },
+      {
+        "name": "case-support-metadata-scopes-desktop-dark.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2268
+      },
+      {
+        "name": "case-support-metadata-scopes-mobile-light.svg",
+        "width": 320,
+        "height": 515,
+        "bytes": 2371
+      },
+      {
+        "name": "case-support-metadata-scopes-mobile-dark.svg",
+        "width": 320,
+        "height": 515,
+        "bytes": 2371
+      }
+    ]
+  },
+  {
+    "id": "case-support-metadata-approval",
+    "route": "/cases/customer-support-ai-dx/stopping-conditions/",
+    "assets": [
+      {
+        "name": "case-support-metadata-approval-desktop-light.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2240
+      },
+      {
+        "name": "case-support-metadata-approval-desktop-dark.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2240
+      },
+      {
+        "name": "case-support-metadata-approval-mobile-light.svg",
+        "width": 320,
+        "height": 426,
+        "bytes": 2328
+      },
+      {
+        "name": "case-support-metadata-approval-mobile-dark.svg",
+        "width": 320,
+        "height": 426,
+        "bytes": 2328
+      }
+    ]
+  }
+]

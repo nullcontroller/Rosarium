@@ -1,0 +1,242 @@
+[
+  {
+    "id": "case-virtual-sections",
+    "route": "/cases/design-studies/data-migration/",
+    "assets": [
+      {
+        "name": "case-virtual-sections-desktop-light.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2256
+      },
+      {
+        "name": "case-virtual-sections-desktop-dark.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2256
+      },
+      {
+        "name": "case-virtual-sections-mobile-light.svg",
+        "width": 320,
+        "height": 515,
+        "bytes": 2266
+      },
+      {
+        "name": "case-virtual-sections-mobile-dark.svg",
+        "width": 320,
+        "height": 515,
+        "bytes": 2266
+      }
+    ]
+  },
+  {
+    "id": "case-virtual-revision",
+    "route": "/cases/design-studies/document-lifecycle/",
+    "assets": [
+      {
+        "name": "case-virtual-revision-desktop-light.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2342
+      },
+      {
+        "name": "case-virtual-revision-desktop-dark.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2342
+      },
+      {
+        "name": "case-virtual-revision-mobile-light.svg",
+        "width": 320,
+        "height": 515,
+        "bytes": 2383
+      },
+      {
+        "name": "case-virtual-revision-mobile-dark.svg",
+        "width": 320,
+        "height": 515,
+        "bytes": 2383
+      }
+    ]
+  },
+  {
+    "id": "case-virtual-work-classification",
+    "route": "/cases/design-studies/inquiry-analysis/",
+    "assets": [
+      {
+        "name": "case-virtual-work-classification-desktop-light.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2350
+      },
+      {
+        "name": "case-virtual-work-classification-desktop-dark.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2350
+      },
+      {
+        "name": "case-virtual-work-classification-mobile-light.svg",
+        "width": 320,
+        "height": 426,
+        "bytes": 2439
+      },
+      {
+        "name": "case-virtual-work-classification-mobile-dark.svg",
+        "width": 320,
+        "height": 426,
+        "bytes": 2439
+      }
+    ]
+  },
+  {
+    "id": "case-virtual-answer-qualification",
+    "route": "/cases/design-studies/inquiry-analysis/",
+    "assets": [
+      {
+        "name": "case-virtual-answer-qualification-desktop-light.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2208
+      },
+      {
+        "name": "case-virtual-answer-qualification-desktop-dark.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2208
+      },
+      {
+        "name": "case-virtual-answer-qualification-mobile-light.svg",
+        "width": 320,
+        "height": 515,
+        "bytes": 2218
+      },
+      {
+        "name": "case-virtual-answer-qualification-mobile-dark.svg",
+        "width": 320,
+        "height": 515,
+        "bytes": 2218
+      }
+    ]
+  },
+  {
+    "id": "case-virtual-retry",
+    "route": "/cases/design-studies/metadata-batch/",
+    "assets": [
+      {
+        "name": "case-virtual-retry-desktop-light.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 3216
+      },
+      {
+        "name": "case-virtual-retry-desktop-dark.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 3216
+      },
+      {
+        "name": "case-virtual-retry-mobile-light.svg",
+        "width": 320,
+        "height": 530,
+        "bytes": 3070
+      },
+      {
+        "name": "case-virtual-retry-mobile-dark.svg",
+        "width": 320,
+        "height": 530,
+        "bytes": 3070
+      }
+    ]
+  },
+  {
+    "id": "case-virtual-three-queries",
+    "route": "/cases/design-studies/qualification-testing/",
+    "assets": [
+      {
+        "name": "case-virtual-three-queries-desktop-light.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2217
+      },
+      {
+        "name": "case-virtual-three-queries-desktop-dark.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2217
+      },
+      {
+        "name": "case-virtual-three-queries-mobile-light.svg",
+        "width": 320,
+        "height": 515,
+        "bytes": 2227
+      },
+      {
+        "name": "case-virtual-three-queries-mobile-dark.svg",
+        "width": 320,
+        "height": 515,
+        "bytes": 2227
+      }
+    ]
+  },
+  {
+    "id": "case-virtual-handoff-verification",
+    "route": "/cases/design-studies/qualification-testing/",
+    "assets": [
+      {
+        "name": "case-virtual-handoff-verification-desktop-light.svg",
+        "width": 800,
+        "height": 307,
+        "bytes": 3014
+      },
+      {
+        "name": "case-virtual-handoff-verification-desktop-dark.svg",
+        "width": 800,
+        "height": 307,
+        "bytes": 3014
+      },
+      {
+        "name": "case-virtual-handoff-verification-mobile-light.svg",
+        "width": 320,
+        "height": 530,
+        "bytes": 2913
+      },
+      {
+        "name": "case-virtual-handoff-verification-mobile-dark.svg",
+        "width": 320,
+        "height": 530,
+        "bytes": 2913
+      }
+    ]
+  },
+  {
+    "id": "case-virtual-public-gate",
+    "route": "/cases/design-studies/rag-security/",
+    "assets": [
+      {
+        "name": "case-virtual-public-gate-desktop-light.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 3087
+      },
+      {
+        "name": "case-virtual-public-gate-desktop-dark.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 3087
+      },
+      {
+        "name": "case-virtual-public-gate-mobile-light.svg",
+        "width": 320,
+        "height": 530,
+        "bytes": 2941
+      },
+      {
+        "name": "case-virtual-public-gate-mobile-dark.svg",
+        "width": 320,
+        "height": 530,
+        "bytes": 2941
+      }
+    ]
+  }
+]

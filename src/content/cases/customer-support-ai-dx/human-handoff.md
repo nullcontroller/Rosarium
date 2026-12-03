@@ -5,7 +5,7 @@ title: "05. 有人対応への引継ぎと責務分担"
 kind: case
 section: cases
 status: published
-last_updated: "2026-11-27"
+last_updated: "2026-12-03"
 entry_points: [ai, dx]
 primaryCategory: business-transformation
 secondaryCategories: []
@@ -27,6 +27,9 @@ order: 5
 QAシステムの構想では、追加質問による情報収集と根拠文書の検索を先に行います。
 自動回答を確定できない場合は、AIが収集・調査した情報を担当者へ渡し、担当者が未解決事項から専門調査を続けて回答します。
 **一次調査の結果を保持し、担当者が未解決事項から調査を再開できる方式を設計します。**
+
+<figure class="diagram diagram-static" data-visual-enrichment="case-support-primary-investigation"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-support-primary-investigation-mobile-light.svg" width="320" height="426"><img class="diagram-light" src="/assets/visual-enrichment/case-support-primary-investigation-desktop-light.svg" width="800" height="307" alt="QAの構想では追加質問と根拠検索を先に行い、自動回答を確定できない場合には一次調査の結果を担当者へ渡す。担当者は未解決事項から専門調査を続ける。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-support-primary-investigation-mobile-dark.svg" width="320" height="426"><img class="diagram-dark" src="/assets/visual-enrichment/case-support-primary-investigation-desktop-dark.svg" width="800" height="307" alt="QAの構想では追加質問と根拠検索を先に行い、自動回答を確定できない場合には一次調査の結果を担当者へ渡す。担当者は未解決事項から専門調査を続ける。" loading="lazy" decoding="async"></picture><figcaption>調査済みの情報を残し、未解決事項から引き継ぐ</figcaption></figure>
+
 
 ## 「分からなければ人間へ」だけでは足りない
 
@@ -52,6 +55,9 @@ AIが回答できないときに有人窓口を案内するだけでは、顧客
 
 自動回答できない理由と、確認できたこと・未解決のことを分けて担当者へ渡します。CS部は問い合わせ、追加質問の結果、参照文書を受け取り、未解決事項から対応を続けます。
 根拠不足で既存情報から回答できない場合は、CS部を通じて開発担当者等へ確認します。
+
+<figure class="diagram diagram-static" data-visual-enrichment="case-support-handoff-package"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-support-handoff-package-mobile-light.svg" width="320" height="423"><img class="diagram-light" src="/assets/visual-enrichment/case-support-handoff-package-desktop-light.svg" width="800" height="460" alt="機種ID、文書ID、版、停止理由等はシステムで保持し、AIの要約は構造化情報を読む補助とする。確認済み事項と未解決事項を分け、調査の再開位置を示す。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-support-handoff-package-mobile-dark.svg" width="320" height="423"><img class="diagram-dark" src="/assets/visual-enrichment/case-support-handoff-package-desktop-dark.svg" width="800" height="460" alt="機種ID、文書ID、版、停止理由等はシステムで保持し、AIの要約は構造化情報を読む補助とする。確認済み事項と未解決事項を分け、調査の再開位置を示す。" loading="lazy" decoding="async"></picture><figcaption>要約だけでなく、対象・根拠・停止理由を渡す</figcaption></figure>
+
 
 ## 担当者が調査の続きを行う
 

@@ -5,7 +5,7 @@ title: "02. 安全停止と責務範囲を定める異常系設計"
 kind: case
 section: cases
 status: published
-last_updated: "2026-11-27"
+last_updated: "2026-12-03"
 tags:
   - ソフトウェア設計
   - 生成AI
@@ -54,3 +54,6 @@ GPTで個別の復旧方法を検討したが、低頻度の異常に対して�
 OSやユーザープロファイルに関わる問題まで、アプリケーションが修復する構成にはしなかった。アプリケーションの責務は異常を検出し、危険な後続処理を止めるところまでとした。
 
 この方針はAIの回答で確定したわけではない。安全性・工数・保守性を人間が比較し、上司のレビューを受けて組織の設計方針として確認した。その後、コード上のどこへ対応を入れるかを調査した。
+
+<figure class="diagram diagram-static" data-visual-enrichment="case-maintenance-responsibility"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-maintenance-responsibility-mobile-light.svg" width="320" height="515"><img class="diagram-light" src="/assets/visual-enrichment/case-maintenance-responsibility-desktop-light.svg" width="800" height="300" alt="アプリがOSやユーザープロファイルの問題まで修復する構成を増やさず、異常の検出と危険な後続処理の停止を責務とした。人間が安全性・工数・保守性を比較し、上司のレビューを受けた方針。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-maintenance-responsibility-mobile-dark.svg" width="320" height="515"><img class="diagram-dark" src="/assets/visual-enrichment/case-maintenance-responsibility-desktop-dark.svg" width="800" height="300" alt="アプリがOSやユーザープロファイルの問題まで修復する構成を増やさず、異常の検出と危険な後続処理の停止を責務とした。人間が安全性・工数・保守性を比較し、上司のレビューを受けた方針。" loading="lazy" decoding="async"></picture><figcaption>検出・停止する責務と、OS側の復旧を分ける</figcaption></figure>
+

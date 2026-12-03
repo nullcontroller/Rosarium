@@ -1,0 +1,231 @@
+[
+  {
+    "id": "case-specification-two-checks",
+    "source": "src/content/cases/specification-debt-review.md",
+    "route": "/cases/specification-debt-review/",
+    "afterHeading": "最初の目的はMarkdown移行レビューだった",
+    "title": "変換の正確さと、現行実装への適合を分ける",
+    "alt": "WordからMarkdownへの変換で欠落・表崩れ・参照切れ・記述差異を確認することと、元の説明が現行実装に合うかを確認することは別。変換できただけで現行仕様の正しさを確定しない。",
+    "kind": "compare",
+    "nodes": [
+      {
+        "icon": "book",
+        "label": "変換の照合",
+        "detail": "元資料とMarkdown"
+      },
+      {
+        "icon": "computer",
+        "label": "現行仕様の照合",
+        "detail": "仕様の記述と現在のコード"
+      }
+    ]
+  },
+  {
+    "id": "case-maintenance-environments",
+    "source": "src/content/cases/three-ai-maintenance.md",
+    "route": "/cases/three-ai-maintenance/",
+    "afterHeading": "製品の順位ではなく、問いに必要な情報から選ぶ",
+    "title": "今回の問いに届く情報から、AIを使い分ける",
+    "alt": "GitHub Copilotはコードと変更影響、Microsoft 365 CopilotはOffice文書と過去背景、ChatGPT（本文のGPT）は人が渡す条件や調査結果から設計を検討した。固定的な役割分担や製品順位ではない。",
+    "kind": "compare",
+    "nodes": [
+      {
+        "icon": "computer",
+        "label": "GitHub Copilot",
+        "detail": "コード・変更影響"
+      },
+      {
+        "icon": "book",
+        "label": "Microsoft 365 Copilot",
+        "detail": "過去資料・背景事情"
+      },
+      {
+        "icon": "person",
+        "label": "ChatGPT",
+        "detail": "条件・調査結果・設計比較"
+      }
+    ]
+  },
+  {
+    "id": "case-maintenance-implementation",
+    "source": "src/content/cases/three-ai-maintenance/code-generation-and-unit-tests.md",
+    "route": "/cases/three-ai-maintenance/code-generation-and-unit-tests/",
+    "afterHeading": "最小限の修正案を、人間が確認する",
+    "title": "小さな修正案を、レビューと試験で次へ進める",
+    "alt": "承認済み仕様と全体構造を共有し、関数単位の修正案を人間がレビューし、ビルドと単体試験で確認して次へ進んだ。再生成した案も再度レビューと試験を行った。",
+    "kind": "chain",
+    "nodes": [
+      {
+        "icon": "computer",
+        "label": "修正案を生成",
+        "detail": "対象関数と異常条件"
+      },
+      {
+        "icon": "person",
+        "label": "人間のレビュー",
+        "detail": "仕様と影響を確認"
+      },
+      {
+        "icon": "check",
+        "label": "ビルド・単体試験",
+        "detail": "通過後に次の関数へ"
+      }
+    ]
+  },
+  {
+    "id": "case-maintenance-normal-stop",
+    "source": "src/content/cases/three-ai-maintenance/cryptography-and-failure-modes.md",
+    "route": "/cases/three-ai-maintenance/cryptography-and-failure-modes/",
+    "afterHeading": "エラーの発生箇所と、値が使われる先を合わせて調べる",
+    "title": "値の用途から、復旧と停止を選ぶ",
+    "alt": "UI表示位置は初期値へ戻せる場合がある一方、連携に使う資格情報を推測で補って続行しない。暗号・保存・読出し・復号の失敗を、後続の利用先まで追って確認した。事故発生件数の報告ではない。",
+    "kind": "compare",
+    "nodes": [
+      {
+        "icon": "computer",
+        "label": "UIの表示位置",
+        "detail": "初期値へ戻せる場合"
+      },
+      {
+        "icon": "check",
+        "label": "連携の資格情報",
+        "detail": "推測せず後続を停止"
+      }
+    ]
+  },
+  {
+    "id": "case-maintenance-adoption",
+    "source": "src/content/cases/three-ai-maintenance/implementation-design.md",
+    "route": "/cases/three-ai-maintenance/implementation-design/",
+    "afterHeading": "コード上の粗さと、今回直すべき問題を分ける",
+    "title": "AIの指摘を、今回必要な修正へ絞る",
+    "alt": "AIが示すコード上の候補について、前段の処理、到達条件、運用条件、外部影響を人間が確認し、今回の目的に関係するものだけ採用した。製品の信頼順位で採否を固定しなかった。",
+    "kind": "chain",
+    "nodes": [
+      {
+        "icon": "computer",
+        "label": "AIの指摘",
+        "detail": "問題に見える候補"
+      },
+      {
+        "icon": "search",
+        "label": "人間が照合",
+        "detail": "到達条件・運用・影響"
+      },
+      {
+        "icon": "check",
+        "label": "採用する修正",
+        "detail": "今回の目的に必要な範囲"
+      }
+    ]
+  },
+  {
+    "id": "case-maintenance-results",
+    "source": "src/content/cases/three-ai-maintenance/results-and-reflections.md",
+    "route": "/cases/three-ai-maintenance/results-and-reflections/",
+    "afterHeading": "内製化と期間短縮は、保守工程をつないだ結果だった",
+    "title": "内製化した工程と、期間比較の条件を示す",
+    "alt": "要件から実装・単体試験を内製し外部委託を不要にした。約7割短縮は当初想定工期との比較で、各AIの単独効果を分離した測定ではない。",
+    "kind": "compare",
+    "nodes": [
+      {
+        "icon": "gear",
+        "label": "内製化した工程",
+        "detail": "要件・設計・実装・単体試験"
+      },
+      {
+        "icon": "target",
+        "label": "期間の比較",
+        "detail": "当初想定工期に対し約7割短縮"
+      },
+      {
+        "icon": "search",
+        "label": "評価条件",
+        "detail": "AI単独の効果は分離せず"
+      }
+    ]
+  },
+  {
+    "id": "case-maintenance-review-evidence",
+    "source": "src/content/cases/three-ai-maintenance/reviewable-specifications.md",
+    "route": "/cases/three-ai-maintenance/reviewable-specifications/",
+    "afterHeading": "仕様書には、動作だけでなく判断の根拠も残す",
+    "title": "仕様の形を整え、事実と方針への整合を確認する",
+    "alt": "Excel仕様書に正常・異常、停止・復旧、範囲、判断理由、試験観点を整理した。人間がコード、設計方針、承認内容と照合し、表が整っていることだけを正しさの根拠にしなかった。",
+    "kind": "ring",
+    "nodes": [
+      {
+        "icon": "computer",
+        "label": "コード上の事実",
+        "detail": "現行の動作と関係"
+      },
+      {
+        "icon": "book",
+        "label": "設計と承認",
+        "detail": "採用した方針・条件"
+      },
+      {
+        "icon": "search",
+        "label": "人間のレビュー",
+        "detail": "仕様と試験観点を照合"
+      }
+    ]
+  },
+  {
+    "id": "case-maintenance-confirmed-handoff",
+    "source": "src/content/cases/three-ai-maintenance/sharing-current-specifications.md",
+    "route": "/cases/three-ai-maintenance/sharing-current-specifications/",
+    "afterHeading": "確認済みの前提だけを、次のAIへ渡す",
+    "title": "次のAIへ渡す前に、人間が前提を確認する",
+    "alt": "コードから確認した構造をMicrosoft 365 Copilotへ渡してExcel仕様書へ反映し、再び人間が整合を確認した。未確認のAI出力を別のAIへ自動投入した方式ではない。",
+    "kind": "chain",
+    "nodes": [
+      {
+        "icon": "computer",
+        "label": "コード・処理構造",
+        "detail": "必要な情報を取り出す"
+      },
+      {
+        "icon": "person",
+        "label": "人間の確認",
+        "detail": "修正し前提を確かめる"
+      },
+      {
+        "icon": "book",
+        "label": "仕様書への反映",
+        "detail": "次のAIへ確認済み情報"
+      },
+      {
+        "icon": "check",
+        "label": "再レビュー",
+        "detail": "コード・構造・方針と照合"
+      }
+    ]
+  },
+  {
+    "id": "case-maintenance-responsibility",
+    "source": "src/content/cases/three-ai-maintenance/structuring-failure-handling.md",
+    "route": "/cases/three-ai-maintenance/structuring-failure-handling/",
+    "afterHeading": "アプリケーションで直す範囲を限定する",
+    "title": "検出・停止する責務と、OS側の復旧を分ける",
+    "alt": "アプリがOSやユーザープロファイルの問題まで修復する構成を増やさず、異常の検出と危険な後続処理の停止を責務とした。人間が安全性・工数・保守性を比較し、上司のレビューを受けた方針。",
+    "kind": "compare",
+    "nodes": [
+      {
+        "icon": "computer",
+        "label": "アプリの責務",
+        "detail": "異常を検出し後続を止める"
+      },
+      {
+        "icon": "gear",
+        "label": "OS等の問題",
+        "detail": "アプリが修復を引き受けない"
+      },
+      {
+        "icon": "person",
+        "label": "採用方針",
+        "detail": "人間の比較と組織のレビュー"
+      }
+    ]
+  }
+]

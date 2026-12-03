@@ -10,7 +10,7 @@ status: "published"
 public: true
 lifecycle: "active"
 published_at: "2026-11-28"
-last_updated: "2026-11-28"
+last_updated: "2026-12-03"
 entry_points: ["ai"]
 tags: ["個人開発", "システム方式設計", "運用設計"]
 series: "asset-management-app-a-architecture"
@@ -55,6 +55,9 @@ AIによって実装が高速化しても、人間がすべての指示、レビ
 実際にアプリを使って問題や改善点を見つけ、ChatGPTが要求と実装指示へ整理する。Codexが実装・テストを行い、レビューの結果に応じて修正する。この短いサイクルを繰り返し、実利用で得た気づきを次の改善へつなげた。
 
 同様の方式をRosariumの開発・運用保守にも適用している。システムの用途が異なっても、要求整理、実装指示、レビュー、改善という作業のつなぎ方を共通化している。
+
+<figure class="diagram diagram-static" data-visual-enrichment="asset-feedback-cycle"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/asset-feedback-cycle-mobile-light.svg" width="320" height="530"><img class="diagram-light" src="/assets/visual-enrichment/asset-feedback-cycle-desktop-light.svg" width="800" height="300" alt="実利用で課題を発見し、ChatGPTが要求と指示を整理、Codexが実装とテストを行い、レビュー結果を修正へつなぐ。新たな気づきは次のサイクルへ進む。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/asset-feedback-cycle-mobile-dark.svg" width="320" height="530"><img class="diagram-dark" src="/assets/visual-enrichment/asset-feedback-cycle-desktop-dark.svg" width="800" height="300" alt="実利用で課題を発見し、ChatGPTが要求と指示を整理、Codexが実装とテストを行い、レビュー結果を修正へつなぐ。新たな気づきは次のサイクルへ進む。" loading="lazy" decoding="async"></picture><figcaption>実利用の気づきを、次の改善へ渡す</figcaption></figure>
+
 
 ## 次の論点
 

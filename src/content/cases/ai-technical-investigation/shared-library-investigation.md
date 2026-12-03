@@ -6,7 +6,7 @@ kind: case
 section: cases
 status: published
 published_at: "2026-10-29"
-last_updated: "2026-11-26"
+last_updated: "2026-12-03"
 updated_at: "2026-10-29"
 entry_points:
   - ai
@@ -63,6 +63,9 @@ Copilotが示したC側のメモリ管理上の問題は、原因候補であっ
 ### 判断――発生箇所の候補と、採用する修正を分ける
 
 私は、観測された証拠、確認済みの結果、原因候補、担当者へ確認してほしい事項を整理した。更新箇所と前提条件、B/C境界の整合、異常な状態が作られた起点を、担当者が調べるための参考情報として提示した。原因候補は修正指示ではなく、追加調査の材料であった。
+
+<figure class="diagram diagram-static" data-visual-enrichment="case-investigation-candidate"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-investigation-candidate-mobile-light.svg" width="320" height="515"><img class="diagram-light" src="/assets/visual-enrichment/case-investigation-candidate-desktop-light.svg" width="800" height="300" alt="観測事実、確認済み結果、原因候補、確認依頼を分け、更新箇所や前提、B/C境界、異常状態の起点を担当者へ共有した。候補の提示は修正指示や原因の確定とは別。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-investigation-candidate-mobile-dark.svg" width="320" height="515"><img class="diagram-dark" src="/assets/visual-enrichment/case-investigation-candidate-desktop-dark.svg" width="800" height="300" alt="観測事実、確認済み結果、原因候補、確認依頼を分け、更新箇所や前提、B/C境界、異常状態の起点を担当者へ共有した。候補の提示は修正指示や原因の確定とは別。" loading="lazy" decoding="async"></picture><figcaption>原因候補は、担当者が確かめるための材料として渡す</figcaption></figure>
+
 
 ### 結果と評価――候補は確認されても、クラッシュとの因果は別である
 

@@ -6,7 +6,7 @@ kind: case
 section: cases
 status: published
 published_at: "2026-11-26"
-last_updated: "2026-11-26"
+last_updated: "2026-12-03"
 entry_points:
   - ai
 tags:
@@ -34,6 +34,9 @@ Copilotからは、再現条件の確認、更新前後の比較、ログの取�
 依頼文をさらに言い換えるのではなく、委託先の調査結果そのものをスクリーンショットで追加した。私の要約だけでは十分でないかもしれないため、元の結果も判断材料として参照させようとした。
 
 その後、調査の進め方に関する選択肢が示された。私は当初の目的に合う調査方針の整理を選び、進め方を確認した。優先順位付きの提案は得られたが、それでも次に確認するB内の具体的なコード箇所までは決まらなかった。
+
+<figure class="diagram diagram-static" data-visual-enrichment="case-investigation-input"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-investigation-input-mobile-light.svg" width="320" height="426"><img class="diagram-light" src="/assets/visual-enrichment/case-investigation-input-desktop-light.svg" width="800" height="300" alt="著者の要約に加え委託先の調査結果の画像を渡し、当初の目的に合う進め方を確認した。優先順位付きの提案は得られたが、具体的な次のコード箇所までは決まらなかった。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-investigation-input-mobile-dark.svg" width="320" height="426"><img class="diagram-dark" src="/assets/visual-enrichment/case-investigation-input-desktop-dark.svg" width="800" height="300" alt="著者の要約に加え委託先の調査結果の画像を渡し、当初の目的に合う進め方を確認した。優先順位付きの提案は得られたが、具体的な次のコード箇所までは決まらなかった。" loading="lazy" decoding="async"></picture><figcaption>依頼文の言い換えから、元の調査結果の追加へ変える</figcaption></figure>
+
 
 ## 評価――情報を増やすだけでなく、依頼する作業を変える
 

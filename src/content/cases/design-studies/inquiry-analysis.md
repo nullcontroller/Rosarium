@@ -7,7 +7,7 @@ kind: case
 section: cases
 status: published
 public: true
-last_updated: "2026-11-25"
+last_updated: "2026-12-03"
 published_at: "2026-11-25"
 entry_points: [ai, dx]
 primaryCategory: value-design
@@ -29,6 +29,9 @@ tags: [仮想設計, 業務要件, 問い合わせ分析, 効果試算]
 対象のCS業務は、8人で年間18,000件、月間1,500件に月400時間を使う想定です。6人の体制でも対応できるよう、企画部が月300時間以下、すなわち100時間の削減目標を置いた場面です。まず自動化できる仕事を分類し、その件数を対応時間へ換算して、目標に届くかを考えます。
 
 実務事例で定型対応と人の判断を分けた経験から、「記録が曖昧な問い合わせをどう分類するか」という問いを広げました。本ケースでは360件の判定保留を置き、CS担当者と基準を作る過程を追います。
+
+<figure class="diagram diagram-static" data-visual-enrichment="case-virtual-work-classification"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-virtual-work-classification-mobile-light.svg" width="320" height="426"><img class="diagram-light" src="/assets/visual-enrichment/case-virtual-work-classification-desktop-light.svg" width="800" height="300" alt="仮想設計事例。問い合わせ記録で誰がどの判断をしたかを調べ、自動化範囲と工数の見込みを企画へ渡す。頻出語だけで自動化を決めず、不明な記録は保留して基準を作る。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-virtual-work-classification-mobile-dark.svg" width="320" height="426"><img class="diagram-dark" src="/assets/visual-enrichment/case-virtual-work-classification-desktop-dark.svg" width="800" height="300" alt="仮想設計事例。問い合わせ記録で誰がどの判断をしたかを調べ、自動化範囲と工数の見込みを企画へ渡す。頻出語だけで自動化を決めず、不明な記録は保留して基準を作る。" loading="lazy" decoding="async"></picture><figcaption>仮想設計：件数より、誰が何を判断するかを見る</figcaption></figure>
+
 
 <a id="背景と制約" aria-hidden="true"></a>
 <a id="具体的な業務・データの例" aria-hidden="true"></a>
@@ -84,6 +87,9 @@ tags: [仮想設計, 業務要件, 問い合わせ分析, 効果試算]
 件数の多い質問だけを選ぶと、接続設定の例Aと例Bを一緒にしてしまいます。回答文書の有無だけでも、例Bの影響判断が抜けます。そこで、根拠と専門判断の要否を別々に確認します。AIで仮分類する場合も、分類理由と保留理由を残し、現場で判断できる形にします。
 
 代表例から明文化した基準をほかの履歴へ適用することで、CS担当者の結論だけでなく、判断理由を再利用できます。システム要件にも、根拠を検索する機能と、要判断・開発確認を人へ残す条件を分けて書きます。
+
+<figure class="diagram diagram-static" data-visual-enrichment="case-virtual-answer-qualification"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-virtual-answer-qualification-mobile-light.svg" width="320" height="515"><img class="diagram-light" src="/assets/visual-enrichment/case-virtual-answer-qualification-desktop-light.svg" width="800" height="300" alt="仮想設計事例。定型は適合根拠があり手順案内で完結、要判断は業務や他機器への影響を人が確認、開発確認は根拠が不足する場合。記録不足はどれかへ無理に分類せず保留する。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-virtual-answer-qualification-mobile-dark.svg" width="320" height="515"><img class="diagram-dark" src="/assets/visual-enrichment/case-virtual-answer-qualification-desktop-dark.svg" width="800" height="300" alt="仮想設計事例。定型は適合根拠があり手順案内で完結、要判断は業務や他機器への影響を人が確認、開発確認は根拠が不足する場合。記録不足はどれかへ無理に分類せず保留する。" loading="lazy" decoding="async"></picture><figcaption>仮想設計：根拠と専門判断の要否で分類する</figcaption></figure>
+
 
 <a id="件数ではなく工数と追加負担から効果を見積もる" aria-hidden="true"></a>
 <a id="件数を工数へ変換し、必要な自動化量を求める" aria-hidden="true"></a>

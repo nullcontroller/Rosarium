@@ -5,7 +5,7 @@ title: "06. 自己解決と有人対応をつなぐ顧客体験設計"
 kind: case
 section: cases
 status: published
-last_updated: "2026-11-27"
+last_updated: "2026-12-03"
 entry_points: [ai, dx]
 primaryCategory: business-transformation
 secondaryCategories: []
@@ -30,6 +30,9 @@ order: 6
 **顧客が普段使う言葉で問い合わせを始め、不足情報だけを対話で確認する方式を採用します。**
 「印刷しても紙が出ない」といった表現を入口にします。
 システムは入力済みの情報を読み取り、回答に不足する内容だけを追加質問します。
+
+<figure class="diagram diagram-static" data-visual-enrichment="case-support-user-language"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-support-user-language-mobile-light.svg" width="320" height="426"><img class="diagram-light" src="/assets/visual-enrichment/case-support-user-language-desktop-light.svg" width="800" height="300" alt="顧客に原因や内部カテゴリの理解を先に求めず、普段の言葉を入口に入力済み情報を読み取り、不足情報だけを対話で確認する設計。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-support-user-language-mobile-dark.svg" width="320" height="426"><img class="diagram-dark" src="/assets/visual-enrichment/case-support-user-language-desktop-dark.svg" width="800" height="300" alt="顧客に原因や内部カテゴリの理解を先に求めず、普段の言葉を入口に入力済み情報を読み取り、不足情報だけを対話で確認する設計。" loading="lazy" decoding="async"></picture><figcaption>利用者の言葉から始め、不足する条件だけを確かめる</figcaption></figure>
+
 
 ## 対話で回答に必要な条件を確認する
 
@@ -56,3 +59,6 @@ AIが止まったときに「回答できません」だけを返すと、顧客
 機種を選べる場合には選択肢も併用し、自然言語だけへ限定しません。条件が得られない場合の質問終了基準や、入力補助・読み上げの利用しやすさは、利用者による評価で確認する対象です。回答を表示しただけで自己解決と数えず、解決確認、離脱、再問い合わせを区別します。
 
 有人対応時の受渡し条件は[第05章](/cases/customer-support-ai-dx/human-handoff/)の設計へ接続します。
+
+<figure class="diagram diagram-static" data-visual-enrichment="case-support-next-action"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-support-next-action-mobile-light.svg" width="320" height="515"><img class="diagram-light" src="/assets/visual-enrichment/case-support-next-action-desktop-light.svg" width="800" height="300" alt="追加情報の確認、公開文書の案内、有人窓口への移行を停止理由に応じて提示する。条件不足のまま質問を繰り返さず、回答表示と自己解決も区別する。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-support-next-action-mobile-dark.svg" width="320" height="515"><img class="diagram-dark" src="/assets/visual-enrichment/case-support-next-action-desktop-dark.svg" width="800" height="300" alt="追加情報の確認、公開文書の案内、有人窓口への移行を停止理由に応じて提示する。条件不足のまま質問を繰り返さず、回答表示と自己解決も区別する。" loading="lazy" decoding="async"></picture><figcaption>停止した理由に応じて、次の行動を示す</figcaption></figure>
+

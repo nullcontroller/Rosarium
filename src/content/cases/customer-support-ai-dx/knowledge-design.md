@@ -5,7 +5,7 @@ title: 08. RAG管理システムのアーキテクチャ
 kind: case
 section: cases
 status: published
-last_updated: "2026-11-25"
+last_updated: "2026-12-03"
 entry_points: [ai, dx]
 primaryCategory: system-transformation
 secondaryCategories: []
@@ -44,6 +44,9 @@ order: 8
 
 検索品質を改善するため、文書を検索へ渡すまでの管理責任をRAG管理システムへまとめました。
 
+<figure class="diagram diagram-static" data-visual-enrichment="case-support-three-systems"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-support-three-systems-mobile-light.svg" width="320" height="426"><img class="diagram-light" src="/assets/visual-enrichment/case-support-three-systems-desktop-light.svg" width="800" height="300" alt="既存の製品情報システムが原本と改訂を管理し、新規RAG管理システムが取込み・節分割・属性・検索用データを管理し、QAが対話・検索・回答と有人引継ぎを担う。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-support-three-systems-mobile-dark.svg" width="320" height="426"><img class="diagram-dark" src="/assets/visual-enrichment/case-support-three-systems-desktop-dark.svg" width="800" height="300" alt="既存の製品情報システムが原本と改訂を管理し、新規RAG管理システムが取込み・節分割・属性・検索用データを管理し、QAが対話・検索・回答と有人引継ぎを担う。" loading="lazy" decoding="async"></picture><figcaption>原本・RAG管理・顧客向けQAを分担する</figcaption></figure>
+
+
 ## 08.3 検索用データへ至る設計上の経路
 
 **原本文書の取込み → 節単位への分割 → メタデータ候補の生成 → 担当者のレビュー・修正・承認 → 検索用データベースへの反映**という管理系の流れを設計しました。候補を生成しただけでは検索用の確定情報にせず、担当者が適用条件を判断する境界を置きます。
@@ -53,6 +56,9 @@ order: 8
 生成AIは、原文の節に対応する製品・版数・利用環境のメタデータ候補を出力します。担当者は原文と候補をレビューし、必要に応じて修正して承認する方式です。原本の管理者は文書の内容と改訂を、CS部は回答への利用条件を確認し、RAG管理側が確定した属性と原本・検索用データを対応付けます。
 
 この分担により、生成AIの出力をそのまま適用範囲として採用せず、判断の根拠を原文へ戻って確認できます。
+
+<figure class="diagram diagram-static" data-visual-enrichment="case-support-document-pipeline"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-support-document-pipeline-mobile-light.svg" width="320" height="530"><img class="diagram-light" src="/assets/visual-enrichment/case-support-document-pipeline-desktop-light.svg" width="800" height="300" alt="原本取込み、節分割、AIのメタデータ候補、担当者のレビュー・修正・承認、検索DB反映という管理系の経路。候補の生成だけでは確定情報にならない。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-support-document-pipeline-mobile-dark.svg" width="320" height="530"><img class="diagram-dark" src="/assets/visual-enrichment/case-support-document-pipeline-desktop-dark.svg" width="800" height="300" alt="原本取込み、節分割、AIのメタデータ候補、担当者のレビュー・修正・承認、検索DB反映という管理系の経路。候補の生成だけでは確定情報にならない。" loading="lazy" decoding="async"></picture><figcaption>原本と節を対応付け、承認した条件を検索へ反映する</figcaption></figure>
+
 
 ## 08.4 原本管理と検索用管理を分ける判断
 

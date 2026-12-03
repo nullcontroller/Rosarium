@@ -5,7 +5,7 @@ title: 07. 第1回PoCの課題分析
 kind: case
 section: cases
 status: published
-last_updated: "2026-11-24"
+last_updated: "2026-12-03"
 entry_points: [ai, dx]
 primaryCategory: continuous-value
 secondaryCategories: [system-transformation]
@@ -48,6 +48,9 @@ order: 7
 
 <div data-case-diagram="support-poc-evaluation"></div>
 
+<figure class="diagram diagram-static" data-visual-enrichment="case-support-relevance-eligibility"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-support-relevance-eligibility-mobile-light.svg" width="320" height="515"><img class="diagram-light" src="/assets/visual-enrichment/case-support-relevance-eligibility-desktop-light.svg" width="800" height="300" alt="意味の近い文書でも別製品・版・環境なら適用できない。根拠が適合しても、人間の専門判断が必要なら自動回答しない。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-support-relevance-eligibility-mobile-dark.svg" width="320" height="515"><img class="diagram-dark" src="/assets/visual-enrichment/case-support-relevance-eligibility-desktop-dark.svg" width="800" height="300" alt="意味の近い文書でも別製品・版・環境なら適用できない。根拠が適合しても、人間の専門判断が必要なら自動回答しない。" loading="lazy" decoding="async"></picture><figcaption>意味の近さ・適用条件・回答許可を別に判定する</figcaption></figure>
+
+
 <a id="074-他の指標と測定範囲を分ける" aria-hidden="true"></a>
 
 ## 07.3 プロンプト調整からデータ管理の課題へ捉え直す
@@ -55,3 +58,6 @@ order: 7
 誤検索への対策を、指示文の修正だけに限定しませんでした。必要なのは、原本のどの節がどの製品・版数・環境に適用できるかを管理し、その条件を検索に使える形へ反映することです。
 
 そこで、既存の製品情報システムとは責務を分けたRAG管理システムを新規設計・構築しました。管理したメタデータを使って検索対象を限定する経緯を、第08・09章で説明します。改善後の結果は[第10章](/cases/customer-support-ai-dx/poc-metadata-improvement/)で扱います。
+
+<figure class="diagram diagram-static" data-visual-enrichment="case-support-data-management"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-support-data-management-mobile-light.svg" width="320" height="426"><img class="diagram-light" src="/assets/visual-enrichment/case-support-data-management-desktop-light.svg" width="800" height="300" alt="誤検索対策を指示文だけに限定せず、原本のどの節がどの製品・版・環境に適用できるかを管理し、RAG管理システムから検索対象制御へ反映した。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-support-data-management-mobile-dark.svg" width="320" height="426"><img class="diagram-dark" src="/assets/visual-enrichment/case-support-data-management-desktop-dark.svg" width="800" height="300" alt="誤検索対策を指示文だけに限定せず、原本のどの節がどの製品・版・環境に適用できるかを管理し、RAG管理システムから検索対象制御へ反映した。" loading="lazy" decoding="async"></picture><figcaption>原本の適用条件を管理し、検索へ反映する</figcaption></figure>
+

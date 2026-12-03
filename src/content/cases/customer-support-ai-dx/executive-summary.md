@@ -5,7 +5,7 @@ title: "01. 顧客サポートの課題と設計範囲"
 kind: case
 section: cases
 status: published
-last_updated: "2026-11-27"
+last_updated: "2026-12-03"
 entry_points: [ai, dx]
 primaryCategory: business-transformation
 secondaryCategories: []
@@ -37,6 +37,9 @@ order: 1
 
 以下は、業務目標を受けて定めた初期構想です。構想した機能を実現できることと、業務上の振り分けが十分に機能することは、段階を分けて確認します。
 
+<figure class="diagram diagram-static" data-visual-enrichment="case-support-owner"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-support-owner-mobile-light.svg" width="320" height="426"><img class="diagram-light" src="/assets/visual-enrichment/case-support-owner-desktop-light.svg" width="800" height="300" alt="企画部門からの業務改善要求を受け、著者はシステムアーキテクトとして要件、機能分担、処理方式、責任境界、評価条件を具体化した。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-support-owner-mobile-dark.svg" width="320" height="426"><img class="diagram-dark" src="/assets/visual-enrichment/case-support-owner-desktop-dark.svg" width="800" height="300" alt="企画部門からの業務改善要求を受け、著者はシステムアーキテクトとして要件、機能分担、処理方式、責任境界、評価条件を具体化した。" loading="lazy" decoding="async"></picture><figcaption>企画からの要求を、方式と評価へ具体化した</figcaption></figure>
+
+
 ## 何を設計したケースか
 
 | 必要な機能 | 方式と責務 |
@@ -55,3 +58,6 @@ order: 1
 ## 設計と評価の進め方
 
 業務要求と初期の役割分担を整理して、第1回PoCで絞込み前の方式を評価しました。[第07章](/cases/customer-support-ai-dx/poc-effect-evaluation/)でその課題を分析し、第08・09章でRAG管理システムとメタデータ管理を整えた後、[第10章](/cases/customer-support-ai-dx/poc-metadata-improvement/)で第2回PoCと業務効果の見込みを示します。
+
+<figure class="diagram diagram-static" data-visual-enrichment="case-support-design-cycle"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-support-design-cycle-mobile-light.svg" width="320" height="530"><img class="diagram-light" src="/assets/visual-enrichment/case-support-design-cycle-desktop-light.svg" width="800" height="300" alt="第1回PoCで絞込み前の検索課題を分析し、RAG管理システムと節単位メタデータを整え、第2回PoCで再評価した経緯。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-support-design-cycle-mobile-dark.svg" width="320" height="530"><img class="diagram-dark" src="/assets/visual-enrichment/case-support-design-cycle-desktop-dark.svg" width="800" height="300" alt="第1回PoCで絞込み前の検索課題を分析し、RAG管理システムと節単位メタデータを整え、第2回PoCで再評価した経緯。" loading="lazy" decoding="async"></picture><figcaption>初期方式の評価から、管理基盤の改善へ進む</figcaption></figure>
+

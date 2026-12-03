@@ -5,7 +5,7 @@ title: 01. 暗号方式の変更で見直すべき異常系を特定する
 kind: case
 section: cases
 status: published
-last_updated: "2026-10-04"
+last_updated: "2026-12-03"
 tags:
   - ソフトウェア設計
   - 生成AI
@@ -56,6 +56,9 @@ CRA対応をきっかけに、長年使ってきた暗号方式をCNG・DPAPIへ
 保存場所を基準に一律の復旧方法を決めず、値の用途を基準に停止・復旧を検討した。
 
 <div data-case-diagram="maintenance-data-criticality"></div>
+
+<figure class="diagram diagram-static" data-visual-enrichment="case-maintenance-normal-stop"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-maintenance-normal-stop-mobile-light.svg" width="320" height="375"><img class="diagram-light" src="/assets/visual-enrichment/case-maintenance-normal-stop-desktop-light.svg" width="800" height="300" alt="UI表示位置は初期値へ戻せる場合がある一方、連携に使う資格情報を推測で補って続行しない。暗号・保存・読出し・復号の失敗を、後続の利用先まで追って確認した。事故発生件数の報告ではない。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-maintenance-normal-stop-mobile-dark.svg" width="320" height="375"><img class="diagram-dark" src="/assets/visual-enrichment/case-maintenance-normal-stop-desktop-dark.svg" width="800" height="300" alt="UI表示位置は初期値へ戻せる場合がある一方、連携に使う資格情報を推測で補って続行しない。暗号・保存・読出し・復号の失敗を、後続の利用先まで追って確認した。事故発生件数の報告ではない。" loading="lazy" decoding="async"></picture><figcaption>値の用途から、復旧と停止を選ぶ</figcaption></figure>
+
 
 ## 呼出しのタイミングを調べ、変更範囲を決める
 

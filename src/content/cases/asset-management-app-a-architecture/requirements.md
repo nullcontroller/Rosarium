@@ -10,7 +10,7 @@ status: "published"
 public: true
 lifecycle: "active"
 published_at: "2026-11-28"
-last_updated: "2026-11-29"
+last_updated: "2026-12-03"
 entry_points: ["ai"]
 tags: ["個人開発", "システム方式設計", "運用設計"]
 series: "asset-management-app-a-architecture"
@@ -49,6 +49,9 @@ order: 1
 銀行APIによる残高の直接取得も見送り、毎月の収入と利用金額との差額を管理する方式を採用した。取得する情報を増やすよりも、必要な収支を把握する業務を決めることで、外部連携への依存を抑えた。
 
 相場予測は、必要な正規データと検証済み分析モデルを確保できず、専用の取得・分析・表示処理を撤去した。長期資産予測やストレステストは、利用者が置いた仮定の下で条件を比較するための機能として残した。
+
+<figure class="diagram diagram-static" data-visual-enrichment="asset-scope-options"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/asset-scope-options-mobile-light.svg" width="320" height="655"><img class="diagram-light" src="/assets/visual-enrichment/asset-scope-options-desktop-light.svg" width="800" height="300" alt="採用した管理・評価、検討後に見送った場中取得と銀行API、専用処理を撤去した相場予測、業務範囲外の金融取引を区別する。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/asset-scope-options-mobile-dark.svg" width="320" height="655"><img class="diagram-dark" src="/assets/visual-enrichment/asset-scope-options-desktop-dark.svg" width="800" height="300" alt="採用した管理・評価、検討後に見送った場中取得と銀行API、専用処理を撤去した相場予測、業務範囲外の金融取引を区別する。" loading="lazy" decoding="async"></picture><figcaption>管理と計算を中心に、対象範囲を定める</figcaption></figure>
+
 
 ## システム化対象範囲の確定
 

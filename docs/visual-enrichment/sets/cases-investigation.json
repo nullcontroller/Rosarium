@@ -1,0 +1,304 @@
+[
+  {
+    "id": "case-investigation-stages",
+    "source": "src/content/cases/ai-technical-investigation.md",
+    "route": "/cases/ai-technical-investigation/",
+    "afterHeading": "調査の三段階と担当範囲",
+    "title": "初期調査・担当チームの修正・残存リーク再調査を分ける",
+    "alt": "著者が初期調査をして引き継いだ後、C担当者と委託先がクラッシュを修正した。著者はその約2週間は追加調査・修正に関与せず、残存リークを後から再調査し、担当者の修正と検証へつないだ。図の幅は期間や工数に比例しない。",
+    "kind": "chain",
+    "nodes": [
+      {
+        "icon": "person",
+        "label": "著者の初期調査",
+        "detail": "証拠・候補を引継ぎ"
+      },
+      {
+        "icon": "gear",
+        "label": "C担当・委託先",
+        "detail": "クラッシュ原因と修正"
+      },
+      {
+        "icon": "search",
+        "label": "残存リーク再調査",
+        "detail": "著者の提案・担当者の検証"
+      }
+    ]
+  },
+  {
+    "id": "case-investigation-evidence",
+    "source": "src/content/cases/ai-technical-investigation.md",
+    "route": "/cases/ai-technical-investigation/",
+    "afterHeading": "本事例の成果と評価範囲",
+    "title": "確認できた解決と、測っていない比較効果を分ける",
+    "alt": "残存リークの解消は確認済み。著者は調査と技術判断と修正依頼、担当者は修正・検証を実施した。2人日は著者の稼働工数で、経過日数やチーム総工数ではない。比較データがない工数削減率は示さない。",
+    "kind": "compare",
+    "nodes": [
+      {
+        "icon": "person",
+        "label": "著者",
+        "detail": "調査・判断・修正依頼"
+      },
+      {
+        "icon": "gear",
+        "label": "担当チーム",
+        "detail": "修正・効果検証"
+      },
+      {
+        "icon": "check",
+        "label": "確認できた結果",
+        "detail": "残存リークの解消"
+      }
+    ]
+  },
+  {
+    "id": "case-investigation-scope",
+    "source": "src/content/cases/ai-technical-investigation/background.md",
+    "route": "/cases/ai-technical-investigation/background/",
+    "afterHeading": "調査目的と、自分が確認できる範囲",
+    "title": "読めるコードと、権限・検証環境の境界を意識する",
+    "alt": "著者の主担当Bではコードと終了処理を自分で確認できた。Cの内部実装と影響確認は担当者に委ね、AIの候補を断定的な修正指示として扱わなかった。",
+    "kind": "compare",
+    "nodes": [
+      {
+        "icon": "computer",
+        "label": "Bのコード",
+        "detail": "著者が確認できる範囲"
+      },
+      {
+        "icon": "person",
+        "label": "Cの内部と効果",
+        "detail": "担当者の確認が必要"
+      }
+    ]
+  },
+  {
+    "id": "case-investigation-handoff-time",
+    "source": "src/content/cases/ai-technical-investigation/crash-resolution.md",
+    "route": "/cases/ai-technical-investigation/crash-resolution/",
+    "afterHeading": "観測事実――担当チームから原因特定と修正が報告された",
+    "title": "引継ぎ後の調査・修正は、担当チームの仕事として示す",
+    "alt": "引継ぎ後の約2週間、著者は追加調査や修正に不関与。原因特定と修正はC担当者・委託先が進めたという報告に基づく。期間と著者の後段の2人日は別の値である。",
+    "kind": "compare",
+    "nodes": [
+      {
+        "icon": "person",
+        "label": "著者",
+        "detail": "引継ぎ後は追加作業に不関与"
+      },
+      {
+        "icon": "gear",
+        "label": "C担当者・委託先",
+        "detail": "約2週間の調査・修正"
+      }
+    ]
+  },
+  {
+    "id": "case-investigation-phenomena",
+    "source": "src/content/cases/ai-technical-investigation/findings-and-evaluation.md",
+    "route": "/cases/ai-technical-investigation/findings-and-evaluation/",
+    "afterHeading": "確認できた成果を、対象の現象ごとに整理する",
+    "title": "見つかった不具合と、対象障害の結果を対応付ける",
+    "alt": "Bの潜在不具合とCの先行リークを直してもクラッシュの直接解決とはならず、担当チームのクラッシュ修正後にも残存リークの調査が必要だった。各修正を、対象現象の再評価で判定する。",
+    "kind": "compare",
+    "nodes": [
+      {
+        "icon": "search",
+        "label": "Bの不備・先行リーク",
+        "detail": "修正してもクラッシュは残存"
+      },
+      {
+        "icon": "gear",
+        "label": "クラッシュの修正",
+        "detail": "担当チームが解消を確認"
+      },
+      {
+        "icon": "data",
+        "label": "残存リーク",
+        "detail": "再調査・修正・効果確認"
+      }
+    ]
+  },
+  {
+    "id": "case-investigation-effort",
+    "source": "src/content/cases/ai-technical-investigation/findings-and-evaluation.md",
+    "route": "/cases/ai-technical-investigation/findings-and-evaluation/",
+    "afterHeading": "私の稼働工数2人日と、定量評価の限界",
+    "title": "2人日は、著者が稼働した工数を表す",
+    "alt": "著者の残存リーク対応の稼働は2人日。担当者の修正・検証工数や待ち時間、先行クラッシュ調査を含む経過期間はこの値から算出しない。AI不使用との比較効果は不明。",
+    "kind": "compare",
+    "nodes": [
+      {
+        "icon": "person",
+        "label": "記録した値",
+        "detail": "著者の稼働 2人日"
+      },
+      {
+        "icon": "book",
+        "label": "別に必要な記録",
+        "detail": "チーム工数・経過期間"
+      },
+      {
+        "icon": "search",
+        "label": "比較効果",
+        "detail": "比較データなし"
+      }
+    ]
+  },
+  {
+    "id": "case-investigation-retest",
+    "source": "src/content/cases/ai-technical-investigation/initial-investigation.md",
+    "route": "/cases/ai-technical-investigation/initial-investigation/",
+    "afterHeading": "結果と評価――実在するバグを直しても対象障害は残った",
+    "title": "不備の修正後も、対象の現象を確かめる",
+    "alt": "Bの不備は実在し修正されたが、対象クラッシュは残った。この不備だけでクラッシュを説明する仮説を維持せず、追加調査へ進んだ。B全体が無欠陥と分かったわけではない。",
+    "kind": "chain",
+    "nodes": [
+      {
+        "icon": "search",
+        "label": "不備を確認",
+        "detail": "実在するバグ"
+      },
+      {
+        "icon": "gear",
+        "label": "修正を実施",
+        "detail": "処理を改める"
+      },
+      {
+        "icon": "check",
+        "label": "現象を再評価",
+        "detail": "クラッシュは残存"
+      }
+    ]
+  },
+  {
+    "id": "case-investigation-input",
+    "source": "src/content/cases/ai-technical-investigation/investigation-input.md",
+    "route": "/cases/ai-technical-investigation/investigation-input/",
+    "afterHeading": "判断と実施事項――説明の言い換えより、判断材料を追加する",
+    "title": "依頼文の言い換えから、元の調査結果の追加へ変える",
+    "alt": "著者の要約に加え委託先の調査結果の画像を渡し、当初の目的に合う進め方を確認した。優先順位付きの提案は得られたが、具体的な次のコード箇所までは決まらなかった。",
+    "kind": "chain",
+    "nodes": [
+      {
+        "icon": "book",
+        "label": "著者の要約",
+        "detail": "観測結果の説明"
+      },
+      {
+        "icon": "data",
+        "label": "元の結果を追加",
+        "detail": "委託先の調査結果"
+      },
+      {
+        "icon": "search",
+        "label": "次の確認",
+        "detail": "方針は得るが箇所は未確定"
+      }
+    ]
+  },
+  {
+    "id": "case-investigation-human-evaluation",
+    "source": "src/content/cases/ai-technical-investigation/investigation-scope.md",
+    "route": "/cases/ai-technical-investigation/investigation-scope/",
+    "afterHeading": "判断――自分が回答を評価できるBを先に調べる",
+    "title": "原因を決めつけず、自分が検証できる範囲から始める",
+    "alt": "Bを先に調べた理由は著者がコードを読んでAIの候補を評価できたこと。Bが原因と確定したからではない。証拠が増えればCへ広げる余地を残した。",
+    "kind": "compare",
+    "nodes": [
+      {
+        "icon": "person",
+        "label": "最初の範囲",
+        "detail": "自分が候補を評価できるB"
+      },
+      {
+        "icon": "search",
+        "label": "拡張する条件",
+        "detail": "新しい証拠を得てCへ"
+      }
+    ]
+  },
+  {
+    "id": "case-investigation-team-validation",
+    "source": "src/content/cases/ai-technical-investigation/memory-leak-investigation.md",
+    "route": "/cases/ai-technical-investigation/memory-leak-investigation/",
+    "afterHeading": "根拠付きの修正候補を渡し、担当チームが改善を検証した",
+    "title": "調査・採否・変更・実環境での確認を分ける",
+    "alt": "著者はAIの候補をコードと照合して修正案を提示し、変更権限と実環境を持つ担当者が問題箇所を確認・修正・検証した。著者が修正と最終試験まで単独実施したという意味ではない。",
+    "kind": "chain",
+    "nodes": [
+      {
+        "icon": "computer",
+        "label": "AIの探索",
+        "detail": "履歴・版の差分"
+      },
+      {
+        "icon": "person",
+        "label": "著者の照合",
+        "detail": "根拠付きの修正候補"
+      },
+      {
+        "icon": "gear",
+        "label": "担当者の変更",
+        "detail": "権限を持つ実装担当"
+      },
+      {
+        "icon": "check",
+        "label": "効果確認",
+        "detail": "実環境で検証"
+      }
+    ]
+  },
+  {
+    "id": "case-investigation-adoption",
+    "source": "src/content/cases/ai-technical-investigation/reusable-method.md",
+    "route": "/cases/ai-technical-investigation/reusable-method/",
+    "afterHeading": "回答をコード・ログ・テスト結果と照合し、採用判断を残す",
+    "title": "AIの原因候補を、そのまま結論にしない",
+    "alt": "探索された候補をコードや実行時証拠と照合し、適合する修正案として引き継ぐ。効果は環境を持つ担当者の検証結果で確かめる。著者の確認と報告された確認を区別する。",
+    "kind": "chain",
+    "nodes": [
+      {
+        "icon": "computer",
+        "label": "原因候補",
+        "detail": "AIによる探索"
+      },
+      {
+        "icon": "search",
+        "label": "根拠の照合",
+        "detail": "コード・実行時証拠"
+      },
+      {
+        "icon": "person",
+        "label": "採用と引継ぎ",
+        "detail": "担当者の効果確認へ"
+      }
+    ]
+  },
+  {
+    "id": "case-investigation-candidate",
+    "source": "src/content/cases/ai-technical-investigation/shared-library-investigation.md",
+    "route": "/cases/ai-technical-investigation/shared-library-investigation/",
+    "afterHeading": "判断――発生箇所の候補と、採用する修正を分ける",
+    "title": "原因候補は、担当者が確かめるための材料として渡す",
+    "alt": "観測事実、確認済み結果、原因候補、確認依頼を分け、更新箇所や前提、B/C境界、異常状態の起点を担当者へ共有した。候補の提示は修正指示や原因の確定とは別。",
+    "kind": "compare",
+    "nodes": [
+      {
+        "icon": "data",
+        "label": "観測・確認結果",
+        "detail": "得られた証拠"
+      },
+      {
+        "icon": "search",
+        "label": "原因候補",
+        "detail": "追加調査する仮説"
+      },
+      {
+        "icon": "person",
+        "label": "確認依頼",
+        "detail": "担当者に確かめる事項"
+      }
+    ]
+  }
+]

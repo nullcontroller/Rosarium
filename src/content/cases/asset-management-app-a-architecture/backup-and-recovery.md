@@ -10,7 +10,7 @@ status: "published"
 public: true
 lifecycle: "active"
 published_at: "2026-11-28"
-last_updated: "2026-11-28"
+last_updated: "2026-12-03"
 entry_points: ["ai"]
 tags: ["個人開発", "システム方式設計", "運用設計"]
 series: "asset-management-app-a-architecture"
@@ -39,6 +39,9 @@ order: 5
 </figure>
 
 月末の自動保存と、保存成功後の世代整理を組み合わせ、保全を続けながら日常の手作業と容量の増大を抑える方式にした。
+
+<figure class="diagram diagram-static" data-visual-enrichment="asset-backup-generations"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/asset-backup-generations-mobile-light.svg" width="320" height="600"><img class="diagram-light" src="/assets/visual-enrichment/asset-backup-generations-desktop-light.svg" width="800" height="410" alt="Windows PCの稼働データを月末に外付けHDDへ自動バックアップする。新しい保存が成功した後で最新3回分を保持し、それより古い保存物を整理する。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/asset-backup-generations-mobile-dark.svg" width="320" height="600"><img class="diagram-dark" src="/assets/visual-enrichment/asset-backup-generations-desktop-dark.svg" width="800" height="410" alt="Windows PCの稼働データを月末に外付けHDDへ自動バックアップする。新しい保存が成功した後で最新3回分を保持し、それより古い保存物を整理する。" loading="lazy" decoding="async"></picture><figcaption>正本を保管し、保存成功後に3世代を残す</figcaption></figure>
+
 
 ## 次の論点
 

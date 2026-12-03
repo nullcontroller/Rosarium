@@ -1,0 +1,272 @@
+[
+  {
+    "id": "case-specification-two-checks",
+    "route": "/cases/specification-debt-review/",
+    "assets": [
+      {
+        "name": "case-specification-two-checks-desktop-light.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 1660
+      },
+      {
+        "name": "case-specification-two-checks-desktop-dark.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 1660
+      },
+      {
+        "name": "case-specification-two-checks-mobile-light.svg",
+        "width": 320,
+        "height": 375,
+        "bytes": 1797
+      },
+      {
+        "name": "case-specification-two-checks-mobile-dark.svg",
+        "width": 320,
+        "height": 375,
+        "bytes": 1797
+      }
+    ]
+  },
+  {
+    "id": "case-maintenance-environments",
+    "route": "/cases/three-ai-maintenance/",
+    "assets": [
+      {
+        "name": "case-maintenance-environments-desktop-light.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2262
+      },
+      {
+        "name": "case-maintenance-environments-desktop-dark.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2262
+      },
+      {
+        "name": "case-maintenance-environments-mobile-light.svg",
+        "width": 320,
+        "height": 515,
+        "bytes": 2334
+      },
+      {
+        "name": "case-maintenance-environments-mobile-dark.svg",
+        "width": 320,
+        "height": 515,
+        "bytes": 2334
+      }
+    ]
+  },
+  {
+    "id": "case-maintenance-implementation",
+    "route": "/cases/three-ai-maintenance/code-generation-and-unit-tests/",
+    "assets": [
+      {
+        "name": "case-maintenance-implementation-desktop-light.svg",
+        "width": 800,
+        "height": 307,
+        "bytes": 2247
+      },
+      {
+        "name": "case-maintenance-implementation-desktop-dark.svg",
+        "width": 800,
+        "height": 307,
+        "bytes": 2247
+      },
+      {
+        "name": "case-maintenance-implementation-mobile-light.svg",
+        "width": 320,
+        "height": 426,
+        "bytes": 2305
+      },
+      {
+        "name": "case-maintenance-implementation-mobile-dark.svg",
+        "width": 320,
+        "height": 426,
+        "bytes": 2305
+      }
+    ]
+  },
+  {
+    "id": "case-maintenance-normal-stop",
+    "route": "/cases/three-ai-maintenance/cryptography-and-failure-modes/",
+    "assets": [
+      {
+        "name": "case-maintenance-normal-stop-desktop-light.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 1613
+      },
+      {
+        "name": "case-maintenance-normal-stop-desktop-dark.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 1613
+      },
+      {
+        "name": "case-maintenance-normal-stop-mobile-light.svg",
+        "width": 320,
+        "height": 375,
+        "bytes": 1719
+      },
+      {
+        "name": "case-maintenance-normal-stop-mobile-dark.svg",
+        "width": 320,
+        "height": 375,
+        "bytes": 1719
+      }
+    ]
+  },
+  {
+    "id": "case-maintenance-adoption",
+    "route": "/cases/three-ai-maintenance/implementation-design/",
+    "assets": [
+      {
+        "name": "case-maintenance-adoption-desktop-light.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2187
+      },
+      {
+        "name": "case-maintenance-adoption-desktop-dark.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2187
+      },
+      {
+        "name": "case-maintenance-adoption-mobile-light.svg",
+        "width": 320,
+        "height": 426,
+        "bytes": 2306
+      },
+      {
+        "name": "case-maintenance-adoption-mobile-dark.svg",
+        "width": 320,
+        "height": 426,
+        "bytes": 2306
+      }
+    ]
+  },
+  {
+    "id": "case-maintenance-results",
+    "route": "/cases/three-ai-maintenance/results-and-reflections/",
+    "assets": [
+      {
+        "name": "case-maintenance-results-desktop-light.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2331
+      },
+      {
+        "name": "case-maintenance-results-desktop-dark.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2331
+      },
+      {
+        "name": "case-maintenance-results-mobile-light.svg",
+        "width": 320,
+        "height": 515,
+        "bytes": 2403
+      },
+      {
+        "name": "case-maintenance-results-mobile-dark.svg",
+        "width": 320,
+        "height": 515,
+        "bytes": 2403
+      }
+    ]
+  },
+  {
+    "id": "case-maintenance-review-evidence",
+    "route": "/cases/three-ai-maintenance/reviewable-specifications/",
+    "assets": [
+      {
+        "name": "case-maintenance-review-evidence-desktop-light.svg",
+        "width": 800,
+        "height": 460,
+        "bytes": 2336
+      },
+      {
+        "name": "case-maintenance-review-evidence-desktop-dark.svg",
+        "width": 800,
+        "height": 460,
+        "bytes": 2336
+      },
+      {
+        "name": "case-maintenance-review-evidence-mobile-light.svg",
+        "width": 320,
+        "height": 451,
+        "bytes": 2189
+      },
+      {
+        "name": "case-maintenance-review-evidence-mobile-dark.svg",
+        "width": 320,
+        "height": 451,
+        "bytes": 2189
+      }
+    ]
+  },
+  {
+    "id": "case-maintenance-confirmed-handoff",
+    "route": "/cases/three-ai-maintenance/sharing-current-specifications/",
+    "assets": [
+      {
+        "name": "case-maintenance-confirmed-handoff-desktop-light.svg",
+        "width": 800,
+        "height": 307,
+        "bytes": 3070
+      },
+      {
+        "name": "case-maintenance-confirmed-handoff-desktop-dark.svg",
+        "width": 800,
+        "height": 307,
+        "bytes": 3070
+      },
+      {
+        "name": "case-maintenance-confirmed-handoff-mobile-light.svg",
+        "width": 320,
+        "height": 530,
+        "bytes": 2894
+      },
+      {
+        "name": "case-maintenance-confirmed-handoff-mobile-dark.svg",
+        "width": 320,
+        "height": 530,
+        "bytes": 2894
+      }
+    ]
+  },
+  {
+    "id": "case-maintenance-responsibility",
+    "route": "/cases/three-ai-maintenance/structuring-failure-handling/",
+    "assets": [
+      {
+        "name": "case-maintenance-responsibility-desktop-light.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2345
+      },
+      {
+        "name": "case-maintenance-responsibility-desktop-dark.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2345
+      },
+      {
+        "name": "case-maintenance-responsibility-mobile-light.svg",
+        "width": 320,
+        "height": 515,
+        "bytes": 2448
+      },
+      {
+        "name": "case-maintenance-responsibility-mobile-dark.svg",
+        "width": 320,
+        "height": 515,
+        "bytes": 2448
+      }
+    ]
+  }
+]

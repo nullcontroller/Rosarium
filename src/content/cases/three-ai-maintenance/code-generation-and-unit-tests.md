@@ -5,7 +5,7 @@ title: 06. 全体像を共有しながら、コード生成と単体テストを
 kind: case
 section: cases
 status: published
-last_updated: "2026-09-28"
+last_updated: "2026-12-03"
 tags:
   - ソフトウェア設計
   - 生成AI
@@ -46,6 +46,9 @@ order: 6
 対象関数の役割と追加するエラー条件を確認し、関数単位で修正案を生成した。人間がコードをレビューし、ビルドと単体テストで確認してから次の関数へ進んだ。問題があれば修正案を見直し、再生成したコードも再度レビュー・試験した。
 
 今回の目的に関係しないリファクタリング、名前の変更、依存関係の変更は広げなかった。正常系を維持し、異常時に必要な位置で止まることを、変更範囲を限定する基準にした。
+
+<figure class="diagram diagram-static" data-visual-enrichment="case-maintenance-implementation"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-maintenance-implementation-mobile-light.svg" width="320" height="426"><img class="diagram-light" src="/assets/visual-enrichment/case-maintenance-implementation-desktop-light.svg" width="800" height="307" alt="承認済み仕様と全体構造を共有し、関数単位の修正案を人間がレビューし、ビルドと単体試験で確認して次へ進んだ。再生成した案も再度レビューと試験を行った。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-maintenance-implementation-mobile-dark.svg" width="320" height="426"><img class="diagram-dark" src="/assets/visual-enrichment/case-maintenance-implementation-desktop-dark.svg" width="800" height="307" alt="承認済み仕様と全体構造を共有し、関数単位の修正案を人間がレビューし、ビルドと単体試験で確認して次へ進んだ。再生成した案も再度レビューと試験を行った。" loading="lazy" decoding="async"></picture><figcaption>小さな修正案を、レビューと試験で次へ進める</figcaption></figure>
+
 
 ## テストの期待結果は、仕様から人間が確かめる
 

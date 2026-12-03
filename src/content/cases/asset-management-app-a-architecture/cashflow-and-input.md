@@ -10,7 +10,7 @@ status: "published"
 public: true
 lifecycle: "active"
 published_at: "2026-11-28"
-last_updated: "2026-11-28"
+last_updated: "2026-12-03"
 entry_points: ["ai"]
 tags: ["個人開発", "システム方式設計", "運用設計"]
 series: "asset-management-app-a-architecture"
@@ -43,6 +43,9 @@ order: 4
 月末には通知や入力状況を確認し、その月の変動額を入力して、収入と利用金額の差額を把握する。固定額に変更がある場合は登録内容を見直す。
 
 すべての入力をなくすより、繰り返し使う情報は登録し、変動する情報だけを人間が確認する方式を選んだ。入力する内容と時点を決めることが、日常の収支管理を簡素化するうえで重要だった。
+
+<figure class="diagram diagram-static" data-visual-enrichment="asset-human-input"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/asset-human-input-mobile-light.svg" width="320" height="515"><img class="diagram-light" src="/assets/visual-enrichment/asset-human-input-desktop-light.svg" width="800" height="300" alt="固定額は登録を再利用し、変動額は月末に本人が確認・入力する。未入力時はスマートフォン通知で気づけるようにし、固定額の変更時は登録を見直す。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/asset-human-input-mobile-dark.svg" width="320" height="515"><img class="diagram-dark" src="/assets/visual-enrichment/asset-human-input-desktop-dark.svg" width="800" height="300" alt="固定額は登録を再利用し、変動額は月末に本人が確認・入力する。未入力時はスマートフォン通知で気づけるようにし、固定額の変更時は登録を見直す。" loading="lazy" decoding="async"></picture><figcaption>繰り返す情報と、その月の確認を分ける</figcaption></figure>
+
 
 ## 次の論点
 

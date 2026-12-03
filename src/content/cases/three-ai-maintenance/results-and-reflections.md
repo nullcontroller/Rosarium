@@ -5,7 +5,7 @@ title: "07. 内製化の成果と保守手法の適用条件"
 kind: case
 section: cases
 status: published
-last_updated: "2026-11-27"
+last_updated: "2026-12-03"
 tags:
   - ソフトウェア設計
   - 生成AI
@@ -42,6 +42,9 @@ order: 7
 約7割という値は今回の想定工期との比較であり、各AIの効果を分離して測定した値ではない。
 
 <div data-case-diagram="maintenance-delivery-flow"></div>
+
+<figure class="diagram diagram-static" data-visual-enrichment="case-maintenance-results"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-maintenance-results-mobile-light.svg" width="320" height="515"><img class="diagram-light" src="/assets/visual-enrichment/case-maintenance-results-desktop-light.svg" width="800" height="300" alt="要件から実装・単体試験を内製し外部委託を不要にした。約7割短縮は当初想定工期との比較で、各AIの単独効果を分離した測定ではない。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-maintenance-results-mobile-dark.svg" width="320" height="515"><img class="diagram-dark" src="/assets/visual-enrichment/case-maintenance-results-desktop-dark.svg" width="800" height="300" alt="要件から実装・単体試験を内製し外部委託を不要にした。約7割短縮は当初想定工期との比較で、各AIの単独効果を分離した測定ではない。" loading="lazy" decoding="async"></picture><figcaption>内製化した工程と、期間比較の条件を示す</figcaption></figure>
+
 
 ## 一つのAIでは届かなかった情報を、工程としてつなぐ
 
