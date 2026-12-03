@@ -1,0 +1,4 @@
+[
+ {"asset":"/assets/imported/zenn/30150315b05f79f0.png","decision":"本文内の表示は不採用","reason":"装飾的な脳・人物・ネットワークと未定義の数式風表現で、本文の確率モデルを説明する図ではない。数式の成立条件や計算内容を読めない","canonicalSourcePreserved":true,"originalAssetPreserved":true},
+ {"asset":"/assets/imported/zenn/76ed12dcc7e5d7-cover.jpg","decision":"Book目次内の表紙表示は不採用","reason":"装飾用表紙で、小さな英語ラベルの情報密度が高い。本文の責任分担は既存の章と図解で説明されている","canonicalSourcePreserved":true,"originalAssetPreserved":true}
+]

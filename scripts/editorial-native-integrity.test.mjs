@@ -25,6 +25,12 @@ test('native narrow diagrams retain labels, identifiers and plotted geometry', (
     assert.equal(digest(canonicalSource.replaceAll('\n','\r\n').replaceAll('\r\n','\n')),row.sourceContentSha256,'Git line-ending conversion must not invalidate content identity');
     assert.equal(row.allLabelsPreserved,true);
     assert.deepEqual(output('text').map((_,n)=>output(n).text()).get(),source('text').map((_,n)=>source(n).text()).get());
+    source('text').toArray().forEach((node, index) => {
+      const lines = output(output('text').toArray()[index]).find('tspan').toArray().map(line => output(line).text());
+      const decimals = value => value.match(/\d*\.\d+/g) || [];
+      assert.deepEqual(lines.flatMap(decimals), decimals(source(node).text()), row.output + ': decimals must not split across lines');
+      for (const line of lines.slice(1)) assert(!/^[、。，．）)\]}〉》」』】％%]/u.test(line), row.output + ': closing punctuation must not start a line');
+    });
     assert.deepEqual(new Set(output('[id]').map((_,n)=>output(n).attr('id')).get()),new Set(source('[id]').map((_,n)=>source(n).attr('id')).get()));
     const X=x=>row.xMapping.offset+row.xMapping.scale*x;
     const Y=y=>y+row.yExpansionRows.reduce((sum,r)=>sum+(y>r.y+.1?r.extra:0),0);

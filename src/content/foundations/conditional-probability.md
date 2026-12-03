@@ -252,13 +252,6 @@ $$
 
 ---
 
-図1は、系列確率の分解と生成手順、検索による条件付けを区別して示します。
-
-<figure class="diagram diagram-static">
-  <img class="diagram-light" src="/diagrams/math-phase-one/conditioning-light.svg" alt="連鎖律による分解、自己回帰の生成手順、決定的検索と潜在変数の周辺化を分ける" width="480" height="480" loading="lazy" />
-  <img class="diagram-dark" src="/diagrams/math-phase-one/conditioning-dark.svg" alt="連鎖律による分解、自己回帰の生成手順、決定的検索と潜在変数の周辺化を分ける" width="480" height="480" loading="lazy" />
-  <figcaption>図1 自己回帰と条件付け。連鎖律による分解、自己回帰の生成手順、決定的検索と潜在変数の周辺化を分ける。式との対応を示す模式図であり、実測したモデル性能ではない。</figcaption>
-</figure>
 
 ## 「確率を変える制御」と「出力を止める制御」を分ける
 

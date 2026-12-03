@@ -1,0 +1,12 @@
+[
+  {
+    "file": "src/content/foundations/conditional-probability.md",
+    "decision": "不採用",
+    "asset": "/diagrams/math-phase-one/conditioning-light.svg",
+    "reason": "四つの概念を独立した矩形へ列挙しただけで、本文の定義・数式に対する追加の視覚的説明がない。重複する導入一文と図のみを除外し、各定義・数式・成立条件は本文に保全",
+    "removedBlock": "図1は、系列確率の分解と生成手順、検索による条件付けを区別して示します。\n\n<figure class=\"diagram diagram-static\">\n  <img class=\"diagram-light\" src=\"/diagrams/math-phase-one/conditioning-light.svg\" alt=\"連鎖律による分解、自己回帰の生成手順、決定的検索と潜在変数の周辺化を分ける\" width=\"480\" height=\"480\" loading=\"lazy\" />\n  <img class=\"diagram-dark\" src=\"/diagrams/math-phase-one/conditioning-dark.svg\" alt=\"連鎖律による分解、自己回帰の生成手順、決定的検索と潜在変数の周辺化を分ける\" width=\"480\" height=\"480\" loading=\"lazy\" />\n  <figcaption>図1 自己回帰と条件付け。連鎖律による分解、自己回帰の生成手順、決定的検索と潜在変数の周辺化を分ける。式との対応を示す模式図であり、実測したモデル性能ではない。</figcaption>\n</figure>\n",
+    "beforeSha256": "c77172200f28ae13f014d843ed53d1daf8daa0f07269b6842004cae2d08a2896",
+    "afterSha256": "866812c5f2205ce5dfa44e99e15f7e6fe3039fa46b9177a7875ed4835e405f65",
+    "originalsPreservedInGit": true
+  }
+]

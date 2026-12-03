@@ -21,6 +21,7 @@ export interface CaseDiagramModel {
     id: string;
     label: string;
     mobileLabel?: string;
+    diagramLabel?: string;
     kind: CaseNodeKind;
     description: string;
   }[];
@@ -678,6 +679,7 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
       {
         id: "plain",
         label: "平文パスワード",
+        diagramLabel: "平文から利用へ\n失敗箇所を確認",
         kind: "system",
         description:
           "保存するパスワードを起点に、暗号化・保存・読出し・復号・利用を追いました。どの時点で値が不正になったかによって後続の影響が異なるため、失敗を一括で扱いませんでした。",
@@ -685,6 +687,7 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
       {
         id: "encrypt",
         label: "暗号化",
+        diagramLabel: "暗号化API\n失敗した結果",
         kind: "system",
         description:
           "暗号化APIが失敗を返す条件を確認しました。正常な保存処理を大きく変えるのではなく、失敗した結果を保存や後続処理へ渡さないことを検討しました。",
@@ -692,6 +695,7 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
       {
         id: "store",
         label: "保存",
+        diagramLabel: "保存失敗\n暗号化失敗と区別",
         kind: "knowledge",
         description:
           "暗号化済みの値を保存できない場合を確認しました。暗号化処理そのものの失敗と区別し、どこで異常を検出するかを整理しました。",
@@ -699,6 +703,7 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
       {
         id: "read",
         label: "読出し",
+        diagramLabel: "欠落・破損\n読出し失敗",
         kind: "knowledge",
         description:
           "保存値の欠落・破損・読出し失敗を区別しました。保存場所だけで対応を決めず、読み出した値がその後どこで使われるかまで調べました。",
@@ -706,6 +711,7 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
       {
         id: "decrypt",
         label: "復号",
+        diagramLabel: "復号APIの失敗\n後続へ渡さない",
         kind: "system",
         description:
           "復号APIの失敗と、その後の値の扱いを確認しました。正常性を確かめられない場合は、外部処理へ進ませない停止位置を検討しました。",
@@ -713,6 +719,7 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
       {
         id: "use",
         label: "外部処理で利用",
+        diagramLabel: "不正な値の利用\n誤処理や課金",
         kind: "system",
         description:
           "不正な値が外部連携で使われると、誤った処理や課金へつながるリスクがあります。実際に発生した事故の記録ではなく、変更前に後続への影響を検討したものです。",
@@ -1322,12 +1329,12 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
   "maintenance-delivery-flow": {
     title: "保守の調査から実装までを、人間の責任でつなぐ",
     description:
-      "主フローは前提設定、コード探索、人間の仕様レビュー、認識差分の確認、実装・試験の順に左から右へ進みます。差分があれば仕様レビューへ戻り、差分がなければ実装へ進みます。下段は判断・実装時に参照する情報です。",
+      "主フローは前提設定、コード探索、人間の仕様レビュー、認識差分の確認、実装・試験の順に進みます。差分があれば仕様レビューへ戻り、差分がなければ実装へ進みます。参照情報は判断・実装時の確認材料です。",
     nodes: [
       {
         id: "premise",
         label: "前提設定・論点整理",
-        mobileLabel: "1前提",
+        mobileLabel: "前提設定\n論点整理",
         kind: "human",
         description:
           "人が正常系への影響、安全性、工数、保守性、責務の範囲を前提として整理しました。GPTで選択肢や論点を検討し、コードや過去資料も必要に応じて確認しました。",
@@ -1335,7 +1342,7 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
       {
         id: "investigate",
         label: "コード探索・実現案整理",
-        mobileLabel: "2探索",
+        mobileLabel: "コード探索\n実現案整理",
         kind: "ai",
         description:
           "GitHub Copilotで関連コードと呼出し関係、変更影響の候補を調べました。人が前後の処理や運用条件を照合し、今回必要な変更箇所と実現方法を絞りました。",
@@ -1343,7 +1350,7 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
       {
         id: "review",
         label: "人間が仕様レビュー",
-        mobileLabel: "3レビュー",
+        mobileLabel: "人間が\n仕様レビュー",
         kind: "human",
         description:
           "コード上の事実、処理構造、Excel仕様書の整合を人がレビューしました。表が整っていることだけで正しいとは扱わず、承認した方針と正常動作への影響を確認しました。",
@@ -1351,7 +1358,6 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
       {
         id: "correct",
         label: "認識差分を確認",
-        mobileLabel: "4差分",
         kind: "decision",
         description:
           "コード・処理構造・仕様書の認識差分を確認しました。差分があれば調査と文書反映をやり直し、人の仕様レビューへ戻しました。差分がなければ承認済み仕様を前提に実装へ進みました。",
@@ -1359,7 +1365,7 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
       {
         id: "implement",
         label: "コード生成・レビュー・試験",
-        mobileLabel: "5実装",
+        mobileLabel: "コード生成\nレビュー・試験",
         kind: "system",
         description:
           "GitHub Copilotで関数単位の修正案を生成し、人がレビュー・ビルド・単体テストを行いました。正常動作と変更範囲を確認し、問題があれば修正と再確認を行いました。",
@@ -1367,7 +1373,7 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
       {
         id: "approve",
         label: "審議・承認済み仕様",
-        mobileLabel: "審議・承認済み仕様",
+        mobileLabel: "審議・\n承認済み\n仕様",
         kind: "knowledge",
         description:
           "組織の審議・承認を経た仕様を、レビューと実装の前提として参照しました。AI間で情報を整理・受け渡す工程とは別に、組織として仕様を確定する工程を置きました。",
@@ -1375,7 +1381,7 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
       {
         id: "existing",
         label: "既存システム・工程",
-        mobileLabel: "既存システム・工程",
+        mobileLabel: "既存\nシステム\n工程",
         kind: "knowledge",
         description:
           "既存動作と処理全体、関数間の関係を実装時の確認材料にしました。関数単体の生成に閉じず、入力の前提と後続処理への影響も人が確認しました。",
@@ -1425,7 +1431,6 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
         from: "correct",
         to: "implement",
         label: "差分なし",
-        mobileLabel: "なし",
         dashed: false,
       },
       {
@@ -1545,94 +1550,88 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
         },
       },
       mobile: {
-        width: 320,
-        height: 354,
-        nodes: {
-          premise: {
-            x: 8,
-            y: 80,
-            w: 48,
-            h: 106,
+        "width": 320,
+        "height": 644,
+        "nodes": {
+          "premise": {
+            "x": 112,
+            "y": 20,
+            "w": 184,
+            "h": 92
           },
-          investigate: {
-            x: 72,
-            y: 80,
-            w: 48,
-            h: 106,
+          "investigate": {
+            "x": 112,
+            "y": 148,
+            "w": 184,
+            "h": 92
           },
-          review: {
-            x: 136,
-            y: 80,
-            w: 48,
-            h: 106,
+          "review": {
+            "x": 112,
+            "y": 276,
+            "w": 184,
+            "h": 92
           },
-          correct: {
-            x: 200,
-            y: 80,
-            w: 48,
-            h: 106,
+          "correct": {
+            "x": 112,
+            "y": 404,
+            "w": 184,
+            "h": 92
           },
-          implement: {
-            x: 264,
-            y: 80,
-            w: 48,
-            h: 106,
+          "implement": {
+            "x": 112,
+            "y": 532,
+            "w": 184,
+            "h": 92
           },
-          approve: {
-            x: 8,
-            y: 250,
-            w: 144,
-            h: 88,
+          "approve": {
+            "x": 8,
+            "y": 302,
+            "w": 88,
+            "h": 110
           },
-          existing: {
-            x: 168,
-            y: 250,
-            w: 144,
-            h: 88,
-          },
+          "existing": {
+            "x": 8,
+            "y": 532,
+            "w": 88,
+            "h": 92
+          }
         },
-        edges: {
+        "edges": {
           "premise:investigate": {
-            path: "M56 133.0H72",
-            x: 64,
-            y: 121,
+            "path": "M204 112V148"
           },
           "investigate:review": {
-            path: "M120 133.0H136",
-            x: 128,
-            y: 121,
+            "path": "M204 240V276"
           },
           "review:correct": {
-            path: "M184 133.0H200",
-            x: 192,
-            y: 121,
+            "path": "M204 368V404"
           },
           "correct:implement": {
-            path: "M248 133.0H264",
-            x: 256,
-            y: 124,
+            "path": "M204 496V532",
+            "x": 264,
+            "y": 522
           },
           "correct:review": {
-            path: "M224 80V36Q224 28 216 28H168Q160 28 160 36V80",
-            x: 192,
-            y: 16,
+            "path": "M296 450H312V322H296",
+            "x": 264,
+            "y": 392
           },
           "review:approve": {
-            path: "M160 186V212H80V250",
-            x: 82,
-            y: 205,
+            "path": "M112 322H96",
+            "x": 52,
+            "y": 292
           },
           "correct:approve": {
-            path: "M224 186V228H136V250",
-            x: 164,
-            y: 224,
+            "path": "M112 450H104V390H96",
+            "x": 52,
+            "y": 442
           },
           "implement:existing": {
-            path: "M288 186V236H240V250",
-            x: 285,
-            y: 231,
-          },
-        },
+            "path": "M112 578H96",
+            "x": 52,
+            "y": 522
+          }
+        }
       },
     },
   },

@@ -1,0 +1,38 @@
+[
+  {
+    "asset": "/diagrams/math-phase-two/policy-clip-light.svg",
+    "addedLabel": "縦軸：目的関数の値",
+    "reason": "本文のクリップ目的の単項に対応。確率比を横軸、minで計算した目的の値を縦軸と区別する。",
+    "sourceArticle": "foundations/policy-gradient-learning",
+    "curveCoordinatesAndValues": "変更なし",
+    "beforeSha256": "e5ac8e7cd5d9ad231abbfba998a36ea58dd34671a464f670919dfe188acbbcc2",
+    "afterSha256": "20831e1a704c4f9791771316a6007bdcc3dac51ed3357581f5ebf9b2a4e7cbba"
+  },
+  {
+    "asset": "/diagrams/math-phase-two/policy-clip-dark.svg",
+    "addedLabel": "縦軸：目的関数の値",
+    "reason": "本文のクリップ目的の単項に対応。確率比を横軸、minで計算した目的の値を縦軸と区別する。",
+    "sourceArticle": "foundations/policy-gradient-learning",
+    "curveCoordinatesAndValues": "変更なし",
+    "beforeSha256": "d7a0a99827d48cb23c50d36ae5da1f8e3f38a8164d4f748e88814da3938e7069",
+    "afterSha256": "5512bebc2efb07e71fda71b1ee9a209bb87e46dc21832edb25aa6fa1f02d4003"
+  },
+  {
+    "asset": "/diagrams/math-phase-three/ssm-memory-light.svg",
+    "addedLabel": "縦軸：入力の寄与",
+    "reason": "本文の核K_lと単一入力の減衰に対応。LLMの品質や文脈保持率との混同を避ける。",
+    "sourceArticle": "foundations/state-space-sequence-models",
+    "curveCoordinatesAndValues": "変更なし",
+    "beforeSha256": "52ae737982a536086e82495dbdeb8cb2736e45ac39955ef789b911c81f07d6c2",
+    "afterSha256": "b7de1fe899c4138ef72a0dd877ecd0bb52e344d2d95e6f1c5e9a45bbf8b74be8"
+  },
+  {
+    "asset": "/diagrams/math-phase-three/ssm-memory-dark.svg",
+    "addedLabel": "縦軸：入力の寄与",
+    "reason": "本文の核K_lと単一入力の減衰に対応。LLMの品質や文脈保持率との混同を避ける。",
+    "sourceArticle": "foundations/state-space-sequence-models",
+    "curveCoordinatesAndValues": "変更なし",
+    "beforeSha256": "77b99def1dea9dd71537e4591ff288033cc3dd766c040688096d78c56c157eb2",
+    "afterSha256": "74684b9ece7c6c94162799b439b9a499d76bf2f4704d5af5cdbb07a3d83c4bb1"
+  }
+]

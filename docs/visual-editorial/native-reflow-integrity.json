@@ -56,8 +56,8 @@
     },
     {
       "source": "public/diagrams/ai-math-connections/lm-policy-dark.svg",
-      "originalSha256": "a906f66ac91c795051ddde80ebdb742988787ba94508ac4b0f87170aa806bd90",
-      "sourceContentSha256": "a906f66ac91c795051ddde80ebdb742988787ba94508ac4b0f87170aa806bd90",
+      "originalSha256": "63c404f1baf17d33b71b2c623197ad5203a3a92de4db5caae41e7878902b8c45",
+      "sourceContentSha256": "63c404f1baf17d33b71b2c623197ad5203a3a92de4db5caae41e7878902b8c45",
       "hashNormalization": "UTF-8 with LF line endings; originalSha256 retains the measured raw bytes",
       "output": "public/diagrams/editorial/native--ai-math-connections--lm-policy-dark.svg",
       "variant": "mobile",
@@ -67,20 +67,15 @@
         "scale": 0.6166666666666667,
         "offset": 12
       },
-      "yExpansionRows": [
-        {
-          "y": 624.0,
-          "extra": 28
-        }
-      ],
-      "labels": 11,
-      "originalHeight": 640.0,
-      "outputHeight": 668.0
+      "yExpansionRows": [],
+      "labels": 10,
+      "originalHeight": 595.0,
+      "outputHeight": 595.0
     },
     {
       "source": "public/diagrams/ai-math-connections/lm-policy-light.svg",
-      "originalSha256": "b03975ffbc916614c3793b2a8ac8dc47fb0e59c6cb5c9c668ce217a5aab4a90e",
-      "sourceContentSha256": "b03975ffbc916614c3793b2a8ac8dc47fb0e59c6cb5c9c668ce217a5aab4a90e",
+      "originalSha256": "419a5b66d1f68f61b78f70405584d895f9b7ec19297347f3fcba0d78f1959eba",
+      "sourceContentSha256": "419a5b66d1f68f61b78f70405584d895f9b7ec19297347f3fcba0d78f1959eba",
       "hashNormalization": "UTF-8 with LF line endings; originalSha256 retains the measured raw bytes",
       "output": "public/diagrams/editorial/native--ai-math-connections--lm-policy-light.svg",
       "variant": "mobile",
@@ -90,20 +85,15 @@
         "scale": 0.6166666666666667,
         "offset": 12
       },
-      "yExpansionRows": [
-        {
-          "y": 624.0,
-          "extra": 28
-        }
-      ],
-      "labels": 11,
-      "originalHeight": 640.0,
-      "outputHeight": 668.0
+      "yExpansionRows": [],
+      "labels": 10,
+      "originalHeight": 595.0,
+      "outputHeight": 595.0
     },
     {
       "source": "public/diagrams/ai-math-connections/lm-scaling-dark.svg",
-      "originalSha256": "3c5d496c0dda05a6aedbcbdc684a4699fb5229b809c4ce01411b554681eea32d",
-      "sourceContentSha256": "3c5d496c0dda05a6aedbcbdc684a4699fb5229b809c4ce01411b554681eea32d",
+      "originalSha256": "9d368ad60791afa1fc0588c16003d8bc983d97c5539cc74c1d89e7d18248b733",
+      "sourceContentSha256": "9d368ad60791afa1fc0588c16003d8bc983d97c5539cc74c1d89e7d18248b733",
       "hashNormalization": "UTF-8 with LF line endings; originalSha256 retains the measured raw bytes",
       "output": "public/diagrams/editorial/native--ai-math-connections--lm-scaling-dark.svg",
       "variant": "mobile",
@@ -113,20 +103,15 @@
         "scale": 0.6166666666666667,
         "offset": 12
       },
-      "yExpansionRows": [
-        {
-          "y": 624.0,
-          "extra": 28
-        }
-      ],
-      "labels": 11,
-      "originalHeight": 640.0,
-      "outputHeight": 668.0
+      "yExpansionRows": [],
+      "labels": 10,
+      "originalHeight": 595.0,
+      "outputHeight": 595.0
     },
     {
       "source": "public/diagrams/ai-math-connections/lm-scaling-light.svg",
-      "originalSha256": "07bbe4f0f4997d969ca2c75fbac4a829066b37eb5cbd7a592dae0e14f823f3d7",
-      "sourceContentSha256": "07bbe4f0f4997d969ca2c75fbac4a829066b37eb5cbd7a592dae0e14f823f3d7",
+      "originalSha256": "15c4f904cfca78edd06065c732b13354965f5a7bf61a64eb6508756946191474",
+      "sourceContentSha256": "15c4f904cfca78edd06065c732b13354965f5a7bf61a64eb6508756946191474",
       "hashNormalization": "UTF-8 with LF line endings; originalSha256 retains the measured raw bytes",
       "output": "public/diagrams/editorial/native--ai-math-connections--lm-scaling-light.svg",
       "variant": "mobile",
@@ -136,15 +121,10 @@
         "scale": 0.6166666666666667,
         "offset": 12
       },
-      "yExpansionRows": [
-        {
-          "y": 624.0,
-          "extra": 28
-        }
-      ],
-      "labels": 11,
-      "originalHeight": 640.0,
-      "outputHeight": 668.0
+      "yExpansionRows": [],
+      "labels": 10,
+      "originalHeight": 595.0,
+      "outputHeight": 595.0
     },
     {
       "source": "public/diagrams/asset-management-app-a-architecture/development-cycle-dark.svg",
@@ -218,8 +198,8 @@
     },
     {
       "source": "public/diagrams/asset-management-app-a-architecture/monthly-backup-dark.svg",
-      "originalSha256": "b7e8c2c7c304a62a70742ccbed611e78a719dfc6be5329833e8e9c413b81b0c6",
-      "sourceContentSha256": "b7e8c2c7c304a62a70742ccbed611e78a719dfc6be5329833e8e9c413b81b0c6",
+      "originalSha256": "42de583f5423b9c8f1145f16695721304c232c8e8197bf60b54f031a1db92375",
+      "sourceContentSha256": "f1bc0709f7f9654a9ef3c52f364138ca7c47c34592b38b76668d9a28a99879db",
       "hashNormalization": "UTF-8 with LF line endings; originalSha256 retains the measured raw bytes",
       "output": "public/diagrams/editorial/native--asset-management-app-a-architecture--monthly-backup-dark.svg",
       "variant": "mobile",
@@ -231,13 +211,13 @@
       },
       "yExpansionRows": [],
       "labels": 8,
-      "originalHeight": 600.0,
-      "outputHeight": 600.0
+      "originalHeight": 516.0,
+      "outputHeight": 516.0
     },
     {
       "source": "public/diagrams/asset-management-app-a-architecture/monthly-backup-light.svg",
-      "originalSha256": "c1f97a21493b52b23ba01c3b2df7edfc300c3e9dfe09f12396eb15aea1ea71f1",
-      "sourceContentSha256": "c1f97a21493b52b23ba01c3b2df7edfc300c3e9dfe09f12396eb15aea1ea71f1",
+      "originalSha256": "1023d7f1da2416ece8e98f03348aaf34cce3f97d255d9bad1f4658b5c4bd39d9",
+      "sourceContentSha256": "8d95ed48a7c029d9bb57fb0c4f4289e14ba60255eb6bb87994de2f355dc8bb02",
       "hashNormalization": "UTF-8 with LF line endings; originalSha256 retains the measured raw bytes",
       "output": "public/diagrams/editorial/native--asset-management-app-a-architecture--monthly-backup-light.svg",
       "variant": "mobile",
@@ -249,13 +229,13 @@
       },
       "yExpansionRows": [],
       "labels": 8,
-      "originalHeight": 600.0,
-      "outputHeight": 600.0
+      "originalHeight": 516.0,
+      "outputHeight": 516.0
     },
     {
       "source": "public/diagrams/asset-management-app-a-architecture/monthly-input-dark.svg",
-      "originalSha256": "f18f55b6d3d775c353393bac3a9a9cc2550c082ff487bc862cc715a66ed8c8d0",
-      "sourceContentSha256": "f18f55b6d3d775c353393bac3a9a9cc2550c082ff487bc862cc715a66ed8c8d0",
+      "originalSha256": "b71f4eff208bd79bfb3bd50975083074b34e6033bc4da72983476b2264ab30fb",
+      "sourceContentSha256": "8ecbaf1e5468e0ff7a623e6ad480c751a0c9638b64fd0c5516d64d84ad9d45ae",
       "hashNormalization": "UTF-8 with LF line endings; originalSha256 retains the measured raw bytes",
       "output": "public/diagrams/editorial/native--asset-management-app-a-architecture--monthly-input-dark.svg",
       "variant": "mobile",
@@ -267,13 +247,13 @@
       },
       "yExpansionRows": [],
       "labels": 8,
-      "originalHeight": 600.0,
-      "outputHeight": 600.0
+      "originalHeight": 516.0,
+      "outputHeight": 516.0
     },
     {
       "source": "public/diagrams/asset-management-app-a-architecture/monthly-input-light.svg",
-      "originalSha256": "daa043c8c792f9f217f32c59d2a38027114fc9c02ec8b63470f94a6f273c18ea",
-      "sourceContentSha256": "daa043c8c792f9f217f32c59d2a38027114fc9c02ec8b63470f94a6f273c18ea",
+      "originalSha256": "cc5b6af235f57396dcbdc51148d0e977b6d1a62ae5120333868f7218a9ef1eee",
+      "sourceContentSha256": "d8a5be449802b6246c9ee03ee96d1af39edc3536708a8f99635f25e9fc6891d4",
       "hashNormalization": "UTF-8 with LF line endings; originalSha256 retains the measured raw bytes",
       "output": "public/diagrams/editorial/native--asset-management-app-a-architecture--monthly-input-light.svg",
       "variant": "mobile",
@@ -285,12 +265,12 @@
       },
       "yExpansionRows": [],
       "labels": 8,
-      "originalHeight": 600.0,
-      "outputHeight": 600.0
+      "originalHeight": 516.0,
+      "outputHeight": 516.0
     },
     {
       "source": "public/diagrams/asset-management-app-a-architecture/scope-dark.svg",
-      "originalSha256": "8eb6749bbd129fa673b501179ce0edd5850ec04ad074742ff60e71d639021c7d",
+      "originalSha256": "163d3f4dc9887c38442d645af37fdc44b67cb21c7183cdf9c310297c9002f043",
       "sourceContentSha256": "8eb6749bbd129fa673b501179ce0edd5850ec04ad074742ff60e71d639021c7d",
       "hashNormalization": "UTF-8 with LF line endings; originalSha256 retains the measured raw bytes",
       "output": "public/diagrams/editorial/native--asset-management-app-a-architecture--scope-dark.svg",
@@ -308,7 +288,7 @@
     },
     {
       "source": "public/diagrams/asset-management-app-a-architecture/scope-light.svg",
-      "originalSha256": "860264fd6332a52331eaa1f4328c0d550b545a9e5a3940a92b5a1f865e01ac28",
+      "originalSha256": "b3bf52e90f4cb36b7b536a8a4ffd4d200d340b7c936ad928e724683edfebdbec",
       "sourceContentSha256": "860264fd6332a52331eaa1f4328c0d550b545a9e5a3940a92b5a1f865e01ac28",
       "hashNormalization": "UTF-8 with LF line endings; originalSha256 retains the measured raw bytes",
       "output": "public/diagrams/editorial/native--asset-management-app-a-architecture--scope-light.svg",
@@ -1392,8 +1372,8 @@
     },
     {
       "source": "public/diagrams/math-phase-four/patching-comparison-dark.svg",
-      "originalSha256": "0c791f8d40e39064d3e63c63b60f00ae9917fb7b43ff7715007fa1dbea290455",
-      "sourceContentSha256": "0c791f8d40e39064d3e63c63b60f00ae9917fb7b43ff7715007fa1dbea290455",
+      "originalSha256": "2e9b9a46a7ddf3f031c0491b91fb0106a1c81bbe234c0e486f26c2bfaf2d8425",
+      "sourceContentSha256": "2e9b9a46a7ddf3f031c0491b91fb0106a1c81bbe234c0e486f26c2bfaf2d8425",
       "hashNormalization": "UTF-8 with LF line endings; originalSha256 retains the measured raw bytes",
       "output": "public/diagrams/editorial/native--math-phase-four--patching-comparison-dark.svg",
       "variant": "mobile",
@@ -1413,14 +1393,14 @@
           "extra": 28
         }
       ],
-      "labels": 12,
-      "originalHeight": 640.0,
-      "outputHeight": 696.0
+      "labels": 11,
+      "originalHeight": 596.0,
+      "outputHeight": 652.0
     },
     {
       "source": "public/diagrams/math-phase-four/patching-comparison-light.svg",
-      "originalSha256": "2686395a7bf5828701d25e634346e521de4b91fad25f8b0fc7d33826ac3d2587",
-      "sourceContentSha256": "2686395a7bf5828701d25e634346e521de4b91fad25f8b0fc7d33826ac3d2587",
+      "originalSha256": "8e0674596e3027699befce4f4244f5cda3b6dfeca81ee39a70eca3b0b117664a",
+      "sourceContentSha256": "8e0674596e3027699befce4f4244f5cda3b6dfeca81ee39a70eca3b0b117664a",
       "hashNormalization": "UTF-8 with LF line endings; originalSha256 retains the measured raw bytes",
       "output": "public/diagrams/editorial/native--math-phase-four--patching-comparison-light.svg",
       "variant": "mobile",
@@ -1440,9 +1420,9 @@
           "extra": 28
         }
       ],
-      "labels": 12,
-      "originalHeight": 640.0,
-      "outputHeight": 696.0
+      "labels": 11,
+      "originalHeight": 596.0,
+      "outputHeight": 652.0
     },
     {
       "source": "public/diagrams/math-phase-four/proof-pipeline-dark.svg",
@@ -1482,8 +1462,8 @@
     },
     {
       "source": "public/diagrams/math-phase-four/proof-steps-dark.svg",
-      "originalSha256": "92703a95e99e29df9e5b78f66cc03205d748cfa135835a28576b9861c790f721",
-      "sourceContentSha256": "92703a95e99e29df9e5b78f66cc03205d748cfa135835a28576b9861c790f721",
+      "originalSha256": "0068d18d0864974ae8c0f36f25520e8859236a0478044369c593f8f714b74851",
+      "sourceContentSha256": "0068d18d0864974ae8c0f36f25520e8859236a0478044369c593f8f714b74851",
       "hashNormalization": "UTF-8 with LF line endings; originalSha256 retains the measured raw bytes",
       "output": "public/diagrams/editorial/native--math-phase-four--proof-steps-dark.svg",
       "variant": "mobile",
@@ -1494,14 +1474,14 @@
         "offset": 12
       },
       "yExpansionRows": [],
-      "labels": 15,
-      "originalHeight": 640.0,
-      "outputHeight": 640.0
+      "labels": 14,
+      "originalHeight": 594.0,
+      "outputHeight": 594.0
     },
     {
       "source": "public/diagrams/math-phase-four/proof-steps-light.svg",
-      "originalSha256": "08047c2ddd45ccc2525e44f2d83a63a70acca31368c565a3c88be2afe0278c6a",
-      "sourceContentSha256": "08047c2ddd45ccc2525e44f2d83a63a70acca31368c565a3c88be2afe0278c6a",
+      "originalSha256": "c6022e48eb40fa6b32054b67212c53c21ce246830afb834e5b89fd72d4657ce8",
+      "sourceContentSha256": "c6022e48eb40fa6b32054b67212c53c21ce246830afb834e5b89fd72d4657ce8",
       "hashNormalization": "UTF-8 with LF line endings; originalSha256 retains the measured raw bytes",
       "output": "public/diagrams/editorial/native--math-phase-four--proof-steps-light.svg",
       "variant": "mobile",
@@ -1512,14 +1492,14 @@
         "offset": 12
       },
       "yExpansionRows": [],
-      "labels": 15,
-      "originalHeight": 640.0,
-      "outputHeight": 640.0
+      "labels": 14,
+      "originalHeight": 594.0,
+      "outputHeight": 594.0
     },
     {
       "source": "public/diagrams/math-phase-four/state-composition-dark.svg",
-      "originalSha256": "cb8b1c3ed8eab344693c33d1779647d84098cc96d510b6ad9e8c427a6718fb61",
-      "sourceContentSha256": "cb8b1c3ed8eab344693c33d1779647d84098cc96d510b6ad9e8c427a6718fb61",
+      "originalSha256": "bec81d77804d0c64521b4b639dfade8aa8cb253f42834733a62440537942fadf",
+      "sourceContentSha256": "bec81d77804d0c64521b4b639dfade8aa8cb253f42834733a62440537942fadf",
       "hashNormalization": "UTF-8 with LF line endings; originalSha256 retains the measured raw bytes",
       "output": "public/diagrams/editorial/native--math-phase-four--state-composition-dark.svg",
       "variant": "mobile",
@@ -1535,14 +1515,14 @@
           "extra": 28
         }
       ],
-      "labels": 11,
-      "originalHeight": 640.0,
-      "outputHeight": 668.0
+      "labels": 10,
+      "originalHeight": 604.0,
+      "outputHeight": 632.0
     },
     {
       "source": "public/diagrams/math-phase-four/state-composition-light.svg",
-      "originalSha256": "5cda65dec44dd32f629d2ced23b5e1f61b53d040b11699254a818768d51ad3c4",
-      "sourceContentSha256": "5cda65dec44dd32f629d2ced23b5e1f61b53d040b11699254a818768d51ad3c4",
+      "originalSha256": "dc749ef40825768ab2bb6c6ab6283cffd209b76b85d6e1625ceb8ebcb9496ac3",
+      "sourceContentSha256": "dc749ef40825768ab2bb6c6ab6283cffd209b76b85d6e1625ceb8ebcb9496ac3",
       "hashNormalization": "UTF-8 with LF line endings; originalSha256 retains the measured raw bytes",
       "output": "public/diagrams/editorial/native--math-phase-four--state-composition-light.svg",
       "variant": "mobile",
@@ -1558,14 +1538,14 @@
           "extra": 28
         }
       ],
-      "labels": 11,
-      "originalHeight": 640.0,
-      "outputHeight": 668.0
+      "labels": 10,
+      "originalHeight": 604.0,
+      "outputHeight": 632.0
     },
     {
       "source": "public/diagrams/math-phase-one/attention-dark.svg",
-      "originalSha256": "6dd3e859ff98cde3d3655aedf67b4bd7f02f7fc669de5760cdf2547894b4cf37",
-      "sourceContentSha256": "6dd3e859ff98cde3d3655aedf67b4bd7f02f7fc669de5760cdf2547894b4cf37",
+      "originalSha256": "846605ef7c6681a2d298e7655b14b36a25ae7787441b42cde27e9c8a86388035",
+      "sourceContentSha256": "846605ef7c6681a2d298e7655b14b36a25ae7787441b42cde27e9c8a86388035",
       "hashNormalization": "UTF-8 with LF line endings; originalSha256 retains the measured raw bytes",
       "output": "public/diagrams/editorial/native--math-phase-one--attention-dark.svg",
       "variant": "mobile",
@@ -1576,14 +1556,14 @@
         "offset": 12
       },
       "yExpansionRows": [],
-      "labels": 5,
-      "originalHeight": 480.0,
-      "outputHeight": 480.0
+      "labels": 4,
+      "originalHeight": 433.0,
+      "outputHeight": 433.0
     },
     {
       "source": "public/diagrams/math-phase-one/attention-light.svg",
-      "originalSha256": "9341d66a8747e13a4e615b32e8ec51590eb608c413a155c95cb263af5c7fc74a",
-      "sourceContentSha256": "9341d66a8747e13a4e615b32e8ec51590eb608c413a155c95cb263af5c7fc74a",
+      "originalSha256": "4cf8613225195820440e40cf86dbc524985b0e2e419960190e8cb0e2a7f7a0d9",
+      "sourceContentSha256": "4cf8613225195820440e40cf86dbc524985b0e2e419960190e8cb0e2a7f7a0d9",
       "hashNormalization": "UTF-8 with LF line endings; originalSha256 retains the measured raw bytes",
       "output": "public/diagrams/editorial/native--math-phase-one--attention-light.svg",
       "variant": "mobile",
@@ -1594,60 +1574,14 @@
         "offset": 12
       },
       "yExpansionRows": [],
-      "labels": 5,
-      "originalHeight": 480.0,
-      "outputHeight": 480.0
-    },
-    {
-      "source": "public/diagrams/math-phase-one/conditioning-dark.svg",
-      "originalSha256": "a253dfffa7affacec1eb8d04e00a868676eb24b90b1c78ad1354a3828ad50596",
-      "sourceContentSha256": "a253dfffa7affacec1eb8d04e00a868676eb24b90b1c78ad1354a3828ad50596",
-      "hashNormalization": "UTF-8 with LF line endings; originalSha256 retains the measured raw bytes",
-      "output": "public/diagrams/editorial/native--math-phase-one--conditioning-dark.svg",
-      "variant": "mobile",
-      "originalPreservation": "fee37ff / Git history; input is current wide presentation",
-      "allLabelsPreserved": true,
-      "xMapping": {
-        "scale": 0.6166666666666667,
-        "offset": 12
-      },
-      "yExpansionRows": [
-        {
-          "y": 390.0,
-          "extra": 28
-        }
-      ],
-      "labels": 5,
-      "originalHeight": 480.0,
-      "outputHeight": 508.0
-    },
-    {
-      "source": "public/diagrams/math-phase-one/conditioning-light.svg",
-      "originalSha256": "e6e7257470f639c9b034dfee68a3efc34f3d8dcfc299af19111b4d0f5568aa61",
-      "sourceContentSha256": "e6e7257470f639c9b034dfee68a3efc34f3d8dcfc299af19111b4d0f5568aa61",
-      "hashNormalization": "UTF-8 with LF line endings; originalSha256 retains the measured raw bytes",
-      "output": "public/diagrams/editorial/native--math-phase-one--conditioning-light.svg",
-      "variant": "mobile",
-      "originalPreservation": "fee37ff / Git history; input is current wide presentation",
-      "allLabelsPreserved": true,
-      "xMapping": {
-        "scale": 0.6166666666666667,
-        "offset": 12
-      },
-      "yExpansionRows": [
-        {
-          "y": 390.0,
-          "extra": 28
-        }
-      ],
-      "labels": 5,
-      "originalHeight": 480.0,
-      "outputHeight": 508.0
+      "labels": 4,
+      "originalHeight": 433.0,
+      "outputHeight": 433.0
     },
     {
       "source": "public/diagrams/math-phase-one/efficiency-dark.svg",
-      "originalSha256": "c39da126265116a0c1c75251566333c4f2fc63113499201d00abac7959641665",
-      "sourceContentSha256": "c39da126265116a0c1c75251566333c4f2fc63113499201d00abac7959641665",
+      "originalSha256": "a5384451902be81639d7087415c97d76794a7887aba2c9d53c495742eeecb038",
+      "sourceContentSha256": "a5384451902be81639d7087415c97d76794a7887aba2c9d53c495742eeecb038",
       "hashNormalization": "UTF-8 with LF line endings; originalSha256 retains the measured raw bytes",
       "output": "public/diagrams/editorial/native--math-phase-one--efficiency-dark.svg",
       "variant": "mobile",
@@ -1658,14 +1592,14 @@
         "offset": 12
       },
       "yExpansionRows": [],
-      "labels": 5,
-      "originalHeight": 480.0,
-      "outputHeight": 480.0
+      "labels": 4,
+      "originalHeight": 433.0,
+      "outputHeight": 433.0
     },
     {
       "source": "public/diagrams/math-phase-one/efficiency-light.svg",
-      "originalSha256": "be55d2479db2f530f076f52f28cc5302980d9811f6f44977cbfd287fbd794d92",
-      "sourceContentSha256": "be55d2479db2f530f076f52f28cc5302980d9811f6f44977cbfd287fbd794d92",
+      "originalSha256": "c3cad34d24906a848298201dccaf1108ffe4c95fb812a1f89420fefda3058e92",
+      "sourceContentSha256": "c3cad34d24906a848298201dccaf1108ffe4c95fb812a1f89420fefda3058e92",
       "hashNormalization": "UTF-8 with LF line endings; originalSha256 retains the measured raw bytes",
       "output": "public/diagrams/editorial/native--math-phase-one--efficiency-light.svg",
       "variant": "mobile",
@@ -1676,9 +1610,9 @@
         "offset": 12
       },
       "yExpansionRows": [],
-      "labels": 5,
-      "originalHeight": 480.0,
-      "outputHeight": 480.0
+      "labels": 4,
+      "originalHeight": 433.0,
+      "outputHeight": 433.0
     },
     {
       "source": "public/diagrams/math-phase-one/guardrail-dark.svg",
@@ -1736,8 +1670,8 @@
     },
     {
       "source": "public/diagrams/math-phase-one/loss-dark.svg",
-      "originalSha256": "f4bc01c2c35607001cfa795bdd8d52dc8b68d7e10b5d430eba38137c03cbee6f",
-      "sourceContentSha256": "f4bc01c2c35607001cfa795bdd8d52dc8b68d7e10b5d430eba38137c03cbee6f",
+      "originalSha256": "4ccfb7f9cbbd54e7752322d746dfe6560433a1d60a2a331429d46f5e4467639b",
+      "sourceContentSha256": "4ccfb7f9cbbd54e7752322d746dfe6560433a1d60a2a331429d46f5e4467639b",
       "hashNormalization": "UTF-8 with LF line endings; originalSha256 retains the measured raw bytes",
       "output": "public/diagrams/editorial/native--math-phase-one--loss-dark.svg",
       "variant": "mobile",
@@ -1748,14 +1682,14 @@
         "offset": 12
       },
       "yExpansionRows": [],
-      "labels": 5,
-      "originalHeight": 480.0,
-      "outputHeight": 480.0
+      "labels": 4,
+      "originalHeight": 433.0,
+      "outputHeight": 433.0
     },
     {
       "source": "public/diagrams/math-phase-one/loss-light.svg",
-      "originalSha256": "1fa3e0d87295ab07f9865f27d2dbcaf22f9cf8ae00667ee97d2a4829c8c998a2",
-      "sourceContentSha256": "1fa3e0d87295ab07f9865f27d2dbcaf22f9cf8ae00667ee97d2a4829c8c998a2",
+      "originalSha256": "118be28e35a1612e2252b2ae5801144a9531714e2804a271b49bf0f30ccc961b",
+      "sourceContentSha256": "118be28e35a1612e2252b2ae5801144a9531714e2804a271b49bf0f30ccc961b",
       "hashNormalization": "UTF-8 with LF line endings; originalSha256 retains the measured raw bytes",
       "output": "public/diagrams/editorial/native--math-phase-one--loss-light.svg",
       "variant": "mobile",
@@ -1766,14 +1700,14 @@
         "offset": 12
       },
       "yExpansionRows": [],
-      "labels": 5,
-      "originalHeight": 480.0,
-      "outputHeight": 480.0
+      "labels": 4,
+      "originalHeight": 433.0,
+      "outputHeight": 433.0
     },
     {
       "source": "public/diagrams/math-phase-one/search-dark.svg",
-      "originalSha256": "e67b9e173509615614fe19349fbf9c4eec8b97e651a68103b741cdd11e648e05",
-      "sourceContentSha256": "e67b9e173509615614fe19349fbf9c4eec8b97e651a68103b741cdd11e648e05",
+      "originalSha256": "77bb4314b6520db504d357ab7ac16fddd745758288564f81a5c20029d97f6914",
+      "sourceContentSha256": "77bb4314b6520db504d357ab7ac16fddd745758288564f81a5c20029d97f6914",
       "hashNormalization": "UTF-8 with LF line endings; originalSha256 retains the measured raw bytes",
       "output": "public/diagrams/editorial/native--math-phase-one--search-dark.svg",
       "variant": "mobile",
@@ -1784,14 +1718,14 @@
         "offset": 12
       },
       "yExpansionRows": [],
-      "labels": 5,
-      "originalHeight": 480.0,
-      "outputHeight": 480.0
+      "labels": 4,
+      "originalHeight": 433.0,
+      "outputHeight": 433.0
     },
     {
       "source": "public/diagrams/math-phase-one/search-light.svg",
-      "originalSha256": "b2ecffabf78a73f5f1e6d0027c67bd5a4f6e71c87613280661999c6615f97ecc",
-      "sourceContentSha256": "b2ecffabf78a73f5f1e6d0027c67bd5a4f6e71c87613280661999c6615f97ecc",
+      "originalSha256": "192c88077481d64c242e742ecd701c9bf205f9704abfc702e292bd03c3508cce",
+      "sourceContentSha256": "192c88077481d64c242e742ecd701c9bf205f9704abfc702e292bd03c3508cce",
       "hashNormalization": "UTF-8 with LF line endings; originalSha256 retains the measured raw bytes",
       "output": "public/diagrams/editorial/native--math-phase-one--search-light.svg",
       "variant": "mobile",
@@ -1802,14 +1736,14 @@
         "offset": 12
       },
       "yExpansionRows": [],
-      "labels": 5,
-      "originalHeight": 480.0,
-      "outputHeight": 480.0
+      "labels": 4,
+      "originalHeight": 433.0,
+      "outputHeight": 433.0
     },
     {
       "source": "public/diagrams/math-phase-one/truth-dark.svg",
-      "originalSha256": "c490221297324dca27bcdbee8bcd004a039ac5c8c0744d627d6e1f9da6ef8546",
-      "sourceContentSha256": "c490221297324dca27bcdbee8bcd004a039ac5c8c0744d627d6e1f9da6ef8546",
+      "originalSha256": "7b132afa47c070e5d91908bac9ff6c5e44571b5ae62c146462f5b290d775dfe8",
+      "sourceContentSha256": "7b132afa47c070e5d91908bac9ff6c5e44571b5ae62c146462f5b290d775dfe8",
       "hashNormalization": "UTF-8 with LF line endings; originalSha256 retains the measured raw bytes",
       "output": "public/diagrams/editorial/native--math-phase-one--truth-dark.svg",
       "variant": "mobile",
@@ -1820,14 +1754,14 @@
         "offset": 12
       },
       "yExpansionRows": [],
-      "labels": 5,
-      "originalHeight": 480.0,
-      "outputHeight": 480.0
+      "labels": 4,
+      "originalHeight": 433.0,
+      "outputHeight": 433.0
     },
     {
       "source": "public/diagrams/math-phase-one/truth-light.svg",
-      "originalSha256": "80decb3b0e1fa086f7f82d4020b7c44d947483b61d90c0534d09c0a125f2d343",
-      "sourceContentSha256": "80decb3b0e1fa086f7f82d4020b7c44d947483b61d90c0534d09c0a125f2d343",
+      "originalSha256": "f91f18451d2dc5645c4045603e56ca27280f842c0252b8de4a0d2faebd478859",
+      "sourceContentSha256": "f91f18451d2dc5645c4045603e56ca27280f842c0252b8de4a0d2faebd478859",
       "hashNormalization": "UTF-8 with LF line endings; originalSha256 retains the measured raw bytes",
       "output": "public/diagrams/editorial/native--math-phase-one--truth-light.svg",
       "variant": "mobile",
@@ -1838,9 +1772,9 @@
         "offset": 12
       },
       "yExpansionRows": [],
-      "labels": 5,
-      "originalHeight": 480.0,
-      "outputHeight": 480.0
+      "labels": 4,
+      "originalHeight": 433.0,
+      "outputHeight": 433.0
     },
     {
       "source": "public/diagrams/math-phase-three/diffusion-generation-dark.svg",
@@ -1906,8 +1840,8 @@
     },
     {
       "source": "public/diagrams/math-phase-three/diffusion-mask-dark.svg",
-      "originalSha256": "7281c2bae1266dfaa68db73fae6eab886778ba0a0e862db1b7eed6ce68cc015c",
-      "sourceContentSha256": "7281c2bae1266dfaa68db73fae6eab886778ba0a0e862db1b7eed6ce68cc015c",
+      "originalSha256": "2625f0c9597de675e44bcdd12e5040e70daf35e1b8a6629b40a89efcf29de7bb",
+      "sourceContentSha256": "2625f0c9597de675e44bcdd12e5040e70daf35e1b8a6629b40a89efcf29de7bb",
       "hashNormalization": "UTF-8 with LF line endings; originalSha256 retains the measured raw bytes",
       "output": "public/diagrams/editorial/native--math-phase-three--diffusion-mask-dark.svg",
       "variant": "mobile",
@@ -1919,18 +1853,26 @@
       },
       "yExpansionRows": [
         {
-          "y": 485.0,
-          "extra": 28
+          "y": 120.0,
+          "extra": 1.0
+        },
+        {
+          "y": 240.0,
+          "extra": 1.0
+        },
+        {
+          "y": 360.0,
+          "extra": 1.0
         }
       ],
-      "labels": 9,
-      "originalHeight": 500.0,
-      "outputHeight": 528.0
+      "labels": 14,
+      "originalHeight": 408.0,
+      "outputHeight": 411.0
     },
     {
       "source": "public/diagrams/math-phase-three/diffusion-mask-light.svg",
-      "originalSha256": "12ce0577aa3bf45fd7594838a322a5e76235307c61b077eb7768b95b66fab7ee",
-      "sourceContentSha256": "12ce0577aa3bf45fd7594838a322a5e76235307c61b077eb7768b95b66fab7ee",
+      "originalSha256": "eef2b34baa07599a1c01e6d4f26bfeaeebe864a119ce48dc41a9125b0d6a10b1",
+      "sourceContentSha256": "eef2b34baa07599a1c01e6d4f26bfeaeebe864a119ce48dc41a9125b0d6a10b1",
       "hashNormalization": "UTF-8 with LF line endings; originalSha256 retains the measured raw bytes",
       "output": "public/diagrams/editorial/native--math-phase-three--diffusion-mask-light.svg",
       "variant": "mobile",
@@ -1942,18 +1884,26 @@
       },
       "yExpansionRows": [
         {
-          "y": 485.0,
-          "extra": 28
+          "y": 120.0,
+          "extra": 1.0
+        },
+        {
+          "y": 240.0,
+          "extra": 1.0
+        },
+        {
+          "y": 360.0,
+          "extra": 1.0
         }
       ],
-      "labels": 9,
-      "originalHeight": 500.0,
-      "outputHeight": 528.0
+      "labels": 14,
+      "originalHeight": 408.0,
+      "outputHeight": 411.0
     },
     {
       "source": "public/diagrams/math-phase-three/icl-context-dark.svg",
-      "originalSha256": "d775000b3f69b1af281f66baee19be48c70dfc3d8bf5c8521c80cb2fa978c543",
-      "sourceContentSha256": "d775000b3f69b1af281f66baee19be48c70dfc3d8bf5c8521c80cb2fa978c543",
+      "originalSha256": "798b7f04123108e06210d1673eb27bb790652026908761b4dee78fd582ad805a",
+      "sourceContentSha256": "798b7f04123108e06210d1673eb27bb790652026908761b4dee78fd582ad805a",
       "hashNormalization": "UTF-8 with LF line endings; originalSha256 retains the measured raw bytes",
       "output": "public/diagrams/editorial/native--math-phase-three--icl-context-dark.svg",
       "variant": "mobile",
@@ -1963,20 +1913,15 @@
         "scale": 0.6166666666666667,
         "offset": 12
       },
-      "yExpansionRows": [
-        {
-          "y": 635.0,
-          "extra": 28
-        }
-      ],
-      "labels": 11,
-      "originalHeight": 650.0,
-      "outputHeight": 678.0
+      "yExpansionRows": [],
+      "labels": 10,
+      "originalHeight": 605.0,
+      "outputHeight": 605.0
     },
     {
       "source": "public/diagrams/math-phase-three/icl-context-light.svg",
-      "originalSha256": "59cdd1538fcb511231bf13df2fe872c5ce20d60b6f9e6ce2b7a57b4b081edf04",
-      "sourceContentSha256": "59cdd1538fcb511231bf13df2fe872c5ce20d60b6f9e6ce2b7a57b4b081edf04",
+      "originalSha256": "b53bf162b25205c7d044b3cf64ee0acf2548c7b48d5bc9369ce2c6eeef621d62",
+      "sourceContentSha256": "b53bf162b25205c7d044b3cf64ee0acf2548c7b48d5bc9369ce2c6eeef621d62",
       "hashNormalization": "UTF-8 with LF line endings; originalSha256 retains the measured raw bytes",
       "output": "public/diagrams/editorial/native--math-phase-three--icl-context-light.svg",
       "variant": "mobile",
@@ -1986,20 +1931,15 @@
         "scale": 0.6166666666666667,
         "offset": 12
       },
-      "yExpansionRows": [
-        {
-          "y": 635.0,
-          "extra": 28
-        }
-      ],
-      "labels": 11,
-      "originalHeight": 650.0,
-      "outputHeight": 678.0
+      "yExpansionRows": [],
+      "labels": 10,
+      "originalHeight": 605.0,
+      "outputHeight": 605.0
     },
     {
       "source": "public/diagrams/math-phase-three/icl-posterior-dark.svg",
-      "originalSha256": "cf31c26a71ededb12c0be4037e1e475a7fa152c2a79088a496367bda6a2aa68e",
-      "sourceContentSha256": "cf31c26a71ededb12c0be4037e1e475a7fa152c2a79088a496367bda6a2aa68e",
+      "originalSha256": "c27b9bf3b472a8ac445be14b62fe0b8030c39147f73c48175ae2e70edbfcc820",
+      "sourceContentSha256": "c27b9bf3b472a8ac445be14b62fe0b8030c39147f73c48175ae2e70edbfcc820",
       "hashNormalization": "UTF-8 with LF line endings; originalSha256 retains the measured raw bytes",
       "output": "public/diagrams/editorial/native--math-phase-three--icl-posterior-dark.svg",
       "variant": "mobile",
@@ -2009,20 +1949,15 @@
         "scale": 0.6166666666666667,
         "offset": 12
       },
-      "yExpansionRows": [
-        {
-          "y": 485.0,
-          "extra": 28
-        }
-      ],
-      "labels": 7,
-      "originalHeight": 500.0,
-      "outputHeight": 528.0
+      "yExpansionRows": [],
+      "labels": 6,
+      "originalHeight": 421.0,
+      "outputHeight": 421.0
     },
     {
       "source": "public/diagrams/math-phase-three/icl-posterior-light.svg",
-      "originalSha256": "98bfaa2365e7a224c7e969d8dc867aadfc750be8b99994c6a8fbda43ab592b66",
-      "sourceContentSha256": "98bfaa2365e7a224c7e969d8dc867aadfc750be8b99994c6a8fbda43ab592b66",
+      "originalSha256": "1f5745d897f8b6b653da40f4c9b921e8018529b7a579526de890adaf0ccb69e1",
+      "sourceContentSha256": "1f5745d897f8b6b653da40f4c9b921e8018529b7a579526de890adaf0ccb69e1",
       "hashNormalization": "UTF-8 with LF line endings; originalSha256 retains the measured raw bytes",
       "output": "public/diagrams/editorial/native--math-phase-three--icl-posterior-light.svg",
       "variant": "mobile",
@@ -2032,20 +1967,15 @@
         "scale": 0.6166666666666667,
         "offset": 12
       },
-      "yExpansionRows": [
-        {
-          "y": 485.0,
-          "extra": 28
-        }
-      ],
-      "labels": 7,
-      "originalHeight": 500.0,
-      "outputHeight": 528.0
+      "yExpansionRows": [],
+      "labels": 6,
+      "originalHeight": 421.0,
+      "outputHeight": 421.0
     },
     {
       "source": "public/diagrams/math-phase-three/moe-load-dark.svg",
-      "originalSha256": "a4ea70f9a4d759bd313896bfa4ddaa164a795b6ac42062eb2e3563eae561433b",
-      "sourceContentSha256": "a4ea70f9a4d759bd313896bfa4ddaa164a795b6ac42062eb2e3563eae561433b",
+      "originalSha256": "c3fa146f922edc472a92e82f03dd26325da637201a70788639251a5102d2e9da",
+      "sourceContentSha256": "c3fa146f922edc472a92e82f03dd26325da637201a70788639251a5102d2e9da",
       "hashNormalization": "UTF-8 with LF line endings; originalSha256 retains the measured raw bytes",
       "output": "public/diagrams/editorial/native--math-phase-three--moe-load-dark.svg",
       "variant": "mobile",
@@ -2055,20 +1985,15 @@
         "scale": 0.6166666666666667,
         "offset": 12
       },
-      "yExpansionRows": [
-        {
-          "y": 485.0,
-          "extra": 28
-        }
-      ],
-      "labels": 11,
-      "originalHeight": 500.0,
-      "outputHeight": 528.0
+      "yExpansionRows": [],
+      "labels": 10,
+      "originalHeight": 431.0,
+      "outputHeight": 431.0
     },
     {
       "source": "public/diagrams/math-phase-three/moe-load-light.svg",
-      "originalSha256": "53f919b241b4940f6ecf28a2e7450bdcd69826661e40d5e907f985593f46f1e3",
-      "sourceContentSha256": "53f919b241b4940f6ecf28a2e7450bdcd69826661e40d5e907f985593f46f1e3",
+      "originalSha256": "c828d88327e8146e91d3cd25dd471f0b08679b151766057a0e971278beb848cd",
+      "sourceContentSha256": "c828d88327e8146e91d3cd25dd471f0b08679b151766057a0e971278beb848cd",
       "hashNormalization": "UTF-8 with LF line endings; originalSha256 retains the measured raw bytes",
       "output": "public/diagrams/editorial/native--math-phase-three--moe-load-light.svg",
       "variant": "mobile",
@@ -2078,15 +2003,10 @@
         "scale": 0.6166666666666667,
         "offset": 12
       },
-      "yExpansionRows": [
-        {
-          "y": 485.0,
-          "extra": 28
-        }
-      ],
-      "labels": 11,
-      "originalHeight": 500.0,
-      "outputHeight": 528.0
+      "yExpansionRows": [],
+      "labels": 10,
+      "originalHeight": 431.0,
+      "outputHeight": 431.0
     },
     {
       "source": "public/diagrams/math-phase-three/moe-routing-dark.svg",
@@ -2168,8 +2088,8 @@
     },
     {
       "source": "public/diagrams/math-phase-three/ssm-memory-dark.svg",
-      "originalSha256": "77b99def1dea9dd71537e4591ff288033cc3dd766c040688096d78c56c157eb2",
-      "sourceContentSha256": "77b99def1dea9dd71537e4591ff288033cc3dd766c040688096d78c56c157eb2",
+      "originalSha256": "74684b9ece7c6c94162799b439b9a499d76bf2f4704d5af5cdbb07a3d83c4bb1",
+      "sourceContentSha256": "74684b9ece7c6c94162799b439b9a499d76bf2f4704d5af5cdbb07a3d83c4bb1",
       "hashNormalization": "UTF-8 with LF line endings; originalSha256 retains the measured raw bytes",
       "output": "public/diagrams/editorial/native--math-phase-three--ssm-memory-dark.svg",
       "variant": "mobile",
@@ -2193,14 +2113,14 @@
           "extra": 28
         }
       ],
-      "labels": 6,
+      "labels": 7,
       "originalHeight": 500.0,
       "outputHeight": 557.0
     },
     {
       "source": "public/diagrams/math-phase-three/ssm-memory-light.svg",
-      "originalSha256": "52ae737982a536086e82495dbdeb8cb2736e45ac39955ef789b911c81f07d6c2",
-      "sourceContentSha256": "52ae737982a536086e82495dbdeb8cb2736e45ac39955ef789b911c81f07d6c2",
+      "originalSha256": "b7de1fe899c4138ef72a0dd877ecd0bb52e344d2d95e6f1c5e9a45bbf8b74be8",
+      "sourceContentSha256": "b7de1fe899c4138ef72a0dd877ecd0bb52e344d2d95e6f1c5e9a45bbf8b74be8",
       "hashNormalization": "UTF-8 with LF line endings; originalSha256 retains the measured raw bytes",
       "output": "public/diagrams/editorial/native--math-phase-three--ssm-memory-light.svg",
       "variant": "mobile",
@@ -2224,14 +2144,14 @@
           "extra": 28
         }
       ],
-      "labels": 6,
+      "labels": 7,
       "originalHeight": 500.0,
       "outputHeight": 557.0
     },
     {
       "source": "public/diagrams/math-phase-three/ssm-structure-dark.svg",
-      "originalSha256": "39785205ab17340f7f22029f112148700f1fa7ab568f0feab96db615862d106e",
-      "sourceContentSha256": "39785205ab17340f7f22029f112148700f1fa7ab568f0feab96db615862d106e",
+      "originalSha256": "115b6b5561502a35a57c8f50ed4013877b5fd67d0b6e82d57e450b7cbe800c1c",
+      "sourceContentSha256": "115b6b5561502a35a57c8f50ed4013877b5fd67d0b6e82d57e450b7cbe800c1c",
       "hashNormalization": "UTF-8 with LF line endings; originalSha256 retains the measured raw bytes",
       "output": "public/diagrams/editorial/native--math-phase-three--ssm-structure-dark.svg",
       "variant": "mobile",
@@ -2253,20 +2173,16 @@
         {
           "y": 345.0,
           "extra": 28
-        },
-        {
-          "y": 635.0,
-          "extra": 28
         }
       ],
-      "labels": 12,
-      "originalHeight": 650.0,
-      "outputHeight": 762.0
+      "labels": 11,
+      "originalHeight": 608.0,
+      "outputHeight": 692.0
     },
     {
       "source": "public/diagrams/math-phase-three/ssm-structure-light.svg",
-      "originalSha256": "3e4a9263b275b6a7b72e4f9489d6c4884e412704ac7c3cbc1024c3f9355fcfd4",
-      "sourceContentSha256": "3e4a9263b275b6a7b72e4f9489d6c4884e412704ac7c3cbc1024c3f9355fcfd4",
+      "originalSha256": "a5f4960eee958ebf75de6cbf2f8f9362a1bfe2bd97ae36e1c341fc4aaa05b1c9",
+      "sourceContentSha256": "a5f4960eee958ebf75de6cbf2f8f9362a1bfe2bd97ae36e1c341fc4aaa05b1c9",
       "hashNormalization": "UTF-8 with LF line endings; originalSha256 retains the measured raw bytes",
       "output": "public/diagrams/editorial/native--math-phase-three--ssm-structure-light.svg",
       "variant": "mobile",
@@ -2288,20 +2204,16 @@
         {
           "y": 345.0,
           "extra": 28
-        },
-        {
-          "y": 635.0,
-          "extra": 28
         }
       ],
-      "labels": 12,
-      "originalHeight": 650.0,
-      "outputHeight": 762.0
+      "labels": 11,
+      "originalHeight": 608.0,
+      "outputHeight": 692.0
     },
     {
       "source": "public/diagrams/math-phase-two/policy-clip-dark.svg",
-      "originalSha256": "d7a0a99827d48cb23c50d36ae5da1f8e3f38a8164d4f748e88814da3938e7069",
-      "sourceContentSha256": "d7a0a99827d48cb23c50d36ae5da1f8e3f38a8164d4f748e88814da3938e7069",
+      "originalSha256": "5512bebc2efb07e71fda71b1ee9a209bb87e46dc21832edb25aa6fa1f02d4003",
+      "sourceContentSha256": "5512bebc2efb07e71fda71b1ee9a209bb87e46dc21832edb25aa6fa1f02d4003",
       "hashNormalization": "UTF-8 with LF line endings; originalSha256 retains the measured raw bytes",
       "output": "public/diagrams/editorial/native--math-phase-two--policy-clip-dark.svg",
       "variant": "mobile",
@@ -2312,14 +2224,14 @@
         "offset": 12
       },
       "yExpansionRows": [],
-      "labels": 10,
+      "labels": 11,
       "originalHeight": 520.0,
       "outputHeight": 520.0
     },
     {
       "source": "public/diagrams/math-phase-two/policy-clip-light.svg",
-      "originalSha256": "e5ac8e7cd5d9ad231abbfba998a36ea58dd34671a464f670919dfe188acbbcc2",
-      "sourceContentSha256": "e5ac8e7cd5d9ad231abbfba998a36ea58dd34671a464f670919dfe188acbbcc2",
+      "originalSha256": "20831e1a704c4f9791771316a6007bdcc3dac51ed3357581f5ebf9b2a4e7cbba",
+      "sourceContentSha256": "20831e1a704c4f9791771316a6007bdcc3dac51ed3357581f5ebf9b2a4e7cbba",
       "hashNormalization": "UTF-8 with LF line endings; originalSha256 retains the measured raw bytes",
       "output": "public/diagrams/editorial/native--math-phase-two--policy-clip-light.svg",
       "variant": "mobile",
@@ -2330,7 +2242,7 @@
         "offset": 12
       },
       "yExpansionRows": [],
-      "labels": 10,
+      "labels": 11,
       "originalHeight": 520.0,
       "outputHeight": 520.0
     },

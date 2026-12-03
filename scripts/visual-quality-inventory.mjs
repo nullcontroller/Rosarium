@@ -1,0 +1,16 @@
+import fs from'node:fs';import path from'node:path';import{load}from'cheerio';import YAML from'yaml';
+const baseline=path.resolve('../review-artifacts/editorial-integration-all-20261203/normal-site-r3');
+const walk=p=>fs.readdirSync(p,{withFileTypes:true}).flatMap(e=>e.isDirectory()?walk(path.join(p,e.name)):[path.join(p,e.name)]);
+const sourceFiles=walk('src/content').filter(p=>p.endsWith('.md'));
+const sources=sourceFiles.map(file=>{const text=fs.readFileSync(file,'utf8').replaceAll('\r\n','\n'),match=text.match(/^---\n([\s\S]*?)\n---/);return{file:file.replaceAll('\\','/'),text,data:YAML.parse(match[1])};}).filter(r=>r.data.public!==false&&r.data.status!=='draft');
+const pages=[],visuals=[],fences=[];
+for(const file of walk(baseline).filter(f=>f.endsWith('.html'))){const rel=path.relative(baseline,file).replaceAll('\\','/');const route=rel==='index.html'?'/':rel.endsWith('/index.html')?'/'+rel.slice(0,-10):'/'+rel;const $=load(fs.readFileSync(file));const canonical=$('link[rel="canonical"]').attr('href');if(!$('main').length||!canonical||new URL(canonical).pathname!==route)continue;
+ const source=sources.find(r=>'/'+r.file.slice('src/content/'.length,-3)+'/'===route);
+ const page={route,title:$('main h1').first().text().trim(),file:rel,source:source?.file??null,lifecycle:source?.data.lifecycle??'utility',visuals:[]};
+ const selected=$('main figure,main [data-case-diagram],main [data-support-dx-diagram],main [data-specification-workflow],main img,main svg,main pre').toArray();
+ for(const node of selected){const e=$(node);if(e.parents('figure,[data-case-diagram],[data-support-dx-diagram],[data-specification-workflow]').length)continue;const kind=node.tagName==='pre'?'code-block':node.tagName==='img'?'image':node.tagName==='svg'?'inline-svg':'diagram';const row={id:`${route}::${page.visuals.length+1}`,route,kind,anchor:e.attr('id')??null,classes:e.attr('class')??'',caption:e.find('figcaption').text().trim(),text:e.text().trim(),assets:[...(e.is('img')?[e.attr('src')]:e.find('img').toArray().map(i=>$(i).attr('src')))].filter(Boolean),precedingHeading:e.prevAll('h1,h2,h3,h4').first().text().trim(),baselineOuterHtml:e.toString()};visuals.push(row);page.visuals.push(row.id);}
+ pages.push(page);
+}
+for(const row of sources){let index=0;for(const m of row.text.matchAll(/^(`{3,}|~{3,})([^\n]*)\n([\s\S]*?)^\1\s*$/gm)){const lang=m[2].trim(),body=m[3].trimEnd();const pseudo=/[─━│┃┌┐└┘├┤┬┴┼┏┓┗┛╔╗╚╝↑↓←→↔⇒⇔]/u.test(body)||/^\s*\[[^\n]+\]\s*(?:--?>|$)/m.test(body)||/\n\s*[|+]\s*\n/.test(body);fences.push({id:row.file+'::'+(++index),source:row.file,lifecycle:row.data.lifecycle??'active',line:row.text.slice(0,m.index).split('\n').length,language:lang,body,candidate:pseudo,classification:null});}}
+fs.mkdirSync('docs/visual-quality',{recursive:true});fs.writeFileSync('docs/visual-quality/inventory.json',JSON.stringify({baseline:'4387eae701921f41cc55e3e293960ae4ab637ceb',scope:'All self-canonical public primary pages including historical content; compatibility aliases are separately link-verified',pages,visuals,fences},null,2)+'\n');
+console.log({pages:pages.length,visuals:visuals.length,kinds:Object.fromEntries([...new Set(visuals.map(r=>r.kind))].map(k=>[k,visuals.filter(r=>r.kind===k).length])),fences:fences.length,candidates:fences.filter(r=>r.candidate).length});

@@ -3,6 +3,18 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { load } from 'cheerio';
 
+test('code-generation branches retain distinct tool and candidate paths', () => {
+  for(const theme of ['light','dark']){
+    const $=load(fs.readFileSync(`public/diagrams/editorial/software-engineering--code-generation-models-1-narrow-${theme}.svg`,'utf8'),{xmlMode:true});
+    const center=id=>{const r=$(`[data-node="${id}"] rect`);return Number(r.attr('x'))+Number(r.attr('width'))/2;};
+    assert.equal(center('E'),center('H'),'candidate goes to build/test/review');
+    assert.equal(center('F'),center('G'),'tool execution goes to new evidence');
+    for(const x of [center('E'),center('F')])assert.equal($(`path[d="M${x},516 V546 H${x} V577"][marker-end]`).length,1);
+    assert.equal($('path[d="M81,652 V682 H160 V713"][marker-end]').length,1,'build/test/review reaches acceptance');
+    assert($('desc').text().includes('F→G'));assert($('desc').text().includes('E→H'));
+  }
+});
+
 test('narrow editorial graphs preserve the source states and all transitions', () => {
   const audits=JSON.parse(fs.readFileSync('docs/visual-editorial/graph-reflow-integrity.json'));
   const variants=JSON.parse(fs.readFileSync('src/data/editorial-responsive-diagrams.json'));

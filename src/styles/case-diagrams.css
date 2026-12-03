@@ -186,7 +186,7 @@
 }
 .case-diagram .case-action-mark {
   fill: var(--accent);
-  font-size: 17px;
+  font-size: 8px;
   font-weight: 700;
 }
 .case-diagram [aria-pressed="true"] .case-action-mark {
@@ -258,3 +258,9 @@
   .support-explanation .support-branch-connector span { top: 0; height: 2rem; display: flex; align-items: end; }
   .support-explanation .support-branch-connector span::before { content: ""; position: absolute; top: 0; height: 1rem; left: 50%; border-left: 1px solid var(--accent); }
 }
+
+/* Wide flows use their existing reflowed layout instead of shrinking labels. */
+.case-diagram[data-wide-flow] .case-layout-desktop { display:none; }
+.case-diagram[data-wide-flow] .case-layout-mobile { display:block; }
+
+.case-diagram .case-selected-mark {font-size:8px;}

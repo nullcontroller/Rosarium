@@ -1,0 +1,14 @@
+[
+  {
+    "asset": "public/diagrams/editorial/software-engineering--code-generation-models-1-narrow-light.svg",
+    "issue": "F→GとE→Hの横線が同じ高さで重なり、接続先を読み違える",
+    "correction": "G/Hの左右位置を交換しF→G・E→Hを各縦列へ分離。H→Iを追従",
+    "statesAndTransitionsPreserved": true
+  },
+  {
+    "asset": "public/diagrams/editorial/software-engineering--code-generation-models-1-narrow-dark.svg",
+    "issue": "F→GとE→Hの横線が同じ高さで重なり、接続先を読み違える",
+    "correction": "G/Hの左右位置を交換しF→G・E→Hを各縦列へ分離。H→Iを追従",
+    "statesAndTransitionsPreserved": true
+  }
+]

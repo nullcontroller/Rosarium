@@ -3,18 +3,25 @@ Derived from the earlier reflow utility, with affine curve/bar checks and ellips
 Unresolved mathematical geometry is reported for dedicated editing, never silently accepted.
 """
 from pathlib import Path
-import xml.etree.ElementTree as E,re,json,hashlib
+import xml.etree.ElementTree as E,re,json,hashlib,subprocess
 NS='http://www.w3.org/2000/svg';E.register_namespace('',NS)
 OUT=Path('public/diagrams/editorial');OUT.mkdir(parents=True,exist_ok=True)
-manifest={};audit=[];errors=[]
+manifest={};audit=[];errors=[];token_lookup={}
 def tag(e): return e.tag.rsplit('}',1)[-1]
 def num(v):return float(v)
 def fmt(v):return format(float(v), '.3f').rstrip('0').rstrip('.') if v else '0'
 def wrap(s,budget):
  lines=[];line='';length=0
- for c in s:
-  n=.56 if ord(c)<128 else 1
-  if line and length+n>budget:lines.append(line);line='';length=0
+ # Keep short technical acronyms (OSS, LLM, FFN) together on narrow screens.
+ tokens=token_lookup.get(s) or re.findall(r'[A-Z]{2,4}|[+−-]?\d+(?:\.\d+)?|[A-Za-z][⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻½⁄₀-₉]+|.',s)
+ closing='、。，．）)]}〉》」』】％%'
+ for i,c in enumerate(tokens):
+  n=sum(.56 if ord(ch)<128 else 1 for ch in c)
+  reserve=0
+  for following in tokens[i+1:]:
+   if following not in closing:break
+   reserve+=sum(.56 if ord(ch)<128 else 1 for ch in following)
+  if line and length+n+reserve>budget and c not in closing:lines.append(line);line='';length=0
   line+=c;length+=n
  if line:lines.append(line)
  return lines
@@ -24,6 +31,10 @@ for row in json.loads(Path('docs/visual-editorial/article-evaluations.json').rea
  if not row['source'].endswith('.md'):continue
  raw=Path(row['source']).read_text(encoding='utf-8')
  selected.update(Path('public'+s) for s in re.findall(r'src="(?:/Rosarium)?(/diagrams/(?!static/|editorial/)[^" ]+\.svg)"',raw))
+# Use the same built-in Japanese word boundaries as the interactive SVG renderer.
+labels=sorted({''.join(t.itertext()) for p in selected for t in E.fromstring(p.read_text(encoding='utf-8')).findall('.//{'+NS+'}text')})
+segmented=subprocess.run(['node','scripts/segment-visual-labels.mjs'],input=json.dumps(labels,ensure_ascii=False),capture_output=True,text=True,encoding='utf-8',check=True)
+token_lookup=dict(zip(labels,json.loads(segmented.stdout)))
 for p in sorted(selected):
  try:
   folder=p.parent.name
@@ -94,10 +105,24 @@ for p in sorted(selected):
      assert max(Y(v[k+1])-v[k+1] for k in range(0,len(v),2))-min(Y(v[k+1])-v[k+1] for k in range(0,len(v),2))<.01,(p,'Plot requires manual affine layout')
      a['points']=' '.join(fmt(X(v[k]))+','+fmt(Y(v[k+1])) for k in range(0,len(v),2))
     for child in e:geometry(child,inside_defs)
+   # Folded-page glyphs are icons, not containers: keep their aspect ratio around the MD label.
+   document_icons=[]
+   if folder=='spec-reference':
+    for icon in root.findall('.//{'+NS+'}path'):
+     m=re.match(r'^M([0-9.]+) ([0-9.]+)h30l12 12v42h-42z',icon.get('d',''))
+     if m:
+      ix,iy=map(float,m.groups())
+      labels=[e for e,x,y,font,lines in layout if ''.join(e.itertext())=='MD' and abs(x-(ix+21))<.01 and abs(y-(iy+34))<.01]
+      assert len(labels)==1,(p,'Document icon must bind to exactly one MD label')
+      document_icons.append((icon,labels[0]))
    for child in root:geometry(child)
    for e,x,y,font,lines in layout:
     e.text=None;e.set('x',fmt(X(x)));e.set('y',fmt(Y(y)));e.set('font-size',str(font));e.set('style',(e.get('style','').rstrip(';')+';' if e.get('style') else '')+f'font-size:{font}px')
     for j,line in enumerate(lines):E.SubElement(e,'{'+NS+'}tspan',{'x':fmt(X(x)),'dy':str(28 if j else 0)}).text=line
+   for icon,label in document_icons:
+    cx=float(label.get('x'));cy=float(label.get('y'));left=cx-16;top=cy-27
+    icon.set('d',f'M{fmt(left)} {fmt(top)}h23l9 9v32h-32z M{fmt(left+23)} {fmt(top)}v9h9')
+    icon.set('data-native-document-icon','32x41')
    height=Y(H);root.set('viewBox',f'0 0 {target_width} {fmt(height)}');root.set('width',str(target_width));root.set('height',fmt(height))
    target=OUT/('native--'+folder+'--'+p.name);target.write_text(E.tostring(root,encoding='unicode'),encoding='utf8')
    key='/diagrams/'+folder+'/'+p.name;manifest[key]={'src':'/diagrams/editorial/'+target.name,'width':320,'height':height}

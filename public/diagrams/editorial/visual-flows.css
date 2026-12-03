@@ -1,0 +1,43 @@
+/* Explanatory flows reflow as text, retaining order without a horizontal canvas. */
+.visual-flow {
+  list-style:none;
+  display:flex;
+  flex-direction:column;
+  align-items:stretch;
+  gap:1.5rem;
+  margin:1.25rem auto;
+  padding:0;
+  max-width:34rem;
+}
+.visual-flow > li {
+  position:relative;
+  margin:0;
+  padding:.55rem .8rem;
+  border:1px solid var(--line);
+  border-radius:4px;
+  text-align:center;
+  overflow-wrap:anywhere;
+  white-space:pre-line;
+}
+.visual-flow > li + li::before {
+  content:"";
+  position:absolute;
+  top:-1.5rem;
+  left:50%;
+  height:1.45rem;
+  border-left:1px solid var(--accent);
+}
+.visual-flow > li + li::after {
+  content:"";
+  position:absolute;
+  top:-.42rem;
+  left:calc(50% - .2rem);
+  width:.4rem;
+  height:.4rem;
+  border-right:1px solid var(--accent);
+  border-bottom:1px solid var(--accent);
+  transform:rotate(45deg);
+}
+.visual-correspondence { min-width:0; margin:1.25rem 0; }
+.visual-correspondence table { width:100%; table-layout:fixed; }
+.visual-correspondence th,.visual-correspondence td { overflow-wrap:anywhere; white-space:normal; }

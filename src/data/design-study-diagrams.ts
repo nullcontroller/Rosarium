@@ -27,7 +27,10 @@ function stateLayouts(): NonNullable<CaseDiagramModel["layouts"]> {
     const pairs = [["pending", "running"], ["running", "complete"], ["running", "error"], ["complete", "review"], ["error", "retry"], ["review", "approved"], ["approved", "indexed"]] as const;
     const edges = Object.fromEntries(pairs.map(([from, to]) => {
       const a = nodes[from], b = nodes[to], mid = (a.y + h + b.y) / 2;
-      return [`${from}:${to}`, { path: `M${a.x + w / 2} ${a.y + h}V${mid}H${b.x + w / 2}V${b.y}`, x: from === "running" ? b.x + w / 2 : a.x + w / 2, y: mid - 3 }];
+      const labelX = from === "review"
+        ? (a.x + b.x + w) / 2
+        : from === "running" ? b.x + w / 2 : a.x + w / 2;
+      return [`${from}:${to}`, { path: `M${a.x + w / 2} ${a.y + h}V${mid}H${b.x + w / 2}V${b.y}`, x: labelX, y: mid - 3 }];
     }));
     edges["retry:pending"] = { path: `M${right + w} ${nodes.retry.y + h / 2}H${width - 6}V${18 + h / 2}H${center + w}`, x: width - 25, y: 18 + h + 10 };
     return { width, height: nodes.indexed.y + h + 18, nodes, edges };

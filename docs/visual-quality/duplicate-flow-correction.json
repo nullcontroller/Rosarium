@@ -1,0 +1,15 @@
+{
+  "diagram": "maintenance-error-points",
+  "page": "/cases/three-ai-maintenance/cryptography-and-failure-modes/",
+  "finding": "正常フローと同じノード名だけでは異常系の図として区別できなかった。",
+  "change": "図のラベルだけを本文・既存詳細説明に記載された失敗位置と影響へ変更。",
+  "preserved": [
+    "node ids",
+    "detail headings and anchors",
+    "descriptions",
+    "edge topology",
+    "canonical Markdown",
+    "facts"
+  ],
+  "scope": "変更前の検討対象リスク。事故の実績を追加しない。"
+}

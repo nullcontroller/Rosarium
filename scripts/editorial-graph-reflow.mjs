@@ -44,6 +44,11 @@ for (const asset of assets) {
   const ranks=Object.fromEntries(nodes.map(n=>[n.id,0]));
   for(let k=0;k<nodes.length;k++)edges.forEach((e,i)=>{if(!back.has(i))ranks[e.to]=Math.max(ranks[e.to],ranks[e.from]+1);});
   const layers=[];for(const n of nodes)(layers[ranks[n.id]]??=[]).push(n);
+  // Keep each branch above its own successor; crossed shared buses obscure ownership.
+  if(asset.endsWith('software-engineering--code-generation-models-1-light.svg')){
+    const row=layers.find(r=>r?.length===2 && r.some(n=>n.id==='G') && r.some(n=>n.id==='H'));
+    assert(row);row.sort((a,b)=>['H','G'].indexOf(a.id)-['H','G'].indexOf(b.id));
+  }
   if(layers.some(row => row && row.length > 3)) continue;
   const positions={}, width=320,margin=8,gap=12;let y=22;
   for(const row of layers.filter(Boolean)){

@@ -1,0 +1,440 @@
+[
+  {
+    "label": "OSS｜通信ライブラリ",
+    "assets": [
+      "/diagrams/investigation/architecture-light.svg",
+      "/diagrams/editorial/native--investigation--architecture-light.svg",
+      "/diagrams/investigation/architecture-dark.svg",
+      "/diagrams/editorial/native--investigation--architecture-dark.svg"
+    ],
+    "classification": "維持：一般的な略語・製品名・数学表記",
+    "reason": "日本語の説明と組み合わせた標準的な専門表記。固有名称・略語・関数・計算量・説明用入力文字列の意味を保全する。"
+  },
+  {
+    "label": "OSS更新と既存実装の",
+    "assets": [
+      "/diagrams/investigation/swimlanes-light.svg",
+      "/diagrams/investigation/swimlanes-dark.svg"
+    ],
+    "classification": "維持：一般的な略語・製品名・数学表記",
+    "reason": "日本語の説明と組み合わせた標準的な専門表記。固有名称・略語・関数・計算量・説明用入力文字列の意味を保全する。"
+  },
+  {
+    "label": "更新前のOSS",
+    "assets": [
+      "/diagrams/investigation/variable-management-light.svg",
+      "/diagrams/editorial/native--investigation--variable-management-light.svg",
+      "/diagrams/investigation/variable-management-dark.svg",
+      "/diagrams/editorial/native--investigation--variable-management-dark.svg"
+    ],
+    "classification": "維持：一般的な略語・製品名・数学表記",
+    "reason": "日本語の説明と組み合わせた標準的な専門表記。固有名称・略語・関数・計算量・説明用入力文字列の意味を保全する。"
+  },
+  {
+    "label": "更新後のOSS",
+    "assets": [
+      "/diagrams/investigation/variable-management-light.svg",
+      "/diagrams/editorial/native--investigation--variable-management-light.svg",
+      "/diagrams/investigation/variable-management-dark.svg",
+      "/diagrams/editorial/native--investigation--variable-management-dark.svg"
+    ],
+    "classification": "維持：一般的な略語・製品名・数学表記",
+    "reason": "日本語の説明と組み合わせた標準的な専門表記。固有名称・略語・関数・計算量・説明用入力文字列の意味を保全する。"
+  },
+  {
+    "label": "正常条件のOSS版",
+    "assets": [
+      "/diagrams/investigation/version-diff-light.svg",
+      "/diagrams/editorial/native--investigation--version-diff-light.svg",
+      "/diagrams/investigation/version-diff-dark.svg",
+      "/diagrams/editorial/native--investigation--version-diff-dark.svg"
+    ],
+    "classification": "維持：一般的な略語・製品名・数学表記",
+    "reason": "日本語の説明と組み合わせた標準的な専門表記。固有名称・略語・関数・計算量・説明用入力文字列の意味を保全する。"
+  },
+  {
+    "label": "異常条件のOSS版",
+    "assets": [
+      "/diagrams/investigation/version-diff-light.svg",
+      "/diagrams/editorial/native--investigation--version-diff-light.svg",
+      "/diagrams/investigation/version-diff-dark.svg",
+      "/diagrams/editorial/native--investigation--version-diff-dark.svg"
+    ],
+    "classification": "維持：一般的な略語・製品名・数学表記",
+    "reason": "日本語の説明と組み合わせた標準的な専門表記。固有名称・略語・関数・計算量・説明用入力文字列の意味を保全する。"
+  },
+  {
+    "label": "OSS更新・対象処理との対応を優先",
+    "assets": [
+      "/diagrams/investigation/version-diff-light.svg",
+      "/diagrams/editorial/native--investigation--version-diff-light.svg",
+      "/diagrams/investigation/version-diff-dark.svg",
+      "/diagrams/editorial/native--investigation--version-diff-dark.svg"
+    ],
+    "classification": "維持：一般的な略語・製品名・数学表記",
+    "reason": "日本語の説明と組み合わせた標準的な専門表記。固有名称・略語・関数・計算量・説明用入力文字列の意味を保全する。"
+  },
+  {
+    "label": "Windows / Android",
+    "assets": [
+      "/diagrams/editorial/asset-local-boundary-wide-light.svg",
+      "/diagrams/editorial/asset-local-boundary-wide-dark.svg",
+      "/diagrams/editorial/asset-local-boundary-narrow-light.svg",
+      "/diagrams/editorial/asset-local-boundary-narrow-dark.svg"
+    ],
+    "classification": "維持：一般的な略語・製品名・数学表記",
+    "reason": "日本語の説明と組み合わせた標準的な専門表記。固有名称・略語・関数・計算量・説明用入力文字列の意味を保全する。"
+  },
+  {
+    "label": "ブラウザー・PWA",
+    "assets": [
+      "/diagrams/editorial/asset-local-boundary-wide-light.svg",
+      "/diagrams/editorial/asset-local-boundary-wide-dark.svg",
+      "/diagrams/editorial/asset-local-boundary-narrow-light.svg",
+      "/diagrams/editorial/asset-local-boundary-narrow-dark.svg"
+    ],
+    "classification": "維持：一般的な略語・製品名・数学表記",
+    "reason": "日本語の説明と組み合わせた標準的な専門表記。固有名称・略語・関数・計算量・説明用入力文字列の意味を保全する。"
+  },
+  {
+    "label": "Tailscale",
+    "assets": [
+      "/diagrams/editorial/asset-local-boundary-wide-light.svg",
+      "/diagrams/editorial/asset-local-boundary-wide-dark.svg",
+      "/diagrams/editorial/asset-local-boundary-narrow-light.svg",
+      "/diagrams/editorial/asset-local-boundary-narrow-dark.svg"
+    ],
+    "classification": "維持：一般的な略語・製品名・数学表記",
+    "reason": "日本語の説明と組み合わせた標準的な専門表記。固有名称・略語・関数・計算量・説明用入力文字列の意味を保全する。"
+  },
+  {
+    "label": "Windows PC",
+    "assets": [
+      "/diagrams/editorial/asset-local-boundary-wide-light.svg",
+      "/diagrams/editorial/asset-local-boundary-wide-dark.svg",
+      "/diagrams/editorial/asset-local-boundary-narrow-light.svg",
+      "/diagrams/editorial/asset-local-boundary-narrow-dark.svg"
+    ],
+    "classification": "維持：一般的な略語・製品名・数学表記",
+    "reason": "日本語の説明と組み合わせた標準的な専門表記。固有名称・略語・関数・計算量・説明用入力文字列の意味を保全する。"
+  },
+  {
+    "label": "外付けHDD",
+    "assets": [
+      "/diagrams/editorial/asset-local-boundary-wide-light.svg",
+      "/diagrams/editorial/asset-local-boundary-wide-dark.svg",
+      "/diagrams/editorial/asset-local-boundary-narrow-light.svg",
+      "/diagrams/editorial/asset-local-boundary-narrow-dark.svg"
+    ],
+    "classification": "維持：一般的な略語・製品名・数学表記",
+    "reason": "日本語の説明と組み合わせた標準的な専門表記。固有名称・略語・関数・計算量・説明用入力文字列の意味を保全する。"
+  },
+  {
+    "label": "外付けHDDへ保存",
+    "assets": [
+      "/diagrams/asset-management-app-a-architecture/monthly-backup-light.svg",
+      "/diagrams/editorial/native--asset-management-app-a-architecture--monthly-backup-light.svg",
+      "/diagrams/asset-management-app-a-architecture/monthly-backup-dark.svg",
+      "/diagrams/editorial/native--asset-management-app-a-architecture--monthly-backup-dark.svg"
+    ],
+    "classification": "維持：一般的な略語・製品名・数学表記",
+    "reason": "日本語の説明と組み合わせた標準的な専門表記。固有名称・略語・関数・計算量・説明用入力文字列の意味を保全する。"
+  },
+  {
+    "label": "ChatGPT：要求・指示・レビュー",
+    "assets": [
+      "/diagrams/ai-development-management/bottleneck-light.svg",
+      "/diagrams/editorial/native--ai-development-management--bottleneck-light.svg",
+      "/diagrams/ai-development-management/bottleneck-dark.svg",
+      "/diagrams/editorial/native--ai-development-management--bottleneck-dark.svg"
+    ],
+    "classification": "維持：一般的な略語・製品名・数学表記",
+    "reason": "日本語の説明と組み合わせた標準的な専門表記。固有名称・略語・関数・計算量・説明用入力文字列の意味を保全する。"
+  },
+  {
+    "label": "Codex：実装・テスト・修正",
+    "assets": [
+      "/diagrams/ai-development-management/bottleneck-light.svg",
+      "/diagrams/editorial/native--ai-development-management--bottleneck-light.svg",
+      "/diagrams/ai-development-management/bottleneck-dark.svg",
+      "/diagrams/editorial/native--ai-development-management--bottleneck-dark.svg"
+    ],
+    "classification": "維持：一般的な略語・製品名・数学表記",
+    "reason": "日本語の説明と組み合わせた標準的な専門表記。固有名称・略語・関数・計算量・説明用入力文字列の意味を保全する。"
+  },
+  {
+    "label": "ChatGPT",
+    "assets": [
+      "/diagrams/asset-management-app-a-architecture/development-cycle-light.svg",
+      "/diagrams/asset-management-app-a-architecture/development-cycle-light.svg",
+      "/diagrams/editorial/native--asset-management-app-a-architecture--development-cycle-light.svg",
+      "/diagrams/editorial/native--asset-management-app-a-architecture--development-cycle-light.svg",
+      "/diagrams/asset-management-app-a-architecture/development-cycle-dark.svg",
+      "/diagrams/asset-management-app-a-architecture/development-cycle-dark.svg",
+      "/diagrams/editorial/native--asset-management-app-a-architecture--development-cycle-dark.svg",
+      "/diagrams/editorial/native--asset-management-app-a-architecture--development-cycle-dark.svg"
+    ],
+    "classification": "維持：一般的な略語・製品名・数学表記",
+    "reason": "日本語の説明と組み合わせた標準的な専門表記。固有名称・略語・関数・計算量・説明用入力文字列の意味を保全する。"
+  },
+  {
+    "label": "Codex",
+    "assets": [
+      "/diagrams/asset-management-app-a-architecture/development-cycle-light.svg",
+      "/diagrams/editorial/native--asset-management-app-a-architecture--development-cycle-light.svg",
+      "/diagrams/asset-management-app-a-architecture/development-cycle-dark.svg",
+      "/diagrams/editorial/native--asset-management-app-a-architecture--development-cycle-dark.svg"
+    ],
+    "classification": "維持：一般的な略語・製品名・数学表記",
+    "reason": "日本語の説明と組み合わせた標準的な専門表記。固有名称・略語・関数・計算量・説明用入力文字列の意味を保全する。"
+  },
+  {
+    "label": "レビューZIP",
+    "assets": [
+      "/diagrams/asset-management-app-a-architecture/development-cycle-light.svg",
+      "/diagrams/editorial/native--asset-management-app-a-architecture--development-cycle-light.svg",
+      "/diagrams/asset-management-app-a-architecture/development-cycle-dark.svg",
+      "/diagrams/editorial/native--asset-management-app-a-architecture--development-cycle-dark.svg"
+    ],
+    "classification": "維持：一般的な略語・製品名・数学表記",
+    "reason": "日本語の説明と組み合わせた標準的な専門表記。固有名称・略語・関数・計算量・説明用入力文字列の意味を保全する。"
+  },
+  {
+    "label": "ChatGPT：改善判断・修正指示",
+    "assets": [
+      "/diagrams/asset-management-app-a-architecture/development-cycle-light.svg",
+      "/diagrams/editorial/native--asset-management-app-a-architecture--development-cycle-light.svg",
+      "/diagrams/asset-management-app-a-architecture/development-cycle-dark.svg",
+      "/diagrams/editorial/native--asset-management-app-a-architecture--development-cycle-dark.svg"
+    ],
+    "classification": "維持：一般的な略語・製品名・数学表記",
+    "reason": "日本語の説明と組み合わせた標準的な専門表記。固有名称・略語・関数・計算量・説明用入力文字列の意味を保全する。"
+  },
+  {
+    "label": "方式2｜Python統合【不採用】",
+    "assets": [
+      "/diagrams/spec-reference/comparison-light.svg",
+      "/diagrams/editorial/native--spec-reference--comparison-light.svg",
+      "/diagrams/spec-reference/comparison-dark.svg",
+      "/diagrams/editorial/native--spec-reference--comparison-dark.svg"
+    ],
+    "classification": "維持：一般的な略語・製品名・数学表記",
+    "reason": "日本語の説明と組み合わせた標準的な専門表記。固有名称・略語・関数・計算量・説明用入力文字列の意味を保全する。"
+  },
+  {
+    "label": "Pythonによる統合",
+    "assets": [
+      "/diagrams/spec-reference/comparison-light.svg",
+      "/diagrams/editorial/native--spec-reference--comparison-light.svg",
+      "/diagrams/spec-reference/comparison-dark.svg",
+      "/diagrams/editorial/native--spec-reference--comparison-dark.svg"
+    ],
+    "classification": "維持：一般的な略語・製品名・数学表記",
+    "reason": "日本語の説明と組み合わせた標準的な専門表記。固有名称・略語・関数・計算量・説明用入力文字列の意味を保全する。"
+  },
+  {
+    "label": "Markdown文書",
+    "assets": [
+      "/diagrams/spec-reference/comparison-light.svg",
+      "/diagrams/editorial/native--spec-reference--comparison-light.svg",
+      "/diagrams/spec-reference/comparison-dark.svg",
+      "/diagrams/editorial/native--spec-reference--comparison-dark.svg"
+    ],
+    "classification": "維持：一般的な略語・製品名・数学表記",
+    "reason": "日本語の説明と組み合わせた標準的な専門表記。固有名称・略語・関数・計算量・説明用入力文字列の意味を保全する。"
+  },
+  {
+    "label": "ファイル単位のMarkdown",
+    "assets": [
+      "/diagrams/spec-reference/architecture-light.svg",
+      "/diagrams/editorial/native--spec-reference--architecture-light.svg",
+      "/diagrams/spec-reference/architecture-dark.svg",
+      "/diagrams/editorial/native--spec-reference--architecture-dark.svg"
+    ],
+    "classification": "維持：一般的な略語・製品名・数学表記",
+    "reason": "日本語の説明と組み合わせた標準的な専門表記。固有名称・略語・関数・計算量・説明用入力文字列の意味を保全する。"
+  },
+  {
+    "label": "RAG・ツール・人から追加",
+    "assets": [
+      "/diagrams/static/foundations--ai-business-design--asking-versus-delegating-1-light.svg",
+      "/diagrams/static/foundations--ai-business-design--asking-versus-delegating-1-dark.svg"
+    ],
+    "classification": "維持：一般的な略語・製品名・数学表記",
+    "reason": "日本語の説明と組み合わせた標準的な専門表記。固有名称・略語・関数・計算量・説明用入力文字列の意味を保全する。"
+  },
+  {
+    "label": "RAG・ツール・人",
+    "assets": [
+      "/diagrams/editorial/foundations--ai-business-design--asking-versus-delegating-1-narrow-light.svg",
+      "/diagrams/editorial/foundations--ai-business-design--asking-versus-delegating-1-narrow-dark.svg"
+    ],
+    "classification": "維持：一般的な略語・製品名・数学表記",
+    "reason": "日本語の説明と組み合わせた標準的な専門表記。固有名称・略語・関数・計算量・説明用入力文字列の意味を保全する。"
+  },
+  {
+    "label": "行ごとの softmax → 重み",
+    "assets": [
+      "/diagrams/math-phase-one/attention-light.svg",
+      "/diagrams/editorial/native--math-phase-one--attention-light.svg",
+      "/diagrams/math-phase-one/attention-dark.svg",
+      "/diagrams/editorial/native--math-phase-one--attention-dark.svg"
+    ],
+    "classification": "維持：一般的な略語・製品名・数学表記",
+    "reason": "日本語の説明と組み合わせた標準的な専門表記。固有名称・略語・関数・計算量・説明用入力文字列の意味を保全する。"
+  },
+  {
+    "label": "SAEで表現を近似する",
+    "assets": [
+      "/diagrams/math-phase-four/interpretation-flow-light.svg",
+      "/diagrams/editorial/native--math-phase-four--interpretation-flow-light.svg",
+      "/diagrams/math-phase-four/interpretation-flow-dark.svg",
+      "/diagrams/editorial/native--math-phase-four--interpretation-flow-dark.svg"
+    ],
+    "classification": "維持：一般的な略語・製品名・数学表記",
+    "reason": "日本語の説明と組み合わせた標準的な専門表記。固有名称・略語・関数・計算量・説明用入力文字列の意味を保全する。"
+  },
+  {
+    "label": "密な層：共通のFFN",
+    "assets": [
+      "/diagrams/math-phase-three/moe-routing-light.svg",
+      "/diagrams/editorial/native--math-phase-three--moe-routing-light.svg",
+      "/diagrams/math-phase-three/moe-routing-dark.svg",
+      "/diagrams/editorial/native--math-phase-three--moe-routing-dark.svg"
+    ],
+    "classification": "維持：一般的な略語・製品名・数学表記",
+    "reason": "日本語の説明と組み合わせた標準的な専門表記。固有名称・略語・関数・計算量・説明用入力文字列の意味を保全する。"
+  },
+  {
+    "label": "全トークン → 同じFFN → 出力",
+    "assets": [
+      "/diagrams/math-phase-three/moe-routing-light.svg",
+      "/diagrams/editorial/native--math-phase-three--moe-routing-light.svg",
+      "/diagrams/math-phase-three/moe-routing-dark.svg",
+      "/diagrams/editorial/native--math-phase-three--moe-routing-dark.svg"
+    ],
+    "classification": "維持：一般的な略語・製品名・数学表記",
+    "reason": "日本語の説明と組み合わせた標準的な専門表記。固有名称・略語・関数・計算量・説明用入力文字列の意味を保全する。"
+  },
+  {
+    "label": "MoE：一部のエキスパートを選ぶ",
+    "assets": [
+      "/diagrams/math-phase-three/moe-routing-light.svg",
+      "/diagrams/editorial/native--math-phase-three--moe-routing-light.svg",
+      "/diagrams/math-phase-three/moe-routing-dark.svg",
+      "/diagrams/editorial/native--math-phase-three--moe-routing-dark.svg"
+    ],
+    "classification": "維持：一般的な略語・製品名・数学表記",
+    "reason": "日本語の説明と組み合わせた標準的な専門表記。固有名称・略語・関数・計算量・説明用入力文字列の意味を保全する。"
+  },
+  {
+    "label": "対数確率の勾配 ∇ log π と掛ける",
+    "assets": [
+      "/diagrams/math-phase-two/policy-light.svg",
+      "/diagrams/editorial/native--math-phase-two--policy-light.svg",
+      "/diagrams/math-phase-two/policy-dark.svg",
+      "/diagrams/editorial/native--math-phase-two--policy-dark.svg"
+    ],
+    "classification": "維持：一般的な略語・製品名・数学表記",
+    "reason": "日本語の説明と組み合わせた標準的な専門表記。固有名称・略語・関数・計算量・説明用入力文字列の意味を保全する。"
+  },
+  {
+    "label": "RLHF",
+    "assets": [
+      "/diagrams/math-phase-two/preference-light.svg",
+      "/diagrams/editorial/native--math-phase-two--preference-light.svg",
+      "/diagrams/math-phase-two/preference-dark.svg",
+      "/diagrams/editorial/native--math-phase-two--preference-dark.svg"
+    ],
+    "classification": "維持：一般的な略語・製品名・数学表記",
+    "reason": "日本語の説明と組み合わせた標準的な専門表記。固有名称・略語・関数・計算量・説明用入力文字列の意味を保全する。"
+  },
+  {
+    "label": "DPO",
+    "assets": [
+      "/diagrams/math-phase-two/preference-light.svg",
+      "/diagrams/editorial/native--math-phase-two--preference-light.svg",
+      "/diagrams/math-phase-two/preference-dark.svg",
+      "/diagrams/editorial/native--math-phase-two--preference-dark.svg"
+    ],
+    "classification": "維持：一般的な略語・製品名・数学表記",
+    "reason": "日本語の説明と組み合わせた標準的な専門表記。固有名称・略語・関数・計算量・説明用入力文字列の意味を保全する。"
+  },
+  {
+    "label": "a(x) = min(1, p(x) / q(x))",
+    "assets": [
+      "/diagrams/math-phase-two/speculation-light.svg",
+      "/diagrams/editorial/native--math-phase-two--speculation-light.svg",
+      "/diagrams/math-phase-two/speculation-dark.svg",
+      "/diagrams/editorial/native--math-phase-two--speculation-dark.svg"
+    ],
+    "classification": "維持：一般的な略語・製品名・数学表記",
+    "reason": "日本語の説明と組み合わせた標準的な専門表記。固有名称・略語・関数・計算量・説明用入力文字列の意味を保全する。"
+  },
+  {
+    "label": "SSM：状態を更新",
+    "assets": [
+      "/diagrams/math-phase-three/ssm-structure-light.svg",
+      "/diagrams/editorial/native--math-phase-three--ssm-structure-light.svg",
+      "/diagrams/math-phase-three/ssm-structure-dark.svg",
+      "/diagrams/editorial/native--math-phase-three--ssm-structure-dark.svg"
+    ],
+    "classification": "維持：一般的な略語・製品名・数学表記",
+    "reason": "日本語の説明と組み合わせた標準的な専門表記。固有名称・略語・関数・計算量・説明用入力文字列の意味を保全する。"
+  },
+  {
+    "label": "LTIなら固定の核へ展開できる",
+    "assets": [
+      "/diagrams/math-phase-three/ssm-structure-light.svg",
+      "/diagrams/editorial/native--math-phase-three--ssm-structure-light.svg",
+      "/diagrams/math-phase-three/ssm-structure-dark.svg",
+      "/diagrams/editorial/native--math-phase-three--ssm-structure-dark.svg"
+    ],
+    "classification": "維持：一般的な略語・製品名・数学表記",
+    "reason": "日本語の説明と組み合わせた標準的な専門表記。固有名称・略語・関数・計算量・説明用入力文字列の意味を保全する。"
+  },
+  {
+    "label": "初期状態 0 ／ 入力 abba",
+    "assets": [
+      "/diagrams/math-phase-four/state-composition-light.svg",
+      "/diagrams/editorial/native--math-phase-four--state-composition-light.svg",
+      "/diagrams/math-phase-four/state-composition-dark.svg",
+      "/diagrams/editorial/native--math-phase-four--state-composition-dark.svg"
+    ],
+    "classification": "維持：一般的な略語・製品名・数学表記",
+    "reason": "日本語の説明と組み合わせた標準的な専門表記。固有名称・略語・関数・計算量・説明用入力文字列の意味を保全する。"
+  },
+  {
+    "label": "深さ O(log n) ／ 総演算 O(n)",
+    "assets": [
+      "/diagrams/math-phase-four/state-composition-light.svg",
+      "/diagrams/editorial/native--math-phase-four--state-composition-light.svg",
+      "/diagrams/math-phase-four/state-composition-dark.svg",
+      "/diagrams/editorial/native--math-phase-four--state-composition-dark.svg"
+    ],
+    "classification": "維持：一般的な略語・製品名・数学表記",
+    "reason": "日本語の説明と組み合わせた標準的な専門表記。固有名称・略語・関数・計算量・説明用入力文字列の意味を保全する。"
+  },
+  {
+    "label": "LLM",
+    "assets": [
+      "/diagrams/static/knowledge-context--prompt-structure-1-light.svg",
+      "/diagrams/editorial/prompt-assembly-narrow-light.svg",
+      "/diagrams/static/knowledge-context--prompt-structure-1-dark.svg",
+      "/diagrams/editorial/prompt-assembly-narrow-dark.svg"
+    ],
+    "classification": "維持：一般的な略語・製品名・数学表記",
+    "reason": "日本語の説明と組み合わせた標準的な専門表記。固有名称・略語・関数・計算量・説明用入力文字列の意味を保全する。"
+  },
+  {
+    "label": "LLMが回答・行動候補を生成",
+    "assets": [
+      "/diagrams/static/knowledge-context--qa-behavior-constraints-1-light.svg",
+      "/diagrams/editorial/knowledge-context--qa-behavior-constraints-1-narrow-light.svg",
+      "/diagrams/static/knowledge-context--qa-behavior-constraints-1-dark.svg",
+      "/diagrams/editorial/knowledge-context--qa-behavior-constraints-1-narrow-dark.svg"
+    ],
+    "classification": "維持：一般的な略語・製品名・数学表記",
+    "reason": "日本語の説明と組み合わせた標準的な専門表記。固有名称・略語・関数・計算量・説明用入力文字列の意味を保全する。"
+  }
+]

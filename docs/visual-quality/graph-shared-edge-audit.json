@@ -1,0 +1,62 @@
+[
+  {
+    "asset": "/diagrams/static/architecture--prompts-as-interfaces-1-light.svg",
+    "overlaps": []
+  },
+  {
+    "asset": "/diagrams/static/evaluation-hitl--code-evaluation-acceptance-1-light.svg",
+    "overlaps": []
+  },
+  {
+    "asset": "/diagrams/static/evaluation-hitl--responsibility-and-hitl-3-light.svg",
+    "overlaps": []
+  },
+  {
+    "asset": "/diagrams/static/foundations--ai-business-design--asking-versus-delegating-1-light.svg",
+    "overlaps": []
+  },
+  {
+    "asset": "/diagrams/static/foundations--ai-business-design--delegation-and-responsibility-1-light.svg",
+    "overlaps": []
+  },
+  {
+    "asset": "/diagrams/static/foundations--ai-business-design--delegation-and-responsibility-2-light.svg",
+    "overlaps": []
+  },
+  {
+    "asset": "/diagrams/static/foundations--guardrail-models-1-light.svg",
+    "overlaps": []
+  },
+  {
+    "asset": "/diagrams/static/knowledge-context--human-and-ai-documentation-1-light.svg",
+    "overlaps": []
+  },
+  {
+    "asset": "/diagrams/static/knowledge-context--human-and-ai-documentation-2-light.svg",
+    "overlaps": []
+  },
+  {
+    "asset": "/diagrams/static/knowledge-context--qa-behavior-constraints-1-light.svg",
+    "overlaps": []
+  },
+  {
+    "asset": "/diagrams/static/software-engineering--code-generation-models-1-light.svg",
+    "overlaps": []
+  },
+  {
+    "asset": "/diagrams/static/software-engineering--development-workflow-1-light.svg",
+    "overlaps": []
+  },
+  {
+    "asset": "/diagrams/static/software-engineering--multi-ai-orchestration-1-light.svg",
+    "overlaps": []
+  },
+  {
+    "asset": "/diagrams/static/software-engineering--multi-ai-orchestration-2-light.svg",
+    "overlaps": []
+  },
+  {
+    "asset": "/diagrams/static/software-engineering--multi-ai-orchestration-3-light.svg",
+    "overlaps": []
+  }
+]

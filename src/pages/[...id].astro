@@ -1,4 +1,6 @@
 ---
+import { hasVisualCodeForArticle } from "../lib/visual-code-presentations.mjs";
+import { isInlineIllustrationAdopted } from "../lib/visual-image-decisions.mjs";
 import ReferenceSearch from "../components/ReferenceSearch.astro";
 import BookmarkToggle from "../components/BookmarkToggle.astro";
 import { isBookmarkable } from "../lib/bookmark-catalog.mjs";
@@ -129,6 +131,7 @@ const bookNavigation = series.length
   bookNavigation={bookNavigation}
 >
   {(content.body.includes('editorial-figure') || content.body.includes('/diagrams/')) && <link slot="head" rel="stylesheet" href={`${base}/diagrams/editorial/figures.css`} />}
+  {hasVisualCodeForArticle(entry.id) && <link slot="head" rel="stylesheet" href={`${base}/diagrams/editorial/visual-flows.css`} />}
   {d.layer === "reference" && <ReferenceSearch />}
   {d.status === "draft" && <p class="meta" role="note">レビュー用初稿：内容・公開可否は所有者の確認前です。</p>}
   <article data-editorial-reviewed={content.body.includes('editorial-figure') || undefined} id={d.layer === "reference" ? "reference-main-browse" : undefined} data-lifecycle={d.lifecycle} data-archive-kind={getArchiveGroup(entry)} data-pagefind-body>
@@ -192,7 +195,7 @@ const bookNavigation = series.length
     </aside>}
     {entry.id === "cases/system-understanding" && <p class="archive-status"><span class="archive-state-icon"><Icon name="cases" size="meta" /></span>旧事例</p>}
     {entry.id !== "cases/system-understanding" && <LifecycleNote lifecycle={d.lifecycle} archiveKind={getArchiveGroup(entry)} reason={d.lifecycle_reason} />}
-    {d.cover && d.show_cover && (
+    {d.cover && d.show_cover && isInlineIllustrationAdopted(d.cover) && (
       <img
         class="book-cover"
         src={d.cover}

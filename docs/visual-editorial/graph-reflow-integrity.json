@@ -686,7 +686,7 @@
       {
         "from": "E",
         "to": "G",
-        "label": "No",
+        "label": "いいえ",
         "arrow": true,
         "reverse": false,
         "dashed": false

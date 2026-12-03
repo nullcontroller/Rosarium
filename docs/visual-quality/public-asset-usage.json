@@ -1,0 +1,2505 @@
+{
+  "snapshot": "normal-site-r17",
+  "method": "Generated textual URL reference audit; no physical deletion; source originals and Git history retained.",
+  "assets": [
+    {
+      "url": "/assets/cases/customer-support-ai-dx-overview.jpg",
+      "bytes": 56793,
+      "referencedInGeneratedText": false,
+      "decision": "公開対象からの除外は保留",
+      "reason": "生成テキスト内の完全URL参照はなし。相対CSS参照、OGP・外部直リンクの確認を含まないため、未使用とは断定しない。"
+    },
+    {
+      "url": "/assets/cases/system-understanding-hero.jpg",
+      "bytes": 82305,
+      "referencedInGeneratedText": false,
+      "decision": "公開対象からの除外は保留",
+      "reason": "生成テキスト内の完全URL参照はなし。相対CSS参照、OGP・外部直リンクの確認を含まないため、未使用とは断定しない。"
+    },
+    {
+      "url": "/assets/cases/three-ai-maintenance-hero.jpg",
+      "bytes": 107348,
+      "referencedInGeneratedText": false,
+      "decision": "公開対象からの除外は保留",
+      "reason": "生成テキスト内の完全URL参照はなし。相対CSS参照、OGP・外部直リンクの確認を含まないため、未使用とは断定しない。"
+    },
+    {
+      "url": "/assets/imported/zenn/30150315b05f79f0.png",
+      "bytes": 1025132,
+      "referencedInGeneratedText": false,
+      "decision": "公開対象からの除外は保留",
+      "reason": "生成テキスト内の完全URL参照はなし。相対CSS参照、OGP・外部直リンクの確認を含まないため、未使用とは断定しない。"
+    },
+    {
+      "url": "/assets/imported/zenn/63821f246356c10a.jpg",
+      "bytes": 317351,
+      "referencedInGeneratedText": false,
+      "decision": "公開対象からの除外は保留",
+      "reason": "生成テキスト内の完全URL参照はなし。相対CSS参照、OGP・外部直リンクの確認を含まないため、未使用とは断定しない。"
+    },
+    {
+      "url": "/assets/imported/zenn/76ed12dcc7e5d7-cover.jpg",
+      "bytes": 392399,
+      "referencedInGeneratedText": false,
+      "decision": "公開対象からの除外は保留",
+      "reason": "生成テキスト内の完全URL参照はなし。相対CSS参照、OGP・外部直リンクの確認を含まないため、未使用とは断定しない。"
+    },
+    {
+      "url": "/assets/imported/zenn/f24cf28353b8f906.jpg",
+      "bytes": 48853,
+      "referencedInGeneratedText": false,
+      "decision": "公開対象からの除外は保留",
+      "reason": "生成テキスト内の完全URL参照はなし。相対CSS参照、OGP・外部直リンクの確認を含まないため、未使用とは断定しない。"
+    },
+    {
+      "url": "/diagrams/ai-development-management/bottleneck-dark.svg",
+      "bytes": 3725,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/ai-development-management/bottleneck-light.svg",
+      "bytes": 3725,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/ai-development-management/cycle-dark.svg",
+      "bytes": 4958,
+      "referencedInGeneratedText": false,
+      "decision": "公開対象からの除外は保留",
+      "reason": "生成テキスト内の完全URL参照はなし。相対CSS参照、OGP・外部直リンクの確認を含まないため、未使用とは断定しない。"
+    },
+    {
+      "url": "/diagrams/ai-development-management/cycle-light.svg",
+      "bytes": 4958,
+      "referencedInGeneratedText": false,
+      "decision": "公開対象からの除外は保留",
+      "reason": "生成テキスト内の完全URL参照はなし。相対CSS参照、OGP・外部直リンクの確認を含まないため、未使用とは断定しない。"
+    },
+    {
+      "url": "/diagrams/ai-development-management/responsibility-dark.svg",
+      "bytes": 2696,
+      "referencedInGeneratedText": false,
+      "decision": "公開対象からの除外は保留",
+      "reason": "生成テキスト内の完全URL参照はなし。相対CSS参照、OGP・外部直リンクの確認を含まないため、未使用とは断定しない。"
+    },
+    {
+      "url": "/diagrams/ai-development-management/responsibility-light.svg",
+      "bytes": 2696,
+      "referencedInGeneratedText": false,
+      "decision": "公開対象からの除外は保留",
+      "reason": "生成テキスト内の完全URL参照はなし。相対CSS参照、OGP・外部直リンクの確認を含まないため、未使用とは断定しない。"
+    },
+    {
+      "url": "/diagrams/ai-math-connections/lm-policy-dark.svg",
+      "bytes": 3034,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/ai-math-connections/lm-policy-light.svg",
+      "bytes": 3034,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/ai-math-connections/lm-scaling-dark.svg",
+      "bytes": 3122,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/ai-math-connections/lm-scaling-light.svg",
+      "bytes": 3122,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/asset-management-app-a-architecture/architecture-dark.svg",
+      "bytes": 5791,
+      "referencedInGeneratedText": false,
+      "decision": "公開対象からの除外は保留",
+      "reason": "生成テキスト内の完全URL参照はなし。相対CSS参照、OGP・外部直リンクの確認を含まないため、未使用とは断定しない。"
+    },
+    {
+      "url": "/diagrams/asset-management-app-a-architecture/architecture-light.svg",
+      "bytes": 5791,
+      "referencedInGeneratedText": false,
+      "decision": "公開対象からの除外は保留",
+      "reason": "生成テキスト内の完全URL参照はなし。相対CSS参照、OGP・外部直リンクの確認を含まないため、未使用とは断定しない。"
+    },
+    {
+      "url": "/diagrams/asset-management-app-a-architecture/architecture-mobile-dark.svg",
+      "bytes": 4938,
+      "referencedInGeneratedText": false,
+      "decision": "公開対象からの除外は保留",
+      "reason": "生成テキスト内の完全URL参照はなし。相対CSS参照、OGP・外部直リンクの確認を含まないため、未使用とは断定しない。"
+    },
+    {
+      "url": "/diagrams/asset-management-app-a-architecture/architecture-mobile-light.svg",
+      "bytes": 4938,
+      "referencedInGeneratedText": false,
+      "decision": "公開対象からの除外は保留",
+      "reason": "生成テキスト内の完全URL参照はなし。相対CSS参照、OGP・外部直リンクの確認を含まないため、未使用とは断定しない。"
+    },
+    {
+      "url": "/diagrams/asset-management-app-a-architecture/development-cycle-dark.svg",
+      "bytes": 4783,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/asset-management-app-a-architecture/development-cycle-light.svg",
+      "bytes": 4783,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/asset-management-app-a-architecture/development-responsibility-dark.svg",
+      "bytes": 2696,
+      "referencedInGeneratedText": false,
+      "decision": "公開対象からの除外は保留",
+      "reason": "生成テキスト内の完全URL参照はなし。相対CSS参照、OGP・外部直リンクの確認を含まないため、未使用とは断定しない。"
+    },
+    {
+      "url": "/diagrams/asset-management-app-a-architecture/development-responsibility-light.svg",
+      "bytes": 2696,
+      "referencedInGeneratedText": false,
+      "decision": "公開対象からの除外は保留",
+      "reason": "生成テキスト内の完全URL参照はなし。相対CSS参照、OGP・外部直リンクの確認を含まないため、未使用とは断定しない。"
+    },
+    {
+      "url": "/diagrams/asset-management-app-a-architecture/monthly-backup-dark.svg",
+      "bytes": 2712,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/asset-management-app-a-architecture/monthly-backup-light.svg",
+      "bytes": 2712,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/asset-management-app-a-architecture/monthly-input-dark.svg",
+      "bytes": 2596,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/asset-management-app-a-architecture/monthly-input-light.svg",
+      "bytes": 2596,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/asset-management-app-a-architecture/price-decision-dark.svg",
+      "bytes": 2960,
+      "referencedInGeneratedText": false,
+      "decision": "公開対象からの除外は保留",
+      "reason": "生成テキスト内の完全URL参照はなし。相対CSS参照、OGP・外部直リンクの確認を含まないため、未使用とは断定しない。"
+    },
+    {
+      "url": "/diagrams/asset-management-app-a-architecture/price-decision-light.svg",
+      "bytes": 2960,
+      "referencedInGeneratedText": false,
+      "decision": "公開対象からの除外は保留",
+      "reason": "生成テキスト内の完全URL参照はなし。相対CSS参照、OGP・外部直リンクの確認を含まないため、未使用とは断定しない。"
+    },
+    {
+      "url": "/diagrams/asset-management-app-a-architecture/scope-dark.svg",
+      "bytes": 2748,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/asset-management-app-a-architecture/scope-light.svg",
+      "bytes": 2748,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/architecture--prompts-as-interfaces-1-narrow-dark.svg",
+      "bytes": 3588,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/architecture--prompts-as-interfaces-1-narrow-light.svg",
+      "bytes": 3588,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/asset-local-boundary-narrow-dark.svg",
+      "bytes": 4048,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/asset-local-boundary-narrow-light.svg",
+      "bytes": 4048,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/asset-local-boundary-wide-dark.svg",
+      "bytes": 4088,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/asset-local-boundary-wide-light.svg",
+      "bytes": 4088,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/case-families-narrow-dark.svg",
+      "bytes": 1767,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/case-families-narrow-light.svg",
+      "bytes": 1767,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/case-families-wide-dark.svg",
+      "bytes": 1700,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/case-families-wide-light.svg",
+      "bytes": 1700,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/ecrs-handoff-narrow-dark.svg",
+      "bytes": 3412,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/ecrs-handoff-narrow-light.svg",
+      "bytes": 3412,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/ecrs-handoff-wide-dark.svg",
+      "bytes": 3412,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/ecrs-handoff-wide-light.svg",
+      "bytes": 3412,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/evaluation-hitl--code-evaluation-acceptance-1-narrow-dark.svg",
+      "bytes": 3802,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/evaluation-hitl--code-evaluation-acceptance-1-narrow-light.svg",
+      "bytes": 3802,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/evaluation-hitl--responsibility-and-hitl-3-narrow-dark.svg",
+      "bytes": 2203,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/evaluation-hitl--responsibility-and-hitl-3-narrow-light.svg",
+      "bytes": 2203,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/foundations--ai-business-design--asking-versus-delegating-1-narrow-dark.svg",
+      "bytes": 3231,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/foundations--ai-business-design--asking-versus-delegating-1-narrow-light.svg",
+      "bytes": 3231,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/foundations--ai-business-design--delegation-and-responsibility-1-narrow-dark.svg",
+      "bytes": 4068,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/foundations--ai-business-design--delegation-and-responsibility-1-narrow-light.svg",
+      "bytes": 4068,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/foundations--ai-business-design--delegation-and-responsibility-2-narrow-dark.svg",
+      "bytes": 2047,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/foundations--ai-business-design--delegation-and-responsibility-2-narrow-light.svg",
+      "bytes": 2047,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/foundations--guardrail-models-1-narrow-dark.svg",
+      "bytes": 4052,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/foundations--guardrail-models-1-narrow-light.svg",
+      "bytes": 4052,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/iid-claims-narrow-dark.svg",
+      "bytes": 2725,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/iid-claims-narrow-light.svg",
+      "bytes": 2725,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/iid-claims-wide-dark.svg",
+      "bytes": 2733,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/iid-claims-wide-light.svg",
+      "bytes": 2733,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/knowledge-context--human-and-ai-documentation-1-narrow-dark.svg",
+      "bytes": 3709,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/knowledge-context--human-and-ai-documentation-1-narrow-light.svg",
+      "bytes": 3709,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/knowledge-context--human-and-ai-documentation-2-narrow-dark.svg",
+      "bytes": 2485,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/knowledge-context--human-and-ai-documentation-2-narrow-light.svg",
+      "bytes": 2485,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/knowledge-context--qa-behavior-constraints-1-narrow-dark.svg",
+      "bytes": 2930,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/knowledge-context--qa-behavior-constraints-1-narrow-light.svg",
+      "bytes": 2930,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/knowledge-map-narrow-dark.svg",
+      "bytes": 2255,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/knowledge-map-narrow-light.svg",
+      "bytes": 2255,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/knowledge-map-wide-dark.svg",
+      "bytes": 2513,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/knowledge-map-wide-light.svg",
+      "bytes": 2513,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--ai-development-management--bottleneck-dark.svg",
+      "bytes": 4704,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--ai-development-management--bottleneck-light.svg",
+      "bytes": 4704,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--ai-math-connections--lm-policy-dark.svg",
+      "bytes": 2925,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--ai-math-connections--lm-policy-light.svg",
+      "bytes": 2925,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--ai-math-connections--lm-scaling-dark.svg",
+      "bytes": 2968,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--ai-math-connections--lm-scaling-light.svg",
+      "bytes": 2968,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--asset-management-app-a-architecture--development-cycle-dark.svg",
+      "bytes": 6342,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--asset-management-app-a-architecture--development-cycle-light.svg",
+      "bytes": 6342,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--asset-management-app-a-architecture--monthly-backup-dark.svg",
+      "bytes": 2744,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--asset-management-app-a-architecture--monthly-backup-light.svg",
+      "bytes": 2744,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--asset-management-app-a-architecture--monthly-input-dark.svg",
+      "bytes": 2551,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--asset-management-app-a-architecture--monthly-input-light.svg",
+      "bytes": 2551,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--asset-management-app-a-architecture--scope-dark.svg",
+      "bytes": 2755,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--asset-management-app-a-architecture--scope-light.svg",
+      "bytes": 2755,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--investigation--architecture-dark.svg",
+      "bytes": 3132,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--investigation--architecture-light.svg",
+      "bytes": 3132,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--investigation--handoff-dark.svg",
+      "bytes": 4166,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--investigation--handoff-light.svg",
+      "bytes": 4166,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--investigation--input-dark.svg",
+      "bytes": 3926,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--investigation--input-light.svg",
+      "bytes": 3926,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--investigation--instruction-model-dark.svg",
+      "bytes": 5446,
+      "referencedInGeneratedText": false,
+      "decision": "公開対象からの除外は保留",
+      "reason": "生成テキスト内の完全URL参照はなし。相対CSS参照、OGP・外部直リンクの確認を含まないため、未使用とは断定しない。"
+    },
+    {
+      "url": "/diagrams/editorial/native--investigation--instruction-model-light.svg",
+      "bytes": 5446,
+      "referencedInGeneratedText": false,
+      "decision": "公開対象からの除外は保留",
+      "reason": "生成テキスト内の完全URL参照はなし。相対CSS参照、OGP・外部直リンクの確認を含まないため、未使用とは断定しない。"
+    },
+    {
+      "url": "/diagrams/editorial/native--investigation--leak-investigation-dark.svg",
+      "bytes": 4650,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--investigation--leak-investigation-light.svg",
+      "bytes": 4650,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--investigation--lock-paths-dark.svg",
+      "bytes": 4641,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--investigation--lock-paths-light.svg",
+      "bytes": 4641,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--investigation--method-dark.svg",
+      "bytes": 3374,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--investigation--method-light.svg",
+      "bytes": 3374,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--investigation--scope-comparison-dark.svg",
+      "bytes": 4207,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--investigation--scope-comparison-light.svg",
+      "bytes": 4207,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--investigation--scope-dark.svg",
+      "bytes": 4092,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--investigation--scope-light.svg",
+      "bytes": 4092,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--investigation--separate-problems-dark.svg",
+      "bytes": 4086,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--investigation--separate-problems-light.svg",
+      "bytes": 4086,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--investigation--swimlanes-dark.svg",
+      "bytes": 3822,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--investigation--swimlanes-light.svg",
+      "bytes": 3822,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--investigation--timeline-dark.svg",
+      "bytes": 9988,
+      "referencedInGeneratedText": false,
+      "decision": "公開対象からの除外は保留",
+      "reason": "生成テキスト内の完全URL参照はなし。相対CSS参照、OGP・外部直リンクの確認を含まないため、未使用とは断定しない。"
+    },
+    {
+      "url": "/diagrams/editorial/native--investigation--timeline-light.svg",
+      "bytes": 9988,
+      "referencedInGeneratedText": false,
+      "decision": "公開対象からの除外は保留",
+      "reason": "生成テキスト内の完全URL参照はなし。相対CSS参照、OGP・外部直リンクの確認を含まないため、未使用とは断定しない。"
+    },
+    {
+      "url": "/diagrams/editorial/native--investigation--variable-management-dark.svg",
+      "bytes": 4020,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--investigation--variable-management-light.svg",
+      "bytes": 4020,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--investigation--version-diff-dark.svg",
+      "bytes": 4949,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--investigation--version-diff-light.svg",
+      "bytes": 4949,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--math-phase-four--computation-contract-dark.svg",
+      "bytes": 3360,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--math-phase-four--computation-contract-light.svg",
+      "bytes": 3360,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--math-phase-four--interpretation-flow-dark.svg",
+      "bytes": 3303,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--math-phase-four--interpretation-flow-light.svg",
+      "bytes": 3303,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--math-phase-four--patching-comparison-dark.svg",
+      "bytes": 2668,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--math-phase-four--patching-comparison-light.svg",
+      "bytes": 2668,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--math-phase-four--proof-pipeline-dark.svg",
+      "bytes": 3318,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--math-phase-four--proof-pipeline-light.svg",
+      "bytes": 3318,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--math-phase-four--proof-steps-dark.svg",
+      "bytes": 3124,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--math-phase-four--proof-steps-light.svg",
+      "bytes": 3124,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--math-phase-four--state-composition-dark.svg",
+      "bytes": 2348,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--math-phase-four--state-composition-light.svg",
+      "bytes": 2348,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--math-phase-one--attention-dark.svg",
+      "bytes": 1734,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--math-phase-one--attention-light.svg",
+      "bytes": 1734,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--math-phase-one--conditioning-dark.svg",
+      "bytes": 1654,
+      "referencedInGeneratedText": false,
+      "decision": "公開対象からの除外は保留",
+      "reason": "生成テキスト内の完全URL参照はなし。相対CSS参照、OGP・外部直リンクの確認を含まないため、未使用とは断定しない。"
+    },
+    {
+      "url": "/diagrams/editorial/native--math-phase-one--conditioning-light.svg",
+      "bytes": 1654,
+      "referencedInGeneratedText": false,
+      "decision": "公開対象からの除外は保留",
+      "reason": "生成テキスト内の完全URL参照はなし。相対CSS参照、OGP・外部直リンクの確認を含まないため、未使用とは断定しない。"
+    },
+    {
+      "url": "/diagrams/editorial/native--math-phase-one--efficiency-dark.svg",
+      "bytes": 1767,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--math-phase-one--efficiency-light.svg",
+      "bytes": 1767,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--math-phase-one--guardrail-dark.svg",
+      "bytes": 1914,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--math-phase-one--guardrail-light.svg",
+      "bytes": 1914,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--math-phase-one--loss-dark.svg",
+      "bytes": 1603,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--math-phase-one--loss-light.svg",
+      "bytes": 1603,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--math-phase-one--search-dark.svg",
+      "bytes": 1754,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--math-phase-one--search-light.svg",
+      "bytes": 1754,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--math-phase-one--truth-dark.svg",
+      "bytes": 1732,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--math-phase-one--truth-light.svg",
+      "bytes": 1732,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--math-phase-three--diffusion-generation-dark.svg",
+      "bytes": 2709,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--math-phase-three--diffusion-generation-light.svg",
+      "bytes": 2703,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--math-phase-three--diffusion-mask-dark.svg",
+      "bytes": 3062,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--math-phase-three--diffusion-mask-light.svg",
+      "bytes": 3062,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--math-phase-three--icl-context-dark.svg",
+      "bytes": 2995,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--math-phase-three--icl-context-light.svg",
+      "bytes": 2980,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--math-phase-three--icl-posterior-dark.svg",
+      "bytes": 1792,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--math-phase-three--icl-posterior-light.svg",
+      "bytes": 1783,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--math-phase-three--moe-load-dark.svg",
+      "bytes": 2362,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--math-phase-three--moe-load-light.svg",
+      "bytes": 2362,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--math-phase-three--moe-routing-dark.svg",
+      "bytes": 2620,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--math-phase-three--moe-routing-light.svg",
+      "bytes": 2614,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--math-phase-three--ssm-memory-dark.svg",
+      "bytes": 2239,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--math-phase-three--ssm-memory-light.svg",
+      "bytes": 2239,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--math-phase-three--ssm-structure-dark.svg",
+      "bytes": 2548,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--math-phase-three--ssm-structure-light.svg",
+      "bytes": 2542,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--math-phase-two--policy-clip-dark.svg",
+      "bytes": 4405,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--math-phase-two--policy-clip-light.svg",
+      "bytes": 4405,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--math-phase-two--policy-dark.svg",
+      "bytes": 2247,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--math-phase-two--policy-light.svg",
+      "bytes": 2247,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--math-phase-two--preference-dark.svg",
+      "bytes": 3332,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--math-phase-two--preference-light.svg",
+      "bytes": 3332,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--math-phase-two--rlvr-dark.svg",
+      "bytes": 2583,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--math-phase-two--rlvr-light.svg",
+      "bytes": 2583,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--math-phase-two--scaling-dark.svg",
+      "bytes": 92131,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--math-phase-two--scaling-light.svg",
+      "bytes": 92131,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--math-phase-two--speculation-dark.svg",
+      "bytes": 3076,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--math-phase-two--speculation-light.svg",
+      "bytes": 3076,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--spec-reference--architecture-dark.svg",
+      "bytes": 4798,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--spec-reference--architecture-light.svg",
+      "bytes": 4798,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--spec-reference--comparison-dark.svg",
+      "bytes": 6820,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/native--spec-reference--comparison-light.svg",
+      "bytes": 6820,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/prompt-assembly-narrow-dark.svg",
+      "bytes": 3288,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/prompt-assembly-narrow-light.svg",
+      "bytes": 3288,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/software-engineering--code-generation-models-1-narrow-dark.svg",
+      "bytes": 5126,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/software-engineering--code-generation-models-1-narrow-light.svg",
+      "bytes": 5126,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/software-engineering--development-workflow-1-narrow-dark.svg",
+      "bytes": 3686,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/software-engineering--development-workflow-1-narrow-light.svg",
+      "bytes": 3686,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/software-engineering--multi-ai-orchestration-1-narrow-dark.svg",
+      "bytes": 3290,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/software-engineering--multi-ai-orchestration-1-narrow-light.svg",
+      "bytes": 3290,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/software-engineering--multi-ai-orchestration-2-narrow-dark.svg",
+      "bytes": 1653,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/software-engineering--multi-ai-orchestration-2-narrow-light.svg",
+      "bytes": 1653,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/software-engineering--multi-ai-orchestration-3-narrow-dark.svg",
+      "bytes": 2093,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/software-engineering--multi-ai-orchestration-3-narrow-light.svg",
+      "bytes": 2093,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/temperature-entropy-narrow-dark.svg",
+      "bytes": 3622,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/temperature-entropy-narrow-light.svg",
+      "bytes": 3622,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/temperature-entropy-wide-dark.svg",
+      "bytes": 3643,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/temperature-entropy-wide-light.svg",
+      "bytes": 3643,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/temperature-probability-narrow-dark.svg",
+      "bytes": 7803,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/temperature-probability-narrow-light.svg",
+      "bytes": 7803,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/temperature-probability-wide-dark.svg",
+      "bytes": 7859,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/editorial/temperature-probability-wide-light.svg",
+      "bytes": 7859,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/investigation/architecture-dark.svg",
+      "bytes": 2370,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/investigation/architecture-light.svg",
+      "bytes": 2370,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/investigation/handoff-dark.svg",
+      "bytes": 2887,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/investigation/handoff-light.svg",
+      "bytes": 2887,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/investigation/input-dark.svg",
+      "bytes": 2989,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/investigation/input-light.svg",
+      "bytes": 2989,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/investigation/instruction-model-dark.svg",
+      "bytes": 3836,
+      "referencedInGeneratedText": false,
+      "decision": "公開対象からの除外は保留",
+      "reason": "生成テキスト内の完全URL参照はなし。相対CSS参照、OGP・外部直リンクの確認を含まないため、未使用とは断定しない。"
+    },
+    {
+      "url": "/diagrams/investigation/instruction-model-light.svg",
+      "bytes": 3836,
+      "referencedInGeneratedText": false,
+      "decision": "公開対象からの除外は保留",
+      "reason": "生成テキスト内の完全URL参照はなし。相対CSS参照、OGP・外部直リンクの確認を含まないため、未使用とは断定しない。"
+    },
+    {
+      "url": "/diagrams/investigation/leak-investigation-dark.svg",
+      "bytes": 3198,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/investigation/leak-investigation-light.svg",
+      "bytes": 3198,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/investigation/lock-paths-dark.svg",
+      "bytes": 3324,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/investigation/lock-paths-light.svg",
+      "bytes": 3324,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/investigation/method-dark.svg",
+      "bytes": 2630,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/investigation/method-light.svg",
+      "bytes": 2630,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/investigation/scope-comparison-dark.svg",
+      "bytes": 2914,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/investigation/scope-comparison-light.svg",
+      "bytes": 2914,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/investigation/scope-dark.svg",
+      "bytes": 2833,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/investigation/scope-light.svg",
+      "bytes": 2833,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/investigation/separate-problems-dark.svg",
+      "bytes": 3085,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/investigation/separate-problems-light.svg",
+      "bytes": 3085,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/investigation/swimlanes-dark.svg",
+      "bytes": 4525,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/investigation/swimlanes-light.svg",
+      "bytes": 4525,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/investigation/timeline-dark.svg",
+      "bytes": 6540,
+      "referencedInGeneratedText": false,
+      "decision": "公開対象からの除外は保留",
+      "reason": "生成テキスト内の完全URL参照はなし。相対CSS参照、OGP・外部直リンクの確認を含まないため、未使用とは断定しない。"
+    },
+    {
+      "url": "/diagrams/investigation/timeline-light.svg",
+      "bytes": 6540,
+      "referencedInGeneratedText": false,
+      "decision": "公開対象からの除外は保留",
+      "reason": "生成テキスト内の完全URL参照はなし。相対CSS参照、OGP・外部直リンクの確認を含まないため、未使用とは断定しない。"
+    },
+    {
+      "url": "/diagrams/investigation/variable-management-dark.svg",
+      "bytes": 3983,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/investigation/variable-management-light.svg",
+      "bytes": 3983,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/investigation/version-diff-dark.svg",
+      "bytes": 3355,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/investigation/version-diff-light.svg",
+      "bytes": 3355,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/math-phase-four/computation-contract-dark.svg",
+      "bytes": 3383,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/math-phase-four/computation-contract-light.svg",
+      "bytes": 3383,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/math-phase-four/interpretation-flow-dark.svg",
+      "bytes": 2468,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/math-phase-four/interpretation-flow-light.svg",
+      "bytes": 2468,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/math-phase-four/patching-comparison-dark.svg",
+      "bytes": 2581,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/math-phase-four/patching-comparison-light.svg",
+      "bytes": 2581,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/math-phase-four/proof-pipeline-dark.svg",
+      "bytes": 2483,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/math-phase-four/proof-pipeline-light.svg",
+      "bytes": 2483,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/math-phase-four/proof-steps-dark.svg",
+      "bytes": 3077,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/math-phase-four/proof-steps-light.svg",
+      "bytes": 3077,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/math-phase-four/state-composition-dark.svg",
+      "bytes": 2369,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/math-phase-four/state-composition-light.svg",
+      "bytes": 2369,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/math-phase-one/attention-dark.svg",
+      "bytes": 1810,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/math-phase-one/attention-light.svg",
+      "bytes": 1810,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/math-phase-one/conditioning-dark.svg",
+      "bytes": 1339,
+      "referencedInGeneratedText": false,
+      "decision": "公開対象からの除外は保留",
+      "reason": "生成テキスト内の完全URL参照はなし。相対CSS参照、OGP・外部直リンクの確認を含まないため、未使用とは断定しない。"
+    },
+    {
+      "url": "/diagrams/math-phase-one/conditioning-light.svg",
+      "bytes": 1339,
+      "referencedInGeneratedText": false,
+      "decision": "公開対象からの除外は保留",
+      "reason": "生成テキスト内の完全URL参照はなし。相対CSS参照、OGP・外部直リンクの確認を含まないため、未使用とは断定しない。"
+    },
+    {
+      "url": "/diagrams/math-phase-one/efficiency-dark.svg",
+      "bytes": 1940,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/math-phase-one/efficiency-light.svg",
+      "bytes": 1940,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/math-phase-one/guardrail-dark.svg",
+      "bytes": 1270,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/math-phase-one/guardrail-light.svg",
+      "bytes": 1270,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/math-phase-one/loss-dark.svg",
+      "bytes": 1696,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/math-phase-one/loss-light.svg",
+      "bytes": 1696,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/math-phase-one/search-dark.svg",
+      "bytes": 1942,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/math-phase-one/search-light.svg",
+      "bytes": 1942,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/math-phase-one/temperature-dark.svg",
+      "bytes": 2107,
+      "referencedInGeneratedText": false,
+      "decision": "公開対象からの除外は保留",
+      "reason": "生成テキスト内の完全URL参照はなし。相対CSS参照、OGP・外部直リンクの確認を含まないため、未使用とは断定しない。"
+    },
+    {
+      "url": "/diagrams/math-phase-one/temperature-light.svg",
+      "bytes": 2107,
+      "referencedInGeneratedText": false,
+      "decision": "公開対象からの除外は保留",
+      "reason": "生成テキスト内の完全URL参照はなし。相対CSS参照、OGP・外部直リンクの確認を含まないため、未使用とは断定しない。"
+    },
+    {
+      "url": "/diagrams/math-phase-one/truth-dark.svg",
+      "bytes": 1890,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/math-phase-one/truth-light.svg",
+      "bytes": 1890,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/math-phase-three/diffusion-generation-dark.svg",
+      "bytes": 1964,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/math-phase-three/diffusion-generation-light.svg",
+      "bytes": 1958,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/math-phase-three/diffusion-mask-dark.svg",
+      "bytes": 2657,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/math-phase-three/diffusion-mask-light.svg",
+      "bytes": 2657,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/math-phase-three/icl-context-dark.svg",
+      "bytes": 3070,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/math-phase-three/icl-context-light.svg",
+      "bytes": 3055,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/math-phase-three/icl-posterior-dark.svg",
+      "bytes": 1737,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/math-phase-three/icl-posterior-light.svg",
+      "bytes": 1728,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/math-phase-three/moe-load-dark.svg",
+      "bytes": 1994,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/math-phase-three/moe-load-light.svg",
+      "bytes": 1994,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/math-phase-three/moe-routing-dark.svg",
+      "bytes": 2724,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/math-phase-three/moe-routing-light.svg",
+      "bytes": 2718,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/math-phase-three/ssm-memory-dark.svg",
+      "bytes": 1811,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/math-phase-three/ssm-memory-light.svg",
+      "bytes": 1811,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/math-phase-three/ssm-structure-dark.svg",
+      "bytes": 2724,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/math-phase-three/ssm-structure-light.svg",
+      "bytes": 2718,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/math-phase-two/policy-clip-dark.svg",
+      "bytes": 4267,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/math-phase-two/policy-clip-light.svg",
+      "bytes": 4267,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/math-phase-two/policy-dark.svg",
+      "bytes": 2262,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/math-phase-two/policy-light.svg",
+      "bytes": 2262,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/math-phase-two/preference-dark.svg",
+      "bytes": 2381,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/math-phase-two/preference-light.svg",
+      "bytes": 2381,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/math-phase-two/rlvr-dark.svg",
+      "bytes": 2097,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/math-phase-two/rlvr-light.svg",
+      "bytes": 2097,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/math-phase-two/scaling-dark.svg",
+      "bytes": 87580,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/math-phase-two/scaling-light.svg",
+      "bytes": 87580,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/math-phase-two/speculation-dark.svg",
+      "bytes": 2758,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/math-phase-two/speculation-light.svg",
+      "bytes": 2758,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/spec-reference/architecture-dark.svg",
+      "bytes": 3357,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/spec-reference/architecture-light.svg",
+      "bytes": 3357,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/spec-reference/comparison-dark.svg",
+      "bytes": 4332,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/spec-reference/comparison-light.svg",
+      "bytes": 4332,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/spec-reference/decision-dark.svg",
+      "bytes": 3748,
+      "referencedInGeneratedText": false,
+      "decision": "公開対象からの除外は保留",
+      "reason": "生成テキスト内の完全URL参照はなし。相対CSS参照、OGP・外部直リンクの確認を含まないため、未使用とは断定しない。"
+    },
+    {
+      "url": "/diagrams/spec-reference/decision-light.svg",
+      "bytes": 3748,
+      "referencedInGeneratedText": false,
+      "decision": "公開対象からの除外は保留",
+      "reason": "生成テキスト内の完全URL参照はなし。相対CSS参照、OGP・外部直リンクの確認を含まないため、未使用とは断定しない。"
+    },
+    {
+      "url": "/diagrams/static/architecture--change-and-reevaluation-1-dark.svg",
+      "bytes": 17795,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/static/architecture--change-and-reevaluation-1-light.svg",
+      "bytes": 17279,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/static/architecture--change-and-reevaluation-2-dark.svg",
+      "bytes": 16256,
+      "referencedInGeneratedText": false,
+      "decision": "公開対象からの除外は保留",
+      "reason": "生成テキスト内の完全URL参照はなし。相対CSS参照、OGP・外部直リンクの確認を含まないため、未使用とは断定しない。"
+    },
+    {
+      "url": "/diagrams/static/architecture--change-and-reevaluation-2-light.svg",
+      "bytes": 15731,
+      "referencedInGeneratedText": false,
+      "decision": "公開対象からの除外は保留",
+      "reason": "生成テキスト内の完全URL参照はなし。相対CSS参照、OGP・外部直リンクの確認を含まないため、未使用とは断定しない。"
+    },
+    {
+      "url": "/diagrams/static/architecture--cost-latency-routing-1-dark.svg",
+      "bytes": 20929,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/static/architecture--cost-latency-routing-1-light.svg",
+      "bytes": 20413,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/static/architecture--prompts-as-interfaces-1-dark.svg",
+      "bytes": 19892,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/static/architecture--prompts-as-interfaces-1-light.svg",
+      "bytes": 19376,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/static/architecture--reference-architecture-1-dark.svg",
+      "bytes": 25327,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/static/architecture--reference-architecture-1-light.svg",
+      "bytes": 24811,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/static/evaluation-hitl--code-evaluation-acceptance-1-dark.svg",
+      "bytes": 22060,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/static/evaluation-hitl--code-evaluation-acceptance-1-light.svg",
+      "bytes": 21544,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/static/evaluation-hitl--responsibility-and-hitl-1-dark.svg",
+      "bytes": 20834,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/static/evaluation-hitl--responsibility-and-hitl-1-light.svg",
+      "bytes": 20145,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/static/evaluation-hitl--responsibility-and-hitl-2-dark.svg",
+      "bytes": 19103,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/static/evaluation-hitl--responsibility-and-hitl-2-light.svg",
+      "bytes": 18587,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/static/evaluation-hitl--responsibility-and-hitl-3-dark.svg",
+      "bytes": 17686,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/static/evaluation-hitl--responsibility-and-hitl-3-light.svg",
+      "bytes": 17170,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/static/foundations--ai-business-design--asking-versus-delegating-1-dark.svg",
+      "bytes": 20327,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/static/foundations--ai-business-design--asking-versus-delegating-1-light.svg",
+      "bytes": 19811,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/static/foundations--ai-business-design--delegation-and-responsibility-1-dark.svg",
+      "bytes": 23362,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/static/foundations--ai-business-design--delegation-and-responsibility-1-light.svg",
+      "bytes": 22834,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/static/foundations--ai-business-design--delegation-and-responsibility-2-dark.svg",
+      "bytes": 16132,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/static/foundations--ai-business-design--delegation-and-responsibility-2-light.svg",
+      "bytes": 15604,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/static/foundations--ai-business-design--evaluating-business-efficiency-1-dark.svg",
+      "bytes": 21916,
+      "referencedInGeneratedText": false,
+      "decision": "公開対象からの除外は保留",
+      "reason": "生成テキスト内の完全URL参照はなし。相対CSS参照、OGP・外部直リンクの確認を含まないため、未使用とは断定しない。"
+    },
+    {
+      "url": "/diagrams/static/foundations--ai-business-design--evaluating-business-efficiency-1-light.svg",
+      "bytes": 21391,
+      "referencedInGeneratedText": false,
+      "decision": "公開対象からの除外は保留",
+      "reason": "生成テキスト内の完全URL参照はなし。相対CSS参照、OGP・外部直リンクの確認を含まないため、未使用とは断定しない。"
+    },
+    {
+      "url": "/diagrams/static/foundations--guardrail-models-1-dark.svg",
+      "bytes": 20411,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/static/foundations--guardrail-models-1-light.svg",
+      "bytes": 19895,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/static/knowledge-context--human-and-ai-documentation-1-dark.svg",
+      "bytes": 21988,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/static/knowledge-context--human-and-ai-documentation-1-light.svg",
+      "bytes": 21472,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/static/knowledge-context--human-and-ai-documentation-2-dark.svg",
+      "bytes": 16221,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/static/knowledge-context--human-and-ai-documentation-2-light.svg",
+      "bytes": 15693,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/static/knowledge-context--prompt-structure-1-dark.svg",
+      "bytes": 20921,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/static/knowledge-context--prompt-structure-1-light.svg",
+      "bytes": 20405,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/static/knowledge-context--qa-behavior-constraints-1-dark.svg",
+      "bytes": 17610,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/static/knowledge-context--qa-behavior-constraints-1-light.svg",
+      "bytes": 17082,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/static/practices--transferring-ai-practices-1-dark.svg",
+      "bytes": 18773,
+      "referencedInGeneratedText": false,
+      "decision": "公開対象からの除外は保留",
+      "reason": "生成テキスト内の完全URL参照はなし。相対CSS参照、OGP・外部直リンクの確認を含まないため、未使用とは断定しない。"
+    },
+    {
+      "url": "/diagrams/static/practices--transferring-ai-practices-1-light.svg",
+      "bytes": 18248,
+      "referencedInGeneratedText": false,
+      "decision": "公開対象からの除外は保留",
+      "reason": "生成テキスト内の完全URL参照はなし。相対CSS参照、OGP・外部直リンクの確認を含まないため、未使用とは断定しない。"
+    },
+    {
+      "url": "/diagrams/static/software-engineering--ai-technical-investigation-design-architecture-dark.svg",
+      "bytes": 2191,
+      "referencedInGeneratedText": false,
+      "decision": "公開対象からの除外は保留",
+      "reason": "生成テキスト内の完全URL参照はなし。相対CSS参照、OGP・外部直リンクの確認を含まないため、未使用とは断定しない。"
+    },
+    {
+      "url": "/diagrams/static/software-engineering--ai-technical-investigation-design-architecture-light.svg",
+      "bytes": 2191,
+      "referencedInGeneratedText": false,
+      "decision": "公開対象からの除外は保留",
+      "reason": "生成テキスト内の完全URL参照はなし。相対CSS参照、OGP・外部直リンクの確認を含まないため、未使用とは断定しない。"
+    },
+    {
+      "url": "/diagrams/static/software-engineering--ai-technical-investigation-design-crash-flow-dark.svg",
+      "bytes": 4899,
+      "referencedInGeneratedText": false,
+      "decision": "公開対象からの除外は保留",
+      "reason": "生成テキスト内の完全URL参照はなし。相対CSS参照、OGP・外部直リンクの確認を含まないため、未使用とは断定しない。"
+    },
+    {
+      "url": "/diagrams/static/software-engineering--ai-technical-investigation-design-crash-flow-light.svg",
+      "bytes": 4899,
+      "referencedInGeneratedText": false,
+      "decision": "公開対象からの除外は保留",
+      "reason": "生成テキスト内の完全URL参照はなし。相対CSS参照、OGP・外部直リンクの確認を含まないため、未使用とは断定しない。"
+    },
+    {
+      "url": "/diagrams/static/software-engineering--ai-technical-investigation-design-leak-flow-dark.svg",
+      "bytes": 3706,
+      "referencedInGeneratedText": false,
+      "decision": "公開対象からの除外は保留",
+      "reason": "生成テキスト内の完全URL参照はなし。相対CSS参照、OGP・外部直リンクの確認を含まないため、未使用とは断定しない。"
+    },
+    {
+      "url": "/diagrams/static/software-engineering--ai-technical-investigation-design-leak-flow-light.svg",
+      "bytes": 3706,
+      "referencedInGeneratedText": false,
+      "decision": "公開対象からの除外は保留",
+      "reason": "生成テキスト内の完全URL参照はなし。相対CSS参照、OGP・外部直リンクの確認を含まないため、未使用とは断定しない。"
+    },
+    {
+      "url": "/diagrams/static/software-engineering--ai-technical-investigation-design-roles-dark.svg",
+      "bytes": 3341,
+      "referencedInGeneratedText": false,
+      "decision": "公開対象からの除外は保留",
+      "reason": "生成テキスト内の完全URL参照はなし。相対CSS参照、OGP・外部直リンクの確認を含まないため、未使用とは断定しない。"
+    },
+    {
+      "url": "/diagrams/static/software-engineering--ai-technical-investigation-design-roles-light.svg",
+      "bytes": 3341,
+      "referencedInGeneratedText": false,
+      "decision": "公開対象からの除外は保留",
+      "reason": "生成テキスト内の完全URL参照はなし。相対CSS参照、OGP・外部直リンクの確認を含まないため、未使用とは断定しない。"
+    },
+    {
+      "url": "/diagrams/static/software-engineering--ai-technical-investigation-design-roles-mobile-dark.svg",
+      "bytes": 4470,
+      "referencedInGeneratedText": false,
+      "decision": "公開対象からの除外は保留",
+      "reason": "生成テキスト内の完全URL参照はなし。相対CSS参照、OGP・外部直リンクの確認を含まないため、未使用とは断定しない。"
+    },
+    {
+      "url": "/diagrams/static/software-engineering--ai-technical-investigation-design-roles-mobile-light.svg",
+      "bytes": 4470,
+      "referencedInGeneratedText": false,
+      "decision": "公開対象からの除外は保留",
+      "reason": "生成テキスト内の完全URL参照はなし。相対CSS参照、OGP・外部直リンクの確認を含まないため、未使用とは断定しない。"
+    },
+    {
+      "url": "/diagrams/static/software-engineering--code-generation-boundaries-1-dark.svg",
+      "bytes": 23046,
+      "referencedInGeneratedText": false,
+      "decision": "公開対象からの除外は保留",
+      "reason": "生成テキスト内の完全URL参照はなし。相対CSS参照、OGP・外部直リンクの確認を含まないため、未使用とは断定しない。"
+    },
+    {
+      "url": "/diagrams/static/software-engineering--code-generation-boundaries-1-light.svg",
+      "bytes": 22521,
+      "referencedInGeneratedText": false,
+      "decision": "公開対象からの除外は保留",
+      "reason": "生成テキスト内の完全URL参照はなし。相対CSS参照、OGP・外部直リンクの確認を含まないため、未使用とは断定しない。"
+    },
+    {
+      "url": "/diagrams/static/software-engineering--code-generation-boundaries-2-dark.svg",
+      "bytes": 21785,
+      "referencedInGeneratedText": false,
+      "decision": "公開対象からの除外は保留",
+      "reason": "生成テキスト内の完全URL参照はなし。相対CSS参照、OGP・外部直リンクの確認を含まないため、未使用とは断定しない。"
+    },
+    {
+      "url": "/diagrams/static/software-engineering--code-generation-boundaries-2-light.svg",
+      "bytes": 21260,
+      "referencedInGeneratedText": false,
+      "decision": "公開対象からの除外は保留",
+      "reason": "生成テキスト内の完全URL参照はなし。相対CSS参照、OGP・外部直リンクの確認を含まないため、未使用とは断定しない。"
+    },
+    {
+      "url": "/diagrams/static/software-engineering--code-generation-models-1-dark.svg",
+      "bytes": 28380,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/static/software-engineering--code-generation-models-1-light.svg",
+      "bytes": 27864,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/static/software-engineering--code-maintenance-context-1-dark.svg",
+      "bytes": 22546,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/static/software-engineering--code-maintenance-context-1-light.svg",
+      "bytes": 22030,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/static/software-engineering--development-workflow-1-dark.svg",
+      "bytes": 23682,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/static/software-engineering--development-workflow-1-light.svg",
+      "bytes": 23154,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/static/software-engineering--multi-ai-orchestration-1-dark.svg",
+      "bytes": 21881,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/static/software-engineering--multi-ai-orchestration-1-light.svg",
+      "bytes": 21365,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/static/software-engineering--multi-ai-orchestration-2-dark.svg",
+      "bytes": 14570,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/static/software-engineering--multi-ai-orchestration-2-light.svg",
+      "bytes": 14042,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/static/software-engineering--multi-ai-orchestration-3-dark.svg",
+      "bytes": 16383,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/diagrams/static/software-engineering--multi-ai-orchestration-3-light.svg",
+      "bytes": 15867,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/favicon.svg",
+      "bytes": 1167,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/icons/apple-touch-icon.png",
+      "bytes": 24273,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/icons/favicon-32x32.png",
+      "bytes": 1840,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/icons/icon-192.png",
+      "bytes": 32441,
+      "referencedInGeneratedText": false,
+      "decision": "公開対象からの除外は保留",
+      "reason": "生成テキスト内の完全URL参照はなし。相対CSS参照、OGP・外部直リンクの確認を含まないため、未使用とは断定しない。"
+    },
+    {
+      "url": "/icons/icon-512.png",
+      "bytes": 213410,
+      "referencedInGeneratedText": false,
+      "decision": "公開対象からの除外は保留",
+      "reason": "生成テキスト内の完全URL参照はなし。相対CSS参照、OGP・外部直リンクの確認を含まないため、未使用とは断定しない。"
+    },
+    {
+      "url": "/icons/icon-maskable-192.png",
+      "bytes": 21667,
+      "referencedInGeneratedText": false,
+      "decision": "公開対象からの除外は保留",
+      "reason": "生成テキスト内の完全URL参照はなし。相対CSS参照、OGP・外部直リンクの確認を含まないため、未使用とは断定しない。"
+    },
+    {
+      "url": "/icons/icon-maskable-512.png",
+      "bytes": 139298,
+      "referencedInGeneratedText": false,
+      "decision": "公開対象からの除外は保留",
+      "reason": "生成テキスト内の完全URL参照はなし。相対CSS参照、OGP・外部直リンクの確認を含まないため、未使用とは断定しない。"
+    },
+    {
+      "url": "/og/ai-design.png",
+      "bytes": 81177,
+      "referencedInGeneratedText": false,
+      "decision": "公開対象からの除外は保留",
+      "reason": "生成テキスト内の完全URL参照はなし。相対CSS参照、OGP・外部直リンクの確認を含まないため、未使用とは断定しない。"
+    },
+    {
+      "url": "/og/career.png",
+      "bytes": 80451,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    },
+    {
+      "url": "/og/site.png",
+      "bytes": 80927,
+      "referencedInGeneratedText": true,
+      "decision": "維持",
+      "reason": "生成ページ又は資材に参照あり"
+    }
+  ]
+}
