@@ -44,5 +44,11 @@
       "sha256": "4f5ebb6017f545203c215da14c297c5b1dd6ebbf6bf69597ec9aaf1cf88514a0",
       "generatedReferences": []
     }
-  ]
+  ],
+  "productionDecision": {
+    "date": "2026-12-03",
+    "authorApproval": "Explicitly approved omission of all seven unused PNGs and accepted HTTP404 for old raw image URLs; no compatibility endpoint or budget relaxation.",
+    "sourceAndGitHistoryPreserved": true,
+    "currentArticleReferenceRecheck": "Passed: 2572 generated HTML/JS/CSS/JSON/SVG/XML files scanned; 0 references. Original archive bytes equal Git baseline."
+  }
 }

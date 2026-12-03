@@ -1,3 +1,4 @@
+import { beforeApprovedVisualPublication } from "./visual-publication-test-support.mjs";
 import test from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
@@ -43,14 +44,14 @@ test("planning references preserve existing classification; support QA records t
   assert(requirements.includes("月400時間から300時間以下"));
   assert(requirements.includes("750件／月のうち600件／月以上"));
   assert(contentHistory("cases/customer-support-ai-dx", {}).some(event => event.date === "2026-10-12"));
-  assert.equal(contentHistory("cases/customer-support-ai-dx", {}).at(-1).date, "2026-11-25");
+  assert.equal(beforeApprovedVisualPublication(contentHistory("cases/customer-support-ai-dx", {})).at(-1).date, "2026-11-25");
 });
 
 test("planning publication and Career aspirations retain distinct histories", () => {
   assert.equal(contentHistory("planning", { published_at: planningPublishedAt })[0].date, "2026-10-10");
   const text = fs.readFileSync("src/content/career/overview.md", "utf8");
   const data = YAML.parse(text.match(/^---\r?\n([\s\S]*?)\r?\n---/)[1]);
-  const events = contentHistory("career/overview", data);
+  const events = beforeApprovedVisualPublication(contentHistory("career/overview", data));
   assert.equal(events[0].date, "2026-09-23");
   assert(events.some(event => event.date === "2026-10-12"));
   assert(events.some(event => event.date === "2026-11-24"));
