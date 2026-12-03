@@ -54,7 +54,8 @@ test("update_note is preserved in the dated revision without duplicating an even
   assert(events.at(-1).text.includes(data.update_note));
   assert.equal(contentHistory("example/article", data).at(-1).type, "revised");
   const long = contentHistory("practices/adoption-governance", { updated_at: "2026-10-09", update_note: "追加の実質改訂" });
-  assert.equal(long.length, 4);
+  assert.equal(long.length, 5);
+  assert(long.some(event => event.date === "2026-12-04" && event.type === "revised"));
   assert.equal(long[0].type, "published");
 });
 

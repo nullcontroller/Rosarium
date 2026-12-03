@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-03T22:08:31.172Z",
+  "at": "2026-12-03T22:37:49.752Z",
   "pass": true,
   "rows": [
     {
@@ -15,9 +15,9 @@
       "renderedFormulaCount": 0,
       "figures": 3,
       "beforeCharacters": 6671,
-      "proseCharacters": 6356,
-      "renderedTextCharacters": 6801,
-      "htmlBytes": 58636
+      "proseCharacters": 6455,
+      "renderedTextCharacters": 6895,
+      "htmlBytes": 58849
     },
     {
       "key": "D1",
@@ -32,9 +32,9 @@
       "renderedFormulaCount": 0,
       "figures": 0,
       "beforeCharacters": 2275,
-      "proseCharacters": 2466,
-      "renderedTextCharacters": 2698,
-      "htmlBytes": 42520
+      "proseCharacters": 2435,
+      "renderedTextCharacters": 2662,
+      "htmlBytes": 42360
     },
     {
       "key": "S1",
@@ -49,9 +49,9 @@
       "renderedFormulaCount": 45,
       "figures": 3,
       "beforeCharacters": 10190,
-      "proseCharacters": 9961,
-      "renderedTextCharacters": 12053,
-      "htmlBytes": 127424
+      "proseCharacters": 9842,
+      "renderedTextCharacters": 11924,
+      "htmlBytes": 126987
     },
     {
       "key": "S2",
@@ -66,9 +66,9 @@
       "renderedFormulaCount": 34,
       "figures": 2,
       "beforeCharacters": 8836,
-      "proseCharacters": 8883,
-      "renderedTextCharacters": 10449,
-      "htmlBytes": 130489
+      "proseCharacters": 8721,
+      "renderedTextCharacters": 10277,
+      "htmlBytes": 130208
     },
     {
       "key": "S3",
@@ -83,9 +83,9 @@
       "renderedFormulaCount": 22,
       "figures": 1,
       "beforeCharacters": 8121,
-      "proseCharacters": 7868,
-      "renderedTextCharacters": 8823,
-      "htmlBytes": 98866
+      "proseCharacters": 7776,
+      "renderedTextCharacters": 8721,
+      "htmlBytes": 98617
     },
     {
       "key": "M1",
@@ -100,9 +100,9 @@
       "renderedFormulaCount": 84,
       "figures": 2,
       "beforeCharacters": 5001,
-      "proseCharacters": 5374,
-      "renderedTextCharacters": 8711,
-      "htmlBytes": 206277
+      "proseCharacters": 5277,
+      "renderedTextCharacters": 8604,
+      "htmlBytes": 205886
     },
     {
       "key": "M2",
@@ -117,9 +117,9 @@
       "renderedFormulaCount": 96,
       "figures": 3,
       "beforeCharacters": 9448,
-      "proseCharacters": 8708,
-      "renderedTextCharacters": 12553,
-      "htmlBytes": 231863
+      "proseCharacters": 8628,
+      "renderedTextCharacters": 12463,
+      "htmlBytes": 231479
     }
   ],
   "scope": "原数式の集合・本文中の出典URL・既存アンカー・生成HTMLの重複IDを検査。意味上の重複整理・段落の接続は別途記事全体でレビュー。",

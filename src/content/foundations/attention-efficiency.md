@@ -6,10 +6,11 @@ ai_theme: ai-mathematics
 kind: principle
 section: foundations
 status: published
+lifecycle: retired
+lifecycle_reason: "関連する技術記事へ内容を統合し、旧URLと原稿を保存しています。"
 public: true
-lifecycle: active
 published_at: "2026-11-26"
-last_updated: "2026-11-27"
+last_updated: "2026-12-04"
 tags: [数理基礎, 第1段階]
 ---
 

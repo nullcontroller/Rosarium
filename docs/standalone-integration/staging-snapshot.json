@@ -1,42 +1,42 @@
 {
-  "snapshot": "site-r2",
+  "snapshot": "site-final-r1",
   "origin": "https://nullcontroller.tail8bbb3b.ts.net:8453",
   "landing": "/reviews/standalone-integration-20261204/",
   "rows": [
     {
       "id": "essays/it-strategy-and-not-building",
       "title": "IT投資をどう選ぶか ― 作る・使う・作らないをライフサイクルで判断する",
-      "sha256": "f9cf901f4044175a3c0b720083f58ce0445b9d18b3c8a4241db3ddc5c869fc4b"
+      "sha256": "251874bfcc1c89a4892e30548a9a09c531df91043c6602c3bb9fbac64c75251e"
     },
     {
       "id": "practices/adoption-governance",
       "title": "AIを業務へ定着させる ― 役割・教育・評価を一つの運用にする",
-      "sha256": "214ee0b8e9a18e7909efc69d2d03bea9d7f42e0658d347e8696cee89a70f74fd"
+      "sha256": "6b420bfcda49138e5fee37c8d45c1b92e90cff7d8bd947ef4067d7093d086e41"
     },
     {
       "id": "knowledge-context/prompt-structure",
       "title": "業務プロンプトの設計 ― 指示・知識・根拠を分け、出力契約まで組み立てる",
-      "sha256": "ba6952c636beaf882b515eccf08ef1e3e174642e0a976909d77baac1f3e9f03b"
+      "sha256": "1ef554a589b923f0c7c10cb8a2bb44c1bfb69bcf291b846020fdfa3b86c86470"
     },
     {
       "id": "evaluation-hitl/qa-evaluation",
       "title": "生成AIの評価設計 ― QAを例に、評価データ・指標・回帰検証をつなぐ",
-      "sha256": "b9c424077c3986db7f9cef2a8fd999897fb6c36d608a367366d907c9f80c6dcd"
+      "sha256": "bd3ada2375b89328e70ef082a3fe8652f975b9e49b0f9e281867c6fd52396c5c"
     },
     {
       "id": "architecture/change-and-reevaluation",
       "title": "AIシステムの運用・変更管理 ― 観測、SLO、再評価、復旧をつなぐ",
-      "sha256": "b5a5bea1f2a4ba1f1bff0fe080a3bf56f59eadc3996f05db6fe3a5eb994ef14e"
+      "sha256": "591aa8f1b93e30589855b887497cf44f238af50dfe5674e7ec708d40d5add074"
     },
     {
       "id": "foundations/attention-information-flow",
       "title": "Attentionの計算原理と効率化 ― 情報の集約からメモリ転送まで",
-      "sha256": "3e309ca77de21a06c185f3e6ee6f81dcbac1ebda220354945e2d82d51ca692ca"
+      "sha256": "56c313e0068ff6f86710ac91f6fa0f38ccc45128921f63be5e1250c388c2ec8f"
     },
     {
       "id": "foundations/conditional-probability",
       "title": "生成AIの出力はどう決まるか ― 条件付き確率と生成設定の数理",
-      "sha256": "7f47b23819c5e7ec1759dbb8045723f63b5b31555b56dbfdaf9055262cfa8aba"
+      "sha256": "8d640f3f432139dff1f2d7887c955cd3b68a0ea16d2597037b8fe5f24e117298"
     }
   ],
   "production": false

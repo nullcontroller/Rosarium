@@ -5,7 +5,9 @@ layer: "practice"
 kind: "guide"
 section: "practices"
 status: published
-last_updated: "2026-10-08"
+lifecycle: retired
+lifecycle_reason: "関連する技術記事へ内容を統合し、旧URLと原稿を保存しています。"
+last_updated: "2026-12-04"
 order: 20
 entry_points:
   - ai

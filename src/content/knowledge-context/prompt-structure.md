@@ -28,18 +28,13 @@ publication_date_basis: fallback
 
 <span id="プロンプト設計の基本構造" aria-hidden="true"></span>
 
-
-
-
 プロンプトは、AIへ丁寧にお願いする文章ではありません。
 
 > プロンプトは、確率的に出力を生成するコンポーネントへ、目的、入力、根拠、判断基準、停止条件、出力契約を渡すインターフェースである。
 
 Role、命令、RAG、出力形式を一つの長文へ詰め込むのではなく、異なる責務として分けます。
 
-
 <h3 id="必須の五要素が存在するわけではない">「必須の五要素」が存在するわけではない</h3>
-
 
 プロンプト設計では、よく次の要素が挙げられます。
 
@@ -59,17 +54,15 @@ Role、命令、RAG、出力形式を一つの長文へ詰め込むのではな�
 
 プロンプトの要素は、文章上の見出しではなく、**AIシステムへ渡す情報の責務**として考えます。
 
-
 <a id="former-instruction-knowledge-evidence"></a>
 
 <span id="former-instruction-knowledge-evidence--instructionknowledgeevidenceの責務分離" aria-hidden="true"></span>
-
 
 AIへ渡す情報は、すべて最終的にはモデルが読み取るコンテキストになります。
 
 しかし、AIシステムを設計する際には、その情報を役割ごとに分けて考えた方が、更新・検証・障害分析をしやすくなります。
 
-この資料では、AIへ与える情報を次の三つに整理します。
+本稿では、AIへ与える情報を次の三つに整理します。
 
 1. Instruction：何をさせるか
 2. Knowledge：何を前提とするか
@@ -79,9 +72,7 @@ AIへ渡す情報は、すべて最終的にはモデルが読み取るコンテ
 
 実装上は、三つとも一つのプロンプトやコンテキストへ格納される場合があります。重要なのは保存場所ではなく、**その情報が何の役割を担っているか**です。
 
-
 <h3 id="former-instruction-knowledge-evidence--数式で見た三つの役割">数式で見た三つの役割</h3>
-
 
 入力を $X$、指示を $I$、継続的な知識を $K$、検索によって取得した根拠を $Z$、出力を $Y$ とします。
 
@@ -101,9 +92,7 @@ $$
 
 この式はAIの内部を完全に説明するものではありません。設計上、**何を変えると出力が変わり得るのか**を整理するためのモデルです。
 
-
 <h3 id="former-instruction-knowledge-evidence--1-instruction何をさせるか">Instruction：何をさせるか</h3>
-
 
 Instructionは、AIへ今回の仕事と振る舞いを伝える情報です。
 
@@ -128,9 +117,7 @@ $$
 
 Instructionは重要ですが、セキュリティ機構そのものではありません。
 
-
 <h3 id="former-instruction-knowledge-evidence--2-knowledge何を前提とするか">Knowledge：何を前提とするか</h3>
-
 
 Knowledgeは、複数の処理で継続的に利用する知識です。
 
@@ -153,9 +140,7 @@ AIが組織固有の前提を理解し、同じ基準を繰り返し利用する
 
 社内ルールや現在の仕様は、モデルが最初から知っているとは限りません。知っているように見えても、古い情報や一般論である可能性があります。
 
-
 <h3 id="former-instruction-knowledge-evidence--3-retrieved-evidence今回何を根拠として使うか">Retrieved Evidence：今回、何を根拠として使うか</h3>
-
 
 Retrieved Evidenceは、今回の入力に応じて検索し、回答の根拠候補として取り出した情報です。
 
@@ -190,9 +175,7 @@ $$
 
 Retrieved Evidenceは「真実」ではなく、**回答時に利用する根拠候補**です。
 
-
 <h3 id="former-instruction-knowledge-evidence--三つは保存場所ではなく役割で分ける">三つは、保存場所ではなく役割で分ける</h3>
-
 
 例えば、ある社内規程が常にAIへ与えられるなら、継続的なKnowledgeとして扱えます。
 
@@ -231,9 +214,7 @@ AIの回答
 | Knowledge | 何を継続的な前提とするか | 定義、規則、判断基準、確定事項 |
 | Retrieved Evidence | 今回どの根拠を使うか | 検索対象、検索条件、鮮度、出典 |
 
-
 <h3 id="former-instruction-knowledge-evidence--なぜ役割を分けるのか">なぜ役割を分けるのか</h3>
-
 
 三つを分ける目的は、AIを必ず正しく動かすことではありません。
 
@@ -271,11 +252,9 @@ Generationの問題
 - 誤りの原因を記録し、改善先を特定する
 - モデルを交換しても業務上の前提を維持する
 
-
 ## 六つの責務へ具体化する
 
 <h3 id="プロンプトを条件付き生成として考える">プロンプトを条件付き生成として考える</h3>
-
 
 LLMは、完成した回答候補の一覧から最適解を選ぶのではありません。
 
@@ -313,9 +292,7 @@ $$
 > プロンプトは出力を条件付ける。  
 > 権限、検証、承認、実行遮断を代替するものではない。
 
-
 <h3 id="基本構造は六つの責務へ分ける">基本構造は六つの責務へ分ける</h3>
-
 
 | 要素 | 問い | 例 |
 | --- | --- | --- |
@@ -330,9 +307,7 @@ $$
 
 システム側に固定するもの、Knowledgeとして管理するもの、質問ごとに変わるものを分けます。
 
-
 <h3 id="1-task何を達成するか">Task：何を達成するか</h3>
-
 
 Taskは、今回の処理で達成する状態を定義します。
 
@@ -355,7 +330,6 @@ Taskには、少なくとも次を対応させます。
 
 <h3 id="goalとtaskを分ける場合">GoalとTaskを分ける場合</h3>
 
-
 長い業務では、GoalとTaskを分けることがあります。
 
 | 区分 | 意味 | 例 |
@@ -369,9 +343,7 @@ Taskだけを渡すと、局所的には正しくても業務目的と合わな�
 
 上位目的が出力判断へ必要な場合だけ、GoalもContextへ含めます。
 
-
 <h3 id="2-input今回の処理対象を分離する">Input：今回の処理対象を分離する</h3>
-
 
 Inputは、利用者の質問、変換対象の文章、レビュー対象コードなど、今回変化するデータです。
 
@@ -399,9 +371,7 @@ InstructionとInputを同じ文章へ混ぜると、どこまでが命令で、�
 
 しかし、設計上の信頼境界を明示し、後段の検証や権限制御へ接続しやすくなります。
 
-
 <h3 id="3-context判断に利用できる情報を渡す">Context：判断に利用できる情報を渡す</h3>
-
 
 Contextは、モデルが今回の出力を生成するときに利用できる情報です。
 
@@ -445,7 +415,6 @@ $$
 
 <h3 id="長いcontextは利用可能なcontextとは限らない">長いContextは、利用可能なContextとは限らない</h3>
 
-
 Context windowへ入る量が増えても、必要情報を常に同じ精度で利用できるとは限りません。
 
 `Lost in the Middle`では、関連情報の位置によって長文Contextの利用性能が変化することが示されています。
@@ -460,9 +429,7 @@ Context windowへ入る量が増えても、必要情報を常に同じ精度で
 
 「入るから全部入れる」は、Context設計ではありません。
 
-
 <h3 id="4-criteria判断基準制約停止条件を分ける">Criteria：判断基準、制約、停止条件を分ける</h3>
-
 
 Criteriaは、AIが出力候補をどう評価し、どの条件で回答を止めるかを定義します。
 
@@ -480,7 +447,6 @@ Criteriaは、AIが出力候補をどう評価し、どの条件で回答を止�
 これらは、Policy Knowledgeとして版、Scope、根拠、責任者を持たせ、実行時にCriteriaとして渡します。
 
 <h3 id="criteriaの種類">Criteriaの種類</h3>
-
 
 | 種類 | 内容 | 例 |
 | --- | --- | --- |
@@ -503,7 +469,6 @@ Criteriaは、AIが出力候補をどう評価し、どの条件で回答を止�
 
 <h3 id="ソフト制約とハード制約">ソフト制約とハード制約</h3>
 
-
 自然言語のCriteriaは、主に出力分布を変えるソフト制約です。
 
 一方、次はモデル外部で強制します。
@@ -517,9 +482,7 @@ Criteriaは、AIが出力候補をどう評価し、どの条件で回答を止�
 
 出力形式に「箇条書き」と書くことと、「機密情報を開示しない」は、同じ種類の制約ではありません。
 
-
 <h3 id="5-examples必要な境界を具体化する">Examples：必要な境界を具体化する</h3>
-
 
 Examplesは任意要素です。
 
@@ -532,7 +495,6 @@ GPT-3の研究で示されたFew-shot promptingのように、モデルはContex
 例の選択、順序、類似性、誤りは出力へ影響します。
 
 <h3 id="用意したい例">用意したい例</h3>
-
 
 - 典型的な正常例
 - 情報不足で追加質問する例
@@ -562,9 +524,7 @@ Expected Output:
 
 規則の適用方法や出力契約を具体化するテスト可能なケースです。
 
-
 <h3 id="6-output-contract表示ではなく後工程との契約にする">Output Contract：表示ではなく後工程との契約にする</h3>
-
 
 Output Formatを、Markdown、表、箇条書きの指定だけで終わらせません。
 
@@ -609,9 +569,7 @@ QAチャットの例です。
 
 構文検証、意味検証、権限検証を分けます。
 
-
 <h3 id="roleは補助要素である">Roleは補助要素である</h3>
-
 
 Roleは、AIへ「何者として振る舞うか」を指定する表現です。
 
@@ -642,16 +600,13 @@ Roleを使う場合は、次の用途に限定すると整理しやすくなり�
 
 TaskとCriteriaが明確なら、Roleを置かない設計も成立します。
 
-
 ## QAの情報を実行時の入力へ組み立てる
 
 <h3 id="former-instruction-knowledge-evidence--qaチャットで考える">QAチャットで考える</h3>
 
-
 社内規程に答えるQAチャットを例にします。
 
 <h3 id="former-instruction-knowledge-evidence--instruction">Instruction</h3>
-
 
 ```text
 質問に関係する規程を根拠として回答する。
@@ -660,7 +615,6 @@ TaskとCriteriaが明確なら、Roleを置かない設計も成立します。
 ```
 
 <h3 id="former-instruction-knowledge-evidence--knowledge">Knowledge</h3>
-
 
 ```text
 社内用語の定義
@@ -671,7 +625,6 @@ TaskとCriteriaが明確なら、Roleを置かない設計も成立します。
 
 <h3 id="former-instruction-knowledge-evidence--retrieved-evidence">Retrieved Evidence</h3>
 
-
 ```text
 利用者の質問に応じて検索された、現在有効な規程の該当箇所
 ```
@@ -680,9 +633,7 @@ TaskとCriteriaが明確なら、Roleを置かない設計も成立します。
 
 実行権限や承認は、AIへ与える情報の分類とは別の問題です。影響の大きい操作には、認証、認可、人間の承認、監査ログなどを組み合わせます。
 
-
 <h3 id="一つの長文ではなく実行時に組み立てる">一つの長文ではなく、実行時に組み立てる</h3>
-
 
 業務システムでは、プロンプト全体を一枚の文章として手作業で管理しない方がよい場合があります。
 
@@ -715,11 +666,9 @@ Prompt Injection対策としても、信頼できるInstructionと、信頼で�
 
 入力・検索・権限・出力・実行の各地点で防御します。
 
-
 ## 情報の競合とシステム側の境界を扱う
 
 <h3 id="プロンプトが担わないもの">プロンプトが担わないもの</h3>
-
 
 プロンプトだけでは解決できない問題があります。
 
@@ -737,9 +686,7 @@ Prompt Injection対策としても、信頼できるInstructionと、信頼で�
 
 プロンプトは重要ですが、AIシステム全体の一部です。
 
-
 <h3 id="長さではなく情報価値と競合を管理する">長さではなく、情報価値と競合を管理する</h3>
-
 
 長いプロンプトが悪いのではありません。
 
@@ -769,9 +716,7 @@ $$
 
 「書けるだけ書く」ではなく、その情報が今回の判断へ必要か、競合や誤適用を増やさないかを確認するための補助線です。
 
-
 <h3 id="former-instruction-knowledge-evidence--三つを分けても正しさは保証されない">三つを分けても、正しさは保証されない</h3>
-
 
 Instruction、Knowledge、Retrieved Evidenceを整理すると、AIシステムは理解しやすくなります。
 
@@ -789,11 +734,9 @@ Instruction、Knowledge、Retrieved Evidenceを整理すると、AIシステム�
 
 三つの役割を分けることの価値は、正解を保証することではなく、**どの条件で出力が作られ、どこを検証すべきかを見えるようにすること**です。
 
-
 ## 出力契約と評価で設計を確かめる
 
 <h3 id="プロンプトは評価データで選ぶ">プロンプトは評価データで選ぶ</h3>
-
 
 文章として分かりやすいプロンプトが、常に最良の出力を生むとは限りません。
 
@@ -841,9 +784,7 @@ $$
 
 モデル、生成設定、検索Index、Knowledge版を固定または記録し、回帰評価します。
 
-
 <h3 id="実務用の基本テンプレート">実務用の基本テンプレート</h3>
-
 
 ```text
 [TASK]
@@ -881,11 +822,9 @@ $$
 
 複雑な業務では、Policy Knowledge、RAG、Tool Schema、Validatorを外部構成として接続します。
 
+<h3 id="このページの定義">本稿の定義</h3>
 
-<h3 id="このページの定義">このページの定義</h3>
-
-
-このページでは、プロンプト設計を次のように定義します。
+本稿では、プロンプト設計を次のように定義します。
 
 > プロンプト設計とは、AIへの依頼文を上手に書くことではない。  
 > Task、Input、Context、Criteria、Examples、Output Contractを、信頼境界と後工程を考慮して組み立て、評価データによって改善することである。
@@ -902,17 +841,17 @@ KnowledgeとRAGは同義ではありません。
 
 そして、プロンプトで担えない権限、承認、強制、評価、責任をシステム側へ残します。
 
+<span id="統合記事のまとめ" aria-hidden="true"></span>
 
-## 統合記事のまとめ
+## まとめ
 
 <a id="former-instruction-knowledge-evidence--まとめ"></a>
 
 情報の三つの役割は、プロンプトの六つの責務と一対一の分類ではありません。何を指示し、何を前提とし、何を今回の根拠として取得したかを明らかにしたうえで、入力と出力契約へ具体化します。生成条件の整理と、権限・承認・検証の制御を接続することが、業務で採用できる成果物への条件です。
 
-## 出典と導出の参照先
+## 参考資料
 
-<h3 id="参考資料">参考資料</h3>
-
+<span id="former-instruction-knowledge-evidence--参考資料" aria-hidden="true"></span>
 
 - [Brown et al., Language Models are Few-Shot Learners](https://arxiv.org/abs/2005.14165)
 - [Ouyang et al., Training Language Models to Follow Instructions with Human Feedback](https://arxiv.org/abs/2203.02155)
@@ -921,13 +860,4 @@ KnowledgeとRAGは同義ではありません。
 - [Greshake et al., Not What You've Signed Up For: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection](https://arxiv.org/abs/2302.12173)
 - [Scholak et al., PICARD: Parsing Incrementally for Constrained Auto-Regressive Decoding from Language Models](https://aclanthology.org/2021.emnlp-main.779/)
 
-
-AIを「使う」のではなく、実務システムの中でどう設計するかを整理しています。
-
-[AI Designを読む](/Rosarium/ai-design/)
-
-<h3 id="former-instruction-knowledge-evidence--参考資料">参考資料</h3>
-
-
-- Brown et al., [Language Models are Few-Shot Learners](https://arxiv.org/abs/2005.14165)
 - Lewis et al., [Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks](https://arxiv.org/abs/2005.11401)

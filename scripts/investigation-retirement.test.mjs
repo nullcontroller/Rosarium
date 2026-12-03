@@ -1,3 +1,4 @@
+import { standaloneIntegrationPlans } from "../src/data/standalone-integrations.mjs";
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -16,8 +17,8 @@ const body=t=>t.replace(/^---\n[\s\S]*?\n---/,'');
 test('only the approved investigation article is retired and its original manuscript remains intact',()=>{
  const files=execFileSync('git',['ls-tree','-r','--name-only',baseline,'src/content'],{encoding:'utf8'}).trim().split('\n').filter(f=>f.endsWith('.md'));
  const changed=files.filter(f=>(metadata(read(f)).lifecycle??'active')!==(metadata(old(f)).lifecycle??'active'));
- assert.deepEqual(changed,[`src/content/${id}.md`]);
- const source=read(changed[0]),before=old(changed[0]);
+ assert.deepEqual(changed.sort(),[`src/content/${id}.md`, ...standaloneIntegrationPlans.map(p => `src/content/${p.sourceId}.md`)].sort());
+ const source=read(`src/content/${id}.md`),before=old(`src/content/${id}.md`);
  assert(source.endsWith(body(before)),'Preserve the complete original body after the archive notice');
  assert.equal(metadata(source).published_at,metadata(before).published_at);
  assert(source.includes('品質不足ではなく'));

@@ -1,0 +1,40 @@
+
+> check
+> astro check && node scripts/verify-content.mjs && node scripts/verify-content-health.mjs && node scripts/verify-prose-layout.mjs && node scripts/verify-content-ids.mjs
+
+07:38:59 [content] Syncing content
+07:38:59 [content] Synced content
+07:38:59 [types] Generated 1.95s
+07:38:59 [check] Getting diagnostics for Astro files in D:\50.GitHub\50.Rosarium\standalone-integration-review-20261204...
+[96mdocs/standalone-integration/compose.mjs[0m:[93m45[0m:[93m145[0m - [93mwarning[0m[90m ts(6133): [0m'm' is declared but its value is never read.
+
+[7m45[0m  if(moved){text=text.replace(/\bid=(['"])([^'"]+)\1/g,(m,q,v)=>v===headingId?m:'id='+q+prefix+v+q);text=text.replace(/href=(['"])#([^'"]+)\1/g,(m,q,v)=>'href='+q+'#'+prefix+v+q);}
+[7m  [0m [93m                                                                                                                                                ~[0m
+
+[96mscripts/editorial-preservation.mjs[0m:[93m5[0m:[93m7[0m - [93mwarning[0m[90m ts(6133): [0m'sha' is declared but its value is never read.
+
+[7m5[0m const sha=b=>createHash('sha256').update(b).digest('hex');
+[7m [0m [93m      ~~~[0m
+
+[96mscripts/pwa.test.mjs[0m:[93m20[0m:[93m172[0m - [93mwarning[0m[90m ts(80007): [0m'await' has no effect on the type of this expression.
+
+[7m20[0m   return { stores, caches, activate: async () => { /** @type {Promise<void> | undefined} */ let complete; handlers.activate({ waitUntil: promise => complete = promise }); await complete; }, request: (path, mode = 'navigate') => {
+[7m  [0m [93m                                                                                                                                                                           ~~~~~~~~~~~~~~[0m
+
+[96msrc/pages/[...id].astro[0m:[93m245[0m:[93m25[0m - [93mwarning[0m[90m ts(2570): [0mCould not find name 'legacyPocFragments'. Did you mean 'followLegacyPocFragment'?
+
+[7m245[0m       if (Object.hasOwn(legacyPocFragments, alias)) location.replace(legacyPocFragments[alias]);
+[7m   [0m [93m                        ~~~~~~~~~~~~~~~~~~[0m
+
+Result (280 files): 
+- 0 errors
+- 0 warnings
+- 4 hints
+
+Verified: 16 articles, 3 books, 24 chapters, 30 Wiki pages, 15 assets; provenance metadata, coverage audits, order and slugs.
+Verified the public Career gateway, retired private profile and provenance.
+Revision-date diff check: 157 manuscripts against HEAD; editorial date 2026-12-04.
+Verified content health: 157 audited Markdown pages, 155 public pages, 4 canonical references, 3 canonical practices; entry points AI-only=92, DX-only=1, AI+DX=56.
+Verified explicit primary domains for all manuscripts; legacy metadata does not determine ownership.
+Prose layout: 157 sources, 31 structural breaks preserved, 0 HTML pages checked
+Content ID guard: 157 current identities; 155 ever-public identities protected; 16 historical deleted identities reserved; no duplicate, rename or reuse.

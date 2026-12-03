@@ -349,22 +349,7 @@ export const primaryDomain = entry => {
   return assignment.primary;
 };
 export const planningGroups = [
-  {
-    "id": "reading",
-    "title": "業務課題とシステム化範囲",
-    "summary": "仕事の必要性と価値を問い、作る・作らないを選ぶ。",
-    "ids": [
-      "essays/it-strategy-and-not-building"
-    ]
-  },
-  {
-    "id": "investment",
-    "title": "投資と成果を判断する",
-    "summary": "AIを題材に、総コスト・評価基準・得られる価値の関係を読む。",
-    "ids": [
-      "essays/ai-investment-value-cost-evolution"
-    ]
-  }
+  { id: "reading", title: "業務課題から投資と対象範囲を判断する", summary: "仕事の必要性と価値を問い、作る・使う・作らないを総コストと維持責任から選ぶ。", ids: ["essays/it-strategy-and-not-building"] }
 ];
 export const systemDesignGroups = [
   {
@@ -385,7 +370,6 @@ export const systemDesignGroups = [
     "ids": [
       "architecture/change-and-reevaluation",
       "architecture/cost-latency-routing",
-      "architecture/observability-and-slo",
       "architecture/prompts-as-interfaces",
       "architecture/reference-architecture",
       "architecture/security-threat-modeling"
@@ -398,7 +382,6 @@ export const systemDesignGroups = [
     "ids": [
       "knowledge-context/context-before-model-performance",
       "knowledge-context/human-and-ai-documentation",
-      "knowledge-context/instruction-knowledge-evidence",
       "knowledge-context/prompt-failure-modes",
       "knowledge-context/prompt-structure",
       "knowledge-context/qa-behavior-constraints",
@@ -411,7 +394,6 @@ export const systemDesignGroups = [
     "summary": "候補の採用・承認・停止の責任を定め、人間が判断できない場合の引継ぎを設計する。回答・コードの検証、採用基準、回帰テスト、人間レビューを分ける。",
     "ids": [
       "evaluation-hitl/code-evaluation-acceptance",
-      "evaluation-hitl/datasets-and-regression",
       "evaluation-hitl/qa-evaluation",
       "evaluation-hitl/responsibility-and-hitl",
       "foundations/answer-scope",

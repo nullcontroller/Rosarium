@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-03T22:09:10.698Z",
+  "at": "2026-12-03T22:40:19.153Z",
   "pass": true,
   "origin": "https://nullcontroller.tail8bbb3b.ts.net:8453",
   "landing": "https://nullcontroller.tail8bbb3b.ts.net:8453/reviews/standalone-integration-20261204/",
@@ -75,16 +75,12 @@
       "title": "04. AIに任せない条件を、先に決める"
     },
     {
-      "url": "/architecture/observability-and-slo/",
-      "title": "AIシステムのオブザーバビリティとSLO設計"
+      "url": "/evaluation-hitl/responsibility-and-hitl/",
+      "title": "AI出力の責任境界とHITL"
     },
     {
       "url": "/knowledge-context/context-before-model-performance/",
       "title": "コンテキストに基づくAIと調査経路の選択"
-    },
-    {
-      "url": "/evaluation-hitl/responsibility-and-hitl/",
-      "title": "AI出力の責任境界とHITL"
     },
     {
       "url": "/software-engineering/code-generation-models/",
@@ -121,6 +117,10 @@
     {
       "url": "/knowledge-context/qa-behavior-constraints/",
       "title": "QAチャットの回答・停止・移管設計"
+    },
+    {
+      "url": "/evaluation-hitl/code-evaluation-acceptance/",
+      "title": "コード生成AIの評価と採用設計"
     }
   ],
   "offline": {

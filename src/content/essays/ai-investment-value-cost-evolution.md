@@ -6,11 +6,13 @@ publication_format: essay
 kind: essay
 section: essays
 status: published
+lifecycle: retired
+lifecycle_reason: "関連する技術記事へ内容を統合し、旧URLと原稿を保存しています。"
 primaryCategory: value-design
 secondaryCategories: [selection-retirement]
 published_at: "2026-10-30"
 updated_at: "2026-10-30"
-last_updated: "2026-10-30"
+last_updated: "2026-12-04"
 entry_points: [ai, dx]
 tags: [AI投資, 費用対効果, 業務設計, 技術進化]
 update_type: new

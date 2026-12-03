@@ -1,0 +1,37 @@
+[
+  {
+    "key": "P1",
+    "id": "essays/it-strategy-and-not-building",
+    "decision": "本文を敬体に統一。保守・廃止責任を扱う自己参照を説明文へ変更し、投資判断の入口から価値・総コスト・標準環境・撤退までを一記事として接続。ROIの厳密式と概念モデルの区別、著者のレガシー保守経験を維持。"
+  },
+  {
+    "key": "D1",
+    "id": "practices/adoption-governance",
+    "decision": "導入・教育・評価・継続判断を常体に統一。重複する教育効果へのリンクと、隣接する同義の小見出しを整理。操作習得だけでは足りなかった著者の経験を維持。"
+  },
+  {
+    "key": "S1",
+    "id": "knowledge-context/prompt-structure",
+    "decision": "「この資料」を本稿の文脈へ変更。三つの情報の役割と六つの責務を区別する説明を維持。旧AI Designへの宣伝文を除去し、Brownらの同一文献を一件へ集約。"
+  },
+  {
+    "key": "S2",
+    "id": "evaluation-hitl/qa-evaluation",
+    "decision": "「前ページ」の導入をQAシステムの評価範囲の説明へ置換し、本文を敬体に統一。途中の「はじめに」と重複した結語を整理。RAGAS・FActScoreは公刊版とプレプリントを一つの文献項目へ併記。Wilson区間・標本条件・工程別指標を維持。"
+  },
+  {
+    "key": "S3",
+    "id": "architecture/change-and-reevaluation",
+    "decision": "本文を常体にそろえ、観測・構成版・SLO・変更評価・復旧の流れを維持。内容のない分類用見出しを互換アンカーへ変更。NIST AI RMF 1.0はDOIと公開案内を一件へ統合し、一般原則・説明モデル・設計仮説の区別を維持。"
+  },
+  {
+    "key": "M1",
+    "id": "foundations/attention-information-flow",
+    "decision": "計算原理への旧記事的な自己参照を、後半の実行方式への接続文へ変更。本文を常体へ統一し、KVキャッシュとQuery・Key・Valueの用語案内を一か所へ集約。オンライン集計、計算量、IO、近似の成立条件を維持。"
+  },
+  {
+    "key": "M2",
+    "id": "foundations/conditional-probability",
+    "decision": "Temperatureを新しい別記事として紹介する途中の導入を、条件付き確率からlogitへ進む接続文へ変更。top-k・top-pの重複見出しを整理。自己回帰モデルという対象範囲、数式・不等式・境界条件を維持。"
+  }
+]

@@ -1,3 +1,4 @@
+import { standaloneIntegrationPlans } from "../src/data/standalone-integrations.mjs";
 import { compatibilityFor } from "../src/data/compatibility-urls.mjs";
 import test from "node:test";
 import assert from "node:assert/strict";
@@ -14,7 +15,7 @@ const body=t=>t.slice(t.indexOf("\n---",4)+4);
 test("the November 26 transitions remain preserved alongside the separately approved November 27 retirement",()=>{
  const files=execFileSync("git",["ls-tree","-r","--name-only",baseline,"src/content"],{encoding:"utf8"}).trim().split("\n").filter(f=>f.endsWith(".md")).map(f=>f.replace(/^src\/content\//,""));const changes=[];
  for(const f of files){const id=f.replaceAll("\\","/").replace(/\.md$/,"");if((data(read(id)).lifecycle??"active")!==(data(before(id)).lifecycle??"active"))changes.push(id);}
- assert.deepEqual(changes.sort(),[...ids,"software-engineering/engineering-judgment-in-ai-code-review"].sort());
+ assert.deepEqual(changes.sort(),[...ids,"software-engineering/engineering-judgment-in-ai-code-review",...standaloneIntegrationPlans.filter(p => files.includes(p.sourceId+".md")).map(p => p.sourceId)].sort());
  for(const id of ids){assert.equal(body(read(id)),body(before(id)));assert.equal(data(read(id)).lifecycle,"retired");assert(data(read(id)).lifecycle_reason);assert.equal(data(read(id)).published_at,data(before(id)).published_at);}
 });
 test("unique knowledge is integrated into the existing argument rather than appended",()=>{

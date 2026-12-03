@@ -1,0 +1,11 @@
+{
+  "masterAtAudit": "b5a4f9cd19f91c499cd917ca88fd589c2f5e1043",
+  "reviewBaseline": "f132bb5fb2bfe2c893dc68def282d8bc681e8ec4",
+  "approvedVisualBase": "64f711c2e9e1f402f71c0cf78436900f61185887",
+  "mergeBase": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+  "beforeFinishingCommitDivergence": "origin/master only 15, review branch only 4",
+  "masterMerged": false,
+  "productionDeployed": false,
+  "forcePush": false,
+  "protectedOtherContentDiff": []
+}

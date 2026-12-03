@@ -1,0 +1,83 @@
+{
+  "conditions": "Windows Chrome、ローカルHTTP、1440px・Lightの各記事1回。ベースラインと同じ順序・同じ操作。CPU/回線スロットリングなし。単回値のため速度の優劣・フィールドCWVを断定しない。",
+  "rows": [
+    {
+      "key": "P1",
+      "id": "essays/it-strategy-and-not-building",
+      "beforeDom": 644,
+      "afterDom": 645,
+      "beforeNavigationMs": 420.5999999642372,
+      "afterNavigationMs": 599.6999999880791,
+      "beforeHtmlBytes": 58636,
+      "htmlBytes": 58849,
+      "gzipBytes": 17628
+    },
+    {
+      "key": "D1",
+      "id": "practices/adoption-governance",
+      "beforeDom": 409,
+      "afterDom": 411,
+      "beforeNavigationMs": 143.19999998807907,
+      "afterNavigationMs": 135.39999997615814,
+      "beforeHtmlBytes": 42520,
+      "htmlBytes": 42360,
+      "gzipBytes": 13074
+    },
+    {
+      "key": "S1",
+      "id": "knowledge-context/prompt-structure",
+      "beforeDom": 2442,
+      "afterDom": 2445,
+      "beforeNavigationMs": 407.69999998807907,
+      "afterNavigationMs": 563.3000000119209,
+      "beforeHtmlBytes": 127424,
+      "htmlBytes": 126987,
+      "gzipBytes": 26520
+    },
+    {
+      "key": "S2",
+      "id": "evaluation-hitl/qa-evaluation",
+      "beforeDom": 2577,
+      "afterDom": 2583,
+      "beforeNavigationMs": 274.10000002384186,
+      "afterNavigationMs": 310.10000002384186,
+      "beforeHtmlBytes": 130489,
+      "htmlBytes": 130208,
+      "gzipBytes": 26658
+    },
+    {
+      "key": "S3",
+      "id": "architecture/change-and-reevaluation",
+      "beforeDom": 1860,
+      "afterDom": 1870,
+      "beforeNavigationMs": 253.89999997615814,
+      "afterNavigationMs": 264.9000000357628,
+      "beforeHtmlBytes": 98866,
+      "htmlBytes": 98617,
+      "gzipBytes": 22639
+    },
+    {
+      "key": "M1",
+      "id": "foundations/attention-information-flow",
+      "beforeDom": 4524,
+      "afterDom": 4529,
+      "beforeNavigationMs": 288.4000000357628,
+      "afterNavigationMs": 303.7000000476837,
+      "beforeHtmlBytes": 206277,
+      "htmlBytes": 205886,
+      "gzipBytes": 27883
+    },
+    {
+      "key": "M2",
+      "id": "foundations/conditional-probability",
+      "beforeDom": 5201,
+      "afterDom": 5207,
+      "beforeNavigationMs": 310.10000002384186,
+      "afterNavigationMs": 358.80000001192093,
+      "beforeHtmlBytes": 231863,
+      "htmlBytes": 231479,
+      "gzipBytes": 31780
+    }
+  ],
+  "displayConditions": 42
+}

@@ -6,7 +6,9 @@ title: AI評価データセットと回帰評価設計
 kind: guide
 section: evaluation-hitl
 status: published
-last_updated: "2026-12-03"
+lifecycle: retired
+lifecycle_reason: "関連する技術記事へ内容を統合し、旧URLと原稿を保存しています。"
+last_updated: "2026-12-04"
 tags:
   - evaluation-hitl
 published_at: "2026-09-23"
