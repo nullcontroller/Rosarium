@@ -12,7 +12,7 @@
 | /404.html | ページが見つかりません | なし | なし | なし | 0 | 入口・Reference・検索・404・互換リダイレクト |
 | /about/ | Rosariumとは？ | あり | あり | なし | 8 | 主要見出しが複数 |
 | /ai/ | AI・数理 | あり | あり | あり | 5 | 主要見出しが複数 |
-| /architecture/change-and-reevaluation/ | AIシステムの変更・再評価設計 | あり | あり | あり | 26 | 主要見出しが複数 |
+| /architecture/change-and-reevaluation/ | AIシステムの運用・変更管理 ― 観測、SLO、再評価、復旧をつなぐ | あり | あり | あり | 9 | 主要見出しが複数 |
 | /architecture/cost-latency-routing/ | AIのモデルルーティング設計 | あり | あり | あり | 20 | 主要見出しが複数 |
 | /architecture/observability-and-slo/ | AIシステムのオブザーバビリティとSLO設計 | あり | あり | あり | 15 | 主要見出しが複数 |
 | /architecture/prompts-as-interfaces/ | AI間インターフェースとしてのプロンプト | あり | あり | あり | 29 | 主要見出しが複数 |
@@ -92,7 +92,7 @@
 | /essays/ai-verification-cost-and-learning/ | AIを使えば、本当に工数は削減されるのか | あり | あり | あり | 14 | 主要見出しが複数 |
 | /essays/dx-and-value/ | DXを学んで、「価値」という言葉が気になるようになった | なし | あり | あり | 6 | 長文の複数h3セクション |
 | /essays/from-ai-efficiency-to-value/ | AIによる時間削減はゴールではない。生まれた時間をどう使うか | あり | あり | あり | 8 | 主要見出しが複数 |
-| /essays/it-strategy-and-not-building/ | IT戦略では「何を作らないか」も設計する | あり | あり | あり | 10 | 主要見出しが複数 |
+| /essays/it-strategy-and-not-building/ | IT投資をどう選ぶか ― 作る・使う・作らないをライフサイクルで判断する | あり | あり | あり | 6 | 主要見出しが複数 |
 | /essays/legacy-change-and-retirement/ | レガシーシステムは、変えやすくしながら終わらせる | あり | あり | あり | 7 | 主要見出しが複数 |
 | /essays/model-competition-and-ecosystems/ | AIはどこへ進化しているのか — モデル競争の裏にある「構造」と「エコシステム」 | なし | あり | あり | 25 | 主要見出しが複数 |
 | /essays/rethink-work-before-ai/ | AI化する前に、業務そのものを疑う | あり | あり | あり | 10 | 主要見出しが複数 |
@@ -100,7 +100,7 @@
 | /evaluation-hitl/code-evaluation-acceptance/ | コード生成AIの評価と採用設計 | あり | あり | あり | 48 | 主要見出しが複数 |
 | /evaluation-hitl/datasets-and-regression/ | AI評価データセットと回帰評価設計 | あり | あり | あり | 17 | 主要見出しが複数 |
 | /evaluation-hitl/human-review-capability/ | AI時代において「レビューできる人」が価値を持つ理由 | なし | なし | あり | 0 | 短いページまたは移動見出し不足 |
-| /evaluation-hitl/qa-evaluation/ | QAチャットの品質評価設計 | あり | あり | あり | 21 | 主要見出しが複数 |
+| /evaluation-hitl/qa-evaluation/ | 生成AIの評価設計 ― QAを例に、評価データ・指標・回帰検証をつなぐ | あり | あり | あり | 7 | 主要見出しが複数 |
 | /evaluation-hitl/responsibility-and-hitl/ | AI出力の責任境界とHITL | あり | あり | あり | 49 | 主要見出しが複数 |
 | /foundations/ai-business-design/ | 『生成AIを業務へ組み込む設計原則 ― AI・人間・既存システムの責任をどう分けるか』 | あり | あり | あり | 6 | Book章構造 |
 | /foundations/ai-business-design/asking-versus-delegating/ | 03. AIに聞くことと、AIに仕事を任せることは違う | あり | あり | あり | 13 | 長文の複数h3セクション |
@@ -111,9 +111,9 @@
 | /foundations/answer-scope/ | AIの回答範囲と回答可否の設計 | あり | あり | あり | 12 | 主要見出しが複数 |
 | /foundations/applicability-and-delegation/ | AI適用可否と委任レベルの設計 | あり | あり | あり | 16 | 主要見出しが複数 |
 | /foundations/attention-efficiency/ | Attentionの計算効率 | あり | あり | あり | 8 | 主要見出しが複数 |
-| /foundations/attention-information-flow/ | Attentionは系列からどのように情報を集めるのか | あり | あり | あり | 8 | 主要見出しが複数 |
+| /foundations/attention-information-flow/ | Attentionの計算原理と効率化 ― 情報の集約からメモリ転送まで | あり | あり | あり | 7 | 主要見出しが複数 |
 | /foundations/compute-optimal-scaling/ | 言語モデルのスケーリング則 | あり | あり | あり | 8 | 主要見出しが複数 |
-| /foundations/conditional-probability/ | 自己回帰型生成AIの条件付き確率モデル | あり | あり | あり | 15 | 主要見出しが複数 |
+| /foundations/conditional-probability/ | 生成AIの出力はどう決まるか ― 条件付き確率と生成設定の数理 | あり | あり | あり | 9 | 主要見出しが複数 |
 | /foundations/diffusion-language-models/ | 拡散言語モデルは、なぜ左から順番に生成しなくても文章を作れるのか | あり | あり | あり | 9 | 主要見出しが複数 |
 | /foundations/guardrail-models/ | ガードレールの数理モデル | あり | あり | あり | 20 | 主要見出しが複数 |
 | /foundations/hallucination-mechanisms/ | ハルシネーションの発生原理 | あり | あり | あり | 14 | 主要見出しが複数 |
@@ -137,11 +137,11 @@
 | /knowledge-context/human-and-ai-documentation/ | 単一の正本から設計する人向け資料とAI向け資料 | あり | あり | あり | 23 | 主要見出しが複数 |
 | /knowledge-context/instruction-knowledge-evidence/ | Instruction・Knowledge・Evidenceの責務分離 | あり | あり | あり | 13 | 主要見出しが複数 |
 | /knowledge-context/prompt-failure-modes/ | プロンプト設計の失敗モード | あり | あり | あり | 22 | 主要見出しが複数 |
-| /knowledge-context/prompt-structure/ | プロンプト設計の基本構造 | あり | あり | あり | 22 | 主要見出しが複数 |
+| /knowledge-context/prompt-structure/ | 業務プロンプトの設計 ― 指示・知識・根拠を分け、出力契約まで組み立てる | あり | あり | あり | 7 | 主要見出しが複数 |
 | /knowledge-context/qa-behavior-constraints/ | QAチャットの回答・停止・移管設計 | あり | あり | あり | 22 | 主要見出しが複数 |
 | /knowledge-context/qa-operations/ | QAチャットの運用設計 | あり | あり | あり | 15 | 主要見出しが複数 |
 | /planning/ | IT戦略・企画 | あり | あり | あり | 2 | 主要見出しが複数 |
-| /practices/adoption-governance/ | AI導入を業務へ定着させる | あり | あり | あり | 7 | 主要見出しが複数 |
+| /practices/adoption-governance/ | AIを業務へ定着させる ― 役割・教育・評価を一つの運用にする | あり | あり | あり | 6 | 主要見出しが複数 |
 | /practices/education-and-capability/ | AI教育を原則と実践に分ける | あり | あり | あり | 6 | 主要見出しが複数 |
 | /reference/ | 用語・数式集 | あり | なし | なし | 0 | 入口・Reference・検索・404・互換リダイレクト |
 | /reference/evaluation-metrics/ | 評価指標集 | あり | なし | なし | 0 | 入口・Reference・検索・404・互換リダイレクト |

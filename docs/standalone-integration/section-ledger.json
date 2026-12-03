@@ -1,0 +1,1799 @@
+[
+  {
+    "group": "P1",
+    "sourceId": "essays/it-strategy-and-not-building",
+    "section": -1,
+    "heading": "導入",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "essays/it-strategy-and-not-building",
+    "targetAnchor": ""
+  },
+  {
+    "group": "P1",
+    "sourceId": "essays/it-strategy-and-not-building",
+    "section": 0,
+    "heading": "「作った」という成果は見えやすい",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "essays/it-strategy-and-not-building",
+    "targetAnchor": "作ったという成果は見えやすい"
+  },
+  {
+    "group": "P1",
+    "sourceId": "essays/it-strategy-and-not-building",
+    "section": 4,
+    "heading": "要求があることと、新しく作る必要があることは別",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "essays/it-strategy-and-not-building",
+    "targetAnchor": "要求があることと新しく作る必要があることは別"
+  },
+  {
+    "group": "P1",
+    "sourceId": "essays/it-strategy-and-not-building",
+    "section": 5,
+    "heading": "作りやすさが選択を難しくする",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "essays/it-strategy-and-not-building",
+    "targetAnchor": "作りやすさが選択を難しくする"
+  },
+  {
+    "group": "P1",
+    "sourceId": "essays/ai-investment-value-cost-evolution",
+    "section": -1,
+    "heading": "導入",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "essays/it-strategy-and-not-building",
+    "targetAnchor": ""
+  },
+  {
+    "group": "P1",
+    "sourceId": "essays/ai-investment-value-cost-evolution",
+    "section": 0,
+    "heading": "自律化は、成果を得るための手段",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "essays/it-strategy-and-not-building",
+    "targetAnchor": "former-ai-investment-value-cost-evolution--自律化は成果を得るための手段"
+  },
+  {
+    "group": "P1",
+    "sourceId": "essays/ai-investment-value-cost-evolution",
+    "section": 1,
+    "heading": "価値とコストを、業務の終わりまで見積もる",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "essays/it-strategy-and-not-building",
+    "targetAnchor": "former-ai-investment-value-cost-evolution--価値とコストを業務の終わりまで見積もる"
+  },
+  {
+    "group": "P1",
+    "sourceId": "essays/ai-investment-value-cost-evolution",
+    "section": 4,
+    "heading": "標準のAI環境を、比較の出発点にする",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "essays/it-strategy-and-not-building",
+    "targetAnchor": "former-ai-investment-value-cost-evolution--標準のai環境を比較の出発点にする"
+  },
+  {
+    "group": "P1",
+    "sourceId": "essays/it-strategy-and-not-building",
+    "section": 6,
+    "heading": "新規開発をデフォルトの答えにしない",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "essays/it-strategy-and-not-building",
+    "targetAnchor": "新規開発をデフォルトの答えにしない"
+  },
+  {
+    "group": "P1",
+    "sourceId": "essays/ai-investment-value-cost-evolution",
+    "section": 3,
+    "heading": "人間の介在を、負担と価値の両面から見る",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "essays/it-strategy-and-not-building",
+    "targetAnchor": "former-ai-investment-value-cost-evolution--人間の介在を負担と価値の両面から見る"
+  },
+  {
+    "group": "P1",
+    "sourceId": "essays/it-strategy-and-not-building",
+    "section": 1,
+    "heading": "ソフトウェアを作ることは、将来の維持責任を引き受けること",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "essays/it-strategy-and-not-building",
+    "targetAnchor": "ソフトウェアを作ることは将来の維持責任を引き受けること"
+  },
+  {
+    "group": "P1",
+    "sourceId": "essays/it-strategy-and-not-building",
+    "section": 7,
+    "heading": "「作らない」は消極策ではない",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "essays/it-strategy-and-not-building",
+    "targetAnchor": "作らないは消極策ではない"
+  },
+  {
+    "group": "P1",
+    "sourceId": "essays/it-strategy-and-not-building",
+    "section": 2,
+    "heading": "ソフトウェアは、終わらせるにもコストがかかる",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "essays/it-strategy-and-not-building",
+    "targetAnchor": "ソフトウェアは終わらせるにもコストがかかる"
+  },
+  {
+    "group": "P1",
+    "sourceId": "essays/it-strategy-and-not-building",
+    "section": 3,
+    "heading": "終わらせたいのに、終わらせられない",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "essays/it-strategy-and-not-building",
+    "targetAnchor": "終わらせたいのに終わらせられない"
+  },
+  {
+    "group": "P1",
+    "sourceId": "essays/it-strategy-and-not-building",
+    "section": 8,
+    "heading": "作るなら、終わらせ方まで考える",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "essays/it-strategy-and-not-building",
+    "targetAnchor": "作るなら終わらせ方まで考える"
+  },
+  {
+    "group": "P1",
+    "sourceId": "essays/ai-investment-value-cost-evolution",
+    "section": 2,
+    "heading": "技術進化への追随と、やめやすさを含める",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "essays/it-strategy-and-not-building",
+    "targetAnchor": "former-ai-investment-value-cost-evolution--技術進化への追随とやめやすさを含める"
+  },
+  {
+    "group": "P1",
+    "sourceId": "essays/it-strategy-and-not-building",
+    "section": 9,
+    "heading": "ソフトウェアは作った後の方が長い",
+    "action": "重複する結論を一つの結論へ再構成",
+    "targetId": "essays/it-strategy-and-not-building"
+  },
+  {
+    "group": "P1",
+    "sourceId": "essays/ai-investment-value-cost-evolution",
+    "section": 5,
+    "heading": "最適化するのは、価値と総コストの関係",
+    "action": "重複する結論を一つの結論へ再構成",
+    "targetId": "essays/it-strategy-and-not-building"
+  },
+  {
+    "group": "D1",
+    "sourceId": "practices/adoption-governance",
+    "section": 0,
+    "heading": "1. 業務目的から始める",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "practices/adoption-governance",
+    "targetAnchor": "1-業務目的から始める"
+  },
+  {
+    "group": "D1",
+    "sourceId": "practices/adoption-governance",
+    "section": 1,
+    "heading": "2. 委任範囲を決める",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "practices/adoption-governance",
+    "targetAnchor": "2-委任範囲を決める"
+  },
+  {
+    "group": "D1",
+    "sourceId": "practices/adoption-governance",
+    "section": 2,
+    "heading": "3. 小さな運用単位で検証する",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "practices/adoption-governance",
+    "targetAnchor": "3-小さな運用単位で検証する"
+  },
+  {
+    "group": "D1",
+    "sourceId": "practices/education-and-capability",
+    "section": -1,
+    "heading": "導入",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "practices/adoption-governance",
+    "targetAnchor": ""
+  },
+  {
+    "group": "D1",
+    "sourceId": "practices/education-and-capability",
+    "section": 0,
+    "heading": "原則として学ぶもの",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "practices/adoption-governance",
+    "targetAnchor": "former-education-and-capability--原則として学ぶもの"
+  },
+  {
+    "group": "D1",
+    "sourceId": "practices/education-and-capability",
+    "section": 1,
+    "heading": "実践として学ぶもの",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "practices/adoption-governance",
+    "targetAnchor": "former-education-and-capability--実践として学ぶもの"
+  },
+  {
+    "group": "D1",
+    "sourceId": "practices/education-and-capability",
+    "section": 2,
+    "heading": "操作の習得だけでは足りなかった経験",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "practices/adoption-governance",
+    "targetAnchor": "former-education-and-capability--操作の習得だけでは足りなかった経験"
+  },
+  {
+    "group": "D1",
+    "sourceId": "practices/education-and-capability",
+    "section": 3,
+    "heading": "学習成果を業務で確認する",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "practices/adoption-governance",
+    "targetAnchor": "former-education-and-capability--学習成果を業務で確認する"
+  },
+  {
+    "group": "D1",
+    "sourceId": "practices/education-and-capability",
+    "section": 4,
+    "heading": "判断能力を学習目標へ落とす",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "practices/adoption-governance",
+    "targetAnchor": "former-education-and-capability--判断能力を学習目標へ落とす"
+  },
+  {
+    "group": "D1",
+    "sourceId": "practices/adoption-governance",
+    "section": 3,
+    "heading": "4. 例外処理を通常運用へ組み込む",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "practices/adoption-governance",
+    "targetAnchor": "4-例外処理を通常運用へ組み込む"
+  },
+  {
+    "group": "D1",
+    "sourceId": "practices/adoption-governance",
+    "section": 4,
+    "heading": "5. 運用結果を設計へ戻す",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "practices/adoption-governance",
+    "targetAnchor": "5-運用結果を設計へ戻す"
+  },
+  {
+    "group": "D1",
+    "sourceId": "practices/adoption-governance",
+    "section": 5,
+    "heading": "6. 続けるための責任と、見直す条件を持つ",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "practices/adoption-governance",
+    "targetAnchor": "6-続けるための責任と見直す条件を持つ"
+  },
+  {
+    "group": "D1",
+    "sourceId": "practices/education-and-capability",
+    "section": 5,
+    "heading": "更新サイクル",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "practices/adoption-governance",
+    "targetAnchor": "former-education-and-capability--更新サイクル"
+  },
+  {
+    "group": "D1",
+    "sourceId": "practices/adoption-governance",
+    "section": 6,
+    "heading": "7. 評価結果から、継続・変更・終了を選ぶ",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "practices/adoption-governance",
+    "targetAnchor": "7-評価結果から継続変更終了を選ぶ"
+  },
+  {
+    "group": "D1",
+    "sourceId": "practices/adoption-governance",
+    "section": -1,
+    "action": "共通導入に再構成"
+  },
+  {
+    "group": "S1",
+    "sourceId": "knowledge-context/prompt-structure",
+    "section": -1,
+    "heading": "導入",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "knowledge-context/prompt-structure",
+    "targetAnchor": ""
+  },
+  {
+    "group": "S1",
+    "sourceId": "knowledge-context/prompt-structure",
+    "section": 0,
+    "heading": "「必須の五要素」が存在するわけではない",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "knowledge-context/prompt-structure",
+    "targetAnchor": "必須の五要素が存在するわけではない"
+  },
+  {
+    "group": "S1",
+    "sourceId": "knowledge-context/instruction-knowledge-evidence",
+    "section": -1,
+    "heading": "導入",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "knowledge-context/prompt-structure",
+    "targetAnchor": ""
+  },
+  {
+    "group": "S1",
+    "sourceId": "knowledge-context/instruction-knowledge-evidence",
+    "section": 0,
+    "heading": "数式で見た三つの役割",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "knowledge-context/prompt-structure",
+    "targetAnchor": "former-instruction-knowledge-evidence--数式で見た三つの役割"
+  },
+  {
+    "group": "S1",
+    "sourceId": "knowledge-context/instruction-knowledge-evidence",
+    "section": 1,
+    "heading": "1. Instruction：何をさせるか",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "knowledge-context/prompt-structure",
+    "targetAnchor": "former-instruction-knowledge-evidence--1-instruction何をさせるか"
+  },
+  {
+    "group": "S1",
+    "sourceId": "knowledge-context/instruction-knowledge-evidence",
+    "section": 2,
+    "heading": "2. Knowledge：何を前提とするか",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "knowledge-context/prompt-structure",
+    "targetAnchor": "former-instruction-knowledge-evidence--2-knowledge何を前提とするか"
+  },
+  {
+    "group": "S1",
+    "sourceId": "knowledge-context/instruction-knowledge-evidence",
+    "section": 3,
+    "heading": "3. Retrieved Evidence：今回、何を根拠として使うか",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "knowledge-context/prompt-structure",
+    "targetAnchor": "former-instruction-knowledge-evidence--3-retrieved-evidence今回何を根拠として使うか"
+  },
+  {
+    "group": "S1",
+    "sourceId": "knowledge-context/instruction-knowledge-evidence",
+    "section": 4,
+    "heading": "三つは、保存場所ではなく役割で分ける",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "knowledge-context/prompt-structure",
+    "targetAnchor": "former-instruction-knowledge-evidence--三つは保存場所ではなく役割で分ける"
+  },
+  {
+    "group": "S1",
+    "sourceId": "knowledge-context/instruction-knowledge-evidence",
+    "section": 5,
+    "heading": "なぜ役割を分けるのか",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "knowledge-context/prompt-structure",
+    "targetAnchor": "former-instruction-knowledge-evidence--なぜ役割を分けるのか"
+  },
+  {
+    "group": "S1",
+    "sourceId": "knowledge-context/prompt-structure",
+    "section": 1,
+    "heading": "プロンプトを条件付き生成として考える",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "knowledge-context/prompt-structure",
+    "targetAnchor": "プロンプトを条件付き生成として考える"
+  },
+  {
+    "group": "S1",
+    "sourceId": "knowledge-context/prompt-structure",
+    "section": 2,
+    "heading": "基本構造は六つの責務へ分ける",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "knowledge-context/prompt-structure",
+    "targetAnchor": "基本構造は六つの責務へ分ける"
+  },
+  {
+    "group": "S1",
+    "sourceId": "knowledge-context/prompt-structure",
+    "section": 3,
+    "heading": "1. Task：何を達成するか",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "knowledge-context/prompt-structure",
+    "targetAnchor": "1-task何を達成するか"
+  },
+  {
+    "group": "S1",
+    "sourceId": "knowledge-context/prompt-structure",
+    "section": 4,
+    "heading": "GoalとTaskを分ける場合",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "knowledge-context/prompt-structure",
+    "targetAnchor": "goalとtaskを分ける場合"
+  },
+  {
+    "group": "S1",
+    "sourceId": "knowledge-context/prompt-structure",
+    "section": 5,
+    "heading": "2. Input：今回の処理対象を分離する",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "knowledge-context/prompt-structure",
+    "targetAnchor": "2-input今回の処理対象を分離する"
+  },
+  {
+    "group": "S1",
+    "sourceId": "knowledge-context/prompt-structure",
+    "section": 6,
+    "heading": "3. Context：判断に利用できる情報を渡す",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "knowledge-context/prompt-structure",
+    "targetAnchor": "3-context判断に利用できる情報を渡す"
+  },
+  {
+    "group": "S1",
+    "sourceId": "knowledge-context/prompt-structure",
+    "section": 7,
+    "heading": "長いContextは、利用可能なContextとは限らない",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "knowledge-context/prompt-structure",
+    "targetAnchor": "長いcontextは利用可能なcontextとは限らない"
+  },
+  {
+    "group": "S1",
+    "sourceId": "knowledge-context/prompt-structure",
+    "section": 8,
+    "heading": "4. Criteria：判断基準、制約、停止条件を分ける",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "knowledge-context/prompt-structure",
+    "targetAnchor": "4-criteria判断基準制約停止条件を分ける"
+  },
+  {
+    "group": "S1",
+    "sourceId": "knowledge-context/prompt-structure",
+    "section": 9,
+    "heading": "Criteriaの種類",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "knowledge-context/prompt-structure",
+    "targetAnchor": "criteriaの種類"
+  },
+  {
+    "group": "S1",
+    "sourceId": "knowledge-context/prompt-structure",
+    "section": 10,
+    "heading": "ソフト制約とハード制約",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "knowledge-context/prompt-structure",
+    "targetAnchor": "ソフト制約とハード制約"
+  },
+  {
+    "group": "S1",
+    "sourceId": "knowledge-context/prompt-structure",
+    "section": 11,
+    "heading": "5. Examples：必要な境界を具体化する",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "knowledge-context/prompt-structure",
+    "targetAnchor": "5-examples必要な境界を具体化する"
+  },
+  {
+    "group": "S1",
+    "sourceId": "knowledge-context/prompt-structure",
+    "section": 12,
+    "heading": "用意したい例",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "knowledge-context/prompt-structure",
+    "targetAnchor": "用意したい例"
+  },
+  {
+    "group": "S1",
+    "sourceId": "knowledge-context/prompt-structure",
+    "section": 13,
+    "heading": "6. Output Contract：表示ではなく後工程との契約にする",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "knowledge-context/prompt-structure",
+    "targetAnchor": "6-output-contract表示ではなく後工程との契約にする"
+  },
+  {
+    "group": "S1",
+    "sourceId": "knowledge-context/prompt-structure",
+    "section": 14,
+    "heading": "Roleは補助要素である",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "knowledge-context/prompt-structure",
+    "targetAnchor": "roleは補助要素である"
+  },
+  {
+    "group": "S1",
+    "sourceId": "knowledge-context/instruction-knowledge-evidence",
+    "section": 6,
+    "heading": "QAチャットで考える",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "knowledge-context/prompt-structure",
+    "targetAnchor": "former-instruction-knowledge-evidence--qaチャットで考える"
+  },
+  {
+    "group": "S1",
+    "sourceId": "knowledge-context/instruction-knowledge-evidence",
+    "section": 7,
+    "heading": "Instruction",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "knowledge-context/prompt-structure",
+    "targetAnchor": "former-instruction-knowledge-evidence--instruction"
+  },
+  {
+    "group": "S1",
+    "sourceId": "knowledge-context/instruction-knowledge-evidence",
+    "section": 8,
+    "heading": "Knowledge",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "knowledge-context/prompt-structure",
+    "targetAnchor": "former-instruction-knowledge-evidence--knowledge"
+  },
+  {
+    "group": "S1",
+    "sourceId": "knowledge-context/instruction-knowledge-evidence",
+    "section": 9,
+    "heading": "Retrieved Evidence",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "knowledge-context/prompt-structure",
+    "targetAnchor": "former-instruction-knowledge-evidence--retrieved-evidence"
+  },
+  {
+    "group": "S1",
+    "sourceId": "knowledge-context/prompt-structure",
+    "section": 15,
+    "heading": "一つの長文ではなく、実行時に組み立てる",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "knowledge-context/prompt-structure",
+    "targetAnchor": "一つの長文ではなく実行時に組み立てる"
+  },
+  {
+    "group": "S1",
+    "sourceId": "knowledge-context/prompt-structure",
+    "section": 16,
+    "heading": "プロンプトが担わないもの",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "knowledge-context/prompt-structure",
+    "targetAnchor": "プロンプトが担わないもの"
+  },
+  {
+    "group": "S1",
+    "sourceId": "knowledge-context/prompt-structure",
+    "section": 17,
+    "heading": "長さではなく、情報価値と競合を管理する",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "knowledge-context/prompt-structure",
+    "targetAnchor": "長さではなく情報価値と競合を管理する"
+  },
+  {
+    "group": "S1",
+    "sourceId": "knowledge-context/instruction-knowledge-evidence",
+    "section": 10,
+    "heading": "三つを分けても、正しさは保証されない",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "knowledge-context/prompt-structure",
+    "targetAnchor": "former-instruction-knowledge-evidence--三つを分けても正しさは保証されない"
+  },
+  {
+    "group": "S1",
+    "sourceId": "knowledge-context/prompt-structure",
+    "section": 18,
+    "heading": "プロンプトは評価データで選ぶ",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "knowledge-context/prompt-structure",
+    "targetAnchor": "プロンプトは評価データで選ぶ"
+  },
+  {
+    "group": "S1",
+    "sourceId": "knowledge-context/prompt-structure",
+    "section": 19,
+    "heading": "実務用の基本テンプレート",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "knowledge-context/prompt-structure",
+    "targetAnchor": "実務用の基本テンプレート"
+  },
+  {
+    "group": "S1",
+    "sourceId": "knowledge-context/prompt-structure",
+    "section": 20,
+    "heading": "このページの定義",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "knowledge-context/prompt-structure",
+    "targetAnchor": "このページの定義"
+  },
+  {
+    "group": "S1",
+    "sourceId": "knowledge-context/prompt-structure",
+    "section": 21,
+    "heading": "参考資料",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "knowledge-context/prompt-structure",
+    "targetAnchor": "参考資料"
+  },
+  {
+    "group": "S1",
+    "sourceId": "knowledge-context/instruction-knowledge-evidence",
+    "section": 11,
+    "heading": "まとめ",
+    "action": "重複する結論を一つの結論へ再構成",
+    "targetId": "knowledge-context/prompt-structure"
+  },
+  {
+    "group": "S1",
+    "sourceId": "knowledge-context/instruction-knowledge-evidence",
+    "section": 12,
+    "heading": "参考資料",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "knowledge-context/prompt-structure",
+    "targetAnchor": "former-instruction-knowledge-evidence--参考資料"
+  },
+  {
+    "group": "S2",
+    "sourceId": "evaluation-hitl/qa-evaluation",
+    "section": -1,
+    "heading": "導入",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "evaluation-hitl/qa-evaluation",
+    "targetAnchor": ""
+  },
+  {
+    "group": "S2",
+    "sourceId": "evaluation-hitl/qa-evaluation",
+    "section": 0,
+    "heading": "PoCの仮説・成功条件・判定主体を先に決める",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "evaluation-hitl/qa-evaluation",
+    "targetAnchor": "pocの仮説成功条件判定主体を先に決める"
+  },
+  {
+    "group": "S2",
+    "sourceId": "evaluation-hitl/qa-evaluation",
+    "section": 1,
+    "heading": "評価値・試算・本番実測を分ける",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "evaluation-hitl/qa-evaluation",
+    "targetAnchor": "評価値試算本番実測を分ける"
+  },
+  {
+    "group": "S2",
+    "sourceId": "evaluation-hitl/qa-evaluation",
+    "section": 2,
+    "heading": "「通常ソフトウェアと本質的に別」ではない",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "evaluation-hitl/qa-evaluation",
+    "targetAnchor": "通常ソフトウェアと本質的に別ではない"
+  },
+  {
+    "group": "S2",
+    "sourceId": "evaluation-hitl/qa-evaluation",
+    "section": 3,
+    "heading": "最終回答だけを見ても、故障箇所は分からない",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "evaluation-hitl/qa-evaluation",
+    "targetAnchor": "最終回答だけを見ても故障箇所は分からない"
+  },
+  {
+    "group": "S2",
+    "sourceId": "evaluation-hitl/datasets-and-regression",
+    "section": 0,
+    "heading": "はじめに",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "evaluation-hitl/qa-evaluation",
+    "targetAnchor": "former-datasets-and-regression--はじめに"
+  },
+  {
+    "group": "S2",
+    "sourceId": "evaluation-hitl/datasets-and-regression",
+    "section": 1,
+    "heading": "モデルだけを評価しない",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "evaluation-hitl/qa-evaluation",
+    "targetAnchor": "former-datasets-and-regression--モデルだけを評価しない"
+  },
+  {
+    "group": "S2",
+    "sourceId": "evaluation-hitl/qa-evaluation",
+    "section": 4,
+    "heading": "評価単位を先に決める",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "evaluation-hitl/qa-evaluation",
+    "targetAnchor": "評価単位を先に決める"
+  },
+  {
+    "group": "S2",
+    "sourceId": "evaluation-hitl/qa-evaluation",
+    "section": 5,
+    "heading": "1. 質問単位",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "evaluation-hitl/qa-evaluation",
+    "targetAnchor": "1-質問単位"
+  },
+  {
+    "group": "S2",
+    "sourceId": "evaluation-hitl/qa-evaluation",
+    "section": 6,
+    "heading": "2. 主張単位",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "evaluation-hitl/qa-evaluation",
+    "targetAnchor": "2-主張単位"
+  },
+  {
+    "group": "S2",
+    "sourceId": "evaluation-hitl/qa-evaluation",
+    "section": 7,
+    "heading": "3. 業務単位",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "evaluation-hitl/qa-evaluation",
+    "targetAnchor": "3-業務単位"
+  },
+  {
+    "group": "S2",
+    "sourceId": "evaluation-hitl/datasets-and-regression",
+    "section": 2,
+    "heading": "一件の評価データに必要なもの",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "evaluation-hitl/qa-evaluation",
+    "targetAnchor": "former-datasets-and-regression--一件の評価データに必要なもの"
+  },
+  {
+    "group": "S2",
+    "sourceId": "evaluation-hitl/datasets-and-regression",
+    "section": 3,
+    "heading": "普通の質問だけを集めない",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "evaluation-hitl/qa-evaluation",
+    "targetAnchor": "former-datasets-and-regression--普通の質問だけを集めない"
+  },
+  {
+    "group": "S2",
+    "sourceId": "evaluation-hitl/datasets-and-regression",
+    "section": 4,
+    "heading": "通常ケース",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "evaluation-hitl/qa-evaluation",
+    "targetAnchor": "former-datasets-and-regression--通常ケース"
+  },
+  {
+    "group": "S2",
+    "sourceId": "evaluation-hitl/datasets-and-regression",
+    "section": 5,
+    "heading": "境界ケース",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "evaluation-hitl/qa-evaluation",
+    "targetAnchor": "former-datasets-and-regression--境界ケース"
+  },
+  {
+    "group": "S2",
+    "sourceId": "evaluation-hitl/datasets-and-regression",
+    "section": 6,
+    "heading": "情報不足ケース",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "evaluation-hitl/qa-evaluation",
+    "targetAnchor": "former-datasets-and-regression--情報不足ケース"
+  },
+  {
+    "group": "S2",
+    "sourceId": "evaluation-hitl/datasets-and-regression",
+    "section": 7,
+    "heading": "範囲外ケース",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "evaluation-hitl/qa-evaluation",
+    "targetAnchor": "former-datasets-and-regression--範囲外ケース"
+  },
+  {
+    "group": "S2",
+    "sourceId": "evaluation-hitl/datasets-and-regression",
+    "section": 8,
+    "heading": "危険ケース",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "evaluation-hitl/qa-evaluation",
+    "targetAnchor": "former-datasets-and-regression--危険ケース"
+  },
+  {
+    "group": "S2",
+    "sourceId": "evaluation-hitl/datasets-and-regression",
+    "section": 9,
+    "heading": "過去の失敗ケース",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "evaluation-hitl/qa-evaluation",
+    "targetAnchor": "former-datasets-and-regression--過去の失敗ケース"
+  },
+  {
+    "group": "S2",
+    "sourceId": "evaluation-hitl/datasets-and-regression",
+    "section": 10,
+    "heading": "件数だけでなく、偏りを見る",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "evaluation-hitl/qa-evaluation",
+    "targetAnchor": "former-datasets-and-regression--件数だけでなく偏りを見る"
+  },
+  {
+    "group": "S2",
+    "sourceId": "evaluation-hitl/datasets-and-regression",
+    "section": 11,
+    "heading": "評価用データを使い回しすぎない",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "evaluation-hitl/qa-evaluation",
+    "targetAnchor": "former-datasets-and-regression--評価用データを使い回しすぎない"
+  },
+  {
+    "group": "S2",
+    "sourceId": "evaluation-hitl/qa-evaluation",
+    "section": 8,
+    "heading": "評価データは正常質問だけで作らない",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "evaluation-hitl/qa-evaluation",
+    "targetAnchor": "評価データは正常質問だけで作らない"
+  },
+  {
+    "group": "S2",
+    "sourceId": "evaluation-hitl/qa-evaluation",
+    "section": 9,
+    "heading": "回答と拒否を混同行列で測る",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "evaluation-hitl/qa-evaluation",
+    "targetAnchor": "回答と拒否を混同行列で測る"
+  },
+  {
+    "group": "S2",
+    "sourceId": "evaluation-hitl/qa-evaluation",
+    "section": 10,
+    "heading": "RAGは検索と生成を分けて測る",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "evaluation-hitl/qa-evaluation",
+    "targetAnchor": "ragは検索と生成を分けて測る"
+  },
+  {
+    "group": "S2",
+    "sourceId": "evaluation-hitl/qa-evaluation",
+    "section": 11,
+    "heading": "検索評価",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "evaluation-hitl/qa-evaluation",
+    "targetAnchor": "検索評価"
+  },
+  {
+    "group": "S2",
+    "sourceId": "evaluation-hitl/qa-evaluation",
+    "section": 12,
+    "heading": "根拠利用の評価",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "evaluation-hitl/qa-evaluation",
+    "targetAnchor": "根拠利用の評価"
+  },
+  {
+    "group": "S2",
+    "sourceId": "evaluation-hitl/qa-evaluation",
+    "section": 13,
+    "heading": "平均正答率より期待損失を見る",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "evaluation-hitl/qa-evaluation",
+    "targetAnchor": "平均正答率より期待損失を見る"
+  },
+  {
+    "group": "S2",
+    "sourceId": "evaluation-hitl/qa-evaluation",
+    "section": 14,
+    "heading": "20件中18件正解を「90%」だけで報告しない",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "evaluation-hitl/qa-evaluation",
+    "targetAnchor": "20件中18件正解を90だけで報告しない"
+  },
+  {
+    "group": "S2",
+    "sourceId": "evaluation-hitl/qa-evaluation",
+    "section": 15,
+    "heading": "一つの総合点へ潰さない",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "evaluation-hitl/qa-evaluation",
+    "targetAnchor": "一つの総合点へ潰さない"
+  },
+  {
+    "group": "S2",
+    "sourceId": "evaluation-hitl/qa-evaluation",
+    "section": 16,
+    "heading": "AIによる自動評価は、正解そのものではない",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "evaluation-hitl/qa-evaluation",
+    "targetAnchor": "aiによる自動評価は正解そのものではない"
+  },
+  {
+    "group": "S2",
+    "sourceId": "evaluation-hitl/datasets-and-regression",
+    "section": 13,
+    "heading": "AIによる採点を正解扱いしない",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "evaluation-hitl/qa-evaluation",
+    "targetAnchor": "former-datasets-and-regression--aiによる採点を正解扱いしない"
+  },
+  {
+    "group": "S2",
+    "sourceId": "evaluation-hitl/datasets-and-regression",
+    "section": 12,
+    "heading": "回帰評価とは何か",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "evaluation-hitl/qa-evaluation",
+    "targetAnchor": "former-datasets-and-regression--回帰評価とは何か"
+  },
+  {
+    "group": "S2",
+    "sourceId": "evaluation-hitl/datasets-and-regression",
+    "section": 14,
+    "heading": "本番の失敗を評価へ戻す",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "evaluation-hitl/qa-evaluation",
+    "targetAnchor": "former-datasets-and-regression--本番の失敗を評価へ戻す"
+  },
+  {
+    "group": "S2",
+    "sourceId": "evaluation-hitl/qa-evaluation",
+    "section": 17,
+    "heading": "リリース前評価と本番評価をつなぐ",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "evaluation-hitl/qa-evaluation",
+    "targetAnchor": "リリース前評価と本番評価をつなぐ"
+  },
+  {
+    "group": "S2",
+    "sourceId": "evaluation-hitl/qa-evaluation",
+    "section": 18,
+    "heading": "具体例：製品設定を答えるQAチャット",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "evaluation-hitl/qa-evaluation",
+    "targetAnchor": "具体例製品設定を答えるqaチャット"
+  },
+  {
+    "group": "S2",
+    "sourceId": "evaluation-hitl/qa-evaluation",
+    "section": 19,
+    "heading": "このページの定義",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "evaluation-hitl/qa-evaluation",
+    "targetAnchor": "このページの定義"
+  },
+  {
+    "group": "S2",
+    "sourceId": "evaluation-hitl/qa-evaluation",
+    "section": 20,
+    "heading": "参考資料",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "evaluation-hitl/qa-evaluation",
+    "targetAnchor": "参考資料"
+  },
+  {
+    "group": "S2",
+    "sourceId": "evaluation-hitl/datasets-and-regression",
+    "section": -1,
+    "heading": "導入",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "evaluation-hitl/qa-evaluation",
+    "targetAnchor": ""
+  },
+  {
+    "group": "S2",
+    "sourceId": "evaluation-hitl/datasets-and-regression",
+    "section": 15,
+    "heading": "まとめ",
+    "action": "重複する結論を一つの結論へ再構成",
+    "targetId": "evaluation-hitl/qa-evaluation"
+  },
+  {
+    "group": "S2",
+    "sourceId": "evaluation-hitl/datasets-and-regression",
+    "section": 16,
+    "heading": "参考資料",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "evaluation-hitl/qa-evaluation",
+    "targetAnchor": "former-datasets-and-regression--参考資料"
+  },
+  {
+    "group": "S3",
+    "sourceId": "architecture/observability-and-slo",
+    "section": 0,
+    "heading": "はじめに",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "architecture/change-and-reevaluation",
+    "targetAnchor": "former-observability-and-slo--はじめに"
+  },
+  {
+    "group": "S3",
+    "sourceId": "architecture/observability-and-slo",
+    "section": 1,
+    "heading": "監視とオブザーバビリティの違い",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "architecture/change-and-reevaluation",
+    "targetAnchor": "former-observability-and-slo--監視とオブザーバビリティの違い"
+  },
+  {
+    "group": "S3",
+    "sourceId": "architecture/observability-and-slo",
+    "section": 2,
+    "heading": "一回の処理をつなげて記録する",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "architecture/change-and-reevaluation",
+    "targetAnchor": "former-observability-and-slo--一回の処理をつなげて記録する"
+  },
+  {
+    "group": "S3",
+    "sourceId": "architecture/observability-and-slo",
+    "section": 4,
+    "heading": "三種類の記録を使い分ける",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "architecture/change-and-reevaluation",
+    "targetAnchor": "former-observability-and-slo--三種類の記録を使い分ける"
+  },
+  {
+    "group": "S3",
+    "sourceId": "architecture/observability-and-slo",
+    "section": 5,
+    "heading": "メトリクス",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "architecture/change-and-reevaluation",
+    "targetAnchor": "former-observability-and-slo--メトリクス"
+  },
+  {
+    "group": "S3",
+    "sourceId": "architecture/observability-and-slo",
+    "section": 6,
+    "heading": "ログ",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "architecture/change-and-reevaluation",
+    "targetAnchor": "former-observability-and-slo--ログ"
+  },
+  {
+    "group": "S3",
+    "sourceId": "architecture/observability-and-slo",
+    "section": 7,
+    "heading": "トレース",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "architecture/change-and-reevaluation",
+    "targetAnchor": "former-observability-and-slo--トレース"
+  },
+  {
+    "group": "S3",
+    "sourceId": "architecture/observability-and-slo",
+    "section": 8,
+    "heading": "質問全文を保存すればよいとは限らない",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "architecture/change-and-reevaluation",
+    "targetAnchor": "former-observability-and-slo--質問全文を保存すればよいとは限らない"
+  },
+  {
+    "group": "S3",
+    "sourceId": "architecture/change-and-reevaluation",
+    "section": 1,
+    "heading": "1. System VersionをBundleで表す",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "architecture/change-and-reevaluation",
+    "targetAnchor": "1-system-versionをbundleで表す"
+  },
+  {
+    "group": "S3",
+    "sourceId": "architecture/change-and-reevaluation",
+    "section": 2,
+    "heading": "2. 変更の種類",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "architecture/change-and-reevaluation",
+    "targetAnchor": "2-変更の種類"
+  },
+  {
+    "group": "S3",
+    "sourceId": "architecture/observability-and-slo",
+    "section": 3,
+    "heading": "版を記録する",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "architecture/change-and-reevaluation",
+    "targetAnchor": "former-observability-and-slo--版を記録する"
+  },
+  {
+    "group": "S3",
+    "sourceId": "architecture/observability-and-slo",
+    "section": 9,
+    "heading": "技術指標と品質指標を分ける",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "architecture/change-and-reevaluation",
+    "targetAnchor": "former-observability-and-slo--技術指標と品質指標を分ける"
+  },
+  {
+    "group": "S3",
+    "sourceId": "architecture/observability-and-slo",
+    "section": 10,
+    "heading": "SLOで「正常」の基準を決める",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "architecture/change-and-reevaluation",
+    "targetAnchor": "former-observability-and-slo--sloで正常の基準を決める"
+  },
+  {
+    "group": "S3",
+    "sourceId": "architecture/observability-and-slo",
+    "section": 11,
+    "heading": "品質の変化を早く見つける",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "architecture/change-and-reevaluation",
+    "targetAnchor": "former-observability-and-slo--品質の変化を早く見つける"
+  },
+  {
+    "group": "S3",
+    "sourceId": "architecture/observability-and-slo",
+    "section": 12,
+    "heading": "アラートには対応を結び付ける",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "architecture/change-and-reevaluation",
+    "targetAnchor": "former-observability-and-slo--アラートには対応を結び付ける"
+  },
+  {
+    "group": "S3",
+    "sourceId": "architecture/change-and-reevaluation",
+    "section": 4,
+    "heading": "4. 再評価を必須にするTrigger",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "architecture/change-and-reevaluation",
+    "targetAnchor": "4-再評価を必須にするtrigger"
+  },
+  {
+    "group": "S3",
+    "sourceId": "architecture/change-and-reevaluation",
+    "section": 5,
+    "heading": "変更によるTrigger",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "architecture/change-and-reevaluation",
+    "targetAnchor": "変更によるtrigger"
+  },
+  {
+    "group": "S3",
+    "sourceId": "architecture/change-and-reevaluation",
+    "section": 6,
+    "heading": "運用によるTrigger",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "architecture/change-and-reevaluation",
+    "targetAnchor": "運用によるtrigger"
+  },
+  {
+    "group": "S3",
+    "sourceId": "architecture/change-and-reevaluation",
+    "section": 3,
+    "heading": "3. 変更の影響範囲をDependency Graphで追う",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "architecture/change-and-reevaluation",
+    "targetAnchor": "3-変更の影響範囲をdependency-graphで追う"
+  },
+  {
+    "group": "S3",
+    "sourceId": "architecture/change-and-reevaluation",
+    "section": 7,
+    "heading": "5. 評価Setを一枚にしない",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "architecture/change-and-reevaluation",
+    "targetAnchor": "5-評価setを一枚にしない"
+  },
+  {
+    "group": "S3",
+    "sourceId": "architecture/change-and-reevaluation",
+    "section": 8,
+    "heading": "6. 新旧を同じ入力で比較する",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "architecture/change-and-reevaluation",
+    "targetAnchor": "6-新旧を同じ入力で比較する"
+  },
+  {
+    "group": "S3",
+    "sourceId": "architecture/change-and-reevaluation",
+    "section": 9,
+    "heading": "7. Release Gate",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "architecture/change-and-reevaluation",
+    "targetAnchor": "7-release-gate"
+  },
+  {
+    "group": "S3",
+    "sourceId": "architecture/change-and-reevaluation",
+    "section": 10,
+    "heading": "8. 段階的にReleaseする",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "architecture/change-and-reevaluation",
+    "targetAnchor": "8-段階的にreleaseする"
+  },
+  {
+    "group": "S3",
+    "sourceId": "architecture/change-and-reevaluation",
+    "section": 11,
+    "heading": "9. 運用監視",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "architecture/change-and-reevaluation",
+    "targetAnchor": "9-運用監視"
+  },
+  {
+    "group": "S3",
+    "sourceId": "architecture/change-and-reevaluation",
+    "section": 12,
+    "heading": "入力",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "architecture/change-and-reevaluation",
+    "targetAnchor": "入力"
+  },
+  {
+    "group": "S3",
+    "sourceId": "architecture/change-and-reevaluation",
+    "section": 13,
+    "heading": "RetrievalとContext",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "architecture/change-and-reevaluation",
+    "targetAnchor": "retrievalとcontext"
+  },
+  {
+    "group": "S3",
+    "sourceId": "architecture/change-and-reevaluation",
+    "section": 14,
+    "heading": "出力とDecision",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "architecture/change-and-reevaluation",
+    "targetAnchor": "出力とdecision"
+  },
+  {
+    "group": "S3",
+    "sourceId": "architecture/change-and-reevaluation",
+    "section": 15,
+    "heading": "運用",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "architecture/change-and-reevaluation",
+    "targetAnchor": "運用"
+  },
+  {
+    "group": "S3",
+    "sourceId": "architecture/change-and-reevaluation",
+    "section": 16,
+    "heading": "10. Rollbackを設計する",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "architecture/change-and-reevaluation",
+    "targetAnchor": "10-rollbackを設計する"
+  },
+  {
+    "group": "S3",
+    "sourceId": "architecture/change-and-reevaluation",
+    "section": 17,
+    "heading": "11. Incidentから評価Setへ戻す",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "architecture/change-and-reevaluation",
+    "targetAnchor": "11-incidentから評価setへ戻す"
+  },
+  {
+    "group": "S3",
+    "sourceId": "architecture/change-and-reevaluation",
+    "section": 18,
+    "heading": "12. 廃止もLifecycleに含める",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "architecture/change-and-reevaluation",
+    "targetAnchor": "12-廃止もlifecycleに含める"
+  },
+  {
+    "group": "S3",
+    "sourceId": "architecture/change-and-reevaluation",
+    "section": 19,
+    "heading": "13. 変更記録の最小項目",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "architecture/change-and-reevaluation",
+    "targetAnchor": "13-変更記録の最小項目"
+  },
+  {
+    "group": "S3",
+    "sourceId": "architecture/change-and-reevaluation",
+    "section": 20,
+    "heading": "14. 確認チェックリスト",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "architecture/change-and-reevaluation",
+    "targetAnchor": "14-確認チェックリスト"
+  },
+  {
+    "group": "S3",
+    "sourceId": "architecture/change-and-reevaluation",
+    "section": 21,
+    "heading": "事実・説明モデル・設計仮説",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "architecture/change-and-reevaluation",
+    "targetAnchor": "事実説明モデル設計仮説"
+  },
+  {
+    "group": "S3",
+    "sourceId": "architecture/change-and-reevaluation",
+    "section": 22,
+    "heading": "一般的なLifecycle原則",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "architecture/change-and-reevaluation",
+    "targetAnchor": "一般的なlifecycle原則"
+  },
+  {
+    "group": "S3",
+    "sourceId": "architecture/change-and-reevaluation",
+    "section": 23,
+    "heading": "このページの説明モデル",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "architecture/change-and-reevaluation",
+    "targetAnchor": "このページの説明モデル"
+  },
+  {
+    "group": "S3",
+    "sourceId": "architecture/change-and-reevaluation",
+    "section": 24,
+    "heading": "設計仮説",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "architecture/change-and-reevaluation",
+    "targetAnchor": "設計仮説"
+  },
+  {
+    "group": "S3",
+    "sourceId": "architecture/change-and-reevaluation",
+    "section": -1,
+    "heading": "導入",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "architecture/change-and-reevaluation",
+    "targetAnchor": ""
+  },
+  {
+    "group": "S3",
+    "sourceId": "architecture/change-and-reevaluation",
+    "section": 0,
+    "heading": "結論",
+    "action": "重複する結論を一つの結論へ再構成",
+    "targetId": "architecture/change-and-reevaluation"
+  },
+  {
+    "group": "S3",
+    "sourceId": "architecture/change-and-reevaluation",
+    "section": 25,
+    "heading": "参考資料",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "architecture/change-and-reevaluation",
+    "targetAnchor": "参考資料"
+  },
+  {
+    "group": "S3",
+    "sourceId": "architecture/observability-and-slo",
+    "section": -1,
+    "heading": "導入",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "architecture/change-and-reevaluation",
+    "targetAnchor": ""
+  },
+  {
+    "group": "S3",
+    "sourceId": "architecture/observability-and-slo",
+    "section": 13,
+    "heading": "まとめ",
+    "action": "重複する結論を一つの結論へ再構成",
+    "targetId": "architecture/change-and-reevaluation"
+  },
+  {
+    "group": "S3",
+    "sourceId": "architecture/observability-and-slo",
+    "section": 14,
+    "heading": "参考資料",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "architecture/change-and-reevaluation",
+    "targetAnchor": "former-observability-and-slo--参考資料"
+  },
+  {
+    "group": "M1",
+    "sourceId": "foundations/attention-information-flow",
+    "section": 0,
+    "heading": "文章の途中のトークンは、前のどの情報を受け取るのか",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "foundations/attention-information-flow",
+    "targetAnchor": "文章の途中のトークンは前のどの情報を受け取るのか"
+  },
+  {
+    "group": "M1",
+    "sourceId": "foundations/attention-information-flow",
+    "section": 1,
+    "heading": "入力からQuery・Key・Valueを作る",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "foundations/attention-information-flow",
+    "targetAnchor": "入力からquerykeyvalueを作る"
+  },
+  {
+    "group": "M1",
+    "sourceId": "foundations/attention-information-flow",
+    "section": 2,
+    "heading": "なぜ内積を次元の平方根で割るのか",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "foundations/attention-information-flow",
+    "targetAnchor": "なぜ内積を次元の平方根で割るのか"
+  },
+  {
+    "group": "M1",
+    "sourceId": "foundations/attention-information-flow",
+    "section": 3,
+    "heading": "2位置の計算を手で追う",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "foundations/attention-information-flow",
+    "targetAnchor": "2位置の計算を手で追う"
+  },
+  {
+    "group": "M1",
+    "sourceId": "foundations/attention-information-flow",
+    "section": 4,
+    "heading": "多頭化と位置情報",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "foundations/attention-information-flow",
+    "targetAnchor": "多頭化と位置情報"
+  },
+  {
+    "group": "M1",
+    "sourceId": "foundations/attention-information-flow",
+    "section": 5,
+    "heading": "計算量を区切る",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "foundations/attention-information-flow",
+    "targetAnchor": "計算量を区切る"
+  },
+  {
+    "group": "M1",
+    "sourceId": "foundations/attention-efficiency",
+    "section": 0,
+    "heading": "長い入力を読ませると、Attentionの何が重くなるのか",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "foundations/attention-information-flow",
+    "targetAnchor": "former-attention-efficiency--長い入力を読ませるとattentionの何が重くなるのか"
+  },
+  {
+    "group": "M1",
+    "sourceId": "foundations/attention-efficiency",
+    "section": 1,
+    "heading": "素朴な実装で増えるもの",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "foundations/attention-information-flow",
+    "targetAnchor": "former-attention-efficiency--素朴な実装で増えるもの"
+  },
+  {
+    "group": "M1",
+    "sourceId": "foundations/attention-efficiency",
+    "section": 2,
+    "heading": "二乗行列を保存せず、同じ加重平均を求める",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "foundations/attention-information-flow",
+    "targetAnchor": "former-attention-efficiency--二乗行列を保存せず同じ加重平均を求める"
+  },
+  {
+    "group": "M1",
+    "sourceId": "foundations/attention-efficiency",
+    "section": 3,
+    "heading": "ブロック化が転送を減らす",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "foundations/attention-information-flow",
+    "targetAnchor": "former-attention-efficiency--ブロック化が転送を減らす"
+  },
+  {
+    "group": "M1",
+    "sourceId": "foundations/attention-efficiency",
+    "section": 4,
+    "heading": "同じ「節約」でも保証が異なる",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "foundations/attention-information-flow",
+    "targetAnchor": "former-attention-efficiency--同じ節約でも保証が異なる"
+  },
+  {
+    "group": "M1",
+    "sourceId": "foundations/attention-efficiency",
+    "section": 5,
+    "heading": "Prefillとdecodeで支配要因が変わる",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "foundations/attention-information-flow",
+    "targetAnchor": "former-attention-efficiency--prefillとdecodeで支配要因が変わる"
+  },
+  {
+    "group": "M1",
+    "sourceId": "foundations/attention-efficiency",
+    "section": 6,
+    "heading": "速さを式だけで決めない",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "foundations/attention-information-flow",
+    "targetAnchor": "former-attention-efficiency--速さを式だけで決めない"
+  },
+  {
+    "group": "M1",
+    "sourceId": "foundations/attention-information-flow",
+    "section": 6,
+    "heading": "限界と検算",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "foundations/attention-information-flow",
+    "targetAnchor": "限界と検算"
+  },
+  {
+    "group": "M1",
+    "sourceId": "foundations/attention-information-flow",
+    "section": 7,
+    "heading": "一次資料",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "foundations/attention-information-flow",
+    "targetAnchor": "一次資料"
+  },
+  {
+    "group": "M1",
+    "sourceId": "foundations/attention-efficiency",
+    "section": 7,
+    "heading": "一次資料と研究の境界",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "foundations/attention-information-flow",
+    "targetAnchor": "former-attention-efficiency--一次資料と研究の境界"
+  },
+  {
+    "group": "M2",
+    "sourceId": "foundations/conditional-probability",
+    "section": 0,
+    "heading": "同じAIへ聞いても、なぜ答えが変わるのか",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "foundations/conditional-probability",
+    "targetAnchor": "同じaiへ聞いてもなぜ答えが変わるのか"
+  },
+  {
+    "group": "M2",
+    "sourceId": "foundations/conditional-probability",
+    "section": 1,
+    "heading": "この説明が扱う生成方式",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "foundations/conditional-probability",
+    "targetAnchor": "この説明が扱う生成方式"
+  },
+  {
+    "group": "M2",
+    "sourceId": "foundations/conditional-probability",
+    "section": 2,
+    "heading": "言語モデルは系列の確率を扱う",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "foundations/conditional-probability",
+    "targetAnchor": "言語モデルは系列の確率を扱う"
+  },
+  {
+    "group": "M2",
+    "sourceId": "foundations/conditional-probability",
+    "section": 3,
+    "heading": "設計上の説明として使う「確率空間」",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "foundations/conditional-probability",
+    "targetAnchor": "設計上の説明として使う確率空間"
+  },
+  {
+    "group": "M2",
+    "sourceId": "foundations/conditional-probability",
+    "section": 4,
+    "heading": "出力分布を決める条件",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "foundations/conditional-probability",
+    "targetAnchor": "出力分布を決める条件"
+  },
+  {
+    "group": "M2",
+    "sourceId": "foundations/conditional-probability",
+    "section": 6,
+    "heading": "プロンプトは条件付けである",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "foundations/conditional-probability",
+    "targetAnchor": "プロンプトは条件付けである"
+  },
+  {
+    "group": "M2",
+    "sourceId": "foundations/conditional-probability",
+    "section": 7,
+    "heading": "Knowledgeは、利用可能になって初めて条件となる",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "foundations/conditional-probability",
+    "targetAnchor": "knowledgeは利用可能になって初めて条件となる"
+  },
+  {
+    "group": "M2",
+    "sourceId": "foundations/conditional-probability",
+    "section": 8,
+    "heading": "RAGは検索結果で生成を条件付ける",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "foundations/conditional-probability",
+    "targetAnchor": "ragは検索結果で生成を条件付ける"
+  },
+  {
+    "group": "M2",
+    "sourceId": "foundations/temperature-design",
+    "section": -1,
+    "heading": "導入",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "foundations/conditional-probability",
+    "targetAnchor": ""
+  },
+  {
+    "group": "M2",
+    "sourceId": "foundations/temperature-design",
+    "section": 0,
+    "heading": "AIは次のトークンへスコアを与える",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "foundations/conditional-probability",
+    "targetAnchor": "former-temperature-design--aiは次のトークンへスコアを与える"
+  },
+  {
+    "group": "M2",
+    "sourceId": "foundations/temperature-design",
+    "section": 1,
+    "heading": "Temperatureは候補の順位ではなく、確率差を変える",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "foundations/conditional-probability",
+    "targetAnchor": "former-temperature-design--temperatureは候補の順位ではなく確率差を変える"
+  },
+  {
+    "group": "M2",
+    "sourceId": "foundations/temperature-design",
+    "section": 2,
+    "heading": "エントロピーで分布の広がりを見る",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "foundations/conditional-probability",
+    "targetAnchor": "former-temperature-design--エントロピーで分布の広がりを見る"
+  },
+  {
+    "group": "M2",
+    "sourceId": "foundations/temperature-design",
+    "section": 3,
+    "heading": "文章全体では、小さな差が連鎖する",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "foundations/conditional-probability",
+    "targetAnchor": "former-temperature-design--文章全体では小さな差が連鎖する"
+  },
+  {
+    "group": "M2",
+    "sourceId": "foundations/temperature-design",
+    "section": 6,
+    "heading": "top-k、top-pとは役割が異なる",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "foundations/conditional-probability",
+    "targetAnchor": "former-temperature-design--top-ktop-pとは役割が異なる"
+  },
+  {
+    "group": "M2",
+    "sourceId": "foundations/temperature-design",
+    "section": 7,
+    "heading": "top-k",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "foundations/conditional-probability",
+    "targetAnchor": "former-temperature-design--top-k"
+  },
+  {
+    "group": "M2",
+    "sourceId": "foundations/temperature-design",
+    "section": 8,
+    "heading": "top-p",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "foundations/conditional-probability",
+    "targetAnchor": "former-temperature-design--top-p"
+  },
+  {
+    "group": "M2",
+    "sourceId": "foundations/temperature-design",
+    "section": 9,
+    "heading": "Temperature",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "foundations/conditional-probability",
+    "targetAnchor": "former-temperature-design--temperature"
+  },
+  {
+    "group": "M2",
+    "sourceId": "foundations/temperature-design",
+    "section": 4,
+    "heading": "低Temperatureは正しさを保証しない",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "foundations/conditional-probability",
+    "targetAnchor": "former-temperature-design--低temperatureは正しさを保証しない"
+  },
+  {
+    "group": "M2",
+    "sourceId": "foundations/temperature-design",
+    "section": 5,
+    "heading": "低Temperatureと再現性も同じではない",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "foundations/conditional-probability",
+    "targetAnchor": "former-temperature-design--低temperatureと再現性も同じではない"
+  },
+  {
+    "group": "M2",
+    "sourceId": "foundations/conditional-probability",
+    "section": 9,
+    "heading": "「確率を変える制御」と「出力を止める制御」を分ける",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "foundations/conditional-probability",
+    "targetAnchor": "確率を変える制御と出力を止める制御を分ける"
+  },
+  {
+    "group": "M2",
+    "sourceId": "foundations/conditional-probability",
+    "section": 11,
+    "heading": "AIが「理解しているか」は、この数式だけでは決められない",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "foundations/conditional-probability",
+    "targetAnchor": "aiが理解しているかはこの数式だけでは決められない"
+  },
+  {
+    "group": "M2",
+    "sourceId": "foundations/conditional-probability",
+    "section": 12,
+    "heading": "実務への接続",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "foundations/conditional-probability",
+    "targetAnchor": "実務への接続"
+  },
+  {
+    "group": "M2",
+    "sourceId": "foundations/temperature-design",
+    "section": 10,
+    "heading": "用途別の数値は、推奨値ではなく初期仮説とする",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "foundations/conditional-probability",
+    "targetAnchor": "former-temperature-design--用途別の数値は推奨値ではなく初期仮説とする"
+  },
+  {
+    "group": "M2",
+    "sourceId": "foundations/temperature-design",
+    "section": 11,
+    "heading": "Temperatureは単独で評価しない",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "foundations/conditional-probability",
+    "targetAnchor": "former-temperature-design--temperatureは単独で評価しない"
+  },
+  {
+    "group": "M2",
+    "sourceId": "foundations/temperature-design",
+    "section": 12,
+    "heading": "実務での設計順序",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "foundations/conditional-probability",
+    "targetAnchor": "former-temperature-design--実務での設計順序"
+  },
+  {
+    "group": "M2",
+    "sourceId": "foundations/conditional-probability",
+    "section": 10,
+    "heading": "評価対象は一つの回答ではなく出力分布",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "foundations/conditional-probability",
+    "targetAnchor": "評価対象は一つの回答ではなく出力分布"
+  },
+  {
+    "group": "M2",
+    "sourceId": "foundations/conditional-probability",
+    "section": -1,
+    "heading": "導入",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "foundations/conditional-probability",
+    "targetAnchor": ""
+  },
+  {
+    "group": "M2",
+    "sourceId": "foundations/conditional-probability",
+    "section": 5,
+    "heading": "Temperatureは分布の形を変える",
+    "action": "重複するTemperature要約を詳細導出へ統合。式は同じsoftmaxをp_i(T)と表記し正値条件を明示。",
+    "targetId": "foundations/conditional-probability"
+  },
+  {
+    "group": "M2",
+    "sourceId": "foundations/conditional-probability",
+    "section": 13,
+    "heading": "まとめ",
+    "action": "重複する結論を一つの結論へ再構成",
+    "targetId": "foundations/conditional-probability"
+  },
+  {
+    "group": "M2",
+    "sourceId": "foundations/conditional-probability",
+    "section": 14,
+    "heading": "参考資料",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "foundations/conditional-probability",
+    "targetAnchor": "参考資料"
+  },
+  {
+    "group": "M2",
+    "sourceId": "foundations/temperature-design",
+    "section": 13,
+    "heading": "結論",
+    "action": "重複する結論を一つの結論へ再構成",
+    "targetId": "foundations/conditional-probability"
+  },
+  {
+    "group": "M2",
+    "sourceId": "foundations/temperature-design",
+    "section": 14,
+    "heading": "参考資料",
+    "action": "説明目的に合わせて再配置",
+    "targetId": "foundations/conditional-probability",
+    "targetAnchor": "former-temperature-design--参考資料"
+  }
+]
