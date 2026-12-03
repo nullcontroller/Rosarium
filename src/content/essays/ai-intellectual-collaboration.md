@@ -54,7 +54,8 @@ AIは、その案を具体化することもできる。一方で、前提条件
 
 AIを作業の実行にしか利用しなければ、検討や評価を支援する能力を十分に活用できない可能性がある。
 
-<figure class="diagram diagram-static" data-visual-enrichment="dx-collaboration"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/dx-collaboration-mobile-light.svg" width="320" height="379"><img class="diagram-light" src="/assets/visual-enrichment/dx-collaboration-desktop-light.svg" width="800" height="460" alt="作業の実行に加え、前提の点検、論点整理、代替案の検討へAIを利用するという本文の考え方を示す。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/dx-collaboration-mobile-dark.svg" width="320" height="379"><img class="diagram-dark" src="/assets/visual-enrichment/dx-collaboration-desktop-dark.svg" width="800" height="460" alt="作業の実行に加え、前提の点検、論点整理、代替案の検討へAIを利用するという本文の考え方を示す。" loading="lazy" decoding="async"></picture><figcaption>AIを、考えを検討する相手として使う</figcaption></figure>
+<figure class="diagram diagram-static" data-visual-enrichment="dx-collaboration"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/dx-collaboration-mobile-light.svg" width="320" height="395"><img class="diagram-light" src="/assets/visual-enrichment/dx-collaboration-desktop-light.svg" width="800" height="460" alt="作業の実行に加え、前提の点検、論点整理、代替案の検討へAIを利用するという本文の考え方を示す。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/dx-collaboration-mobile-dark.svg" width="320" height="395"><img class="diagram-dark" src="/assets/visual-enrichment/dx-collaboration-desktop-dark.svg" width="800" height="460" alt="作業の実行に加え、前提の点検、論点整理、代替案の検討へAIを利用するという本文の考え方を示す。" loading="lazy" decoding="async"></picture><figcaption>AIを、考えを検討する相手として使う</figcaption></figure>
+
 
 ## 2. AIは判断を誤る
 
@@ -110,7 +111,8 @@ AIを活用するには、一定の信頼が必要になる。
 
 AIが得意な作業を活用しながら、誤りが問題になる場面では適切に検証する。その両立が重要である。
 
-<figure class="diagram diagram-static" data-visual-enrichment="dx-trust-verification"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/dx-trust-verification-mobile-light.svg" width="320" height="427"><img class="diagram-light" src="/assets/visual-enrichment/dx-trust-verification-desktop-light.svg" width="800" height="300" alt="AIの提案を参考にしながら、前提と根拠を確認して採否を判断する。信頼と検証を対立する二択にしない。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/dx-trust-verification-mobile-dark.svg" width="320" height="427"><img class="diagram-dark" src="/assets/visual-enrichment/dx-trust-verification-desktop-dark.svg" width="800" height="300" alt="AIの提案を参考にしながら、前提と根拠を確認して採否を判断する。信頼と検証を対立する二択にしない。" loading="lazy" decoding="async"></picture><figcaption>提案を受け取り、根拠から採用する</figcaption></figure>
+<figure class="diagram diagram-static" data-visual-enrichment="dx-trust-verification"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/dx-trust-verification-mobile-light.svg" width="320" height="426"><img class="diagram-light" src="/assets/visual-enrichment/dx-trust-verification-desktop-light.svg" width="800" height="300" alt="AIの提案を参考にしながら、前提と根拠を確認して採否を判断する。信頼と検証を対立する二択にしない。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/dx-trust-verification-mobile-dark.svg" width="320" height="426"><img class="diagram-dark" src="/assets/visual-enrichment/dx-trust-verification-desktop-dark.svg" width="800" height="300" alt="AIの提案を参考にしながら、前提と根拠を確認して採否を判断する。信頼と検証を対立する二択にしない。" loading="lazy" decoding="async"></picture><figcaption>提案を受け取り、根拠から採用する</figcaption></figure>
+
 
 ## 5. AIとの協働は、どう設計すべきか
 

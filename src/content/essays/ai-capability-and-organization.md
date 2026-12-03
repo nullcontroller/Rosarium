@@ -69,7 +69,8 @@ AIを導入することと、AIの能力を利用できる組織になること�
 
 その結果、技術的には試せる範囲が広がっても、組織として任せられる範囲は以前のまま、という状態が生じる可能性がある。組織が常に遅いという意味ではない。準備が整った領域では速く導入できる場合もあり、更新周期差は導入を制約する条件を考えるための仮説である。
 
-<figure class="diagram diagram-static" data-visual-enrichment="dx-capability-boundary"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/dx-capability-boundary-mobile-light.svg" width="320" height="327"><img class="diagram-light" src="/assets/visual-enrichment/dx-capability-boundary-desktop-light.svg" width="800" height="330" alt="AIが提案できることと、組織が目的を定めて採用・実行できることを区別する。担当や権限の設計が成果の条件となる。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/dx-capability-boundary-mobile-dark.svg" width="320" height="327"><img class="diagram-dark" src="/assets/visual-enrichment/dx-capability-boundary-desktop-dark.svg" width="800" height="330" alt="AIが提案できることと、組織が目的を定めて採用・実行できることを区別する。担当や権限の設計が成果の条件となる。" loading="lazy" decoding="async"></picture><figcaption>AIの能力と、組織の実行能力</figcaption></figure>
+<figure class="diagram diagram-static" data-visual-enrichment="dx-capability-boundary"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/dx-capability-boundary-mobile-light.svg" width="320" height="375"><img class="diagram-light" src="/assets/visual-enrichment/dx-capability-boundary-desktop-light.svg" width="800" height="300" alt="AIが提案できることと、組織が目的を定めて採用・実行できることを区別する。担当や権限の設計が成果の条件となる。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/dx-capability-boundary-mobile-dark.svg" width="320" height="375"><img class="diagram-dark" src="/assets/visual-enrichment/dx-capability-boundary-desktop-dark.svg" width="800" height="300" alt="AIが提案できることと、組織が目的を定めて採用・実行できることを区別する。担当や権限の設計が成果の条件となる。" loading="lazy" decoding="async"></picture><figcaption>AIの能力と、組織の実行能力</figcaption></figure>
+
 
 ## 2. プロンプト教育だけでは、組織は変わらない
 
@@ -172,7 +173,8 @@ AIを導入する判断と、AIを前提に業務を変える判断は、同じ�
 
 運用を担う仕事は、良い回答や新機能ほど目立たない場合もある。準備不足が見えにくいままでは、教育や制度変更の必要性も共有しにくい。五つの設計では、誰が判断基準を共有し、例外を扱い、評価を継続するかまで確認する必要がある。個人の努力だけでなく、学習機会、情報、権限を支える体制を考える理由はここにもある。
 
-<figure class="diagram diagram-static" data-visual-enrichment="dx-work-and-organization"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/dx-work-and-organization-mobile-light.svg" width="320" height="521"><img class="diagram-light" src="/assets/visual-enrichment/dx-work-and-organization-desktop-light.svg" width="800" height="460" alt="業務、役割、権限、評価、教育に関する本文の設計観点を並べ、個別ツールの操作教育とは区別する。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/dx-work-and-organization-mobile-dark.svg" width="320" height="521"><img class="diagram-dark" src="/assets/visual-enrichment/dx-work-and-organization-desktop-dark.svg" width="800" height="460" alt="業務、役割、権限、評価、教育に関する本文の設計観点を並べ、個別ツールの操作教育とは区別する。" loading="lazy" decoding="async"></picture><figcaption>技術だけでなく、仕事の仕組みを設計する</figcaption></figure>
+<figure class="diagram diagram-static" data-visual-enrichment="dx-work-and-organization"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/dx-work-and-organization-mobile-light.svg" width="320" height="549"><img class="diagram-light" src="/assets/visual-enrichment/dx-work-and-organization-desktop-light.svg" width="800" height="500" alt="業務、役割、権限、評価、教育に関する本文の設計観点を並べ、個別ツールの操作教育とは区別する。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/dx-work-and-organization-mobile-dark.svg" width="320" height="549"><img class="diagram-dark" src="/assets/visual-enrichment/dx-work-and-organization-desktop-dark.svg" width="800" height="500" alt="業務、役割、権限、評価、教育に関する本文の設計観点を並べ、個別ツールの操作教育とは区別する。" loading="lazy" decoding="async"></picture><figcaption>技術だけでなく、仕事の仕組みを設計する</figcaption></figure>
+
 
 ## 5. AIがさらに進歩したとき、何を変えるべきか
 

@@ -443,7 +443,7 @@
     "assetMode": "authored"
   },
   {
-    "id": "dx-task-assignment",
+    "id": "dx-assignment",
     "source": "src/content/essays/rethink-work-before-ai.md",
     "route": "/essays/rethink-work-before-ai/",
     "afterHeading": "その後で「何を自動化するか」を考える",
