@@ -107,7 +107,7 @@ export const staticPageLastUpdated: Record<string, string> = {
   "dx/continuous-value": "2026-11-27",
   essays: "2026-11-26",
   practices: "2026-11-27",
-  reference: "2026-11-29",
+  reference: "2026-12-03",
   series: "2026-11-26",
   "start-here": "2026-11-25",
   architecture: "2026-11-27",

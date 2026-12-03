@@ -464,6 +464,9 @@ const bingVerification = import.meta.env.PUBLIC_BING_SITE_VERIFICATION;
       </p>
     </footer>
     <script>
+      import { fitResponsiveFigures } from "../lib/responsive-figures";
+      fitResponsiveFigures();
+      document.addEventListener("reference-results-updated", () => fitResponsiveFigures());
       // Shared page-heading navigation: desktop and mobile use the same targets.
       const headingLinks = [...document.querySelectorAll<HTMLAnchorElement>("[data-page-heading-toc] a[href^='#']")];
       const targets = [...new Set(headingLinks.map((link) => document.getElementById(decodeURIComponent(link.hash.slice(1)))))].filter((target): target is HTMLElement => !!target);

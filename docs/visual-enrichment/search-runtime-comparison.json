@@ -1,0 +1,6406 @@
+{
+  "at": "2026-12-03T01:35:46.033Z",
+  "conditions": "Node v24.15.0; same existing shared matching/suggestion modules, canonical build indexes, one warmup and 20 measured runs per query; excludes DOM rendering, transfer and physical-device latency",
+  "rows": [
+    {
+      "version": "baseline",
+      "query": "Attention",
+      "operation": "search",
+      "run": 1,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 19.48960000000001,
+      "resultCount": 12
+    },
+    {
+      "version": "baseline",
+      "query": "Attention",
+      "operation": "search",
+      "run": 2,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 21.221400000000003,
+      "resultCount": 12
+    },
+    {
+      "version": "baseline",
+      "query": "Attention",
+      "operation": "search",
+      "run": 3,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 12.44029999999998,
+      "resultCount": 12
+    },
+    {
+      "version": "baseline",
+      "query": "Attention",
+      "operation": "search",
+      "run": 4,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 10.653899999999993,
+      "resultCount": 12
+    },
+    {
+      "version": "baseline",
+      "query": "Attention",
+      "operation": "search",
+      "run": 5,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 17.3142,
+      "resultCount": 12
+    },
+    {
+      "version": "baseline",
+      "query": "Attention",
+      "operation": "search",
+      "run": 6,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 14.805499999999995,
+      "resultCount": 12
+    },
+    {
+      "version": "baseline",
+      "query": "Attention",
+      "operation": "search",
+      "run": 7,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 16.640299999999996,
+      "resultCount": 12
+    },
+    {
+      "version": "baseline",
+      "query": "Attention",
+      "operation": "search",
+      "run": 8,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 18.429699999999997,
+      "resultCount": 12
+    },
+    {
+      "version": "baseline",
+      "query": "Attention",
+      "operation": "search",
+      "run": 9,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 17.313200000000023,
+      "resultCount": 12
+    },
+    {
+      "version": "baseline",
+      "query": "Attention",
+      "operation": "search",
+      "run": 10,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 12.823700000000002,
+      "resultCount": 12
+    },
+    {
+      "version": "baseline",
+      "query": "Attention",
+      "operation": "search",
+      "run": 11,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 13.555700000000002,
+      "resultCount": 12
+    },
+    {
+      "version": "baseline",
+      "query": "Attention",
+      "operation": "search",
+      "run": 12,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 13.931499999999971,
+      "resultCount": 12
+    },
+    {
+      "version": "baseline",
+      "query": "Attention",
+      "operation": "search",
+      "run": 13,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 14.964199999999948,
+      "resultCount": 12
+    },
+    {
+      "version": "baseline",
+      "query": "Attention",
+      "operation": "search",
+      "run": 14,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 14.293499999999995,
+      "resultCount": 12
+    },
+    {
+      "version": "baseline",
+      "query": "Attention",
+      "operation": "search",
+      "run": 15,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 14.288299999999992,
+      "resultCount": 12
+    },
+    {
+      "version": "baseline",
+      "query": "Attention",
+      "operation": "search",
+      "run": 16,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 9.637,
+      "resultCount": 12
+    },
+    {
+      "version": "baseline",
+      "query": "Attention",
+      "operation": "search",
+      "run": 17,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 10.843600000000038,
+      "resultCount": 12
+    },
+    {
+      "version": "baseline",
+      "query": "Attention",
+      "operation": "search",
+      "run": 18,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 11.975000000000023,
+      "resultCount": 12
+    },
+    {
+      "version": "baseline",
+      "query": "Attention",
+      "operation": "search",
+      "run": 19,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 11.097399999999993,
+      "resultCount": 12
+    },
+    {
+      "version": "baseline",
+      "query": "Attention",
+      "operation": "search",
+      "run": 20,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 10.223400000000026,
+      "resultCount": 12
+    },
+    {
+      "version": "baseline",
+      "query": "Attention",
+      "operation": "suggestions",
+      "run": 1,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 9.609199999999987,
+      "resultCount": 5
+    },
+    {
+      "version": "baseline",
+      "query": "Attention",
+      "operation": "suggestions",
+      "run": 2,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 7.4769000000000005,
+      "resultCount": 5
+    },
+    {
+      "version": "baseline",
+      "query": "Attention",
+      "operation": "suggestions",
+      "run": 3,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 5.625599999999963,
+      "resultCount": 5
+    },
+    {
+      "version": "baseline",
+      "query": "Attention",
+      "operation": "suggestions",
+      "run": 4,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 6.6725999999999885,
+      "resultCount": 5
+    },
+    {
+      "version": "baseline",
+      "query": "Attention",
+      "operation": "suggestions",
+      "run": 5,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 6.349399999999946,
+      "resultCount": 5
+    },
+    {
+      "version": "baseline",
+      "query": "Attention",
+      "operation": "suggestions",
+      "run": 6,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 6.349599999999953,
+      "resultCount": 5
+    },
+    {
+      "version": "baseline",
+      "query": "Attention",
+      "operation": "suggestions",
+      "run": 7,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 5.896599999999978,
+      "resultCount": 5
+    },
+    {
+      "version": "baseline",
+      "query": "Attention",
+      "operation": "suggestions",
+      "run": 8,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 9.617600000000039,
+      "resultCount": 5
+    },
+    {
+      "version": "baseline",
+      "query": "Attention",
+      "operation": "suggestions",
+      "run": 9,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 7.761900000000026,
+      "resultCount": 5
+    },
+    {
+      "version": "baseline",
+      "query": "Attention",
+      "operation": "suggestions",
+      "run": 10,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 5.5733000000000175,
+      "resultCount": 5
+    },
+    {
+      "version": "baseline",
+      "query": "Attention",
+      "operation": "suggestions",
+      "run": 11,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 5.3478000000000065,
+      "resultCount": 5
+    },
+    {
+      "version": "baseline",
+      "query": "Attention",
+      "operation": "suggestions",
+      "run": 12,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 7.390000000000043,
+      "resultCount": 5
+    },
+    {
+      "version": "baseline",
+      "query": "Attention",
+      "operation": "suggestions",
+      "run": 13,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 5.391200000000026,
+      "resultCount": 5
+    },
+    {
+      "version": "baseline",
+      "query": "Attention",
+      "operation": "suggestions",
+      "run": 14,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 5.331800000000044,
+      "resultCount": 5
+    },
+    {
+      "version": "baseline",
+      "query": "Attention",
+      "operation": "suggestions",
+      "run": 15,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 5.459600000000023,
+      "resultCount": 5
+    },
+    {
+      "version": "baseline",
+      "query": "Attention",
+      "operation": "suggestions",
+      "run": 16,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 7.431299999999965,
+      "resultCount": 5
+    },
+    {
+      "version": "baseline",
+      "query": "Attention",
+      "operation": "suggestions",
+      "run": 17,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 9.520800000000008,
+      "resultCount": 5
+    },
+    {
+      "version": "baseline",
+      "query": "Attention",
+      "operation": "suggestions",
+      "run": 18,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 6.82529999999997,
+      "resultCount": 5
+    },
+    {
+      "version": "baseline",
+      "query": "Attention",
+      "operation": "suggestions",
+      "run": 19,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 6.6971999999999525,
+      "resultCount": 5
+    },
+    {
+      "version": "baseline",
+      "query": "Attention",
+      "operation": "suggestions",
+      "run": 20,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 6.326200000000085,
+      "resultCount": 5
+    },
+    {
+      "version": "baseline",
+      "query": "τ",
+      "operation": "search",
+      "run": 1,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 9.750299999999925,
+      "resultCount": 4
+    },
+    {
+      "version": "baseline",
+      "query": "τ",
+      "operation": "search",
+      "run": 2,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 12.29079999999999,
+      "resultCount": 4
+    },
+    {
+      "version": "baseline",
+      "query": "τ",
+      "operation": "search",
+      "run": 3,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 12.183899999999994,
+      "resultCount": 4
+    },
+    {
+      "version": "baseline",
+      "query": "τ",
+      "operation": "search",
+      "run": 4,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 9.80880000000002,
+      "resultCount": 4
+    },
+    {
+      "version": "baseline",
+      "query": "τ",
+      "operation": "search",
+      "run": 5,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 12.258500000000026,
+      "resultCount": 4
+    },
+    {
+      "version": "baseline",
+      "query": "τ",
+      "operation": "search",
+      "run": 6,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 12.87880000000007,
+      "resultCount": 4
+    },
+    {
+      "version": "baseline",
+      "query": "τ",
+      "operation": "search",
+      "run": 7,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 10.893100000000004,
+      "resultCount": 4
+    },
+    {
+      "version": "baseline",
+      "query": "τ",
+      "operation": "search",
+      "run": 8,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 11.525199999999927,
+      "resultCount": 4
+    },
+    {
+      "version": "baseline",
+      "query": "τ",
+      "operation": "search",
+      "run": 9,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 13.897000000000048,
+      "resultCount": 4
+    },
+    {
+      "version": "baseline",
+      "query": "τ",
+      "operation": "search",
+      "run": 10,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 9.530100000000061,
+      "resultCount": 4
+    },
+    {
+      "version": "baseline",
+      "query": "τ",
+      "operation": "search",
+      "run": 11,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 9.685799999999972,
+      "resultCount": 4
+    },
+    {
+      "version": "baseline",
+      "query": "τ",
+      "operation": "search",
+      "run": 12,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 13.097599999999943,
+      "resultCount": 4
+    },
+    {
+      "version": "baseline",
+      "query": "τ",
+      "operation": "search",
+      "run": 13,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 10.90339999999992,
+      "resultCount": 4
+    },
+    {
+      "version": "baseline",
+      "query": "τ",
+      "operation": "search",
+      "run": 14,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 9.487199999999916,
+      "resultCount": 4
+    },
+    {
+      "version": "baseline",
+      "query": "τ",
+      "operation": "search",
+      "run": 15,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 9.236100000000079,
+      "resultCount": 4
+    },
+    {
+      "version": "baseline",
+      "query": "τ",
+      "operation": "search",
+      "run": 16,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 9.246800000000007,
+      "resultCount": 4
+    },
+    {
+      "version": "baseline",
+      "query": "τ",
+      "operation": "search",
+      "run": 17,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 9.495499999999993,
+      "resultCount": 4
+    },
+    {
+      "version": "baseline",
+      "query": "τ",
+      "operation": "search",
+      "run": 18,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 9.01419999999996,
+      "resultCount": 4
+    },
+    {
+      "version": "baseline",
+      "query": "τ",
+      "operation": "search",
+      "run": 19,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 12.780300000000011,
+      "resultCount": 4
+    },
+    {
+      "version": "baseline",
+      "query": "τ",
+      "operation": "search",
+      "run": 20,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 16.279800000000023,
+      "resultCount": 4
+    },
+    {
+      "version": "baseline",
+      "query": "τ",
+      "operation": "suggestions",
+      "run": 1,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 6.969500000000039,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "τ",
+      "operation": "suggestions",
+      "run": 2,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 7.495599999999968,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "τ",
+      "operation": "suggestions",
+      "run": 3,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 7.36239999999998,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "τ",
+      "operation": "suggestions",
+      "run": 4,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 7.2794999999999845,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "τ",
+      "operation": "suggestions",
+      "run": 5,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 6.66089999999997,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "τ",
+      "operation": "suggestions",
+      "run": 6,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 6.188099999999963,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "τ",
+      "operation": "suggestions",
+      "run": 7,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 6.815099999999916,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "τ",
+      "operation": "suggestions",
+      "run": 8,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 7.21530000000007,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "τ",
+      "operation": "suggestions",
+      "run": 9,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 5.362999999999943,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "τ",
+      "operation": "suggestions",
+      "run": 10,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 5.428600000000074,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "τ",
+      "operation": "suggestions",
+      "run": 11,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 5.109100000000012,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "τ",
+      "operation": "suggestions",
+      "run": 12,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 4.547500000000014,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "τ",
+      "operation": "suggestions",
+      "run": 13,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 6.039600000000064,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "τ",
+      "operation": "suggestions",
+      "run": 14,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 8.963999999999942,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "τ",
+      "operation": "suggestions",
+      "run": 15,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 9.6567,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "τ",
+      "operation": "suggestions",
+      "run": 16,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 7.373400000000061,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "τ",
+      "operation": "suggestions",
+      "run": 17,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 7.3577000000000226,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "τ",
+      "operation": "suggestions",
+      "run": 18,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 6.612700000000018,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "τ",
+      "operation": "suggestions",
+      "run": 19,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 6.207899999999995,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "τ",
+      "operation": "suggestions",
+      "run": 20,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 7.804399999999987,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "RAG",
+      "operation": "search",
+      "run": 1,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 12.195299999999975,
+      "resultCount": 14
+    },
+    {
+      "version": "baseline",
+      "query": "RAG",
+      "operation": "search",
+      "run": 2,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 14.100299999999947,
+      "resultCount": 14
+    },
+    {
+      "version": "baseline",
+      "query": "RAG",
+      "operation": "search",
+      "run": 3,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 13.174800000000005,
+      "resultCount": 14
+    },
+    {
+      "version": "baseline",
+      "query": "RAG",
+      "operation": "search",
+      "run": 4,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 15.975799999999936,
+      "resultCount": 14
+    },
+    {
+      "version": "baseline",
+      "query": "RAG",
+      "operation": "search",
+      "run": 5,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 16.042599999999993,
+      "resultCount": 14
+    },
+    {
+      "version": "baseline",
+      "query": "RAG",
+      "operation": "search",
+      "run": 6,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 13.682300000000055,
+      "resultCount": 14
+    },
+    {
+      "version": "baseline",
+      "query": "RAG",
+      "operation": "search",
+      "run": 7,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 15.222799999999893,
+      "resultCount": 14
+    },
+    {
+      "version": "baseline",
+      "query": "RAG",
+      "operation": "search",
+      "run": 8,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 14.044600000000173,
+      "resultCount": 14
+    },
+    {
+      "version": "baseline",
+      "query": "RAG",
+      "operation": "search",
+      "run": 9,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 14.99739999999997,
+      "resultCount": 14
+    },
+    {
+      "version": "baseline",
+      "query": "RAG",
+      "operation": "search",
+      "run": 10,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 15.87720000000013,
+      "resultCount": 14
+    },
+    {
+      "version": "baseline",
+      "query": "RAG",
+      "operation": "search",
+      "run": 11,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 11.60739999999987,
+      "resultCount": 14
+    },
+    {
+      "version": "baseline",
+      "query": "RAG",
+      "operation": "search",
+      "run": 12,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 11.613299999999981,
+      "resultCount": 14
+    },
+    {
+      "version": "baseline",
+      "query": "RAG",
+      "operation": "search",
+      "run": 13,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 12.114900000000034,
+      "resultCount": 14
+    },
+    {
+      "version": "baseline",
+      "query": "RAG",
+      "operation": "search",
+      "run": 14,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 10.500500000000102,
+      "resultCount": 14
+    },
+    {
+      "version": "baseline",
+      "query": "RAG",
+      "operation": "search",
+      "run": 15,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 13.567099999999982,
+      "resultCount": 14
+    },
+    {
+      "version": "baseline",
+      "query": "RAG",
+      "operation": "search",
+      "run": 16,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 13.827999999999975,
+      "resultCount": 14
+    },
+    {
+      "version": "baseline",
+      "query": "RAG",
+      "operation": "search",
+      "run": 17,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 13.602800000000116,
+      "resultCount": 14
+    },
+    {
+      "version": "baseline",
+      "query": "RAG",
+      "operation": "search",
+      "run": 18,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 14.554800000000114,
+      "resultCount": 14
+    },
+    {
+      "version": "baseline",
+      "query": "RAG",
+      "operation": "search",
+      "run": 19,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 15.44119999999998,
+      "resultCount": 14
+    },
+    {
+      "version": "baseline",
+      "query": "RAG",
+      "operation": "search",
+      "run": 20,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 11.236100000000079,
+      "resultCount": 14
+    },
+    {
+      "version": "baseline",
+      "query": "RAG",
+      "operation": "suggestions",
+      "run": 1,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 7.2309999999999945,
+      "resultCount": 5
+    },
+    {
+      "version": "baseline",
+      "query": "RAG",
+      "operation": "suggestions",
+      "run": 2,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 6.510600000000068,
+      "resultCount": 5
+    },
+    {
+      "version": "baseline",
+      "query": "RAG",
+      "operation": "suggestions",
+      "run": 3,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 7.480800000000045,
+      "resultCount": 5
+    },
+    {
+      "version": "baseline",
+      "query": "RAG",
+      "operation": "suggestions",
+      "run": 4,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 6.350799999999936,
+      "resultCount": 5
+    },
+    {
+      "version": "baseline",
+      "query": "RAG",
+      "operation": "suggestions",
+      "run": 5,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 4.270200000000159,
+      "resultCount": 5
+    },
+    {
+      "version": "baseline",
+      "query": "RAG",
+      "operation": "suggestions",
+      "run": 6,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 4.452299999999923,
+      "resultCount": 5
+    },
+    {
+      "version": "baseline",
+      "query": "RAG",
+      "operation": "suggestions",
+      "run": 7,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 5.144600000000082,
+      "resultCount": 5
+    },
+    {
+      "version": "baseline",
+      "query": "RAG",
+      "operation": "suggestions",
+      "run": 8,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 4.166299999999865,
+      "resultCount": 5
+    },
+    {
+      "version": "baseline",
+      "query": "RAG",
+      "operation": "suggestions",
+      "run": 9,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 4.254199999999855,
+      "resultCount": 5
+    },
+    {
+      "version": "baseline",
+      "query": "RAG",
+      "operation": "suggestions",
+      "run": 10,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 5.266000000000076,
+      "resultCount": 5
+    },
+    {
+      "version": "baseline",
+      "query": "RAG",
+      "operation": "suggestions",
+      "run": 11,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 4.819299999999885,
+      "resultCount": 5
+    },
+    {
+      "version": "baseline",
+      "query": "RAG",
+      "operation": "suggestions",
+      "run": 12,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 3.9232999999999265,
+      "resultCount": 5
+    },
+    {
+      "version": "baseline",
+      "query": "RAG",
+      "operation": "suggestions",
+      "run": 13,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 5.39650000000006,
+      "resultCount": 5
+    },
+    {
+      "version": "baseline",
+      "query": "RAG",
+      "operation": "suggestions",
+      "run": 14,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 8.089600000000019,
+      "resultCount": 5
+    },
+    {
+      "version": "baseline",
+      "query": "RAG",
+      "operation": "suggestions",
+      "run": 15,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 6.855599999999868,
+      "resultCount": 5
+    },
+    {
+      "version": "baseline",
+      "query": "RAG",
+      "operation": "suggestions",
+      "run": 16,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 5.235699999999952,
+      "resultCount": 5
+    },
+    {
+      "version": "baseline",
+      "query": "RAG",
+      "operation": "suggestions",
+      "run": 17,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 4.106899999999996,
+      "resultCount": 5
+    },
+    {
+      "version": "baseline",
+      "query": "RAG",
+      "operation": "suggestions",
+      "run": 18,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 4.201900000000023,
+      "resultCount": 5
+    },
+    {
+      "version": "baseline",
+      "query": "RAG",
+      "operation": "suggestions",
+      "run": 19,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 5.343299999999999,
+      "resultCount": 5
+    },
+    {
+      "version": "baseline",
+      "query": "RAG",
+      "operation": "suggestions",
+      "run": 20,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 4.523999999999887,
+      "resultCount": 5
+    },
+    {
+      "version": "baseline",
+      "query": "検証",
+      "operation": "search",
+      "run": 1,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 9.022300000000087,
+      "resultCount": 44
+    },
+    {
+      "version": "baseline",
+      "query": "検証",
+      "operation": "search",
+      "run": 2,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 11.478900000000067,
+      "resultCount": 44
+    },
+    {
+      "version": "baseline",
+      "query": "検証",
+      "operation": "search",
+      "run": 3,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 10.177699999999959,
+      "resultCount": 44
+    },
+    {
+      "version": "baseline",
+      "query": "検証",
+      "operation": "search",
+      "run": 4,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 9.811699999999973,
+      "resultCount": 44
+    },
+    {
+      "version": "baseline",
+      "query": "検証",
+      "operation": "search",
+      "run": 5,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 13.139599999999973,
+      "resultCount": 44
+    },
+    {
+      "version": "baseline",
+      "query": "検証",
+      "operation": "search",
+      "run": 6,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 11.025099999999838,
+      "resultCount": 44
+    },
+    {
+      "version": "baseline",
+      "query": "検証",
+      "operation": "search",
+      "run": 7,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 9.364100000000008,
+      "resultCount": 44
+    },
+    {
+      "version": "baseline",
+      "query": "検証",
+      "operation": "search",
+      "run": 8,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 14.518499999999904,
+      "resultCount": 44
+    },
+    {
+      "version": "baseline",
+      "query": "検証",
+      "operation": "search",
+      "run": 9,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 9.506399999999985,
+      "resultCount": 44
+    },
+    {
+      "version": "baseline",
+      "query": "検証",
+      "operation": "search",
+      "run": 10,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 12.03229999999985,
+      "resultCount": 44
+    },
+    {
+      "version": "baseline",
+      "query": "検証",
+      "operation": "search",
+      "run": 11,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 12.279899999999998,
+      "resultCount": 44
+    },
+    {
+      "version": "baseline",
+      "query": "検証",
+      "operation": "search",
+      "run": 12,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 14.11570000000006,
+      "resultCount": 44
+    },
+    {
+      "version": "baseline",
+      "query": "検証",
+      "operation": "search",
+      "run": 13,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 13.822000000000116,
+      "resultCount": 44
+    },
+    {
+      "version": "baseline",
+      "query": "検証",
+      "operation": "search",
+      "run": 14,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 13.926600000000008,
+      "resultCount": 44
+    },
+    {
+      "version": "baseline",
+      "query": "検証",
+      "operation": "search",
+      "run": 15,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 13.900300000000016,
+      "resultCount": 44
+    },
+    {
+      "version": "baseline",
+      "query": "検証",
+      "operation": "search",
+      "run": 16,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 12.935799999999972,
+      "resultCount": 44
+    },
+    {
+      "version": "baseline",
+      "query": "検証",
+      "operation": "search",
+      "run": 17,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 13.100200000000086,
+      "resultCount": 44
+    },
+    {
+      "version": "baseline",
+      "query": "検証",
+      "operation": "search",
+      "run": 18,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 13.338300000000118,
+      "resultCount": 44
+    },
+    {
+      "version": "baseline",
+      "query": "検証",
+      "operation": "search",
+      "run": 19,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 13.881399999999985,
+      "resultCount": 44
+    },
+    {
+      "version": "baseline",
+      "query": "検証",
+      "operation": "search",
+      "run": 20,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 14.357400000000098,
+      "resultCount": 44
+    },
+    {
+      "version": "baseline",
+      "query": "検証",
+      "operation": "suggestions",
+      "run": 1,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 5.8426999999999225,
+      "resultCount": 5
+    },
+    {
+      "version": "baseline",
+      "query": "検証",
+      "operation": "suggestions",
+      "run": 2,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 5.604900000000043,
+      "resultCount": 5
+    },
+    {
+      "version": "baseline",
+      "query": "検証",
+      "operation": "suggestions",
+      "run": 3,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 5.700700000000097,
+      "resultCount": 5
+    },
+    {
+      "version": "baseline",
+      "query": "検証",
+      "operation": "suggestions",
+      "run": 4,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 5.821399999999812,
+      "resultCount": 5
+    },
+    {
+      "version": "baseline",
+      "query": "検証",
+      "operation": "suggestions",
+      "run": 5,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 5.57080000000019,
+      "resultCount": 5
+    },
+    {
+      "version": "baseline",
+      "query": "検証",
+      "operation": "suggestions",
+      "run": 6,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 7.038999999999987,
+      "resultCount": 5
+    },
+    {
+      "version": "baseline",
+      "query": "検証",
+      "operation": "suggestions",
+      "run": 7,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 7.264799999999923,
+      "resultCount": 5
+    },
+    {
+      "version": "baseline",
+      "query": "検証",
+      "operation": "suggestions",
+      "run": 8,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 6.650299999999788,
+      "resultCount": 5
+    },
+    {
+      "version": "baseline",
+      "query": "検証",
+      "operation": "suggestions",
+      "run": 9,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 4.064899999999852,
+      "resultCount": 5
+    },
+    {
+      "version": "baseline",
+      "query": "検証",
+      "operation": "suggestions",
+      "run": 10,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 4.71550000000002,
+      "resultCount": 5
+    },
+    {
+      "version": "baseline",
+      "query": "検証",
+      "operation": "suggestions",
+      "run": 11,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 4.313300000000027,
+      "resultCount": 5
+    },
+    {
+      "version": "baseline",
+      "query": "検証",
+      "operation": "suggestions",
+      "run": 12,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 3.9967999999998938,
+      "resultCount": 5
+    },
+    {
+      "version": "baseline",
+      "query": "検証",
+      "operation": "suggestions",
+      "run": 13,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 4.362300000000005,
+      "resultCount": 5
+    },
+    {
+      "version": "baseline",
+      "query": "検証",
+      "operation": "suggestions",
+      "run": 14,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 5.186499999999796,
+      "resultCount": 5
+    },
+    {
+      "version": "baseline",
+      "query": "検証",
+      "operation": "suggestions",
+      "run": 15,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 3.9443999999998596,
+      "resultCount": 5
+    },
+    {
+      "version": "baseline",
+      "query": "検証",
+      "operation": "suggestions",
+      "run": 16,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 3.868900000000167,
+      "resultCount": 5
+    },
+    {
+      "version": "baseline",
+      "query": "検証",
+      "operation": "suggestions",
+      "run": 17,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 4.257100000000037,
+      "resultCount": 5
+    },
+    {
+      "version": "baseline",
+      "query": "検証",
+      "operation": "suggestions",
+      "run": 18,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 4.781300000000101,
+      "resultCount": 5
+    },
+    {
+      "version": "baseline",
+      "query": "検証",
+      "operation": "suggestions",
+      "run": 19,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 4.030500000000075,
+      "resultCount": 5
+    },
+    {
+      "version": "baseline",
+      "query": "検証",
+      "operation": "suggestions",
+      "run": 20,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 3.9939999999999145,
+      "resultCount": 5
+    },
+    {
+      "version": "baseline",
+      "query": "Transfomer",
+      "operation": "search",
+      "run": 1,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 9.916000000000167,
+      "resultCount": 0
+    },
+    {
+      "version": "baseline",
+      "query": "Transfomer",
+      "operation": "search",
+      "run": 2,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 9.653899999999794,
+      "resultCount": 0
+    },
+    {
+      "version": "baseline",
+      "query": "Transfomer",
+      "operation": "search",
+      "run": 3,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 9.555899999999838,
+      "resultCount": 0
+    },
+    {
+      "version": "baseline",
+      "query": "Transfomer",
+      "operation": "search",
+      "run": 4,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 9.204500000000053,
+      "resultCount": 0
+    },
+    {
+      "version": "baseline",
+      "query": "Transfomer",
+      "operation": "search",
+      "run": 5,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 9.018000000000029,
+      "resultCount": 0
+    },
+    {
+      "version": "baseline",
+      "query": "Transfomer",
+      "operation": "search",
+      "run": 6,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 9.831699999999955,
+      "resultCount": 0
+    },
+    {
+      "version": "baseline",
+      "query": "Transfomer",
+      "operation": "search",
+      "run": 7,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 9.31880000000001,
+      "resultCount": 0
+    },
+    {
+      "version": "baseline",
+      "query": "Transfomer",
+      "operation": "search",
+      "run": 8,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 10.068299999999908,
+      "resultCount": 0
+    },
+    {
+      "version": "baseline",
+      "query": "Transfomer",
+      "operation": "search",
+      "run": 9,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 9.40280000000007,
+      "resultCount": 0
+    },
+    {
+      "version": "baseline",
+      "query": "Transfomer",
+      "operation": "search",
+      "run": 10,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 8.951699999999846,
+      "resultCount": 0
+    },
+    {
+      "version": "baseline",
+      "query": "Transfomer",
+      "operation": "search",
+      "run": 11,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 10.018500000000131,
+      "resultCount": 0
+    },
+    {
+      "version": "baseline",
+      "query": "Transfomer",
+      "operation": "search",
+      "run": 12,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 12.022400000000061,
+      "resultCount": 0
+    },
+    {
+      "version": "baseline",
+      "query": "Transfomer",
+      "operation": "search",
+      "run": 13,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 9.176699999999983,
+      "resultCount": 0
+    },
+    {
+      "version": "baseline",
+      "query": "Transfomer",
+      "operation": "search",
+      "run": 14,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 9.504699999999957,
+      "resultCount": 0
+    },
+    {
+      "version": "baseline",
+      "query": "Transfomer",
+      "operation": "search",
+      "run": 15,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 9.09920000000011,
+      "resultCount": 0
+    },
+    {
+      "version": "baseline",
+      "query": "Transfomer",
+      "operation": "search",
+      "run": 16,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 9.741300000000138,
+      "resultCount": 0
+    },
+    {
+      "version": "baseline",
+      "query": "Transfomer",
+      "operation": "search",
+      "run": 17,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 9.25870000000009,
+      "resultCount": 0
+    },
+    {
+      "version": "baseline",
+      "query": "Transfomer",
+      "operation": "search",
+      "run": 18,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 9.20049999999992,
+      "resultCount": 0
+    },
+    {
+      "version": "baseline",
+      "query": "Transfomer",
+      "operation": "search",
+      "run": 19,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 10.648099999999886,
+      "resultCount": 0
+    },
+    {
+      "version": "baseline",
+      "query": "Transfomer",
+      "operation": "search",
+      "run": 20,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 11.43100000000004,
+      "resultCount": 0
+    },
+    {
+      "version": "baseline",
+      "query": "Transfomer",
+      "operation": "suggestions",
+      "run": 1,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 5.356199999999944,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "Transfomer",
+      "operation": "suggestions",
+      "run": 2,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 5.811100000000124,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "Transfomer",
+      "operation": "suggestions",
+      "run": 3,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 4.843200000000024,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "Transfomer",
+      "operation": "suggestions",
+      "run": 4,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 4.768100000000004,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "Transfomer",
+      "operation": "suggestions",
+      "run": 5,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 7.013599999999997,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "Transfomer",
+      "operation": "suggestions",
+      "run": 6,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 7.670499999999947,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "Transfomer",
+      "operation": "suggestions",
+      "run": 7,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 6.393499999999904,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "Transfomer",
+      "operation": "suggestions",
+      "run": 8,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 6.907799999999952,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "Transfomer",
+      "operation": "suggestions",
+      "run": 9,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 4.879899999999907,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "Transfomer",
+      "operation": "suggestions",
+      "run": 10,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 5.181299999999965,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "Transfomer",
+      "operation": "suggestions",
+      "run": 11,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 6.016400000000203,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "Transfomer",
+      "operation": "suggestions",
+      "run": 12,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 4.742099999999937,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "Transfomer",
+      "operation": "suggestions",
+      "run": 13,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 4.939600000000155,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "Transfomer",
+      "operation": "suggestions",
+      "run": 14,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 5.106200000000172,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "Transfomer",
+      "operation": "suggestions",
+      "run": 15,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 4.75,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "Transfomer",
+      "operation": "suggestions",
+      "run": 16,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 4.918800000000147,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "Transfomer",
+      "operation": "suggestions",
+      "run": 17,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 5.483099999999922,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "Transfomer",
+      "operation": "suggestions",
+      "run": 18,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 4.616599999999835,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "Transfomer",
+      "operation": "suggestions",
+      "run": 19,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 5.365500000000111,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "Transfomer",
+      "operation": "suggestions",
+      "run": 20,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 4.973400000000083,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "ソフトマクス",
+      "operation": "search",
+      "run": 1,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 13.142500000000155,
+      "resultCount": 0
+    },
+    {
+      "version": "baseline",
+      "query": "ソフトマクス",
+      "operation": "search",
+      "run": 2,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 11.524899999999889,
+      "resultCount": 0
+    },
+    {
+      "version": "baseline",
+      "query": "ソフトマクス",
+      "operation": "search",
+      "run": 3,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 14.257200000000012,
+      "resultCount": 0
+    },
+    {
+      "version": "baseline",
+      "query": "ソフトマクス",
+      "operation": "search",
+      "run": 4,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 14.542099999999664,
+      "resultCount": 0
+    },
+    {
+      "version": "baseline",
+      "query": "ソフトマクス",
+      "operation": "search",
+      "run": 5,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 15.320799999999963,
+      "resultCount": 0
+    },
+    {
+      "version": "baseline",
+      "query": "ソフトマクス",
+      "operation": "search",
+      "run": 6,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 13.034799999999905,
+      "resultCount": 0
+    },
+    {
+      "version": "baseline",
+      "query": "ソフトマクス",
+      "operation": "search",
+      "run": 7,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 12.085499999999683,
+      "resultCount": 0
+    },
+    {
+      "version": "baseline",
+      "query": "ソフトマクス",
+      "operation": "search",
+      "run": 8,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 8.993399999999838,
+      "resultCount": 0
+    },
+    {
+      "version": "baseline",
+      "query": "ソフトマクス",
+      "operation": "search",
+      "run": 9,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 12.127999999999702,
+      "resultCount": 0
+    },
+    {
+      "version": "baseline",
+      "query": "ソフトマクス",
+      "operation": "search",
+      "run": 10,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 11.647200000000339,
+      "resultCount": 0
+    },
+    {
+      "version": "baseline",
+      "query": "ソフトマクス",
+      "operation": "search",
+      "run": 11,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 14.080099999999675,
+      "resultCount": 0
+    },
+    {
+      "version": "baseline",
+      "query": "ソフトマクス",
+      "operation": "search",
+      "run": 12,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 13.648099999999886,
+      "resultCount": 0
+    },
+    {
+      "version": "baseline",
+      "query": "ソフトマクス",
+      "operation": "search",
+      "run": 13,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 9.020199999999932,
+      "resultCount": 0
+    },
+    {
+      "version": "baseline",
+      "query": "ソフトマクス",
+      "operation": "search",
+      "run": 14,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 9.338799999999992,
+      "resultCount": 0
+    },
+    {
+      "version": "baseline",
+      "query": "ソフトマクス",
+      "operation": "search",
+      "run": 15,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 8.651499999999942,
+      "resultCount": 0
+    },
+    {
+      "version": "baseline",
+      "query": "ソフトマクス",
+      "operation": "search",
+      "run": 16,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 10.666699999999764,
+      "resultCount": 0
+    },
+    {
+      "version": "baseline",
+      "query": "ソフトマクス",
+      "operation": "search",
+      "run": 17,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 8.846900000000005,
+      "resultCount": 0
+    },
+    {
+      "version": "baseline",
+      "query": "ソフトマクス",
+      "operation": "search",
+      "run": 18,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 8.835799999999836,
+      "resultCount": 0
+    },
+    {
+      "version": "baseline",
+      "query": "ソフトマクス",
+      "operation": "search",
+      "run": 19,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 9.164499999999862,
+      "resultCount": 0
+    },
+    {
+      "version": "baseline",
+      "query": "ソフトマクス",
+      "operation": "search",
+      "run": 20,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 8.988800000000083,
+      "resultCount": 0
+    },
+    {
+      "version": "baseline",
+      "query": "ソフトマクス",
+      "operation": "suggestions",
+      "run": 1,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 4.659499999999753,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "ソフトマクス",
+      "operation": "suggestions",
+      "run": 2,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 4.676099999999678,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "ソフトマクス",
+      "operation": "suggestions",
+      "run": 3,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 5.345400000000154,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "ソフトマクス",
+      "operation": "suggestions",
+      "run": 4,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 5.55600000000004,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "ソフトマクス",
+      "operation": "suggestions",
+      "run": 5,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 6.251100000000406,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "ソフトマクス",
+      "operation": "suggestions",
+      "run": 6,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 5.2172999999997955,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "ソフトマクス",
+      "operation": "suggestions",
+      "run": 7,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 4.603799999999865,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "ソフトマクス",
+      "operation": "suggestions",
+      "run": 8,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 6.2103000000001884,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "ソフトマクス",
+      "operation": "suggestions",
+      "run": 9,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 5.009300000000167,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "ソフトマクス",
+      "operation": "suggestions",
+      "run": 10,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 4.614000000000033,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "ソフトマクス",
+      "operation": "suggestions",
+      "run": 11,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 6.061200000000099,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "ソフトマクス",
+      "operation": "suggestions",
+      "run": 12,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 5.11010000000033,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "ソフトマクス",
+      "operation": "suggestions",
+      "run": 13,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 4.607300000000123,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "ソフトマクス",
+      "operation": "suggestions",
+      "run": 14,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 4.73070000000007,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "ソフトマクス",
+      "operation": "suggestions",
+      "run": 15,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 8.024200000000292,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "ソフトマクス",
+      "operation": "suggestions",
+      "run": 16,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 5.326800000000276,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "ソフトマクス",
+      "operation": "suggestions",
+      "run": 17,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 5.093299999999999,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "ソフトマクス",
+      "operation": "suggestions",
+      "run": 18,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 4.525700000000143,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "ソフトマクス",
+      "operation": "suggestions",
+      "run": 19,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 4.490899999999783,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "ソフトマクス",
+      "operation": "suggestions",
+      "run": 20,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 4.654199999999946,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "確率 条件",
+      "operation": "search",
+      "run": 1,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 9.816800000000057,
+      "resultCount": 25
+    },
+    {
+      "version": "baseline",
+      "query": "確率 条件",
+      "operation": "search",
+      "run": 2,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 8.790399999999863,
+      "resultCount": 25
+    },
+    {
+      "version": "baseline",
+      "query": "確率 条件",
+      "operation": "search",
+      "run": 3,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 10.212799999999788,
+      "resultCount": 25
+    },
+    {
+      "version": "baseline",
+      "query": "確率 条件",
+      "operation": "search",
+      "run": 4,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 8.985999999999876,
+      "resultCount": 25
+    },
+    {
+      "version": "baseline",
+      "query": "確率 条件",
+      "operation": "search",
+      "run": 5,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 9.91130000000021,
+      "resultCount": 25
+    },
+    {
+      "version": "baseline",
+      "query": "確率 条件",
+      "operation": "search",
+      "run": 6,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 10.173200000000179,
+      "resultCount": 25
+    },
+    {
+      "version": "baseline",
+      "query": "確率 条件",
+      "operation": "search",
+      "run": 7,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 9.017299999999977,
+      "resultCount": 25
+    },
+    {
+      "version": "baseline",
+      "query": "確率 条件",
+      "operation": "search",
+      "run": 8,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 9.701599999999871,
+      "resultCount": 25
+    },
+    {
+      "version": "baseline",
+      "query": "確率 条件",
+      "operation": "search",
+      "run": 9,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 9.42619999999988,
+      "resultCount": 25
+    },
+    {
+      "version": "baseline",
+      "query": "確率 条件",
+      "operation": "search",
+      "run": 10,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 9.550799999999981,
+      "resultCount": 25
+    },
+    {
+      "version": "baseline",
+      "query": "確率 条件",
+      "operation": "search",
+      "run": 11,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 9.403999999999996,
+      "resultCount": 25
+    },
+    {
+      "version": "baseline",
+      "query": "確率 条件",
+      "operation": "search",
+      "run": 12,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 10.375099999999748,
+      "resultCount": 25
+    },
+    {
+      "version": "baseline",
+      "query": "確率 条件",
+      "operation": "search",
+      "run": 13,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 10.105199999999968,
+      "resultCount": 25
+    },
+    {
+      "version": "baseline",
+      "query": "確率 条件",
+      "operation": "search",
+      "run": 14,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 9.339500000000044,
+      "resultCount": 25
+    },
+    {
+      "version": "baseline",
+      "query": "確率 条件",
+      "operation": "search",
+      "run": 15,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 9.160100000000057,
+      "resultCount": 25
+    },
+    {
+      "version": "baseline",
+      "query": "確率 条件",
+      "operation": "search",
+      "run": 16,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 9.412900000000263,
+      "resultCount": 25
+    },
+    {
+      "version": "baseline",
+      "query": "確率 条件",
+      "operation": "search",
+      "run": 17,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 9.794800000000123,
+      "resultCount": 25
+    },
+    {
+      "version": "baseline",
+      "query": "確率 条件",
+      "operation": "search",
+      "run": 18,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 9.695799999999963,
+      "resultCount": 25
+    },
+    {
+      "version": "baseline",
+      "query": "確率 条件",
+      "operation": "search",
+      "run": 19,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 11.002100000000155,
+      "resultCount": 25
+    },
+    {
+      "version": "baseline",
+      "query": "確率 条件",
+      "operation": "search",
+      "run": 20,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 11.524199999999837,
+      "resultCount": 25
+    },
+    {
+      "version": "baseline",
+      "query": "確率 条件",
+      "operation": "suggestions",
+      "run": 1,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 4.127899999999954,
+      "resultCount": 0
+    },
+    {
+      "version": "baseline",
+      "query": "確率 条件",
+      "operation": "suggestions",
+      "run": 2,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 4.26949999999988,
+      "resultCount": 0
+    },
+    {
+      "version": "baseline",
+      "query": "確率 条件",
+      "operation": "suggestions",
+      "run": 3,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 4.5832000000000335,
+      "resultCount": 0
+    },
+    {
+      "version": "baseline",
+      "query": "確率 条件",
+      "operation": "suggestions",
+      "run": 4,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 4.195299999999861,
+      "resultCount": 0
+    },
+    {
+      "version": "baseline",
+      "query": "確率 条件",
+      "operation": "suggestions",
+      "run": 5,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 4.101000000000113,
+      "resultCount": 0
+    },
+    {
+      "version": "baseline",
+      "query": "確率 条件",
+      "operation": "suggestions",
+      "run": 6,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 4.589799999999741,
+      "resultCount": 0
+    },
+    {
+      "version": "baseline",
+      "query": "確率 条件",
+      "operation": "suggestions",
+      "run": 7,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 4.281400000000303,
+      "resultCount": 0
+    },
+    {
+      "version": "baseline",
+      "query": "確率 条件",
+      "operation": "suggestions",
+      "run": 8,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 3.9592999999999847,
+      "resultCount": 0
+    },
+    {
+      "version": "baseline",
+      "query": "確率 条件",
+      "operation": "suggestions",
+      "run": 9,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 3.9442000000003645,
+      "resultCount": 0
+    },
+    {
+      "version": "baseline",
+      "query": "確率 条件",
+      "operation": "suggestions",
+      "run": 10,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 4.582000000000335,
+      "resultCount": 0
+    },
+    {
+      "version": "baseline",
+      "query": "確率 条件",
+      "operation": "suggestions",
+      "run": 11,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 4.7283000000002176,
+      "resultCount": 0
+    },
+    {
+      "version": "baseline",
+      "query": "確率 条件",
+      "operation": "suggestions",
+      "run": 12,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 3.97400000000016,
+      "resultCount": 0
+    },
+    {
+      "version": "baseline",
+      "query": "確率 条件",
+      "operation": "suggestions",
+      "run": 13,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 3.9832000000001244,
+      "resultCount": 0
+    },
+    {
+      "version": "baseline",
+      "query": "確率 条件",
+      "operation": "suggestions",
+      "run": 14,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 5.781199999999899,
+      "resultCount": 0
+    },
+    {
+      "version": "baseline",
+      "query": "確率 条件",
+      "operation": "suggestions",
+      "run": 15,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 4.117500000000291,
+      "resultCount": 0
+    },
+    {
+      "version": "baseline",
+      "query": "確率 条件",
+      "operation": "suggestions",
+      "run": 16,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 3.8565999999996166,
+      "resultCount": 0
+    },
+    {
+      "version": "baseline",
+      "query": "確率 条件",
+      "operation": "suggestions",
+      "run": 17,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 4.366199999999935,
+      "resultCount": 0
+    },
+    {
+      "version": "baseline",
+      "query": "確率 条件",
+      "operation": "suggestions",
+      "run": 18,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 4.140999999999622,
+      "resultCount": 0
+    },
+    {
+      "version": "baseline",
+      "query": "確率 条件",
+      "operation": "suggestions",
+      "run": 19,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 3.921899999999823,
+      "resultCount": 0
+    },
+    {
+      "version": "baseline",
+      "query": "確率 条件",
+      "operation": "suggestions",
+      "run": 20,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 3.934099999999944,
+      "resultCount": 0
+    },
+    {
+      "version": "baseline",
+      "query": "Verification",
+      "operation": "search",
+      "run": 1,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 12.322000000000116,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "Verification",
+      "operation": "search",
+      "run": 2,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 9.508499999999913,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "Verification",
+      "operation": "search",
+      "run": 3,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 11.39890000000014,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "Verification",
+      "operation": "search",
+      "run": 4,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 10.366499999999633,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "Verification",
+      "operation": "search",
+      "run": 5,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 9.163100000000213,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "Verification",
+      "operation": "search",
+      "run": 6,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 11.47340000000031,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "Verification",
+      "operation": "search",
+      "run": 7,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 12.67489999999998,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "Verification",
+      "operation": "search",
+      "run": 8,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 9.251999999999953,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "Verification",
+      "operation": "search",
+      "run": 9,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 15.452900000000227,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "Verification",
+      "operation": "search",
+      "run": 10,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 16.508299999999963,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "Verification",
+      "operation": "search",
+      "run": 11,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 17.03580000000011,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "Verification",
+      "operation": "search",
+      "run": 12,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 15.595299999999952,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "Verification",
+      "operation": "search",
+      "run": 13,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 12.802200000000084,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "Verification",
+      "operation": "search",
+      "run": 14,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 16.802500000000236,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "Verification",
+      "operation": "search",
+      "run": 15,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 15.004099999999653,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "Verification",
+      "operation": "search",
+      "run": 16,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 15.875600000000304,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "Verification",
+      "operation": "search",
+      "run": 17,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 15.579799999999977,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "Verification",
+      "operation": "search",
+      "run": 18,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 16.984600000000228,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "Verification",
+      "operation": "search",
+      "run": 19,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 16.301400000000285,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "Verification",
+      "operation": "search",
+      "run": 20,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 17.072200000000066,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "Verification",
+      "operation": "suggestions",
+      "run": 1,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 8.710599999999886,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "Verification",
+      "operation": "suggestions",
+      "run": 2,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 6.998499999999694,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "Verification",
+      "operation": "suggestions",
+      "run": 3,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 7.283199999999852,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "Verification",
+      "operation": "suggestions",
+      "run": 4,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 9.153799999999592,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "Verification",
+      "operation": "suggestions",
+      "run": 5,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 8.129399999999805,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "Verification",
+      "operation": "suggestions",
+      "run": 6,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 4.744599999999991,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "Verification",
+      "operation": "suggestions",
+      "run": 7,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 4.4254000000000815,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "Verification",
+      "operation": "suggestions",
+      "run": 8,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 6.104400000000169,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "Verification",
+      "operation": "suggestions",
+      "run": 9,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 4.898000000000138,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "Verification",
+      "operation": "suggestions",
+      "run": 10,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 4.565200000000004,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "Verification",
+      "operation": "suggestions",
+      "run": 11,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 5.626499999999851,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "Verification",
+      "operation": "suggestions",
+      "run": 12,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 8.287900000000263,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "Verification",
+      "operation": "suggestions",
+      "run": 13,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 8.625,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "Verification",
+      "operation": "suggestions",
+      "run": 14,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 7.678300000000036,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "Verification",
+      "operation": "suggestions",
+      "run": 15,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 8.692900000000009,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "Verification",
+      "operation": "suggestions",
+      "run": 16,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 8.302499999999782,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "Verification",
+      "operation": "suggestions",
+      "run": 17,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 9.615699999999833,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "Verification",
+      "operation": "suggestions",
+      "run": 18,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 8.62960000000021,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "Verification",
+      "operation": "suggestions",
+      "run": 19,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 8.61279999999988,
+      "resultCount": 1
+    },
+    {
+      "version": "baseline",
+      "query": "Verification",
+      "operation": "suggestions",
+      "run": 20,
+      "items": 1357,
+      "compressedBytes": 234179,
+      "ms": 6.633800000000065,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "Attention",
+      "operation": "search",
+      "run": 1,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 14.957900000000336,
+      "resultCount": 12
+    },
+    {
+      "version": "current",
+      "query": "Attention",
+      "operation": "search",
+      "run": 2,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 12.42870000000039,
+      "resultCount": 12
+    },
+    {
+      "version": "current",
+      "query": "Attention",
+      "operation": "search",
+      "run": 3,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 15.068499999999858,
+      "resultCount": 12
+    },
+    {
+      "version": "current",
+      "query": "Attention",
+      "operation": "search",
+      "run": 4,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 15.683599999999842,
+      "resultCount": 12
+    },
+    {
+      "version": "current",
+      "query": "Attention",
+      "operation": "search",
+      "run": 5,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 17.996799999999894,
+      "resultCount": 12
+    },
+    {
+      "version": "current",
+      "query": "Attention",
+      "operation": "search",
+      "run": 6,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 12.694500000000062,
+      "resultCount": 12
+    },
+    {
+      "version": "current",
+      "query": "Attention",
+      "operation": "search",
+      "run": 7,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 14.909500000000207,
+      "resultCount": 12
+    },
+    {
+      "version": "current",
+      "query": "Attention",
+      "operation": "search",
+      "run": 8,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 11.380200000000059,
+      "resultCount": 12
+    },
+    {
+      "version": "current",
+      "query": "Attention",
+      "operation": "search",
+      "run": 9,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 10.43040000000019,
+      "resultCount": 12
+    },
+    {
+      "version": "current",
+      "query": "Attention",
+      "operation": "search",
+      "run": 10,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 13.193000000000211,
+      "resultCount": 12
+    },
+    {
+      "version": "current",
+      "query": "Attention",
+      "operation": "search",
+      "run": 11,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 16.31790000000001,
+      "resultCount": 12
+    },
+    {
+      "version": "current",
+      "query": "Attention",
+      "operation": "search",
+      "run": 12,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 14.262000000000171,
+      "resultCount": 12
+    },
+    {
+      "version": "current",
+      "query": "Attention",
+      "operation": "search",
+      "run": 13,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 14.859699999999975,
+      "resultCount": 12
+    },
+    {
+      "version": "current",
+      "query": "Attention",
+      "operation": "search",
+      "run": 14,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 13.431999999999789,
+      "resultCount": 12
+    },
+    {
+      "version": "current",
+      "query": "Attention",
+      "operation": "search",
+      "run": 15,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 9.522600000000239,
+      "resultCount": 12
+    },
+    {
+      "version": "current",
+      "query": "Attention",
+      "operation": "search",
+      "run": 16,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 11.613600000000133,
+      "resultCount": 12
+    },
+    {
+      "version": "current",
+      "query": "Attention",
+      "operation": "search",
+      "run": 17,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 10.707200000000284,
+      "resultCount": 12
+    },
+    {
+      "version": "current",
+      "query": "Attention",
+      "operation": "search",
+      "run": 18,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 9.855799999999817,
+      "resultCount": 12
+    },
+    {
+      "version": "current",
+      "query": "Attention",
+      "operation": "search",
+      "run": 19,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 10.704600000000028,
+      "resultCount": 12
+    },
+    {
+      "version": "current",
+      "query": "Attention",
+      "operation": "search",
+      "run": 20,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 10.626999999999953,
+      "resultCount": 12
+    },
+    {
+      "version": "current",
+      "query": "Attention",
+      "operation": "suggestions",
+      "run": 1,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 5.367799999999988,
+      "resultCount": 5
+    },
+    {
+      "version": "current",
+      "query": "Attention",
+      "operation": "suggestions",
+      "run": 2,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 6.3926000000001295,
+      "resultCount": 5
+    },
+    {
+      "version": "current",
+      "query": "Attention",
+      "operation": "suggestions",
+      "run": 3,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 5.239999999999782,
+      "resultCount": 5
+    },
+    {
+      "version": "current",
+      "query": "Attention",
+      "operation": "suggestions",
+      "run": 4,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 5.791600000000017,
+      "resultCount": 5
+    },
+    {
+      "version": "current",
+      "query": "Attention",
+      "operation": "suggestions",
+      "run": 5,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 4.79280000000017,
+      "resultCount": 5
+    },
+    {
+      "version": "current",
+      "query": "Attention",
+      "operation": "suggestions",
+      "run": 6,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 4.884900000000016,
+      "resultCount": 5
+    },
+    {
+      "version": "current",
+      "query": "Attention",
+      "operation": "suggestions",
+      "run": 7,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 6.2765000000003965,
+      "resultCount": 5
+    },
+    {
+      "version": "current",
+      "query": "Attention",
+      "operation": "suggestions",
+      "run": 8,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 5.788500000000113,
+      "resultCount": 5
+    },
+    {
+      "version": "current",
+      "query": "Attention",
+      "operation": "suggestions",
+      "run": 9,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 5.095899999999801,
+      "resultCount": 5
+    },
+    {
+      "version": "current",
+      "query": "Attention",
+      "operation": "suggestions",
+      "run": 10,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 6.377399999999852,
+      "resultCount": 5
+    },
+    {
+      "version": "current",
+      "query": "Attention",
+      "operation": "suggestions",
+      "run": 11,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 4.729900000000271,
+      "resultCount": 5
+    },
+    {
+      "version": "current",
+      "query": "Attention",
+      "operation": "suggestions",
+      "run": 12,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 4.734199999999873,
+      "resultCount": 5
+    },
+    {
+      "version": "current",
+      "query": "Attention",
+      "operation": "suggestions",
+      "run": 13,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 6.380400000000009,
+      "resultCount": 5
+    },
+    {
+      "version": "current",
+      "query": "Attention",
+      "operation": "suggestions",
+      "run": 14,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 4.69399999999996,
+      "resultCount": 5
+    },
+    {
+      "version": "current",
+      "query": "Attention",
+      "operation": "suggestions",
+      "run": 15,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 4.6270999999997,
+      "resultCount": 5
+    },
+    {
+      "version": "current",
+      "query": "Attention",
+      "operation": "suggestions",
+      "run": 16,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 7.19360000000006,
+      "resultCount": 5
+    },
+    {
+      "version": "current",
+      "query": "Attention",
+      "operation": "suggestions",
+      "run": 17,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 4.808300000000145,
+      "resultCount": 5
+    },
+    {
+      "version": "current",
+      "query": "Attention",
+      "operation": "suggestions",
+      "run": 18,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 4.900900000000092,
+      "resultCount": 5
+    },
+    {
+      "version": "current",
+      "query": "Attention",
+      "operation": "suggestions",
+      "run": 19,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 5.889100000000326,
+      "resultCount": 5
+    },
+    {
+      "version": "current",
+      "query": "Attention",
+      "operation": "suggestions",
+      "run": 20,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 4.864700000000084,
+      "resultCount": 5
+    },
+    {
+      "version": "current",
+      "query": "τ",
+      "operation": "search",
+      "run": 1,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 9.01260000000002,
+      "resultCount": 4
+    },
+    {
+      "version": "current",
+      "query": "τ",
+      "operation": "search",
+      "run": 2,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 9.545700000000124,
+      "resultCount": 4
+    },
+    {
+      "version": "current",
+      "query": "τ",
+      "operation": "search",
+      "run": 3,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 8.719699999999648,
+      "resultCount": 4
+    },
+    {
+      "version": "current",
+      "query": "τ",
+      "operation": "search",
+      "run": 4,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 12.714599999999791,
+      "resultCount": 4
+    },
+    {
+      "version": "current",
+      "query": "τ",
+      "operation": "search",
+      "run": 5,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 10.737999999999829,
+      "resultCount": 4
+    },
+    {
+      "version": "current",
+      "query": "τ",
+      "operation": "search",
+      "run": 6,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 9.842599999999948,
+      "resultCount": 4
+    },
+    {
+      "version": "current",
+      "query": "τ",
+      "operation": "search",
+      "run": 7,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 11.01929999999993,
+      "resultCount": 4
+    },
+    {
+      "version": "current",
+      "query": "τ",
+      "operation": "search",
+      "run": 8,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 10.118800000000192,
+      "resultCount": 4
+    },
+    {
+      "version": "current",
+      "query": "τ",
+      "operation": "search",
+      "run": 9,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 10.232600000000275,
+      "resultCount": 4
+    },
+    {
+      "version": "current",
+      "query": "τ",
+      "operation": "search",
+      "run": 10,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 9.012099999999919,
+      "resultCount": 4
+    },
+    {
+      "version": "current",
+      "query": "τ",
+      "operation": "search",
+      "run": 11,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 9.059699999999793,
+      "resultCount": 4
+    },
+    {
+      "version": "current",
+      "query": "τ",
+      "operation": "search",
+      "run": 12,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 10.211199999999735,
+      "resultCount": 4
+    },
+    {
+      "version": "current",
+      "query": "τ",
+      "operation": "search",
+      "run": 13,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 10.040500000000065,
+      "resultCount": 4
+    },
+    {
+      "version": "current",
+      "query": "τ",
+      "operation": "search",
+      "run": 14,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 10.49940000000015,
+      "resultCount": 4
+    },
+    {
+      "version": "current",
+      "query": "τ",
+      "operation": "search",
+      "run": 15,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 9.12440000000015,
+      "resultCount": 4
+    },
+    {
+      "version": "current",
+      "query": "τ",
+      "operation": "search",
+      "run": 16,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 9.279300000000148,
+      "resultCount": 4
+    },
+    {
+      "version": "current",
+      "query": "τ",
+      "operation": "search",
+      "run": 17,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 11.431999999999789,
+      "resultCount": 4
+    },
+    {
+      "version": "current",
+      "query": "τ",
+      "operation": "search",
+      "run": 18,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 9.071899999999914,
+      "resultCount": 4
+    },
+    {
+      "version": "current",
+      "query": "τ",
+      "operation": "search",
+      "run": 19,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 10.711699999999837,
+      "resultCount": 4
+    },
+    {
+      "version": "current",
+      "query": "τ",
+      "operation": "search",
+      "run": 20,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 11.251999999999953,
+      "resultCount": 4
+    },
+    {
+      "version": "current",
+      "query": "τ",
+      "operation": "suggestions",
+      "run": 1,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 3.9457000000002154,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "τ",
+      "operation": "suggestions",
+      "run": 2,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 4.25689999999986,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "τ",
+      "operation": "suggestions",
+      "run": 3,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 6.01050000000032,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "τ",
+      "operation": "suggestions",
+      "run": 4,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 4.140699999999924,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "τ",
+      "operation": "suggestions",
+      "run": 5,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 3.7696999999998297,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "τ",
+      "operation": "suggestions",
+      "run": 6,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 4.606800000000021,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "τ",
+      "operation": "suggestions",
+      "run": 7,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 5.873299999999745,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "τ",
+      "operation": "suggestions",
+      "run": 8,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 5.007099999999809,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "τ",
+      "operation": "suggestions",
+      "run": 9,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 5.0526999999997315,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "τ",
+      "operation": "suggestions",
+      "run": 10,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 3.8870999999999185,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "τ",
+      "operation": "suggestions",
+      "run": 11,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 3.6916000000001077,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "τ",
+      "operation": "suggestions",
+      "run": 12,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 3.78670000000011,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "τ",
+      "operation": "suggestions",
+      "run": 13,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 4.349799999999959,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "τ",
+      "operation": "suggestions",
+      "run": 14,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 6.748199999999997,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "τ",
+      "operation": "suggestions",
+      "run": 15,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 4.3935999999998785,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "τ",
+      "operation": "suggestions",
+      "run": 16,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 4.194300000000112,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "τ",
+      "operation": "suggestions",
+      "run": 17,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 5.231800000000021,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "τ",
+      "operation": "suggestions",
+      "run": 18,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 4.041900000000169,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "τ",
+      "operation": "suggestions",
+      "run": 19,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 3.9820999999997184,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "τ",
+      "operation": "suggestions",
+      "run": 20,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 4.331000000000131,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "RAG",
+      "operation": "search",
+      "run": 1,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 9.429799999999886,
+      "resultCount": 14
+    },
+    {
+      "version": "current",
+      "query": "RAG",
+      "operation": "search",
+      "run": 2,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 10.016099999999824,
+      "resultCount": 14
+    },
+    {
+      "version": "current",
+      "query": "RAG",
+      "operation": "search",
+      "run": 3,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 11.214500000000044,
+      "resultCount": 14
+    },
+    {
+      "version": "current",
+      "query": "RAG",
+      "operation": "search",
+      "run": 4,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 10.460000000000036,
+      "resultCount": 14
+    },
+    {
+      "version": "current",
+      "query": "RAG",
+      "operation": "search",
+      "run": 5,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 9.815799999999854,
+      "resultCount": 14
+    },
+    {
+      "version": "current",
+      "query": "RAG",
+      "operation": "search",
+      "run": 6,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 9.626900000000205,
+      "resultCount": 14
+    },
+    {
+      "version": "current",
+      "query": "RAG",
+      "operation": "search",
+      "run": 7,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 9.337399999999889,
+      "resultCount": 14
+    },
+    {
+      "version": "current",
+      "query": "RAG",
+      "operation": "search",
+      "run": 8,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 10.676099999999678,
+      "resultCount": 14
+    },
+    {
+      "version": "current",
+      "query": "RAG",
+      "operation": "search",
+      "run": 9,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 10.35089999999991,
+      "resultCount": 14
+    },
+    {
+      "version": "current",
+      "query": "RAG",
+      "operation": "search",
+      "run": 10,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 10.00059999999985,
+      "resultCount": 14
+    },
+    {
+      "version": "current",
+      "query": "RAG",
+      "operation": "search",
+      "run": 11,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 10.24369999999999,
+      "resultCount": 14
+    },
+    {
+      "version": "current",
+      "query": "RAG",
+      "operation": "search",
+      "run": 12,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 14.134300000000167,
+      "resultCount": 14
+    },
+    {
+      "version": "current",
+      "query": "RAG",
+      "operation": "search",
+      "run": 13,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 9.909599999999955,
+      "resultCount": 14
+    },
+    {
+      "version": "current",
+      "query": "RAG",
+      "operation": "search",
+      "run": 14,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 10.353000000000065,
+      "resultCount": 14
+    },
+    {
+      "version": "current",
+      "query": "RAG",
+      "operation": "search",
+      "run": 15,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 10.138800000000174,
+      "resultCount": 14
+    },
+    {
+      "version": "current",
+      "query": "RAG",
+      "operation": "search",
+      "run": 16,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 12.26359999999977,
+      "resultCount": 14
+    },
+    {
+      "version": "current",
+      "query": "RAG",
+      "operation": "search",
+      "run": 17,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 9.74810000000025,
+      "resultCount": 14
+    },
+    {
+      "version": "current",
+      "query": "RAG",
+      "operation": "search",
+      "run": 18,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 9.394999999999982,
+      "resultCount": 14
+    },
+    {
+      "version": "current",
+      "query": "RAG",
+      "operation": "search",
+      "run": 19,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 12.118599999999788,
+      "resultCount": 14
+    },
+    {
+      "version": "current",
+      "query": "RAG",
+      "operation": "search",
+      "run": 20,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 13.006099999999606,
+      "resultCount": 14
+    },
+    {
+      "version": "current",
+      "query": "RAG",
+      "operation": "suggestions",
+      "run": 1,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 6.901900000000296,
+      "resultCount": 5
+    },
+    {
+      "version": "current",
+      "query": "RAG",
+      "operation": "suggestions",
+      "run": 2,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 7.345000000000255,
+      "resultCount": 5
+    },
+    {
+      "version": "current",
+      "query": "RAG",
+      "operation": "suggestions",
+      "run": 3,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 5.591300000000047,
+      "resultCount": 5
+    },
+    {
+      "version": "current",
+      "query": "RAG",
+      "operation": "suggestions",
+      "run": 4,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 4.037600000000111,
+      "resultCount": 5
+    },
+    {
+      "version": "current",
+      "query": "RAG",
+      "operation": "suggestions",
+      "run": 5,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 3.981300000000374,
+      "resultCount": 5
+    },
+    {
+      "version": "current",
+      "query": "RAG",
+      "operation": "suggestions",
+      "run": 6,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 4.7237999999997555,
+      "resultCount": 5
+    },
+    {
+      "version": "current",
+      "query": "RAG",
+      "operation": "suggestions",
+      "run": 7,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 6.157600000000002,
+      "resultCount": 5
+    },
+    {
+      "version": "current",
+      "query": "RAG",
+      "operation": "suggestions",
+      "run": 8,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 5.616299999999683,
+      "resultCount": 5
+    },
+    {
+      "version": "current",
+      "query": "RAG",
+      "operation": "suggestions",
+      "run": 9,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 6.356900000000223,
+      "resultCount": 5
+    },
+    {
+      "version": "current",
+      "query": "RAG",
+      "operation": "suggestions",
+      "run": 10,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 7.116700000000492,
+      "resultCount": 5
+    },
+    {
+      "version": "current",
+      "query": "RAG",
+      "operation": "suggestions",
+      "run": 11,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 5.494900000000598,
+      "resultCount": 5
+    },
+    {
+      "version": "current",
+      "query": "RAG",
+      "operation": "suggestions",
+      "run": 12,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 4.504699999999502,
+      "resultCount": 5
+    },
+    {
+      "version": "current",
+      "query": "RAG",
+      "operation": "suggestions",
+      "run": 13,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 4.777099999999336,
+      "resultCount": 5
+    },
+    {
+      "version": "current",
+      "query": "RAG",
+      "operation": "suggestions",
+      "run": 14,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 5.54529999999977,
+      "resultCount": 5
+    },
+    {
+      "version": "current",
+      "query": "RAG",
+      "operation": "suggestions",
+      "run": 15,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 4.766200000000026,
+      "resultCount": 5
+    },
+    {
+      "version": "current",
+      "query": "RAG",
+      "operation": "suggestions",
+      "run": 16,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 7.973899999999958,
+      "resultCount": 5
+    },
+    {
+      "version": "current",
+      "query": "RAG",
+      "operation": "suggestions",
+      "run": 17,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 5.903299999999945,
+      "resultCount": 5
+    },
+    {
+      "version": "current",
+      "query": "RAG",
+      "operation": "suggestions",
+      "run": 18,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 4.427599999999984,
+      "resultCount": 5
+    },
+    {
+      "version": "current",
+      "query": "RAG",
+      "operation": "suggestions",
+      "run": 19,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 4.680000000000291,
+      "resultCount": 5
+    },
+    {
+      "version": "current",
+      "query": "RAG",
+      "operation": "suggestions",
+      "run": 20,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 4.163199999999961,
+      "resultCount": 5
+    },
+    {
+      "version": "current",
+      "query": "検証",
+      "operation": "search",
+      "run": 1,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 10.627700000000004,
+      "resultCount": 45
+    },
+    {
+      "version": "current",
+      "query": "検証",
+      "operation": "search",
+      "run": 2,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 10.42910000000029,
+      "resultCount": 45
+    },
+    {
+      "version": "current",
+      "query": "検証",
+      "operation": "search",
+      "run": 3,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 9.593300000000454,
+      "resultCount": 45
+    },
+    {
+      "version": "current",
+      "query": "検証",
+      "operation": "search",
+      "run": 4,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 10.30909999999949,
+      "resultCount": 45
+    },
+    {
+      "version": "current",
+      "query": "検証",
+      "operation": "search",
+      "run": 5,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 9.017499999999927,
+      "resultCount": 45
+    },
+    {
+      "version": "current",
+      "query": "検証",
+      "operation": "search",
+      "run": 6,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 11.044699999999466,
+      "resultCount": 45
+    },
+    {
+      "version": "current",
+      "query": "検証",
+      "operation": "search",
+      "run": 7,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 9.908900000000358,
+      "resultCount": 45
+    },
+    {
+      "version": "current",
+      "query": "検証",
+      "operation": "search",
+      "run": 8,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 12.90099999999984,
+      "resultCount": 45
+    },
+    {
+      "version": "current",
+      "query": "検証",
+      "operation": "search",
+      "run": 9,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 10.337099999999737,
+      "resultCount": 45
+    },
+    {
+      "version": "current",
+      "query": "検証",
+      "operation": "search",
+      "run": 10,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 10.556700000000092,
+      "resultCount": 45
+    },
+    {
+      "version": "current",
+      "query": "検証",
+      "operation": "search",
+      "run": 11,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 9.957600000000639,
+      "resultCount": 45
+    },
+    {
+      "version": "current",
+      "query": "検証",
+      "operation": "search",
+      "run": 12,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 9.228699999999662,
+      "resultCount": 45
+    },
+    {
+      "version": "current",
+      "query": "検証",
+      "operation": "search",
+      "run": 13,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 9.840699999999742,
+      "resultCount": 45
+    },
+    {
+      "version": "current",
+      "query": "検証",
+      "operation": "search",
+      "run": 14,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 11.561499999999796,
+      "resultCount": 45
+    },
+    {
+      "version": "current",
+      "query": "検証",
+      "operation": "search",
+      "run": 15,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 11.27390000000014,
+      "resultCount": 45
+    },
+    {
+      "version": "current",
+      "query": "検証",
+      "operation": "search",
+      "run": 16,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 11.990399999999681,
+      "resultCount": 45
+    },
+    {
+      "version": "current",
+      "query": "検証",
+      "operation": "search",
+      "run": 17,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 9.671900000000278,
+      "resultCount": 45
+    },
+    {
+      "version": "current",
+      "query": "検証",
+      "operation": "search",
+      "run": 18,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 10.732899999999972,
+      "resultCount": 45
+    },
+    {
+      "version": "current",
+      "query": "検証",
+      "operation": "search",
+      "run": 19,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 9.828700000000026,
+      "resultCount": 45
+    },
+    {
+      "version": "current",
+      "query": "検証",
+      "operation": "search",
+      "run": 20,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 11.521699999999328,
+      "resultCount": 45
+    },
+    {
+      "version": "current",
+      "query": "検証",
+      "operation": "suggestions",
+      "run": 1,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 5.542699999999968,
+      "resultCount": 5
+    },
+    {
+      "version": "current",
+      "query": "検証",
+      "operation": "suggestions",
+      "run": 2,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 4.753700000000208,
+      "resultCount": 5
+    },
+    {
+      "version": "current",
+      "query": "検証",
+      "operation": "suggestions",
+      "run": 3,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 3.9679000000005544,
+      "resultCount": 5
+    },
+    {
+      "version": "current",
+      "query": "検証",
+      "operation": "suggestions",
+      "run": 4,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 3.933100000000195,
+      "resultCount": 5
+    },
+    {
+      "version": "current",
+      "query": "検証",
+      "operation": "suggestions",
+      "run": 5,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 5.102600000000166,
+      "resultCount": 5
+    },
+    {
+      "version": "current",
+      "query": "検証",
+      "operation": "suggestions",
+      "run": 6,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 5.2906999999995605,
+      "resultCount": 5
+    },
+    {
+      "version": "current",
+      "query": "検証",
+      "operation": "suggestions",
+      "run": 7,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 3.7669000000005326,
+      "resultCount": 5
+    },
+    {
+      "version": "current",
+      "query": "検証",
+      "operation": "suggestions",
+      "run": 8,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 3.981199999999262,
+      "resultCount": 5
+    },
+    {
+      "version": "current",
+      "query": "検証",
+      "operation": "suggestions",
+      "run": 9,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 5.727400000000671,
+      "resultCount": 5
+    },
+    {
+      "version": "current",
+      "query": "検証",
+      "operation": "suggestions",
+      "run": 10,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 5.2676000000001295,
+      "resultCount": 5
+    },
+    {
+      "version": "current",
+      "query": "検証",
+      "operation": "suggestions",
+      "run": 11,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 3.9600000000000364,
+      "resultCount": 5
+    },
+    {
+      "version": "current",
+      "query": "検証",
+      "operation": "suggestions",
+      "run": 12,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 5.0843000000004395,
+      "resultCount": 5
+    },
+    {
+      "version": "current",
+      "query": "検証",
+      "operation": "suggestions",
+      "run": 13,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 6.4582000000000335,
+      "resultCount": 5
+    },
+    {
+      "version": "current",
+      "query": "検証",
+      "operation": "suggestions",
+      "run": 14,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 3.9544999999998254,
+      "resultCount": 5
+    },
+    {
+      "version": "current",
+      "query": "検証",
+      "operation": "suggestions",
+      "run": 15,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 4.089399999999841,
+      "resultCount": 5
+    },
+    {
+      "version": "current",
+      "query": "検証",
+      "operation": "suggestions",
+      "run": 16,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 4.4879000000000815,
+      "resultCount": 5
+    },
+    {
+      "version": "current",
+      "query": "検証",
+      "operation": "suggestions",
+      "run": 17,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 3.949899999999616,
+      "resultCount": 5
+    },
+    {
+      "version": "current",
+      "query": "検証",
+      "operation": "suggestions",
+      "run": 18,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 3.80199999999968,
+      "resultCount": 5
+    },
+    {
+      "version": "current",
+      "query": "検証",
+      "operation": "suggestions",
+      "run": 19,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 4.717200000000048,
+      "resultCount": 5
+    },
+    {
+      "version": "current",
+      "query": "検証",
+      "operation": "suggestions",
+      "run": 20,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 5.792400000000271,
+      "resultCount": 5
+    },
+    {
+      "version": "current",
+      "query": "Transfomer",
+      "operation": "search",
+      "run": 1,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 10.69589999999971,
+      "resultCount": 0
+    },
+    {
+      "version": "current",
+      "query": "Transfomer",
+      "operation": "search",
+      "run": 2,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 10.626500000000306,
+      "resultCount": 0
+    },
+    {
+      "version": "current",
+      "query": "Transfomer",
+      "operation": "search",
+      "run": 3,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 9.285900000000765,
+      "resultCount": 0
+    },
+    {
+      "version": "current",
+      "query": "Transfomer",
+      "operation": "search",
+      "run": 4,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 9.279899999999543,
+      "resultCount": 0
+    },
+    {
+      "version": "current",
+      "query": "Transfomer",
+      "operation": "search",
+      "run": 5,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 9.17489999999998,
+      "resultCount": 0
+    },
+    {
+      "version": "current",
+      "query": "Transfomer",
+      "operation": "search",
+      "run": 6,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 9.166000000000167,
+      "resultCount": 0
+    },
+    {
+      "version": "current",
+      "query": "Transfomer",
+      "operation": "search",
+      "run": 7,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 9.935500000000502,
+      "resultCount": 0
+    },
+    {
+      "version": "current",
+      "query": "Transfomer",
+      "operation": "search",
+      "run": 8,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 10.678100000000086,
+      "resultCount": 0
+    },
+    {
+      "version": "current",
+      "query": "Transfomer",
+      "operation": "search",
+      "run": 9,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 8.921100000000479,
+      "resultCount": 0
+    },
+    {
+      "version": "current",
+      "query": "Transfomer",
+      "operation": "search",
+      "run": 10,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 9.198699999999917,
+      "resultCount": 0
+    },
+    {
+      "version": "current",
+      "query": "Transfomer",
+      "operation": "search",
+      "run": 11,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 9.34019999999964,
+      "resultCount": 0
+    },
+    {
+      "version": "current",
+      "query": "Transfomer",
+      "operation": "search",
+      "run": 12,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 9.458099999999831,
+      "resultCount": 0
+    },
+    {
+      "version": "current",
+      "query": "Transfomer",
+      "operation": "search",
+      "run": 13,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 12.12039999999979,
+      "resultCount": 0
+    },
+    {
+      "version": "current",
+      "query": "Transfomer",
+      "operation": "search",
+      "run": 14,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 9.309199999999691,
+      "resultCount": 0
+    },
+    {
+      "version": "current",
+      "query": "Transfomer",
+      "operation": "search",
+      "run": 15,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 10.275899999999638,
+      "resultCount": 0
+    },
+    {
+      "version": "current",
+      "query": "Transfomer",
+      "operation": "search",
+      "run": 16,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 9.407500000000255,
+      "resultCount": 0
+    },
+    {
+      "version": "current",
+      "query": "Transfomer",
+      "operation": "search",
+      "run": 17,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 14.59060000000045,
+      "resultCount": 0
+    },
+    {
+      "version": "current",
+      "query": "Transfomer",
+      "operation": "search",
+      "run": 18,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 10.648599999999533,
+      "resultCount": 0
+    },
+    {
+      "version": "current",
+      "query": "Transfomer",
+      "operation": "search",
+      "run": 19,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 14.642499999999927,
+      "resultCount": 0
+    },
+    {
+      "version": "current",
+      "query": "Transfomer",
+      "operation": "search",
+      "run": 20,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 11.837400000000343,
+      "resultCount": 0
+    },
+    {
+      "version": "current",
+      "query": "Transfomer",
+      "operation": "suggestions",
+      "run": 1,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 7.429299999999785,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "Transfomer",
+      "operation": "suggestions",
+      "run": 2,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 7.296900000000278,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "Transfomer",
+      "operation": "suggestions",
+      "run": 3,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 6.3609000000005835,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "Transfomer",
+      "operation": "suggestions",
+      "run": 4,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 9.587099999999737,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "Transfomer",
+      "operation": "suggestions",
+      "run": 5,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 8.10360000000037,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "Transfomer",
+      "operation": "suggestions",
+      "run": 6,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 5.217599999999948,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "Transfomer",
+      "operation": "suggestions",
+      "run": 7,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 4.918999999999869,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "Transfomer",
+      "operation": "suggestions",
+      "run": 8,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 6.339899999999943,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "Transfomer",
+      "operation": "suggestions",
+      "run": 9,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 6.547099999999773,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "Transfomer",
+      "operation": "suggestions",
+      "run": 10,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 5.199200000000019,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "Transfomer",
+      "operation": "suggestions",
+      "run": 11,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 8.228500000000167,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "Transfomer",
+      "operation": "suggestions",
+      "run": 12,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 8.502599999999802,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "Transfomer",
+      "operation": "suggestions",
+      "run": 13,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 9.08349999999973,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "Transfomer",
+      "operation": "suggestions",
+      "run": 14,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 8.45259999999962,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "Transfomer",
+      "operation": "suggestions",
+      "run": 15,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 9.399599999999737,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "Transfomer",
+      "operation": "suggestions",
+      "run": 16,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 8.812300000000505,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "Transfomer",
+      "operation": "suggestions",
+      "run": 17,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 9.047099999999773,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "Transfomer",
+      "operation": "suggestions",
+      "run": 18,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 8.503399999999601,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "Transfomer",
+      "operation": "suggestions",
+      "run": 19,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 9.554699999999684,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "Transfomer",
+      "operation": "suggestions",
+      "run": 20,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 9.10360000000037,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "ソフトマクス",
+      "operation": "search",
+      "run": 1,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 12.634100000000217,
+      "resultCount": 0
+    },
+    {
+      "version": "current",
+      "query": "ソフトマクス",
+      "operation": "search",
+      "run": 2,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 11.611499999999978,
+      "resultCount": 0
+    },
+    {
+      "version": "current",
+      "query": "ソフトマクス",
+      "operation": "search",
+      "run": 3,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 10.977200000000266,
+      "resultCount": 0
+    },
+    {
+      "version": "current",
+      "query": "ソフトマクス",
+      "operation": "search",
+      "run": 4,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 14.74119999999948,
+      "resultCount": 0
+    },
+    {
+      "version": "current",
+      "query": "ソフトマクス",
+      "operation": "search",
+      "run": 5,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 38.22019999999975,
+      "resultCount": 0
+    },
+    {
+      "version": "current",
+      "query": "ソフトマクス",
+      "operation": "search",
+      "run": 6,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 16.32430000000022,
+      "resultCount": 0
+    },
+    {
+      "version": "current",
+      "query": "ソフトマクス",
+      "operation": "search",
+      "run": 7,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 14.249699999999393,
+      "resultCount": 0
+    },
+    {
+      "version": "current",
+      "query": "ソフトマクス",
+      "operation": "search",
+      "run": 8,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 10.281799999999748,
+      "resultCount": 0
+    },
+    {
+      "version": "current",
+      "query": "ソフトマクス",
+      "operation": "search",
+      "run": 9,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 11.417500000000473,
+      "resultCount": 0
+    },
+    {
+      "version": "current",
+      "query": "ソフトマクス",
+      "operation": "search",
+      "run": 10,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 10.799699999999575,
+      "resultCount": 0
+    },
+    {
+      "version": "current",
+      "query": "ソフトマクス",
+      "operation": "search",
+      "run": 11,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 10.12710000000061,
+      "resultCount": 0
+    },
+    {
+      "version": "current",
+      "query": "ソフトマクス",
+      "operation": "search",
+      "run": 12,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 10.842099999999846,
+      "resultCount": 0
+    },
+    {
+      "version": "current",
+      "query": "ソフトマクス",
+      "operation": "search",
+      "run": 13,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 11.590699999999742,
+      "resultCount": 0
+    },
+    {
+      "version": "current",
+      "query": "ソフトマクス",
+      "operation": "search",
+      "run": 14,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 13.808799999999792,
+      "resultCount": 0
+    },
+    {
+      "version": "current",
+      "query": "ソフトマクス",
+      "operation": "search",
+      "run": 15,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 10.137300000000323,
+      "resultCount": 0
+    },
+    {
+      "version": "current",
+      "query": "ソフトマクス",
+      "operation": "search",
+      "run": 16,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 14.26339999999982,
+      "resultCount": 0
+    },
+    {
+      "version": "current",
+      "query": "ソフトマクス",
+      "operation": "search",
+      "run": 17,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 14.168700000000172,
+      "resultCount": 0
+    },
+    {
+      "version": "current",
+      "query": "ソフトマクス",
+      "operation": "search",
+      "run": 18,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 14.750200000000405,
+      "resultCount": 0
+    },
+    {
+      "version": "current",
+      "query": "ソフトマクス",
+      "operation": "search",
+      "run": 19,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 9.820800000000418,
+      "resultCount": 0
+    },
+    {
+      "version": "current",
+      "query": "ソフトマクス",
+      "operation": "search",
+      "run": 20,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 10.824000000000524,
+      "resultCount": 0
+    },
+    {
+      "version": "current",
+      "query": "ソフトマクス",
+      "operation": "suggestions",
+      "run": 1,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 6.09060000000045,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "ソフトマクス",
+      "operation": "suggestions",
+      "run": 2,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 6.568400000000111,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "ソフトマクス",
+      "operation": "suggestions",
+      "run": 3,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 5.345200000000659,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "ソフトマクス",
+      "operation": "suggestions",
+      "run": 4,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 6.1229999999995925,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "ソフトマクス",
+      "operation": "suggestions",
+      "run": 5,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 5.160300000000461,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "ソフトマクス",
+      "operation": "suggestions",
+      "run": 6,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 5.056500000000597,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "ソフトマクス",
+      "operation": "suggestions",
+      "run": 7,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 5.639400000000023,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "ソフトマクス",
+      "operation": "suggestions",
+      "run": 8,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 4.6784999999999854,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "ソフトマクス",
+      "operation": "suggestions",
+      "run": 9,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 4.729199999999764,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "ソフトマクス",
+      "operation": "suggestions",
+      "run": 10,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 4.90520000000015,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "ソフトマクス",
+      "operation": "suggestions",
+      "run": 11,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 7.071799999999712,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "ソフトマクス",
+      "operation": "suggestions",
+      "run": 12,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 9.29740000000038,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "ソフトマクス",
+      "operation": "suggestions",
+      "run": 13,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 5.020999999999731,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "ソフトマクス",
+      "operation": "suggestions",
+      "run": 14,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 4.644800000000032,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "ソフトマクス",
+      "operation": "suggestions",
+      "run": 15,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 4.681300000000192,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "ソフトマクス",
+      "operation": "suggestions",
+      "run": 16,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 7.572100000000319,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "ソフトマクス",
+      "operation": "suggestions",
+      "run": 17,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 8.879299999999603,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "ソフトマクス",
+      "operation": "suggestions",
+      "run": 18,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 6.468300000000454,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "ソフトマクス",
+      "operation": "suggestions",
+      "run": 19,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 5.209199999999328,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "ソフトマクス",
+      "operation": "suggestions",
+      "run": 20,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 5.615099999999984,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "確率 条件",
+      "operation": "search",
+      "run": 1,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 11.856200000000172,
+      "resultCount": 25
+    },
+    {
+      "version": "current",
+      "query": "確率 条件",
+      "operation": "search",
+      "run": 2,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 10.032799999999952,
+      "resultCount": 25
+    },
+    {
+      "version": "current",
+      "query": "確率 条件",
+      "operation": "search",
+      "run": 3,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 9.857699999999568,
+      "resultCount": 25
+    },
+    {
+      "version": "current",
+      "query": "確率 条件",
+      "operation": "search",
+      "run": 4,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 10.385400000000118,
+      "resultCount": 25
+    },
+    {
+      "version": "current",
+      "query": "確率 条件",
+      "operation": "search",
+      "run": 5,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 11.320099999999911,
+      "resultCount": 25
+    },
+    {
+      "version": "current",
+      "query": "確率 条件",
+      "operation": "search",
+      "run": 6,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 10.485099999999875,
+      "resultCount": 25
+    },
+    {
+      "version": "current",
+      "query": "確率 条件",
+      "operation": "search",
+      "run": 7,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 10.619399999999587,
+      "resultCount": 25
+    },
+    {
+      "version": "current",
+      "query": "確率 条件",
+      "operation": "search",
+      "run": 8,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 13.722500000000764,
+      "resultCount": 25
+    },
+    {
+      "version": "current",
+      "query": "確率 条件",
+      "operation": "search",
+      "run": 9,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 10.118000000000393,
+      "resultCount": 25
+    },
+    {
+      "version": "current",
+      "query": "確率 条件",
+      "operation": "search",
+      "run": 10,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 12.13590000000022,
+      "resultCount": 25
+    },
+    {
+      "version": "current",
+      "query": "確率 条件",
+      "operation": "search",
+      "run": 11,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 14.748000000000502,
+      "resultCount": 25
+    },
+    {
+      "version": "current",
+      "query": "確率 条件",
+      "operation": "search",
+      "run": 12,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 16.554799999999886,
+      "resultCount": 25
+    },
+    {
+      "version": "current",
+      "query": "確率 条件",
+      "operation": "search",
+      "run": 13,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 16.44340000000011,
+      "resultCount": 25
+    },
+    {
+      "version": "current",
+      "query": "確率 条件",
+      "operation": "search",
+      "run": 14,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 15.57050000000072,
+      "resultCount": 25
+    },
+    {
+      "version": "current",
+      "query": "確率 条件",
+      "operation": "search",
+      "run": 15,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 10.818199999999706,
+      "resultCount": 25
+    },
+    {
+      "version": "current",
+      "query": "確率 条件",
+      "operation": "search",
+      "run": 16,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 10.984299999999166,
+      "resultCount": 25
+    },
+    {
+      "version": "current",
+      "query": "確率 条件",
+      "operation": "search",
+      "run": 17,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 13.943500000000313,
+      "resultCount": 25
+    },
+    {
+      "version": "current",
+      "query": "確率 条件",
+      "operation": "search",
+      "run": 18,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 15.862100000000282,
+      "resultCount": 25
+    },
+    {
+      "version": "current",
+      "query": "確率 条件",
+      "operation": "search",
+      "run": 19,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 10.055100000000493,
+      "resultCount": 25
+    },
+    {
+      "version": "current",
+      "query": "確率 条件",
+      "operation": "search",
+      "run": 20,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 13.847400000000562,
+      "resultCount": 25
+    },
+    {
+      "version": "current",
+      "query": "確率 条件",
+      "operation": "suggestions",
+      "run": 1,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 8.275500000000648,
+      "resultCount": 0
+    },
+    {
+      "version": "current",
+      "query": "確率 条件",
+      "operation": "suggestions",
+      "run": 2,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 6.065900000000511,
+      "resultCount": 0
+    },
+    {
+      "version": "current",
+      "query": "確率 条件",
+      "operation": "suggestions",
+      "run": 3,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 7.5052999999998065,
+      "resultCount": 0
+    },
+    {
+      "version": "current",
+      "query": "確率 条件",
+      "operation": "suggestions",
+      "run": 4,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 6.559500000000298,
+      "resultCount": 0
+    },
+    {
+      "version": "current",
+      "query": "確率 条件",
+      "operation": "suggestions",
+      "run": 5,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 5.540100000000166,
+      "resultCount": 0
+    },
+    {
+      "version": "current",
+      "query": "確率 条件",
+      "operation": "suggestions",
+      "run": 6,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 5.759800000000723,
+      "resultCount": 0
+    },
+    {
+      "version": "current",
+      "query": "確率 条件",
+      "operation": "suggestions",
+      "run": 7,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 6.8728000000000975,
+      "resultCount": 0
+    },
+    {
+      "version": "current",
+      "query": "確率 条件",
+      "operation": "suggestions",
+      "run": 8,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 8.053200000000288,
+      "resultCount": 0
+    },
+    {
+      "version": "current",
+      "query": "確率 条件",
+      "operation": "suggestions",
+      "run": 9,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 6.659700000000157,
+      "resultCount": 0
+    },
+    {
+      "version": "current",
+      "query": "確率 条件",
+      "operation": "suggestions",
+      "run": 10,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 5.380799999999908,
+      "resultCount": 0
+    },
+    {
+      "version": "current",
+      "query": "確率 条件",
+      "operation": "suggestions",
+      "run": 11,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 5.36580000000049,
+      "resultCount": 0
+    },
+    {
+      "version": "current",
+      "query": "確率 条件",
+      "operation": "suggestions",
+      "run": 12,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 6.418099999999868,
+      "resultCount": 0
+    },
+    {
+      "version": "current",
+      "query": "確率 条件",
+      "operation": "suggestions",
+      "run": 13,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 7.868199999999888,
+      "resultCount": 0
+    },
+    {
+      "version": "current",
+      "query": "確率 条件",
+      "operation": "suggestions",
+      "run": 14,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 6.519400000000132,
+      "resultCount": 0
+    },
+    {
+      "version": "current",
+      "query": "確率 条件",
+      "operation": "suggestions",
+      "run": 15,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 6.84099999999944,
+      "resultCount": 0
+    },
+    {
+      "version": "current",
+      "query": "確率 条件",
+      "operation": "suggestions",
+      "run": 16,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 6.7181000000000495,
+      "resultCount": 0
+    },
+    {
+      "version": "current",
+      "query": "確率 条件",
+      "operation": "suggestions",
+      "run": 17,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 5.977100000000064,
+      "resultCount": 0
+    },
+    {
+      "version": "current",
+      "query": "確率 条件",
+      "operation": "suggestions",
+      "run": 18,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 5.296600000000581,
+      "resultCount": 0
+    },
+    {
+      "version": "current",
+      "query": "確率 条件",
+      "operation": "suggestions",
+      "run": 19,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 6.214400000000751,
+      "resultCount": 0
+    },
+    {
+      "version": "current",
+      "query": "確率 条件",
+      "operation": "suggestions",
+      "run": 20,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 6.896700000000237,
+      "resultCount": 0
+    },
+    {
+      "version": "current",
+      "query": "Verification",
+      "operation": "search",
+      "run": 1,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 15.584100000000035,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "Verification",
+      "operation": "search",
+      "run": 2,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 15.211599999999635,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "Verification",
+      "operation": "search",
+      "run": 3,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 14.90179999999964,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "Verification",
+      "operation": "search",
+      "run": 4,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 12.670500000000175,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "Verification",
+      "operation": "search",
+      "run": 5,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 10.22689999999966,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "Verification",
+      "operation": "search",
+      "run": 6,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 13.857699999999568,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "Verification",
+      "operation": "search",
+      "run": 7,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 10.69629999999961,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "Verification",
+      "operation": "search",
+      "run": 8,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 9.564300000000003,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "Verification",
+      "operation": "search",
+      "run": 9,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 13.953800000000228,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "Verification",
+      "operation": "search",
+      "run": 10,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 13.228799999999865,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "Verification",
+      "operation": "search",
+      "run": 11,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 12.531199999999444,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "Verification",
+      "operation": "search",
+      "run": 12,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 16.27139999999963,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "Verification",
+      "operation": "search",
+      "run": 13,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 11.400000000000546,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "Verification",
+      "operation": "search",
+      "run": 14,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 13.356900000000678,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "Verification",
+      "operation": "search",
+      "run": 15,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 10.056799999999384,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "Verification",
+      "operation": "search",
+      "run": 16,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 11.827899999999318,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "Verification",
+      "operation": "search",
+      "run": 17,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 11.816899999999805,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "Verification",
+      "operation": "search",
+      "run": 18,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 15.893000000000029,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "Verification",
+      "operation": "search",
+      "run": 19,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 15.02769999999964,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "Verification",
+      "operation": "search",
+      "run": 20,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 15.894899999999325,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "Verification",
+      "operation": "suggestions",
+      "run": 1,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 10.20470000000023,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "Verification",
+      "operation": "suggestions",
+      "run": 2,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 8.63590000000022,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "Verification",
+      "operation": "suggestions",
+      "run": 3,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 8.813999999999396,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "Verification",
+      "operation": "suggestions",
+      "run": 4,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 7.612200000000485,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "Verification",
+      "operation": "suggestions",
+      "run": 5,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 5.2421000000003914,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "Verification",
+      "operation": "suggestions",
+      "run": 6,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 5.032599999999547,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "Verification",
+      "operation": "suggestions",
+      "run": 7,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 8.256799999999203,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "Verification",
+      "operation": "suggestions",
+      "run": 8,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 7.899300000000039,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "Verification",
+      "operation": "suggestions",
+      "run": 9,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 6.516399999999521,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "Verification",
+      "operation": "suggestions",
+      "run": 10,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 7.354000000000269,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "Verification",
+      "operation": "suggestions",
+      "run": 11,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 6.330799999999726,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "Verification",
+      "operation": "suggestions",
+      "run": 12,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 6.467000000000553,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "Verification",
+      "operation": "suggestions",
+      "run": 13,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 6.270500000000538,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "Verification",
+      "operation": "suggestions",
+      "run": 14,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 6.077100000000428,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "Verification",
+      "operation": "suggestions",
+      "run": 15,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 6.909099999999853,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "Verification",
+      "operation": "suggestions",
+      "run": 16,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 6.868999999999687,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "Verification",
+      "operation": "suggestions",
+      "run": 17,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 7.049600000000282,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "Verification",
+      "operation": "suggestions",
+      "run": 18,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 7.276800000000549,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "Verification",
+      "operation": "suggestions",
+      "run": 19,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 7.216199999999844,
+      "resultCount": 1
+    },
+    {
+      "version": "current",
+      "query": "Verification",
+      "operation": "suggestions",
+      "run": 20,
+      "items": 1357,
+      "compressedBytes": 235318,
+      "ms": 6.538799999999355,
+      "resultCount": 1
+    }
+  ]
+}

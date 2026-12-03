@@ -18,13 +18,13 @@
       {
         "name": "home-domains-mobile-light.svg",
         "width": 320,
-        "height": 379,
+        "height": 395,
         "bytes": 2420
       },
       {
         "name": "home-domains-mobile-dark.svg",
         "width": 320,
-        "height": 379,
+        "height": 395,
         "bytes": 2420
       }
     ]
@@ -66,25 +66,25 @@
       {
         "name": "about-reading-desktop-light.svg",
         "width": 800,
-        "height": 330,
+        "height": 300,
         "bytes": 2129
       },
       {
         "name": "about-reading-desktop-dark.svg",
         "width": 800,
-        "height": 330,
+        "height": 300,
         "bytes": 2129
       },
       {
         "name": "about-reading-mobile-light.svg",
         "width": 320,
-        "height": 443,
+        "height": 515,
         "bytes": 2139
       },
       {
         "name": "about-reading-mobile-dark.svg",
         "width": 320,
-        "height": 443,
+        "height": 515,
         "bytes": 2139
       }
     ]
@@ -96,25 +96,25 @@
       {
         "name": "ai-fields-desktop-light.svg",
         "width": 800,
-        "height": 460,
-        "bytes": 3365
+        "height": 500,
+        "bytes": 2787
       },
       {
         "name": "ai-fields-desktop-dark.svg",
         "width": 800,
-        "height": 460,
-        "bytes": 3365
+        "height": 500,
+        "bytes": 2787
       },
       {
         "name": "ai-fields-mobile-light.svg",
         "width": 320,
-        "height": 521,
+        "height": 549,
         "bytes": 2775
       },
       {
         "name": "ai-fields-mobile-dark.svg",
         "width": 320,
-        "height": 521,
+        "height": 549,
         "bytes": 2775
       }
     ]
@@ -126,25 +126,25 @@
       {
         "name": "ai-train-infer-desktop-light.svg",
         "width": 800,
-        "height": 330,
+        "height": 300,
         "bytes": 1631
       },
       {
         "name": "ai-train-infer-desktop-dark.svg",
         "width": 800,
-        "height": 330,
+        "height": 300,
         "bytes": 1631
       },
       {
         "name": "ai-train-infer-mobile-light.svg",
         "width": 320,
-        "height": 327,
+        "height": 375,
         "bytes": 1737
       },
       {
         "name": "ai-train-infer-mobile-dark.svg",
         "width": 320,
-        "height": 327,
+        "height": 375,
         "bytes": 1737
       }
     ]
@@ -198,14 +198,14 @@
       {
         "name": "case-reading-mobile-light.svg",
         "width": 320,
-        "height": 531,
-        "bytes": 2740
+        "height": 530,
+        "bytes": 2742
       },
       {
         "name": "case-reading-mobile-dark.svg",
         "width": 320,
-        "height": 531,
-        "bytes": 2740
+        "height": 530,
+        "bytes": 2742
       }
     ]
   },
@@ -228,13 +228,13 @@
       {
         "name": "dx-relations-mobile-light.svg",
         "width": 320,
-        "height": 379,
+        "height": 395,
         "bytes": 2427
       },
       {
         "name": "dx-relations-mobile-dark.svg",
         "width": 320,
-        "height": 379,
+        "height": 395,
         "bytes": 2427
       }
     ]
@@ -258,14 +258,14 @@
       {
         "name": "dx-adoption-mobile-light.svg",
         "width": 320,
-        "height": 531,
-        "bytes": 2705
+        "height": 530,
+        "bytes": 2707
       },
       {
         "name": "dx-adoption-mobile-dark.svg",
         "width": 320,
-        "height": 531,
-        "bytes": 2705
+        "height": 530,
+        "bytes": 2707
       }
     ]
   },
@@ -288,13 +288,13 @@
       {
         "name": "planning-fields-mobile-light.svg",
         "width": 320,
-        "height": 379,
+        "height": 395,
         "bytes": 2381
       },
       {
         "name": "planning-fields-mobile-dark.svg",
         "width": 320,
-        "height": 379,
+        "height": 395,
         "bytes": 2381
       }
     ]
@@ -306,25 +306,25 @@
       {
         "name": "planning-method-desktop-light.svg",
         "width": 800,
-        "height": 330,
+        "height": 300,
         "bytes": 1695
       },
       {
         "name": "planning-method-desktop-dark.svg",
         "width": 800,
-        "height": 330,
+        "height": 300,
         "bytes": 1695
       },
       {
         "name": "planning-method-mobile-light.svg",
         "width": 320,
-        "height": 327,
+        "height": 375,
         "bytes": 1801
       },
       {
         "name": "planning-method-mobile-dark.svg",
         "width": 320,
-        "height": 327,
+        "height": 375,
         "bytes": 1801
       }
     ]
@@ -348,13 +348,13 @@
       {
         "name": "system-fields-mobile-light.svg",
         "width": 320,
-        "height": 379,
+        "height": 395,
         "bytes": 2360
       },
       {
         "name": "system-fields-mobile-dark.svg",
         "width": 320,
-        "height": 379,
+        "height": 395,
         "bytes": 2360
       }
     ]
@@ -366,25 +366,25 @@
       {
         "name": "system-context-desktop-light.svg",
         "width": 800,
-        "height": 330,
+        "height": 300,
         "bytes": 2237
       },
       {
         "name": "system-context-desktop-dark.svg",
         "width": 800,
-        "height": 330,
+        "height": 300,
         "bytes": 2237
       },
       {
         "name": "system-context-mobile-light.svg",
         "width": 320,
-        "height": 443,
+        "height": 515,
         "bytes": 2247
       },
       {
         "name": "system-context-mobile-dark.svg",
         "width": 320,
-        "height": 443,
+        "height": 515,
         "bytes": 2247
       }
     ]

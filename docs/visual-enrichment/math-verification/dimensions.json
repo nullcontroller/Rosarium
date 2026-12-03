@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "positiveIntegerShapeCombinations": 256,
+  "allFourActualSvgVariantsChecked": true,
+  "scope": "Shape algebra; not a measured model execution or performance result"
+}

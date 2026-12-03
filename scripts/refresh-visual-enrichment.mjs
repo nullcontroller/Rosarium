@@ -1,0 +1,3 @@
+import fs from'node:fs';import assert from'node:assert/strict';import{visualFigure}from'../src/lib/visual-figures.mjs';
+const root='docs/visual-enrichment/sets';for(const file of fs.readdirSync(root).filter(f=>f.endsWith('.json'))){const specs=JSON.parse(fs.readFileSync(`${root}/${file}`));for(const d of specs){const old=fs.readFileSync(d.source,'utf8'),re=new RegExp(`<figure\\b[^>]*data-visual-enrichment="${d.id}"[^>]*>[\\s\\S]*?<\\/figure>`,'g'),found=old.match(re);assert.equal(found?.length,1,d.id);const next=old.replace(re,()=>visualFigure(d));if(next!==old){assert.equal(fs.readFileSync(d.source,'utf8'),old);fs.writeFileSync(d.source,next);}}}
+console.log('Refreshed source-owned figure markup from exact registered IDs');

@@ -11,7 +11,7 @@ const walk = (directory) =>
 
 let pages = 0;
 let images = 0;
-for (const file of walk("dist").filter((name) => name.endsWith(".html") && !name.endsWith("google57af630fc0ce16af.html"))) {
+for (const file of walk(process.argv[2] || "dist").filter((name) => name.endsWith(".html") && !name.endsWith("google57af630fc0ce16af.html"))) {
   const $ = load(fs.readFileSync(file, "utf8"));
   if ($('meta[http-equiv="refresh"]').length) continue;
   pages++;

@@ -6,6 +6,7 @@ import { getCollection } from "astro:content";
 import { publicEntry, url } from "../lib/site";
 import { publicHtml, normalizeSourceUrl } from "../lib/public-html.mjs";
 import { imageDimensions } from "../lib/image-metadata";
+import responsiveDiagrams from "../data/existing-visual-responsive.json";
 const sourceLinks = new Map<string, string>([
   ["https://zenn.dev/nullcontroller", url("ai")],
   ["https://github.com/nullcontroller/Rosarium", url("ai-design")],
@@ -57,6 +58,16 @@ $("img").each((_, element) => {
   if (dimensions) {
     image.attr("width", String(dimensions.width));
     image.attr("height", String(dimensions.height));
+  }
+  // Preserve source markup and original SVG URLs; only audited assets receive
+  // a narrow-screen layout. New enrichment pictures are already responsive.
+  const variant = (responsiveDiagrams as Record<string, { src: string; width: number; height: number; desktopSrc?: string; desktopWidth?: number; desktopHeight?: number; routes?: string[] }>)[image.attr("src") || ""];
+  if (variant && (!variant.routes || variant.routes.includes(Astro.url.pathname)) && !image.parent().is("picture")) {
+    if (variant.desktopSrc) image.attr({ src: variant.desktopSrc, width: String(variant.desktopWidth), height: String(variant.desktopHeight) });
+    image.closest("figure").attr("data-responsive-figure", "");
+    image.wrap("<picture></picture>");
+    const source = $("<source>").attr({ media: "(max-width:700px)", srcset: variant.src, width: String(variant.width), height: String(variant.height) });
+    image.before(source);
   }
 });
 const nodes = $.root().contents().toArray();

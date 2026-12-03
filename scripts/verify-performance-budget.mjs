@@ -18,7 +18,8 @@ const walk = (directory) =>
     const target = path.join(directory, entry.name);
     return entry.isDirectory() ? walk(target) : [target];
   });
-const files = walk("dist").map((file) => ({
+const buildRoot = process.argv[2] || "dist";
+const files = walk(buildRoot).map((file) => ({
   file,
   size: fs.statSync(file).size,
 }));

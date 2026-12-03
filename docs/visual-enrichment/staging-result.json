@@ -1,0 +1,12 @@
+{
+  "url": "https://nullcontroller.tail8bbb3b.ts.net:8453/",
+  "kind": "Tailscale private HTTPS, independent temporary foreground Serve 8453 to isolated review snapshot; not production",
+  "files": 1536,
+  "snapshotMatchesReviewBuild": true,
+  "browserConditions": 40,
+  "browserFailures": 0,
+  "javascriptDisabledConditions": 20,
+  "existing8450Untouched": true,
+  "pwaNote": "Official staging PWA origin remains 8450; no installed PWA claim for 8453. Worker/update/offline was separately verified in isolated loopback Chrome.",
+  "restart": "Keep this review snapshot and dedicated loopback server 4346; use foreground tailscale serve --https=8453 http://127.0.0.1:4346 only after checking no other service owns these ports. Do not reset other Serve entries."
+}

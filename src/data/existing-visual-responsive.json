@@ -1,0 +1,1192 @@
+{
+  "/diagrams/investigation/architecture-dark.svg": {
+    "src": "/assets/visual-enrichment/existing/investigation--architecture-dark.svg",
+    "width": 320,
+    "height": 686,
+    "desktopSrc": "/diagrams/investigation/architecture-dark.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 630
+  },
+  "/diagrams/investigation/architecture-light.svg": {
+    "src": "/assets/visual-enrichment/existing/investigation--architecture-light.svg",
+    "width": 320,
+    "height": 686,
+    "desktopSrc": "/diagrams/investigation/architecture-light.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 630
+  },
+  "/diagrams/investigation/handoff-dark.svg": {
+    "src": "/assets/visual-enrichment/existing/investigation--handoff-dark.svg",
+    "width": 320,
+    "height": 800,
+    "desktopSrc": "/diagrams/investigation/handoff-dark.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 660
+  },
+  "/diagrams/investigation/handoff-light.svg": {
+    "src": "/assets/visual-enrichment/existing/investigation--handoff-light.svg",
+    "width": 320,
+    "height": 800,
+    "desktopSrc": "/diagrams/investigation/handoff-light.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 660
+  },
+  "/diagrams/investigation/input-dark.svg": {
+    "src": "/assets/visual-enrichment/existing/investigation--input-dark.svg",
+    "width": 320,
+    "height": 816,
+    "desktopSrc": "/diagrams/investigation/input-dark.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 760
+  },
+  "/diagrams/investigation/input-light.svg": {
+    "src": "/assets/visual-enrichment/existing/investigation--input-light.svg",
+    "width": 320,
+    "height": 816,
+    "desktopSrc": "/diagrams/investigation/input-light.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 760
+  },
+  "/diagrams/investigation/instruction-model-dark.svg": {
+    "src": "/assets/visual-enrichment/existing/investigation--instruction-model-dark.svg",
+    "width": 320,
+    "height": 1272,
+    "desktopSrc": "/diagrams/investigation/instruction-model-dark.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 1020
+  },
+  "/diagrams/investigation/instruction-model-light.svg": {
+    "src": "/assets/visual-enrichment/existing/investigation--instruction-model-light.svg",
+    "width": 320,
+    "height": 1272,
+    "desktopSrc": "/diagrams/investigation/instruction-model-light.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 1020
+  },
+  "/diagrams/investigation/leak-investigation-dark.svg": {
+    "src": "/assets/visual-enrichment/existing/investigation--leak-investigation-dark.svg",
+    "width": 320,
+    "height": 920,
+    "desktopSrc": "/diagrams/investigation/leak-investigation-dark.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 780
+  },
+  "/diagrams/investigation/leak-investigation-light.svg": {
+    "src": "/assets/visual-enrichment/existing/investigation--leak-investigation-light.svg",
+    "width": 320,
+    "height": 920,
+    "desktopSrc": "/diagrams/investigation/leak-investigation-light.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 780
+  },
+  "/diagrams/investigation/lock-paths-dark.svg": {
+    "src": "/assets/visual-enrichment/existing/investigation--lock-paths-dark.svg",
+    "width": 320,
+    "height": 822,
+    "desktopSrc": "/diagrams/investigation/lock-paths-dark.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 710
+  },
+  "/diagrams/investigation/lock-paths-light.svg": {
+    "src": "/assets/visual-enrichment/existing/investigation--lock-paths-light.svg",
+    "width": 320,
+    "height": 822,
+    "desktopSrc": "/diagrams/investigation/lock-paths-light.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 710
+  },
+  "/diagrams/investigation/method-dark.svg": {
+    "src": "/assets/visual-enrichment/existing/investigation--method-dark.svg",
+    "width": 320,
+    "height": 822,
+    "desktopSrc": "/diagrams/investigation/method-dark.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 710
+  },
+  "/diagrams/investigation/method-light.svg": {
+    "src": "/assets/visual-enrichment/existing/investigation--method-light.svg",
+    "width": 320,
+    "height": 822,
+    "desktopSrc": "/diagrams/investigation/method-light.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 710
+  },
+  "/diagrams/investigation/scope-comparison-dark.svg": {
+    "src": "/assets/visual-enrichment/existing/investigation--scope-comparison-dark.svg",
+    "width": 320,
+    "height": 972,
+    "desktopSrc": "/diagrams/investigation/scope-comparison-dark.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 720
+  },
+  "/diagrams/investigation/scope-comparison-light.svg": {
+    "src": "/assets/visual-enrichment/existing/investigation--scope-comparison-light.svg",
+    "width": 320,
+    "height": 972,
+    "desktopSrc": "/diagrams/investigation/scope-comparison-light.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 720
+  },
+  "/diagrams/investigation/scope-dark.svg": {
+    "src": "/assets/visual-enrichment/existing/investigation--scope-dark.svg",
+    "width": 320,
+    "height": 750,
+    "desktopSrc": "/diagrams/investigation/scope-dark.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 610
+  },
+  "/diagrams/investigation/scope-light.svg": {
+    "src": "/assets/visual-enrichment/existing/investigation--scope-light.svg",
+    "width": 320,
+    "height": 750,
+    "desktopSrc": "/diagrams/investigation/scope-light.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 610
+  },
+  "/diagrams/investigation/separate-problems-dark.svg": {
+    "src": "/assets/visual-enrichment/existing/investigation--separate-problems-dark.svg",
+    "width": 320,
+    "height": 934,
+    "desktopSrc": "/diagrams/investigation/separate-problems-dark.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 850
+  },
+  "/diagrams/investigation/separate-problems-light.svg": {
+    "src": "/assets/visual-enrichment/existing/investigation--separate-problems-light.svg",
+    "width": 320,
+    "height": 934,
+    "desktopSrc": "/diagrams/investigation/separate-problems-light.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 850
+  },
+  "/diagrams/investigation/swimlanes-dark.svg": {
+    "src": "/assets/visual-enrichment/existing/investigation--swimlanes-dark.svg",
+    "width": 320,
+    "height": 1679,
+    "desktopSrc": "/diagrams/investigation/swimlanes-dark.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 1175
+  },
+  "/diagrams/investigation/swimlanes-light.svg": {
+    "src": "/assets/visual-enrichment/existing/investigation--swimlanes-light.svg",
+    "width": 320,
+    "height": 1679,
+    "desktopSrc": "/diagrams/investigation/swimlanes-light.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 1175
+  },
+  "/diagrams/investigation/timeline-dark.svg": {
+    "src": "/assets/visual-enrichment/existing/investigation--timeline-dark.svg",
+    "width": 320,
+    "height": 2424,
+    "desktopSrc": "/diagrams/investigation/timeline-dark.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 1780
+  },
+  "/diagrams/investigation/timeline-light.svg": {
+    "src": "/assets/visual-enrichment/existing/investigation--timeline-light.svg",
+    "width": 320,
+    "height": 2424,
+    "desktopSrc": "/diagrams/investigation/timeline-light.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 1780
+  },
+  "/diagrams/investigation/variable-management-dark.svg": {
+    "src": "/assets/visual-enrichment/existing/investigation--variable-management-dark.svg",
+    "width": 320,
+    "height": 990,
+    "desktopSrc": "/diagrams/investigation/variable-management-dark.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 850
+  },
+  "/diagrams/investigation/variable-management-light.svg": {
+    "src": "/assets/visual-enrichment/existing/investigation--variable-management-light.svg",
+    "width": 320,
+    "height": 990,
+    "desktopSrc": "/diagrams/investigation/variable-management-light.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 850
+  },
+  "/diagrams/investigation/version-diff-dark.svg": {
+    "src": "/assets/visual-enrichment/existing/investigation--version-diff-dark.svg",
+    "width": 320,
+    "height": 968,
+    "desktopSrc": "/diagrams/investigation/version-diff-dark.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 800
+  },
+  "/diagrams/investigation/version-diff-light.svg": {
+    "src": "/assets/visual-enrichment/existing/investigation--version-diff-light.svg",
+    "width": 320,
+    "height": 968,
+    "desktopSrc": "/diagrams/investigation/version-diff-light.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 800
+  },
+  "/diagrams/math-phase-one/attention-dark.svg": {
+    "src": "/assets/visual-enrichment/existing/math-phase-one--attention-dark.svg",
+    "width": 320,
+    "height": 480,
+    "desktopSrc": "/diagrams/math-phase-one/attention-dark.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 480
+  },
+  "/diagrams/math-phase-one/attention-light.svg": {
+    "src": "/assets/visual-enrichment/existing/math-phase-one--attention-light.svg",
+    "width": 320,
+    "height": 480,
+    "desktopSrc": "/diagrams/math-phase-one/attention-light.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 480
+  },
+  "/diagrams/math-phase-one/conditioning-dark.svg": {
+    "src": "/assets/visual-enrichment/existing/math-phase-one--conditioning-dark.svg",
+    "width": 320,
+    "height": 480,
+    "desktopSrc": "/diagrams/math-phase-one/conditioning-dark.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 480
+  },
+  "/diagrams/math-phase-one/conditioning-light.svg": {
+    "src": "/assets/visual-enrichment/existing/math-phase-one--conditioning-light.svg",
+    "width": 320,
+    "height": 480,
+    "desktopSrc": "/diagrams/math-phase-one/conditioning-light.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 480
+  },
+  "/diagrams/math-phase-one/efficiency-dark.svg": {
+    "src": "/assets/visual-enrichment/existing/math-phase-one--efficiency-dark.svg",
+    "width": 320,
+    "height": 480,
+    "desktopSrc": "/diagrams/math-phase-one/efficiency-dark.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 480
+  },
+  "/diagrams/math-phase-one/efficiency-light.svg": {
+    "src": "/assets/visual-enrichment/existing/math-phase-one--efficiency-light.svg",
+    "width": 320,
+    "height": 480,
+    "desktopSrc": "/diagrams/math-phase-one/efficiency-light.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 480
+  },
+  "/diagrams/math-phase-one/guardrail-dark.svg": {
+    "src": "/assets/visual-enrichment/existing/math-phase-one--guardrail-dark.svg",
+    "width": 320,
+    "height": 480,
+    "desktopSrc": "/diagrams/math-phase-one/guardrail-dark.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 480
+  },
+  "/diagrams/math-phase-one/guardrail-light.svg": {
+    "src": "/assets/visual-enrichment/existing/math-phase-one--guardrail-light.svg",
+    "width": 320,
+    "height": 480,
+    "desktopSrc": "/diagrams/math-phase-one/guardrail-light.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 480
+  },
+  "/diagrams/math-phase-one/loss-dark.svg": {
+    "src": "/assets/visual-enrichment/existing/math-phase-one--loss-dark.svg",
+    "width": 320,
+    "height": 480,
+    "desktopSrc": "/diagrams/math-phase-one/loss-dark.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 480
+  },
+  "/diagrams/math-phase-one/loss-light.svg": {
+    "src": "/assets/visual-enrichment/existing/math-phase-one--loss-light.svg",
+    "width": 320,
+    "height": 480,
+    "desktopSrc": "/diagrams/math-phase-one/loss-light.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 480
+  },
+  "/diagrams/math-phase-one/search-dark.svg": {
+    "src": "/assets/visual-enrichment/existing/math-phase-one--search-dark.svg",
+    "width": 320,
+    "height": 480,
+    "desktopSrc": "/diagrams/math-phase-one/search-dark.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 480
+  },
+  "/diagrams/math-phase-one/search-light.svg": {
+    "src": "/assets/visual-enrichment/existing/math-phase-one--search-light.svg",
+    "width": 320,
+    "height": 480,
+    "desktopSrc": "/diagrams/math-phase-one/search-light.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 480
+  },
+  "/diagrams/math-phase-one/temperature-dark.svg": {
+    "src": "/assets/visual-enrichment/existing/math-phase-one--temperature-dark.svg",
+    "width": 320,
+    "height": 509,
+    "desktopSrc": "/diagrams/math-phase-one/temperature-dark.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 481
+  },
+  "/diagrams/math-phase-one/temperature-light.svg": {
+    "src": "/assets/visual-enrichment/existing/math-phase-one--temperature-light.svg",
+    "width": 320,
+    "height": 509,
+    "desktopSrc": "/diagrams/math-phase-one/temperature-light.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 481
+  },
+  "/diagrams/math-phase-one/truth-dark.svg": {
+    "src": "/assets/visual-enrichment/existing/math-phase-one--truth-dark.svg",
+    "width": 320,
+    "height": 480,
+    "desktopSrc": "/diagrams/math-phase-one/truth-dark.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 480
+  },
+  "/diagrams/math-phase-one/truth-light.svg": {
+    "src": "/assets/visual-enrichment/existing/math-phase-one--truth-light.svg",
+    "width": 320,
+    "height": 480,
+    "desktopSrc": "/diagrams/math-phase-one/truth-light.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 480
+  },
+  "/diagrams/math-phase-two/policy-clip-dark.svg": {
+    "src": "/assets/visual-enrichment/existing/math-phase-two--policy-clip-dark.svg",
+    "width": 320,
+    "height": 531,
+    "desktopSrc": "/diagrams/math-phase-two/policy-clip-dark.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 531
+  },
+  "/diagrams/math-phase-two/policy-clip-light.svg": {
+    "src": "/assets/visual-enrichment/existing/math-phase-two--policy-clip-light.svg",
+    "width": 320,
+    "height": 531,
+    "desktopSrc": "/diagrams/math-phase-two/policy-clip-light.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 531
+  },
+  "/diagrams/math-phase-two/policy-dark.svg": {
+    "src": "/assets/visual-enrichment/existing/math-phase-two--policy-dark.svg",
+    "width": 320,
+    "height": 560,
+    "desktopSrc": "/diagrams/math-phase-two/policy-dark.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 560
+  },
+  "/diagrams/math-phase-two/policy-light.svg": {
+    "src": "/assets/visual-enrichment/existing/math-phase-two--policy-light.svg",
+    "width": 320,
+    "height": 560,
+    "desktopSrc": "/diagrams/math-phase-two/policy-light.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 560
+  },
+  "/diagrams/math-phase-two/preference-dark.svg": {
+    "src": "/assets/visual-enrichment/existing/math-phase-two--preference-dark.svg",
+    "width": 320,
+    "height": 650,
+    "desktopSrc": "/diagrams/math-phase-two/preference-dark.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 650
+  },
+  "/diagrams/math-phase-two/preference-light.svg": {
+    "src": "/assets/visual-enrichment/existing/math-phase-two--preference-light.svg",
+    "width": 320,
+    "height": 650,
+    "desktopSrc": "/diagrams/math-phase-two/preference-light.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 650
+  },
+  "/diagrams/math-phase-two/rlvr-dark.svg": {
+    "src": "/assets/visual-enrichment/existing/math-phase-two--rlvr-dark.svg",
+    "width": 320,
+    "height": 650,
+    "desktopSrc": "/diagrams/math-phase-two/rlvr-dark.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 650
+  },
+  "/diagrams/math-phase-two/rlvr-light.svg": {
+    "src": "/assets/visual-enrichment/existing/math-phase-two--rlvr-light.svg",
+    "width": 320,
+    "height": 650,
+    "desktopSrc": "/diagrams/math-phase-two/rlvr-light.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 650
+  },
+  "/diagrams/math-phase-two/scaling-dark.svg": {
+    "src": "/assets/visual-enrichment/existing/math-phase-two--scaling-dark.svg",
+    "width": 320,
+    "height": 620,
+    "desktopSrc": "/diagrams/math-phase-two/scaling-dark.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 620
+  },
+  "/diagrams/math-phase-two/scaling-light.svg": {
+    "src": "/assets/visual-enrichment/existing/math-phase-two--scaling-light.svg",
+    "width": 320,
+    "height": 620,
+    "desktopSrc": "/diagrams/math-phase-two/scaling-light.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 620
+  },
+  "/diagrams/math-phase-two/speculation-dark.svg": {
+    "src": "/assets/visual-enrichment/existing/math-phase-two--speculation-dark.svg",
+    "width": 320,
+    "height": 706,
+    "desktopSrc": "/diagrams/math-phase-two/speculation-dark.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 650
+  },
+  "/diagrams/math-phase-two/speculation-light.svg": {
+    "src": "/assets/visual-enrichment/existing/math-phase-two--speculation-light.svg",
+    "width": 320,
+    "height": 706,
+    "desktopSrc": "/diagrams/math-phase-two/speculation-light.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 650
+  },
+  "/diagrams/math-phase-three/diffusion-generation-dark.svg": {
+    "src": "/assets/visual-enrichment/existing/math-phase-three--diffusion-generation-dark.svg",
+    "width": 320,
+    "height": 650,
+    "desktopSrc": "/diagrams/math-phase-three/diffusion-generation-dark.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 650
+  },
+  "/diagrams/math-phase-three/diffusion-generation-light.svg": {
+    "src": "/assets/visual-enrichment/existing/math-phase-three--diffusion-generation-light.svg",
+    "width": 320,
+    "height": 650,
+    "desktopSrc": "/diagrams/math-phase-three/diffusion-generation-light.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 650
+  },
+  "/diagrams/math-phase-three/diffusion-mask-dark.svg": {
+    "src": "/assets/visual-enrichment/existing/math-phase-three--diffusion-mask-dark.svg",
+    "width": 320,
+    "height": 500,
+    "desktopSrc": "/diagrams/math-phase-three/diffusion-mask-dark.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 500
+  },
+  "/diagrams/math-phase-three/diffusion-mask-light.svg": {
+    "src": "/assets/visual-enrichment/existing/math-phase-three--diffusion-mask-light.svg",
+    "width": 320,
+    "height": 500,
+    "desktopSrc": "/diagrams/math-phase-three/diffusion-mask-light.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 500
+  },
+  "/diagrams/math-phase-three/icl-context-dark.svg": {
+    "src": "/assets/visual-enrichment/existing/math-phase-three--icl-context-dark.svg",
+    "width": 320,
+    "height": 650,
+    "desktopSrc": "/diagrams/math-phase-three/icl-context-dark.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 650
+  },
+  "/diagrams/math-phase-three/icl-context-light.svg": {
+    "src": "/assets/visual-enrichment/existing/math-phase-three--icl-context-light.svg",
+    "width": 320,
+    "height": 650,
+    "desktopSrc": "/diagrams/math-phase-three/icl-context-light.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 650
+  },
+  "/diagrams/math-phase-three/icl-posterior-dark.svg": {
+    "src": "/assets/visual-enrichment/existing/math-phase-three--icl-posterior-dark.svg",
+    "width": 320,
+    "height": 500,
+    "desktopSrc": "/diagrams/math-phase-three/icl-posterior-dark.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 500
+  },
+  "/diagrams/math-phase-three/icl-posterior-light.svg": {
+    "src": "/assets/visual-enrichment/existing/math-phase-three--icl-posterior-light.svg",
+    "width": 320,
+    "height": 500,
+    "desktopSrc": "/diagrams/math-phase-three/icl-posterior-light.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 500
+  },
+  "/diagrams/math-phase-three/moe-load-dark.svg": {
+    "src": "/assets/visual-enrichment/existing/math-phase-three--moe-load-dark.svg",
+    "width": 320,
+    "height": 500,
+    "desktopSrc": "/diagrams/math-phase-three/moe-load-dark.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 500
+  },
+  "/diagrams/math-phase-three/moe-load-light.svg": {
+    "src": "/assets/visual-enrichment/existing/math-phase-three--moe-load-light.svg",
+    "width": 320,
+    "height": 500,
+    "desktopSrc": "/diagrams/math-phase-three/moe-load-light.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 500
+  },
+  "/diagrams/math-phase-three/moe-routing-dark.svg": {
+    "src": "/assets/visual-enrichment/existing/math-phase-three--moe-routing-dark.svg",
+    "width": 320,
+    "height": 650,
+    "desktopSrc": "/diagrams/math-phase-three/moe-routing-dark.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 650
+  },
+  "/diagrams/math-phase-three/moe-routing-light.svg": {
+    "src": "/assets/visual-enrichment/existing/math-phase-three--moe-routing-light.svg",
+    "width": 320,
+    "height": 650,
+    "desktopSrc": "/diagrams/math-phase-three/moe-routing-light.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 650
+  },
+  "/diagrams/math-phase-three/ssm-memory-dark.svg": {
+    "src": "/assets/visual-enrichment/existing/math-phase-three--ssm-memory-dark.svg",
+    "width": 320,
+    "height": 501,
+    "desktopSrc": "/diagrams/math-phase-three/ssm-memory-dark.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 501
+  },
+  "/diagrams/math-phase-three/ssm-memory-light.svg": {
+    "src": "/assets/visual-enrichment/existing/math-phase-three--ssm-memory-light.svg",
+    "width": 320,
+    "height": 501,
+    "desktopSrc": "/diagrams/math-phase-three/ssm-memory-light.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 501
+  },
+  "/diagrams/math-phase-three/ssm-structure-dark.svg": {
+    "src": "/assets/visual-enrichment/existing/math-phase-three--ssm-structure-dark.svg",
+    "width": 320,
+    "height": 706,
+    "desktopSrc": "/diagrams/math-phase-three/ssm-structure-dark.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 650
+  },
+  "/diagrams/math-phase-three/ssm-structure-light.svg": {
+    "src": "/assets/visual-enrichment/existing/math-phase-three--ssm-structure-light.svg",
+    "width": 320,
+    "height": 706,
+    "desktopSrc": "/diagrams/math-phase-three/ssm-structure-light.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 650
+  },
+  "/diagrams/math-phase-four/computation-contract-dark.svg": {
+    "src": "/assets/visual-enrichment/existing/math-phase-four--computation-contract-dark.svg",
+    "width": 320,
+    "height": 640,
+    "desktopSrc": "/diagrams/math-phase-four/computation-contract-dark.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 640
+  },
+  "/diagrams/math-phase-four/computation-contract-light.svg": {
+    "src": "/assets/visual-enrichment/existing/math-phase-four--computation-contract-light.svg",
+    "width": 320,
+    "height": 640,
+    "desktopSrc": "/diagrams/math-phase-four/computation-contract-light.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 640
+  },
+  "/diagrams/math-phase-four/interpretation-flow-dark.svg": {
+    "src": "/assets/visual-enrichment/existing/math-phase-four--interpretation-flow-dark.svg",
+    "width": 320,
+    "height": 640,
+    "desktopSrc": "/diagrams/math-phase-four/interpretation-flow-dark.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 640
+  },
+  "/diagrams/math-phase-four/interpretation-flow-light.svg": {
+    "src": "/assets/visual-enrichment/existing/math-phase-four--interpretation-flow-light.svg",
+    "width": 320,
+    "height": 640,
+    "desktopSrc": "/diagrams/math-phase-four/interpretation-flow-light.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 640
+  },
+  "/diagrams/math-phase-four/patching-comparison-dark.svg": {
+    "src": "/assets/visual-enrichment/existing/math-phase-four--patching-comparison-dark.svg",
+    "width": 320,
+    "height": 668,
+    "desktopSrc": "/diagrams/math-phase-four/patching-comparison-dark.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 640
+  },
+  "/diagrams/math-phase-four/patching-comparison-light.svg": {
+    "src": "/assets/visual-enrichment/existing/math-phase-four--patching-comparison-light.svg",
+    "width": 320,
+    "height": 668,
+    "desktopSrc": "/diagrams/math-phase-four/patching-comparison-light.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 640
+  },
+  "/diagrams/math-phase-four/proof-pipeline-dark.svg": {
+    "src": "/assets/visual-enrichment/existing/math-phase-four--proof-pipeline-dark.svg",
+    "width": 320,
+    "height": 640,
+    "desktopSrc": "/diagrams/math-phase-four/proof-pipeline-dark.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 640
+  },
+  "/diagrams/math-phase-four/proof-pipeline-light.svg": {
+    "src": "/assets/visual-enrichment/existing/math-phase-four--proof-pipeline-light.svg",
+    "width": 320,
+    "height": 640,
+    "desktopSrc": "/diagrams/math-phase-four/proof-pipeline-light.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 640
+  },
+  "/diagrams/math-phase-four/proof-steps-dark.svg": {
+    "src": "/assets/visual-enrichment/existing/math-phase-four--proof-steps-dark.svg",
+    "width": 320,
+    "height": 640,
+    "desktopSrc": "/diagrams/math-phase-four/proof-steps-dark.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 640
+  },
+  "/diagrams/math-phase-four/proof-steps-light.svg": {
+    "src": "/assets/visual-enrichment/existing/math-phase-four--proof-steps-light.svg",
+    "width": 320,
+    "height": 640,
+    "desktopSrc": "/diagrams/math-phase-four/proof-steps-light.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 640
+  },
+  "/diagrams/math-phase-four/state-composition-dark.svg": {
+    "src": "/assets/visual-enrichment/existing/math-phase-four--state-composition-dark.svg",
+    "width": 320,
+    "height": 640,
+    "desktopSrc": "/diagrams/math-phase-four/state-composition-dark.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 640
+  },
+  "/diagrams/math-phase-four/state-composition-light.svg": {
+    "src": "/assets/visual-enrichment/existing/math-phase-four--state-composition-light.svg",
+    "width": 320,
+    "height": 640,
+    "desktopSrc": "/diagrams/math-phase-four/state-composition-light.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 640
+  },
+  "/diagrams/ai-math-connections/lm-policy-dark.svg": {
+    "src": "/assets/visual-enrichment/existing/ai-math-connections--lm-policy-dark.svg",
+    "width": 320,
+    "height": 640,
+    "desktopSrc": "/diagrams/ai-math-connections/lm-policy-dark.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 640
+  },
+  "/diagrams/ai-math-connections/lm-policy-light.svg": {
+    "src": "/assets/visual-enrichment/existing/ai-math-connections--lm-policy-light.svg",
+    "width": 320,
+    "height": 640,
+    "desktopSrc": "/diagrams/ai-math-connections/lm-policy-light.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 640
+  },
+  "/diagrams/ai-math-connections/lm-scaling-dark.svg": {
+    "src": "/assets/visual-enrichment/existing/ai-math-connections--lm-scaling-dark.svg",
+    "width": 320,
+    "height": 640,
+    "desktopSrc": "/diagrams/ai-math-connections/lm-scaling-dark.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 640
+  },
+  "/diagrams/ai-math-connections/lm-scaling-light.svg": {
+    "src": "/assets/visual-enrichment/existing/ai-math-connections--lm-scaling-light.svg",
+    "width": 320,
+    "height": 640,
+    "desktopSrc": "/diagrams/ai-math-connections/lm-scaling-light.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 640
+  },
+  "/diagrams/spec-reference/architecture-dark.svg": {
+    "src": "/assets/visual-enrichment/existing/spec-reference--architecture-dark.svg",
+    "width": 320,
+    "height": 924,
+    "desktopSrc": "/diagrams/spec-reference/architecture-dark.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 840
+  },
+  "/diagrams/spec-reference/architecture-light.svg": {
+    "src": "/assets/visual-enrichment/existing/spec-reference--architecture-light.svg",
+    "width": 320,
+    "height": 924,
+    "desktopSrc": "/diagrams/spec-reference/architecture-light.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 840
+  },
+  "/diagrams/spec-reference/comparison-dark.svg": {
+    "src": "/assets/visual-enrichment/existing/spec-reference--comparison-dark.svg",
+    "width": 320,
+    "height": 1177,
+    "desktopSrc": "/diagrams/spec-reference/comparison-dark.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 1121
+  },
+  "/diagrams/spec-reference/comparison-light.svg": {
+    "src": "/assets/visual-enrichment/existing/spec-reference--comparison-light.svg",
+    "width": 320,
+    "height": 1177,
+    "desktopSrc": "/diagrams/spec-reference/comparison-light.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 1121
+  },
+  "/diagrams/spec-reference/decision-dark.svg": {
+    "src": "/assets/visual-enrichment/existing/spec-reference--decision-dark.svg",
+    "width": 320,
+    "height": 1104,
+    "desktopSrc": "/diagrams/spec-reference/decision-dark.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 1020
+  },
+  "/diagrams/spec-reference/decision-light.svg": {
+    "src": "/assets/visual-enrichment/existing/spec-reference--decision-light.svg",
+    "width": 320,
+    "height": 1104,
+    "desktopSrc": "/diagrams/spec-reference/decision-light.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 1020
+  },
+  "/diagrams/asset-management-app-a-architecture/development-cycle-dark.svg": {
+    "src": "/assets/visual-enrichment/existing/asset-management-app-a-architecture--development-cycle-dark.svg",
+    "width": 320,
+    "height": 1063,
+    "desktopSrc": "/diagrams/asset-management-app-a-architecture/development-cycle-dark.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 1035
+  },
+  "/diagrams/asset-management-app-a-architecture/development-cycle-light.svg": {
+    "src": "/assets/visual-enrichment/existing/asset-management-app-a-architecture--development-cycle-light.svg",
+    "width": 320,
+    "height": 1063,
+    "desktopSrc": "/diagrams/asset-management-app-a-architecture/development-cycle-light.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 1035
+  },
+  "/diagrams/asset-management-app-a-architecture/development-responsibility-dark.svg": {
+    "src": "/assets/visual-enrichment/existing/asset-management-app-a-architecture--development-responsibility-dark.svg",
+    "width": 320,
+    "height": 686,
+    "desktopSrc": "/diagrams/asset-management-app-a-architecture/development-responsibility-dark.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 630
+  },
+  "/diagrams/asset-management-app-a-architecture/development-responsibility-light.svg": {
+    "src": "/assets/visual-enrichment/existing/asset-management-app-a-architecture--development-responsibility-light.svg",
+    "width": 320,
+    "height": 686,
+    "desktopSrc": "/diagrams/asset-management-app-a-architecture/development-responsibility-light.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 630
+  },
+  "/diagrams/asset-management-app-a-architecture/monthly-backup-dark.svg": {
+    "src": "/assets/visual-enrichment/existing/asset-management-app-a-architecture--monthly-backup-dark.svg",
+    "width": 320,
+    "height": 600,
+    "desktopSrc": "/diagrams/asset-management-app-a-architecture/monthly-backup-dark.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 600
+  },
+  "/diagrams/asset-management-app-a-architecture/monthly-backup-light.svg": {
+    "src": "/assets/visual-enrichment/existing/asset-management-app-a-architecture--monthly-backup-light.svg",
+    "width": 320,
+    "height": 600,
+    "desktopSrc": "/diagrams/asset-management-app-a-architecture/monthly-backup-light.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 600
+  },
+  "/diagrams/asset-management-app-a-architecture/monthly-input-dark.svg": {
+    "src": "/assets/visual-enrichment/existing/asset-management-app-a-architecture--monthly-input-dark.svg",
+    "width": 320,
+    "height": 600,
+    "desktopSrc": "/diagrams/asset-management-app-a-architecture/monthly-input-dark.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 600
+  },
+  "/diagrams/asset-management-app-a-architecture/monthly-input-light.svg": {
+    "src": "/assets/visual-enrichment/existing/asset-management-app-a-architecture--monthly-input-light.svg",
+    "width": 320,
+    "height": 600,
+    "desktopSrc": "/diagrams/asset-management-app-a-architecture/monthly-input-light.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 600
+  },
+  "/diagrams/asset-management-app-a-architecture/price-decision-dark.svg": {
+    "src": "/assets/visual-enrichment/existing/asset-management-app-a-architecture--price-decision-dark.svg",
+    "width": 320,
+    "height": 600,
+    "desktopSrc": "/diagrams/asset-management-app-a-architecture/price-decision-dark.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 600
+  },
+  "/diagrams/asset-management-app-a-architecture/price-decision-light.svg": {
+    "src": "/assets/visual-enrichment/existing/asset-management-app-a-architecture--price-decision-light.svg",
+    "width": 320,
+    "height": 600,
+    "desktopSrc": "/diagrams/asset-management-app-a-architecture/price-decision-light.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 600
+  },
+  "/diagrams/asset-management-app-a-architecture/scope-dark.svg": {
+    "src": "/assets/visual-enrichment/existing/asset-management-app-a-architecture--scope-dark.svg",
+    "width": 320,
+    "height": 600,
+    "desktopSrc": "/diagrams/asset-management-app-a-architecture/scope-dark.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 600
+  },
+  "/diagrams/asset-management-app-a-architecture/scope-light.svg": {
+    "src": "/assets/visual-enrichment/existing/asset-management-app-a-architecture--scope-light.svg",
+    "width": 320,
+    "height": 600,
+    "desktopSrc": "/diagrams/asset-management-app-a-architecture/scope-light.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 600
+  },
+  "/diagrams/ai-development-management/bottleneck-dark.svg": {
+    "src": "/assets/visual-enrichment/existing/ai-development-management--bottleneck-dark.svg",
+    "width": 320,
+    "height": 892,
+    "routes": [
+      "/cases/asset-management-app-a-architecture/development-management/"
+    ],
+    "desktopSrc": "/assets/visual-enrichment/existing/ai-development-management--desktop--bottleneck-dark.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 864
+  },
+  "/diagrams/ai-development-management/bottleneck-light.svg": {
+    "src": "/assets/visual-enrichment/existing/ai-development-management--bottleneck-light.svg",
+    "width": 320,
+    "height": 892,
+    "routes": [
+      "/cases/asset-management-app-a-architecture/development-management/"
+    ],
+    "desktopSrc": "/assets/visual-enrichment/existing/ai-development-management--desktop--bottleneck-light.svg",
+    "desktopWidth": 480,
+    "desktopHeight": 864
+  },
+  "/diagrams/static/architecture--change-and-reevaluation-1-light.svg": {
+    "src": "/assets/visual-enrichment/existing/static--architecture--change-and-reevaluation-1-light-mobile.svg",
+    "width": 320,
+    "height": 801,
+    "desktopSrc": "/diagrams/static/architecture--change-and-reevaluation-1-light.svg",
+    "desktopWidth": 640,
+    "desktopHeight": 801
+  },
+  "/diagrams/static/architecture--change-and-reevaluation-1-dark.svg": {
+    "src": "/assets/visual-enrichment/existing/static--architecture--change-and-reevaluation-1-dark-mobile.svg",
+    "width": 320,
+    "height": 801,
+    "desktopSrc": "/diagrams/static/architecture--change-and-reevaluation-1-dark.svg",
+    "desktopWidth": 640,
+    "desktopHeight": 801
+  },
+  "/diagrams/static/architecture--change-and-reevaluation-2-light.svg": {
+    "src": "/assets/visual-enrichment/existing/static--architecture--change-and-reevaluation-2-light-mobile.svg",
+    "width": 320,
+    "height": 675,
+    "desktopSrc": "/diagrams/static/architecture--change-and-reevaluation-2-light.svg",
+    "desktopWidth": 640,
+    "desktopHeight": 675
+  },
+  "/diagrams/static/architecture--change-and-reevaluation-2-dark.svg": {
+    "src": "/assets/visual-enrichment/existing/static--architecture--change-and-reevaluation-2-dark-mobile.svg",
+    "width": 320,
+    "height": 675,
+    "desktopSrc": "/diagrams/static/architecture--change-and-reevaluation-2-dark.svg",
+    "desktopWidth": 640,
+    "desktopHeight": 675
+  },
+  "/diagrams/static/architecture--prompts-as-interfaces-1-light.svg": {
+    "src": "/assets/visual-enrichment/existing/static--architecture--prompts-as-interfaces-1-light-mobile.svg",
+    "width": 320,
+    "height": 1087,
+    "desktopSrc": "/diagrams/static/architecture--prompts-as-interfaces-1-light.svg",
+    "desktopWidth": 640,
+    "desktopHeight": 1031
+  },
+  "/diagrams/static/architecture--prompts-as-interfaces-1-dark.svg": {
+    "src": "/assets/visual-enrichment/existing/static--architecture--prompts-as-interfaces-1-dark-mobile.svg",
+    "width": 320,
+    "height": 1087,
+    "desktopSrc": "/diagrams/static/architecture--prompts-as-interfaces-1-dark.svg",
+    "desktopWidth": 640,
+    "desktopHeight": 1031
+  },
+  "/diagrams/static/evaluation-hitl--code-evaluation-acceptance-1-light.svg": {
+    "src": "/assets/visual-enrichment/existing/static--evaluation-hitl--code-evaluation-acceptance-1-light-mobile.svg",
+    "width": 320,
+    "height": 1293,
+    "desktopSrc": "/diagrams/static/evaluation-hitl--code-evaluation-acceptance-1-light.svg",
+    "desktopWidth": 640,
+    "desktopHeight": 1209
+  },
+  "/diagrams/static/evaluation-hitl--code-evaluation-acceptance-1-dark.svg": {
+    "src": "/assets/visual-enrichment/existing/static--evaluation-hitl--code-evaluation-acceptance-1-dark-mobile.svg",
+    "width": 320,
+    "height": 1293,
+    "desktopSrc": "/diagrams/static/evaluation-hitl--code-evaluation-acceptance-1-dark.svg",
+    "desktopWidth": 640,
+    "desktopHeight": 1209
+  },
+  "/diagrams/static/evaluation-hitl--responsibility-and-hitl-2-light.svg": {
+    "src": "/assets/visual-enrichment/existing/static--evaluation-hitl--responsibility-and-hitl-2-light-mobile.svg",
+    "width": 320,
+    "height": 1007,
+    "desktopSrc": "/diagrams/static/evaluation-hitl--responsibility-and-hitl-2-light.svg",
+    "desktopWidth": 640,
+    "desktopHeight": 979
+  },
+  "/diagrams/static/evaluation-hitl--responsibility-and-hitl-2-dark.svg": {
+    "src": "/assets/visual-enrichment/existing/static--evaluation-hitl--responsibility-and-hitl-2-dark-mobile.svg",
+    "width": 320,
+    "height": 1007,
+    "desktopSrc": "/diagrams/static/evaluation-hitl--responsibility-and-hitl-2-dark.svg",
+    "desktopWidth": 640,
+    "desktopHeight": 979
+  },
+  "/diagrams/static/evaluation-hitl--responsibility-and-hitl-3-light.svg": {
+    "src": "/assets/visual-enrichment/existing/static--evaluation-hitl--responsibility-and-hitl-3-light-mobile.svg",
+    "width": 320,
+    "height": 727,
+    "desktopSrc": "/diagrams/static/evaluation-hitl--responsibility-and-hitl-3-light.svg",
+    "desktopWidth": 640,
+    "desktopHeight": 727
+  },
+  "/diagrams/static/evaluation-hitl--responsibility-and-hitl-3-dark.svg": {
+    "src": "/assets/visual-enrichment/existing/static--evaluation-hitl--responsibility-and-hitl-3-dark-mobile.svg",
+    "width": 320,
+    "height": 727,
+    "desktopSrc": "/diagrams/static/evaluation-hitl--responsibility-and-hitl-3-dark.svg",
+    "desktopWidth": 640,
+    "desktopHeight": 727
+  },
+  "/diagrams/static/foundations--ai-business-design--asking-versus-delegating-1-light.svg": {
+    "src": "/assets/visual-enrichment/existing/static--foundations--ai-business-design--asking-versus-delegating-1-light-mobile.svg",
+    "width": 320,
+    "height": 989,
+    "desktopSrc": "/diagrams/static/foundations--ai-business-design--asking-versus-delegating-1-light.svg",
+    "desktopWidth": 640,
+    "desktopHeight": 905
+  },
+  "/diagrams/static/foundations--ai-business-design--asking-versus-delegating-1-dark.svg": {
+    "src": "/assets/visual-enrichment/existing/static--foundations--ai-business-design--asking-versus-delegating-1-dark-mobile.svg",
+    "width": 320,
+    "height": 989,
+    "desktopSrc": "/diagrams/static/foundations--ai-business-design--asking-versus-delegating-1-dark.svg",
+    "desktopWidth": 640,
+    "desktopHeight": 905
+  },
+  "/diagrams/static/foundations--ai-business-design--delegation-and-responsibility-1-light.svg": {
+    "src": "/assets/visual-enrichment/existing/static--foundations--ai-business-design--delegation-and-responsibility-1-light-mobile.svg",
+    "width": 320,
+    "height": 1453,
+    "desktopSrc": "/diagrams/static/foundations--ai-business-design--delegation-and-responsibility-1-light.svg",
+    "desktopWidth": 640,
+    "desktopHeight": 1313
+  },
+  "/diagrams/static/foundations--ai-business-design--delegation-and-responsibility-1-dark.svg": {
+    "src": "/assets/visual-enrichment/existing/static--foundations--ai-business-design--delegation-and-responsibility-1-dark-mobile.svg",
+    "width": 320,
+    "height": 1453,
+    "desktopSrc": "/diagrams/static/foundations--ai-business-design--delegation-and-responsibility-1-dark.svg",
+    "desktopWidth": 640,
+    "desktopHeight": 1313
+  },
+  "/diagrams/static/foundations--ai-business-design--delegation-and-responsibility-2-light.svg": {
+    "src": "/assets/visual-enrichment/existing/static--foundations--ai-business-design--delegation-and-responsibility-2-light-mobile.svg",
+    "width": 320,
+    "height": 629,
+    "desktopSrc": "/diagrams/static/foundations--ai-business-design--delegation-and-responsibility-2-light.svg",
+    "desktopWidth": 640,
+    "desktopHeight": 601
+  },
+  "/diagrams/static/foundations--ai-business-design--delegation-and-responsibility-2-dark.svg": {
+    "src": "/assets/visual-enrichment/existing/static--foundations--ai-business-design--delegation-and-responsibility-2-dark-mobile.svg",
+    "width": 320,
+    "height": 629,
+    "desktopSrc": "/diagrams/static/foundations--ai-business-design--delegation-and-responsibility-2-dark.svg",
+    "desktopWidth": 640,
+    "desktopHeight": 601
+  },
+  "/diagrams/static/foundations--guardrail-models-1-light.svg": {
+    "src": "/assets/visual-enrichment/existing/static--foundations--guardrail-models-1-light-mobile.svg",
+    "width": 320,
+    "height": 1185,
+    "desktopSrc": "/diagrams/static/foundations--guardrail-models-1-light.svg",
+    "desktopWidth": 640,
+    "desktopHeight": 1157
+  },
+  "/diagrams/static/foundations--guardrail-models-1-dark.svg": {
+    "src": "/assets/visual-enrichment/existing/static--foundations--guardrail-models-1-dark-mobile.svg",
+    "width": 320,
+    "height": 1185,
+    "desktopSrc": "/diagrams/static/foundations--guardrail-models-1-dark.svg",
+    "desktopWidth": 640,
+    "desktopHeight": 1157
+  },
+  "/diagrams/static/knowledge-context--human-and-ai-documentation-1-light.svg": {
+    "src": "/assets/visual-enrichment/existing/static--knowledge-context--human-and-ai-documentation-1-light-mobile.svg",
+    "width": 320,
+    "height": 1547,
+    "desktopSrc": "/diagrams/static/knowledge-context--human-and-ai-documentation-1-light.svg",
+    "desktopWidth": 640,
+    "desktopHeight": 1295
+  },
+  "/diagrams/static/knowledge-context--human-and-ai-documentation-1-dark.svg": {
+    "src": "/assets/visual-enrichment/existing/static--knowledge-context--human-and-ai-documentation-1-dark-mobile.svg",
+    "width": 320,
+    "height": 1547,
+    "desktopSrc": "/diagrams/static/knowledge-context--human-and-ai-documentation-1-dark.svg",
+    "desktopWidth": 640,
+    "desktopHeight": 1295
+  },
+  "/diagrams/static/knowledge-context--human-and-ai-documentation-2-light.svg": {
+    "src": "/assets/visual-enrichment/existing/static--knowledge-context--human-and-ai-documentation-2-light-mobile.svg",
+    "width": 320,
+    "height": 755,
+    "desktopSrc": "/diagrams/static/knowledge-context--human-and-ai-documentation-2-light.svg",
+    "desktopWidth": 640,
+    "desktopHeight": 727
+  },
+  "/diagrams/static/knowledge-context--human-and-ai-documentation-2-dark.svg": {
+    "src": "/assets/visual-enrichment/existing/static--knowledge-context--human-and-ai-documentation-2-dark-mobile.svg",
+    "width": 320,
+    "height": 755,
+    "desktopSrc": "/diagrams/static/knowledge-context--human-and-ai-documentation-2-dark.svg",
+    "desktopWidth": 640,
+    "desktopHeight": 727
+  },
+  "/diagrams/static/knowledge-context--prompt-structure-1-light.svg": {
+    "src": "/assets/visual-enrichment/existing/static--knowledge-context--prompt-structure-1-light-mobile.svg",
+    "width": 320,
+    "height": 1373,
+    "desktopSrc": "/diagrams/static/knowledge-context--prompt-structure-1-light.svg",
+    "desktopWidth": 640,
+    "desktopHeight": 1261
+  },
+  "/diagrams/static/knowledge-context--prompt-structure-1-dark.svg": {
+    "src": "/assets/visual-enrichment/existing/static--knowledge-context--prompt-structure-1-dark-mobile.svg",
+    "width": 320,
+    "height": 1373,
+    "desktopSrc": "/diagrams/static/knowledge-context--prompt-structure-1-dark.svg",
+    "desktopWidth": 640,
+    "desktopHeight": 1261
+  },
+  "/diagrams/static/knowledge-context--qa-behavior-constraints-1-light.svg": {
+    "src": "/assets/visual-enrichment/existing/static--knowledge-context--qa-behavior-constraints-1-light-mobile.svg",
+    "width": 320,
+    "height": 909,
+    "desktopSrc": "/diagrams/static/knowledge-context--qa-behavior-constraints-1-light.svg",
+    "desktopWidth": 640,
+    "desktopHeight": 853
+  },
+  "/diagrams/static/knowledge-context--qa-behavior-constraints-1-dark.svg": {
+    "src": "/assets/visual-enrichment/existing/static--knowledge-context--qa-behavior-constraints-1-dark-mobile.svg",
+    "width": 320,
+    "height": 909,
+    "desktopSrc": "/diagrams/static/knowledge-context--qa-behavior-constraints-1-dark.svg",
+    "desktopWidth": 640,
+    "desktopHeight": 853
+  },
+  "/diagrams/static/software-engineering--code-generation-models-1-light.svg": {
+    "src": "/assets/visual-enrichment/existing/static--software-engineering--code-generation-models-1-light-mobile.svg",
+    "width": 320,
+    "height": 1883,
+    "desktopSrc": "/diagrams/static/software-engineering--code-generation-models-1-light.svg",
+    "desktopWidth": 640,
+    "desktopHeight": 1743
+  },
+  "/diagrams/static/software-engineering--code-generation-models-1-dark.svg": {
+    "src": "/assets/visual-enrichment/existing/static--software-engineering--code-generation-models-1-dark-mobile.svg",
+    "width": 320,
+    "height": 1883,
+    "desktopSrc": "/diagrams/static/software-engineering--code-generation-models-1-dark.svg",
+    "desktopWidth": 640,
+    "desktopHeight": 1743
+  },
+  "/diagrams/static/software-engineering--multi-ai-orchestration-1-light.svg": {
+    "src": "/assets/visual-enrichment/existing/static--software-engineering--multi-ai-orchestration-1-light-mobile.svg",
+    "width": 320,
+    "height": 1185,
+    "desktopSrc": "/diagrams/static/software-engineering--multi-ai-orchestration-1-light.svg",
+    "desktopWidth": 640,
+    "desktopHeight": 1157
+  },
+  "/diagrams/static/software-engineering--multi-ai-orchestration-1-dark.svg": {
+    "src": "/assets/visual-enrichment/existing/static--software-engineering--multi-ai-orchestration-1-dark-mobile.svg",
+    "width": 320,
+    "height": 1185,
+    "desktopSrc": "/diagrams/static/software-engineering--multi-ai-orchestration-1-dark.svg",
+    "desktopWidth": 640,
+    "desktopHeight": 1157
+  },
+  "/diagrams/static/software-engineering--multi-ai-orchestration-2-light.svg": {
+    "src": "/assets/visual-enrichment/existing/static--software-engineering--multi-ai-orchestration-2-light-mobile.svg",
+    "width": 320,
+    "height": 549,
+    "desktopSrc": "/diagrams/static/software-engineering--multi-ai-orchestration-2-light.svg",
+    "desktopWidth": 640,
+    "desktopHeight": 549
+  },
+  "/diagrams/static/software-engineering--multi-ai-orchestration-2-dark.svg": {
+    "src": "/assets/visual-enrichment/existing/static--software-engineering--multi-ai-orchestration-2-dark-mobile.svg",
+    "width": 320,
+    "height": 549,
+    "desktopSrc": "/diagrams/static/software-engineering--multi-ai-orchestration-2-dark.svg",
+    "desktopWidth": 640,
+    "desktopHeight": 549
+  },
+  "/diagrams/static/software-engineering--multi-ai-orchestration-3-light.svg": {
+    "src": "/assets/visual-enrichment/existing/static--software-engineering--multi-ai-orchestration-3-light-mobile.svg",
+    "width": 320,
+    "height": 755,
+    "desktopSrc": "/diagrams/static/software-engineering--multi-ai-orchestration-3-light.svg",
+    "desktopWidth": 640,
+    "desktopHeight": 727
+  },
+  "/diagrams/static/software-engineering--multi-ai-orchestration-3-dark.svg": {
+    "src": "/assets/visual-enrichment/existing/static--software-engineering--multi-ai-orchestration-3-dark-mobile.svg",
+    "width": 320,
+    "height": 755,
+    "desktopSrc": "/diagrams/static/software-engineering--multi-ai-orchestration-3-dark.svg",
+    "desktopWidth": 640,
+    "desktopHeight": 727
+  },
+  "/diagrams/static/architecture--reference-architecture-1-light.svg": {
+    "src": "/assets/visual-enrichment/existing/static--architecture--reference-architecture-1-light-mobile.svg",
+    "width": 320,
+    "height": 1339,
+    "desktopSrc": "/diagrams/static/architecture--reference-architecture-1-light.svg",
+    "desktopWidth": 640,
+    "desktopHeight": 1283
+  },
+  "/diagrams/static/architecture--reference-architecture-1-dark.svg": {
+    "src": "/assets/visual-enrichment/existing/static--architecture--reference-architecture-1-dark-mobile.svg",
+    "width": 320,
+    "height": 1339,
+    "desktopSrc": "/diagrams/static/architecture--reference-architecture-1-dark.svg",
+    "desktopWidth": 640,
+    "desktopHeight": 1283
+  },
+  "/diagrams/static/software-engineering--development-workflow-1-light.svg": {
+    "src": "/assets/visual-enrichment/existing/static--software-engineering--development-workflow-1-light-mobile.svg",
+    "width": 320,
+    "height": 1317,
+    "desktopSrc": "/diagrams/static/software-engineering--development-workflow-1-light.svg",
+    "desktopWidth": 640,
+    "desktopHeight": 1261
+  },
+  "/diagrams/static/software-engineering--development-workflow-1-dark.svg": {
+    "src": "/assets/visual-enrichment/existing/static--software-engineering--development-workflow-1-dark-mobile.svg",
+    "width": 320,
+    "height": 1317,
+    "desktopSrc": "/diagrams/static/software-engineering--development-workflow-1-dark.svg",
+    "desktopWidth": 640,
+    "desktopHeight": 1261
+  }
+}

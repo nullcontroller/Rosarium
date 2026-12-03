@@ -1,0 +1,11 @@
+{
+  "independentLanguage": "Python Decimal and Fraction; SVG authored in JavaScript",
+  "passed": [
+    "conditional chain 0.6*0.5",
+    "causal artificial logits",
+    "two-action baseline mean and variance",
+    "DPO three-beta normalized policies",
+    "speculative accepted and residual mass"
+  ],
+  "scope": "Artificial examples and defined mathematical models only"
+}

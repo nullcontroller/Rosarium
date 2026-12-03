@@ -1,0 +1,42 @@
+[
+  {
+    "id": "math-negative-log",
+    "samples": 61,
+    "independentLanguage": "Python; authorship JavaScript",
+    "maxAllowedAbsoluteError": 1e-12,
+    "passed": true,
+    "scope": "Existing mathematical models and artificial coefficients, not field/model measurements"
+  },
+  {
+    "id": "math-iid-claims",
+    "samples": 20,
+    "independentLanguage": "Python; authorship JavaScript",
+    "maxAllowedAbsoluteError": 1e-12,
+    "passed": true,
+    "scope": "Existing mathematical models and artificial coefficients, not field/model measurements"
+  },
+  {
+    "id": "math-oracle-and-selection",
+    "samples": 16,
+    "independentLanguage": "Python; authorship JavaScript",
+    "maxAllowedAbsoluteError": 1e-12,
+    "passed": true,
+    "scope": "Existing mathematical models and artificial coefficients, not field/model measurements"
+  },
+  {
+    "id": "math-scaling-slice",
+    "samples": 100,
+    "independentLanguage": "Python; authorship JavaScript",
+    "maxAllowedAbsoluteError": 1e-12,
+    "passed": true,
+    "scope": "Existing mathematical models and artificial coefficients, not field/model measurements"
+  },
+  {
+    "id": "math-ssm-state",
+    "samples": 4,
+    "independentLanguage": "Python; authorship JavaScript",
+    "maxAllowedAbsoluteError": 1e-12,
+    "passed": true,
+    "scope": "Existing mathematical models and artificial coefficients, not field/model measurements"
+  }
+]

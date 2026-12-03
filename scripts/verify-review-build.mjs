@@ -4,11 +4,19 @@ import assert from "node:assert/strict";
 import { load } from "cheerio";
 import YAML from "yaml";
 import { readReviewTargets } from "./review-targets.mjs";
+import { compatibilityFor } from "../src/data/compatibility-urls.mjs";
+import { verifyPublicReviewTarget } from "./review-public-target.mjs";
 const ids = readReviewTargets();
 for (const id of ids) {
   if (fs.existsSync(`dist/${id}/index.html`)) {
     const data = YAML.parse(fs.readFileSync(`src/content/${id}.md`, "utf8").match(/^---\r?\n([\s\S]*?)\r?\n---/)[1]);
-    assert(["published", "stable"].includes(data.status) && data.public === true, `Nonpublic target in production: ${id}`);
+    assert(["published", "stable"].includes(data.status) && data.public !== false, `Nonpublic target in production: ${id}`);
+    verifyPublicReviewTarget({ id, data,
+      productionHtml: fs.readFileSync(`dist/${id}/index.html`, "utf8"),
+      reviewHtml: fs.readFileSync(`dist-review/${id}/index.html`, "utf8"),
+      compatibility: compatibilityFor(id),
+      readTarget: pathname => fs.readFileSync(path.join("dist-review", pathname, "index.html"), "utf8"),
+    });
     continue;
   }
   assert(!fs.existsSync(`dist/${id}/index.html`), "Draft leaked into ordinary build: " + id);

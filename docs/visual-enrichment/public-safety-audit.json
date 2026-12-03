@@ -1,0 +1,20 @@
+{
+  "scope": "Built public HTML/JS/JSON/XML/SVG/text, gzip JSON decoded, HTML/Unicode/NFKC/case normalization. Private-name needles supplied transiently, never recorded. This is not a general proof of absence of all possible personal information.",
+  "rows": [
+    {
+      "root": "dist",
+      "textFilesScanned": 1282,
+      "privateNameMatches": 0,
+      "unsafeNewSvg": 0,
+      "forbiddenPrivateFiles": []
+    },
+    {
+      "root": "dist-review",
+      "textFilesScanned": 1283,
+      "privateNameMatches": 0,
+      "unsafeNewSvg": 0,
+      "forbiddenPrivateFiles": []
+    }
+  ],
+  "pass": true
+}

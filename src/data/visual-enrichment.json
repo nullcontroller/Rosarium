@@ -389,6 +389,8 @@
       }
     ],
     "captionId": "relationship-caption",
-    "caption": "IT戦略・企画、DX、システム設計、AI・数理は対等な役割を持ちます。DXとシステム設計を相互に整合させ、成果と制約を次の構想へ戻します。AIは実現手段の一つであり、採用を前提としません。"
+    "caption": "IT戦略・企画、DX、システム設計、AI・数理は対等な役割を持ちます。DXとシステム設計を相互に整合させ、成果と制約を次の構想へ戻します。AIは実現手段の一つであり、採用を前提としません。",
+    "operation": "convert",
+    "conversionReason": "既存HTML概念図を同じ役割の外部SVGへ変換。SVGとしては新規1、figure総数の増加は0。"
   }
 ]

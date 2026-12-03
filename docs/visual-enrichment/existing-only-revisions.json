@@ -1,0 +1,7 @@
+[
+  {
+    "source": "src/content/architecture/change-and-reevaluation.md",
+    "route": "/architecture/change-and-reevaluation/",
+    "reason": "既存の変更・再評価フローを全ラベル・接続関係を保全して再配置。追加図は同じ説明を重ねるため見送り。"
+  }
+]

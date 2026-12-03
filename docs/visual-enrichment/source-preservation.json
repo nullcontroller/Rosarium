@@ -1,0 +1,1090 @@
+{
+  "baseline": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+  "articles": [
+    {
+      "set": "ai-math-concepts",
+      "source": "src/content/foundations/attention-efficiency.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "math-attention-tiles"
+      ]
+    },
+    {
+      "set": "ai-math-concepts",
+      "source": "src/content/foundations/conditional-probability.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "math-sequence-product"
+      ]
+    },
+    {
+      "set": "ai-math-concepts",
+      "source": "src/content/foundations/diffusion-language-models.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "math-mask-process"
+      ]
+    },
+    {
+      "set": "ai-math-concepts",
+      "source": "src/content/foundations/in-context-learning.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "math-icl-conditioning"
+      ]
+    },
+    {
+      "set": "ai-math-concepts",
+      "source": "src/content/foundations/mechanistic-interpretability.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "math-correlation-intervention"
+      ]
+    },
+    {
+      "set": "ai-math-concepts",
+      "source": "src/content/foundations/mixture-of-experts.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "math-moe-counts"
+      ]
+    },
+    {
+      "set": "ai-math-concepts",
+      "source": "src/content/foundations/neural-symbolic-proof.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "math-proof-boundary"
+      ]
+    },
+    {
+      "set": "ai-math-concepts",
+      "source": "src/content/foundations/policy-gradient-learning.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "math-baseline-variance"
+      ]
+    },
+    {
+      "set": "ai-math-concepts",
+      "source": "src/content/foundations/preference-learning-dpo.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "math-dpo-probabilities"
+      ]
+    },
+    {
+      "set": "ai-math-concepts",
+      "source": "src/content/foundations/speculative-decoding.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "math-speculation-mass"
+      ]
+    },
+    {
+      "set": "ai-math-concepts",
+      "source": "src/content/foundations/transformer-computational-limits.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "math-external-state"
+      ]
+    },
+    {
+      "set": "ai-math-concepts",
+      "source": "src/content/foundations/verifiable-reward-reasoning.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "math-reward-observation"
+      ]
+    },
+    {
+      "set": "ai-math-curves",
+      "source": "src/content/foundations/compute-optimal-scaling.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "math-scaling-slice"
+      ]
+    },
+    {
+      "set": "ai-math-curves",
+      "source": "src/content/foundations/hallucination-mechanisms.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "math-iid-claims"
+      ]
+    },
+    {
+      "set": "ai-math-curves",
+      "source": "src/content/foundations/language-model-loss.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "math-negative-log"
+      ]
+    },
+    {
+      "set": "ai-math-curves",
+      "source": "src/content/foundations/state-space-sequence-models.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "math-ssm-state"
+      ]
+    },
+    {
+      "set": "ai-math-curves",
+      "source": "src/content/foundations/test-time-compute-allocation.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "math-oracle-and-selection"
+      ]
+    },
+    {
+      "set": "ai-math",
+      "source": "src/content/foundations/attention-information-flow.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "attention-matrix",
+        "attention-mixture"
+      ]
+    },
+    {
+      "set": "ai-math",
+      "source": "src/content/foundations/temperature-design.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "temperature-bars",
+        "temperature-entropy"
+      ]
+    },
+    {
+      "set": "career",
+      "source": "src/content/career/overview.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "career-direction",
+        "career-evidence"
+      ]
+    },
+    {
+      "set": "cases-investigation",
+      "source": "src/content/cases/ai-technical-investigation.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "case-investigation-evidence",
+        "case-investigation-stages"
+      ]
+    },
+    {
+      "set": "cases-investigation",
+      "source": "src/content/cases/ai-technical-investigation/background.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "case-investigation-scope"
+      ]
+    },
+    {
+      "set": "cases-investigation",
+      "source": "src/content/cases/ai-technical-investigation/crash-resolution.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "case-investigation-handoff-time"
+      ]
+    },
+    {
+      "set": "cases-investigation",
+      "source": "src/content/cases/ai-technical-investigation/findings-and-evaluation.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "case-investigation-effort",
+        "case-investigation-phenomena"
+      ]
+    },
+    {
+      "set": "cases-investigation",
+      "source": "src/content/cases/ai-technical-investigation/initial-investigation.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "case-investigation-retest"
+      ]
+    },
+    {
+      "set": "cases-investigation",
+      "source": "src/content/cases/ai-technical-investigation/investigation-input.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "case-investigation-input"
+      ]
+    },
+    {
+      "set": "cases-investigation",
+      "source": "src/content/cases/ai-technical-investigation/investigation-scope.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "case-investigation-human-evaluation"
+      ]
+    },
+    {
+      "set": "cases-investigation",
+      "source": "src/content/cases/ai-technical-investigation/memory-leak-investigation.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "case-investigation-team-validation"
+      ]
+    },
+    {
+      "set": "cases-investigation",
+      "source": "src/content/cases/ai-technical-investigation/reusable-method.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "case-investigation-adoption"
+      ]
+    },
+    {
+      "set": "cases-investigation",
+      "source": "src/content/cases/ai-technical-investigation/shared-library-investigation.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "case-investigation-candidate"
+      ]
+    },
+    {
+      "set": "cases-maintenance",
+      "source": "src/content/cases/specification-debt-review.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "case-specification-two-checks"
+      ]
+    },
+    {
+      "set": "cases-maintenance",
+      "source": "src/content/cases/three-ai-maintenance.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "case-maintenance-environments"
+      ]
+    },
+    {
+      "set": "cases-maintenance",
+      "source": "src/content/cases/three-ai-maintenance/code-generation-and-unit-tests.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "case-maintenance-implementation"
+      ]
+    },
+    {
+      "set": "cases-maintenance",
+      "source": "src/content/cases/three-ai-maintenance/cryptography-and-failure-modes.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "case-maintenance-normal-stop"
+      ]
+    },
+    {
+      "set": "cases-maintenance",
+      "source": "src/content/cases/three-ai-maintenance/implementation-design.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "case-maintenance-adoption"
+      ]
+    },
+    {
+      "set": "cases-maintenance",
+      "source": "src/content/cases/three-ai-maintenance/results-and-reflections.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "case-maintenance-results"
+      ]
+    },
+    {
+      "set": "cases-maintenance",
+      "source": "src/content/cases/three-ai-maintenance/reviewable-specifications.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "case-maintenance-review-evidence"
+      ]
+    },
+    {
+      "set": "cases-maintenance",
+      "source": "src/content/cases/three-ai-maintenance/sharing-current-specifications.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "case-maintenance-confirmed-handoff"
+      ]
+    },
+    {
+      "set": "cases-maintenance",
+      "source": "src/content/cases/three-ai-maintenance/structuring-failure-handling.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "case-maintenance-responsibility"
+      ]
+    },
+    {
+      "set": "cases-personal",
+      "source": "src/content/cases/asset-management-app-a-architecture.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "asset-book-path",
+        "asset-book-views"
+      ]
+    },
+    {
+      "set": "cases-personal",
+      "source": "src/content/cases/asset-management-app-a-architecture/architecture.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "asset-responsibility",
+        "asset-system"
+      ]
+    },
+    {
+      "set": "cases-personal",
+      "source": "src/content/cases/asset-management-app-a-architecture/backup-and-recovery.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "asset-backup-generations"
+      ]
+    },
+    {
+      "set": "cases-personal",
+      "source": "src/content/cases/asset-management-app-a-architecture/cashflow-and-input.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "asset-human-input"
+      ]
+    },
+    {
+      "set": "cases-personal",
+      "source": "src/content/cases/asset-management-app-a-architecture/development-management.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "asset-feedback-cycle"
+      ]
+    },
+    {
+      "set": "cases-personal",
+      "source": "src/content/cases/asset-management-app-a-architecture/market-data.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "asset-price-clock"
+      ]
+    },
+    {
+      "set": "cases-personal",
+      "source": "src/content/cases/asset-management-app-a-architecture/requirements.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "asset-scope-options"
+      ]
+    },
+    {
+      "set": "cases-personal",
+      "source": "src/content/cases/asset-management-app-a-architecture/review-and-quality.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "asset-review-evidence"
+      ]
+    },
+    {
+      "set": "cases-support-one",
+      "source": "src/content/cases/customer-support-ai-dx.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "case-support-book",
+        "case-support-measured-estimated"
+      ]
+    },
+    {
+      "set": "cases-support-one",
+      "source": "src/content/cases/customer-support-ai-dx/executive-summary.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "case-support-design-cycle",
+        "case-support-owner"
+      ]
+    },
+    {
+      "set": "cases-support-one",
+      "source": "src/content/cases/customer-support-ai-dx/poc-effect-evaluation.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "case-support-data-management",
+        "case-support-relevance-eligibility"
+      ]
+    },
+    {
+      "set": "cases-support-one",
+      "source": "src/content/cases/customer-support-ai-dx/poc-evaluation.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "case-support-first-poc",
+        "case-support-function-quality"
+      ]
+    },
+    {
+      "set": "cases-support-one",
+      "source": "src/content/cases/customer-support-ai-dx/poc-metadata-improvement.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "case-support-poc-bars",
+        "case-support-separate-metrics"
+      ]
+    },
+    {
+      "set": "cases-support-one",
+      "source": "src/content/cases/customer-support-ai-dx/why-ai.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "case-support-as-is-to-be",
+        "case-support-inquiry-types"
+      ]
+    },
+    {
+      "set": "cases-support-two",
+      "source": "src/content/cases/customer-support-ai-dx/customer-experience.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "case-support-next-action",
+        "case-support-user-language"
+      ]
+    },
+    {
+      "set": "cases-support-two",
+      "source": "src/content/cases/customer-support-ai-dx/design-principles.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "case-support-search-permission",
+        "case-support-two-axes"
+      ]
+    },
+    {
+      "set": "cases-support-two",
+      "source": "src/content/cases/customer-support-ai-dx/human-handoff.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "case-support-handoff-package",
+        "case-support-primary-investigation"
+      ]
+    },
+    {
+      "set": "cases-support-two",
+      "source": "src/content/cases/customer-support-ai-dx/knowledge-design.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "case-support-document-pipeline",
+        "case-support-three-systems"
+      ]
+    },
+    {
+      "set": "cases-support-two",
+      "source": "src/content/cases/customer-support-ai-dx/responsibility-boundary.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "case-support-automation-boundary",
+        "case-support-responsibilities"
+      ]
+    },
+    {
+      "set": "cases-support-two",
+      "source": "src/content/cases/customer-support-ai-dx/stopping-conditions.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "case-support-metadata-approval",
+        "case-support-metadata-scopes"
+      ]
+    },
+    {
+      "set": "cases-virtual",
+      "source": "src/content/cases/design-studies/data-migration.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "case-virtual-sections"
+      ]
+    },
+    {
+      "set": "cases-virtual",
+      "source": "src/content/cases/design-studies/document-lifecycle.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "case-virtual-revision"
+      ]
+    },
+    {
+      "set": "cases-virtual",
+      "source": "src/content/cases/design-studies/inquiry-analysis.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "case-virtual-answer-qualification",
+        "case-virtual-work-classification"
+      ]
+    },
+    {
+      "set": "cases-virtual",
+      "source": "src/content/cases/design-studies/metadata-batch.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "case-virtual-retry"
+      ]
+    },
+    {
+      "set": "cases-virtual",
+      "source": "src/content/cases/design-studies/qualification-testing.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "case-virtual-handoff-verification",
+        "case-virtual-three-queries"
+      ]
+    },
+    {
+      "set": "cases-virtual",
+      "source": "src/content/cases/design-studies/rag-security.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "case-virtual-public-gate"
+      ]
+    },
+    {
+      "set": "dx",
+      "source": "src/content/essays/ai-adoption-success-and-value.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "dx-success-stages",
+        "dx-time-and-value"
+      ]
+    },
+    {
+      "set": "dx",
+      "source": "src/content/essays/ai-capability-and-organization.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "dx-capability-boundary",
+        "dx-work-and-organization"
+      ]
+    },
+    {
+      "set": "dx",
+      "source": "src/content/essays/ai-case-sharing-and-judgment.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "dx-procedure-judgment",
+        "dx-share-conditions"
+      ]
+    },
+    {
+      "set": "dx",
+      "source": "src/content/essays/ai-essence.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "dx-essay-knowledge",
+        "dx-essay-questions"
+      ]
+    },
+    {
+      "set": "dx",
+      "source": "src/content/essays/ai-intellectual-collaboration.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "dx-collaboration",
+        "dx-trust-verification"
+      ]
+    },
+    {
+      "set": "dx",
+      "source": "src/content/essays/ai-operation-management-improvement.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "dx-improvement-origin",
+        "dx-three-capabilities"
+      ]
+    },
+    {
+      "set": "dx",
+      "source": "src/content/essays/ai-verification-cost-and-learning.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "dx-learning-update",
+        "dx-total-work"
+      ]
+    },
+    {
+      "set": "dx",
+      "source": "src/content/essays/from-ai-efficiency-to-value.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "dx-time-allocation",
+        "dx-time-example"
+      ]
+    },
+    {
+      "set": "dx",
+      "source": "src/content/essays/rethink-work-before-ai.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "dx-assignment",
+        "dx-ecrs"
+      ]
+    },
+    {
+      "set": "dx",
+      "source": "src/content/essays/trust-in-ai-generated-content.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "dx-author-review",
+        "dx-reader-value"
+      ]
+    },
+    {
+      "set": "dx",
+      "source": "src/content/practices/adoption-governance.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "dx-operation-cycle",
+        "dx-operation-responsibility"
+      ]
+    },
+    {
+      "set": "dx",
+      "source": "src/content/practices/education-and-capability.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "dx-learning-application",
+        "dx-learning-layers"
+      ]
+    },
+    {
+      "set": "it-strategy",
+      "source": "src/content/essays/ai-investment-value-cost-evolution.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "investment-review",
+        "investment-value-cost"
+      ]
+    },
+    {
+      "set": "it-strategy",
+      "source": "src/content/essays/it-strategy-and-not-building.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "planning-choice",
+        "planning-lifecycle"
+      ]
+    },
+    {
+      "set": "reference-selected",
+      "source": "src/content/reference/evaluation-metrics.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "reference-value-types"
+      ]
+    },
+    {
+      "set": "reference-selected",
+      "source": "src/content/reference/mathematical-reference.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "reference-attention-dimensions"
+      ]
+    },
+    {
+      "set": "reference-selected",
+      "source": "src/content/reference/responsibility-state-model.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "reference-verification-approval"
+      ]
+    },
+    {
+      "set": "system-architecture",
+      "source": "src/content/architecture/cost-latency-routing.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "system-total-cost"
+      ]
+    },
+    {
+      "set": "system-architecture",
+      "source": "src/content/architecture/observability-and-slo.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "system-observability-trace",
+        "system-observation"
+      ]
+    },
+    {
+      "set": "system-architecture",
+      "source": "src/content/architecture/prompts-as-interfaces.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "system-contract-check"
+      ]
+    },
+    {
+      "set": "system-architecture",
+      "source": "src/content/architecture/reference-architecture.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "system-boundaries"
+      ]
+    },
+    {
+      "set": "system-architecture",
+      "source": "src/content/architecture/requirements-to-system-method.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "system-matrix",
+        "system-trace"
+      ]
+    },
+    {
+      "set": "system-architecture",
+      "source": "src/content/architecture/security-threat-modeling.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "system-output-check",
+        "system-permission-boundary"
+      ]
+    },
+    {
+      "set": "system-delegation-overview",
+      "source": "src/content/foundations/ai-business-design.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "system-delegation-reading",
+        "system-delegation-roles"
+      ]
+    },
+    {
+      "set": "system-delegation",
+      "source": "src/content/foundations/ai-business-design/asking-versus-delegating.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "system-local-knowledge"
+      ]
+    },
+    {
+      "set": "system-delegation",
+      "source": "src/content/foundations/ai-business-design/delegation-and-responsibility.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "system-return-to-human"
+      ]
+    },
+    {
+      "set": "system-delegation",
+      "source": "src/content/foundations/ai-business-design/evaluating-business-efficiency.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "system-artifact-audience",
+        "system-work-and-elapsed"
+      ]
+    },
+    {
+      "set": "system-delegation",
+      "source": "src/content/foundations/ai-business-design/explainable-delegation.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "system-explain-and-recover",
+        "system-stop-conditions"
+      ]
+    },
+    {
+      "set": "system-delegation",
+      "source": "src/content/foundations/ai-business-design/human-judgment-capability.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "system-judgment-knowledge",
+        "system-remaining-judgment"
+      ]
+    },
+    {
+      "set": "system-evaluation",
+      "source": "src/content/evaluation-hitl/code-evaluation-acceptance.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "system-code-acceptance"
+      ]
+    },
+    {
+      "set": "system-evaluation",
+      "source": "src/content/evaluation-hitl/datasets-and-regression.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "system-evaluation-case",
+        "system-regression-comparison"
+      ]
+    },
+    {
+      "set": "system-evaluation",
+      "source": "src/content/evaluation-hitl/qa-evaluation.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "system-evidence-levels",
+        "system-rag-quality"
+      ]
+    },
+    {
+      "set": "system-evaluation",
+      "source": "src/content/evaluation-hitl/responsibility-and-hitl.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "system-responsibility-gap"
+      ]
+    },
+    {
+      "set": "system-knowledge",
+      "source": "src/content/knowledge-context/context-before-model-performance.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "system-evidence-eligibility",
+        "system-information-environments"
+      ]
+    },
+    {
+      "set": "system-knowledge",
+      "source": "src/content/knowledge-context/human-and-ai-documentation.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "system-version-divergence"
+      ]
+    },
+    {
+      "set": "system-knowledge",
+      "source": "src/content/knowledge-context/instruction-knowledge-evidence.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "system-context-roles",
+        "system-retrieved-evidence"
+      ]
+    },
+    {
+      "set": "system-knowledge",
+      "source": "src/content/knowledge-context/prompt-failure-modes.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "system-ablation-comparison",
+        "system-symptom-hypothesis"
+      ]
+    },
+    {
+      "set": "system-knowledge",
+      "source": "src/content/knowledge-context/prompt-structure.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "system-instruction-data"
+      ]
+    },
+    {
+      "set": "system-knowledge",
+      "source": "src/content/knowledge-context/qa-behavior-constraints.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "system-rule-gates"
+      ]
+    },
+    {
+      "set": "system-knowledge",
+      "source": "src/content/knowledge-context/qa-operations.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "system-answer-package",
+        "system-qa-process"
+      ]
+    },
+    {
+      "set": "system-remaining",
+      "source": "src/content/essays/legacy-change-and-retirement.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "system-maintain-and-finish",
+        "system-retirement-prerequisites"
+      ]
+    },
+    {
+      "set": "system-remaining",
+      "source": "src/content/foundations/answer-scope.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "system-answer-boundaries",
+        "system-coverage-risk"
+      ]
+    },
+    {
+      "set": "system-remaining",
+      "source": "src/content/foundations/applicability-and-delegation.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "system-delegation-review",
+        "system-value-first"
+      ]
+    },
+    {
+      "set": "system-remaining",
+      "source": "src/content/foundations/guardrail-models.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "system-guardrail-stages"
+      ]
+    },
+    {
+      "set": "system-remaining",
+      "source": "src/content/foundations/layered-hallucination-controls.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "system-error-and-impact",
+        "system-layered-qa"
+      ]
+    },
+    {
+      "set": "system-remaining",
+      "source": "src/content/software-engineering/code-generation-models.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "system-training-and-inference"
+      ]
+    },
+    {
+      "set": "system-remaining",
+      "source": "src/content/software-engineering/code-maintenance-context.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "system-maintenance-verification"
+      ]
+    },
+    {
+      "set": "system-remaining",
+      "source": "src/content/software-engineering/development-workflow.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "system-workflow-artifacts"
+      ]
+    },
+    {
+      "set": "system-remaining",
+      "source": "src/content/software-engineering/multi-ai-orchestration.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": [
+        "system-coordination-cost"
+      ]
+    },
+    {
+      "set": "existing-only",
+      "source": "src/content/architecture/change-and-reevaluation.md",
+      "allOriginalProsePreserved": true,
+      "allOriginalMetadataExceptRevisionDatePreserved": true,
+      "figures": []
+    }
+  ]
+}

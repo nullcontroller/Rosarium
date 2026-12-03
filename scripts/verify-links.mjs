@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { load } from "cheerio";
 import assert from "node:assert/strict";
-const root = path.resolve("dist"),
+const root = path.resolve(process.argv[2] || "dist"),
   base = "";
 const walk = (d) =>
   fs

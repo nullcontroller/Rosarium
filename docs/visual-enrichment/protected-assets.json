@@ -1,0 +1,34 @@
+{
+  "baseline": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+  "files": [
+    {
+      "path": "package.json",
+      "unchanged": true
+    },
+    {
+      "path": "package-lock.json",
+      "unchanged": true
+    },
+    {
+      "path": "src/lib/pwa-environment.mjs",
+      "unchanged": true
+    },
+    {
+      "path": "src/components/GoogleAnalytics.astro",
+      "unchanged": true
+    },
+    {
+      "path": "src/lib/bookmark-store.mjs",
+      "unchanged": true
+    },
+    {
+      "path": "src/pages/garden-notes.astro",
+      "unchanged": true
+    }
+  ],
+  "publicGlossaryItems": 1357,
+  "referenceFormulaCount": 160,
+  "categories": 19,
+  "unapprovedTermCandidateExcluded": true,
+  "productionChanged": false
+}
