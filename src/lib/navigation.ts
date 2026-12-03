@@ -266,7 +266,7 @@ const caseStudyEntries: CaseStudy[] = [
     designSummary: "担当領域からコード確認・証拠の収集・版間比較を進め、未確定の候補と根拠を担当チームへ引き継ぐ。",
     result: "私の稼働工数は2人日。私の調査・技術判断・修正依頼と担当者の修正・検証により、残存メモリリークが解消した。経過日数や総工数とは区別し、比較データがなく工数削減効果は不明。",
     chapters: ["cases/ai-technical-investigation/background", "cases/ai-technical-investigation/investigation-scope", "cases/ai-technical-investigation/investigation-input", "cases/ai-technical-investigation/initial-investigation", "cases/ai-technical-investigation/shared-library-investigation", "cases/ai-technical-investigation/crash-resolution", "cases/ai-technical-investigation/memory-leak-investigation", "cases/ai-technical-investigation/findings-and-evaluation", "cases/ai-technical-investigation/reusable-method"],
-    design: ["knowledge-context/instruction-knowledge-evidence", "evaluation-hitl/responsibility-and-hitl"],
+    design: ["knowledge-context/prompt-structure", "evaluation-hitl/responsibility-and-hitl"],
   },
   {
     book: "cases/specification-debt-review",
@@ -338,7 +338,7 @@ const caseStudyEntries: CaseStudy[] = [
     design: [
       "foundations/applicability-and-delegation",
       "evaluation-hitl/responsibility-and-hitl",
-      "knowledge-context/instruction-knowledge-evidence",
+      "knowledge-context/prompt-structure",
     ],
   },
 ];
@@ -355,7 +355,6 @@ export const caseStudies = [...caseStudyEntries].sort((a, b) => representativeCa
 
 export const mathematicsReadingIds = [
   "foundations/conditional-probability",
-  "foundations/temperature-design",
 ] as const;
 
 export const publicationTopic = (e: Entry) =>

@@ -1,0 +1,960 @@
+[
+  {
+    "asset": "/diagrams/ai-development-management/bottleneck-dark.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "ca1cd87111b9d041aa47ae504b807be1f923854b839f13c7f24a13e51326e9f2",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/ai-development-management/bottleneck-light.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "6edd30d8b218a5c0cb28abccc18b972573c78bff70998721a04e41f10a341ca0",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/ai-math-connections/lm-policy-dark.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "dc3ffaed26817b2168597686fe5be782d7029b3f7765df21867bf9389d1968ff",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/ai-math-connections/lm-policy-light.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "e2a114253bfe5f21a26b6db3d19f5f8a72e209a23f13229d6dbe74826b6ebb14",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/ai-math-connections/lm-scaling-dark.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "b19aeff4a4872c81fd537c310066345f5db29c172bfb2dc25dfe3724ff4b46a3",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/ai-math-connections/lm-scaling-light.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "b584ce1ab9448afd2a9ad975f4a60fd73f1e458baf187c1dc4eff227f3a704d4",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/asset-management-app-a-architecture/development-cycle-dark.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "fb6d910d41d1154991d1e7c57413b7c161efe14c63a4bf62016b46f472756eba",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/asset-management-app-a-architecture/development-cycle-light.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "105678b288cf002676308b3bacc0fbaeea62c5862d5f556ec9f1514493d55862",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/asset-management-app-a-architecture/monthly-backup-dark.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "b714150e90cbb1fda86a822de4a1d0e09470418d2d032f0d15212650cd77023f",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/asset-management-app-a-architecture/monthly-backup-light.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "67e475382631f6600dee3a0405fdf21afe02bef0a727a423fe8622675e2f5f22",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/asset-management-app-a-architecture/monthly-input-dark.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "8e3f495217abbeca4695affb9e6393022e3c204b64ec5a5612c14de1bbf7aaeb",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/asset-management-app-a-architecture/monthly-input-light.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "6634a09f3cf6383398c27ddc76d54513d6760b21cd1dfb1c1547de2fecf5d9f1",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/asset-management-app-a-architecture/scope-dark.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "6717371faeaedcfa0af90448bcf16018666d7da6307c487989fb416836f2d70a",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/asset-management-app-a-architecture/scope-light.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "00fd6fbddf9b2b4090e649b7af5a3e1c7f9f3c75ddcd46b4b9de11104ae250cc",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/investigation/architecture-dark.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "74c82212fb57af13c2977b259e1ff5bedcc63b2797be78c007b90c1bb2810441",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/investigation/architecture-light.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "2370b71061bda4b75f6e1589702691ffe6de4b8523a394ae1d72a557ed1c42be",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/investigation/handoff-dark.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "f00ddf139dec2e2a3532a325cdd3cc52a4b0444f9659435326783f8815945586",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/investigation/handoff-light.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "0a301ee45410020ebc983539637ad450092b7c5440ac989d23a6f2b36d895f5c",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/investigation/input-dark.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "e40a858bbe50ba2e10766f3d443f7d2ff347f911e793f6c68436f2ff40a67af8",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/investigation/input-light.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "933cc8688312578d75a398f8d75ef8cc0da2f55d343f1d01c0c5d038af97c932",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/investigation/leak-investigation-dark.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "5a2477c557d62601f769ade87e3258c011cb11edad22f0bac56f6dc46b95a427",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/investigation/leak-investigation-light.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "b54c93db4c8173d37af8a655dbea3d26afe1d2f986c52be4e42babc03c41bdd7",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/investigation/lock-paths-dark.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "83f217348e9f38e367b1f018afebe99ef089eeee0b7ea3728e1479c14815b072",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/investigation/lock-paths-light.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "5646e649ad88452d56cf8f04268b7918f3826ae705e5718436df40ddd7d2dd38",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/investigation/method-dark.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "7667d93f8680eaaacfe97402a7501cb6593154a7aa8b1bd5dd1af550307f4413",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/investigation/method-light.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "3e049fbcf6575bdf0bfbd56ea1a6a6de399c3ce195c402afa252b3834a82f8aa",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/investigation/scope-comparison-dark.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "187db3b40ebffb7fb7895529282427d4f5e55943627909342dc938631fc430fb",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/investigation/scope-comparison-light.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "874faa06d531ea4b8dd29573909aed7a22dc7ab7f7d4af87d27c9349ff323072",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/investigation/scope-dark.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "2b4b58b252e4a322b59ca4c8bb2e2f1837593024a7ccb67cc33e0cba53591275",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/investigation/scope-light.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "2560b16b09d4d2d1cb35eed087f728366e01d08ccbfb842c47004a017bd825c8",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/investigation/separate-problems-dark.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "955d919e51e3d9e1a4d3117ff95700734a127b0a2912db884a58a369dd9d264d",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/investigation/separate-problems-light.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "685e445567d862754646d92d738f6256d1ae0bffd6635ca836b1fd9ac30bddce",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/investigation/swimlanes-dark.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "ad12e47e70926f81a29b4cb5e7b64b9f3c82393d2b4f11a2a9b52f76a003387a",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/investigation/swimlanes-light.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "a48e37a31192d5c30c4ec609d426d77438e70a5276614eed37e2df080fde507a",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/investigation/variable-management-dark.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "0fe41180071ceb3205c757fc15a3016e2fe89d3c9b4161be89c0cef6407dbabe",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/investigation/variable-management-light.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "572c0ea46d982b4560315d2a448b5cb147f858e7be32d687c192a9b316d352b7",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/investigation/version-diff-dark.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "df554f291179bc866b8c904ee141ba73f5bfabba5d62f5c3f82c0ae3af5cf5c4",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/investigation/version-diff-light.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "f956ee424ce27d851a5610907a3c7b15b8fe9e0887716efb509cf03508527bcf",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/math-phase-four/computation-contract-dark.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "5d33771d52762586391ee5dfca36135f5193b3cd835b9e62b3ed8f95edfffdf3",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/math-phase-four/computation-contract-light.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "33bc2738345e1444c021fc5dcaf04b26621d671f54e650f66cb864120cb1aa01",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/math-phase-four/interpretation-flow-dark.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "204d7282b49ef8d9da8b326e9a9cb4b9c45b69bc968fdf2781f98b5e75db56d0",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/math-phase-four/interpretation-flow-light.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "d5866ec852a4af4b6b9f1c4c680e82d77a6c540f68e68d79e381a73dc97bb13e",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/math-phase-four/patching-comparison-dark.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "c91084edfb2ddfb24f5883f61d738dc9e5102a684e2f3ce674e0df97e59e2d99",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/math-phase-four/patching-comparison-light.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "cba15e929962972765be896d2d94f283a84a61499b713b9b382f193faafc88c9",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/math-phase-four/proof-pipeline-dark.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "5e4c89382a396847ca63b48849e735cf69c664cd8b592521f642a16f50f4b1ce",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/math-phase-four/proof-pipeline-light.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "116f561d21bff88a000fbe9fe5c6f614b6d2075a1558e51f6b1839d1020a44f7",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/math-phase-four/proof-steps-dark.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "2e8d98d993087890974d669a1063cc30c46c78d058d3aec5fdfad3c166107d3f",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/math-phase-four/proof-steps-light.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "05daed8073f5fa2563165f98b09a63a7f99981d40ae65f205de74f7f2934a4bd",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/math-phase-four/state-composition-dark.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "9ef296d0f19a3417404c8fe7327a1a29475cc90bca9f9891a10da6e655d7bc73",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/math-phase-four/state-composition-light.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "0699652653df8a717be398f64a319893be8d6a3265b6c5f95b1347be2673734e",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/math-phase-one/attention-dark.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "22206d7b372d9e15170666ee494f302986b5941dd6676d6bfa6f2b5c08869c92",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/math-phase-one/attention-light.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "3aa4a12687971a2910f721fb05ac7a10244b661e1c04adfbb68347d99e58d7e7",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/math-phase-one/conditioning-dark.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "e896d7cf1625d5a899907e5106a39ead9b46f577bfd82a63dcc330d80ba7edfb",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/math-phase-one/conditioning-light.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "d4175e0e7def15e12edc0058a431ce06c5bb40ff5367459d7810fa673daf6d4b",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/math-phase-one/efficiency-dark.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "89f7acb4933825b1cc798140425bd68f4cf781a753173be645dca330be5703d8",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/math-phase-one/efficiency-light.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "43ec9d5858f056aa0d65a8d89e7ec3c93486f3e817c7922571db814ed7a78c3b",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/math-phase-one/guardrail-dark.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "ffcb49deb54a64294b93a9d6c4f446f45bf63fb866eb5f131a365c4f91977fd1",
+    "actions": [
+      "Removed decorative full-canvas background",
+      "Removed remaining pure heading repeated in caption; all formula/data labels retained"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/math-phase-one/guardrail-light.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "11b7f27383f7f06caae03f0617f1cec0c81b0681c2b7a3c49e8a03f653be232d",
+    "actions": [
+      "Removed decorative full-canvas background",
+      "Removed remaining pure heading repeated in caption; all formula/data labels retained"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/math-phase-one/loss-dark.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "a18f36f55f6f3043c6265cb7a365481242af33a5d7ba8809d69444a8d18f9fa2",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/math-phase-one/loss-light.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "99f46531a5185eb7107073942f378235ce8e8c2b2cd881e39511c23ba7774053",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/math-phase-one/search-dark.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "5921e9a91873656bd948bcb28f1740f8f0769472502e8061f2dfe0f259c203a9",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/math-phase-one/search-light.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "33b00c33b35d0714750130121a7a6f6beb4ad516de50f7304022c8dcf6640378",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/math-phase-one/truth-dark.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "32c373217770c93b5fcc04997d38d0f07b03fa5a0eca8f782afda0b36aa2930e",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/math-phase-one/truth-light.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "d4974f82d3897354c6da6248a7396529553762415f08a30e9e2587a24e46a80e",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/math-phase-three/diffusion-generation-dark.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "cb6a51c624bc55492f526f3447c1faeecf84af783d74857e9fde5a3c63d62f86",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/math-phase-three/diffusion-generation-light.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "127704855bee2f3be0962c0263edfe594807a615490204587697d0289c242236",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/math-phase-three/diffusion-mask-dark.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "0cde6811a6c744621ff977c87bc68b3b55456dafbad7712e014d5f97be9b78c6",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/math-phase-three/diffusion-mask-light.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "a69f671526d0263c1bde0d6ac1598e738d6ec07361d6032e1926eaa655b66ecc",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/math-phase-three/icl-context-dark.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "ea668ad6a9f5372a4a4f2a31e32210362822951be13d3d041f677503001d78ce",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/math-phase-three/icl-context-light.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "774232a9ae9818c6bf8b088b0476208b7a4c18903efab4ff04d84c90ac47603b",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/math-phase-three/icl-posterior-dark.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "65155d2923c1d8d924bbf84d3e656b8f843aaeeb39cca72c95715a25a3f63c2f",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/math-phase-three/icl-posterior-light.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "adeb0472b4071fecaa175c9344d0aab61a443e1e2e2778af18cab28ae87238c9",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/math-phase-three/moe-load-dark.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "2d4c201f250c621f590ff6307664f84a93f9af96da2b561be289c6d82bef456b",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/math-phase-three/moe-load-light.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "15f5ea33ffa666097388d1f30f1279b80b8d2dccf469ab7fbf695e82b56548e2",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/math-phase-three/moe-routing-dark.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "107e5afc565543e227df7a9ab68683e411233d8f98f94e2a7602653171908c34",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/math-phase-three/moe-routing-light.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "52c49033442b026477b7f4d1546f0cea712bbd77ad67d96839f50fec0b299950",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/math-phase-three/ssm-memory-dark.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "f3664205fa115286cbb43f4a7bd3a32f709a14b66897bacce211a895bea39767",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/math-phase-three/ssm-memory-light.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "d579d225ea6f980196b1cb42b9e86d2bf3aac449a157770ab320a08b28995adb",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/math-phase-three/ssm-structure-dark.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "93b1987ce00e158932bad4b74f95ed0bdeca86d4ac358fb711255700100b6687",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/math-phase-three/ssm-structure-light.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "d7f9f15074d3da7766c0c554e68f8437e79cd303abc99ec31d53db6a3ae7320e",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/math-phase-two/policy-clip-dark.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "bd1b4d43027c03daed179f83acf8c42e9d59537595faaf74bb8bc03b54f01db9",
+    "actions": [
+      "Removed decorative full-canvas background",
+      "Removed remaining pure heading repeated in caption; all formula/data labels retained"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/math-phase-two/policy-clip-light.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "d8200db748033f739a78774c1400425ae008fae0604a663d61e9e8691415683f",
+    "actions": [
+      "Removed decorative full-canvas background",
+      "Removed remaining pure heading repeated in caption; all formula/data labels retained"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/math-phase-two/policy-dark.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "901e4a02f800f0a1b1ecc00411942d8dbbe74c728288775c4900a8054baba8fd",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/math-phase-two/policy-light.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "62a5d3e020980dec07cc5a670dfcb8cc1436c6956ac177241c8b0ecf44141b06",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/math-phase-two/preference-dark.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "33b946015e39e36647194f4cf5a4f2502e88c7ea7389d2d654ee78c54db2bf3b",
+    "actions": [
+      "Removed decorative full-canvas background",
+      "Removed remaining pure heading repeated in caption; all formula/data labels retained"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/math-phase-two/preference-light.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "3c9b26e4917b0768d9b74cc07d3a9d4bef816dceea4908fe8761483723206a8a",
+    "actions": [
+      "Removed decorative full-canvas background",
+      "Removed remaining pure heading repeated in caption; all formula/data labels retained"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/math-phase-two/rlvr-dark.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "8ed9b3f086dadc1f5d18cd3e53540dd16ede425de10a69df3a1022610aed6d03",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/math-phase-two/rlvr-light.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "467627ae8f0be4775e51a4ff9df256e952173ffe2af84f79b9f2c4504528f21a",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/math-phase-two/scaling-dark.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "d46affed089e22b504ec84928e6487b876d5a83d4dc812f71847ca9e2dd2942d",
+    "actions": [
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/math-phase-two/scaling-light.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "316863ef1a7c9d7f2dbaa97d7d4aa44a52684ba89575425712de92ba8af252c8",
+    "actions": [
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/math-phase-two/speculation-dark.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "326e879befa7fe0b28ad2315f77d608faa3f14519b5c24be1f6616670e98e355",
+    "actions": [
+      "Removed decorative full-canvas background",
+      "Removed remaining pure heading repeated in caption; all formula/data labels retained"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/math-phase-two/speculation-light.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "0a8a1ec40c758ed225799060cf8738575773e10911df1be3786bcb0901303012",
+    "actions": [
+      "Removed decorative full-canvas background",
+      "Removed remaining pure heading repeated in caption; all formula/data labels retained"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/spec-reference/architecture-dark.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "7bf625df9736d7d14a6e51f062e76c5b2e48f9f94c5611c29c027f02c46d59c7",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/spec-reference/architecture-light.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "191970d59422638156bb4c70a430645e3de76b619f745ff36186915f96f5c489",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/spec-reference/comparison-dark.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "ed048dd6db7261301609994e79762723bb2146c51c0468811d5f0262b0163fa5",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  },
+  {
+    "asset": "/diagrams/spec-reference/comparison-light.svg",
+    "originalCommit": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+    "beforeSha256": "5f178a0188674165892250c7e4a5afd23d52a46912c3433bc404b8015b7b5c51",
+    "actions": [
+      "Removed visible heading duplicated by adjacent caption; SVG title/description retained",
+      "Removed decorative full-canvas background"
+    ],
+    "geometryAndDataPathsUnchanged": true
+  }
+]

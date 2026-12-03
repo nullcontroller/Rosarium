@@ -1,0 +1,26 @@
+[
+  {
+    "file": "public/diagrams/static/foundations--guardrail-models-1-light.svg",
+    "before": "No",
+    "after": "いいえ",
+    "reason": "分岐の意味を保ち、不要な英語表記を解消"
+  },
+  {
+    "file": "public/diagrams/static/foundations--guardrail-models-1-dark.svg",
+    "before": "No",
+    "after": "いいえ",
+    "reason": "分岐の意味を保ち、不要な英語表記を解消"
+  },
+  {
+    "file": "public/diagrams/editorial/foundations--guardrail-models-1-narrow-light.svg",
+    "before": "No",
+    "after": "いいえ",
+    "reason": "分岐の意味を保ち、不要な英語表記を解消"
+  },
+  {
+    "file": "public/diagrams/editorial/foundations--guardrail-models-1-narrow-dark.svg",
+    "before": "No",
+    "after": "いいえ",
+    "reason": "分岐の意味を保ち、不要な英語表記を解消"
+  }
+]

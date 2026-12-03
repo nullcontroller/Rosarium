@@ -6,7 +6,7 @@ title: "コード生成AIの構成と動作原理"
 kind: guide
 section: software-engineering
 status: published
-last_updated: "2026-11-27"
+last_updated: "2026-12-03"
 tags:
   - software-engineering
 published_at: "2026-09-23"
@@ -19,7 +19,7 @@ source:
   topics: []
 publication_date_basis: fallback
 ---
-## コード生成AIの構成と動作原理
+<span id="コード生成aiの構成と動作原理" aria-hidden="true"></span>
 
 > 種別：一般理論・製品構成の概念モデル・設計仮説  
 > 適用対象：コード補完、コード説明、影響分析、Patch生成、Coding Agent  
@@ -29,7 +29,7 @@ publication_date_basis: fallback
 
 例えばAIが存在しないAPIを呼ぶコードを出したとき、生成モデルの誤りと、リポジトリから情報を集める工程の不足を区別したい。本稿の確率式は、検索した条件の下でコードが生成されることを分解するために使う。条件付き確率は「材料がこう与えられた場合」の出力の選ばれやすさであり、[確率モデルの基礎](/foundations/conditional-probability/)で説明している。Toolの実行結果は生成候補と別の観測として扱う。
 
-### このページの結論
+## このページの結論
 
 コード生成AIは、コードの正しさを判定して完成品を返す装置ではありません。
 
@@ -68,7 +68,7 @@ $$
 
 ---
 
-### Modelと製品を分ける
+## Modelと製品を分ける
 
 「コード生成AI」という言葉は、異なる層をまとめて指しています。
 
@@ -88,7 +88,7 @@ Model単体のBenchmark結果から、製品全体のRepository理解、修正�
 
 ---
 
-### 全体構造
+## 全体構造
 
 <figure class="diagram diagram-static">
   <img class="diagram-light" src="/Rosarium/diagrams/static/software-engineering--code-generation-models-1-light.svg" alt="全体構造の構造図" width="643.94921875" height="974" loading="lazy" />
@@ -101,7 +101,7 @@ Repository検索、Build、Test、File更新、本番反映は、ModelのToken�
 
 ---
 
-### 学習時に行っていること
+## 学習時に行っていること
 
 自己回帰型言語Modelは、学習Data中のToken列について、次Tokenの予測誤差を小さくするようParameterを更新します。
 
@@ -133,7 +133,7 @@ Codeを多く含むDataで学習・調整されたModelは、次の統計的規�
 
 ---
 
-### 推論時に行っていること
+## 推論時に行っていること
 
 要求を $R$、選択されたRepository Contextを $Z$、会話・作業履歴を $H$、Tool結果を $O$、生成系列を $Y=(y_1,\ldots,y_T)$とします。
 
@@ -164,7 +164,7 @@ Codeだけが別の確定的推論Engineから生成される、と一般化す�
 
 ---
 
-### CodeがTokenになるとはどういうことか
+## CodeがTokenになるとはどういうことか
 
 Modelは、Source Codeを人間と同じ単位で読んでいるとは限りません。
 
@@ -189,7 +189,7 @@ Token化には次の影響があります。
 
 ---
 
-### 「一般的なCode知識」と「このRepositoryの事実」を分ける
+## 「一般的なCode知識」と「このRepositoryの事実」を分ける
 
 Modelが学習時に獲得した一般的なPatternと、作業対象Repositoryの現在状態は異なります。
 
@@ -207,7 +207,7 @@ Modelの一般知識だけで、非公開Repositoryの現在仕様を知るこ�
 
 ---
 
-### Repository Contextは検索結果である
+## Repository Contextは検索結果である
 
 大規模Repositoryでは、すべてのFileを常にModelへ渡すとは限りません。
 
@@ -251,7 +251,7 @@ $$
 
 ---
 
-### 「Codeを理解する」の意味を限定する
+## 「Codeを理解する」の意味を限定する
 
 Coding AIに「この処理を説明して」と依頼すると、有用な構造説明を返せます。
 
@@ -290,7 +290,7 @@ AIの説明がSource Codeと対応していれば、根拠を確認しやすく�
 
 ---
 
-### Toolを使うと何が変わるか
+## Toolを使うと何が変わるか
 
 言語Model単体は、通常、Textや構造化Dataを出力します。
 
@@ -329,7 +329,7 @@ Toolの結果を誤解する、古い結果を使う、誤った対象へAction�
 
 ---
 
-### Agentは「自律したModel」ではなく制御Loopである
+## Agentは「自律したModel」ではなく制御Loopである
 
 Coding Agent（調査・編集・検証を複数の手順にわたって進める仕組み）は、Modelが単独で継続的に意思を持つ存在として説明する必要はありません。
 
@@ -366,7 +366,7 @@ Agentの能力だけでなく、Loopの終了条件と権限境界が安全性�
 
 ---
 
-### Tool呼出は提案と実行に分ける
+## Tool呼出は提案と実行に分ける
 
 Modelが生成したTool Callを、そのまま実行命令として扱う必要はありません。
 
@@ -391,7 +391,7 @@ Action実行前に、Systemが次を検査します。
 
 ---
 
-### Code領域の誤りをすべてハルシネーションと呼ばない
+## Code領域の誤りをすべてハルシネーションと呼ばない
 
 「AIが間違えた」を一つの言葉でまとめると、改善対象が分からなくなります。
 
@@ -414,7 +414,7 @@ CodeはCompiler、Test、Static Analysis、実行結果など、自然言語よ�
 
 ---
 
-### CompilerとAIは役割が違う
+## CompilerとAIは役割が違う
 
 | 構成要素 | 得意なこと | 保証しないこと |
 |---|---|---|
@@ -432,7 +432,7 @@ CodeはCompiler、Test、Static Analysis、実行結果など、自然言語よ�
 
 ---
 
-### Legacy Systemで重要なのは現在のCodeだけではない
+## Legacy Systemで重要なのは現在のCodeだけではない
 
 Legacy保守では、Source Codeが重要なEvidenceである一方、唯一の仕様とは限りません。
 
@@ -460,7 +460,7 @@ Legacy保守では、AIの最初の役割をCode生成ではなく、Evidence収
 
 ---
 
-### AI出力をEvidence付き成果物にする
+## AI出力をEvidence付き成果物にする
 
 「調べました。問題ありません」という回答では、次工程が検証できません。
 
@@ -501,7 +501,7 @@ status: requires-human-review
 
 ---
 
-### 製品名から能力を固定しない
+## 製品名から能力を固定しない
 
 Coding支援製品は継続的に更新されます。
 
@@ -530,25 +530,25 @@ Coding支援製品は継続的に更新されます。
 
 ---
 
-### 評価は層ごとに行う
+## 評価は層ごとに行う
 
 「Coding AIの正答率」一つでは、失敗原因を特定できません。
 
-#### Context Builder
+### Context Builder
 
 - 関連File Recall
 - 不要File率
 - Symbol・依存関係の取得率
 - 古い版の混入率
 
-#### Model
+### Model
 
 - 説明とEvidenceの対応率
 - Build可能候補率
 - 要求適合率
 - 不明時の停止・追加質問率
 
-#### Tool・Agent
+### Tool・Agent
 
 - Tool Call成功率
 - 誤対象操作率
@@ -556,14 +556,14 @@ Coding支援製品は継続的に更新されます。
 - Loop終了率
 - 状態不整合率
 
-#### Verification
+### Verification
 
 - 欠陥検出率
 - False Accept率
 - False Reject率
 - Review差戻し率
 
-#### 業務成果
+### 業務成果
 
 - 調査時間短縮
 - Review時間
@@ -573,7 +573,7 @@ Coding支援製品は継続的に更新されます。
 
 生成行数やAI利用回数を、最終的な価値指標にしません。
 
-### 生成できることと、持ち続ける価値を分ける
+## 生成できることと、持ち続ける価値を分ける
 
 短時間でコードを生成できても、そのソフトウェアには変更、テスト、運用、移行、廃止が必要です。生成時間が短くなったことだけから、長期的な総費用も下がるとは判断できません。
 
@@ -581,39 +581,39 @@ Coding支援製品は継続的に更新されます。
 
 ---
 
-### よくある誤解
+## よくある誤解
 
-#### Code専用AIはCodeを実行しながら答えている
+### Code専用AIはCodeを実行しながら答えている
 
 言語ModelのToken生成と、外部Toolによる実行は別です。
 
 実行環境が接続されていなければ、BuildやTestを実際に行ったとは限りません。
 
-#### Repositoryを指定すれば全Fileを同時に読んでいる
+### Repositoryを指定すれば全Fileを同時に読んでいる
 
 製品と処理によります。Indexや検索によって関連箇所を選ぶ場合、取得漏れが起こり得ます。
 
-#### Source Codeが根拠だから誤答しない
+### Source Codeが根拠だから誤答しない
 
 取得範囲内の説明は検証しやすくなりますが、検索漏れ、解釈誤り、動的挙動、外部依存は残ります。
 
-#### Toolを使えるAIは自動的に安全である
+### Toolを使えるAIは自動的に安全である
 
 Toolは能力と影響範囲を増やします。権限、承認、停止、監査が必要です。
 
-#### AgentはModelより本質的に別の知能である
+### AgentはModelより本質的に別の知能である
 
 実装によりますが、設計上はModel、状態管理、Tool、制御Loopの組合せとして分解できます。
 
-#### Compilerが通ればAIは正しく理解した
+### Compilerが通ればAIは正しく理解した
 
 Build成功は、要求・互換性・Security・運用上の正しさを保証しません。
 
 ---
 
-### 事実・概念モデル・設計仮説を分ける
+## 事実・概念モデル・設計仮説を分ける
 
-#### 一般理論・公開資料で確認できる事実
+### 一般理論・公開資料で確認できる事実
 
 - TransformerはAttentionを中心とする系列Model Architectureである
 - 自己回帰型言語Modelは条件付きToken分布から系列を生成する
@@ -621,7 +621,7 @@ Build成功は、要求・互換性・Security・運用上の正しさを保証�
 - Repository LevelのCode生成では、関連Codeの検索を組み合わせる研究がある
 - Coding製品にはRepository Context、Tool、Agent機能を持つものがある
 
-#### このページの概念モデル
+### このページの概念モデル
 
 - Coding AIをModel、Context Builder、Tool、State、Permission、Verificationへ分解する
 - Repository Contextを確率変数 $Z$として検索と生成を分ける
@@ -630,7 +630,7 @@ Build成功は、要求・互換性・Security・運用上の正しさを保証�
 
 これらは個別製品の内部実装図ではありません。
 
-#### 設計仮説
+### 設計仮説
 
 - 実務価値はCode生成量より、検証済み変更と調査Evidenceで測るべきである
 - Legacy保守では、生成より先にEvidence収集と影響分析へAIを使う価値が高い場合がある
@@ -641,7 +641,7 @@ Build成功は、要求・互換性・Security・運用上の正しさを保証�
 
 ---
 
-### このページの定義
+## このページの定義
 
 コード生成AIの中核は、Codeの意味を証明するEngineではなく、Contextに条件付けられたToken系列生成Modelです。
 
@@ -668,7 +668,7 @@ $$
 
 ---
 
-### 参考資料
+## 参考資料
 
 - Ashish Vaswani et al., [Attention Is All You Need](https://arxiv.org/abs/1706.03762), NeurIPS 2017
 - Mark Chen et al., [Evaluating Large Language Models Trained on Code](https://arxiv.org/abs/2107.03374), 2021

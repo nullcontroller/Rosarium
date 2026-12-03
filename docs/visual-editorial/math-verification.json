@@ -1,0 +1,56 @@
+{
+  "model": "finite fixed artificial logits (2,1,0), T>0, natural logarithms; not empirical outcomes",
+  "checks": [
+    {
+      "T": 0.5,
+      "probability": [
+        0.8668133321973347,
+        0.11731042782619835,
+        0.015876239976466762
+      ]
+    },
+    {
+      "T": 1,
+      "probability": [
+        0.6652409557748218,
+        0.24472847105479764,
+        0.09003057317038046
+      ]
+    },
+    {
+      "T": 2,
+      "probability": [
+        0.506480391055654,
+        0.3071958857184984,
+        0.1863237232258476
+      ]
+    },
+    {
+      "T": 0.3,
+      "derivative": 1.4056890535611442,
+      "finiteDifference": 1.4056890526942254
+    },
+    {
+      "T": 0.5,
+      "derivative": 1.2687650980519634,
+      "finiteDifference": 1.2687650979725795
+    },
+    {
+      "T": 1,
+      "derivative": 0.4244045446892544,
+      "finiteDifference": 0.4244045447299171
+    },
+    {
+      "T": 2,
+      "derivative": 0.07378797779070208,
+      "finiteDifference": 0.07378797779455937
+    },
+    {
+      "T": 3,
+      "derivative": 0.0233727869772732,
+      "finiteDifference": 0.02337278697250866
+    }
+  ],
+  "normalizationAndOrderPoints": 121,
+  "pass": true
+}

@@ -1,6 +1,8 @@
+import { standaloneIntegrationPlans } from "./standalone-integrations.mjs";
 import { caseIntegrationPlans } from "./case-integrations.mjs";
 /** Approved compatibility URLs. Identity, publication state and article sources are unchanged. */
 export const compatibilityUrls = [
+  ...standaloneIntegrationPlans.map(plan => plan.compatibility),
   caseIntegrationPlans[0].compatibility,
   {
     "from": "/ai-design/applicability/",
@@ -27,7 +29,7 @@ export const compatibilityUrls = [
     "to": "/system-design/#quality",
     "disposition": "他ページへ統合",
     "fragments": {
-      "toc-entry-evaluation-hitl/datasets-and-regression": "/evaluation-hitl/datasets-and-regression/",
+      "toc-entry-evaluation-hitl/datasets-and-regression": "/evaluation-hitl/qa-evaluation/#former-datasets-and-regression",
       "toc-entry-evaluation-hitl/qa-evaluation": "/evaluation-hitl/qa-evaluation/",
       "toc-entry-evaluation-hitl/code-evaluation-acceptance": "/evaluation-hitl/code-evaluation-acceptance/"
     }
@@ -58,13 +60,13 @@ export const compatibilityUrls = [
       "toc-entry-foundations/answer-scope": "/foundations/answer-scope/",
       "toc-entry-foundations/guardrail-models": "/foundations/guardrail-models/",
       "toc-ナレッジ-コンテキスト": "/system-design/#requirements",
-      "toc-entry-knowledge-context/instruction-knowledge-evidence": "/knowledge-context/instruction-knowledge-evidence/",
+      "toc-entry-knowledge-context/instruction-knowledge-evidence": "/knowledge-context/prompt-structure/#former-instruction-knowledge-evidence",
       "toc-entry-knowledge-context/human-and-ai-documentation": "/knowledge-context/human-and-ai-documentation/",
       "toc-entry-knowledge-context/prompt-structure": "/knowledge-context/prompt-structure/",
       "toc-entry-knowledge-context/qa-behavior-constraints": "/knowledge-context/qa-behavior-constraints/",
       "toc-entry-knowledge-context/prompt-failure-modes": "/knowledge-context/prompt-failure-modes/",
       "toc-評価-ヒューマンレビュー": "/system-design/#requirements",
-      "toc-entry-evaluation-hitl/datasets-and-regression": "/evaluation-hitl/datasets-and-regression/",
+      "toc-entry-evaluation-hitl/datasets-and-regression": "/evaluation-hitl/qa-evaluation/#former-datasets-and-regression",
       "toc-entry-evaluation-hitl/qa-evaluation": "/evaluation-hitl/qa-evaluation/",
       "toc-entry-evaluation-hitl/code-evaluation-acceptance": "/evaluation-hitl/code-evaluation-acceptance/",
       "toc-システムアーキテクチャ": "/system-design/#requirements",
@@ -78,7 +80,7 @@ export const compatibilityUrls = [
       "toc-entry-software-engineering/code-maintenance-context": "/software-engineering/code-maintenance-context/",
       "toc-entry-software-engineering/multi-ai-orchestration": "/software-engineering/multi-ai-orchestration/",
       "toc-ライフサイクル-運用": "/system-design/#requirements",
-      "toc-entry-architecture/observability-and-slo": "/architecture/observability-and-slo/",
+      "toc-entry-architecture/observability-and-slo": "/architecture/change-and-reevaluation/#former-observability-and-slo",
       "toc-entry-architecture/change-and-reevaluation": "/architecture/change-and-reevaluation/",
       "toc-entry-knowledge-context/qa-operations": "/knowledge-context/qa-operations/",
       "value-applicability": "/foundations/applicability-and-delegation/",
@@ -98,7 +100,7 @@ export const compatibilityUrls = [
     "to": "/system-design/#knowledge-context",
     "disposition": "他ページへ統合",
     "fragments": {
-      "toc-entry-knowledge-context/instruction-knowledge-evidence": "/knowledge-context/instruction-knowledge-evidence/",
+      "toc-entry-knowledge-context/instruction-knowledge-evidence": "/knowledge-context/prompt-structure/#former-instruction-knowledge-evidence",
       "toc-entry-knowledge-context/human-and-ai-documentation": "/knowledge-context/human-and-ai-documentation/",
       "toc-entry-knowledge-context/prompt-structure": "/knowledge-context/prompt-structure/",
       "toc-entry-knowledge-context/qa-behavior-constraints": "/knowledge-context/qa-behavior-constraints/",
@@ -110,7 +112,7 @@ export const compatibilityUrls = [
     "to": "/system-design/#requirements",
     "disposition": "他ページへ統合",
     "fragments": {
-      "toc-entry-architecture/observability-and-slo": "/architecture/observability-and-slo/",
+      "toc-entry-architecture/observability-and-slo": "/architecture/change-and-reevaluation/#former-observability-and-slo",
       "toc-entry-architecture/change-and-reevaluation": "/architecture/change-and-reevaluation/",
       "toc-entry-knowledge-context/qa-operations": "/knowledge-context/qa-operations/"
     }
@@ -145,9 +147,9 @@ export const compatibilityUrls = [
       "toc-学習-確率-計算の原理を学ぶ": "/ai/#math-principles",
       "toc-entry-foundations/conditional-probability": "/foundations/conditional-probability/",
       "toc-entry-foundations/language-model-loss": "/foundations/language-model-loss/",
-      "toc-entry-foundations/temperature-design": "/foundations/temperature-design/",
+      "toc-entry-foundations/temperature-design": "/foundations/conditional-probability/#former-temperature-design",
       "toc-entry-foundations/attention-information-flow": "/foundations/attention-information-flow/",
-      "toc-entry-foundations/attention-efficiency": "/foundations/attention-efficiency/",
+      "toc-entry-foundations/attention-efficiency": "/foundations/attention-information-flow/#former-attention-efficiency",
       "toc-entry-foundations/mixture-of-experts": "/foundations/mixture-of-experts/",
       "toc-entry-foundations/state-space-sequence-models": "/foundations/state-space-sequence-models/",
       "toc-entry-foundations/in-context-learning": "/foundations/in-context-learning/",
@@ -189,7 +191,7 @@ export const compatibilityUrls = [
       "toc-ai設計": "/system-design/#architecture",
       "toc-entry-architecture/change-and-reevaluation": "/architecture/change-and-reevaluation/",
       "toc-entry-architecture/cost-latency-routing": "/architecture/cost-latency-routing/",
-      "toc-entry-architecture/observability-and-slo": "/architecture/observability-and-slo/",
+      "toc-entry-architecture/observability-and-slo": "/architecture/change-and-reevaluation/#former-observability-and-slo",
       "toc-entry-architecture/prompts-as-interfaces": "/architecture/prompts-as-interfaces/",
       "toc-entry-architecture/reference-architecture": "/architecture/reference-architecture/",
       "toc-entry-architecture/requirements-to-system-method": "/architecture/requirements-to-system-method/",
@@ -270,7 +272,7 @@ export const compatibilityUrls = [
       "dx-theme-articles": "/dx/#continuous-value",
       "toc-entry-essays/ai-essence": "/essays/ai-essence/",
       "toc-entry-essays/from-ai-efficiency-to-value": "/essays/from-ai-efficiency-to-value/",
-      "toc-entry-practices/education-and-capability": "/practices/education-and-capability/",
+      "toc-entry-practices/education-and-capability": "/practices/adoption-governance/#former-education-and-capability",
       "toc-entry-practices/adoption-governance": "/practices/adoption-governance/",
       "toc-entry-essays/trust-in-ai-generated-content": "/essays/trust-in-ai-generated-content/"
     }
@@ -302,7 +304,7 @@ export const compatibilityUrls = [
     "disposition": "他ページへ統合",
     "fragments": {
       "dx-theme-articles": "/planning/#investment",
-      "toc-entry-essays/ai-investment-value-cost-evolution": "/essays/ai-investment-value-cost-evolution/",
+      "toc-entry-essays/ai-investment-value-cost-evolution": "/essays/it-strategy-and-not-building/#former-ai-investment-value-cost-evolution",
       "toc-entry-foundations/applicability-and-delegation": "/foundations/applicability-and-delegation/"
     }
   },
@@ -322,7 +324,7 @@ export const compatibilityUrls = [
       "toc-entry-essays/ai-case-sharing-and-judgment": "/essays/ai-case-sharing-and-judgment/",
       "toc-entry-essays/ai-essence": "/essays/ai-essence/",
       "toc-entry-essays/ai-intellectual-collaboration": "/essays/ai-intellectual-collaboration/",
-      "toc-entry-essays/ai-investment-value-cost-evolution": "/essays/ai-investment-value-cost-evolution/",
+      "toc-entry-essays/ai-investment-value-cost-evolution": "/essays/it-strategy-and-not-building/#former-ai-investment-value-cost-evolution",
       "toc-entry-essays/ai-operation-management-improvement": "/essays/ai-operation-management-improvement/",
       "toc-entry-essays/ai-verification-cost-and-learning": "/essays/ai-verification-cost-and-learning/",
       "toc-entry-essays/from-ai-efficiency-to-value": "/essays/from-ai-efficiency-to-value/",
@@ -351,7 +353,7 @@ export const compatibilityUrls = [
     "fragments": {
       "toc-ai設計": "/system-design/#quality",
       "toc-entry-evaluation-hitl/code-evaluation-acceptance": "/evaluation-hitl/code-evaluation-acceptance/",
-      "toc-entry-evaluation-hitl/datasets-and-regression": "/evaluation-hitl/datasets-and-regression/",
+      "toc-entry-evaluation-hitl/datasets-and-regression": "/evaluation-hitl/qa-evaluation/#former-datasets-and-regression",
       "toc-entry-evaluation-hitl/qa-evaluation": "/evaluation-hitl/qa-evaluation/",
       "toc-entry-evaluation-hitl/responsibility-and-hitl": "/evaluation-hitl/responsibility-and-hitl/"
     }
@@ -381,7 +383,7 @@ export const compatibilityUrls = [
       "toc-entry-foundations/guardrail-models": "/foundations/guardrail-models/",
       "toc-entry-foundations/layered-hallucination-controls": "/foundations/layered-hallucination-controls/",
       "toc-数学": "/sitemap/#choose-domain",
-      "toc-entry-foundations/attention-efficiency": "/foundations/attention-efficiency/",
+      "toc-entry-foundations/attention-efficiency": "/foundations/attention-information-flow/#former-attention-efficiency",
       "toc-entry-foundations/attention-information-flow": "/foundations/attention-information-flow/",
       "toc-entry-foundations/compute-optimal-scaling": "/foundations/compute-optimal-scaling/",
       "toc-entry-foundations/conditional-probability": "/foundations/conditional-probability/",
@@ -395,7 +397,7 @@ export const compatibilityUrls = [
       "toc-entry-foundations/preference-learning-dpo": "/foundations/preference-learning-dpo/",
       "toc-entry-foundations/speculative-decoding": "/foundations/speculative-decoding/",
       "toc-entry-foundations/state-space-sequence-models": "/foundations/state-space-sequence-models/",
-      "toc-entry-foundations/temperature-design": "/foundations/temperature-design/",
+      "toc-entry-foundations/temperature-design": "/foundations/conditional-probability/#former-temperature-design",
       "toc-entry-foundations/test-time-compute-allocation": "/foundations/test-time-compute-allocation/",
       "toc-entry-foundations/transformer-computational-limits": "/foundations/transformer-computational-limits/",
       "toc-entry-foundations/verifiable-reward-reasoning": "/foundations/verifiable-reward-reasoning/",
@@ -410,7 +412,7 @@ export const compatibilityUrls = [
     "fragments": {
       "toc-ai設計": "/system-design/#knowledge-context",
       "toc-entry-knowledge-context/human-and-ai-documentation": "/knowledge-context/human-and-ai-documentation/",
-      "toc-entry-knowledge-context/instruction-knowledge-evidence": "/knowledge-context/instruction-knowledge-evidence/",
+      "toc-entry-knowledge-context/instruction-knowledge-evidence": "/knowledge-context/prompt-structure/#former-instruction-knowledge-evidence",
       "toc-entry-knowledge-context/prompt-failure-modes": "/knowledge-context/prompt-failure-modes/",
       "toc-entry-knowledge-context/prompt-structure": "/knowledge-context/prompt-structure/",
       "toc-entry-knowledge-context/qa-behavior-constraints": "/knowledge-context/qa-behavior-constraints/",
@@ -431,7 +433,7 @@ export const compatibilityUrls = [
   },
   {
     "from": "/practices/ai-education-principles/",
-    "to": "/practices/education-and-capability/",
+    "to": "/practices/adoption-governance/#former-education-and-capability",
     "disposition": "簡素化",
     "fragments": {}
   },
@@ -449,7 +451,7 @@ export const compatibilityUrls = [
       "adoption-questions-heading": "/dx/#practice-adoption",
       "toc-導入-教育-定着": "/dx/#practice-adoption",
       "toc-entry-practices/adoption-governance": "/practices/adoption-governance/",
-      "toc-entry-practices/education-and-capability": "/practices/education-and-capability/",
+      "toc-entry-practices/education-and-capability": "/practices/adoption-governance/#former-education-and-capability",
       "toc-entry-essays/ai-case-sharing-and-judgment": "/essays/ai-case-sharing-and-judgment/",
       "toc-プロンプト-ナレッジ運用": "/dx/#practice-adoption",
       "toc-entry-knowledge-context/prompt-structure": "/knowledge-context/prompt-structure/",
@@ -463,7 +465,7 @@ export const compatibilityUrls = [
       "toc-entry-software-engineering/multi-ai-orchestration": "/software-engineering/multi-ai-orchestration/",
       "toc-entry-essays/it-strategy-and-not-building": "/essays/it-strategy-and-not-building/",
       "toc-評価-ヒューマンレビュー": "/dx/#practice-adoption",
-      "toc-entry-evaluation-hitl/datasets-and-regression": "/evaluation-hitl/datasets-and-regression/",
+      "toc-entry-evaluation-hitl/datasets-and-regression": "/evaluation-hitl/qa-evaluation/#former-datasets-and-regression",
       "toc-entry-evaluation-hitl/responsibility-and-hitl": "/evaluation-hitl/responsibility-and-hitl/"
     }
   },

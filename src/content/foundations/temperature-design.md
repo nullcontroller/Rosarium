@@ -6,7 +6,9 @@ title: "Temperatureの数理原理"
 kind: principle
 section: foundations
 status: published
-last_updated: "2026-11-27"
+lifecycle: retired
+lifecycle_reason: "関連する技術記事へ内容を統合し、旧URLと原稿を保存しています。"
+last_updated: "2026-12-04"
 tags:
   - foundations
 published_at: "2026-09-23"
@@ -18,21 +20,17 @@ source:
   topics: []
 publication_date_basis: fallback
 ---
-## Temperatureの数理原理
+<span id="temperatureの数理原理" aria-hidden="true"></span>
 
-> 種別：生成条件 / 実験設計 / 評価方法
-> 適用対象：文章生成、QAチャット、コード生成、AIエージェント
-> 対象工程：Decoding設定 / 評価 / 運用
-
-同じ言語モデルへ同じ質問をしても、回答の言い回しや内容が変わる場合があります。Temperature（温度）は、次のトークンを選ぶ際の分布を調整する設定値です。学習済みの重みを書き換えず、モデルが今回の文脈で計算したスコアから、各候補の選ばれやすさを変える。
+同じ言語モデルへ同じ質問をしても、回答の言い回しや内容が変わる場合があります。Temperature（温度）は、次のトークンを選ぶ際の分布を調整する設定値です。学習済みの重みを書き換えず、今回の文脈で計算したスコアから、各候補の選ばれやすさを変えます。
 
 例えば「今日は」の次に続く候補が複数あるとき、上位だけへ集中させるか、下位も選びやすくするかを考えます。この違いを、正規化前のスコアであるlogitと、指数を正規化するSoftmaxの式で説明します。サンプリング（Sampling）はその分布から実際の候補を取り出すことであり、確率と一回の生成結果は同じではありません。
 
-本稿では固定したlogitから、候補間の確率比と分布の不確実性を表すエントロピーを導きます。何が変わり、なぜ正しさの保証にはならないかまで確認します。[条件付き確率](/foundations/conditional-probability/)が前提です。Temperatureは創造性や知識量を直接指定する数値ではなく、用途ごとの評価が必要な生成設定です。
+本稿では固定したlogitから、候補間の確率比と分布の不確実性を表すエントロピーを導きます。文章生成、QAチャット、コード生成、AIエージェントの生成条件を比較するために、数理的な性質と実験設計・評価・運用をつなぎます。何が変わり、なぜ正しさの保証にはならないかまで確認します。[条件付き確率](/foundations/conditional-probability/)が前提です。Temperatureは創造性や知識量を直接指定する数値ではなく、用途ごとの評価が必要な生成設定です。
 
 ---
 
-### AIは次のトークンへスコアを与える
+## AIは次のトークンへスコアを与える
 
 言語モデルは、直前までの入力と出力から、次に続く各トークンのスコアを計算します。
 
@@ -62,7 +60,7 @@ Temperatureは、モデルが持つ知識を書き換えるものではありま
 
 ---
 
-### Temperatureは候補の順位ではなく、確率差を変える
+## Temperatureは候補の順位ではなく、確率差を変える
 
 二つのトークン $i,j$ の確率比を取ると、Temperatureの働きが分かります。
 
@@ -84,13 +82,28 @@ $$
 z=(2,1,0)
 $$
 
+<figure class="diagram diagram-static editorial-figure" data-editorial-figure="temperature-probability">
+<div class="editorial-wide">
+<img class="diagram-light" src="/diagrams/editorial/temperature-probability-wide-light.svg" width="680" height="260" alt="人工的な固定logit z=(2,1,0)に対する候補A・B・Cの確率曲線。Tを上げると順位を保ちながら確率差が縮まる。" loading="lazy" decoding="async" />
+<img class="diagram-dark" src="/diagrams/editorial/temperature-probability-wide-dark.svg" width="680" height="260" alt="人工的な固定logit z=(2,1,0)に対する候補A・B・Cの確率曲線。Tを上げると順位を保ちながら確率差が縮まる。" loading="lazy" decoding="async" />
+</div>
+<div class="editorial-narrow">
+<img class="diagram-light" src="/diagrams/editorial/temperature-probability-narrow-light.svg" width="300" height="238" alt="人工的な固定logit z=(2,1,0)に対する候補A・B・Cの確率曲線。Tを上げると順位を保ちながら確率差が縮まる。" loading="lazy" decoding="async" />
+<img class="diagram-dark" src="/diagrams/editorial/temperature-probability-narrow-dark.svg" width="300" height="238" alt="人工的な固定logit z=(2,1,0)に対する候補A・B・Cの確率曲線。Tを上げると順位を保ちながら確率差が縮まる。" loading="lazy" decoding="async" />
+</div>
+<figcaption>固定logitでの確率の変化。下の表は同じ人工例の代表値です。</figcaption></figure>
+
 softmax後の確率は、およそ次のようになります。
 
-| Temperature | 候補A | 候補B | 候補C |
+<div class="editorial-value-table">
+
+| $T$ | 候補A | 候補B | 候補C |
 | ---: | ---: | ---: | ---: |
 | 0.5 | 86.7% | 11.7% | 1.6% |
 | 1.0 | 66.5% | 24.5% | 9.0% |
 | 2.0 | 50.6% | 30.7% | 18.6% |
+
+</div>
 
 候補の順位は変わっていません。
 
@@ -98,7 +111,7 @@ softmax後の確率は、およそ次のようになります。
 
 ---
 
-### エントロピーで分布の広がりを見る
+## エントロピーで分布の広がりを見る
 
 期待値は候補ごとの値を確率で重み付けした平均、分散はその平均からのずれの二乗の期待値です。後の $\operatorname{Var}_{p(T)}(z)$ は、その一位置の候補logitのばらつきを、生成確率で重み付けした量です。回答間の事実性のばらつきとは別の定義です。
 
@@ -155,15 +168,20 @@ $$
 
 ---
 
-図1は、固定logitの人工例に対するエントロピーの変化を示します。
+固定した同じlogitの例について、式から計算したエントロピーの変化を確認します。
 
-<figure class="diagram diagram-static">
-  <img class="diagram-light" src="/diagrams/math-phase-one/temperature-light.svg" alt="固定logitから分布を作り、平均と分散を通じてエントロピーの微分を導く" width="480" height="480" loading="lazy" />
-  <img class="diagram-dark" src="/diagrams/math-phase-one/temperature-dark.svg" alt="固定logitから分布を作り、平均と分散を通じてエントロピーの微分を導く" width="480" height="480" loading="lazy" />
-  <figcaption>図1 固定logitでの温度とエントロピー。固定logitから分布を作り、平均と分散を通じてエントロピーの微分を導く。式との対応を示す模式図であり、実測したモデル性能ではない。</figcaption>
-</figure>
+<figure class="diagram diagram-static editorial-figure" data-editorial-figure="temperature-entropy">
+<div class="editorial-wide">
+<img class="diagram-light" src="/diagrams/editorial/temperature-entropy-wide-light.svg" width="680" height="260" alt="固定logit z=(2,1,0)を用い、T=0.2から3までのエントロピーを自然対数で計算した曲線。" loading="lazy" decoding="async" />
+<img class="diagram-dark" src="/diagrams/editorial/temperature-entropy-wide-dark.svg" width="680" height="260" alt="固定logit z=(2,1,0)を用い、T=0.2から3までのエントロピーを自然対数で計算した曲線。" loading="lazy" decoding="async" />
+</div>
+<div class="editorial-narrow">
+<img class="diagram-light" src="/diagrams/editorial/temperature-entropy-narrow-light.svg" width="300" height="238" alt="固定logit z=(2,1,0)を用い、T=0.2から3までのエントロピーを自然対数で計算した曲線。" loading="lazy" decoding="async" />
+<img class="diagram-dark" src="/diagrams/editorial/temperature-entropy-narrow-dark.svg" width="300" height="238" alt="固定logit z=(2,1,0)を用い、T=0.2から3までのエントロピーを自然対数で計算した曲線。" loading="lazy" decoding="async" />
+</div>
+<figcaption>H(T)の計算例。固定logit・T>0・自然対数という導出の条件に対応します。</figcaption></figure>
 
-### 文章全体では、小さな差が連鎖する
+## 文章全体では、小さな差が連鎖する
 
 出力列を $Y=(y_1,y_2,\ldots,y_n)$ とします。
 
@@ -180,17 +198,7 @@ $$
 
 結果として、初期の小さな差が、文章後半で大きな差になる場合があります。
 
-```text
-同じ入力
-  ↓
-序盤で異なるトークンを選択
-  ↓
-以後のContextが変わる
-  ↓
-次の確率分布も変わる
-  ↓
-異なる文章へ分岐する
-```
+同じ入力でも、序盤で別のトークンが選ばれると以後のContextが変わり、次の確率分布も変わります。この連鎖が、異なる文章への分岐につながります。
 
 Temperatureが高いほど、こうした分岐が起きる機会は増えやすくなります。
 
@@ -198,7 +206,7 @@ Temperatureが高いほど、こうした分岐が起きる機会は増えやす
 
 ---
 
-### 低Temperatureは正しさを保証しない
+## 低Temperatureは正しさを保証しない
 
 ここは最も誤解されやすい点です。
 
@@ -238,7 +246,7 @@ Temperatureはハルシネーション対策の一要素にはなり得ますが
 
 ---
 
-### 低Temperatureと再現性も同じではない
+## 低Temperatureと再現性も同じではない
 
 Temperatureを低くすると、同じ入力から同じ候補が選ばれやすくなります。
 
@@ -271,11 +279,11 @@ Tool結果
 
 ---
 
-### top-k、top-pとは役割が異なる
+## top-k、top-pとは役割が異なる
 
 Temperature以外にも、サンプリング候補を制御する設定があります。
 
-#### top-k
+### top-k
 
 確率上位 $k$ 個だけを候補として残します。
 
@@ -285,7 +293,7 @@ S_k
 \operatorname{TopK}\{p_i\}
 $$
 
-#### top-p
+### top-p
 
 確率の累積値が閾値 $\rho$ 以上になる最小の上位集合を残します。
 
@@ -297,7 +305,7 @@ $$
 
 ここでは閾値を $0<\rho\le1$ とし、同確率の順位は固定した規則で決めます。集合を残した後は $q_i=p_i\mathbf1[i\in S_\rho]/\sum_{j\in S_\rho}p_j$ と再正規化します。例えば $T=1$ の三候補に $\rho=0.8$ を使えば、上位2候補を残し、約 $(0.731059,0.268941,0)$ になります。softmaxだけのエントロピー微分式を、この切詰め処理後へ無条件に適用しません。
 
-#### Temperature
+### Temperature
 
 候補を直接削除するのではなく、候補間の相対確率を変えます。
 
@@ -313,7 +321,7 @@ $$
 
 ---
 
-### 用途別の数値は、推奨値ではなく初期仮説とする
+## 用途別の数値は、推奨値ではなく初期仮説とする
 
 「QAなら0.1、解説なら0.5、創作なら0.8」のような表は分かりやすい反面、誤解も生みます。
 
@@ -354,7 +362,7 @@ QAでは正確性とリスクの重みを大きくし、発想では多様性の
 
 ---
 
-### Temperatureは単独で評価しない
+## Temperatureは単独で評価しない
 
 Temperatureを比較するときは、他の条件を固定します。
 
@@ -385,7 +393,7 @@ Temperatureを比較するときは、他の条件を固定します。
 
 ---
 
-### 実務での設計順序
+## 実務での設計順序
 
 Temperatureは、AIシステム設計の最後に近い調整項目です。
 
@@ -406,7 +414,7 @@ Temperatureは、AIシステム設計の最後に近い調整項目です。
 
 ---
 
-### 結論
+## 結論
 
 Temperatureは、AIの賢さ、安全性、創造性を直接指定する値ではありません。
 
@@ -428,7 +436,7 @@ Temperatureは、AIの賢さ、安全性、創造性を直接指定する値で�
 
 用語の別名や定義を確認するときは、<a href="/reference/glossary/#temperature" data-reference-page>Temperatureの定義</a>を参照できます。本文の数式は、各節で示した記号と成立条件に従って読みます。
 
-### 参考資料
+## 参考資料
 
 - Geoffrey Hinton, Oriol Vinyals, Jeff Dean, [Distilling the Knowledge in a Neural Network](https://arxiv.org/abs/1503.02531), 2015
 - Ari Holtzman et al., [The Curious Case of Neural Text Degeneration](https://arxiv.org/abs/1904.09751), ICLR 2020

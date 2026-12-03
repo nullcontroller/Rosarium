@@ -6,7 +6,7 @@ kind: case
 section: cases
 status: published
 published_at: "2026-10-29"
-last_updated: "2026-11-26"
+last_updated: "2026-12-03"
 updated_at: "2026-10-29"
 entry_points:
   - ai
@@ -89,17 +89,9 @@ order: 7
 
 原資料の記録では改善が検証されている。2人日が私自身の稼働工数であることは著者の確認による。これは、残存リークの調査開始から担当者による修正後の効果確認までの対応について、私が稼働した工数である。関係担当者の修正・検証工数や待ち時間を含む経過期間は、この数値からは分からない。最終修正の正確な差分、測定したメモリ量、反復回数や観測期間の全条件も公開資料からは示せないため、全環境での無欠陥や一定割合のリーク削減を主張しない。
 
-図12は、先行するクラッシュ調査と残存リークの対応を、判断が変わった順序に沿って示す。図の長さは期間・工数に比例しない。各作業の開始時刻・終了時刻・所要時間は補わず、1日目・2日目への割当ても行っていない。
+<span id="investigation-figure-12" aria-hidden="true"></span>
 
-<figure class="diagram diagram-static" id="investigation-figure-12" aria-label="図12 観測・仮説・判断・検証の順序">
-  <a class="diagram-light" href="/diagrams/investigation/timeline-light.svg" aria-label="図12を拡大して表示">
-    <img class="diagram-light" src="/diagrams/investigation/timeline-light.svg" alt="先行調査では修正後も現象が残った結果を受けて方針を変更し、残存リークでは候補の採否と担当者の検証を経て解決した。著者の稼働工数は2人日であり、図は経過日数を表さない。" width="480" height="1780" />
-  </a>
-  <a class="diagram-dark" href="/diagrams/investigation/timeline-dark.svg" aria-label="図12をDark配色で拡大して表示">
-    <img class="diagram-dark" src="/diagrams/investigation/timeline-dark.svg" alt="先行調査では修正後も現象が残った結果を受けて方針を変更し、残存リークでは候補の採否と担当者の検証を経て解決した。著者の稼働工数は2人日であり、図は経過日数を表さない。" width="480" height="1780" />
-  </a>
-  <figcaption>図12　観測・仮説・判断・検証の順序。先行調査では修正後も現象が残った結果を受けて方針を変更し、残存リークでは候補の採否と担当者の検証を経て解決した。著者の稼働工数は2人日であり、図は経過日数を表さない。 図を選択すると拡大できる。</figcaption>
-</figure>
+
 
 修正案の採否と効果確認は、[コード生成AIの評価と採用設計](/evaluation-hitl/code-evaluation-acceptance/)でも扱っている。自分が検証できる範囲を絞り、根拠を確認して引き継ぐことが、担当者の修正・検証へつながった。
 

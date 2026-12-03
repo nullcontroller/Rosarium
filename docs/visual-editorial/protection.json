@@ -1,0 +1,25 @@
+{
+  "sources": [
+    {
+      "source": "src/content/essays/rethink-work-before-ai.md",
+      "metadataExceptLastUpdatedPreserved": true,
+      "displayMathPreserved": true,
+      "displayMathCount": 0
+    },
+    {
+      "source": "src/content/foundations/temperature-design.md",
+      "metadataExceptLastUpdatedPreserved": true,
+      "displayMathPreserved": true,
+      "displayMathCount": 14
+    },
+    {
+      "source": "src/content/cases/asset-management-app-a-architecture/architecture.md",
+      "metadataExceptLastUpdatedPreserved": true,
+      "displayMathPreserved": true,
+      "displayMathCount": 0
+    }
+  ],
+  "unselectedArticlesUnchanged": true,
+  "dependencyAndReferenceSourcesUnchanged": true,
+  "limits": "Editorial accuracy reviewed by reading; browser tests do not establish author acceptance."
+}

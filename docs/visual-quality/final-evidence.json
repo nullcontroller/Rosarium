@@ -1,0 +1,142 @@
+{
+  "snapshot": "normal-site-r29 / staging-site-r29",
+  "base": "4387eae701921f41cc55e3e293960ae4ab637ceb",
+  "branch": "codex/visual-quality-20261203",
+  "production": false,
+  "normal": {
+    "renderConditions": 900,
+    "renderFailures": 0,
+    "pixelIdenticalToPreviouslyViewed": 895,
+    "differences": [
+      {
+        "file": "cases--ai-technical-investigation--memory-leak-investigation-0-1440-light.png",
+        "normal": "diagrams-r17/cases--ai-technical-investigation--memory-leak-investigation-0-1440-light.png",
+        "latestNormal": "diagrams-r29/cases--ai-technical-investigation--memory-leak-investigation-0-1440-light.png",
+        "sameDimensions": true,
+        "pixelIdentical": false,
+        "normalHash": "edba5b8120b341bfe02c5388b1aeb81079f93df16e5700e9167635fa6fef85ed",
+        "latestNormalHash": "9ada3f67c197dc35cd4c4ca6ec7ce5393cb1025d358c127e1521f6c21404c105",
+        "differingPixels": 4,
+        "differenceBounds": [
+          563,
+          188,
+          563,
+          191
+        ],
+        "manualReview": "画像を実表示して文字・経路・図説を再確認。差は画素数として記録し、一致判定は変更しない"
+      },
+      {
+        "file": "cases--specification-debt-review-0-320-light.png",
+        "normal": "diagrams-r20/cases--specification-debt-review-0-320-light.png",
+        "latestNormal": "diagrams-r29/cases--specification-debt-review-0-320-light.png",
+        "sameDimensions": true,
+        "pixelIdentical": false,
+        "normalHash": "a86772aff0975ebb9bebe4fd4589d8eb6b4011717a6121af030e6fc7cd19b1cc",
+        "latestNormalHash": "2680380517f59f81cf6566f6e996988f14a4f57f2a904ba0be5b857a5734b4c6",
+        "differingPixels": 2,
+        "differenceBounds": [
+          143,
+          265,
+          155,
+          930
+        ],
+        "manualReview": "画像を実表示して文字・経路・図説を再確認。差は画素数として記録し、一致判定は変更しない"
+      },
+      {
+        "file": "cases--system-understanding--visualizing-process-flows-0-1440-light.png",
+        "normal": "diagrams-r17/cases--system-understanding--visualizing-process-flows-0-1440-light.png",
+        "latestNormal": "diagrams-r29/cases--system-understanding--visualizing-process-flows-0-1440-light.png",
+        "sameDimensions": true,
+        "pixelIdentical": false,
+        "normalHash": "ac0571dc180c25a7867aa4329707a5be07b422db43e824c093eab6fa4bb8f4ad",
+        "latestNormalHash": "2e0bd3efe6b313a141dddccedcfc6066399a17b151aaa2465424481267484f74",
+        "differingPixels": 62,
+        "differenceBounds": [
+          1,
+          42,
+          694,
+          894
+        ],
+        "manualReview": "画像を実表示して文字・経路・図説を再確認。差は画素数として記録し、一致判定は変更しない"
+      },
+      {
+        "file": "foundations--compute-optimal-scaling-1-320-dark.png",
+        "normal": "diagrams-r17/foundations--compute-optimal-scaling-1-320-dark.png",
+        "latestNormal": "diagrams-r29/foundations--compute-optimal-scaling-1-320-dark.png",
+        "sameDimensions": true,
+        "pixelIdentical": false,
+        "normalHash": "7a77cdb656f18c86b23bc4027501746ca399ac5dfa2631a6540bc1ec248ac01a",
+        "latestNormalHash": "2f534a83d80e0ea25602e58b14bb9338df4766ba7bc3566a58389ebc11f54225",
+        "differingPixels": 1,
+        "differenceBounds": [
+          215,
+          97,
+          215,
+          97
+        ],
+        "manualReview": "画像を実表示して文字・経路・図説を再確認。差は画素数として記録し、一致判定は変更しない"
+      },
+      {
+        "file": "foundations--compute-optimal-scaling-1-320-light.png",
+        "normal": "diagrams-r17/foundations--compute-optimal-scaling-1-320-light.png",
+        "latestNormal": "diagrams-r29/foundations--compute-optimal-scaling-1-320-light.png",
+        "sameDimensions": true,
+        "pixelIdentical": false,
+        "normalHash": "3aff1c4931ee20b5e343d5eade9060095a0c3e91a238972d2a8aa445c0bc034f",
+        "latestNormalHash": "2d8b31e36078bd0d758c16e7607348ea9258eea1a135d21a4a0330052d81b239",
+        "differingPixels": 1,
+        "differenceBounds": [
+          134,
+          264,
+          134,
+          264
+        ],
+        "manualReview": "画像を実表示して文字・経路・図説を再確認。差は画素数として記録し、一致判定は変更しない"
+      }
+    ]
+  },
+  "noJavaScript": {
+    "snapshot": "normal-site-r26; R29は全149 main HTML同一、通常図の再描画を実施",
+    "renderConditions": 900,
+    "pixelIdentical": 898,
+    "manualDifferenceCount": 2,
+    "differingPixelsTotal": 3
+  },
+  "panel": {
+    "snapshot": "normal-site-r26; 変更後はR29で機能回帰6条件確認",
+    "desktopFigureConditions": 300,
+    "pixelIdentical": 300,
+    "mobile": "記事を覆う既存モード。共通パネルの6条件を実表示で確認。"
+  },
+  "enlarged": {
+    "snapshot": "normal-site-r29",
+    "blocks": 20,
+    "conditions": 120,
+    "failures": 0,
+    "minMathFontPx": 13.0719,
+    "annotationsUnchanged": true,
+    "manualSheets": 6,
+    "resizeWithinMode": "全120条件で確認",
+    "crossBreakpoint": {
+      "pass": true,
+      "scope": "Existing desktop/mobile mode transition closes and relocates panel and detail; menu reopening and subsequent enlargement remain operable. No user data edited."
+    }
+  },
+  "manualMethod": "通常表示の全図・記事全体を目視。画素が一致する補助状態は同じ画像の目視所見を適用し、相違は再目視。全ての重複描画を別々に見直したとは報告しない。目視の代わりに境界検査だけで編集品質を判定しない。",
+  "unverified": [
+    "Android/iOS実機",
+    "Safari/Firefox",
+    "スクリーンリーダー実操作",
+    "フィールドCore Web Vitals",
+    "低速実回線"
+  ],
+  "gitVersionEvidence": "レビューZIP changes/version.jsonに確定SHAを記録",
+  "cacheTour": {
+    "snapshot": "normal-site-r29",
+    "visited": 149,
+    "maxEntries": 239,
+    "maxBytes": 12229143,
+    "pass": true,
+    "bookmarksPreserved": true
+  }
+}

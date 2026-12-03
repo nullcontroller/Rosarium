@@ -1188,11 +1188,11 @@ blockquote {
   padding-bottom: 0.6rem;
 }
 .diagram {
-  margin: 1.8rem 0;
+  margin: 1.35rem 0;
   max-width: 100%;
   overflow: auto;
-  border: 1px solid var(--line);
-  padding: 1rem;
+  border: 0;
+  padding: 0;
 }
 .diagram-static { text-align: center; }
 .diagram-static img { display: block; max-width: 100%; height: auto; margin: 0 auto; }

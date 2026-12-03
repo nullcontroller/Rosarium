@@ -119,7 +119,10 @@ import { url, referenceTitle } from "../lib/site";
   });
   const observer = new ResizeObserver(scheduleFit);
   observer.observe(panel.querySelector(".reference-panel-scroll")!);
-  window.addEventListener("resize", applyPreferences);
+  window.addEventListener("resize", () => {
+    applyPreferences();
+    if (detail.open) fitReferenceMath(detailContent);
+  });
   document.fonts.ready.then(scheduleFit);
   detail.querySelector("[data-reference-detail-close]")!.addEventListener("click", () => detail.close());
   detail.addEventListener("close", () => { detailContent.replaceChildren(); detailOpener?.focus(); });
@@ -129,7 +132,10 @@ import { url, referenceTitle } from "../lib/site";
     prefixIdentifiers(clone, "reference-detail-");
     clone.removeAttribute("tabindex"); clone.removeAttribute("role");
     clone.querySelectorAll<HTMLElement>(".katex").forEach(math => math.style.removeProperty("font-size"));
+    detailContent.style.removeProperty("width");
     detailContent.replaceChildren(clone); detail.showModal();
+    detailContent.style.width = `${Math.ceil(Math.max(clone.scrollWidth, clone.getBoundingClientRect().width)) + 16}px`;
+    fitReferenceMath(detailContent);
   }
   function prepareFigures(body: HTMLElement) {
     body.querySelectorAll<HTMLElement>(".katex-display, svg, img").forEach(element => {
@@ -158,7 +164,7 @@ import { url, referenceTitle } from "../lib/site";
     analytics.gtag("event", name, { page_path: location.pathname, content_type: contentType, ...(termId ? { term_id: termId } : {}) });
   }
   function triggers() {
-    return [...document.querySelectorAll<HTMLAnchorElement>('a[href]')].filter((link) => !link.hasAttribute("data-reference-page") &&
+    return [...document.querySelectorAll<HTMLAnchorElement>('a[href]')].filter((link) => link instanceof HTMLAnchorElement && !link.hasAttribute("data-reference-page") &&
       isReferencePath(link.pathname) && link.origin === location.origin);
   }
   function syncTriggers(open: boolean) {
@@ -356,7 +362,7 @@ import { url, referenceTitle } from "../lib/site";
 .reference-resize-handle { display: none; }
 .reference-detail { max-width: calc(100vw - 2rem); max-height: calc(100dvh - 2rem); color: var(--ink); background: var(--surface); border: 1px solid var(--line); padding: 1rem; }
 .reference-detail::backdrop { background: #0008; }
-.reference-detail [data-reference-detail-content] { overflow: auto; max-width: 85vw; }
+.reference-detail [data-reference-detail-content] { overflow: auto; max-width: min(85vw, calc(100vw - 4rem - 2px)); }
 
 .reference-panel :is(.katex-display,svg,img)[role="button"] { cursor: zoom-in; }
 

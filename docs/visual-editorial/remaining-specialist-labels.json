@@ -1,0 +1,290 @@
+[
+  {
+    "file": "public/diagrams/investigation/architecture-light.svg",
+    "labels": [
+      "OSS｜通信ライブラリ"
+    ]
+  },
+  {
+    "file": "public/diagrams/investigation/architecture-dark.svg",
+    "labels": [
+      "OSS｜通信ライブラリ"
+    ]
+  },
+  {
+    "file": "public/diagrams/investigation/swimlanes-light.svg",
+    "labels": [
+      "OSS更新と既存実装の"
+    ]
+  },
+  {
+    "file": "public/diagrams/investigation/swimlanes-dark.svg",
+    "labels": [
+      "OSS更新と既存実装の"
+    ]
+  },
+  {
+    "file": "public/diagrams/investigation/variable-management-light.svg",
+    "labels": [
+      "更新前のOSS",
+      "更新後のOSS"
+    ]
+  },
+  {
+    "file": "public/diagrams/investigation/variable-management-dark.svg",
+    "labels": [
+      "更新前のOSS",
+      "更新後のOSS"
+    ]
+  },
+  {
+    "file": "public/diagrams/investigation/version-diff-light.svg",
+    "labels": [
+      "正常条件のOSS版",
+      "異常条件のOSS版",
+      "OSS更新・対象処理との対応を優先"
+    ]
+  },
+  {
+    "file": "public/diagrams/investigation/version-diff-dark.svg",
+    "labels": [
+      "正常条件のOSS版",
+      "異常条件のOSS版",
+      "OSS更新・対象処理との対応を優先"
+    ]
+  },
+  {
+    "file": "public/diagrams/asset-management-app-a-architecture/monthly-backup-light.svg",
+    "labels": [
+      "外付けHDDへ保存"
+    ]
+  },
+  {
+    "file": "public/diagrams/asset-management-app-a-architecture/monthly-backup-dark.svg",
+    "labels": [
+      "外付けHDDへ保存"
+    ]
+  },
+  {
+    "file": "public/diagrams/ai-development-management/bottleneck-light.svg",
+    "labels": [
+      "ChatGPT：要求・指示・レビュー",
+      "Codex：実装・テスト・修正"
+    ]
+  },
+  {
+    "file": "public/diagrams/ai-development-management/bottleneck-dark.svg",
+    "labels": [
+      "ChatGPT：要求・指示・レビュー",
+      "Codex：実装・テスト・修正"
+    ]
+  },
+  {
+    "file": "public/diagrams/asset-management-app-a-architecture/development-cycle-light.svg",
+    "labels": [
+      "ChatGPT",
+      "Codex",
+      "レビューZIP",
+      "ChatGPT：改善判断・修正指示"
+    ]
+  },
+  {
+    "file": "public/diagrams/asset-management-app-a-architecture/development-cycle-dark.svg",
+    "labels": [
+      "ChatGPT",
+      "Codex",
+      "レビューZIP",
+      "ChatGPT：改善判断・修正指示"
+    ]
+  },
+  {
+    "file": "public/diagrams/spec-reference/comparison-light.svg",
+    "labels": [
+      "方式選定時の構造比較。個別提供とPython統合は不採用、リポジトリ参照を採用。図中の文書数に実数の意味はない。",
+      "方式2｜Python統合【不採用】",
+      "Pythonによる統合",
+      "Markdown文書"
+    ]
+  },
+  {
+    "file": "public/diagrams/spec-reference/comparison-dark.svg",
+    "labels": [
+      "方式選定時の構造比較。個別提供とPython統合は不採用、リポジトリ参照を採用。図中の文書数に実数の意味はない。",
+      "方式2｜Python統合【不採用】",
+      "Pythonによる統合",
+      "Markdown文書"
+    ]
+  },
+  {
+    "file": "public/diagrams/spec-reference/architecture-light.svg",
+    "labels": [
+      "ファイル単位のMarkdown"
+    ]
+  },
+  {
+    "file": "public/diagrams/spec-reference/architecture-dark.svg",
+    "labels": [
+      "ファイル単位のMarkdown"
+    ]
+  },
+  {
+    "file": "public/diagrams/static/foundations--ai-business-design--asking-versus-delegating-1-light.svg",
+    "labels": [
+      "RAG・ツール・人から追加"
+    ]
+  },
+  {
+    "file": "public/diagrams/static/foundations--ai-business-design--asking-versus-delegating-1-dark.svg",
+    "labels": [
+      "RAG・ツール・人から追加"
+    ]
+  },
+  {
+    "file": "public/diagrams/math-phase-one/attention-light.svg",
+    "labels": [
+      "入力 X → Q・K・V。Q と K → スコア・マスク。行ごとの softmax → 重み。重み × V → 位置ごとの出力",
+      "行ごとの softmax → 重み"
+    ]
+  },
+  {
+    "file": "public/diagrams/math-phase-one/attention-dark.svg",
+    "labels": [
+      "入力 X → Q・K・V。Q と K → スコア・マスク。行ごとの softmax → 重み。重み × V → 位置ごとの出力",
+      "行ごとの softmax → 重み"
+    ]
+  },
+  {
+    "file": "public/diagrams/math-phase-four/interpretation-flow-light.svg",
+    "labels": [
+      "SAEで表現を近似する"
+    ]
+  },
+  {
+    "file": "public/diagrams/math-phase-four/interpretation-flow-dark.svg",
+    "labels": [
+      "SAEで表現を近似する"
+    ]
+  },
+  {
+    "file": "public/diagrams/math-phase-three/moe-routing-light.svg",
+    "labels": [
+      "共通のFFNと選択したエキスパート",
+      "密な層：共通のFFN",
+      "全トークン → 同じFFN → 出力",
+      "MoE：一部のエキスパートを選ぶ"
+    ]
+  },
+  {
+    "file": "public/diagrams/math-phase-three/moe-routing-dark.svg",
+    "labels": [
+      "共通のFFNと選択したエキスパート",
+      "密な層：共通のFFN",
+      "全トークン → 同じFFN → 出力",
+      "MoE：一部のエキスパートを選ぶ"
+    ]
+  },
+  {
+    "file": "public/diagrams/math-phase-two/policy-light.svg",
+    "labels": [
+      "対数確率の勾配 ∇ log π と掛ける"
+    ]
+  },
+  {
+    "file": "public/diagrams/math-phase-two/policy-dark.svg",
+    "labels": [
+      "対数確率の勾配 ∇ log π と掛ける"
+    ]
+  },
+  {
+    "file": "public/diagrams/math-phase-two/policy-clip-light.svg",
+    "labels": [
+      "PPOの正負の優位性とクリップ"
+    ]
+  },
+  {
+    "file": "public/diagrams/math-phase-two/policy-clip-dark.svg",
+    "labels": [
+      "PPOの正負の優位性とクリップ"
+    ]
+  },
+  {
+    "file": "public/diagrams/math-phase-two/preference-light.svg",
+    "labels": [
+      "RLHFとDPOの構造",
+      "RLHF",
+      "DPO"
+    ]
+  },
+  {
+    "file": "public/diagrams/math-phase-two/preference-dark.svg",
+    "labels": [
+      "RLHFとDPOの構造",
+      "RLHF",
+      "DPO"
+    ]
+  },
+  {
+    "file": "public/diagrams/math-phase-two/speculation-light.svg",
+    "labels": [
+      "a(x) = min(1, p(x) / q(x))"
+    ]
+  },
+  {
+    "file": "public/diagrams/math-phase-two/speculation-dark.svg",
+    "labels": [
+      "a(x) = min(1, p(x) / q(x))"
+    ]
+  },
+  {
+    "file": "public/diagrams/math-phase-three/ssm-structure-light.svg",
+    "labels": [
+      "SSM：状態を更新",
+      "LTIなら固定の核へ展開できる"
+    ]
+  },
+  {
+    "file": "public/diagrams/math-phase-three/ssm-structure-dark.svg",
+    "labels": [
+      "SSM：状態を更新",
+      "LTIなら固定の核へ展開できる"
+    ]
+  },
+  {
+    "file": "public/diagrams/math-phase-four/state-composition-light.svg",
+    "labels": [
+      "初期状態 0 ／ 入力 abba",
+      "深さ O(log n) ／ 総演算 O(n)"
+    ]
+  },
+  {
+    "file": "public/diagrams/math-phase-four/state-composition-dark.svg",
+    "labels": [
+      "初期状態 0 ／ 入力 abba",
+      "深さ O(log n) ／ 総演算 O(n)"
+    ]
+  },
+  {
+    "file": "public/diagrams/static/knowledge-context--prompt-structure-1-light.svg",
+    "labels": [
+      "LLM"
+    ]
+  },
+  {
+    "file": "public/diagrams/static/knowledge-context--prompt-structure-1-dark.svg",
+    "labels": [
+      "LLM"
+    ]
+  },
+  {
+    "file": "public/diagrams/static/knowledge-context--qa-behavior-constraints-1-light.svg",
+    "labels": [
+      "LLMが回答・行動候補を生成"
+    ]
+  },
+  {
+    "file": "public/diagrams/static/knowledge-context--qa-behavior-constraints-1-dark.svg",
+    "labels": [
+      "LLMが回答・行動候補を生成"
+    ]
+  }
+]

@@ -9,7 +9,7 @@ const parse=text=>({data:YAML.parse(text.split('---')[1]),body:text.split('---')
 test('one existing Case has nine ordered chapters and preserves old publication dates and retired URLs',()=>{
  const chapters=slugs.map(slug=>parse(read(slug)).data);
  assert.deepEqual(chapters.map(e=>e.order),[1,2,3,4,5,6,7,8,9]);
- chapters.forEach((e,i)=>{assert(e.title.startsWith(String(i+1).padStart(2,'0')+'. '));assert.equal(e.series,'ai-technical-investigation');assert.equal(e.last_updated,['findings-and-evaluation','reusable-method'].includes(slugs[i])?'2026-11-27':'2026-11-26');});
+ chapters.forEach((e,i)=>{assert(e.title.startsWith(String(i+1).padStart(2,'0')+'. '));assert.equal(e.series,'ai-technical-investigation');assert.equal(e.last_updated,['crash-resolution','memory-leak-investigation','reusable-method'].includes(slugs[i])?'2026-12-03':['findings-and-evaluation'].includes(slugs[i])?'2026-11-27':'2026-11-26');});
  for(const slug of ['background','initial-investigation','shared-library-investigation','crash-resolution','memory-leak-investigation'])assert.equal(parse(read(slug)).data.published_at,'2026-10-29');
  assert.equal(parse(read('investigation-principles')).data.lifecycle,'retired');
 });
@@ -35,7 +35,7 @@ test('lock ownership, separate memory leaks, and the original crash are not equa
  const initial=read('initial-investigation'),shared=read('shared-library-investigation'),resolved=read('crash-resolution');
  for(const phrase of ['異常終了の経路にはロックの所有権を解放する処理','正常終了の経路ではその処理を行わないまま','修正は実施されたが、対象のクラッシュは解消しなかった','メモリリークの確認とは区別'])assert(initial.includes(phrase));
  for(const phrase of ['その後、Copilotが指摘した問題','実在するメモリリークのバグとして確認され、修正された','そのバグは、今回のクラッシュの直接原因としては確認されなかった'])assert(shared.includes(phrase));
- assert(resolved.includes('その後の原因特定や修正作業へ直接参加していない'));
+ assert(resolved.includes('引継ぎ後の約2週間、私は追加調査や修正作業に関与しなかった'));
  assert(resolved.includes('第5章で修正されたものとは別のメモリリーク'));
 });
 test('the later leak retains rejected candidates, direct code verification, and responsible repair',()=>{
@@ -45,13 +45,15 @@ test('the later leak retains rejected candidates, direct code verification, and 
 });
 test('diagrams are accessible, captioned, dual-theme and honest about the timing boundary',()=>{
  const sources=slugs.map(read).join('\n');
- assert.equal((sources.match(/<figure /g)||[]).length,14);
- assert.equal((sources.match(/<figcaption>/g)||[]).length,14);
+ assert.equal((sources.match(/<figure /g)||[]).length,12);
+ assert.equal((sources.match(/<figcaption>/g)||[]).length,12);
+ for(const id of [12,14])assert(sources.includes(`<span id="investigation-figure-${id}" aria-hidden="true"></span>`),'Legacy figure anchors survive editorial integration');
+ for(const field of ['目的','対象範囲','既知と未確認','比較条件','参照先','作業','期待する出力','判断基準','責任境界'])assert(read('reusable-method').includes(`| ${field} |`),'Every input element remains in the integrated table');
  for(const img of sources.match(/<img[^>]*>/g)||[])assert(/width="480" height="[1-9]\d*"/.test(img),'Reserve intrinsic image space before lazy loading');
  for(const slug of ['architecture','scope','input','lock-paths','handoff','separate-problems','leak-investigation','timeline','method','swimlanes','variable-management','scope-comparison','version-diff','instruction-model'])for(const theme of ['light','dark']){
   const svg=fs.readFileSync(`public/diagrams/investigation/${slug}-${theme}.svg`,'utf8');
   assert(svg.includes('<title id="title">')&&svg.includes('<desc id="desc">'));
-  assert(!/<script|foreignObject/.test(svg));assert(sources.includes(`/diagrams/investigation/${slug}-${theme}.svg`));
+  assert(!/<script|foreignObject/.test(svg));if(['timeline','instruction-model'].includes(slug))assert(!sources.includes(`/diagrams/investigation/${slug}-${theme}.svg`),'Unadopted originals are preserved but not redundantly embedded');else assert(sources.includes(`/diagrams/investigation/${slug}-${theme}.svg`));
  }
  const timeline=fs.readFileSync('public/diagrams/investigation/timeline-light.svg','utf8');
  for(const phrase of ['第1段階｜私の初期調査と引継ぎ','各作業の時刻・日別配分は未確定','長さは時間に比例しない'])assert(timeline.includes(phrase));

@@ -30,7 +30,7 @@ export function buildBookmarkCatalog(entries, redirects = compatibilityUrls) {
             collection: "pages",
             id: target.id,
             title: target.data.title,
-            url: `/${target.id}/`,
+            url: redirect.bookmarkTo ?? `/${target.id}/`,
             category: primaryDomain(target),
             categoryLabel: domainLabels[primaryDomain(target)],
           }
@@ -74,7 +74,7 @@ export function buildBookmarkCatalog(entries, redirects = compatibilityUrls) {
         collection: "pages",
         id: target.id,
         title: target.data.title,
-        url: `/${target.id}/`,
+        url: redirect.bookmarkTo ?? `/${target.id}/`,
         category: primaryDomain(target),
         categoryLabel: domainLabels[primaryDomain(target)],
       },

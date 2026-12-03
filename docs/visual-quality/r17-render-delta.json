@@ -1,0 +1,1001 @@
+{
+  "from": "normal-site-r12",
+  "to": "normal-site-r17",
+  "method": "Compare complete main HTML, stylesheet/script/image/link sets and bytes of same-path dependent resources. PWA metadata outside main is verified separately.",
+  "affectedRoutes": [
+    "/cases/ai-technical-investigation/background/",
+    "/cases/ai-technical-investigation/crash-resolution/",
+    "/cases/ai-technical-investigation/initial-investigation/",
+    "/cases/ai-technical-investigation/investigation-scope/",
+    "/cases/ai-technical-investigation/memory-leak-investigation/",
+    "/cases/ai-technical-investigation/reusable-method/",
+    "/cases/ai-technical-investigation/shared-library-investigation/",
+    "/cases/asset-management-app-a-architecture/development-management/",
+    "/cases/asset-management-app-a-architecture/review-and-quality/",
+    "/cases/design-studies/data-migration/",
+    "/cases/design-studies/document-lifecycle/",
+    "/cases/design-studies/metadata-batch/",
+    "/cases/specification-debt-review/",
+    "/cases/system-understanding/human-and-ai-knowledge/",
+    "/cases/system-understanding/",
+    "/cases/system-understanding/visualizing-process-flows/",
+    "/cases/three-ai-maintenance/code-generation-and-unit-tests/",
+    "/cases/three-ai-maintenance/cryptography-and-failure-modes/",
+    "/cases/three-ai-maintenance/implementation-design/",
+    "/cases/three-ai-maintenance/",
+    "/cases/three-ai-maintenance/results-and-reflections/",
+    "/cases/three-ai-maintenance/structuring-failure-handling/",
+    "/foundations/compute-optimal-scaling/",
+    "/foundations/diffusion-language-models/",
+    "/foundations/guardrail-models/",
+    "/foundations/mixture-of-experts/",
+    "/foundations/policy-gradient-learning/",
+    "/foundations/preference-learning-dpo/",
+    "/foundations/state-space-sequence-models/",
+    "/foundations/transformer-computational-limits/"
+  ],
+  "rows": [
+    {
+      "route": "/404.html",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/about/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/ai/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/architecture/change-and-reevaluation/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/architecture/cost-latency-routing/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/architecture/observability-and-slo/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/architecture/prompts-as-interfaces/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/architecture/reference-architecture/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/architecture/requirements-to-system-method/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/architecture/security-threat-modeling/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/career/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/cases/ai-technical-investigation/background/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": [
+        "/diagrams/editorial/native--investigation--architecture-dark.svg",
+        "/diagrams/editorial/native--investigation--architecture-light.svg"
+      ]
+    },
+    {
+      "route": "/cases/ai-technical-investigation/crash-resolution/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": [
+        "/diagrams/editorial/native--investigation--separate-problems-dark.svg",
+        "/diagrams/editorial/native--investigation--separate-problems-light.svg",
+        "/diagrams/editorial/native--investigation--variable-management-dark.svg",
+        "/diagrams/editorial/native--investigation--variable-management-light.svg"
+      ]
+    },
+    {
+      "route": "/cases/ai-technical-investigation/findings-and-evaluation/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/cases/ai-technical-investigation/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/cases/ai-technical-investigation/initial-investigation/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": [
+        "/diagrams/editorial/native--investigation--lock-paths-dark.svg",
+        "/diagrams/editorial/native--investigation--lock-paths-light.svg"
+      ]
+    },
+    {
+      "route": "/cases/ai-technical-investigation/investigation-input/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/cases/ai-technical-investigation/investigation-scope/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": [
+        "/diagrams/editorial/native--investigation--scope-dark.svg",
+        "/diagrams/editorial/native--investigation--scope-light.svg"
+      ]
+    },
+    {
+      "route": "/cases/ai-technical-investigation/memory-leak-investigation/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": [
+        "/diagrams/editorial/native--investigation--leak-investigation-dark.svg",
+        "/diagrams/editorial/native--investigation--leak-investigation-light.svg",
+        "/diagrams/editorial/native--investigation--scope-comparison-dark.svg",
+        "/diagrams/editorial/native--investigation--scope-comparison-light.svg",
+        "/diagrams/editorial/native--investigation--version-diff-dark.svg",
+        "/diagrams/editorial/native--investigation--version-diff-light.svg"
+      ]
+    },
+    {
+      "route": "/cases/ai-technical-investigation/reusable-method/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": [
+        "/diagrams/editorial/native--investigation--method-dark.svg",
+        "/diagrams/editorial/native--investigation--method-light.svg"
+      ]
+    },
+    {
+      "route": "/cases/ai-technical-investigation/shared-library-investigation/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": [
+        "/diagrams/editorial/native--investigation--handoff-dark.svg",
+        "/diagrams/editorial/native--investigation--handoff-light.svg"
+      ]
+    },
+    {
+      "route": "/cases/asset-management-app-a-architecture/architecture/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/cases/asset-management-app-a-architecture/backup-and-recovery/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/cases/asset-management-app-a-architecture/cashflow-and-input/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/cases/asset-management-app-a-architecture/development-management/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": [
+        "/diagrams/editorial/native--ai-development-management--bottleneck-dark.svg",
+        "/diagrams/editorial/native--ai-development-management--bottleneck-light.svg"
+      ]
+    },
+    {
+      "route": "/cases/asset-management-app-a-architecture/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/cases/asset-management-app-a-architecture/market-data/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/cases/asset-management-app-a-architecture/requirements/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/cases/asset-management-app-a-architecture/review-and-quality/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": [
+        "/diagrams/editorial/native--asset-management-app-a-architecture--development-cycle-dark.svg",
+        "/diagrams/editorial/native--asset-management-app-a-architecture--development-cycle-light.svg"
+      ]
+    },
+    {
+      "route": "/cases/customer-support-ai-dx/customer-experience/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/cases/customer-support-ai-dx/design-principles/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/cases/customer-support-ai-dx/executive-summary/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/cases/customer-support-ai-dx/human-handoff/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/cases/customer-support-ai-dx/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/cases/customer-support-ai-dx/knowledge-design/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/cases/customer-support-ai-dx/poc-effect-evaluation/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/cases/customer-support-ai-dx/poc-evaluation/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/cases/customer-support-ai-dx/poc-metadata-improvement/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/cases/customer-support-ai-dx/responsibility-boundary/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/cases/customer-support-ai-dx/stopping-conditions/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/cases/customer-support-ai-dx/why-ai/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/cases/design-studies/data-migration/",
+      "mainIdentical": false,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/cases/design-studies/document-lifecycle/",
+      "mainIdentical": false,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/cases/design-studies/inquiry-analysis/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/cases/design-studies/metadata-batch/",
+      "mainIdentical": false,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/cases/design-studies/qualification-testing/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/cases/design-studies/rag-security/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/cases/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/cases/specification-debt-review/",
+      "mainIdentical": false,
+      "resourceLinksIdentical": true,
+      "changedResources": [
+        "/diagrams/editorial/native--spec-reference--architecture-dark.svg",
+        "/diagrams/editorial/native--spec-reference--architecture-light.svg",
+        "/diagrams/editorial/native--spec-reference--comparison-dark.svg",
+        "/diagrams/editorial/native--spec-reference--comparison-light.svg"
+      ]
+    },
+    {
+      "route": "/cases/system-understanding/connecting-ui-and-internals/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/cases/system-understanding/human-and-ai-knowledge/",
+      "mainIdentical": false,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/cases/system-understanding/",
+      "mainIdentical": false,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/cases/system-understanding/project-structure/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/cases/system-understanding/qa-case-study/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/cases/system-understanding/qa-case-study-revisited/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/cases/system-understanding/qa-evaluation/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/cases/system-understanding/qa-operations/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/cases/system-understanding/rag-implementation/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/cases/system-understanding/rag-improvement/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/cases/system-understanding/recovering-code-structure/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/cases/system-understanding/system-understanding-problems/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/cases/system-understanding/visualizing-process-flows/",
+      "mainIdentical": false,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/cases/three-ai-maintenance/code-generation-and-unit-tests/",
+      "mainIdentical": false,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/cases/three-ai-maintenance/cryptography-and-failure-modes/",
+      "mainIdentical": false,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/cases/three-ai-maintenance/implementation-design/",
+      "mainIdentical": false,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/cases/three-ai-maintenance/",
+      "mainIdentical": false,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/cases/three-ai-maintenance/results-and-reflections/",
+      "mainIdentical": false,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/cases/three-ai-maintenance/reviewable-specifications/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/cases/three-ai-maintenance/sharing-current-specifications/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/cases/three-ai-maintenance/structuring-failure-handling/",
+      "mainIdentical": false,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/dx/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/essays/ai-adoption-success-and-value/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/essays/ai-capability-and-organization/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/essays/ai-career-market/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/essays/ai-case-sharing-and-judgment/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/essays/ai-essence/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/essays/ai-intellectual-collaboration/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/essays/ai-investment-value-cost-evolution/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/essays/ai-operation-management-improvement/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/essays/ai-roles-beyond-fde/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/essays/ai-verification-cost-and-learning/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/essays/dx-and-value/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/essays/from-ai-efficiency-to-value/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/essays/it-strategy-and-not-building/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/essays/legacy-change-and-retirement/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/essays/model-competition-and-ecosystems/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/essays/rethink-work-before-ai/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/essays/trust-in-ai-generated-content/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/evaluation-hitl/code-evaluation-acceptance/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/evaluation-hitl/datasets-and-regression/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/evaluation-hitl/human-review-capability/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/evaluation-hitl/qa-evaluation/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/evaluation-hitl/responsibility-and-hitl/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/foundations/ai-business-design/asking-versus-delegating/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/foundations/ai-business-design/delegation-and-responsibility/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/foundations/ai-business-design/evaluating-business-efficiency/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/foundations/ai-business-design/explainable-delegation/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/foundations/ai-business-design/human-judgment-capability/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/foundations/ai-business-design/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/foundations/answer-scope/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/foundations/applicability-and-delegation/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/foundations/attention-efficiency/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/foundations/attention-information-flow/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/foundations/compute-optimal-scaling/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": [
+        "/diagrams/editorial/native--math-phase-two--scaling-dark.svg",
+        "/diagrams/editorial/native--math-phase-two--scaling-light.svg"
+      ]
+    },
+    {
+      "route": "/foundations/conditional-probability/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/foundations/diffusion-language-models/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": [
+        "/diagrams/editorial/native--math-phase-three--diffusion-generation-dark.svg",
+        "/diagrams/editorial/native--math-phase-three--diffusion-generation-light.svg"
+      ]
+    },
+    {
+      "route": "/foundations/guardrail-models/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": [
+        "/diagrams/editorial/native--math-phase-one--guardrail-dark.svg",
+        "/diagrams/editorial/native--math-phase-one--guardrail-light.svg"
+      ]
+    },
+    {
+      "route": "/foundations/hallucination-mechanisms/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/foundations/in-context-learning/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/foundations/language-model-loss/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/foundations/layered-hallucination-controls/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/foundations/llm-as-probabilistic-model/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/foundations/mechanistic-interpretability/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/foundations/mixture-of-experts/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": [
+        "/diagrams/editorial/native--math-phase-three--moe-routing-dark.svg",
+        "/diagrams/editorial/native--math-phase-three--moe-routing-light.svg"
+      ]
+    },
+    {
+      "route": "/foundations/neural-symbolic-proof/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/foundations/policy-gradient-learning/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": [
+        "/diagrams/editorial/native--math-phase-two--policy-clip-dark.svg",
+        "/diagrams/editorial/native--math-phase-two--policy-clip-light.svg",
+        "/diagrams/math-phase-two/policy-clip-dark.svg",
+        "/diagrams/math-phase-two/policy-clip-light.svg"
+      ]
+    },
+    {
+      "route": "/foundations/preference-learning-dpo/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": [
+        "/diagrams/editorial/native--math-phase-two--preference-dark.svg",
+        "/diagrams/editorial/native--math-phase-two--preference-light.svg"
+      ]
+    },
+    {
+      "route": "/foundations/speculative-decoding/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/foundations/state-space-sequence-models/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": [
+        "/diagrams/editorial/native--math-phase-three--ssm-memory-dark.svg",
+        "/diagrams/editorial/native--math-phase-three--ssm-memory-light.svg",
+        "/diagrams/editorial/native--math-phase-three--ssm-structure-dark.svg",
+        "/diagrams/editorial/native--math-phase-three--ssm-structure-light.svg",
+        "/diagrams/math-phase-three/ssm-memory-dark.svg",
+        "/diagrams/math-phase-three/ssm-memory-light.svg"
+      ]
+    },
+    {
+      "route": "/foundations/temperature-design/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/foundations/test-time-compute-allocation/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/foundations/transformer-computational-limits/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": [
+        "/diagrams/editorial/native--math-phase-four--computation-contract-dark.svg",
+        "/diagrams/editorial/native--math-phase-four--computation-contract-light.svg"
+      ]
+    },
+    {
+      "route": "/foundations/verifiable-reward-reasoning/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/garden-notes/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/knowledge-context/context-before-model-performance/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/knowledge-context/human-and-ai-documentation/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/knowledge-context/instruction-knowledge-evidence/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/knowledge-context/prompt-failure-modes/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/knowledge-context/prompt-structure/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/knowledge-context/qa-behavior-constraints/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/knowledge-context/qa-operations/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/planning/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/practices/adoption-governance/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/practices/education-and-capability/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/reference/evaluation-metrics/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/reference/glossary/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/reference/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/reference/mathematical-reference/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/reference/responsibility-state-model/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/retired/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/sitemap/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/software-engineering/ai-design-assistance/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/software-engineering/code-generation-models/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/software-engineering/code-maintenance-context/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/software-engineering/development-workflow/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/software-engineering/engineering-judgment-in-ai-code-review/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/software-engineering/multi-ai-orchestration/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    },
+    {
+      "route": "/system-design/",
+      "mainIdentical": true,
+      "resourceLinksIdentical": true,
+      "changedResources": []
+    }
+  ]
+}

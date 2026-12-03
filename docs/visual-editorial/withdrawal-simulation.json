@@ -1,0 +1,8 @@
+{
+  "baseline": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+  "scope": "Isolated scratch index only; no branch, working tree, history or remote changed",
+  "productionExecuted": false,
+  "restoredTreeMatchesBaseline": true,
+  "reversePatchApplicable": true,
+  "withdrawnHead": "b5a4f9cd19f91c499cd917ca88fd589c2f5e1043"
+}

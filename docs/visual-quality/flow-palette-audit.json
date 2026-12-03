@@ -1,0 +1,310 @@
+[
+  {
+    "asset": "/diagrams/static/architecture--change-and-reevaluation-1-light.svg",
+    "change": "既存フローの標準配色・和文フォントを統一。構造・座標・ラベルは変更なし",
+    "before": "d25716229f98234ea06e3a2d26babf32aafa7c740ce5dde912ad216db60e4f61",
+    "after": "feb2653185911749d40917d85c6d2f9e06a56b0b5991a6284e0707b63461929c",
+    "nonStyleContentPreserved": true
+  },
+  {
+    "asset": "/diagrams/static/architecture--change-and-reevaluation-1-dark.svg",
+    "change": "既存フローの標準配色・和文フォントを統一。構造・座標・ラベルは変更なし",
+    "before": "186c3e3ff32a7d7e87cf4c9d40f720980c96cf6dd07352bfe21dadbaf4e074f9",
+    "after": "627f854c1495717dbf4e1a8cba8fec06096d8aef300f0df59e83ecbb56c37f51",
+    "nonStyleContentPreserved": true
+  },
+  {
+    "asset": "/diagrams/static/architecture--cost-latency-routing-1-light.svg",
+    "change": "既存フローの標準配色・和文フォントを統一。構造・座標・ラベルは変更なし",
+    "before": "4d0bbf3547bd4aa6ce79166427a2a40481364e520d427bc0db6b620cecfc4d28",
+    "after": "89079d8b4ac03ba1bf002be584c0eff0168622a2c3064f10ff70b4bf64ed792e",
+    "nonStyleContentPreserved": true
+  },
+  {
+    "asset": "/diagrams/static/architecture--cost-latency-routing-1-dark.svg",
+    "change": "既存フローの標準配色・和文フォントを統一。構造・座標・ラベルは変更なし",
+    "before": "61bbacbb46fda856091b23d26fbe206c4b75c0f850479660c889286151f2c3a2",
+    "after": "376d22387f912e47c47a6ea49d50aeb55274828c009170e138a62a2ef225734e",
+    "nonStyleContentPreserved": true
+  },
+  {
+    "asset": "/diagrams/static/architecture--prompts-as-interfaces-1-light.svg",
+    "change": "既存フローの標準配色・和文フォントを統一。構造・座標・ラベルは変更なし",
+    "before": "add765db68ee9e4ab314be4870a6dff9875f254ecbd845968eacc8dcd5cd1318",
+    "after": "9720feb2820aeeb5b7589c7fba4d441bbbaa11ef3c23f109f83e968cc14726de",
+    "nonStyleContentPreserved": true
+  },
+  {
+    "asset": "/diagrams/static/architecture--prompts-as-interfaces-1-dark.svg",
+    "change": "既存フローの標準配色・和文フォントを統一。構造・座標・ラベルは変更なし",
+    "before": "8740911ae3ffab956a61deaeb23597bed828e06b9f49ec653ee484eaab70e1b7",
+    "after": "491d403a0488c65ecb64a0709b8a7af59005685790aab1ce85b52db3f7ee1da0",
+    "nonStyleContentPreserved": true
+  },
+  {
+    "asset": "/diagrams/static/architecture--reference-architecture-1-light.svg",
+    "change": "既存フローの標準配色・和文フォントを統一。構造・座標・ラベルは変更なし",
+    "before": "753b11bd856571e20a89354c76f0ec19cc64023326413d9fae01ed9dbdb1498f",
+    "after": "03830de465ef4d4e1688d14e01c0428e4544c70831e3de014dd25fa372b461f4",
+    "nonStyleContentPreserved": true
+  },
+  {
+    "asset": "/diagrams/static/architecture--reference-architecture-1-dark.svg",
+    "change": "既存フローの標準配色・和文フォントを統一。構造・座標・ラベルは変更なし",
+    "before": "3bbc1fdf36edd15aeee71e00c8318c5ce3a1c6696f7c620bc192494bde8cbb6b",
+    "after": "0707f08575fcad5c73e2d2c1fd0589dd9ee65e353b2ec4e607e6eeb7c7ac195e",
+    "nonStyleContentPreserved": true
+  },
+  {
+    "asset": "/diagrams/static/evaluation-hitl--code-evaluation-acceptance-1-light.svg",
+    "change": "既存フローの標準配色・和文フォントを統一。構造・座標・ラベルは変更なし",
+    "before": "71c1d46a63a55521c42341dc438f22e34c323aee44ae684350a3f7bbbee0afac",
+    "after": "755f6a97ab4324a47a4a547a5dda44ef61e89a0c3ae6e24cdf4ccd7ce6a385a0",
+    "nonStyleContentPreserved": true
+  },
+  {
+    "asset": "/diagrams/static/evaluation-hitl--code-evaluation-acceptance-1-dark.svg",
+    "change": "既存フローの標準配色・和文フォントを統一。構造・座標・ラベルは変更なし",
+    "before": "d898f207593e833912dbd18aef5dd0414898e7f8048e78c00c9605448af156c9",
+    "after": "fba79fa4198ce004f031090fac2091d18427d83defebd09d6f438dfe7affd55c",
+    "nonStyleContentPreserved": true
+  },
+  {
+    "asset": "/diagrams/static/evaluation-hitl--responsibility-and-hitl-1-light.svg",
+    "change": "既存フローの標準配色・和文フォントを統一。構造・座標・ラベルは変更なし",
+    "before": "4e44cc0217d199d96f13989b6755e838d57de69a13e69e998b12640aa0992ea4",
+    "after": "27d208584144a5866c6eff6407214b462379a4d14bcf2e35e24dadd8cea1af09",
+    "nonStyleContentPreserved": true
+  },
+  {
+    "asset": "/diagrams/static/evaluation-hitl--responsibility-and-hitl-1-dark.svg",
+    "change": "既存フローの標準配色・和文フォントを統一。構造・座標・ラベルは変更なし",
+    "before": "0566784aea02afcbed27d8aa27c84920a250d8eff4d0aea0886abf025326e1b8",
+    "after": "24040843f76aa42e082cdd381198e4de1c8b479b9d3e8e642c8836d4e3a63565",
+    "nonStyleContentPreserved": true
+  },
+  {
+    "asset": "/diagrams/static/evaluation-hitl--responsibility-and-hitl-2-light.svg",
+    "change": "既存フローの標準配色・和文フォントを統一。構造・座標・ラベルは変更なし",
+    "before": "7558c0f00bc35c08d219067418380dcb922294a2ad525f9c28d3c0affb0143ef",
+    "after": "fae5c8fd552c17ad0d2753063452b78654a749ccad992d369d7b91f01c37e8b3",
+    "nonStyleContentPreserved": true
+  },
+  {
+    "asset": "/diagrams/static/evaluation-hitl--responsibility-and-hitl-2-dark.svg",
+    "change": "既存フローの標準配色・和文フォントを統一。構造・座標・ラベルは変更なし",
+    "before": "37f346346dad3d66c95fb8d5fd513d4271ee4a69303560ad78e31964fbde99df",
+    "after": "be84ada1da0634bd25a844a7168339a83f93df31044e19626834330b04ac2d8b",
+    "nonStyleContentPreserved": true
+  },
+  {
+    "asset": "/diagrams/static/evaluation-hitl--responsibility-and-hitl-3-light.svg",
+    "change": "既存フローの標準配色・和文フォントを統一。構造・座標・ラベルは変更なし",
+    "before": "077532cee755e5d5673d32c2faa712ef60bedfe2efdbfaeb8ac4eda14e76e4e1",
+    "after": "3aeec187a303dd021b5064c1cddc6ce68b77e4e76fe1310ae9ea776ba613353c",
+    "nonStyleContentPreserved": true
+  },
+  {
+    "asset": "/diagrams/static/evaluation-hitl--responsibility-and-hitl-3-dark.svg",
+    "change": "既存フローの標準配色・和文フォントを統一。構造・座標・ラベルは変更なし",
+    "before": "0e2284fdf818cc867d58e18db997f073d6dc11c081bb138750ead15b3833b1f2",
+    "after": "64d313335090067f0d05d6b58417d8bff846c317eb889b83dafaebaeb0d9d0fe",
+    "nonStyleContentPreserved": true
+  },
+  {
+    "asset": "/diagrams/static/foundations--ai-business-design--asking-versus-delegating-1-light.svg",
+    "change": "既存フローの標準配色・和文フォントを統一。構造・座標・ラベルは変更なし",
+    "before": "bf4ed15a8a0f8e771bf9fe4f787813d4887f1ec2acc571d9f7cb4d83c5f19f78",
+    "after": "754b2ef774c358a33fbfda2bb863575ad572496ee58023372151341ae95ffc92",
+    "nonStyleContentPreserved": true
+  },
+  {
+    "asset": "/diagrams/static/foundations--ai-business-design--asking-versus-delegating-1-dark.svg",
+    "change": "既存フローの標準配色・和文フォントを統一。構造・座標・ラベルは変更なし",
+    "before": "56d9470647d59557c71b2504e0bdeaa3f0cbe4c7482987c1b62d986c1f46efeb",
+    "after": "5fee6ee8bb34fd141edeba89e7595da7b977547caa6fe8b67f88e3f78f7d7bc8",
+    "nonStyleContentPreserved": true
+  },
+  {
+    "asset": "/diagrams/static/foundations--ai-business-design--delegation-and-responsibility-1-light.svg",
+    "change": "既存フローの標準配色・和文フォントを統一。構造・座標・ラベルは変更なし",
+    "before": "7c73938aeba45d7ae4ab60ddf25e69451aedb1247f3b6fce23018ca79de48ae0",
+    "after": "4efa95e3dad4884e8093fdfa13be94701280d63b074592565fc111183dd3929b",
+    "nonStyleContentPreserved": true
+  },
+  {
+    "asset": "/diagrams/static/foundations--ai-business-design--delegation-and-responsibility-1-dark.svg",
+    "change": "既存フローの標準配色・和文フォントを統一。構造・座標・ラベルは変更なし",
+    "before": "a428fb2b906b383da5a76edc739605c5e57541cd3373e1804247ba1db4177a1b",
+    "after": "9c3fab1d6d8befbb7f6b30f8082bd58cb2fed461257fa75cbea3ee71acc40b91",
+    "nonStyleContentPreserved": true
+  },
+  {
+    "asset": "/diagrams/static/foundations--ai-business-design--delegation-and-responsibility-2-light.svg",
+    "change": "既存フローの標準配色・和文フォントを統一。構造・座標・ラベルは変更なし",
+    "before": "7ac9c8233a2d04938ba1c80fd5e135deb11c78eb7300f83de013fbc22cbff6d3",
+    "after": "37ea912dd2df64a7b8155cc38f0e42c9d4ee0596c2b84edbce778547282252ba",
+    "nonStyleContentPreserved": true
+  },
+  {
+    "asset": "/diagrams/static/foundations--ai-business-design--delegation-and-responsibility-2-dark.svg",
+    "change": "既存フローの標準配色・和文フォントを統一。構造・座標・ラベルは変更なし",
+    "before": "d300c3a8367fc3f6d26306b7c9fddcd2a7fb5009768c891eb397db83deead674",
+    "after": "34b6275780d5e0ef8f4acaf1d1cddd8962f235b6df81a514afdc5cabc02f9a21",
+    "nonStyleContentPreserved": true
+  },
+  {
+    "asset": "/diagrams/static/foundations--guardrail-models-1-light.svg",
+    "change": "既存フローの標準配色・和文フォントを統一。構造・座標・ラベルは変更なし",
+    "before": "76c1108de02f5c06e2cf9a2a85601d7dbf16b3c49cee804aa72ced3318049a93",
+    "after": "b8ea9d6eabfc09367e3594a1399afdbbe8b38a3dc4c79d1709f998419e3020eb",
+    "nonStyleContentPreserved": true
+  },
+  {
+    "asset": "/diagrams/static/foundations--guardrail-models-1-dark.svg",
+    "change": "既存フローの標準配色・和文フォントを統一。構造・座標・ラベルは変更なし",
+    "before": "346b6d041e2a690e3f4d6398d97e009c453be0b6e95404bcf8988df81567eedf",
+    "after": "63d8cabec6d5644f8ad47370948b48de07e1ea531b2fceae5fbb63edd8b96018",
+    "nonStyleContentPreserved": true
+  },
+  {
+    "asset": "/diagrams/static/knowledge-context--human-and-ai-documentation-1-light.svg",
+    "change": "既存フローの標準配色・和文フォントを統一。構造・座標・ラベルは変更なし",
+    "before": "62b2c2bb648922a9740f83717b70dcef581a3316e3b58e60dd50d25e24bafb28",
+    "after": "f8815d9e24d188f6e33b1313145b9011ef0e1343c94c7720d1c491246aa14b4b",
+    "nonStyleContentPreserved": true
+  },
+  {
+    "asset": "/diagrams/static/knowledge-context--human-and-ai-documentation-1-dark.svg",
+    "change": "既存フローの標準配色・和文フォントを統一。構造・座標・ラベルは変更なし",
+    "before": "b75987fef02ebc5845b47481e03c2539361c30ce0949f5d37cd7682b5ceb639c",
+    "after": "13b5d57a23730df845c1d6dd97b7799d77137d02bfa57488b097b80c836d5fed",
+    "nonStyleContentPreserved": true
+  },
+  {
+    "asset": "/diagrams/static/knowledge-context--human-and-ai-documentation-2-light.svg",
+    "change": "既存フローの標準配色・和文フォントを統一。構造・座標・ラベルは変更なし",
+    "before": "e208170c62299f087324b0f76953b472adc84980b139074189f68f178fbd23f3",
+    "after": "ad78f6c5558a1ef91f8bdeb9d312f99975fceb2e48ac9cea02a203bc2c378b79",
+    "nonStyleContentPreserved": true
+  },
+  {
+    "asset": "/diagrams/static/knowledge-context--human-and-ai-documentation-2-dark.svg",
+    "change": "既存フローの標準配色・和文フォントを統一。構造・座標・ラベルは変更なし",
+    "before": "ff1f87b03fc7d6b8b2c0cc1613e9925fb561eacd1cbb61764587fec131790a18",
+    "after": "6543391159f6f4d477fc95bcab9b4a6cda50d653598fee08ac21271030ec71df",
+    "nonStyleContentPreserved": true
+  },
+  {
+    "asset": "/diagrams/static/knowledge-context--prompt-structure-1-light.svg",
+    "change": "既存フローの標準配色・和文フォントを統一。構造・座標・ラベルは変更なし",
+    "before": "4780c2a7b16ff48ece2cfc5359dbbd3f75e229ff7a52b0880709a312abfee2d6",
+    "after": "ea1322559ff9c32701597a773e7bc0a1a517a571559bf014fcc05e865c3b3e8d",
+    "nonStyleContentPreserved": true
+  },
+  {
+    "asset": "/diagrams/static/knowledge-context--prompt-structure-1-dark.svg",
+    "change": "既存フローの標準配色・和文フォントを統一。構造・座標・ラベルは変更なし",
+    "before": "5d003d54780f26c3dd66b696cfc4426aa773bfeb18fd1af7d6d072f4339b063e",
+    "after": "58f368b74ca6de22fc989e13e36f60f18c216c9346b3762cd288a8704713127b",
+    "nonStyleContentPreserved": true
+  },
+  {
+    "asset": "/diagrams/static/knowledge-context--qa-behavior-constraints-1-light.svg",
+    "change": "既存フローの標準配色・和文フォントを統一。構造・座標・ラベルは変更なし",
+    "before": "3d27fa9d28daae9a010a1e01d26333b2811c270beefa9e540601f989b5e60091",
+    "after": "8b7d44ee79e0ae28a770b3e5ba262d46c0405a20d8f26b23bbc3fb3981c9f051",
+    "nonStyleContentPreserved": true
+  },
+  {
+    "asset": "/diagrams/static/knowledge-context--qa-behavior-constraints-1-dark.svg",
+    "change": "既存フローの標準配色・和文フォントを統一。構造・座標・ラベルは変更なし",
+    "before": "2114ffa07892da1b759abdeb7ee3a0341a4bea982658737ebc1cb5214bb677b5",
+    "after": "08153fdc944dab2b1ccd92f1391de67650dfb5d8b327fbd22723f4734343e393",
+    "nonStyleContentPreserved": true
+  },
+  {
+    "asset": "/diagrams/static/software-engineering--code-generation-models-1-light.svg",
+    "change": "既存フローの標準配色・和文フォントを統一。構造・座標・ラベルは変更なし",
+    "before": "740cde4a203e4ddd2917f516d66166b8b368374bb2017acc96b203c7c2d394bb",
+    "after": "9a92d8f4268b748c2989f204a6eddaecfe21193ddaaa5ce1a58d3be846751b6b",
+    "nonStyleContentPreserved": true
+  },
+  {
+    "asset": "/diagrams/static/software-engineering--code-generation-models-1-dark.svg",
+    "change": "既存フローの標準配色・和文フォントを統一。構造・座標・ラベルは変更なし",
+    "before": "03443f73e3b4fc26492aaa91d2890acd2f641b0c092a893cfb4df3c535538808",
+    "after": "9786df636ca37e2d51d37de0456ff65c779adb5db9b8f5eb802bd2f17e5bc52f",
+    "nonStyleContentPreserved": true
+  },
+  {
+    "asset": "/diagrams/static/software-engineering--code-maintenance-context-1-light.svg",
+    "change": "既存フローの標準配色・和文フォントを統一。構造・座標・ラベルは変更なし",
+    "before": "1948b9b87a714b859848e1316fe548f5c2c01d24fc7ae329fdade2c800b5e3b3",
+    "after": "4a51a8d9a87e85d160dea3e01c1874bdefadb8371939cfe51aaa881bdf343378",
+    "nonStyleContentPreserved": true
+  },
+  {
+    "asset": "/diagrams/static/software-engineering--code-maintenance-context-1-dark.svg",
+    "change": "既存フローの標準配色・和文フォントを統一。構造・座標・ラベルは変更なし",
+    "before": "3b005be182fa7205f01031a8dbfaa939c59b4e42c337cf33bc47d5436d7c4f5a",
+    "after": "c9b5c88907ed441dea22b31edbc4f8a0df37102c49ce31bf96ae2d3e01f42e27",
+    "nonStyleContentPreserved": true
+  },
+  {
+    "asset": "/diagrams/static/software-engineering--development-workflow-1-light.svg",
+    "change": "既存フローの標準配色・和文フォントを統一。構造・座標・ラベルは変更なし",
+    "before": "9efad18fe3946930692f3349a8e0c55f3f06da85ce84386f56a86a1720fe5cdb",
+    "after": "24f724b0293aa97365c16823409b1abc8b5a5a784c2c479766a6416f20d76038",
+    "nonStyleContentPreserved": true
+  },
+  {
+    "asset": "/diagrams/static/software-engineering--development-workflow-1-dark.svg",
+    "change": "既存フローの標準配色・和文フォントを統一。構造・座標・ラベルは変更なし",
+    "before": "f5baeedd6b7ebf09132d2cd9b9c8f991b77cb1476a1f288708cdb5a6a7db7da1",
+    "after": "05c22a15c62be69cac8e1e9c046f479507caf2636e974a01e484dc63d4abd815",
+    "nonStyleContentPreserved": true
+  },
+  {
+    "asset": "/diagrams/static/software-engineering--multi-ai-orchestration-1-light.svg",
+    "change": "既存フローの標準配色・和文フォントを統一。構造・座標・ラベルは変更なし",
+    "before": "5be43082d31f88aa6e0866ae3f62cb67ed58cb7c9fc191607b86cd841f708787",
+    "after": "2c017097c3a9b11d69570d5faa13d2f49fa6444b17f4bbcbe74f3e60e61d8b02",
+    "nonStyleContentPreserved": true
+  },
+  {
+    "asset": "/diagrams/static/software-engineering--multi-ai-orchestration-1-dark.svg",
+    "change": "既存フローの標準配色・和文フォントを統一。構造・座標・ラベルは変更なし",
+    "before": "bfaa10cb71e2c9256e0a6b963596b1ae0d53e49942e153f8eb679daed8cbde75",
+    "after": "6e9c6dfee4071ef901574bdf87641bfed9324e27cfbcb13790185f983e0d0f6c",
+    "nonStyleContentPreserved": true
+  },
+  {
+    "asset": "/diagrams/static/software-engineering--multi-ai-orchestration-2-light.svg",
+    "change": "既存フローの標準配色・和文フォントを統一。構造・座標・ラベルは変更なし",
+    "before": "0c260e70f0c127d21232356c037777f986ab0f8df4d0586399da6732de4ced28",
+    "after": "2de68dd8f5ad195eba9ddd9ddfdcdc96fedc7c0751b5957414322fec63ccfc26",
+    "nonStyleContentPreserved": true
+  },
+  {
+    "asset": "/diagrams/static/software-engineering--multi-ai-orchestration-2-dark.svg",
+    "change": "既存フローの標準配色・和文フォントを統一。構造・座標・ラベルは変更なし",
+    "before": "3e0c4873733c6f34143d0465458473d3c872962c959248da381f87c9813edeff",
+    "after": "f9ee09ef06de665b12981233f071c02b36ca77ce3e1f320711b265bd8bd0c18d",
+    "nonStyleContentPreserved": true
+  },
+  {
+    "asset": "/diagrams/static/software-engineering--multi-ai-orchestration-3-light.svg",
+    "change": "既存フローの標準配色・和文フォントを統一。構造・座標・ラベルは変更なし",
+    "before": "1ad51a0ff40c3d6bbf99f8e73f0e1d20fcd40d629b67c80435d803958b6b1456",
+    "after": "33c17650872f338c657b508042f195ff3d015b323c2f7de840a6f23f6ce3cbb8",
+    "nonStyleContentPreserved": true
+  },
+  {
+    "asset": "/diagrams/static/software-engineering--multi-ai-orchestration-3-dark.svg",
+    "change": "既存フローの標準配色・和文フォントを統一。構造・座標・ラベルは変更なし",
+    "before": "20a30297aaa0c7ce654c97aada2677a4e93c988bc3044d9048cedf7326d4c852",
+    "after": "405b1f39850fcca8f227c273511b10aa5ee6025ea589767cc0c3dc54d0f323d0",
+    "nonStyleContentPreserved": true
+  }
+]

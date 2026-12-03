@@ -1,0 +1,1603 @@
+[
+  {
+    "asset": "/diagrams/static/architecture--prompts-as-interfaces-1-light.svg",
+    "nodes": [
+      {
+        "id": "A",
+        "label": "観測・取得済み",
+        "decision": false
+      },
+      {
+        "id": "B",
+        "label": "推論・提案済み",
+        "decision": false
+      },
+      {
+        "id": "C",
+        "label": "品質判定",
+        "decision": true
+      },
+      {
+        "id": "D",
+        "label": "検証済み",
+        "decision": false
+      },
+      {
+        "id": "E",
+        "label": "修正・再検索",
+        "decision": false
+      },
+      {
+        "id": "F",
+        "label": "人間レビュー",
+        "decision": false
+      },
+      {
+        "id": "G",
+        "label": "承認済み",
+        "decision": false
+      }
+    ],
+    "edges": [
+      {
+        "from": "A",
+        "to": "B",
+        "label": "",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "B",
+        "to": "C",
+        "label": "",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "C",
+        "to": "D",
+        "label": "合格",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "C",
+        "to": "E",
+        "label": "不足",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "C",
+        "to": "F",
+        "label": "高影響",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "F",
+        "to": "G",
+        "label": "承認",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      }
+    ],
+    "returnEdgesExplainedInText": [],
+    "positionCount": 7,
+    "originalRetained": true
+  },
+  {
+    "asset": "/diagrams/static/evaluation-hitl--code-evaluation-acceptance-1-light.svg",
+    "nodes": [
+      {
+        "id": "A",
+        "label": "要求と既存仕様",
+        "decision": false
+      },
+      {
+        "id": "B",
+        "label": "関連コードと影響範囲の特定",
+        "decision": false
+      },
+      {
+        "id": "C",
+        "label": "変更候補の生成",
+        "decision": false
+      },
+      {
+        "id": "D",
+        "label": "ビルド・テスト・解析",
+        "decision": false
+      },
+      {
+        "id": "E",
+        "label": "受入条件を満たすか",
+        "decision": true
+      },
+      {
+        "id": "F",
+        "label": "人間または責任主体が承認",
+        "decision": false
+      },
+      {
+        "id": "G",
+        "label": "修正・拒否・移管",
+        "decision": false
+      },
+      {
+        "id": "H",
+        "label": "反映と運用監視",
+        "decision": false
+      }
+    ],
+    "edges": [
+      {
+        "from": "A",
+        "to": "B",
+        "label": "",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "B",
+        "to": "C",
+        "label": "",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "C",
+        "to": "D",
+        "label": "",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "D",
+        "to": "E",
+        "label": "",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "E",
+        "to": "F",
+        "label": "満たす",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "E",
+        "to": "G",
+        "label": "不足",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "F",
+        "to": "H",
+        "label": "",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "G",
+        "to": "B",
+        "label": "",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      }
+    ],
+    "returnEdgesExplainedInText": [
+      {
+        "from": "G",
+        "to": "B",
+        "label": "",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      }
+    ],
+    "positionCount": 8,
+    "originalRetained": true
+  },
+  {
+    "asset": "/diagrams/static/evaluation-hitl--responsibility-and-hitl-3-light.svg",
+    "nodes": [
+      {
+        "id": "A",
+        "label": "リスクを分類",
+        "decision": false
+      },
+      {
+        "id": "B",
+        "label": "制御を設計",
+        "decision": false
+      },
+      {
+        "id": "C",
+        "label": "限定導入",
+        "decision": false
+      },
+      {
+        "id": "D",
+        "label": "評価・監視",
+        "decision": false
+      },
+      {
+        "id": "E",
+        "label": "自動化範囲を調整",
+        "decision": false
+      }
+    ],
+    "edges": [
+      {
+        "from": "A",
+        "to": "B",
+        "label": "",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "B",
+        "to": "C",
+        "label": "",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "C",
+        "to": "D",
+        "label": "",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "D",
+        "to": "E",
+        "label": "",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "E",
+        "to": "B",
+        "label": "",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      }
+    ],
+    "returnEdgesExplainedInText": [
+      {
+        "from": "E",
+        "to": "B",
+        "label": "",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      }
+    ],
+    "positionCount": 5,
+    "originalRetained": true
+  },
+  {
+    "asset": "/diagrams/static/foundations--ai-business-design--asking-versus-delegating-1-light.svg",
+    "nodes": [
+      {
+        "id": "A",
+        "label": "仕事に必要な知識を確認",
+        "decision": false
+      },
+      {
+        "id": "B",
+        "label": "AIが利用できるか",
+        "decision": true
+      },
+      {
+        "id": "C",
+        "label": "AIが処理する",
+        "decision": false
+      },
+      {
+        "id": "D",
+        "label": "外部から取得できるか",
+        "decision": true
+      },
+      {
+        "id": "E",
+        "label": "RAG・ツール・人から追加",
+        "decision": false
+      },
+      {
+        "id": "F",
+        "label": "人間へ戻す",
+        "decision": false
+      }
+    ],
+    "edges": [
+      {
+        "from": "A",
+        "to": "B",
+        "label": "",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "B",
+        "to": "C",
+        "label": "利用できる",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "B",
+        "to": "D",
+        "label": "不足している",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "D",
+        "to": "E",
+        "label": "取得できる",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "E",
+        "to": "C",
+        "label": "",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "D",
+        "to": "F",
+        "label": "取得できない",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      }
+    ],
+    "returnEdgesExplainedInText": [
+      {
+        "from": "B",
+        "to": "C",
+        "label": "利用できる",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      }
+    ],
+    "positionCount": 6,
+    "originalRetained": true
+  },
+  {
+    "asset": "/diagrams/static/foundations--ai-business-design--delegation-and-responsibility-1-light.svg",
+    "nodes": [
+      {
+        "id": "A",
+        "label": "AIが候補を生成",
+        "decision": false
+      },
+      {
+        "id": "B",
+        "label": "自動処理条件を満たすか",
+        "decision": true
+      },
+      {
+        "id": "C",
+        "label": "許可された範囲で実行",
+        "decision": false
+      },
+      {
+        "id": "D",
+        "label": "人間へ確認を依頼",
+        "decision": false
+      },
+      {
+        "id": "E",
+        "label": "承認できるか",
+        "decision": true
+      },
+      {
+        "id": "F",
+        "label": "確定して実行",
+        "decision": false
+      },
+      {
+        "id": "G",
+        "label": "修正・差し戻し",
+        "decision": false
+      },
+      {
+        "id": "H",
+        "label": "根拠と結果を記録",
+        "decision": false
+      }
+    ],
+    "edges": [
+      {
+        "from": "A",
+        "to": "B",
+        "label": "",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "B",
+        "to": "C",
+        "label": "満たす",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "B",
+        "to": "D",
+        "label": "満たさない",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "D",
+        "to": "E",
+        "label": "",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "E",
+        "to": "F",
+        "label": "承認",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "E",
+        "to": "G",
+        "label": "不可",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "C",
+        "to": "H",
+        "label": "",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "F",
+        "to": "H",
+        "label": "",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "G",
+        "to": "H",
+        "label": "",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      }
+    ],
+    "returnEdgesExplainedInText": [
+      {
+        "from": "C",
+        "to": "H",
+        "label": "",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      }
+    ],
+    "positionCount": 8,
+    "originalRetained": true
+  },
+  {
+    "asset": "/diagrams/static/foundations--ai-business-design--delegation-and-responsibility-2-light.svg",
+    "nodes": [
+      {
+        "id": "A",
+        "label": "AI / 検索・生成・候補提示",
+        "decision": false
+      },
+      {
+        "id": "B",
+        "label": "人間 / 確認・判断・承認",
+        "decision": false
+      },
+      {
+        "id": "C",
+        "label": "既存システム / 実行・記録",
+        "decision": false
+      },
+      {
+        "id": "D",
+        "label": "業務結果",
+        "decision": false
+      }
+    ],
+    "edges": [
+      {
+        "from": "A",
+        "to": "B",
+        "label": "",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "B",
+        "to": "C",
+        "label": "",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "C",
+        "to": "D",
+        "label": "",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "D",
+        "to": "A",
+        "label": "評価・改善",
+        "arrow": true,
+        "reverse": false,
+        "dashed": true
+      }
+    ],
+    "returnEdgesExplainedInText": [
+      {
+        "from": "D",
+        "to": "A",
+        "label": "評価・改善",
+        "arrow": true,
+        "reverse": false,
+        "dashed": true
+      }
+    ],
+    "positionCount": 4,
+    "originalRetained": true
+  },
+  {
+    "asset": "/diagrams/static/foundations--guardrail-models-1-light.svg",
+    "nodes": [
+      {
+        "id": "A",
+        "label": "入力・文脈",
+        "decision": false
+      },
+      {
+        "id": "B",
+        "label": "生成時制御",
+        "decision": false
+      },
+      {
+        "id": "C",
+        "label": "モデル出力",
+        "decision": false
+      },
+      {
+        "id": "D",
+        "label": "出力検証",
+        "decision": false
+      },
+      {
+        "id": "E",
+        "label": "受理可能か",
+        "decision": true
+      },
+      {
+        "id": "F",
+        "label": "権限・状態検査",
+        "decision": false
+      },
+      {
+        "id": "G",
+        "label": "拒否・修復・人へ移管",
+        "decision": false
+      },
+      {
+        "id": "H",
+        "label": "回答・実行",
+        "decision": false
+      }
+    ],
+    "edges": [
+      {
+        "from": "A",
+        "to": "B",
+        "label": "",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "B",
+        "to": "C",
+        "label": "",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "C",
+        "to": "D",
+        "label": "",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "D",
+        "to": "E",
+        "label": "",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "E",
+        "to": "F",
+        "label": "はい",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "E",
+        "to": "G",
+        "label": "いいえ",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "F",
+        "to": "H",
+        "label": "",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      }
+    ],
+    "returnEdgesExplainedInText": [],
+    "positionCount": 8,
+    "originalRetained": true
+  },
+  {
+    "asset": "/diagrams/static/knowledge-context--human-and-ai-documentation-1-light.svg",
+    "nodes": [
+      {
+        "id": "A",
+        "label": "知識の正本",
+        "decision": false
+      },
+      {
+        "id": "B",
+        "label": "人向けの説明・図・例",
+        "decision": false
+      },
+      {
+        "id": "C",
+        "label": "AI向けの参照層：分割・メタデータ・索引",
+        "decision": false
+      },
+      {
+        "id": "D",
+        "label": "人が理解・合意・判断",
+        "decision": false
+      },
+      {
+        "id": "E",
+        "label": "AIが検索・統合・回答",
+        "decision": false
+      },
+      {
+        "id": "F",
+        "label": "根拠IDで正本へ戻る",
+        "decision": false
+      },
+      {
+        "id": "G",
+        "label": "変更・例外・不足を発見",
+        "decision": false
+      }
+    ],
+    "edges": [
+      {
+        "from": "A",
+        "to": "B",
+        "label": "",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "A",
+        "to": "C",
+        "label": "",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "B",
+        "to": "D",
+        "label": "",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "C",
+        "to": "E",
+        "label": "",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "E",
+        "to": "F",
+        "label": "",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "D",
+        "to": "G",
+        "label": "",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "F",
+        "to": "G",
+        "label": "",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "G",
+        "to": "A",
+        "label": "",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      }
+    ],
+    "returnEdgesExplainedInText": [
+      {
+        "from": "G",
+        "to": "A",
+        "label": "",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "D",
+        "to": "G",
+        "label": "",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      }
+    ],
+    "positionCount": 7,
+    "originalRetained": true
+  },
+  {
+    "asset": "/diagrams/static/knowledge-context--human-and-ai-documentation-2-light.svg",
+    "nodes": [
+      {
+        "id": "A",
+        "label": "画面操作",
+        "decision": false
+      },
+      {
+        "id": "B",
+        "label": "スキャン実行",
+        "decision": false
+      },
+      {
+        "id": "C",
+        "label": "保存成功か",
+        "decision": true
+      },
+      {
+        "id": "D",
+        "label": "完了イベントを記録",
+        "decision": false
+      },
+      {
+        "id": "E",
+        "label": "記録せずエラー表示",
+        "decision": false
+      }
+    ],
+    "edges": [
+      {
+        "from": "A",
+        "to": "B",
+        "label": "",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "B",
+        "to": "C",
+        "label": "",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "C",
+        "to": "D",
+        "label": "成功",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "C",
+        "to": "E",
+        "label": "失敗",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      }
+    ],
+    "returnEdgesExplainedInText": [],
+    "positionCount": 5,
+    "originalRetained": true
+  },
+  {
+    "asset": "/diagrams/static/knowledge-context--qa-behavior-constraints-1-light.svg",
+    "nodes": [
+      {
+        "id": "A",
+        "label": "質問・利用者・環境",
+        "decision": false
+      },
+      {
+        "id": "B",
+        "label": "適用規則を選択",
+        "decision": false
+      },
+      {
+        "id": "C",
+        "label": "LLMが回答・行動候補を生成",
+        "decision": false
+      },
+      {
+        "id": "D",
+        "label": "形式・根拠・権限を検証",
+        "decision": false
+      },
+      {
+        "id": "E",
+        "label": "回答または実行",
+        "decision": false
+      },
+      {
+        "id": "F",
+        "label": "拒否・追加質問・人へ移管",
+        "decision": false
+      }
+    ],
+    "edges": [
+      {
+        "from": "A",
+        "to": "B",
+        "label": "",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "B",
+        "to": "C",
+        "label": "",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "C",
+        "to": "D",
+        "label": "",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "D",
+        "to": "E",
+        "label": "許可",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "D",
+        "to": "F",
+        "label": "不許可・不明",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      }
+    ],
+    "returnEdgesExplainedInText": [],
+    "positionCount": 6,
+    "originalRetained": true
+  },
+  {
+    "asset": "/diagrams/static/software-engineering--code-generation-models-1-light.svg",
+    "nodes": [
+      {
+        "id": "A",
+        "label": "要求・質問",
+        "decision": false
+      },
+      {
+        "id": "B",
+        "label": "文脈の組み立て",
+        "decision": false
+      },
+      {
+        "id": "C",
+        "label": "言語モデル",
+        "decision": false
+      },
+      {
+        "id": "D",
+        "label": "次の出力",
+        "decision": true
+      },
+      {
+        "id": "E",
+        "label": "候補成果物",
+        "decision": false
+      },
+      {
+        "id": "F",
+        "label": "ツール実行",
+        "decision": false
+      },
+      {
+        "id": "G",
+        "label": "実行結果・新しい証拠",
+        "decision": false
+      },
+      {
+        "id": "H",
+        "label": "ビルド・テスト・レビュー",
+        "decision": false
+      },
+      {
+        "id": "I",
+        "label": "採否判断",
+        "decision": true
+      },
+      {
+        "id": "J",
+        "label": "反映",
+        "decision": false
+      },
+      {
+        "id": "K",
+        "label": "終了・移管",
+        "decision": false
+      }
+    ],
+    "edges": [
+      {
+        "from": "A",
+        "to": "B",
+        "label": "",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "B",
+        "to": "C",
+        "label": "",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "C",
+        "to": "D",
+        "label": "",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "D",
+        "to": "E",
+        "label": "説明・修正差分",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "D",
+        "to": "F",
+        "label": "ツール呼出候補",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "F",
+        "to": "G",
+        "label": "",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "G",
+        "to": "B",
+        "label": "",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "E",
+        "to": "H",
+        "label": "",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "H",
+        "to": "I",
+        "label": "",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "I",
+        "to": "B",
+        "label": "修正",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "I",
+        "to": "J",
+        "label": "承認",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "I",
+        "to": "K",
+        "label": "拒否",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      }
+    ],
+    "returnEdgesExplainedInText": [
+      {
+        "from": "I",
+        "to": "B",
+        "label": "修正",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "G",
+        "to": "B",
+        "label": "",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      }
+    ],
+    "positionCount": 11,
+    "originalRetained": true
+  },
+  {
+    "asset": "/diagrams/static/software-engineering--development-workflow-1-light.svg",
+    "nodes": [
+      {
+        "id": "A",
+        "label": "要求・目的",
+        "decision": false
+      },
+      {
+        "id": "B",
+        "label": "既存実装の調査",
+        "decision": false
+      },
+      {
+        "id": "C",
+        "label": "影響分析・設計",
+        "decision": false
+      },
+      {
+        "id": "D",
+        "label": "実装・テスト生成",
+        "decision": false
+      },
+      {
+        "id": "E",
+        "label": "レビュー・検証",
+        "decision": false
+      },
+      {
+        "id": "F",
+        "label": "リリース",
+        "decision": false
+      },
+      {
+        "id": "G",
+        "label": "人への移管",
+        "decision": false
+      },
+      {
+        "id": "H",
+        "label": "監視・評価",
+        "decision": false
+      }
+    ],
+    "edges": [
+      {
+        "from": "A",
+        "to": "B",
+        "label": "",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "B",
+        "to": "C",
+        "label": "",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "C",
+        "to": "D",
+        "label": "",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "D",
+        "to": "E",
+        "label": "",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "E",
+        "to": "F",
+        "label": "承認",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "E",
+        "to": "B",
+        "label": "差し戻し",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "E",
+        "to": "G",
+        "label": "判断不能",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "F",
+        "to": "H",
+        "label": "",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "H",
+        "to": "A",
+        "label": "",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      }
+    ],
+    "returnEdgesExplainedInText": [
+      {
+        "from": "H",
+        "to": "A",
+        "label": "",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "E",
+        "to": "B",
+        "label": "差し戻し",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      }
+    ],
+    "positionCount": 8,
+    "originalRetained": true
+  },
+  {
+    "asset": "/diagrams/static/software-engineering--multi-ai-orchestration-1-light.svg",
+    "nodes": [
+      {
+        "id": "O",
+        "label": "作業の進行制御",
+        "decision": false
+      },
+      {
+        "id": "A",
+        "label": "コード調査AI",
+        "decision": false
+      },
+      {
+        "id": "B",
+        "label": "業務資料調査AI",
+        "decision": false
+      },
+      {
+        "id": "G",
+        "label": "根拠検証ゲート",
+        "decision": false
+      },
+      {
+        "id": "C",
+        "label": "設計統合AI",
+        "decision": false
+      },
+      {
+        "id": "H",
+        "label": "人間の方針判断",
+        "decision": false
+      },
+      {
+        "id": "D",
+        "label": "実装AI",
+        "decision": false
+      },
+      {
+        "id": "V",
+        "label": "テスト・レビュー",
+        "decision": false
+      }
+    ],
+    "edges": [
+      {
+        "from": "O",
+        "to": "A",
+        "label": "",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "O",
+        "to": "B",
+        "label": "",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "A",
+        "to": "G",
+        "label": "",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "B",
+        "to": "G",
+        "label": "",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "G",
+        "to": "C",
+        "label": "",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "C",
+        "to": "H",
+        "label": "",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "H",
+        "to": "D",
+        "label": "",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "D",
+        "to": "V",
+        "label": "",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      }
+    ],
+    "returnEdgesExplainedInText": [],
+    "positionCount": 8,
+    "originalRetained": true
+  },
+  {
+    "asset": "/diagrams/static/software-engineering--multi-ai-orchestration-2-light.svg",
+    "nodes": [
+      {
+        "id": "A",
+        "label": "調査",
+        "decision": false
+      },
+      {
+        "id": "B",
+        "label": "検証",
+        "decision": false
+      },
+      {
+        "id": "C",
+        "label": "設計",
+        "decision": false
+      },
+      {
+        "id": "D",
+        "label": "承認",
+        "decision": false
+      }
+    ],
+    "edges": [
+      {
+        "from": "A",
+        "to": "B",
+        "label": "",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "B",
+        "to": "C",
+        "label": "",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "C",
+        "to": "D",
+        "label": "",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      }
+    ],
+    "returnEdgesExplainedInText": [],
+    "positionCount": 4,
+    "originalRetained": true
+  },
+  {
+    "asset": "/diagrams/static/software-engineering--multi-ai-orchestration-3-light.svg",
+    "nodes": [
+      {
+        "id": "A",
+        "label": "AI Aの個別状態",
+        "decision": false
+      },
+      {
+        "id": "G",
+        "label": "検証ゲート",
+        "decision": false
+      },
+      {
+        "id": "B",
+        "label": "AI Bの個別状態",
+        "decision": false
+      },
+      {
+        "id": "C",
+        "label": "状態の正本",
+        "decision": false
+      },
+      {
+        "id": "D",
+        "label": "次工程の文脈",
+        "decision": false
+      }
+    ],
+    "edges": [
+      {
+        "from": "A",
+        "to": "G",
+        "label": "",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "B",
+        "to": "G",
+        "label": "",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "G",
+        "to": "C",
+        "label": "",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      },
+      {
+        "from": "C",
+        "to": "D",
+        "label": "",
+        "arrow": true,
+        "reverse": false,
+        "dashed": false
+      }
+    ],
+    "returnEdgesExplainedInText": [],
+    "positionCount": 5,
+    "originalRetained": true
+  },
+  {
+    "asset": "/diagrams/static/knowledge-context--prompt-structure-1-light.svg",
+    "nodes": [
+      {
+        "id": "A",
+        "label": "システム方針"
+      },
+      {
+        "id": "F",
+        "label": "プロンプトの組み立て"
+      },
+      {
+        "id": "B",
+        "label": "タスクテンプレート"
+      },
+      {
+        "id": "C",
+        "label": "検索した関連情報"
+      },
+      {
+        "id": "D",
+        "label": "ユーザー入力"
+      },
+      {
+        "id": "E",
+        "label": "実行時の状態"
+      },
+      {
+        "id": "G",
+        "label": "LLM"
+      },
+      {
+        "id": "H",
+        "label": "出力の妥当性確認"
+      }
+    ],
+    "edges": [
+      {
+        "from": "A",
+        "to": "F"
+      },
+      {
+        "from": "B",
+        "to": "F"
+      },
+      {
+        "from": "C",
+        "to": "F"
+      },
+      {
+        "from": "D",
+        "to": "F"
+      },
+      {
+        "from": "E",
+        "to": "F"
+      },
+      {
+        "from": "F",
+        "to": "G"
+      },
+      {
+        "from": "G",
+        "to": "H"
+      }
+    ],
+    "returnEdgesExplainedInText": [],
+    "positionCount": 8,
+    "originalRetained": true,
+    "layout": "fan-in bus, not sequential input stages"
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "file": "public/diagrams/static/software-engineering--code-generation-models-1-light.svg",
+    "beforeSha256": "9a92d8f4268b748c2989f204a6eddaecfe21193ddaaa5ce1a58d3be846751b6b",
+    "afterSha256": "2bedf48c62ca1cb77f0e49d2b29f118897a90fe89c85d4874b086b8dcdcfa305",
+    "reason": "PC幅の「レビュー」を長音だけ次行に分断しない。文言・座標・工程・接続は維持。"
+  },
+  {
+    "file": "public/diagrams/static/software-engineering--code-generation-models-1-dark.svg",
+    "beforeSha256": "9786df636ca37e2d51d37de0456ff65c779adb5db9b8f5eb802bd2f17e5bc52f",
+    "afterSha256": "eb15329f684c52e272676b6ecfd1eaee75b90cab9b61fef784244f792bf46119",
+    "reason": "PC幅の「レビュー」を長音だけ次行に分断しない。文言・座標・工程・接続は維持。"
+  }
+]

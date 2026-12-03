@@ -1,0 +1,1962 @@
+[
+  {
+    "route": "/404.html",
+    "title": "ページが見つかりません",
+    "visualIds": [],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/about/",
+    "title": "Rosariumとは？",
+    "visualIds": [
+      "/about/::1"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/ai/",
+    "title": "AI・数理",
+    "visualIds": [],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/architecture/change-and-reevaluation/",
+    "title": "AIシステムの変更・再評価設計",
+    "visualIds": [
+      "/architecture/change-and-reevaluation/::1",
+      "/architecture/change-and-reevaluation/::2"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/architecture/cost-latency-routing/",
+    "title": "AIのモデルルーティング設計",
+    "visualIds": [
+      "/architecture/cost-latency-routing/::1",
+      "/architecture/cost-latency-routing/::2",
+      "/architecture/cost-latency-routing/::3",
+      "/architecture/cost-latency-routing/::4",
+      "/architecture/cost-latency-routing/::5",
+      "/architecture/cost-latency-routing/::6"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/architecture/observability-and-slo/",
+    "title": "AIシステムのオブザーバビリティとSLO設計",
+    "visualIds": [
+      "/architecture/observability-and-slo/::1"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/architecture/prompts-as-interfaces/",
+    "title": "AI間インターフェースとしてのプロンプト",
+    "visualIds": [
+      "/architecture/prompts-as-interfaces/::1",
+      "/architecture/prompts-as-interfaces/::2",
+      "/architecture/prompts-as-interfaces/::3",
+      "/architecture/prompts-as-interfaces/::4",
+      "/architecture/prompts-as-interfaces/::5",
+      "/architecture/prompts-as-interfaces/::6",
+      "/architecture/prompts-as-interfaces/::7",
+      "/architecture/prompts-as-interfaces/::8"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/architecture/reference-architecture/",
+    "title": "AI業務システムの参照アーキテクチャ",
+    "visualIds": [
+      "/architecture/reference-architecture/::1",
+      "/architecture/reference-architecture/::2",
+      "/architecture/reference-architecture/::3"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/architecture/requirements-to-system-method/",
+    "title": "業務要求からシステム方式を設計する",
+    "visualIds": [
+      "/architecture/requirements-to-system-method/::1",
+      "/architecture/requirements-to-system-method/::2"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/architecture/security-threat-modeling/",
+    "title": "生成AIセキュリティと脅威モデリング",
+    "visualIds": [
+      "/architecture/security-threat-modeling/::1"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/career/",
+    "title": "Career",
+    "visualIds": [],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/cases/ai-technical-investigation/background/",
+    "title": "01. 対象システムと障害調査の背景",
+    "visualIds": [
+      "/cases/ai-technical-investigation/background/::1",
+      "/cases/ai-technical-investigation/background/::2"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/cases/ai-technical-investigation/crash-resolution/",
+    "title": "06. クラッシュの解消と残存するメモリリーク",
+    "visualIds": [
+      "/cases/ai-technical-investigation/crash-resolution/::1",
+      "/cases/ai-technical-investigation/crash-resolution/::2",
+      "/cases/ai-technical-investigation/crash-resolution/::3",
+      "/cases/ai-technical-investigation/crash-resolution/::4"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/cases/ai-technical-investigation/findings-and-evaluation/",
+    "title": "08. 障害調査の成果と評価範囲",
+    "visualIds": [
+      "/cases/ai-technical-investigation/findings-and-evaluation/::1"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/cases/ai-technical-investigation/",
+    "title": "複数のソフトウェアにまたがる障害調査の設計",
+    "visualIds": [
+      "/cases/ai-technical-investigation/::1"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/cases/ai-technical-investigation/initial-investigation/",
+    "title": "04. 潜在不具合の発見と修正後の検証",
+    "visualIds": [
+      "/cases/ai-technical-investigation/initial-investigation/::1",
+      "/cases/ai-technical-investigation/initial-investigation/::2"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/cases/ai-technical-investigation/investigation-input/",
+    "title": "03. 生成AIへの情報提供と調査方法の改善",
+    "visualIds": [
+      "/cases/ai-technical-investigation/investigation-input/::1",
+      "/cases/ai-technical-investigation/investigation-input/::2"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/cases/ai-technical-investigation/investigation-scope/",
+    "title": "02. 初期調査範囲の決定",
+    "visualIds": [
+      "/cases/ai-technical-investigation/investigation-scope/::1",
+      "/cases/ai-technical-investigation/investigation-scope/::2"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/cases/ai-technical-investigation/memory-leak-investigation/",
+    "title": "07. 残存メモリリークの仮説検証と解決",
+    "visualIds": [
+      "/cases/ai-technical-investigation/memory-leak-investigation/::1",
+      "/cases/ai-technical-investigation/memory-leak-investigation/::2",
+      "/cases/ai-technical-investigation/memory-leak-investigation/::3",
+      "/cases/ai-technical-investigation/memory-leak-investigation/::4"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/cases/ai-technical-investigation/reusable-method/",
+    "title": "09. 生成AIへの調査指示と判断基準",
+    "visualIds": [
+      "/cases/ai-technical-investigation/reusable-method/::1",
+      "/cases/ai-technical-investigation/reusable-method/::2"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/cases/ai-technical-investigation/shared-library-investigation/",
+    "title": "05. 実行時情報の取得とソフトウェアCへの調査移行",
+    "visualIds": [
+      "/cases/ai-technical-investigation/shared-library-investigation/::1",
+      "/cases/ai-technical-investigation/shared-library-investigation/::2"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/cases/asset-management-app-a-architecture/architecture/",
+    "title": "02. システム全体構成と技術選定",
+    "visualIds": [
+      "/cases/asset-management-app-a-architecture/architecture/::1",
+      "/cases/asset-management-app-a-architecture/architecture/::2"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/cases/asset-management-app-a-architecture/backup-and-recovery/",
+    "title": "05. データ保全とバックアップ",
+    "visualIds": [
+      "/cases/asset-management-app-a-architecture/backup-and-recovery/::1",
+      "/cases/asset-management-app-a-architecture/backup-and-recovery/::2"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/cases/asset-management-app-a-architecture/cashflow-and-input/",
+    "title": "04. 収支管理と入力業務の設計",
+    "visualIds": [
+      "/cases/asset-management-app-a-architecture/cashflow-and-input/::1",
+      "/cases/asset-management-app-a-architecture/cashflow-and-input/::2"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/cases/asset-management-app-a-architecture/development-management/",
+    "title": "06. 生成AIへの開発管理の委任",
+    "visualIds": [
+      "/cases/asset-management-app-a-architecture/development-management/::1",
+      "/cases/asset-management-app-a-architecture/development-management/::2"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/cases/asset-management-app-a-architecture/",
+    "title": "個人資産管理Webアプリの設計と開発 ― 低コスト・低保守負担を目指したシステム構築",
+    "visualIds": [
+      "/cases/asset-management-app-a-architecture/::1"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/cases/asset-management-app-a-architecture/market-data/",
+    "title": "03. 資産価格の取得方式",
+    "visualIds": [
+      "/cases/asset-management-app-a-architecture/market-data/::1"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/cases/asset-management-app-a-architecture/requirements/",
+    "title": "01. システム化の背景と対象範囲の定義",
+    "visualIds": [
+      "/cases/asset-management-app-a-architecture/requirements/::1",
+      "/cases/asset-management-app-a-architecture/requirements/::2"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/cases/asset-management-app-a-architecture/review-and-quality/",
+    "title": "07. レビュー方式と品質保証",
+    "visualIds": [
+      "/cases/asset-management-app-a-architecture/review-and-quality/::1",
+      "/cases/asset-management-app-a-architecture/review-and-quality/::2"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/cases/customer-support-ai-dx/customer-experience/",
+    "title": "06. 自己解決と有人対応をつなぐ顧客体験設計",
+    "visualIds": [
+      "/cases/customer-support-ai-dx/customer-experience/::1"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/cases/customer-support-ai-dx/design-principles/",
+    "title": "11. 検索対象制御と回答許可の設計判断",
+    "visualIds": [
+      "/cases/customer-support-ai-dx/design-principles/::1"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/cases/customer-support-ai-dx/executive-summary/",
+    "title": "01. 顧客サポートの課題と設計範囲",
+    "visualIds": [
+      "/cases/customer-support-ai-dx/executive-summary/::1",
+      "/cases/customer-support-ai-dx/executive-summary/::2"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/cases/customer-support-ai-dx/human-handoff/",
+    "title": "05. 有人対応への引継ぎと責務分担",
+    "visualIds": [
+      "/cases/customer-support-ai-dx/human-handoff/::1",
+      "/cases/customer-support-ai-dx/human-handoff/::2",
+      "/cases/customer-support-ai-dx/human-handoff/::3"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/cases/customer-support-ai-dx/",
+    "title": "生成AI / RAGによる顧客サポートDX",
+    "visualIds": [
+      "/cases/customer-support-ai-dx/::1"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/cases/customer-support-ai-dx/knowledge-design/",
+    "title": "08. RAG管理システムのアーキテクチャ",
+    "visualIds": [
+      "/cases/customer-support-ai-dx/knowledge-design/::1",
+      "/cases/customer-support-ai-dx/knowledge-design/::2",
+      "/cases/customer-support-ai-dx/knowledge-design/::3"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/cases/customer-support-ai-dx/poc-effect-evaluation/",
+    "title": "07. 第1回PoCの課題分析",
+    "visualIds": [
+      "/cases/customer-support-ai-dx/poc-effect-evaluation/::1",
+      "/cases/customer-support-ai-dx/poc-effect-evaluation/::2"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/cases/customer-support-ai-dx/poc-evaluation/",
+    "title": "04. 第1回PoC：初期方式の評価",
+    "visualIds": [
+      "/cases/customer-support-ai-dx/poc-evaluation/::1",
+      "/cases/customer-support-ai-dx/poc-evaluation/::2"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/cases/customer-support-ai-dx/poc-metadata-improvement/",
+    "title": "10. 第2回PoC：改善方式の評価",
+    "visualIds": [
+      "/cases/customer-support-ai-dx/poc-metadata-improvement/::1"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/cases/customer-support-ai-dx/responsibility-boundary/",
+    "title": "03. 何をAIに任せ、何を人間に残したか",
+    "visualIds": [
+      "/cases/customer-support-ai-dx/responsibility-boundary/::1",
+      "/cases/customer-support-ai-dx/responsibility-boundary/::2"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/cases/customer-support-ai-dx/stopping-conditions/",
+    "title": "09. メタデータ管理方式の設計",
+    "visualIds": [
+      "/cases/customer-support-ai-dx/stopping-conditions/::1",
+      "/cases/customer-support-ai-dx/stopping-conditions/::2",
+      "/cases/customer-support-ai-dx/stopping-conditions/::3",
+      "/cases/customer-support-ai-dx/stopping-conditions/::4"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/cases/customer-support-ai-dx/why-ai/",
+    "title": "02. 業務要求と方式選定",
+    "visualIds": [
+      "/cases/customer-support-ai-dx/why-ai/::1",
+      "/cases/customer-support-ai-dx/why-ai/::2"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/cases/design-studies/data-migration/",
+    "title": "文書から節へ構造を変えるRAGデータ移行の設計",
+    "visualIds": [
+      "/cases/design-studies/data-migration/::1",
+      "/cases/design-studies/data-migration/::2",
+      "/cases/design-studies/data-migration/::3"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/cases/design-studies/document-lifecycle/",
+    "title": "文書改訂に伴うRAGの更新・承認設計",
+    "visualIds": [
+      "/cases/design-studies/document-lifecycle/::1",
+      "/cases/design-studies/document-lifecycle/::2"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/cases/design-studies/inquiry-analysis/",
+    "title": "問い合わせ履歴から自動化対象と業務要件を決める",
+    "visualIds": [
+      "/cases/design-studies/inquiry-analysis/::1"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/cases/design-studies/metadata-batch/",
+    "title": "RAGメタデータを大量登録するバッチ処理の設計",
+    "visualIds": [
+      "/cases/design-studies/metadata-batch/::1",
+      "/cases/design-studies/metadata-batch/::2",
+      "/cases/design-studies/metadata-batch/::3"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/cases/design-studies/qualification-testing/",
+    "title": "RAGシステムの品質をどうテストするか",
+    "visualIds": [
+      "/cases/design-studies/qualification-testing/::1"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/cases/design-studies/rag-security/",
+    "title": "顧客向けRAGの情報境界を取得段階で設計する",
+    "visualIds": [
+      "/cases/design-studies/rag-security/::1",
+      "/cases/design-studies/rag-security/::2"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/cases/",
+    "title": "事例",
+    "visualIds": [
+      "/cases/::1"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/cases/specification-debt-review/",
+    "title": "仕様書と実装の不整合をどう解消するか",
+    "visualIds": [
+      "/cases/specification-debt-review/::1",
+      "/cases/specification-debt-review/::2",
+      "/cases/specification-debt-review/::3",
+      "/cases/specification-debt-review/::4",
+      "/cases/specification-debt-review/::5"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/cases/system-understanding/connecting-ui-and-internals/",
+    "title": "07. UI操作と内部処理を結び付け、操作結果を追えるようにする",
+    "visualIds": [
+      "/cases/system-understanding/connecting-ui-and-internals/::1"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/cases/system-understanding/human-and-ai-knowledge/",
+    "title": "06. 人が読む仕様とAIが使うKnowledgeを分ける",
+    "visualIds": [
+      "/cases/system-understanding/human-and-ai-knowledge/::1"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/cases/system-understanding/",
+    "title": "理解しにくいレガシーシステムを、変更判断できる状態へ変える",
+    "visualIds": [
+      "/cases/system-understanding/::1"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/cases/system-understanding/project-structure/",
+    "title": "03. 調査の起点を作るため、ファイルとクラスの役割を整理する",
+    "visualIds": [
+      "/cases/system-understanding/project-structure/::1"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/cases/system-understanding/qa-case-study/",
+    "title": "02. 対象システムの変更を妨げる構造と知識の不足を整理する",
+    "visualIds": [],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/cases/system-understanding/qa-case-study-revisited/",
+    "title": "12. QAで暗号処理を調査し、人間の変更判断へつなぐ",
+    "visualIds": [],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/cases/system-understanding/qa-evaluation/",
+    "title": "09. 正しさ・出典・回答拒否から、QAの利用可否を評価する",
+    "visualIds": [],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/cases/system-understanding/qa-operations/",
+    "title": "11. 仕様変更に追従できるKnowledge更新フローを作る",
+    "visualIds": [],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/cases/system-understanding/rag-implementation/",
+    "title": "08. 復元したKnowledgeを、根拠を確認できるQAへつなぐ",
+    "visualIds": [],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/cases/system-understanding/rag-improvement/",
+    "title": "10. 評価結果をKnowledgeと回答範囲の改善へ戻す",
+    "visualIds": [],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/cases/system-understanding/recovering-code-structure/",
+    "title": "04. コードから仕様と依存関係を復元する",
+    "visualIds": [],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/cases/system-understanding/system-understanding-problems/",
+    "title": "01. 仕様を答えられない状態から、復元すべき情報を決める",
+    "visualIds": [],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/cases/system-understanding/visualizing-process-flows/",
+    "title": "05. 処理の流れを復元し、変更影響を追えるようにする",
+    "visualIds": [
+      "/cases/system-understanding/visualizing-process-flows/::1"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/cases/three-ai-maintenance/code-generation-and-unit-tests/",
+    "title": "06. 全体像を共有しながら、コード生成と単体テストを進める",
+    "visualIds": [
+      "/cases/three-ai-maintenance/code-generation-and-unit-tests/::1",
+      "/cases/three-ai-maintenance/code-generation-and-unit-tests/::2"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/cases/three-ai-maintenance/cryptography-and-failure-modes/",
+    "title": "01. 暗号方式の変更で見直すべき異常系を特定する",
+    "visualIds": [
+      "/cases/three-ai-maintenance/cryptography-and-failure-modes/::1",
+      "/cases/three-ai-maintenance/cryptography-and-failure-modes/::2",
+      "/cases/three-ai-maintenance/cryptography-and-failure-modes/::3",
+      "/cases/three-ai-maintenance/cryptography-and-failure-modes/::4",
+      "/cases/three-ai-maintenance/cryptography-and-failure-modes/::5"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/cases/three-ai-maintenance/implementation-design/",
+    "title": "03. コード探索と人間の確認で、変更箇所と実現方法を絞る",
+    "visualIds": [
+      "/cases/three-ai-maintenance/implementation-design/::1",
+      "/cases/three-ai-maintenance/implementation-design/::2",
+      "/cases/three-ai-maintenance/implementation-design/::3"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/cases/three-ai-maintenance/",
+    "title": "複数AIを使い分けるレガシー保守",
+    "visualIds": [
+      "/cases/three-ai-maintenance/::1",
+      "/cases/three-ai-maintenance/::2"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/cases/three-ai-maintenance/results-and-reflections/",
+    "title": "07. 内製化の成果と保守手法の適用条件",
+    "visualIds": [
+      "/cases/three-ai-maintenance/results-and-reflections/::1",
+      "/cases/three-ai-maintenance/results-and-reflections/::2"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/cases/three-ai-maintenance/reviewable-specifications/",
+    "title": "04. 分散した検討結果を、レビュー可能な仕様書へ集約する",
+    "visualIds": [
+      "/cases/three-ai-maintenance/reviewable-specifications/::1",
+      "/cases/three-ai-maintenance/reviewable-specifications/::2"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/cases/three-ai-maintenance/sharing-current-specifications/",
+    "title": "05. 確認した現行仕様をAI間で渡し、仕様書へ反映する",
+    "visualIds": [
+      "/cases/three-ai-maintenance/sharing-current-specifications/::1",
+      "/cases/three-ai-maintenance/sharing-current-specifications/::2"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/cases/three-ai-maintenance/structuring-failure-handling/",
+    "title": "02. 安全停止と責務範囲を定める異常系設計",
+    "visualIds": [
+      "/cases/three-ai-maintenance/structuring-failure-handling/::1",
+      "/cases/three-ai-maintenance/structuring-failure-handling/::2"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/dx/",
+    "title": "DX",
+    "visualIds": [],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/essays/ai-adoption-success-and-value/",
+    "title": "AI導入の成功は、何をもって定義するべきか",
+    "visualIds": [
+      "/essays/ai-adoption-success-and-value/::1"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/essays/ai-capability-and-organization/",
+    "title": "AIの能力と、人間のAI活用能力はなぜ一致しないのか",
+    "visualIds": [
+      "/essays/ai-capability-and-organization/::1"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/essays/ai-career-market/",
+    "title": "採用される側から見たAI人材の転職概況",
+    "visualIds": [],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/essays/ai-case-sharing-and-judgment/",
+    "title": "AI活用事例は、なぜノウハウにならないのか",
+    "visualIds": [
+      "/essays/ai-case-sharing-and-judgment/::1"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/essays/ai-essence/",
+    "title": "AI活用の本質を問う",
+    "visualIds": [
+      "/essays/ai-essence/::1"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/essays/ai-intellectual-collaboration/",
+    "title": "AIを効率化ツールとして捉えることの限界",
+    "visualIds": [
+      "/essays/ai-intellectual-collaboration/::1"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/essays/ai-investment-value-cost-evolution/",
+    "title": "AIシステムへの投資をどう評価するか――価値、コスト、技術進化",
+    "visualIds": [
+      "/essays/ai-investment-value-cost-evolution/::1"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/essays/ai-operation-management-improvement/",
+    "title": "AIを使うことと、成果を生むことはなぜ違うのか",
+    "visualIds": [
+      "/essays/ai-operation-management-improvement/::1"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/essays/ai-roles-beyond-fde/",
+    "title": "AI人材はFDEだけではない――これから進む専門職の細分化",
+    "visualIds": [],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/essays/ai-verification-cost-and-learning/",
+    "title": "AIを使えば、本当に工数は削減されるのか",
+    "visualIds": [
+      "/essays/ai-verification-cost-and-learning/::1"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/essays/dx-and-value/",
+    "title": "DXを学んで、「価値」という言葉が気になるようになった",
+    "visualIds": [
+      "/essays/dx-and-value/::1"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/essays/from-ai-efficiency-to-value/",
+    "title": "AIによる時間削減はゴールではない。生まれた時間をどう使うか",
+    "visualIds": [
+      "/essays/from-ai-efficiency-to-value/::1"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/essays/it-strategy-and-not-building/",
+    "title": "IT戦略では「何を作らないか」も設計する",
+    "visualIds": [
+      "/essays/it-strategy-and-not-building/::1",
+      "/essays/it-strategy-and-not-building/::2",
+      "/essays/it-strategy-and-not-building/::3",
+      "/essays/it-strategy-and-not-building/::4"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/essays/legacy-change-and-retirement/",
+    "title": "レガシーシステムは、変えやすくしながら終わらせる",
+    "visualIds": [
+      "/essays/legacy-change-and-retirement/::1"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/essays/model-competition-and-ecosystems/",
+    "title": "AIはどこへ進化しているのか — モデル競争の裏にある「構造」と「エコシステム」",
+    "visualIds": [],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/essays/rethink-work-before-ai/",
+    "title": "AI化する前に、業務そのものを疑う",
+    "visualIds": [
+      "/essays/rethink-work-before-ai/::1",
+      "/essays/rethink-work-before-ai/::2"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/essays/trust-in-ai-generated-content/",
+    "title": "AI生成コンテンツは、なぜ信頼されにくいのか",
+    "visualIds": [
+      "/essays/trust-in-ai-generated-content/::1",
+      "/essays/trust-in-ai-generated-content/::2",
+      "/essays/trust-in-ai-generated-content/::3"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/evaluation-hitl/code-evaluation-acceptance/",
+    "title": "コード生成AIの評価と採用設計",
+    "visualIds": [
+      "/evaluation-hitl/code-evaluation-acceptance/::1",
+      "/evaluation-hitl/code-evaluation-acceptance/::2",
+      "/evaluation-hitl/code-evaluation-acceptance/::3"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/evaluation-hitl/datasets-and-regression/",
+    "title": "AI評価データセットと回帰評価設計",
+    "visualIds": [
+      "/evaluation-hitl/datasets-and-regression/::1"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/evaluation-hitl/human-review-capability/",
+    "title": "AI時代において「レビューできる人」が価値を持つ理由",
+    "visualIds": [],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/evaluation-hitl/qa-evaluation/",
+    "title": "QAチャットの品質評価設計",
+    "visualIds": [
+      "/evaluation-hitl/qa-evaluation/::1",
+      "/evaluation-hitl/qa-evaluation/::2",
+      "/evaluation-hitl/qa-evaluation/::3",
+      "/evaluation-hitl/qa-evaluation/::4"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/evaluation-hitl/responsibility-and-hitl/",
+    "title": "AI出力の責任境界とHITL",
+    "visualIds": [
+      "/evaluation-hitl/responsibility-and-hitl/::1",
+      "/evaluation-hitl/responsibility-and-hitl/::2",
+      "/evaluation-hitl/responsibility-and-hitl/::3",
+      "/evaluation-hitl/responsibility-and-hitl/::4"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/foundations/ai-business-design/asking-versus-delegating/",
+    "title": "03. AIに聞くことと、AIに仕事を任せることは違う",
+    "visualIds": [
+      "/foundations/ai-business-design/asking-versus-delegating/::1",
+      "/foundations/ai-business-design/asking-versus-delegating/::2",
+      "/foundations/ai-business-design/asking-versus-delegating/::3",
+      "/foundations/ai-business-design/asking-versus-delegating/::4",
+      "/foundations/ai-business-design/asking-versus-delegating/::5",
+      "/foundations/ai-business-design/asking-versus-delegating/::6"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/foundations/ai-business-design/delegation-and-responsibility/",
+    "title": "01. AIに仕事を任せても、責任は消えない",
+    "visualIds": [
+      "/foundations/ai-business-design/delegation-and-responsibility/::1",
+      "/foundations/ai-business-design/delegation-and-responsibility/::2",
+      "/foundations/ai-business-design/delegation-and-responsibility/::3"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/foundations/ai-business-design/evaluating-business-efficiency/",
+    "title": "02. AI導入は効率化とは限らない",
+    "visualIds": [
+      "/foundations/ai-business-design/evaluating-business-efficiency/::1"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/foundations/ai-business-design/explainable-delegation/",
+    "title": "04. AIに任せない条件を、先に決める",
+    "visualIds": [
+      "/foundations/ai-business-design/explainable-delegation/::1",
+      "/foundations/ai-business-design/explainable-delegation/::2"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/foundations/ai-business-design/human-judgment-capability/",
+    "title": "05. AI時代、人間には「判断する力」が求められる",
+    "visualIds": [
+      "/foundations/ai-business-design/human-judgment-capability/::1",
+      "/foundations/ai-business-design/human-judgment-capability/::2",
+      "/foundations/ai-business-design/human-judgment-capability/::3",
+      "/foundations/ai-business-design/human-judgment-capability/::4",
+      "/foundations/ai-business-design/human-judgment-capability/::5",
+      "/foundations/ai-business-design/human-judgment-capability/::6"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/foundations/ai-business-design/",
+    "title": "『生成AIを業務へ組み込む設計原則 ― AI・人間・既存システムの責任をどう分けるか』",
+    "visualIds": [
+      "/foundations/ai-business-design/::1",
+      "/foundations/ai-business-design/::2"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/foundations/answer-scope/",
+    "title": "AIの回答範囲と回答可否の設計",
+    "visualIds": [
+      "/foundations/answer-scope/::1",
+      "/foundations/answer-scope/::2",
+      "/foundations/answer-scope/::3",
+      "/foundations/answer-scope/::4",
+      "/foundations/answer-scope/::5",
+      "/foundations/answer-scope/::6"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/foundations/applicability-and-delegation/",
+    "title": "AI適用可否と委任レベルの設計",
+    "visualIds": [
+      "/foundations/applicability-and-delegation/::1",
+      "/foundations/applicability-and-delegation/::2"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/foundations/attention-efficiency/",
+    "title": "Attentionの計算効率",
+    "visualIds": [
+      "/foundations/attention-efficiency/::1",
+      "/foundations/attention-efficiency/::2",
+      "/foundations/attention-efficiency/::3"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/foundations/attention-information-flow/",
+    "title": "Attentionは系列からどのように情報を集めるのか",
+    "visualIds": [
+      "/foundations/attention-information-flow/::1",
+      "/foundations/attention-information-flow/::2",
+      "/foundations/attention-information-flow/::3",
+      "/foundations/attention-information-flow/::4",
+      "/foundations/attention-information-flow/::5"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/foundations/compute-optimal-scaling/",
+    "title": "言語モデルのスケーリング則",
+    "visualIds": [
+      "/foundations/compute-optimal-scaling/::1",
+      "/foundations/compute-optimal-scaling/::2",
+      "/foundations/compute-optimal-scaling/::3"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/foundations/conditional-probability/",
+    "title": "自己回帰型生成AIの条件付き確率モデル",
+    "visualIds": [
+      "/foundations/conditional-probability/::1",
+      "/foundations/conditional-probability/::2",
+      "/foundations/conditional-probability/::3",
+      "/foundations/conditional-probability/::4",
+      "/foundations/conditional-probability/::5"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/foundations/diffusion-language-models/",
+    "title": "拡散言語モデルは、なぜ左から順番に生成しなくても文章を作れるのか",
+    "visualIds": [
+      "/foundations/diffusion-language-models/::1",
+      "/foundations/diffusion-language-models/::2",
+      "/foundations/diffusion-language-models/::3",
+      "/foundations/diffusion-language-models/::4",
+      "/foundations/diffusion-language-models/::5",
+      "/foundations/diffusion-language-models/::6",
+      "/foundations/diffusion-language-models/::7",
+      "/foundations/diffusion-language-models/::8",
+      "/foundations/diffusion-language-models/::9"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/foundations/guardrail-models/",
+    "title": "ガードレールの数理モデル",
+    "visualIds": [
+      "/foundations/guardrail-models/::1",
+      "/foundations/guardrail-models/::2",
+      "/foundations/guardrail-models/::3",
+      "/foundations/guardrail-models/::4"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/foundations/hallucination-mechanisms/",
+    "title": "ハルシネーションの発生原理",
+    "visualIds": [
+      "/foundations/hallucination-mechanisms/::1",
+      "/foundations/hallucination-mechanisms/::2",
+      "/foundations/hallucination-mechanisms/::3",
+      "/foundations/hallucination-mechanisms/::4",
+      "/foundations/hallucination-mechanisms/::5",
+      "/foundations/hallucination-mechanisms/::6",
+      "/foundations/hallucination-mechanisms/::7"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/foundations/in-context-learning/",
+    "title": "In-Context Learningの原理",
+    "visualIds": [
+      "/foundations/in-context-learning/::1",
+      "/foundations/in-context-learning/::2",
+      "/foundations/in-context-learning/::3",
+      "/foundations/in-context-learning/::4",
+      "/foundations/in-context-learning/::5"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/foundations/language-model-loss/",
+    "title": "言語モデルは何を損失として学習するのか",
+    "visualIds": [
+      "/foundations/language-model-loss/::1",
+      "/foundations/language-model-loss/::2"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/foundations/layered-hallucination-controls/",
+    "title": "ハルシネーションの多層制御設計",
+    "visualIds": [
+      "/foundations/layered-hallucination-controls/::1",
+      "/foundations/layered-hallucination-controls/::2",
+      "/foundations/layered-hallucination-controls/::3",
+      "/foundations/layered-hallucination-controls/::4",
+      "/foundations/layered-hallucination-controls/::5"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/foundations/llm-as-probabilistic-model/",
+    "title": "LLMを確率モデルとして設計するという立場",
+    "visualIds": [
+      "/foundations/llm-as-probabilistic-model/::1"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/foundations/mechanistic-interpretability/",
+    "title": "機構的解釈可能性",
+    "visualIds": [
+      "/foundations/mechanistic-interpretability/::1",
+      "/foundations/mechanistic-interpretability/::2",
+      "/foundations/mechanistic-interpretability/::3",
+      "/foundations/mechanistic-interpretability/::4",
+      "/foundations/mechanistic-interpretability/::5"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/foundations/mixture-of-experts/",
+    "title": "Mixture of Expertsは、なぜ一部のネットワークだけを使って計算するのか",
+    "visualIds": [
+      "/foundations/mixture-of-experts/::1",
+      "/foundations/mixture-of-experts/::2",
+      "/foundations/mixture-of-experts/::3"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/foundations/neural-symbolic-proof/",
+    "title": "神経記号推論と形式的検証",
+    "visualIds": [
+      "/foundations/neural-symbolic-proof/::1",
+      "/foundations/neural-symbolic-proof/::2",
+      "/foundations/neural-symbolic-proof/::3",
+      "/foundations/neural-symbolic-proof/::4",
+      "/foundations/neural-symbolic-proof/::5",
+      "/foundations/neural-symbolic-proof/::6",
+      "/foundations/neural-symbolic-proof/::7",
+      "/foundations/neural-symbolic-proof/::8",
+      "/foundations/neural-symbolic-proof/::9",
+      "/foundations/neural-symbolic-proof/::10"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/foundations/policy-gradient-learning/",
+    "title": "強化学習は、報酬からどのように方策を改善するのか",
+    "visualIds": [
+      "/foundations/policy-gradient-learning/::1",
+      "/foundations/policy-gradient-learning/::2",
+      "/foundations/policy-gradient-learning/::3",
+      "/foundations/policy-gradient-learning/::4",
+      "/foundations/policy-gradient-learning/::5",
+      "/foundations/policy-gradient-learning/::6"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/foundations/preference-learning-dpo/",
+    "title": "言語モデルは、人間の選好をどのように学習するのか",
+    "visualIds": [
+      "/foundations/preference-learning-dpo/::1",
+      "/foundations/preference-learning-dpo/::2"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/foundations/speculative-decoding/",
+    "title": "投機的復号の分布保存と高速化条件",
+    "visualIds": [
+      "/foundations/speculative-decoding/::1",
+      "/foundations/speculative-decoding/::2"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/foundations/state-space-sequence-models/",
+    "title": "状態空間モデル（SSM）の計算原理",
+    "visualIds": [
+      "/foundations/state-space-sequence-models/::1",
+      "/foundations/state-space-sequence-models/::2",
+      "/foundations/state-space-sequence-models/::3"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/foundations/temperature-design/",
+    "title": "Temperatureの数理原理",
+    "visualIds": [
+      "/foundations/temperature-design/::1",
+      "/foundations/temperature-design/::2",
+      "/foundations/temperature-design/::3",
+      "/foundations/temperature-design/::4",
+      "/foundations/temperature-design/::5",
+      "/foundations/temperature-design/::6"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/foundations/test-time-compute-allocation/",
+    "title": "推論時計算の予算配分",
+    "visualIds": [
+      "/foundations/test-time-compute-allocation/::1",
+      "/foundations/test-time-compute-allocation/::2"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/foundations/transformer-computational-limits/",
+    "title": "Transformerの計算能力と理論的限界",
+    "visualIds": [
+      "/foundations/transformer-computational-limits/::1",
+      "/foundations/transformer-computational-limits/::2",
+      "/foundations/transformer-computational-limits/::3"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/foundations/verifiable-reward-reasoning/",
+    "title": "検証可能な報酬は、言語モデルの推論能力をどう変えるのか",
+    "visualIds": [
+      "/foundations/verifiable-reward-reasoning/::1",
+      "/foundations/verifiable-reward-reasoning/::2",
+      "/foundations/verifiable-reward-reasoning/::3"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/garden-notes/",
+    "title": "Garden Notes",
+    "visualIds": [],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/",
+    "title": "Rosarium",
+    "visualIds": [],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/knowledge-context/context-before-model-performance/",
+    "title": "コンテキストに基づくAIと調査経路の選択",
+    "visualIds": [
+      "/knowledge-context/context-before-model-performance/::1"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/knowledge-context/human-and-ai-documentation/",
+    "title": "単一の正本から設計する人向け資料とAI向け資料",
+    "visualIds": [
+      "/knowledge-context/human-and-ai-documentation/::1",
+      "/knowledge-context/human-and-ai-documentation/::2",
+      "/knowledge-context/human-and-ai-documentation/::3",
+      "/knowledge-context/human-and-ai-documentation/::4",
+      "/knowledge-context/human-and-ai-documentation/::5",
+      "/knowledge-context/human-and-ai-documentation/::6",
+      "/knowledge-context/human-and-ai-documentation/::7"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/knowledge-context/instruction-knowledge-evidence/",
+    "title": "Instruction・Knowledge・Evidenceの責務分離",
+    "visualIds": [
+      "/knowledge-context/instruction-knowledge-evidence/::1",
+      "/knowledge-context/instruction-knowledge-evidence/::2",
+      "/knowledge-context/instruction-knowledge-evidence/::3",
+      "/knowledge-context/instruction-knowledge-evidence/::4",
+      "/knowledge-context/instruction-knowledge-evidence/::5",
+      "/knowledge-context/instruction-knowledge-evidence/::6"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/knowledge-context/prompt-failure-modes/",
+    "title": "プロンプト設計の失敗モード",
+    "visualIds": [
+      "/knowledge-context/prompt-failure-modes/::1"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/knowledge-context/prompt-structure/",
+    "title": "プロンプト設計の基本構造",
+    "visualIds": [
+      "/knowledge-context/prompt-structure/::1",
+      "/knowledge-context/prompt-structure/::2",
+      "/knowledge-context/prompt-structure/::3",
+      "/knowledge-context/prompt-structure/::4",
+      "/knowledge-context/prompt-structure/::5",
+      "/knowledge-context/prompt-structure/::6",
+      "/knowledge-context/prompt-structure/::7",
+      "/knowledge-context/prompt-structure/::8",
+      "/knowledge-context/prompt-structure/::9",
+      "/knowledge-context/prompt-structure/::10"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/knowledge-context/qa-behavior-constraints/",
+    "title": "QAチャットの回答・停止・移管設計",
+    "visualIds": [
+      "/knowledge-context/qa-behavior-constraints/::1",
+      "/knowledge-context/qa-behavior-constraints/::2",
+      "/knowledge-context/qa-behavior-constraints/::3",
+      "/knowledge-context/qa-behavior-constraints/::4",
+      "/knowledge-context/qa-behavior-constraints/::5",
+      "/knowledge-context/qa-behavior-constraints/::6"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/knowledge-context/qa-operations/",
+    "title": "QAチャットの運用設計",
+    "visualIds": [
+      "/knowledge-context/qa-operations/::1",
+      "/knowledge-context/qa-operations/::2",
+      "/knowledge-context/qa-operations/::3",
+      "/knowledge-context/qa-operations/::4",
+      "/knowledge-context/qa-operations/::5",
+      "/knowledge-context/qa-operations/::6",
+      "/knowledge-context/qa-operations/::7",
+      "/knowledge-context/qa-operations/::8"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/planning/",
+    "title": "IT戦略・企画",
+    "visualIds": [],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/practices/adoption-governance/",
+    "title": "AI導入を業務へ定着させる",
+    "visualIds": [
+      "/practices/adoption-governance/::1"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/practices/education-and-capability/",
+    "title": "AI教育を原則と実践に分ける",
+    "visualIds": [
+      "/practices/education-and-capability/::1"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/reference/evaluation-metrics/",
+    "title": "評価指標集",
+    "visualIds": [
+      "/reference/evaluation-metrics/::1",
+      "/reference/evaluation-metrics/::2",
+      "/reference/evaluation-metrics/::3",
+      "/reference/evaluation-metrics/::4",
+      "/reference/evaluation-metrics/::5"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/reference/glossary/",
+    "title": "基本用語集",
+    "visualIds": [
+      "/reference/glossary/::1"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/reference/",
+    "title": "用語・数式集",
+    "visualIds": [],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/reference/mathematical-reference/",
+    "title": "数式・記号集",
+    "visualIds": [
+      "/reference/mathematical-reference/::1",
+      "/reference/mathematical-reference/::2",
+      "/reference/mathematical-reference/::3",
+      "/reference/mathematical-reference/::4"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/reference/responsibility-state-model/",
+    "title": "責任境界・状態モデル",
+    "visualIds": [
+      "/reference/responsibility-state-model/::1"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/retired/",
+    "title": "旧記事・退役記事",
+    "visualIds": [],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/sitemap/",
+    "title": "サイトマップ",
+    "visualIds": [
+      "/sitemap/::1"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/software-engineering/ai-design-assistance/",
+    "title": "設計支援AIは消えない。コード生成の次に残る領域",
+    "visualIds": [],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/software-engineering/code-generation-models/",
+    "title": "コード生成AIの構成と動作原理",
+    "visualIds": [
+      "/software-engineering/code-generation-models/::1",
+      "/software-engineering/code-generation-models/::2",
+      "/software-engineering/code-generation-models/::3"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/software-engineering/code-maintenance-context/",
+    "title": "AIによるコード保守を支える情報と検証条件",
+    "visualIds": [
+      "/software-engineering/code-maintenance-context/::1",
+      "/software-engineering/code-maintenance-context/::2"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/software-engineering/development-workflow/",
+    "title": "AIを開発工程に組み込む",
+    "visualIds": [
+      "/software-engineering/development-workflow/::1",
+      "/software-engineering/development-workflow/::2"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/software-engineering/engineering-judgment-in-ai-code-review/",
+    "title": "AIがコードを読めても、違和感に気づくには技術力がいる",
+    "visualIds": [],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/software-engineering/multi-ai-orchestration/",
+    "title": "複数AIの役割分担と工程設計",
+    "visualIds": [
+      "/software-engineering/multi-ai-orchestration/::1",
+      "/software-engineering/multi-ai-orchestration/::2",
+      "/software-engineering/multi-ai-orchestration/::3",
+      "/software-engineering/multi-ai-orchestration/::4"
+    ],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  },
+  {
+    "route": "/system-design/",
+    "title": "システム設計",
+    "visualIds": [],
+    "renderingEvidence": "screenshots/page-index.json: 1440/390/320×Light/Dark",
+    "finalWholePageManualReview": "6条件の全体概要を目視。極長ページの縮図は配置確認に限定し、細字の全件確認とは区別",
+    "production": false,
+    "additionalStateReview": "JS無効900描画、PCパネル300描画を照合。共通パネル6条件と数式拡大120条件を目視・操作検証。重複状態を個別再目視したとの主張はしない。",
+    "latestSnapshot": "normal-site-r29"
+  }
+]

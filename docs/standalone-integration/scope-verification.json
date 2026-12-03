@@ -1,0 +1,18 @@
+{
+  "pass": true,
+  "base": "64f711c2e9e1f402f71c0cf78436900f61185887",
+  "changedManuscripts": [
+    "src/content/architecture/change-and-reevaluation.md",
+    "src/content/essays/it-strategy-and-not-building.md",
+    "src/content/evaluation-hitl/qa-evaluation.md",
+    "src/content/foundations/attention-information-flow.md",
+    "src/content/foundations/conditional-probability.md",
+    "src/content/knowledge-context/prompt-structure.md",
+    "src/content/practices/adoption-governance.md"
+  ],
+  "secondarySourcesUnchanged": true,
+  "booksAndSeriesUnchanged": true,
+  "assetsUnchanged": true,
+  "gardenNotesUnchanged": true,
+  "production": false
+}

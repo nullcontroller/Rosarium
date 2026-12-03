@@ -1,0 +1,30 @@
+[
+  {
+    "asset": "/diagrams/static/foundations--guardrail-models-1-light.svg",
+    "before": "d84b26b7395aad2e1f6bdee7653246c1f0f7f9d9628ab9c0a15b942d75f9b243",
+    "after": "801c06cb7d41d0ce104e56bd96f01c8d6a65e3aa51901a4747aa12c276c643ba",
+    "structurePreserved": true,
+    "decision": "線がラベルの文字を横断しないよう本文の背景色で縁取り。既存のラベル背景も配色に合わせる。"
+  },
+  {
+    "asset": "/diagrams/static/foundations--guardrail-models-1-dark.svg",
+    "before": "f0a4b3fabe744227e0bf1d9ff4b2db86706d5541deda82b76bd0fd22176a09ae",
+    "after": "d5558ee6f49479cc067a84e5594dc3bb2f1b7989f8608b0b4696015fbe552258",
+    "structurePreserved": true,
+    "decision": "線がラベルの文字を横断しないよう本文の背景色で縁取り。既存のラベル背景も配色に合わせる。"
+  },
+  {
+    "asset": "/diagrams/static/software-engineering--code-generation-models-1-light.svg",
+    "before": "2bedf48c62ca1cb77f0e49d2b29f118897a90fe89c85d4874b086b8dcdcfa305",
+    "after": "23b5d6781c76af8ac21bab21005e0bfa9eca7caf9a2b512add4db3bc9f8a3075",
+    "structurePreserved": true,
+    "decision": "線がラベルの文字を横断しないよう本文の背景色で縁取り。既存のラベル背景も配色に合わせる。"
+  },
+  {
+    "asset": "/diagrams/static/software-engineering--code-generation-models-1-dark.svg",
+    "before": "eb15329f684c52e272676b6ecfd1eaee75b90cab9b61fef784244f792bf46119",
+    "after": "d7b157a7386140b4c0c31ff26fc0d4b8f66c5c8cd8798e1ae92c01a5f78ed303",
+    "structurePreserved": true,
+    "decision": "線がラベルの文字を横断しないよう本文の背景色で縁取り。既存のラベル背景も配色に合わせる。"
+  }
+]

@@ -1,4 +1,6 @@
 ---
+import { hasVisualCodeForArticle } from "../lib/visual-code-presentations.mjs";
+import { isInlineIllustrationAdopted } from "../lib/visual-image-decisions.mjs";
 import ReferenceSearch from "../components/ReferenceSearch.astro";
 import BookmarkToggle from "../components/BookmarkToggle.astro";
 import { isBookmarkable } from "../lib/bookmark-catalog.mjs";
@@ -27,7 +29,7 @@ import { domainReferences, primaryDomain } from "../data/knowledge-domains.mjs";
 import { contentUseCases } from "../lib/use-cases";
 import { bookChapterLegacyFragments } from "../data/book-chapter-fragments";
 import ContentHistory from "../components/ContentHistory.astro";
-import { url, layerLabel, publicEntry, publishedEntry, formatDateJa } from "../lib/site";
+import { base, url, layerLabel, publicEntry, publishedEntry, formatDateJa } from "../lib/site";
 import LifecycleNote from "../components/LifecycleNote.astro";
 import DesignStudiesList from "../components/DesignStudiesList.astro";
 import { getArchiveGroup } from "../lib/archive";
@@ -128,9 +130,11 @@ const bookNavigation = series.length
   headings={headings.filter((heading) => content.body.includes(`id="${heading.slug}"`)).map((heading) => ({ ...heading, text: heading.text.replace("Related Design Principles", "関連する設計原則").replace("Related Design", "関連する設計") }))}
   bookNavigation={bookNavigation}
 >
+  {(content.body.includes('editorial-figure') || content.body.includes('/diagrams/')) && <link slot="head" rel="stylesheet" href={`${base}/diagrams/editorial/figures.css`} />}
+  {hasVisualCodeForArticle(entry.id) && <link slot="head" rel="stylesheet" href={`${base}/diagrams/editorial/visual-flows.css`} />}
   {d.layer === "reference" && <ReferenceSearch />}
   {d.status === "draft" && <p class="meta" role="note">レビュー用初稿：内容・公開可否は所有者の確認前です。</p>}
-  <article id={d.layer === "reference" ? "reference-main-browse" : undefined} data-lifecycle={d.lifecycle} data-archive-kind={getArchiveGroup(entry)} data-pagefind-body>
+  <article data-editorial-reviewed={content.body.includes('editorial-figure') || undefined} id={d.layer === "reference" ? "reference-main-browse" : undefined} data-lifecycle={d.lifecycle} data-archive-kind={getArchiveGroup(entry)} data-pagefind-body>
     <header class="document-header">
       <DesignArea id={entry.id} />
       <p class="eyebrow" hidden={!!designAreaFor(entry.id)}>
@@ -191,7 +195,7 @@ const bookNavigation = series.length
     </aside>}
     {entry.id === "cases/system-understanding" && <p class="archive-status"><span class="archive-state-icon"><Icon name="cases" size="meta" /></span>旧事例</p>}
     {entry.id !== "cases/system-understanding" && <LifecycleNote lifecycle={d.lifecycle} archiveKind={getArchiveGroup(entry)} reason={d.lifecycle_reason} />}
-    {d.cover && d.show_cover && (
+    {d.cover && d.show_cover && isInlineIllustrationAdopted(d.cover) && (
       <img
         class="book-cover"
         src={d.cover}

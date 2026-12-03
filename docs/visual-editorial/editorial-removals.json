@@ -1,0 +1,54 @@
+[
+  {
+    "source": "src/content/architecture/change-and-reevaluation.md",
+    "assetKey": "architecture--change-and-reevaluation-2",
+    "action": "不採用",
+    "reason": "直後の表が段階・外部影響・確認条件を一体で定義するため、段階名だけの直列図を重ねない。",
+    "preservation": "fee37ff / a553f4d / original source asset retained",
+    "anchorsPreserved": []
+  },
+  {
+    "source": "src/content/cases/asset-management-app-a-architecture/development-management.md",
+    "assetKey": "development-responsibility",
+    "action": "不採用",
+    "reason": "人間・ChatGPT・Codexの責務は直前の表が完全に定義しており、同じ三者の列挙図は重ねない。判断待ちの構造を比較する次の図は維持。",
+    "preservation": "fee37ff / a553f4d / original source asset retained",
+    "anchorsPreserved": []
+  },
+  {
+    "source": "src/content/cases/asset-management-app-a-architecture/market-data.md",
+    "assetKey": "price-decision",
+    "action": "不採用",
+    "reason": "場中取得を見送った判断と17時から夜間への変更は、直前の2節で区別して説明済み。要約の繰返しを除去し、失敗時の扱いへ接続する。",
+    "preservation": "fee37ff / a553f4d / original source asset retained",
+    "anchorsPreserved": []
+  },
+  {
+    "source": "src/content/cases/specification-debt-review.md",
+    "assetKey": "spec-reference/decision",
+    "action": "不採用",
+    "reason": "図1と直後の比較表、方式選定の本文で、個別提供・統合・リポジトリ参照の比較と採否を説明済み。採用構成の図2は維持し、同じ判断を再度直列にした図3を省く。",
+    "preservation": "fee37ff / a553f4d / original source asset retained",
+    "anchorsPreserved": [
+      "spec-reference-figure-3"
+    ]
+  },
+  {
+    "source": "src/content/cases/ai-technical-investigation/memory-leak-investigation.md",
+    "assetKey": "investigation/timeline",
+    "action": "不採用",
+    "reason": "全3段階の総括はBook目次と担当者別時系列に既にある。残存リーク章には、調査範囲・版差分・候補選択という固有の3図だけを残し、総括の重複と長大な占有面積を減らす。2人日と約2週間の区別は本文と他章で保全。",
+    "anchorsPreserved": [
+      "investigation-figure-12"
+    ]
+  },
+  {
+    "source": "src/content/cases/ai-technical-investigation/reusable-method.md",
+    "assetKey": "investigation/instruction-model",
+    "action": "統合",
+    "reason": "9つの入力要素は関係図より表が適する。要素を表へ移し、調査の循環は図13に担当させる。候補と確定原因の違い、適用条件、旧アンカーを保全。",
+    "anchorsPreserved": [
+      "investigation-figure-14"
+    ]
+  }
+]

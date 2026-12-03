@@ -1,0 +1,1051 @@
+{
+  "url": "https://nullcontroller.tail8bbb3b.ts.net:8453/",
+  "snapshot": "staging-site-r29",
+  "production": false,
+  "pass": true,
+  "rows": [
+    {
+      "route": "/404.html",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/about/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/ai/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/architecture/change-and-reevaluation/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/architecture/cost-latency-routing/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/architecture/observability-and-slo/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/architecture/prompts-as-interfaces/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/architecture/reference-architecture/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/architecture/requirements-to-system-method/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/architecture/security-threat-modeling/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/career/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/cases/ai-technical-investigation/background/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/cases/ai-technical-investigation/crash-resolution/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/cases/ai-technical-investigation/findings-and-evaluation/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/cases/ai-technical-investigation/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/cases/ai-technical-investigation/initial-investigation/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/cases/ai-technical-investigation/investigation-input/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/cases/ai-technical-investigation/investigation-scope/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/cases/ai-technical-investigation/memory-leak-investigation/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/cases/ai-technical-investigation/reusable-method/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/cases/ai-technical-investigation/shared-library-investigation/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/cases/asset-management-app-a-architecture/architecture/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/cases/asset-management-app-a-architecture/backup-and-recovery/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/cases/asset-management-app-a-architecture/cashflow-and-input/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/cases/asset-management-app-a-architecture/development-management/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/cases/asset-management-app-a-architecture/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/cases/asset-management-app-a-architecture/market-data/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/cases/asset-management-app-a-architecture/requirements/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/cases/asset-management-app-a-architecture/review-and-quality/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/cases/customer-support-ai-dx/customer-experience/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/cases/customer-support-ai-dx/design-principles/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/cases/customer-support-ai-dx/executive-summary/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/cases/customer-support-ai-dx/human-handoff/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/cases/customer-support-ai-dx/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/cases/customer-support-ai-dx/knowledge-design/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/cases/customer-support-ai-dx/poc-effect-evaluation/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/cases/customer-support-ai-dx/poc-evaluation/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/cases/customer-support-ai-dx/poc-metadata-improvement/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/cases/customer-support-ai-dx/responsibility-boundary/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/cases/customer-support-ai-dx/stopping-conditions/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/cases/customer-support-ai-dx/why-ai/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/cases/design-studies/data-migration/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/cases/design-studies/document-lifecycle/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/cases/design-studies/inquiry-analysis/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/cases/design-studies/metadata-batch/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/cases/design-studies/qualification-testing/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/cases/design-studies/rag-security/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/cases/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/cases/specification-debt-review/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/cases/system-understanding/connecting-ui-and-internals/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/cases/system-understanding/human-and-ai-knowledge/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/cases/system-understanding/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/cases/system-understanding/project-structure/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/cases/system-understanding/qa-case-study/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/cases/system-understanding/qa-case-study-revisited/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/cases/system-understanding/qa-evaluation/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/cases/system-understanding/qa-operations/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/cases/system-understanding/rag-implementation/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/cases/system-understanding/rag-improvement/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/cases/system-understanding/recovering-code-structure/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/cases/system-understanding/system-understanding-problems/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/cases/system-understanding/visualizing-process-flows/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/cases/three-ai-maintenance/code-generation-and-unit-tests/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/cases/three-ai-maintenance/cryptography-and-failure-modes/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/cases/three-ai-maintenance/implementation-design/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/cases/three-ai-maintenance/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/cases/three-ai-maintenance/results-and-reflections/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/cases/three-ai-maintenance/reviewable-specifications/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/cases/three-ai-maintenance/sharing-current-specifications/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/cases/three-ai-maintenance/structuring-failure-handling/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/dx/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/essays/ai-adoption-success-and-value/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/essays/ai-capability-and-organization/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/essays/ai-career-market/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/essays/ai-case-sharing-and-judgment/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/essays/ai-essence/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/essays/ai-intellectual-collaboration/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/essays/ai-investment-value-cost-evolution/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/essays/ai-operation-management-improvement/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/essays/ai-roles-beyond-fde/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/essays/ai-verification-cost-and-learning/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/essays/dx-and-value/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/essays/from-ai-efficiency-to-value/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/essays/it-strategy-and-not-building/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/essays/legacy-change-and-retirement/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/essays/model-competition-and-ecosystems/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/essays/rethink-work-before-ai/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/essays/trust-in-ai-generated-content/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/evaluation-hitl/code-evaluation-acceptance/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/evaluation-hitl/datasets-and-regression/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/evaluation-hitl/human-review-capability/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/evaluation-hitl/qa-evaluation/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/evaluation-hitl/responsibility-and-hitl/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/foundations/ai-business-design/asking-versus-delegating/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/foundations/ai-business-design/delegation-and-responsibility/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/foundations/ai-business-design/evaluating-business-efficiency/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/foundations/ai-business-design/explainable-delegation/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/foundations/ai-business-design/human-judgment-capability/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/foundations/ai-business-design/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/foundations/answer-scope/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/foundations/applicability-and-delegation/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/foundations/attention-efficiency/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/foundations/attention-information-flow/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/foundations/compute-optimal-scaling/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/foundations/conditional-probability/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/foundations/diffusion-language-models/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/foundations/guardrail-models/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/foundations/hallucination-mechanisms/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/foundations/in-context-learning/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/foundations/language-model-loss/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/foundations/layered-hallucination-controls/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/foundations/llm-as-probabilistic-model/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/foundations/mechanistic-interpretability/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/foundations/mixture-of-experts/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/foundations/neural-symbolic-proof/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/foundations/policy-gradient-learning/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/foundations/preference-learning-dpo/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/foundations/speculative-decoding/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/foundations/state-space-sequence-models/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/foundations/temperature-design/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/foundations/test-time-compute-allocation/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/foundations/transformer-computational-limits/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/foundations/verifiable-reward-reasoning/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/garden-notes/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/knowledge-context/context-before-model-performance/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/knowledge-context/human-and-ai-documentation/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/knowledge-context/instruction-knowledge-evidence/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/knowledge-context/prompt-failure-modes/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/knowledge-context/prompt-structure/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/knowledge-context/qa-behavior-constraints/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/knowledge-context/qa-operations/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/planning/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/practices/adoption-governance/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/practices/education-and-capability/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/reference/evaluation-metrics/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/reference/glossary/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/reference/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/reference/mathematical-reference/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/reference/responsibility-state-model/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/retired/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/sitemap/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/software-engineering/ai-design-assistance/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/software-engineering/code-generation-models/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/software-engineering/code-maintenance-context/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/software-engineering/development-workflow/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/software-engineering/engineering-judgment-in-ai-code-review/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/software-engineering/multi-ai-orchestration/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    },
+    {
+      "route": "/system-design/",
+      "status": 200,
+      "htmlIdentical": true,
+      "noindex": true,
+      "analyticsAbsent": true
+    }
+  ]
+}

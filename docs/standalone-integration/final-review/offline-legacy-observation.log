@@ -1,0 +1,15 @@
+{"offlineStatus":503,"url":"https://nullcontroller.tail8bbb3b.ts.net:8453/essays/ai-investment-value-cost-evolution/#%E8%87%AA%E5%BE%8B%E5%8C%96%E3%81%AF%E6%88%90%E6%9E%9C%E3%82%92%E5%BE%97%E3%82%8B%E3%81%9F%E3%82%81%E3%81%AE%E6%89%8B%E6%AE%B5","title":"オフライン | Rosarium","text":"オフラインです\n\nこのページはまだ保存されていません。接続後にもう一度開いてください。\n\nRosariumへ · 前のページへ戻る"}
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+page.waitForURL: Timeout 8000ms exceeded.
+=========================== logs ===========================
+waiting for navigation until "load"
+============================================================
+    at D:\50.GitHub\50.Rosarium\standalone-integration-review-20261204\docs\standalone-integration\final-review\browser.mjs:17:452 {
+  log: [],
+  name: 'TimeoutError'
+}
+
+Node.js v24.15.0

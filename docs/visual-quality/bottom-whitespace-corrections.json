@@ -1,0 +1,34 @@
+[
+  {
+    "asset": "public/diagrams/asset-management-app-a-architecture/monthly-input-light.svg",
+    "beforeHeight": 600,
+    "afterHeight": 516,
+    "lastNodeBottom": 492,
+    "bottomMargin": 24,
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "public/diagrams/asset-management-app-a-architecture/monthly-input-dark.svg",
+    "beforeHeight": 600,
+    "afterHeight": 516,
+    "lastNodeBottom": 492,
+    "bottomMargin": 24,
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "public/diagrams/asset-management-app-a-architecture/monthly-backup-light.svg",
+    "beforeHeight": 600,
+    "afterHeight": 516,
+    "lastNodeBottom": 492,
+    "bottomMargin": 24,
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "public/diagrams/asset-management-app-a-architecture/monthly-backup-dark.svg",
+    "beforeHeight": 600,
+    "afterHeight": 516,
+    "lastNodeBottom": 492,
+    "bottomMargin": 24,
+    "labelsAndGeometryPreserved": true
+  }
+]

@@ -61,6 +61,77 @@ const informationArchitectureChanges = [
 ];
 const curatedRecentGrowth = [
 {
+  "date": "2026-12-04",
+  "type": "revised",
+  "title": "関連する技術記事の統合と説明構造の改善",
+  "category": "Rosarium",
+  "icon": "updates",
+  "topics": [
+    {
+      "title": "関連する技術記事の統合と説明構造の改善",
+      "summary": "IT投資、AIの業務定着、プロンプト、品質評価、運用管理、Attention、生成確率に関する技術記事を主題ごとに整理しました。関連する原理と設計判断を一つの記事でたどれる構成にしました。",
+      "links": [
+        {
+          "path": "essays/it-strategy-and-not-building",
+          "title": "IT投資をどう選ぶか ― 作る・使う・作らないをライフサイクルで判断する"
+        },
+        {
+          "path": "practices/adoption-governance",
+          "title": "AIを業務へ定着させる ― 役割・教育・評価を一つの運用にする"
+        },
+        {
+          "path": "knowledge-context/prompt-structure",
+          "title": "業務プロンプトの設計 ― 指示・知識・根拠を分け、出力契約まで組み立てる"
+        },
+        {
+          "path": "evaluation-hitl/qa-evaluation",
+          "title": "生成AIの評価設計 ― QAを例に、評価データ・指標・回帰検証をつなぐ"
+        },
+        {
+          "path": "architecture/change-and-reevaluation",
+          "title": "AIシステムの運用・変更管理 ― 観測、SLO、再評価、復旧をつなぐ"
+        },
+        {
+          "path": "foundations/attention-information-flow",
+          "title": "Attentionの計算原理と効率化 ― 情報の集約からメモリ転送まで"
+        },
+        {
+          "path": "foundations/conditional-probability",
+          "title": "生成AIの出力はどう決まるか ― 条件付き確率と生成設定の数理"
+        }
+      ]
+    }
+  ],
+  "changes": [
+    {
+      "action": "revised",
+      "text": "関連する技術記事の統合と説明構造の改善",
+      "contentIds": [
+        "essays/it-strategy-and-not-building",
+        "practices/adoption-governance",
+        "knowledge-context/prompt-structure",
+        "evaluation-hitl/qa-evaluation",
+        "architecture/change-and-reevaluation",
+        "foundations/attention-information-flow",
+        "foundations/conditional-probability"
+      ]
+    },
+    {
+      "action": "integrated",
+      "text": "旧原稿とURLを保全し、統合先の対応節へ案内",
+      "contentIds": [
+        "essays/ai-investment-value-cost-evolution",
+        "practices/education-and-capability",
+        "knowledge-context/instruction-knowledge-evidence",
+        "evaluation-hitl/datasets-and-regression",
+        "architecture/observability-and-slo",
+        "foundations/attention-efficiency",
+        "foundations/temperature-design"
+      ]
+    }
+  ]
+},
+{
   date: "2026-11-29",
   type: "revised",
   title: "資産管理アプリAの保管方式を更新",

@@ -4,7 +4,7 @@ import Site from "../layouts/Site.astro";
 import DesignStudiesGateway from "../components/DesignStudiesGateway.astro";
 import SeriesIndex from "../components/SeriesIndex.astro";
 import { caseStudies, type Entry } from "../lib/navigation";
-import { activeEntry, url } from "../lib/site";
+import { base, activeEntry, url } from "../lib/site";
 import PageHeader from "../components/PageHeader.astro";
 import { independentCases } from "../lib/case-context.mjs";
 import { isDraftPreview } from "../lib/draft-preview.mjs";
@@ -27,7 +27,18 @@ const headings = [
 
 <Site title="事例" section="cases" headings={headings} toc="never">
   <PageHeader alignHero navigationPath="cases" title="事例" />
-  <p>業務上の実務経験と個人開発を区別し、課題に対する設計判断と確認できた結果を示します。業務実務事例では、Bookとそこから派生した仮想設計も確認できます。</p>
+  <link slot="head" rel="stylesheet" href={`${base}/diagrams/editorial/figures.css`} />
+  <figure class="diagram diagram-static editorial-figure">
+    <div class="editorial-wide">
+      <img class="diagram-light" src={`${base}/diagrams/editorial/case-families-wide-light.svg`} width="680" height="230" loading="lazy" alt="業務実務事例と個人開発事例は対等な区分。実務から条件を変えた仮想設計が派生し、実際の業務成果とは区別される。" />
+      <img class="diagram-dark" src={`${base}/diagrams/editorial/case-families-wide-dark.svg`} width="680" height="230" loading="lazy" alt="業務実務事例と個人開発事例は対等な区分。実務から条件を変えた仮想設計が派生し、実際の業務成果とは区別される。" />
+    </div>
+    <div class="editorial-narrow">
+      <img class="diagram-light" src={`${base}/diagrams/editorial/case-families-narrow-light.svg`} width="300" height="260" loading="lazy" alt="業務実務事例と個人開発事例は対等な区分。実務から条件を変えた仮想設計が派生し、実際の業務成果とは区別される。" />
+      <img class="diagram-dark" src={`${base}/diagrams/editorial/case-families-narrow-dark.svg`} width="300" height="260" loading="lazy" alt="業務実務事例と個人開発事例は対等な区分。実務から条件を変えた仮想設計が派生し、実際の業務成果とは区別される。" />
+    </div>
+    <figcaption>実務を基に条件を変える仮想設計は、実際の業務成果と区別します。</figcaption>
+  </figure>
   {caseGroups
     .filter((group) => group.studies.length > 0)
     .map((group) => (

@@ -1,24 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="600" viewBox="0 0 480 600" role="img" aria-labelledby="title desc">
-<title id="title">月末バックアップ</title>
-<desc id="desc">業務上の役割と設計判断を整理する。</desc>
-<rect width="480" height="600" rx="12" fill="#14221e"/>
-<text x="24" y="32" fill="#c5d8cd" font-family="sans-serif" font-size="22">月末バックアップ</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="516" viewBox="0 0 480 516" role="img" aria-labelledby="title desc">
+<title id="title">&#x6708;&#x672b;&#x30d0;&#x30c3;&#x30af;&#x30a2;&#x30c3;&#x30d7;</title>
+<desc id="desc">&#x696d;&#x52d9;&#x4e0a;&#x306e;&#x5f79;&#x5272;&#x3068;&#x8a2d;&#x8a08;&#x5224;&#x65ad;&#x3092;&#x6574;&#x7406;&#x3059;&#x308b;&#x3002;</desc>
 <rect x="20" y="56" width="440" height="76" rx="9" fill="#20392f" stroke="#9ad1ad" stroke-width="2"/>
-<text x="240" y="86" text-anchor="middle" fill="#edf5ef" font-family="sans-serif" font-size="24" font-weight="600">月末の記録を保存</text>
-<text x="240" y="115" text-anchor="middle" fill="#c5d8cd" font-family="sans-serif" font-size="22">バックアップを開始</text>
+<text x="240" y="82" text-anchor="middle" fill="#edf5ef" font-family="sans-serif" font-size="22" font-weight="600">&#x6708;&#x672b;&#x306e;&#x8a18;&#x9332;&#x3092;&#x4fdd;&#x5b58;</text>
+<text x="240" y="118" text-anchor="middle" fill="#c5d8cd" font-family="sans-serif" font-size="20">&#x30d0;&#x30c3;&#x30af;&#x30a2;&#x30c3;&#x30d7;&#x3092;&#x958b;&#x59cb;</text>
 <path d="M240 135 V167" fill="none" stroke="#9ad1ad" stroke-width="2"/>
 <path d="M235 162 L240 169 L245 162" fill="none" stroke="#9ad1ad"/>
 <rect x="20" y="176" width="440" height="76" rx="9" fill="#20392f" stroke="#9ad1ad" stroke-width="2"/>
-<text x="240" y="206" text-anchor="middle" fill="#edf5ef" font-family="sans-serif" font-size="24" font-weight="600">新しいバックアップを作成</text>
-<text x="240" y="235" text-anchor="middle" fill="#c5d8cd" font-family="sans-serif" font-size="22">外付けHDDへ保存</text>
+<text x="240" y="202" text-anchor="middle" fill="#edf5ef" font-family="sans-serif" font-size="22" font-weight="600">&#x65b0;&#x3057;&#x3044;&#x30d0;&#x30c3;&#x30af;&#x30a2;&#x30c3;&#x30d7;&#x3092;&#x4f5c;&#x6210;</text>
+<text x="240" y="238" text-anchor="middle" fill="#c5d8cd" font-family="sans-serif" font-size="20">&#x5916;&#x4ed8;&#x3051;HDD&#x3078;&#x4fdd;&#x5b58;</text>
 <path d="M240 255 V287" fill="none" stroke="#9ad1ad" stroke-width="2"/>
 <path d="M235 282 L240 289 L245 282" fill="none" stroke="#9ad1ad"/>
 <rect x="20" y="296" width="440" height="76" rx="9" fill="#20392f" stroke="#9ad1ad" stroke-width="2"/>
-<text x="240" y="326" text-anchor="middle" fill="#edf5ef" font-family="sans-serif" font-size="24" font-weight="600">保存成功を確認</text>
-<text x="240" y="355" text-anchor="middle" fill="#c5d8cd" font-family="sans-serif" font-size="22">失敗時は既存分を保持</text>
+<text x="240" y="322" text-anchor="middle" fill="#edf5ef" font-family="sans-serif" font-size="22" font-weight="600">&#x4fdd;&#x5b58;&#x6210;&#x529f;&#x3092;&#x78ba;&#x8a8d;</text>
+<text x="240" y="358" text-anchor="middle" fill="#c5d8cd" font-family="sans-serif" font-size="20">&#x5931;&#x6557;&#x6642;&#x306f;&#x65e2;&#x5b58;&#x5206;&#x3092;&#x4fdd;&#x6301;</text>
 <path d="M240 375 V407" fill="none" stroke="#9ad1ad" stroke-width="2"/>
 <path d="M235 402 L240 409 L245 402" fill="none" stroke="#9ad1ad"/>
 <rect x="20" y="416" width="440" height="76" rx="9" fill="#20392f" stroke="#9ad1ad" stroke-width="2"/>
-<text x="240" y="446" text-anchor="middle" fill="#edf5ef" font-family="sans-serif" font-size="24" font-weight="600">成功後に古い分を削除</text>
-<text x="240" y="475" text-anchor="middle" fill="#c5d8cd" font-family="sans-serif" font-size="22">最新3回分を保持</text>
+<text x="240" y="442" text-anchor="middle" fill="#edf5ef" font-family="sans-serif" font-size="22" font-weight="600">&#x6210;&#x529f;&#x5f8c;&#x306b;&#x53e4;&#x3044;&#x5206;&#x3092;&#x524a;&#x9664;</text>
+<text x="240" y="478" text-anchor="middle" fill="#c5d8cd" font-family="sans-serif" font-size="20">&#x6700;&#x65b0;3&#x56de;&#x5206;&#x3092;&#x4fdd;&#x6301;</text>
 </svg>

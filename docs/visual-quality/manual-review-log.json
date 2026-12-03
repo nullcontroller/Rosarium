@@ -1,0 +1,3201 @@
+[
+  {
+    "sheet": "inspection-final/1440-light-00.jpg",
+    "scope": "分割して可読性を保った個別図解・表・正式フロー・図説の実描画。記事全体の確認は別記。",
+    "finding": "PCの文字・経路・区別を確認。図説の末尾を含め表示。実務の担当範囲、仮想設計、個人開発の正本・バックアップの関係を保持。追加の不具合なし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T15:08:27.134Z"
+  },
+  {
+    "sheet": "inspection-final/1440-light-01.jpg",
+    "scope": "分割して可読性を保った個別図解・表・正式フロー・図説の実描画。記事全体の確認は別記。",
+    "finding": "PCの文字・経路・区別を確認。図説の末尾を含め表示。実務の担当範囲、仮想設計、個人開発の正本・バックアップの関係を保持。追加の不具合なし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T15:08:27.136Z"
+  },
+  {
+    "sheet": "inspection-final/1440-light-02.jpg",
+    "scope": "分割して可読性を保った個別図解・表・正式フロー・図説の実描画。記事全体の確認は別記。",
+    "finding": "PCの文字・経路・区別を確認。図説の末尾を含め表示。実務の担当範囲、仮想設計、個人開発の正本・バックアップの関係を保持。追加の不具合なし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T15:08:27.136Z"
+  },
+  {
+    "sheet": "inspection-final/1440-light-03.jpg",
+    "scope": "分割して可読性を保った個別図解・表・正式フロー・図説の実描画。記事全体の確認は別記。",
+    "finding": "PCの文字・経路・区別を確認。図説の末尾を含め表示。実務の担当範囲、仮想設計、個人開発の正本・バックアップの関係を保持。追加の不具合なし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T15:08:27.136Z"
+  },
+  {
+    "sheet": "inspection-final/1440-light-04.jpg",
+    "scope": "分割して可読性を保った個別図解・表・正式フロー・図説の実描画。記事全体の確認は別記。",
+    "finding": "PCの文字・経路・区別を確認。図説の末尾を含め表示。実務の担当範囲、仮想設計、個人開発の正本・バックアップの関係を保持。追加の不具合なし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T15:08:27.136Z"
+  },
+  {
+    "sheet": "inspection-final/1440-light-05.jpg",
+    "scope": "分割して可読性を保った個別図解・表・正式フロー・図説の実描画。記事全体の確認は別記。",
+    "finding": "PCの文字・経路・区別を確認。図説の末尾を含め表示。実務の担当範囲、仮想設計、個人開発の正本・バックアップの関係を保持。追加の不具合なし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T15:08:27.136Z"
+  },
+  {
+    "sheet": "inspection-final/1440-light-06.jpg",
+    "recordedAt": "2026-12-03T15:14:08.185Z",
+    "scope": "個別図解・表・図説の分割実表示。長い図も全パートを確認。記事全体は別確認。",
+    "finding": "仮想設計の条件・承認境界、責任分担・停止条件を保全。PCの分岐ラベルが隣接ノードの枠へ接近する問題を発見し、既存縦配置へ切り替える。狭幅5列の保守工程は正式名の縦配置へ改修中。",
+    "status": "指摘あり・修正後の確認待ち"
+  },
+  {
+    "sheet": "inspection-final/1440-light-07.jpg",
+    "recordedAt": "2026-12-03T15:14:08.187Z",
+    "scope": "個別図解・表・図説の分割実表示。長い図も全パートを確認。記事全体は別確認。",
+    "finding": "仮想設計の条件・承認境界、責任分担・停止条件を保全。PCの分岐ラベルが隣接ノードの枠へ接近する問題を発見し、既存縦配置へ切り替える。狭幅5列の保守工程は正式名の縦配置へ改修中。",
+    "status": "指摘あり・修正後の確認待ち"
+  },
+  {
+    "sheet": "inspection-final/1440-light-08.jpg",
+    "recordedAt": "2026-12-03T15:14:08.187Z",
+    "scope": "個別図解・表・図説の分割実表示。長い図も全パートを確認。記事全体は別確認。",
+    "finding": "仮想設計の条件・承認境界、責任分担・停止条件を保全。PCの分岐ラベルが隣接ノードの枠へ接近する問題を発見し、既存縦配置へ切り替える。狭幅5列の保守工程は正式名の縦配置へ改修中。",
+    "status": "指摘あり・修正後の確認待ち"
+  },
+  {
+    "sheet": "inspection-final/1440-light-09.jpg",
+    "recordedAt": "2026-12-03T15:14:08.187Z",
+    "scope": "個別図解・表・図説の分割実表示。長い図も全パートを確認。記事全体は別確認。",
+    "finding": "仮想設計の条件・承認境界、責任分担・停止条件を保全。PCの分岐ラベルが隣接ノードの枠へ接近する問題を発見し、既存縦配置へ切り替える。狭幅5列の保守工程は正式名の縦配置へ改修中。",
+    "status": "指摘あり・修正後の確認待ち"
+  },
+  {
+    "sheet": "inspection-final/1440-light-10.jpg",
+    "recordedAt": "2026-12-03T15:14:08.187Z",
+    "scope": "個別図解・表・図説の分割実表示。長い図も全パートを確認。記事全体は別確認。",
+    "finding": "仮想設計の条件・承認境界、責任分担・停止条件を保全。PCの分岐ラベルが隣接ノードの枠へ接近する問題を発見し、既存縦配置へ切り替える。狭幅5列の保守工程は正式名の縦配置へ改修中。",
+    "status": "指摘あり・修正後の確認待ち"
+  },
+  {
+    "sheet": "inspection-final/1440-light-11.jpg",
+    "recordedAt": "2026-12-03T15:14:08.187Z",
+    "scope": "個別図解・表・図説の分割実表示。長い図も全パートを確認。記事全体は別確認。",
+    "finding": "仮想設計の条件・承認境界、責任分担・停止条件を保全。PCの分岐ラベルが隣接ノードの枠へ接近する問題を発見し、既存縦配置へ切り替える。狭幅5列の保守工程は正式名の縦配置へ改修中。",
+    "status": "指摘あり・修正後の確認待ち"
+  },
+  {
+    "sheet": "inspection-final/1440-light-12.jpg",
+    "scope": "r11/r12の個別図・図説の実描画。最新r17の差分は別途再確認。",
+    "finding": "保守フローの窮屈な横配置を修正対象として記録。",
+    "status": "一次目視済み・変更箇所は再確認待ち",
+    "recordedAt": "2026-12-03T15:37:07.949Z"
+  },
+  {
+    "sheet": "inspection-final/1440-light-13.jpg",
+    "scope": "r11/r12の個別図・図説の実描画。最新r17の差分は別途再確認。",
+    "finding": "文字・接続・前後の図説を確認。長い語の不自然な分断は共有組版の修正対象として最新版で再確認する。",
+    "status": "一次目視済み・変更箇所は再確認待ち",
+    "recordedAt": "2026-12-03T15:37:07.951Z"
+  },
+  {
+    "sheet": "inspection-final/1440-light-14.jpg",
+    "scope": "r11/r12の個別図・図説の実描画。最新r17の差分は別途再確認。",
+    "finding": "文字・接続・前後の図説を確認。長い語の不自然な分断は共有組版の修正対象として最新版で再確認する。",
+    "status": "一次目視済み・変更箇所は再確認待ち",
+    "recordedAt": "2026-12-03T15:37:07.951Z"
+  },
+  {
+    "sheet": "inspection-final/1440-light-15.jpg",
+    "scope": "r11/r12の個別図・図説の実描画。最新r17の差分は別途再確認。",
+    "finding": "文字・接続・前後の図説を確認。長い語の不自然な分断は共有組版の修正対象として最新版で再確認する。",
+    "status": "一次目視済み・変更箇所は再確認待ち",
+    "recordedAt": "2026-12-03T15:37:07.951Z"
+  },
+  {
+    "sheet": "inspection-final/1440-light-16.jpg",
+    "scope": "r11/r12の個別図・図説の実描画。最新r17の差分は別途再確認。",
+    "finding": "文字・接続・前後の図説を確認。長い語の不自然な分断は共有組版の修正対象として最新版で再確認する。",
+    "status": "一次目視済み・変更箇所は再確認待ち",
+    "recordedAt": "2026-12-03T15:37:07.951Z"
+  },
+  {
+    "sheet": "inspection-final/1440-light-17.jpg",
+    "scope": "r11/r12の個別図・図説の実描画。最新r17の差分は別途再確認。",
+    "finding": "文字・接続・前後の図説を確認。長い語の不自然な分断は共有組版の修正対象として最新版で再確認する。",
+    "status": "一次目視済み・変更箇所は再確認待ち",
+    "recordedAt": "2026-12-03T15:37:07.951Z"
+  },
+  {
+    "sheet": "inspection-final/1440-light-18.jpg",
+    "scope": "r11/r12の個別図・図説の実描画。最新r17の差分は別途再確認。",
+    "finding": "数理グラフと図説を確認。PPOとSSMの縦軸名を補い、最新版を再確認する。",
+    "status": "一次目視済み・変更箇所は再確認待ち",
+    "recordedAt": "2026-12-03T15:37:07.951Z"
+  },
+  {
+    "sheet": "inspection-final/1440-light-19.jpg",
+    "scope": "r11/r12の個別図・図説の実描画。最新r17の差分は別途再確認。",
+    "finding": "数理グラフと図説を確認。PPOとSSMの縦軸名を補い、最新版を再確認する。",
+    "status": "一次目視済み・変更箇所は再確認待ち",
+    "recordedAt": "2026-12-03T15:37:07.951Z"
+  },
+  {
+    "sheet": "inspection-final/1440-light-20.jpg",
+    "scope": "r11/r12の個別図・図説の実描画。最新r17の差分は別途再確認。",
+    "finding": "数理グラフと図説を確認。PPOとSSMの縦軸名を補い、最新版を再確認する。",
+    "status": "一次目視済み・変更箇所は再確認待ち",
+    "recordedAt": "2026-12-03T15:37:07.951Z"
+  },
+  {
+    "sheet": "inspection-final/1440-light-21.jpg",
+    "scope": "r11/r12の個別図・図説の実描画。最新r17の差分は別途再確認。",
+    "finding": "数理グラフと図説を確認。PPOとSSMの縦軸名を補い、最新版を再確認する。",
+    "status": "一次目視済み・変更箇所は再確認待ち",
+    "recordedAt": "2026-12-03T15:37:07.951Z"
+  },
+  {
+    "sheet": "inspection-final/1440-light-22.jpg",
+    "scope": "r11/r12の個別図・図説の実描画。最新r17の差分は別途再確認。",
+    "finding": "数理グラフと図説を確認。PPOとSSMの縦軸名を補い、最新版を再確認する。",
+    "status": "一次目視済み・変更箇所は再確認待ち",
+    "recordedAt": "2026-12-03T15:37:07.951Z"
+  },
+  {
+    "sheet": "inspection-final/1440-light-23.jpg",
+    "scope": "r11/r12の個別図・図説の実描画。最新r17の差分は別途再確認。",
+    "finding": "文字・接続・前後の図説を確認。長い語の不自然な分断は共有組版の修正対象として最新版で再確認する。",
+    "status": "一次目視済み・変更箇所は再確認待ち",
+    "recordedAt": "2026-12-03T15:37:07.951Z"
+  },
+  {
+    "sheet": "inspection-final/1440-light-24.jpg",
+    "scope": "r11/r12の個別図・図説の実描画。最新r17の差分は別途再確認。",
+    "finding": "文字・接続・前後の図説を確認。長い語の不自然な分断は共有組版の修正対象として最新版で再確認する。",
+    "status": "一次目視済み・変更箇所は再確認待ち",
+    "recordedAt": "2026-12-03T15:37:07.951Z"
+  },
+  {
+    "sheet": "inspection-final/1440-light-25.jpg",
+    "scope": "r11/r12の個別図・図説の実描画。最新r17の差分は別途再確認。",
+    "finding": "文字・接続・前後の図説を確認。長い語の不自然な分断は共有組版の修正対象として最新版で再確認する。",
+    "status": "一次目視済み・変更箇所は再確認待ち",
+    "recordedAt": "2026-12-03T15:37:07.951Z"
+  },
+  {
+    "sheet": "inspection-final/1440-light-26.jpg",
+    "scope": "r11/r12の個別図・図説の実描画。最新r17の差分は別途再確認。",
+    "finding": "文字・接続・前後の図説を確認。長い語の不自然な分断は共有組版の修正対象として最新版で再確認する。",
+    "status": "一次目視済み・変更箇所は再確認待ち",
+    "recordedAt": "2026-12-03T15:37:07.951Z"
+  },
+  {
+    "sheet": "inspection-final/1440-dark-00.jpg",
+    "scope": "個別図・図説の実描画r11/r12。記事全体は別記。",
+    "finding": "Darkで線・文字・図説を確認。担当範囲、未確認の原因、異なる障害を分ける表示が保たれている。追加の不具合なし。",
+    "status": "一次目視済み・変更箇所は再確認待ち",
+    "recordedAt": "2026-12-03T15:39:05.381Z"
+  },
+  {
+    "sheet": "inspection-final/1440-dark-01.jpg",
+    "scope": "個別図・図説の実描画r11/r12。記事全体は別記。",
+    "finding": "Darkで線・文字・図説を確認。担当範囲、未確認の原因、異なる障害を分ける表示が保たれている。追加の不具合なし。",
+    "status": "一次目視済み・変更箇所は再確認待ち",
+    "recordedAt": "2026-12-03T15:39:05.383Z"
+  },
+  {
+    "sheet": "inspection-final/1440-dark-02.jpg",
+    "scope": "個別図・図説の実描画r11/r12。記事全体は別記。",
+    "finding": "Darkで線・文字・図説を確認。担当範囲、未確認の原因、異なる障害を分ける表示が保たれている。追加の不具合なし。",
+    "status": "一次目視済み・変更箇所は再確認待ち",
+    "recordedAt": "2026-12-03T15:39:05.383Z"
+  },
+  {
+    "sheet": "diagrams-r17/cases--three-ai-maintenance--results-and-reflections-0-390-light.png",
+    "scope": "最新版r17の直接画面",
+    "finding": "日本語のまとまり、主経路・参照・条件の区別、戻り矢印の余白、PPO縦軸名を確認。旧版の指摘を解消。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T15:39:05.383Z"
+  },
+  {
+    "sheet": "diagrams-r17/cases--three-ai-maintenance--implementation-design-0-390-light.png",
+    "scope": "最新版r17の直接画面",
+    "finding": "日本語のまとまり、主経路・参照・条件の区別、戻り矢印の余白、PPO縦軸名を確認。旧版の指摘を解消。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T15:39:05.383Z"
+  },
+  {
+    "sheet": "diagrams-r17/foundations--policy-gradient-learning-2-390-light.png",
+    "scope": "最新版r17の直接画面",
+    "finding": "日本語のまとまり、主経路・参照・条件の区別、戻り矢印の余白、PPO縦軸名を確認。旧版の指摘を解消。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T15:39:05.383Z"
+  },
+  {
+    "sheet": "inspection-r17/1440-dark-03.jpg",
+    "scope": "最新版と資材同一性確認済み継承分の個別図・図説。",
+    "finding": "Darkの文字・線・経路・条件・図説を個別に目視。実務と仮想設計、参照と処理、確率の人工例を区別。新たな文字切れ・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T15:41:39.089Z"
+  },
+  {
+    "sheet": "inspection-r17/1440-dark-04.jpg",
+    "scope": "最新版と資材同一性確認済み継承分の個別図・図説。",
+    "finding": "Darkの文字・線・経路・条件・図説を個別に目視。実務と仮想設計、参照と処理、確率の人工例を区別。新たな文字切れ・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T15:41:39.091Z"
+  },
+  {
+    "sheet": "inspection-r17/1440-dark-05.jpg",
+    "scope": "最新版と資材同一性確認済み継承分の個別図・図説。",
+    "finding": "Darkの文字・線・経路・条件・図説を個別に目視。実務と仮想設計、参照と処理、確率の人工例を区別。新たな文字切れ・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T15:41:39.091Z"
+  },
+  {
+    "sheet": "inspection-r17/1440-dark-06.jpg",
+    "scope": "最新版と資材同一性確認済み継承分の個別図・図説。",
+    "finding": "Darkの文字・線・経路・条件・図説を個別に目視。実務と仮想設計、参照と処理、確率の人工例を区別。新たな文字切れ・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T15:41:39.091Z"
+  },
+  {
+    "sheet": "inspection-r17/1440-dark-07.jpg",
+    "scope": "最新版と資材同一性確認済み継承分の個別図・図説。",
+    "finding": "Darkの文字・線・経路・条件・図説を個別に目視。実務と仮想設計、参照と処理、確率の人工例を区別。新たな文字切れ・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T15:41:39.091Z"
+  },
+  {
+    "sheet": "inspection-r17/1440-dark-08.jpg",
+    "scope": "最新版と資材同一性確認済み継承分の個別図・図説。",
+    "finding": "Darkの文字・線・経路・条件・図説を個別に目視。実務と仮想設計、参照と処理、確率の人工例を区別。新たな文字切れ・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T15:41:39.091Z"
+  },
+  {
+    "sheet": "inspection-r17/1440-dark-09.jpg",
+    "scope": "最新版と資材同一性確認済み継承分の個別図・図説。",
+    "finding": "Darkの文字・線・経路・条件・図説を個別に目視。実務と仮想設計、参照と処理、確率の人工例を区別。新たな文字切れ・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T15:41:39.091Z"
+  },
+  {
+    "sheet": "inspection-r17/1440-dark-10.jpg",
+    "scope": "最新版と資材同一性確認済み継承分の個別図・図説。",
+    "finding": "Darkの文字・線・経路・条件・図説を個別に目視。実務と仮想設計、参照と処理、確率の人工例を区別。新たな文字切れ・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T15:41:39.091Z"
+  },
+  {
+    "sheet": "inspection-r17/1440-dark-11.jpg",
+    "scope": "最新版と資材同一性確認済み継承分の個別図・図説。",
+    "finding": "Darkの文字・線・経路・条件・図説を個別に目視。実務と仮想設計、参照と処理、確率の人工例を区別。新たな文字切れ・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T15:41:39.091Z"
+  },
+  {
+    "sheet": "inspection-r17/1440-dark-12.jpg",
+    "scope": "最新版と資材同一性確認済み継承分の個別図・図説。",
+    "finding": "Darkの文字・線・経路・条件・図説を個別に目視。実務と仮想設計、参照と処理、確率の人工例を区別。新たな文字切れ・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T15:41:39.091Z"
+  },
+  {
+    "sheet": "inspection-r17/1440-dark-13.jpg",
+    "scope": "最新版と資材同一性確認済み継承分の個別図・図説。",
+    "finding": "Darkの文字・線・経路・条件・図説を個別に目視。実務と仮想設計、参照と処理、確率の人工例を区別。新たな文字切れ・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T15:41:39.091Z"
+  },
+  {
+    "sheet": "inspection-r17/1440-dark-14.jpg",
+    "scope": "最新版と資材同一性確認済み継承分の個別図・図説。",
+    "finding": "Darkの文字・線・経路・条件・図説を個別に目視。実務と仮想設計、参照と処理、確率の人工例を区別。新たな文字切れ・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T15:41:39.091Z"
+  },
+  {
+    "sheet": "inspection-r17/1440-dark-15.jpg",
+    "scope": "最新版と資材同一性確認済み継承分の個別図・図説。",
+    "finding": "Darkの文字・線・経路・条件・図説を個別に目視。実務と仮想設計、参照と処理、確率の人工例を区別。新たな文字切れ・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T15:41:39.091Z"
+  },
+  {
+    "sheet": "inspection-r17/1440-dark-16.jpg",
+    "scope": "最新版と資材同一性確認済み継承分の個別図・図説。",
+    "finding": "Darkの文字・線・経路・条件・図説を個別に目視。実務と仮想設計、参照と処理、確率の人工例を区別。新たな文字切れ・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T15:41:39.091Z"
+  },
+  {
+    "sheet": "inspection-r17/1440-dark-17.jpg",
+    "scope": "最新版と資材同一性確認済み継承分の個別図・図説。",
+    "finding": "Darkの文字・線・経路・条件・図説を個別に目視。実務と仮想設計、参照と処理、確率の人工例を区別。新たな文字切れ・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T15:41:39.091Z"
+  },
+  {
+    "sheet": "inspection-r17/1440-dark-18.jpg",
+    "scope": "最新版と資材同一性確認済み継承分の個別図・図説。",
+    "finding": "Darkの文字・線・経路・条件・図説を個別に目視。実務と仮想設計、参照と処理、確率の人工例を区別。新たな文字切れ・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T15:41:39.091Z"
+  },
+  {
+    "sheet": "inspection-r17/1440-dark-19.jpg",
+    "scope": "個別図・図説の実描画。",
+    "finding": "集合の区別、数理グラフの軸・凡例、処理順序・条件・図説を目視。追加の不具合なし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T15:43:07.568Z"
+  },
+  {
+    "sheet": "inspection-r17/1440-dark-20.jpg",
+    "scope": "個別図・図説の実描画。",
+    "finding": "集合の区別、数理グラフの軸・凡例、処理順序・条件・図説を目視。追加の不具合なし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T15:43:07.569Z"
+  },
+  {
+    "sheet": "inspection-r17/1440-dark-21.jpg",
+    "scope": "個別図・図説の実描画。",
+    "finding": "集合の区別、数理グラフの軸・凡例、処理順序・条件・図説を目視。追加の不具合なし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T15:43:07.569Z"
+  },
+  {
+    "sheet": "inspection-r17/1440-dark-22.jpg",
+    "scope": "個別図・図説の実描画。",
+    "finding": "集合の区別、数理グラフの軸・凡例、処理順序・条件・図説を目視。追加の不具合なし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T15:43:07.569Z"
+  },
+  {
+    "sheet": "inspection-r17/1440-dark-23.jpg",
+    "scope": "個別図・図説の実描画。",
+    "finding": "集合の区別、数理グラフの軸・凡例、処理順序・条件・図説を目視。追加の不具合なし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T15:43:07.569Z"
+  },
+  {
+    "sheet": "inspection-r17/1440-dark-24.jpg",
+    "scope": "個別図・図説の実描画。",
+    "finding": "集合の区別、数理グラフの軸・凡例、処理順序・条件・図説を目視。追加の不具合なし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T15:43:07.569Z"
+  },
+  {
+    "sheet": "inspection-r17/1440-dark-25.jpg",
+    "scope": "個別図・図説の実描画。",
+    "finding": "集合の区別、数理グラフの軸・凡例、処理順序・条件・図説を目視。追加の不具合なし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T15:43:07.569Z"
+  },
+  {
+    "sheet": "inspection-r17/1440-dark-26.jpg",
+    "scope": "個別図・図説の実描画。",
+    "finding": "PC図の「ビルド・テスト・レビュー」で長音だけ次行へ送られていたため、単語境界で改行を修正。r18で再確認する。",
+    "status": "指摘あり・修正後待ち",
+    "recordedAt": "2026-12-03T15:43:07.569Z"
+  },
+  {
+    "sheet": "inspection-r17/320-light-00.jpg",
+    "scope": "320pxの個別図・表・図説の実描画。",
+    "finding": "細い列への折返し、業務の分岐と仮想設計の区別、資産管理の正本・バックアップを確認。新たな文字切れ・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T15:43:29.476Z"
+  },
+  {
+    "sheet": "inspection-r17/320-light-01.jpg",
+    "scope": "320pxの個別図・表・図説の実描画。",
+    "finding": "細い列への折返し、業務の分岐と仮想設計の区別、資産管理の正本・バックアップを確認。新たな文字切れ・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T15:43:29.477Z"
+  },
+  {
+    "sheet": "inspection-r17/320-light-02.jpg",
+    "scope": "320pxの個別図・表・図説の実描画。",
+    "finding": "細い列への折返し、業務の分岐と仮想設計の区別、資産管理の正本・バックアップを確認。新たな文字切れ・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T15:43:29.477Z"
+  },
+  {
+    "sheet": "inspection-r17/320-light-03.jpg",
+    "scope": "320pxの個別図・表・図説の実描画。",
+    "finding": "細い列への折返し、業務の分岐と仮想設計の区別、資産管理の正本・バックアップを確認。新たな文字切れ・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T15:43:29.477Z"
+  },
+  {
+    "sheet": "inspection-r17/320-light-04.jpg",
+    "scope": "320pxの個別図・表・図説の実描画。",
+    "finding": "細い列への折返し、業務の分岐と仮想設計の区別、資産管理の正本・バックアップを確認。新たな文字切れ・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T15:43:29.477Z"
+  },
+  {
+    "sheet": "inspection-r17/320-light-05.jpg",
+    "scope": "320pxの個別図・表・図説の実描画。",
+    "finding": "細い列への折返し、業務の分岐と仮想設計の区別、資産管理の正本・バックアップを確認。新たな文字切れ・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T15:43:29.477Z"
+  },
+  {
+    "sheet": "inspection-r17/320-light-06.jpg",
+    "scope": "320pxの個別図・表・図説の実描画。",
+    "finding": "細い列への折返し、業務の分岐と仮想設計の区別、資産管理の正本・バックアップを確認。新たな文字切れ・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T15:43:29.477Z"
+  },
+  {
+    "sheet": "inspection-r17/320-light-07.jpg",
+    "scope": "320pxの個別図・表・図説の実描画。",
+    "finding": "細い列への折返し、業務の分岐と仮想設計の区別、資産管理の正本・バックアップを確認。新たな文字切れ・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T15:43:29.477Z"
+  },
+  {
+    "sheet": "inspection-r17/320-light-08.jpg",
+    "scope": "320pxの個別図・表・図説の実描画。",
+    "finding": "主経路、戻り条件、担当範囲、図説と表の縦配置を確認。追加の欠落なし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T15:44:47.307Z"
+  },
+  {
+    "sheet": "inspection-r17/320-light-09.jpg",
+    "scope": "320pxの個別図・表・図説の実描画。",
+    "finding": "仕様書参照方式比較の折り畳み文書アイコンが狭幅変換で縦長になっている。ラベルや接続の欠落はないが、図形の縦横比と配置の改善を継続する。",
+    "status": "指摘あり・未修正",
+    "recordedAt": "2026-12-03T15:44:47.337Z"
+  },
+  {
+    "sheet": "inspection-r17/320-light-10.jpg",
+    "scope": "320pxの個別図・表・図説の実描画。",
+    "finding": "主経路、戻り条件、担当範囲、図説と表の縦配置を確認。追加の欠落なし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T15:44:47.337Z"
+  },
+  {
+    "sheet": "inspection-r17/320-light-11.jpg",
+    "scope": "320pxの個別図・表・図説の実描画。",
+    "finding": "主経路、戻り条件、担当範囲、図説と表の縦配置を確認。追加の欠落なし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T15:44:47.337Z"
+  },
+  {
+    "sheet": "inspection-r17/320-light-12.jpg",
+    "scope": "320pxの個別図・表・図説の実描画。",
+    "finding": "工程・参照情報の独立、分岐条件、責任と状態の区別を目視。工程名や数式の欠落なし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T15:47:10.945Z"
+  },
+  {
+    "sheet": "inspection-r17/320-light-13.jpg",
+    "scope": "320pxの個別図・表・図説の実描画。",
+    "finding": "工程・参照情報の独立、分岐条件、責任と状態の区別を目視。工程名や数式の欠落なし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T15:47:10.946Z"
+  },
+  {
+    "sheet": "inspection-r17/320-light-14.jpg",
+    "scope": "320pxの個別図・表・図説の実描画。",
+    "finding": "工程・参照情報の独立、分岐条件、責任と状態の区別を目視。工程名や数式の欠落なし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T15:47:10.946Z"
+  },
+  {
+    "sheet": "inspection-r17/320-light-15.jpg",
+    "scope": "320pxの個別図・表・図説の実描画。",
+    "finding": "工程・参照情報の独立、分岐条件、責任と状態の区別を目視。工程名や数式の欠落なし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T15:47:10.946Z"
+  },
+  {
+    "sheet": "inspection-r17/320-light-16.jpg",
+    "scope": "320pxの個別図・表・図説の実描画。",
+    "finding": "日本語、数値、成立条件、処理と判断の区別を確認。新たな文字切れ・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T15:48:50.342Z"
+  },
+  {
+    "sheet": "inspection-r17/320-light-17.jpg",
+    "scope": "320pxの個別図・表・図説の実描画。",
+    "finding": "日本語、数値、成立条件、処理と判断の区別を確認。新たな文字切れ・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T15:48:50.343Z"
+  },
+  {
+    "sheet": "inspection-r17/320-light-18.jpg",
+    "scope": "320pxの個別図・表・図説の実描画。",
+    "finding": "日本語、数値、成立条件、処理と判断の区別を確認。新たな文字切れ・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T15:48:50.343Z"
+  },
+  {
+    "sheet": "inspection-r17/320-light-19.jpg",
+    "scope": "320pxの個別図・表・図説の実描画。",
+    "finding": "日本語、数値、成立条件、処理と判断の区別を確認。新たな文字切れ・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T15:48:50.343Z"
+  },
+  {
+    "sheet": "inspection-r17/320-light-20.jpg",
+    "scope": "320pxの個別図・表・図説の実描画。",
+    "finding": "日本語、数値、成立条件、処理と判断の区別を確認。新たな文字切れ・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T15:48:50.343Z"
+  },
+  {
+    "sheet": "inspection-r17/320-light-21.jpg",
+    "scope": "320pxの個別図・表・図説の実描画。",
+    "finding": "日本語、数値、成立条件、処理と判断の区別を確認。新たな文字切れ・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T15:48:50.343Z"
+  },
+  {
+    "sheet": "inspection-r17/320-light-22.jpg",
+    "scope": "320pxの個別図・表・図説の実描画。",
+    "finding": "関数の引数や計算量表記の括弧内部で改行する箇所を検出。O(n)、O(log n)、p(x)、q(x)を分割しない共有組版へ修正し再確認する。",
+    "status": "指摘あり・修正後待ち",
+    "recordedAt": "2026-12-03T15:48:50.343Z"
+  },
+  {
+    "sheet": "inspection-r17/320-light-23.jpg",
+    "scope": "320pxの個別図・表・図説の実描画。",
+    "finding": "関数の引数や計算量表記の括弧内部で改行する箇所を検出。O(n)、O(log n)、p(x)、q(x)を分割しない共有組版へ修正し再確認する。",
+    "status": "指摘あり・修正後待ち",
+    "recordedAt": "2026-12-03T15:48:50.343Z"
+  },
+  {
+    "sheet": "document-icons-r19.png",
+    "scope": "文書アイコン比率の修正後を直接描画",
+    "finding": "個別ファイルとリポジトリの文書アイコンを32x41の比率で確認。長大Markdownを示す長い文書は意味のある形状のため維持。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T15:48:50.343Z"
+  },
+  {
+    "sheet": "inspection-r17/320-light-24.jpg",
+    "scope": "320pxの個別図・表・図説の実描画。",
+    "finding": "複数入力の合流、条件分岐、表・図説の折返しを目視。新たな欠落なし。27番シートは存在せず対象外。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T15:49:23.233Z"
+  },
+  {
+    "sheet": "inspection-r17/320-light-25.jpg",
+    "scope": "320pxの個別図・表・図説の実描画。",
+    "finding": "複数入力の合流、条件分岐、表・図説の折返しを目視。新たな欠落なし。27番シートは存在せず対象外。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T15:49:23.235Z"
+  },
+  {
+    "sheet": "inspection-r17/320-light-26.jpg",
+    "scope": "320pxの個別図・表・図説の実描画。",
+    "finding": "複数入力の合流、条件分岐、表・図説の折返しを目視。新たな欠落なし。27番シートは存在せず対象外。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T15:49:23.235Z"
+  },
+  {
+    "sheet": "inspection-r17/320-dark-00.jpg",
+    "scope": "320px Dark個別図・図説。",
+    "finding": "本文と同系の背景、細線と文字、参照と実行の区別を目視。追加の欠落・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T15:50:01.417Z"
+  },
+  {
+    "sheet": "inspection-r17/320-dark-01.jpg",
+    "scope": "320px Dark個別図・図説。",
+    "finding": "本文と同系の背景、細線と文字、参照と実行の区別を目視。追加の欠落・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T15:50:01.418Z"
+  },
+  {
+    "sheet": "inspection-r17/320-dark-02.jpg",
+    "scope": "320px Dark個別図・図説。",
+    "finding": "本文と同系の背景、細線と文字、参照と実行の区別を目視。追加の欠落・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T15:50:01.418Z"
+  },
+  {
+    "sheet": "inspection-r17/320-dark-03.jpg",
+    "scope": "320px Dark個別図・図説。",
+    "finding": "本文と同系の背景、細線と文字、参照と実行の区別を目視。追加の欠落・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T15:50:01.418Z"
+  },
+  {
+    "sheet": "inspection-r17/320-dark-04.jpg",
+    "scope": "320px Dark個別図・図説。",
+    "finding": "狭幅の分岐、参照情報、表の縦配置、図説末尾まで目視。追加の文字欠落・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T15:50:21.855Z"
+  },
+  {
+    "sheet": "inspection-r17/320-dark-05.jpg",
+    "scope": "320px Dark個別図・図説。",
+    "finding": "狭幅の分岐、参照情報、表の縦配置、図説末尾まで目視。追加の文字欠落・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T15:50:21.856Z"
+  },
+  {
+    "sheet": "inspection-r17/320-dark-06.jpg",
+    "scope": "320px Dark個別図・図説。",
+    "finding": "狭幅の分岐、参照情報、表の縦配置、図説末尾まで目視。追加の文字欠落・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T15:50:21.856Z"
+  },
+  {
+    "sheet": "inspection-r17/320-dark-07.jpg",
+    "scope": "320px Dark個別図・図説。",
+    "finding": "狭幅の分岐、参照情報、表の縦配置、図説末尾まで目視。追加の文字欠落・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T15:50:21.856Z"
+  },
+  {
+    "sheet": "inspection-r17/320-dark-08.jpg",
+    "scope": "320px Dark個別図・図説。",
+    "finding": "狭幅の工程・分岐・状態・図説を目視。新たな欠落・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T15:51:37.990Z"
+  },
+  {
+    "sheet": "inspection-r17/320-dark-09.jpg",
+    "scope": "320px Dark個別図・図説。",
+    "finding": "文書アイコン比率はr19で修正済み。この記事画面の最新版で再確認する。",
+    "status": "指摘あり・修正後待ち",
+    "recordedAt": "2026-12-03T15:51:37.991Z"
+  },
+  {
+    "sheet": "inspection-r17/320-dark-10.jpg",
+    "scope": "320px Dark個別図・図説。",
+    "finding": "狭幅の工程・分岐・状態・図説を目視。新たな欠落・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T15:51:37.991Z"
+  },
+  {
+    "sheet": "inspection-r17/320-dark-11.jpg",
+    "scope": "320px Dark個別図・図説。",
+    "finding": "狭幅の工程・分岐・状態・図説を目視。新たな欠落・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T15:51:37.991Z"
+  },
+  {
+    "sheet": "inspection-r17/320-dark-12.jpg",
+    "scope": "320px Dark 個別図・図説",
+    "finding": "工程、分岐、数理グラフ、状態・定義の表示を目視確認。追加の欠落・重なりは認めず。最新版変更箇所は別途再確認する。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T15:55:26.236Z"
+  },
+  {
+    "sheet": "inspection-r17/320-dark-13.jpg",
+    "scope": "320px Dark 個別図・図説",
+    "finding": "工程、分岐、数理グラフ、状態・定義の表示を目視確認。追加の欠落・重なりは認めず。最新版変更箇所は別途再確認する。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T15:55:26.238Z"
+  },
+  {
+    "sheet": "inspection-r17/320-dark-14.jpg",
+    "scope": "320px Dark 個別図・図説",
+    "finding": "工程、分岐、数理グラフ、状態・定義の表示を目視確認。追加の欠落・重なりは認めず。最新版変更箇所は別途再確認する。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T15:55:26.238Z"
+  },
+  {
+    "sheet": "inspection-r17/320-dark-15.jpg",
+    "scope": "320px Dark 個別図・図説",
+    "finding": "工程、分岐、数理グラフ、状態・定義の表示を目視確認。追加の欠落・重なりは認めず。最新版変更箇所は別途再確認する。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T15:55:26.238Z"
+  },
+  {
+    "sheet": "inspection-r17/320-dark-16.jpg",
+    "scope": "320px Dark 個別図・図説",
+    "finding": "工程、分岐、数理グラフ、状態・定義の表示を目視確認。追加の欠落・重なりは認めず。最新版変更箇所は別途再確認する。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T15:55:26.238Z"
+  },
+  {
+    "sheet": "inspection-r17/320-dark-17.jpg",
+    "scope": "320px Dark 個別図・図説",
+    "finding": "工程、分岐、数理グラフ、状態・定義の表示を目視確認。追加の欠落・重なりは認めず。最新版変更箇所は別途再確認する。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T15:55:26.238Z"
+  },
+  {
+    "sheet": "inspection-r17/320-dark-18.jpg",
+    "scope": "320px Dark 個別図・図説",
+    "finding": "工程、分岐、数理グラフ、状態・定義の表示を目視確認。追加の欠落・重なりは認めず。最新版変更箇所は別途再確認する。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T15:55:26.238Z"
+  },
+  {
+    "sheet": "inspection-r17/320-dark-19.jpg",
+    "scope": "320px Dark 個別図・図説",
+    "finding": "工程、分岐、数理グラフ、状態・定義の表示を目視確認。追加の欠落・重なりは認めず。最新版変更箇所は別途再確認する。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T15:55:26.238Z"
+  },
+  {
+    "sheet": "inspection-r17/320-dark-20.jpg",
+    "scope": "320px Dark 個別図・図説",
+    "finding": "図説、工程、分岐、凡例を目視。追加の欠落・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T16:02:18.271Z"
+  },
+  {
+    "sheet": "inspection-r17/320-dark-21.jpg",
+    "scope": "320px Dark 個別図・図説",
+    "finding": "図説、工程、分岐、凡例を目視。追加の欠落・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T16:02:18.272Z"
+  },
+  {
+    "sheet": "inspection-r17/320-dark-22.jpg",
+    "scope": "320px Dark 個別図・図説",
+    "finding": "数式関数の途中改行はR20で修正済み。最終記事画面の再確認を残す。",
+    "status": "修正後待ち",
+    "recordedAt": "2026-12-03T16:02:18.272Z"
+  },
+  {
+    "sheet": "inspection-r17/320-dark-23.jpg",
+    "scope": "320px Dark 個別図・図説",
+    "finding": "数式関数の途中改行はR20で修正済み。最終記事画面の再確認を残す。",
+    "status": "修正後待ち",
+    "recordedAt": "2026-12-03T16:02:18.272Z"
+  },
+  {
+    "sheet": "inspection-r17/320-dark-24.jpg",
+    "scope": "320px Dark 個別図・図説",
+    "finding": "図説、工程、分岐、凡例を目視。追加の欠落・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T16:02:18.272Z"
+  },
+  {
+    "sheet": "inspection-r17/320-dark-25.jpg",
+    "scope": "320px Dark 個別図・図説",
+    "finding": "図説、工程、分岐、凡例を目視。追加の欠落・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T16:02:18.272Z"
+  },
+  {
+    "sheet": "inspection-r17/320-dark-26.jpg",
+    "scope": "320px Dark 個別図・図説",
+    "finding": "図説、工程、分岐、凡例を目視。追加の欠落・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T16:02:18.272Z"
+  },
+  {
+    "sheet": "inspection-r17/390-light-00.jpg",
+    "scope": "390px Light 個別図・図説",
+    "finding": "本文由来の工程・責任・構成・条件を目視。図説と内容、分岐の意味を確認。追加の欠落・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T16:02:53.659Z"
+  },
+  {
+    "sheet": "inspection-r17/390-light-01.jpg",
+    "scope": "390px Light 個別図・図説",
+    "finding": "本文由来の工程・責任・構成・条件を目視。図説と内容、分岐の意味を確認。追加の欠落・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T16:02:53.660Z"
+  },
+  {
+    "sheet": "inspection-r17/390-light-02.jpg",
+    "scope": "390px Light 個別図・図説",
+    "finding": "本文由来の工程・責任・構成・条件を目視。図説と内容、分岐の意味を確認。追加の欠落・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T16:02:53.660Z"
+  },
+  {
+    "sheet": "inspection-r17/390-light-03.jpg",
+    "scope": "390px Light 個別図・図説",
+    "finding": "本文由来の工程・責任・構成・条件を目視。図説と内容、分岐の意味を確認。追加の欠落・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T16:02:53.660Z"
+  },
+  {
+    "sheet": "inspection-r17/390-light-04.jpg",
+    "scope": "390px Light 個別図・図説",
+    "finding": "本文由来の工程・責任・構成・条件を目視。図説と内容、分岐の意味を確認。追加の欠落・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T16:02:53.660Z"
+  },
+  {
+    "sheet": "inspection-r17/390-light-05.jpg",
+    "scope": "390px Light 個別図・図説",
+    "finding": "本文由来の工程・責任・構成・条件を目視。図説と内容、分岐の意味を確認。追加の欠落・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T16:02:53.660Z"
+  },
+  {
+    "sheet": "inspection-r17/390-light-06.jpg",
+    "scope": "390px Light 個別図・図説",
+    "finding": "本文由来の工程・責任・構成・条件を目視。図説と内容、分岐の意味を確認。追加の欠落・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T16:02:53.660Z"
+  },
+  {
+    "sheet": "inspection-r17/390-light-07.jpg",
+    "scope": "390px Light 個別図・図説",
+    "finding": "本文由来の工程・責任・構成・条件を目視。図説と内容、分岐の意味を確認。追加の欠落・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T16:02:53.660Z"
+  },
+  {
+    "sheet": "inspection-r17/390-light-08.jpg",
+    "scope": "390px Light 個別図・図説",
+    "finding": "状態遷移の修正・承認ラベルの間隔が近い。詳細切り出しで重なり有無を確認する。",
+    "status": "要再確認",
+    "recordedAt": "2026-12-03T16:03:23.356Z"
+  },
+  {
+    "sheet": "inspection-r17/390-light-09.jpg",
+    "scope": "390px Light 個別図・図説",
+    "finding": "紙アイコンの縦伸びをR19で修正済み。最終記事再確認待ち。",
+    "status": "要再確認",
+    "recordedAt": "2026-12-03T16:03:23.357Z"
+  },
+  {
+    "sheet": "inspection-r17/390-light-10.jpg",
+    "scope": "390px Light 個別図・図説",
+    "finding": "フロー、比較、定義、図説を目視。追加の欠落・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T16:03:23.357Z"
+  },
+  {
+    "sheet": "inspection-r17/390-light-11.jpg",
+    "scope": "390px Light 個別図・図説",
+    "finding": "フロー、比較、定義、図説を目視。追加の欠落・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T16:03:23.357Z"
+  },
+  {
+    "sheet": "inspection-r17/390-light-12.jpg",
+    "scope": "390px Light 個別図・図説",
+    "finding": "フロー、比較、定義、図説を目視。追加の欠落・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T16:03:23.357Z"
+  },
+  {
+    "sheet": "inspection-r17/390-light-13.jpg",
+    "scope": "390px Light 個別図・図説",
+    "finding": "フロー、比較、定義、図説を目視。追加の欠落・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T16:03:23.357Z"
+  },
+  {
+    "sheet": "inspection-r17/390-light-14.jpg",
+    "scope": "390px Light 個別図・図説",
+    "finding": "フロー、比較、定義、図説を目視。追加の欠落・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T16:03:23.357Z"
+  },
+  {
+    "sheet": "inspection-r17/390-light-15.jpg",
+    "scope": "390px Light 個別図・図説",
+    "finding": "フロー、比較、定義、図説を目視。追加の欠落・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T16:03:23.357Z"
+  },
+  {
+    "sheet": "inspection-r17/390-light-16.jpg",
+    "scope": "390px Light 個別図・図説",
+    "finding": "工程と条件、数学的な模式例・軸・凡例・図説を目視。追加の欠落・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T16:03:47.549Z"
+  },
+  {
+    "sheet": "inspection-r17/390-light-17.jpg",
+    "scope": "390px Light 個別図・図説",
+    "finding": "工程と条件、数学的な模式例・軸・凡例・図説を目視。追加の欠落・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T16:03:47.550Z"
+  },
+  {
+    "sheet": "inspection-r17/390-light-18.jpg",
+    "scope": "390px Light 個別図・図説",
+    "finding": "工程と条件、数学的な模式例・軸・凡例・図説を目視。追加の欠落・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T16:03:47.550Z"
+  },
+  {
+    "sheet": "inspection-r17/390-light-19.jpg",
+    "scope": "390px Light 個別図・図説",
+    "finding": "工程と条件、数学的な模式例・軸・凡例・図説を目視。追加の欠落・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T16:03:47.550Z"
+  },
+  {
+    "sheet": "inspection-r17/390-light-20.jpg",
+    "scope": "390px Light 個別図・図説",
+    "finding": "工程と条件、数学的な模式例・軸・凡例・図説を目視。追加の欠落・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T16:03:47.550Z"
+  },
+  {
+    "sheet": "inspection-r17/390-light-21.jpg",
+    "scope": "390px Light 個別図・図説",
+    "finding": "工程と条件、数学的な模式例・軸・凡例・図説を目視。追加の欠落・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T16:03:47.550Z"
+  },
+  {
+    "sheet": "inspection-r17/390-light-22.jpg",
+    "scope": "390px Light 個別図・図説",
+    "finding": "関数表記の途中改行はR20修正済み。最新の再描画で確認する。",
+    "status": "修正後待ち",
+    "recordedAt": "2026-12-03T16:03:47.550Z"
+  },
+  {
+    "sheet": "inspection-r17/390-light-23.jpg",
+    "scope": "390px Light 個別図・図説",
+    "finding": "関数表記の途中改行はR20修正済み。最新の再描画で確認する。",
+    "status": "修正後待ち",
+    "recordedAt": "2026-12-03T16:03:47.550Z"
+  },
+  {
+    "sheet": "inspection-r17/390-light-24.jpg",
+    "scope": "390px Light 個別図・図説",
+    "finding": "工程、分岐、図説、本文に接続する説明を目視。追加の欠落・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T16:04:38.893Z"
+  },
+  {
+    "sheet": "inspection-r17/390-light-25.jpg",
+    "scope": "390px Light 個別図・図説",
+    "finding": "工程、分岐、図説、本文に接続する説明を目視。追加の欠落・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T16:04:38.894Z"
+  },
+  {
+    "sheet": "inspection-r17/390-light-26.jpg",
+    "scope": "390px Light 個別図・図説",
+    "finding": "工程、分岐、図説、本文に接続する説明を目視。追加の欠落・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T16:04:38.894Z"
+  },
+  {
+    "sheet": "inspection-r17/390-dark-00.jpg",
+    "scope": "390px Dark 個別図・図説",
+    "finding": "フロー、責任境界、図説、グラフと定義を目視。追加の欠落・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T16:05:56.704Z"
+  },
+  {
+    "sheet": "inspection-r17/390-dark-01.jpg",
+    "scope": "390px Dark 個別図・図説",
+    "finding": "フロー、責任境界、図説、グラフと定義を目視。追加の欠落・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T16:05:56.706Z"
+  },
+  {
+    "sheet": "inspection-r17/390-dark-02.jpg",
+    "scope": "390px Dark 個別図・図説",
+    "finding": "フロー、責任境界、図説、グラフと定義を目視。追加の欠落・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T16:05:56.706Z"
+  },
+  {
+    "sheet": "inspection-r17/390-dark-03.jpg",
+    "scope": "390px Dark 個別図・図説",
+    "finding": "フロー、責任境界、図説、グラフと定義を目視。追加の欠落・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T16:05:56.706Z"
+  },
+  {
+    "sheet": "inspection-r17/390-dark-04.jpg",
+    "scope": "390px Dark 個別図・図説",
+    "finding": "フロー、責任境界、図説、グラフと定義を目視。追加の欠落・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T16:05:56.706Z"
+  },
+  {
+    "sheet": "inspection-r17/390-dark-05.jpg",
+    "scope": "390px Dark 個別図・図説",
+    "finding": "フロー、責任境界、図説、グラフと定義を目視。追加の欠落・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T16:05:56.706Z"
+  },
+  {
+    "sheet": "inspection-r17/390-dark-06.jpg",
+    "scope": "390px Dark 個別図・図説",
+    "finding": "フロー、責任境界、図説、グラフと定義を目視。追加の欠落・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T16:05:56.706Z"
+  },
+  {
+    "sheet": "inspection-r17/390-dark-07.jpg",
+    "scope": "390px Dark 個別図・図説",
+    "finding": "フロー、責任境界、図説、グラフと定義を目視。追加の欠落・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T16:05:56.706Z"
+  },
+  {
+    "sheet": "inspection-r17/390-dark-08.jpg",
+    "scope": "390px Dark 個別図・図説",
+    "finding": "修正・承認の接続線との重なりを認め、状態・遷移を維持してラベルを横区間中央へ移動。",
+    "status": "修正後待ち",
+    "recordedAt": "2026-12-03T16:05:56.706Z"
+  },
+  {
+    "sheet": "inspection-r17/390-dark-09.jpg",
+    "scope": "390px Dark 個別図・図説",
+    "finding": "紙アイコンの比率はR19修正済み。最新版再確認待ち。",
+    "status": "修正後待ち",
+    "recordedAt": "2026-12-03T16:05:56.706Z"
+  },
+  {
+    "sheet": "inspection-r17/390-dark-10.jpg",
+    "scope": "390px Dark 個別図・図説",
+    "finding": "フロー、責任境界、図説、グラフと定義を目視。追加の欠落・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T16:05:56.706Z"
+  },
+  {
+    "sheet": "inspection-r17/390-dark-11.jpg",
+    "scope": "390px Dark 個別図・図説",
+    "finding": "フロー、責任境界、図説、グラフと定義を目視。追加の欠落・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T16:05:56.706Z"
+  },
+  {
+    "sheet": "inspection-r17/390-dark-12.jpg",
+    "scope": "390px Dark 個別図・図説",
+    "finding": "フロー、責任境界、図説、グラフと定義を目視。追加の欠落・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T16:05:56.706Z"
+  },
+  {
+    "sheet": "inspection-r17/390-dark-13.jpg",
+    "scope": "390px Dark 個別図・図説",
+    "finding": "フロー、責任境界、図説、グラフと定義を目視。追加の欠落・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T16:05:56.706Z"
+  },
+  {
+    "sheet": "inspection-r17/390-dark-14.jpg",
+    "scope": "390px Dark 個別図・図説",
+    "finding": "フロー、責任境界、図説、グラフと定義を目視。追加の欠落・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T16:05:56.706Z"
+  },
+  {
+    "sheet": "inspection-r17/390-dark-15.jpg",
+    "scope": "390px Dark 個別図・図説",
+    "finding": "フロー、責任境界、図説、グラフと定義を目視。追加の欠落・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T16:05:56.706Z"
+  },
+  {
+    "sheet": "inspection-r17/390-dark-16.jpg",
+    "scope": "390px Dark 個別図・図説",
+    "finding": "工程、数理グラフ、凡例、条件、図説を目視。追加の欠落・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T16:06:34.112Z"
+  },
+  {
+    "sheet": "inspection-r17/390-dark-17.jpg",
+    "scope": "390px Dark 個別図・図説",
+    "finding": "工程、数理グラフ、凡例、条件、図説を目視。追加の欠落・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T16:06:34.113Z"
+  },
+  {
+    "sheet": "inspection-r17/390-dark-18.jpg",
+    "scope": "390px Dark 個別図・図説",
+    "finding": "工程、数理グラフ、凡例、条件、図説を目視。追加の欠落・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T16:06:34.113Z"
+  },
+  {
+    "sheet": "inspection-r17/390-dark-19.jpg",
+    "scope": "390px Dark 個別図・図説",
+    "finding": "工程、数理グラフ、凡例、条件、図説を目視。追加の欠落・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T16:06:34.113Z"
+  },
+  {
+    "sheet": "inspection-r17/390-dark-20.jpg",
+    "scope": "390px Dark 個別図・図説",
+    "finding": "工程、数理グラフ、凡例、条件、図説を目視。追加の欠落・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T16:06:34.113Z"
+  },
+  {
+    "sheet": "inspection-r17/390-dark-21.jpg",
+    "scope": "390px Dark 個別図・図説",
+    "finding": "工程、数理グラフ、凡例、条件、図説を目視。追加の欠落・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T16:06:34.113Z"
+  },
+  {
+    "sheet": "inspection-r17/390-dark-22.jpg",
+    "scope": "390px Dark 個別図・図説",
+    "finding": "関数途中改行はR20で修正済み。最新版再確認待ち。",
+    "status": "修正後待ち",
+    "recordedAt": "2026-12-03T16:06:34.113Z"
+  },
+  {
+    "sheet": "inspection-r17/390-dark-23.jpg",
+    "scope": "390px Dark 個別図・図説",
+    "finding": "関数途中改行はR20で修正済み。最新版再確認待ち。",
+    "status": "修正後待ち",
+    "recordedAt": "2026-12-03T16:06:34.113Z"
+  },
+  {
+    "sheet": "inspection-r17/390-dark-24.jpg",
+    "scope": "390px Dark 個別図・図説",
+    "finding": "工程、数理グラフ、凡例、条件、図説を目視。追加の欠落・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T16:06:34.113Z"
+  },
+  {
+    "sheet": "inspection-r17/390-dark-25.jpg",
+    "scope": "390px Dark 個別図・図説",
+    "finding": "工程、数理グラフ、凡例、条件、図説を目視。追加の欠落・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T16:06:34.113Z"
+  },
+  {
+    "sheet": "inspection-r17/390-dark-26.jpg",
+    "scope": "390px Dark 個別図・図説",
+    "finding": "工程、数理グラフ、凡例、条件、図説を目視。追加の欠落・重なりなし。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T16:06:34.113Z"
+  },
+  {
+    "sheet": "diagrams-r20/foundations--speculative-decoding-0-320-dark.png",
+    "scope": "修正後の実記事内図を原寸目視",
+    "finding": "関数表記または紙アイコンの修正を確認。内容・図説を保全。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T16:09:17.865Z"
+  },
+  {
+    "sheet": "diagrams-r20/foundations--transformer-computational-limits-1-320-dark.png",
+    "scope": "修正後の実記事内図を原寸目視",
+    "finding": "関数表記または紙アイコンの修正を確認。内容・図説を保全。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T16:09:17.867Z"
+  },
+  {
+    "sheet": "diagrams-r20/software-engineering--code-generation-models-0-1440-dark.png",
+    "scope": "修正後の実記事内図を原寸目視",
+    "finding": "長音の孤立を解消。旧フローの線とラベルの重なりは背景色の縁取りを追加し再確認する。",
+    "status": "追加修正後待ち",
+    "recordedAt": "2026-12-03T16:09:17.867Z"
+  },
+  {
+    "sheet": "diagrams-r20/cases--specification-debt-review-0-390-light.png",
+    "scope": "修正後の実記事内図を原寸目視",
+    "finding": "関数表記または紙アイコンの修正を確認。内容・図説を保全。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T16:09:17.867Z"
+  },
+  {
+    "sheet": "article-overviews-r20/390-light-00.jpg",
+    "scope": "全記事の完成画面の構成・配置確認（全体縮図）",
+    "finding": "図と説明対象の位置関係、前後の文章、余白とページ全体の流れを確認。長文の細字・個別図の可読性は原寸図証跡で別に確認する。",
+    "status": "全体構成確認・細部は別証跡",
+    "recordedAt": "2026-12-03T16:09:42.830Z"
+  },
+  {
+    "sheet": "article-overviews-r20/390-light-01.jpg",
+    "scope": "全記事の完成画面の構成・配置確認（全体縮図）",
+    "finding": "図と説明対象の位置関係、前後の文章、余白とページ全体の流れを確認。長文の細字・個別図の可読性は原寸図証跡で別に確認する。",
+    "status": "全体構成確認・細部は別証跡",
+    "recordedAt": "2026-12-03T16:09:42.831Z"
+  },
+  {
+    "sheet": "article-overviews-r20/390-light-02.jpg",
+    "scope": "全記事の完成画面の構成・配置確認（全体縮図）",
+    "finding": "図と説明対象の位置関係、前後の文章、余白とページ全体の流れを確認。長文の細字・個別図の可読性は原寸図証跡で別に確認する。",
+    "status": "全体構成確認・細部は別証跡",
+    "recordedAt": "2026-12-03T16:09:42.831Z"
+  },
+  {
+    "sheet": "article-overviews-r20/390-light-03.jpg",
+    "scope": "記事全体の構成・図と前後の本文の位置関係（縮図）",
+    "finding": "説明対象の近傍への配置と文章・表・図の役割を確認。長文の細字はこの縮図では判定せず個別図証跡と区別する。06のバックアップ等の余白は追加確認対象。",
+    "status": "全体構成確認・細部は別証跡",
+    "recordedAt": "2026-12-03T16:13:08.667Z"
+  },
+  {
+    "sheet": "article-overviews-r20/390-light-04.jpg",
+    "scope": "記事全体の構成・図と前後の本文の位置関係（縮図）",
+    "finding": "説明対象の近傍への配置と文章・表・図の役割を確認。長文の細字はこの縮図では判定せず個別図証跡と区別する。06のバックアップ等の余白は追加確認対象。",
+    "status": "全体構成確認・細部は別証跡",
+    "recordedAt": "2026-12-03T16:13:08.668Z"
+  },
+  {
+    "sheet": "article-overviews-r20/390-light-05.jpg",
+    "scope": "記事全体の構成・図と前後の本文の位置関係（縮図）",
+    "finding": "説明対象の近傍への配置と文章・表・図の役割を確認。長文の細字はこの縮図では判定せず個別図証跡と区別する。06のバックアップ等の余白は追加確認対象。",
+    "status": "全体構成確認・細部は別証跡",
+    "recordedAt": "2026-12-03T16:13:08.668Z"
+  },
+  {
+    "sheet": "article-overviews-r20/390-light-06.jpg",
+    "scope": "記事全体の構成・図と前後の本文の位置関係（縮図）",
+    "finding": "説明対象の近傍への配置と文章・表・図の役割を確認。長文の細字はこの縮図では判定せず個別図証跡と区別する。06のバックアップ等の余白は追加確認対象。",
+    "status": "全体構成確認・細部は別証跡",
+    "recordedAt": "2026-12-03T16:13:08.668Z"
+  },
+  {
+    "sheet": "article-overviews-r20/390-light-07.jpg",
+    "scope": "記事全体の構成・図と前後の本文の位置関係（縮図）",
+    "finding": "説明対象の近傍への配置と文章・表・図の役割を確認。長文の細字はこの縮図では判定せず個別図証跡と区別する。06のバックアップ等の余白は追加確認対象。",
+    "status": "全体構成確認・細部は別証跡",
+    "recordedAt": "2026-12-03T16:13:08.668Z"
+  },
+  {
+    "sheet": "article-overviews-r20/390-light-08.jpg",
+    "scope": "記事全体の構成・図と前後の本文の位置関係（縮図）",
+    "finding": "説明対象の近傍への配置と文章・表・図の役割を確認。長文の細字はこの縮図では判定せず個別図証跡と区別する。06のバックアップ等の余白は追加確認対象。",
+    "status": "全体構成確認・細部は別証跡",
+    "recordedAt": "2026-12-03T16:13:08.668Z"
+  },
+  {
+    "sheet": "article-overviews-r20/390-light-09.jpg",
+    "scope": "記事全体の構成・図と前後の本文の位置関係（縮図）",
+    "finding": "説明対象の近傍への配置と文章・表・図の役割を確認。長文の細字はこの縮図では判定せず個別図証跡と区別する。06のバックアップ等の余白は追加確認対象。",
+    "status": "全体構成確認・細部は別証跡",
+    "recordedAt": "2026-12-03T16:13:08.668Z"
+  },
+  {
+    "sheet": "article-overviews-r20/390-light-10.jpg",
+    "scope": "記事全体の構成・図と前後の本文の位置関係（縮図）",
+    "finding": "説明対象の近傍への配置と文章・表・図の役割を確認。長文の細字はこの縮図では判定せず個別図証跡と区別する。06のバックアップ等の余白は追加確認対象。",
+    "status": "全体構成確認・細部は別証跡",
+    "recordedAt": "2026-12-03T16:13:08.668Z"
+  },
+  {
+    "sheet": "article-overviews-r20/390-light-11.jpg",
+    "scope": "記事全体の構成・図と前後の本文の位置関係（縮図）",
+    "finding": "説明対象の近傍への配置と文章・表・図の役割を確認。長文の細字はこの縮図では判定せず個別図証跡と区別する。06のバックアップ等の余白は追加確認対象。",
+    "status": "全体構成確認・細部は別証跡",
+    "recordedAt": "2026-12-03T16:13:08.668Z"
+  },
+  {
+    "sheet": "article-overviews-r20/390-light-12.jpg",
+    "scope": "記事全体の構成・図と前後の本文の位置関係（縮図）",
+    "finding": "説明対象の近傍への配置と文章・表・図の役割を確認。長文の細字はこの縮図では判定せず個別図証跡と区別する。06のバックアップ等の余白は追加確認対象。",
+    "status": "全体構成確認・細部は別証跡",
+    "recordedAt": "2026-12-03T16:13:08.668Z"
+  },
+  {
+    "sheet": "article-overviews-r20/390-light-13.jpg",
+    "scope": "記事全体の構成・図と前後の本文の位置関係（縮図）",
+    "finding": "説明対象の近傍への配置と文章・表・図の役割を確認。長文の細字はこの縮図では判定せず個別図証跡と区別する。06のバックアップ等の余白は追加確認対象。",
+    "status": "全体構成確認・細部は別証跡",
+    "recordedAt": "2026-12-03T16:13:08.668Z"
+  },
+  {
+    "sheet": "article-overviews-r20/390-light-14.jpg",
+    "scope": "記事全体の構成・図と前後の本文の位置関係（縮図）",
+    "finding": "実務と仮想・旧事例の区別、図と説明対象の位置を確認。文章・表のみの記事に機械的追加を行わない。長文細部の読取りとは区別する。",
+    "status": "全体構成確認・細部は別証跡",
+    "recordedAt": "2026-12-03T16:15:41.084Z"
+  },
+  {
+    "sheet": "article-overviews-r20/390-light-15.jpg",
+    "scope": "記事全体の構成・図と前後の本文の位置関係（縮図）",
+    "finding": "実務と仮想・旧事例の区別、図と説明対象の位置を確認。文章・表のみの記事に機械的追加を行わない。長文細部の読取りとは区別する。",
+    "status": "全体構成確認・細部は別証跡",
+    "recordedAt": "2026-12-03T16:15:41.085Z"
+  },
+  {
+    "sheet": "article-overviews-r20/390-light-16.jpg",
+    "scope": "記事全体の構成・図と前後の本文の位置関係（縮図）",
+    "finding": "実務と仮想・旧事例の区別、図と説明対象の位置を確認。文章・表のみの記事に機械的追加を行わない。長文細部の読取りとは区別する。",
+    "status": "全体構成確認・細部は別証跡",
+    "recordedAt": "2026-12-03T16:15:41.085Z"
+  },
+  {
+    "sheet": "article-overviews-r20/390-light-17.jpg",
+    "scope": "記事全体の構成・図と前後の本文の位置関係（縮図）",
+    "finding": "実務と仮想・旧事例の区別、図と説明対象の位置を確認。文章・表のみの記事に機械的追加を行わない。長文細部の読取りとは区別する。",
+    "status": "全体構成確認・細部は別証跡",
+    "recordedAt": "2026-12-03T16:15:41.085Z"
+  },
+  {
+    "sheet": "article-overviews-r20/390-light-18.jpg",
+    "scope": "記事全体の構成・図と前後の本文の位置関係（縮図）",
+    "finding": "実務と仮想・旧事例の区別、図と説明対象の位置を確認。文章・表のみの記事に機械的追加を行わない。長文細部の読取りとは区別する。",
+    "status": "全体構成確認・細部は別証跡",
+    "recordedAt": "2026-12-03T16:15:41.085Z"
+  },
+  {
+    "sheet": "article-overviews-r20/390-light-19.jpg",
+    "scope": "記事全体の構成・図と前後の本文の位置関係（縮図）",
+    "finding": "実務と仮想・旧事例の区別、図と説明対象の位置を確認。文章・表のみの記事に機械的追加を行わない。長文細部の読取りとは区別する。",
+    "status": "全体構成確認・細部は別証跡",
+    "recordedAt": "2026-12-03T16:15:41.085Z"
+  },
+  {
+    "sheet": "article-overviews-r20/390-light-20.jpg",
+    "scope": "記事全体の構成・図と前後の本文の位置関係（縮図）",
+    "finding": "実務と仮想・旧事例の区別、図と説明対象の位置を確認。文章・表のみの記事に機械的追加を行わない。長文細部の読取りとは区別する。",
+    "status": "全体構成確認・細部は別証跡",
+    "recordedAt": "2026-12-03T16:15:41.085Z"
+  },
+  {
+    "sheet": "article-overviews-r20/390-light-21.jpg",
+    "scope": "記事全体の構成・図と前後の本文の位置関係（縮図）",
+    "finding": "実務と仮想・旧事例の区別、図と説明対象の位置を確認。文章・表のみの記事に機械的追加を行わない。長文細部の読取りとは区別する。",
+    "status": "全体構成確認・細部は別証跡",
+    "recordedAt": "2026-12-03T16:15:41.085Z"
+  },
+  {
+    "sheet": "diagrams-r22/cases--design-studies--metadata-batch-1-390-light.png",
+    "scope": "修正図解の実寸再確認",
+    "finding": "修正・承認のラベルと経路を分離。ツール呼出候補のラベルは接続線から識別でき、レビューの語分割も解消。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T16:15:41.085Z"
+  },
+  {
+    "sheet": "diagrams-r22/software-engineering--code-generation-models-0-1440-dark.png",
+    "scope": "修正図解の実寸再確認",
+    "finding": "修正・承認のラベルと経路を分離。ツール呼出候補のラベルは接続線から識別でき、レビューの語分割も解消。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T16:15:41.085Z"
+  },
+  {
+    "sheet": "article-overviews-r20/390-light-22.jpg",
+    "scope": "全体構成の縮図",
+    "finding": "責任分担・評価条件の表を保持し、フロー図を対応節に配置。Attentionの数式と計算フローは直近に配置。長い数式の詳細・長文細字は縮図から合否判定しない。",
+    "status": "全体構成確認・細部は別証跡",
+    "recordedAt": "2026-12-03T16:16:36.679Z"
+  },
+  {
+    "sheet": "article-overviews-r20/390-light-23.jpg",
+    "scope": "全体構成の縮図",
+    "finding": "責任分担・評価条件の表を保持し、フロー図を対応節に配置。Attentionの数式と計算フローは直近に配置。長い数式の詳細・長文細字は縮図から合否判定しない。",
+    "status": "全体構成確認・細部は別証跡",
+    "recordedAt": "2026-12-03T16:16:36.680Z"
+  },
+  {
+    "sheet": "article-overviews-r20/390-light-24.jpg",
+    "scope": "全体構成の縮図",
+    "finding": "責任分担・評価条件の表を保持し、フロー図を対応節に配置。Attentionの数式と計算フローは直近に配置。長い数式の詳細・長文細字は縮図から合否判定しない。",
+    "status": "全体構成確認・細部は別証跡",
+    "recordedAt": "2026-12-03T16:16:36.680Z"
+  },
+  {
+    "sheet": "article-overviews-r20/390-light-25.jpg",
+    "scope": "全体構成の縮図",
+    "finding": "責任分担・評価条件の表を保持し、フロー図を対応節に配置。Attentionの数式と計算フローは直近に配置。長い数式の詳細・長文細字は縮図から合否判定しない。",
+    "status": "全体構成確認・細部は別証跡",
+    "recordedAt": "2026-12-03T16:16:36.680Z"
+  },
+  {
+    "sheet": "article-overviews-r20/390-light-26.jpg",
+    "scope": "全体構成の縮図",
+    "finding": "数理図と対応節・数式・説明の位置を確認。長文細部の読取りとは区別する。",
+    "status": "全体構成確認・細部は別証跡",
+    "recordedAt": "2026-12-03T16:18:05.291Z"
+  },
+  {
+    "sheet": "article-overviews-r20/390-light-27.jpg",
+    "scope": "全体構成の縮図",
+    "finding": "数理図と対応節・数式・説明の位置を確認。長文細部の読取りとは区別する。",
+    "status": "全体構成確認・細部は別証跡",
+    "recordedAt": "2026-12-03T16:18:05.293Z"
+  },
+  {
+    "sheet": "article-overviews-r20/390-light-28.jpg",
+    "scope": "全体構成の縮図",
+    "finding": "数理図と対応節・数式・説明の位置を確認。長文細部の読取りとは区別する。",
+    "status": "全体構成確認・細部は別証跡",
+    "recordedAt": "2026-12-03T16:18:05.293Z"
+  },
+  {
+    "sheet": "article-overviews-r20/390-light-29.jpg",
+    "scope": "全体構成の縮図",
+    "finding": "数理図と対応節・数式・説明の位置を確認。長文細部の読取りとは区別する。",
+    "status": "全体構成確認・細部は別証跡",
+    "recordedAt": "2026-12-03T16:18:05.293Z"
+  },
+  {
+    "sheet": "article-overviews-r20/390-light-30.jpg",
+    "scope": "全体構成の縮図",
+    "finding": "数理図と対応節・数式・説明の位置を確認。長文細部の読取りとは区別する。",
+    "status": "全体構成確認・細部は別証跡",
+    "recordedAt": "2026-12-03T16:18:05.293Z"
+  },
+  {
+    "sheet": "article-overviews-r20/390-light-31.jpg",
+    "scope": "全体構成の縮図",
+    "finding": "数理図と対応節・数式・説明の位置を確認。長文細部の読取りとは区別する。",
+    "status": "全体構成確認・細部は別証跡",
+    "recordedAt": "2026-12-03T16:18:05.293Z"
+  },
+  {
+    "sheet": "article-overviews-r20/390-light-32.jpg",
+    "scope": "全体構成の縮図",
+    "finding": "数理図と対応節・数式・説明の位置を確認。長文細部の読取りとは区別する。",
+    "status": "全体構成確認・細部は別証跡",
+    "recordedAt": "2026-12-03T16:18:05.293Z"
+  },
+  {
+    "sheet": "article-overviews-r20/390-light-33.jpg",
+    "scope": "全体構成の縮図",
+    "finding": "用語集・入口は長大なため縮図で細部判定できない。図解の個別証跡と検索・パネル操作検証を分離する。",
+    "status": "縮図の可読性に制約・別証跡が必要",
+    "recordedAt": "2026-12-03T16:18:05.293Z"
+  },
+  {
+    "sheet": "article-overviews-r20/390-light-34.jpg",
+    "scope": "全体構成の縮図",
+    "finding": "用語集・入口は長大なため縮図で細部判定できない。図解の個別証跡と検索・パネル操作検証を分離する。",
+    "status": "縮図の可読性に制約・別証跡が必要",
+    "recordedAt": "2026-12-03T16:18:05.293Z"
+  },
+  {
+    "sheet": "article-overviews-r20/390-light-35.jpg",
+    "scope": "全体構成の縮図",
+    "finding": "数理図と対応節・数式・説明の位置を確認。長文細部の読取りとは区別する。",
+    "status": "全体構成確認・細部は別証跡",
+    "recordedAt": "2026-12-03T16:18:05.293Z"
+  },
+  {
+    "sheet": "article-overviews-r20/390-light-36.jpg",
+    "scope": "全体構成の縮図",
+    "finding": "数理図と対応節・数式・説明の位置を確認。長文細部の読取りとは区別する。",
+    "status": "全体構成確認・細部は別証跡",
+    "recordedAt": "2026-12-03T16:18:05.293Z"
+  },
+  {
+    "sheet": "article-overviews-r20/390-light-37.jpg",
+    "scope": "全体構成の縮図",
+    "finding": "数理図と対応節・数式・説明の位置を確認。長文細部の読取りとは区別する。",
+    "status": "全体構成確認・細部は別証跡",
+    "recordedAt": "2026-12-03T16:18:05.293Z"
+  },
+  {
+    "sheet": "article-overviews-r20/390-dark-00.jpg",
+    "scope": "記事全体の縮図・Dark",
+    "finding": "暗色での本文・図・罫線のつながり、図の位置、実務と概念の区別を確認。長文細字は別証跡。",
+    "status": "全体構成確認・細部は別証跡",
+    "recordedAt": "2026-12-03T16:18:42.269Z"
+  },
+  {
+    "sheet": "article-overviews-r20/390-dark-01.jpg",
+    "scope": "記事全体の縮図・Dark",
+    "finding": "暗色での本文・図・罫線のつながり、図の位置、実務と概念の区別を確認。長文細字は別証跡。",
+    "status": "全体構成確認・細部は別証跡",
+    "recordedAt": "2026-12-03T16:18:42.271Z"
+  },
+  {
+    "sheet": "article-overviews-r20/390-dark-02.jpg",
+    "scope": "記事全体の縮図・Dark",
+    "finding": "暗色での本文・図・罫線のつながり、図の位置、実務と概念の区別を確認。長文細字は別証跡。",
+    "status": "全体構成確認・細部は別証跡",
+    "recordedAt": "2026-12-03T16:18:42.271Z"
+  },
+  {
+    "sheet": "article-overviews-r20/390-dark-03.jpg",
+    "scope": "記事全体の縮図・Dark",
+    "finding": "暗色での本文・図・罫線のつながり、図の位置、実務と概念の区別を確認。長文細字は別証跡。",
+    "status": "全体構成確認・細部は別証跡",
+    "recordedAt": "2026-12-03T16:18:42.271Z"
+  },
+  {
+    "sheet": "diagrams-r22/cases--design-studies--metadata-batch-1-1440-light.png",
+    "scope": "修正後状態図・原寸",
+    "finding": "修正・承認ラベルの線との重なり解消、全状態・再開経路を確認。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T16:21:58.233Z"
+  },
+  {
+    "sheet": "diagrams-r22/cases--design-studies--metadata-batch-1-1440-dark.png",
+    "scope": "修正後状態図・原寸",
+    "finding": "修正・承認ラベルの線との重なり解消、全状態・再開経路を確認。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T16:21:58.234Z"
+  },
+  {
+    "sheet": "diagrams-r22/cases--design-studies--metadata-batch-1-320-light.png",
+    "scope": "修正後状態図・原寸",
+    "finding": "修正・承認ラベルの線との重なり解消、全状態・再開経路を確認。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T16:21:58.235Z"
+  },
+  {
+    "sheet": "diagrams-r22/cases--design-studies--metadata-batch-1-320-dark.png",
+    "scope": "修正後状態図・原寸",
+    "finding": "修正・承認ラベルの線との重なり解消、全状態・再開経路を確認。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T16:21:58.235Z"
+  },
+  {
+    "sheet": "diagrams-r22/cases--design-studies--metadata-batch-1-390-dark.png",
+    "scope": "修正後状態図・原寸",
+    "finding": "修正・承認ラベルの線との重なり解消、全状態・再開経路を確認。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T16:21:58.235Z"
+  },
+  {
+    "sheet": "diagrams-r22/software-engineering--code-generation-models-0-1440-light.png",
+    "scope": "実寸再確認",
+    "finding": "文字境界は可読。ただし狭幅のF→GとE→Hが同じ水平位置で重なる誤読要因を発見。R24で各枝を縦列化し再検証中。定義上の接続先変更ではない。",
+    "status": "改修・再確認待ち",
+    "recordedAt": "2026-12-03T16:21:58.235Z"
+  },
+  {
+    "sheet": "diagrams-r22/software-engineering--code-generation-models-0-390-light.png",
+    "scope": "実寸再確認",
+    "finding": "文字境界は可読。ただし狭幅のF→GとE→Hが同じ水平位置で重なる誤読要因を発見。R24で各枝を縦列化し再検証中。定義上の接続先変更ではない。",
+    "status": "改修・再確認待ち",
+    "recordedAt": "2026-12-03T16:21:58.235Z"
+  },
+  {
+    "sheet": "diagrams-r22/software-engineering--code-generation-models-0-390-dark.png",
+    "scope": "実寸再確認",
+    "finding": "文字境界は可読。ただし狭幅のF→GとE→Hが同じ水平位置で重なる誤読要因を発見。R24で各枝を縦列化し再検証中。定義上の接続先変更ではない。",
+    "status": "改修・再確認待ち",
+    "recordedAt": "2026-12-03T16:21:58.235Z"
+  },
+  {
+    "sheet": "diagrams-r22/software-engineering--code-generation-models-0-320-light.png",
+    "scope": "実寸再確認",
+    "finding": "文字境界は可読。ただし狭幅のF→GとE→Hが同じ水平位置で重なる誤読要因を発見。R24で各枝を縦列化し再検証中。定義上の接続先変更ではない。",
+    "status": "改修・再確認待ち",
+    "recordedAt": "2026-12-03T16:21:58.235Z"
+  },
+  {
+    "sheet": "diagrams-r22/software-engineering--code-generation-models-0-320-dark.png",
+    "scope": "実寸再確認",
+    "finding": "文字境界は可読。ただし狭幅のF→GとE→Hが同じ水平位置で重なる誤読要因を発見。R24で各枝を縦列化し再検証中。定義上の接続先変更ではない。",
+    "status": "改修・再確認待ち",
+    "recordedAt": "2026-12-03T16:21:58.235Z"
+  },
+  {
+    "sheet": "diagrams-r23/cases--asset-management-app-a-architecture--backup-and-recovery-0-1440-light.png",
+    "scope": "余白修正後・原寸",
+    "finding": "最終枠下の空白を縮小しキャプションとの間隔が自然になった。4項目と補足が欠けない。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T16:21:58.235Z"
+  },
+  {
+    "sheet": "diagrams-r23/cases--asset-management-app-a-architecture--cashflow-and-input-0-1440-light.png",
+    "scope": "余白修正後・原寸",
+    "finding": "最終枠下の空白を縮小しキャプションとの間隔が自然になった。4項目と補足が欠けない。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T16:21:58.235Z"
+  },
+  {
+    "sheet": "diagrams-r23/cases--asset-management-app-a-architecture--backup-and-recovery-0-390-dark.png",
+    "scope": "余白修正後・原寸",
+    "finding": "最終枠下の空白を縮小しキャプションとの間隔が自然になった。4項目と補足が欠けない。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T16:21:58.235Z"
+  },
+  {
+    "sheet": "diagrams-r23/cases--asset-management-app-a-architecture--cashflow-and-input-0-390-dark.png",
+    "scope": "余白修正後・原寸",
+    "finding": "最終枠下の空白を縮小しキャプションとの間隔が自然になった。4項目と補足が欠けない。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T16:21:58.235Z"
+  },
+  {
+    "sheet": "diagrams-r23/cases--asset-management-app-a-architecture--backup-and-recovery-0-320-light.png",
+    "scope": "余白修正後・原寸",
+    "finding": "最終枠下の空白を縮小しキャプションとの間隔が自然になった。4項目と補足が欠けない。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T16:21:58.235Z"
+  },
+  {
+    "sheet": "diagrams-r23/cases--asset-management-app-a-architecture--cashflow-and-input-0-320-light.png",
+    "scope": "余白修正後・原寸",
+    "finding": "最終枠下の空白を縮小しキャプションとの間隔が自然になった。4項目と補足が欠けない。",
+    "status": "確認済み",
+    "recordedAt": "2026-12-03T16:21:58.235Z"
+  },
+  {
+    "sheet": "article-overviews-r20/390-dark-04.jpg",
+    "scope": "記事全体の縮図・Dark",
+    "finding": "図と本文の暗色配色、位置、区分を確認。06の余白はR23で修正済み。細字は別証跡。",
+    "status": "全体構成確認・細部は別証跡",
+    "recordedAt": "2026-12-03T16:21:58.235Z"
+  },
+  {
+    "sheet": "article-overviews-r20/390-dark-05.jpg",
+    "scope": "記事全体の縮図・Dark",
+    "finding": "図と本文の暗色配色、位置、区分を確認。06の余白はR23で修正済み。細字は別証跡。",
+    "status": "全体構成確認・細部は別証跡",
+    "recordedAt": "2026-12-03T16:21:58.235Z"
+  },
+  {
+    "sheet": "article-overviews-r20/390-dark-06.jpg",
+    "scope": "記事全体の縮図・Dark",
+    "finding": "図と本文の暗色配色、位置、区分を確認。06の余白はR23で修正済み。細字は別証跡。",
+    "status": "全体構成確認・細部は別証跡",
+    "recordedAt": "2026-12-03T16:21:58.235Z"
+  },
+  {
+    "sheet": "article-overviews-r20/390-dark-07.jpg",
+    "scope": "記事全体の縮図・Dark",
+    "finding": "図と本文の暗色配色、位置、区分を確認。06の余白はR23で修正済み。細字は別証跡。",
+    "status": "全体構成確認・細部は別証跡",
+    "recordedAt": "2026-12-03T16:21:58.235Z"
+  },
+  {
+    "sheet": "article-overviews-r20/390-dark-08.jpg",
+    "scope": "全体構成の縮図・Dark",
+    "finding": "図と説明対象の位置、実務/仮想/旧事例表示、明暗配色と表の境界を確認。長文細字は別証跡。状態図のラベルはR22で修正・個別再確認済み。",
+    "status": "全体構成確認・細部は別証跡",
+    "recordedAt": "2026-12-03T16:22:46.596Z"
+  },
+  {
+    "sheet": "article-overviews-r20/390-dark-09.jpg",
+    "scope": "全体構成の縮図・Dark",
+    "finding": "図と説明対象の位置、実務/仮想/旧事例表示、明暗配色と表の境界を確認。長文細字は別証跡。状態図のラベルはR22で修正・個別再確認済み。",
+    "status": "全体構成確認・細部は別証跡",
+    "recordedAt": "2026-12-03T16:22:46.597Z"
+  },
+  {
+    "sheet": "article-overviews-r20/390-dark-10.jpg",
+    "scope": "全体構成の縮図・Dark",
+    "finding": "図と説明対象の位置、実務/仮想/旧事例表示、明暗配色と表の境界を確認。長文細字は別証跡。状態図のラベルはR22で修正・個別再確認済み。",
+    "status": "全体構成確認・細部は別証跡",
+    "recordedAt": "2026-12-03T16:22:46.597Z"
+  },
+  {
+    "sheet": "article-overviews-r20/390-dark-11.jpg",
+    "scope": "全体構成の縮図・Dark",
+    "finding": "図と説明対象の位置、実務/仮想/旧事例表示、明暗配色と表の境界を確認。長文細字は別証跡。状態図のラベルはR22で修正・個別再確認済み。",
+    "status": "全体構成確認・細部は別証跡",
+    "recordedAt": "2026-12-03T16:22:46.597Z"
+  },
+  {
+    "sheet": "article-overviews-r20/390-dark-12.jpg",
+    "scope": "全体構成の縮図・Dark",
+    "finding": "図と説明対象の位置、実務/仮想/旧事例表示、明暗配色と表の境界を確認。長文細字は別証跡。状態図のラベルはR22で修正・個別再確認済み。",
+    "status": "全体構成確認・細部は別証跡",
+    "recordedAt": "2026-12-03T16:22:46.597Z"
+  },
+  {
+    "sheet": "article-overviews-r20/390-dark-13.jpg",
+    "scope": "全体構成の縮図・Dark",
+    "finding": "図と説明対象の位置、実務/仮想/旧事例表示、明暗配色と表の境界を確認。長文細字は別証跡。状態図のラベルはR22で修正・個別再確認済み。",
+    "status": "全体構成確認・細部は別証跡",
+    "recordedAt": "2026-12-03T16:22:46.597Z"
+  },
+  {
+    "sheet": "article-overviews-r20/390-dark-14.jpg",
+    "scope": "全体構成の縮図・Dark",
+    "finding": "図と説明対象の位置、実務/仮想/旧事例表示、明暗配色と表の境界を確認。長文細字は別証跡。状態図のラベルはR22で修正・個別再確認済み。",
+    "status": "全体構成確認・細部は別証跡",
+    "recordedAt": "2026-12-03T16:22:46.597Z"
+  },
+  {
+    "sheet": "article-overviews-r20/390-dark-15.jpg",
+    "scope": "全体構成の縮図・Dark",
+    "finding": "図と説明対象の位置、実務/仮想/旧事例表示、明暗配色と表の境界を確認。長文細字は別証跡。状態図のラベルはR22で修正・個別再確認済み。",
+    "status": "全体構成確認・細部は別証跡",
+    "recordedAt": "2026-12-03T16:22:46.597Z"
+  },
+  {
+    "sheet": "article-overviews-r20/390-dark-16.jpg",
+    "scope": "全体構成の縮図・Dark",
+    "finding": "図と説明対象の位置・前後の表・配色を確認。長文細字は別証跡。",
+    "status": "全体構成確認・細部は別証跡",
+    "recordedAt": "2026-12-03T16:23:52.559Z"
+  },
+  {
+    "sheet": "article-overviews-r20/390-dark-17.jpg",
+    "scope": "全体構成の縮図・Dark",
+    "finding": "図と説明対象の位置・前後の表・配色を確認。長文細字は別証跡。",
+    "status": "全体構成確認・細部は別証跡",
+    "recordedAt": "2026-12-03T16:23:52.560Z"
+  },
+  {
+    "sheet": "article-overviews-r20/390-dark-18.jpg",
+    "scope": "全体構成の縮図・Dark",
+    "finding": "図と説明対象の位置・前後の表・配色を確認。長文細字は別証跡。",
+    "status": "全体構成確認・細部は別証跡",
+    "recordedAt": "2026-12-03T16:23:52.560Z"
+  },
+  {
+    "sheet": "article-overviews-r20/390-dark-19.jpg",
+    "scope": "全体構成の縮図・Dark",
+    "finding": "図と説明対象の位置・前後の表・配色を確認。長文細字は別証跡。",
+    "status": "全体構成確認・細部は別証跡",
+    "recordedAt": "2026-12-03T16:23:52.560Z"
+  },
+  {
+    "sheet": "article-overviews-r20/390-dark-20.jpg",
+    "scope": "全体構成の縮図・Dark",
+    "finding": "図と説明対象の位置・前後の表・配色を確認。長文細字は別証跡。",
+    "status": "全体構成確認・細部は別証跡",
+    "recordedAt": "2026-12-03T16:23:52.560Z"
+  },
+  {
+    "sheet": "article-overviews-r20/390-dark-21.jpg",
+    "scope": "全体構成の縮図・Dark",
+    "finding": "図と説明対象の位置・前後の表・配色を確認。長文細字は別証跡。",
+    "status": "全体構成確認・細部は別証跡",
+    "recordedAt": "2026-12-03T16:23:52.560Z"
+  },
+  {
+    "sheet": "article-overviews-r20/390-dark-22.jpg",
+    "scope": "全体構成の縮図・Dark",
+    "finding": "図と説明対象の位置・前後の表・配色を確認。長文細字は別証跡。",
+    "status": "全体構成確認・細部は別証跡",
+    "recordedAt": "2026-12-03T16:23:52.560Z"
+  },
+  {
+    "sheet": "article-overviews-r20/390-dark-23.jpg",
+    "scope": "全体構成の縮図・Dark",
+    "finding": "図と説明対象の位置・前後の表・配色を確認。長文細字は別証跡。",
+    "status": "全体構成確認・細部は別証跡",
+    "recordedAt": "2026-12-03T16:23:52.560Z"
+  },
+  {
+    "sheet": "article-overviews-r20/390-dark-24.jpg",
+    "scope": "記事全体の配置・配色の縮図確認",
+    "finding": "文章・表・図の近接配置とDarkの視覚的なまとまりを確認。長文細字は別証跡。",
+    "status": "構成確認済み・細部は別証跡",
+    "recordedAt": "2026-12-03T16:28:17.113Z"
+  },
+  {
+    "sheet": "article-overviews-r20/390-dark-25.jpg",
+    "scope": "記事全体の配置・配色の縮図確認",
+    "finding": "文章・表・図の近接配置とDarkの視覚的なまとまりを確認。長文細字は別証跡。",
+    "status": "構成確認済み・細部は別証跡",
+    "recordedAt": "2026-12-03T16:28:17.114Z"
+  },
+  {
+    "sheet": "article-overviews-r20/390-dark-26.jpg",
+    "scope": "記事全体の配置・配色の縮図確認",
+    "finding": "文章・表・図の近接配置とDarkの視覚的なまとまりを確認。長文細字は別証跡。",
+    "status": "構成確認済み・細部は別証跡",
+    "recordedAt": "2026-12-03T16:28:17.114Z"
+  },
+  {
+    "sheet": "article-overviews-r20/390-dark-27.jpg",
+    "scope": "記事全体の配置・配色の縮図確認",
+    "finding": "文章・表・図の近接配置とDarkの視覚的なまとまりを確認。長文細字は別証跡。",
+    "status": "構成確認済み・細部は別証跡",
+    "recordedAt": "2026-12-03T16:28:17.114Z"
+  },
+  {
+    "sheet": "article-overviews-r20/390-dark-28.jpg",
+    "scope": "記事全体の配置・配色の縮図確認",
+    "finding": "文章・表・図の近接配置とDarkの視覚的なまとまりを確認。長文細字は別証跡。",
+    "status": "構成確認済み・細部は別証跡",
+    "recordedAt": "2026-12-03T16:28:17.114Z"
+  },
+  {
+    "sheet": "article-overviews-r20/390-dark-29.jpg",
+    "scope": "記事全体の配置・配色の縮図確認",
+    "finding": "文章・表・図の近接配置とDarkの視覚的なまとまりを確認。長文細字は別証跡。",
+    "status": "構成確認済み・細部は別証跡",
+    "recordedAt": "2026-12-03T16:28:17.114Z"
+  },
+  {
+    "sheet": "article-overviews-r20/390-dark-30.jpg",
+    "scope": "記事全体の配置・配色の縮図確認",
+    "finding": "文章・表・図の近接配置とDarkの視覚的なまとまりを確認。長文細字は別証跡。",
+    "status": "構成確認済み・細部は別証跡",
+    "recordedAt": "2026-12-03T16:28:17.114Z"
+  },
+  {
+    "sheet": "article-overviews-r20/390-dark-31.jpg",
+    "scope": "記事全体の配置・配色の縮図確認",
+    "finding": "文章・表・図の近接配置とDarkの視覚的なまとまりを確認。長文細字は別証跡。",
+    "status": "構成確認済み・細部は別証跡",
+    "recordedAt": "2026-12-03T16:28:17.114Z"
+  },
+  {
+    "sheet": "article-overviews-r20/390-dark-32.jpg",
+    "scope": "記事全体の配置・配色の縮図確認",
+    "finding": "文章・表・図の近接配置とDarkの視覚的なまとまりを確認。長文細字は別証跡。",
+    "status": "構成確認済み・細部は別証跡",
+    "recordedAt": "2026-12-03T16:28:17.114Z"
+  },
+  {
+    "sheet": "article-overviews-r20/390-dark-33.jpg",
+    "scope": "記事全体の配置・配色の縮図確認",
+    "finding": "文章・表・図の近接配置とDarkの視覚的なまとまりを確認。長文細字は別証跡。",
+    "status": "構成確認済み・細部は別証跡",
+    "recordedAt": "2026-12-03T16:28:17.114Z"
+  },
+  {
+    "sheet": "article-overviews-r20/390-dark-34.jpg",
+    "scope": "記事全体の配置・配色の縮図確認",
+    "finding": "用語集の長大画面は縮図では読めない。個別検査・検索検証と分離し、本文細部の目視完了とはしない。",
+    "status": "構成確認済み・細部は別証跡",
+    "recordedAt": "2026-12-03T16:28:17.114Z"
+  },
+  {
+    "sheet": "article-overviews-r20/390-dark-35.jpg",
+    "scope": "記事全体の配置・配色の縮図確認",
+    "finding": "文章・表・図の近接配置とDarkの視覚的なまとまりを確認。長文細字は別証跡。",
+    "status": "構成確認済み・細部は別証跡",
+    "recordedAt": "2026-12-03T16:28:17.115Z"
+  },
+  {
+    "sheet": "article-overviews-r20/390-dark-36.jpg",
+    "scope": "記事全体の配置・配色の縮図確認",
+    "finding": "文章・表・図の近接配置とDarkの視覚的なまとまりを確認。長文細字は別証跡。",
+    "status": "構成確認済み・細部は別証跡",
+    "recordedAt": "2026-12-03T16:28:17.115Z"
+  },
+  {
+    "sheet": "article-overviews-r20/390-dark-37.jpg",
+    "scope": "記事全体の配置・配色の縮図確認",
+    "finding": "文章・表・図の近接配置とDarkの視覚的なまとまりを確認。長文細字は別証跡。",
+    "status": "構成確認済み・細部は別証跡",
+    "recordedAt": "2026-12-03T16:28:17.115Z"
+  },
+  {
+    "sheet": "diagrams-r24/software-engineering--code-generation-models-0-1440-light.png",
+    "scope": "修正後の個別図解再確認",
+    "finding": "候補成果物からビルドへ、ツール実行から新しい証拠へ、各分岐が重なる横線なしで追える。",
+    "status": "目視確認済み",
+    "recordedAt": "2026-12-03T16:28:17.115Z"
+  },
+  {
+    "sheet": "diagrams-r24/software-engineering--code-generation-models-0-1440-dark.png",
+    "scope": "修正後の個別図解再確認",
+    "finding": "候補成果物からビルドへ、ツール実行から新しい証拠へ、各分岐が重なる横線なしで追える。",
+    "status": "目視確認済み",
+    "recordedAt": "2026-12-03T16:28:17.115Z"
+  },
+  {
+    "sheet": "diagrams-r24/software-engineering--code-generation-models-0-390-light.png",
+    "scope": "修正後の個別図解再確認",
+    "finding": "候補成果物からビルドへ、ツール実行から新しい証拠へ、各分岐が重なる横線なしで追える。",
+    "status": "目視確認済み",
+    "recordedAt": "2026-12-03T16:28:17.115Z"
+  },
+  {
+    "sheet": "diagrams-r24/software-engineering--code-generation-models-0-390-dark.png",
+    "scope": "修正後の個別図解再確認",
+    "finding": "候補成果物からビルドへ、ツール実行から新しい証拠へ、各分岐が重なる横線なしで追える。",
+    "status": "目視確認済み",
+    "recordedAt": "2026-12-03T16:28:17.115Z"
+  },
+  {
+    "sheet": "diagrams-r24/software-engineering--code-generation-models-0-320-light.png",
+    "scope": "修正後の個別図解再確認",
+    "finding": "候補成果物からビルドへ、ツール実行から新しい証拠へ、各分岐が重なる横線なしで追える。",
+    "status": "目視確認済み",
+    "recordedAt": "2026-12-03T16:28:17.115Z"
+  },
+  {
+    "sheet": "diagrams-r24/software-engineering--code-generation-models-0-320-dark.png",
+    "scope": "修正後の個別図解再確認",
+    "finding": "候補成果物からビルドへ、ツール実行から新しい証拠へ、各分岐が重なる横線なしで追える。",
+    "status": "目視確認済み",
+    "recordedAt": "2026-12-03T16:28:17.115Z"
+  },
+  {
+    "sheet": "diagrams-r23/cases--asset-management-app-a-architecture--backup-and-recovery-0-1440-dark.png",
+    "scope": "修正後の個別図解再確認",
+    "finding": "末尾余白を削減し、各段階・補足・矢印・キャプションが欠けず読める。",
+    "status": "目視確認済み",
+    "recordedAt": "2026-12-03T16:28:17.115Z"
+  },
+  {
+    "sheet": "diagrams-r23/cases--asset-management-app-a-architecture--backup-and-recovery-0-390-light.png",
+    "scope": "修正後の個別図解再確認",
+    "finding": "末尾余白を削減し、各段階・補足・矢印・キャプションが欠けず読める。",
+    "status": "目視確認済み",
+    "recordedAt": "2026-12-03T16:28:17.115Z"
+  },
+  {
+    "sheet": "diagrams-r23/cases--asset-management-app-a-architecture--backup-and-recovery-0-320-dark.png",
+    "scope": "修正後の個別図解再確認",
+    "finding": "末尾余白を削減し、各段階・補足・矢印・キャプションが欠けず読める。",
+    "status": "目視確認済み",
+    "recordedAt": "2026-12-03T16:28:17.115Z"
+  },
+  {
+    "sheet": "diagrams-r23/cases--asset-management-app-a-architecture--cashflow-and-input-0-1440-dark.png",
+    "scope": "修正後の個別図解再確認",
+    "finding": "末尾余白を削減し、各段階・補足・矢印・キャプションが欠けず読める。",
+    "status": "目視確認済み",
+    "recordedAt": "2026-12-03T16:28:17.115Z"
+  },
+  {
+    "sheet": "diagrams-r23/cases--asset-management-app-a-architecture--cashflow-and-input-0-390-light.png",
+    "scope": "修正後の個別図解再確認",
+    "finding": "末尾余白を削減し、各段階・補足・矢印・キャプションが欠けず読める。",
+    "status": "目視確認済み",
+    "recordedAt": "2026-12-03T16:28:17.115Z"
+  },
+  {
+    "sheet": "diagrams-r23/cases--asset-management-app-a-architecture--cashflow-and-input-0-320-dark.png",
+    "scope": "修正後の個別図解再確認",
+    "finding": "末尾余白を削減し、各段階・補足・矢印・キャプションが欠けず読める。",
+    "status": "目視確認済み",
+    "recordedAt": "2026-12-03T16:28:17.115Z"
+  },
+  {
+    "sheet": "article-overviews-r20/1440-light-00.jpg",
+    "scope": "PC記事全体の配置の縮図確認",
+    "finding": "文章・表・図の近接配置、左右欄との関係を確認。細字は個別証跡と分離。",
+    "status": "構成確認済み・細部は別証跡",
+    "recordedAt": "2026-12-03T16:31:06.432Z"
+  },
+  {
+    "sheet": "article-overviews-r20/1440-light-01.jpg",
+    "scope": "PC記事全体の配置の縮図確認",
+    "finding": "文章・表・図の近接配置、左右欄との関係を確認。細字は個別証跡と分離。",
+    "status": "構成確認済み・細部は別証跡",
+    "recordedAt": "2026-12-03T16:31:06.433Z"
+  },
+  {
+    "sheet": "article-overviews-r20/1440-light-02.jpg",
+    "scope": "PC記事全体の配置の縮図確認",
+    "finding": "文章・表・図の近接配置、左右欄との関係を確認。細字は個別証跡と分離。",
+    "status": "構成確認済み・細部は別証跡",
+    "recordedAt": "2026-12-03T16:31:06.433Z"
+  },
+  {
+    "sheet": "article-overviews-r20/1440-light-03.jpg",
+    "scope": "PC記事全体の配置の縮図確認",
+    "finding": "文章・表・図の近接配置、左右欄との関係を確認。細字は個別証跡と分離。",
+    "status": "構成確認済み・細部は別証跡",
+    "recordedAt": "2026-12-03T16:31:06.433Z"
+  },
+  {
+    "sheet": "article-overviews-r20/1440-light-04.jpg",
+    "scope": "PC記事全体の配置の縮図確認",
+    "finding": "文章・表・図の近接配置、左右欄との関係を確認。細字は個別証跡と分離。",
+    "status": "構成確認済み・細部は別証跡",
+    "recordedAt": "2026-12-03T16:31:06.433Z"
+  },
+  {
+    "sheet": "article-overviews-r20/1440-light-05.jpg",
+    "scope": "PC記事全体の配置の縮図確認",
+    "finding": "文章・表・図の近接配置、左右欄との関係を確認。細字は個別証跡と分離。",
+    "status": "構成確認済み・細部は別証跡",
+    "recordedAt": "2026-12-03T16:31:06.433Z"
+  },
+  {
+    "sheet": "article-overviews-r20/1440-light-06.jpg",
+    "scope": "PC記事全体の配置の縮図確認",
+    "finding": "文章・表・図の近接配置、左右欄との関係を確認。細字は個別証跡と分離。",
+    "status": "構成確認済み・細部は別証跡",
+    "recordedAt": "2026-12-03T16:31:06.433Z"
+  },
+  {
+    "sheet": "article-overviews-r20/1440-light-07.jpg",
+    "scope": "PC記事全体の配置の縮図確認",
+    "finding": "文章・表・図の近接配置、左右欄との関係を確認。細字は個別証跡と分離。",
+    "status": "構成確認済み・細部は別証跡",
+    "recordedAt": "2026-12-03T16:31:06.433Z"
+  },
+  {
+    "sheet": "article-overviews-r20/1440-light-08.jpg",
+    "scope": "PC記事全体の配置の縮図確認",
+    "finding": "文章・表・図の近接配置、左右欄との関係を確認。細字は個別証跡と分離。",
+    "status": "構成確認済み・細部は別証跡",
+    "recordedAt": "2026-12-03T16:31:06.433Z"
+  },
+  {
+    "sheet": "article-overviews-r20/1440-light-09.jpg",
+    "scope": "PC記事全体の配置の縮図確認",
+    "finding": "文章・表・図の近接配置、左右欄との関係を確認。細字は個別証跡と分離。",
+    "status": "構成確認済み・細部は別証跡",
+    "recordedAt": "2026-12-03T16:31:06.433Z"
+  },
+  {
+    "sheet": "article-overviews-r20/1440-light-10.jpg",
+    "scope": "PC記事全体の配置の縮図確認",
+    "finding": "文章・表・図の近接配置、左右欄との関係を確認。細字は個別証跡と分離。",
+    "status": "構成確認済み・細部は別証跡",
+    "recordedAt": "2026-12-03T16:31:06.433Z"
+  },
+  {
+    "sheet": "article-overviews-r20/1440-light-11.jpg",
+    "scope": "PC記事全体の配置の縮図確認",
+    "finding": "文章・表・図の近接配置、左右欄との関係を確認。細字は個別証跡と分離。",
+    "status": "構成確認済み・細部は別証跡",
+    "recordedAt": "2026-12-03T16:31:06.433Z"
+  },
+  {
+    "sheet": "article-overviews-r20/1440-light-12.jpg",
+    "scope": "PC記事全体の配置の縮図確認",
+    "finding": "文章・表・図の近接配置、左右欄との関係を確認。細字は個別証跡と分離。",
+    "status": "構成確認済み・細部は別証跡",
+    "recordedAt": "2026-12-03T16:31:06.433Z"
+  },
+  {
+    "sheet": "article-overviews-r20/1440-light-13.jpg",
+    "scope": "PC記事全体の配置の縮図確認",
+    "finding": "文章・表・図の近接配置、左右欄との関係を確認。細字は個別証跡と分離。",
+    "status": "構成確認済み・細部は別証跡",
+    "recordedAt": "2026-12-03T16:31:06.433Z"
+  },
+  {
+    "sheet": "article-overviews-r20/1440-light-14.jpg",
+    "scope": "PC記事全体の配置の縮図確認",
+    "finding": "文章・表・図の近接配置、左右欄との関係を確認。細字は個別証跡と分離。",
+    "status": "構成確認済み・細部は別証跡",
+    "recordedAt": "2026-12-03T16:31:06.433Z"
+  },
+  {
+    "sheet": "article-overviews-r20/1440-light-15.jpg",
+    "scope": "PC記事全体の配置の縮図確認",
+    "finding": "文章・表・図の近接配置、左右欄との関係を確認。細字は個別証跡と分離。",
+    "status": "構成確認済み・細部は別証跡",
+    "recordedAt": "2026-12-03T16:31:06.433Z"
+  },
+  {
+    "sheet": "article-overviews-r20/1440-light-16.jpg",
+    "scope": "PC記事全体の配置の縮図確認",
+    "finding": "暗号章の正常・異常図が同じ表示。異常図のラベルを既存の説明内容に沿って修正中。",
+    "status": "問題検出・R25再確認待ち",
+    "recordedAt": "2026-12-03T16:31:06.433Z"
+  },
+  {
+    "sheet": "article-overviews-r20/1440-light-17.jpg",
+    "scope": "PC記事全体の配置の縮図確認",
+    "finding": "文章・表・図の近接配置、左右欄との関係を確認。細字は個別証跡と分離。",
+    "status": "構成確認済み・細部は別証跡",
+    "recordedAt": "2026-12-03T16:31:06.433Z"
+  },
+  {
+    "sheet": "article-overviews-r20/1440-light-18.jpg",
+    "scope": "PC記事全体の配置の縮図確認",
+    "finding": "文章・表・図の近接配置、左右欄との関係を確認。細字は個別証跡と分離。",
+    "status": "構成確認済み・細部は別証跡",
+    "recordedAt": "2026-12-03T16:31:06.433Z"
+  },
+  {
+    "sheet": "article-overviews-r20/1440-light-19.jpg",
+    "scope": "PC記事全体の配置の縮図確認",
+    "finding": "文章・表・図の近接配置、左右欄との関係を確認。細字は個別証跡と分離。",
+    "status": "構成確認済み・細部は別証跡",
+    "recordedAt": "2026-12-03T16:31:06.433Z"
+  },
+  {
+    "sheet": "article-overviews-r20/1440-light-20.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "図解・表・数式が対応する説明に近接。用語集の長大な縮小画面は文字判読の証跡としない。個別図解確認および検索機能検証を併用。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:37:01.918Z"
+  },
+  {
+    "sheet": "article-overviews-r20/1440-light-21.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "図解・表・数式が対応する説明に近接。用語集の長大な縮小画面は文字判読の証跡としない。個別図解確認および検索機能検証を併用。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:37:01.919Z"
+  },
+  {
+    "sheet": "article-overviews-r20/1440-light-22.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "図解・表・数式が対応する説明に近接。用語集の長大な縮小画面は文字判読の証跡としない。個別図解確認および検索機能検証を併用。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:37:01.919Z"
+  },
+  {
+    "sheet": "article-overviews-r20/1440-light-23.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "図解・表・数式が対応する説明に近接。用語集の長大な縮小画面は文字判読の証跡としない。個別図解確認および検索機能検証を併用。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:37:01.919Z"
+  },
+  {
+    "sheet": "article-overviews-r20/1440-light-24.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "図解・表・数式が対応する説明に近接。用語集の長大な縮小画面は文字判読の証跡としない。個別図解確認および検索機能検証を併用。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:37:01.919Z"
+  },
+  {
+    "sheet": "article-overviews-r20/1440-light-25.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "図解・表・数式が対応する説明に近接。用語集の長大な縮小画面は文字判読の証跡としない。個別図解確認および検索機能検証を併用。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:37:01.919Z"
+  },
+  {
+    "sheet": "article-overviews-r20/1440-light-26.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "図解・表・数式が対応する説明に近接。用語集の長大な縮小画面は文字判読の証跡としない。個別図解確認および検索機能検証を併用。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:37:01.919Z"
+  },
+  {
+    "sheet": "article-overviews-r20/1440-light-27.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "図解・表・数式が対応する説明に近接。用語集の長大な縮小画面は文字判読の証跡としない。個別図解確認および検索機能検証を併用。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:37:01.919Z"
+  },
+  {
+    "sheet": "article-overviews-r20/1440-light-28.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "図解・表・数式が対応する説明に近接。用語集の長大な縮小画面は文字判読の証跡としない。個別図解確認および検索機能検証を併用。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:37:01.919Z"
+  },
+  {
+    "sheet": "article-overviews-r20/1440-light-29.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "図解・表・数式が対応する説明に近接。用語集の長大な縮小画面は文字判読の証跡としない。個別図解確認および検索機能検証を併用。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:37:01.919Z"
+  },
+  {
+    "sheet": "article-overviews-r20/1440-light-30.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "図解・表・数式が対応する説明に近接。用語集の長大な縮小画面は文字判読の証跡としない。個別図解確認および検索機能検証を併用。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:37:01.919Z"
+  },
+  {
+    "sheet": "article-overviews-r20/1440-light-31.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "図解・表・数式が対応する説明に近接。用語集の長大な縮小画面は文字判読の証跡としない。個別図解確認および検索機能検証を併用。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:37:01.919Z"
+  },
+  {
+    "sheet": "article-overviews-r20/1440-light-32.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "図解・表・数式が対応する説明に近接。用語集の長大な縮小画面は文字判読の証跡としない。個別図解確認および検索機能検証を併用。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:37:01.919Z"
+  },
+  {
+    "sheet": "article-overviews-r20/1440-light-33.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "図解・表・数式が対応する説明に近接。用語集の長大な縮小画面は文字判読の証跡としない。個別図解確認および検索機能検証を併用。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:37:01.919Z"
+  },
+  {
+    "sheet": "article-overviews-r20/1440-light-34.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "図解・表・数式が対応する説明に近接。用語集の長大な縮小画面は文字判読の証跡としない。個別図解確認および検索機能検証を併用。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:37:01.919Z"
+  },
+  {
+    "sheet": "article-overviews-r20/1440-light-35.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "図解・表・数式が対応する説明に近接。用語集の長大な縮小画面は文字判読の証跡としない。個別図解確認および検索機能検証を併用。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:37:01.919Z"
+  },
+  {
+    "sheet": "article-overviews-r20/1440-light-36.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "図解・表・数式が対応する説明に近接。用語集の長大な縮小画面は文字判読の証跡としない。個別図解確認および検索機能検証を併用。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:37:01.919Z"
+  },
+  {
+    "sheet": "article-overviews-r20/1440-light-37.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "図解・表・数式が対応する説明に近接。用語集の長大な縮小画面は文字判読の証跡としない。個別図解確認および検索機能検証を併用。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:37:01.919Z"
+  },
+  {
+    "sheet": "article-overviews-r20/1440-dark-00.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "暗色で記事全体の区切りと図解配置を確認。16番の暗号処理の重複フローはR25で修正し別途再撮影する。その他は追加の配置不具合を認めず。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:37:01.919Z"
+  },
+  {
+    "sheet": "article-overviews-r20/1440-dark-01.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "暗色で記事全体の区切りと図解配置を確認。16番の暗号処理の重複フローはR25で修正し別途再撮影する。その他は追加の配置不具合を認めず。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:37:01.919Z"
+  },
+  {
+    "sheet": "article-overviews-r20/1440-dark-02.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "暗色で記事全体の区切りと図解配置を確認。16番の暗号処理の重複フローはR25で修正し別途再撮影する。その他は追加の配置不具合を認めず。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:37:01.919Z"
+  },
+  {
+    "sheet": "article-overviews-r20/1440-dark-03.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "暗色で記事全体の区切りと図解配置を確認。16番の暗号処理の重複フローはR25で修正し別途再撮影する。その他は追加の配置不具合を認めず。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:37:01.919Z"
+  },
+  {
+    "sheet": "article-overviews-r20/1440-dark-04.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "暗色で記事全体の区切りと図解配置を確認。16番の暗号処理の重複フローはR25で修正し別途再撮影する。その他は追加の配置不具合を認めず。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:37:01.919Z"
+  },
+  {
+    "sheet": "article-overviews-r20/1440-dark-05.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "暗色で記事全体の区切りと図解配置を確認。16番の暗号処理の重複フローはR25で修正し別途再撮影する。その他は追加の配置不具合を認めず。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:37:01.919Z"
+  },
+  {
+    "sheet": "article-overviews-r20/1440-dark-06.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "暗色で記事全体の区切りと図解配置を確認。16番の暗号処理の重複フローはR25で修正し別途再撮影する。その他は追加の配置不具合を認めず。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:37:01.919Z"
+  },
+  {
+    "sheet": "article-overviews-r20/1440-dark-07.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "暗色で記事全体の区切りと図解配置を確認。16番の暗号処理の重複フローはR25で修正し別途再撮影する。その他は追加の配置不具合を認めず。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:37:01.919Z"
+  },
+  {
+    "sheet": "article-overviews-r20/1440-dark-08.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "暗色で記事全体の区切りと図解配置を確認。16番の暗号処理の重複フローはR25で修正し別途再撮影する。その他は追加の配置不具合を認めず。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:37:01.919Z"
+  },
+  {
+    "sheet": "article-overviews-r20/1440-dark-09.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "暗色で記事全体の区切りと図解配置を確認。16番の暗号処理の重複フローはR25で修正し別途再撮影する。その他は追加の配置不具合を認めず。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:37:01.919Z"
+  },
+  {
+    "sheet": "article-overviews-r20/1440-dark-10.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "暗色で記事全体の区切りと図解配置を確認。16番の暗号処理の重複フローはR25で修正し別途再撮影する。その他は追加の配置不具合を認めず。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:37:01.919Z"
+  },
+  {
+    "sheet": "article-overviews-r20/1440-dark-11.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "暗色で記事全体の区切りと図解配置を確認。16番の暗号処理の重複フローはR25で修正し別途再撮影する。その他は追加の配置不具合を認めず。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:37:01.919Z"
+  },
+  {
+    "sheet": "article-overviews-r20/1440-dark-12.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "暗色で記事全体の区切りと図解配置を確認。16番の暗号処理の重複フローはR25で修正し別途再撮影する。その他は追加の配置不具合を認めず。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:37:01.919Z"
+  },
+  {
+    "sheet": "article-overviews-r20/1440-dark-13.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "暗色で記事全体の区切りと図解配置を確認。16番の暗号処理の重複フローはR25で修正し別途再撮影する。その他は追加の配置不具合を認めず。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:37:01.919Z"
+  },
+  {
+    "sheet": "article-overviews-r20/1440-dark-14.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "暗色で記事全体の区切りと図解配置を確認。16番の暗号処理の重複フローはR25で修正し別途再撮影する。その他は追加の配置不具合を認めず。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:37:01.919Z"
+  },
+  {
+    "sheet": "article-overviews-r20/1440-dark-15.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "暗色で記事全体の区切りと図解配置を確認。16番の暗号処理の重複フローはR25で修正し別途再撮影する。その他は追加の配置不具合を認めず。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:37:01.919Z"
+  },
+  {
+    "sheet": "article-overviews-r20/1440-dark-16.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "暗色で記事全体の区切りと図解配置を確認。16番の暗号処理の重複フローはR25で修正し別途再撮影する。その他は追加の配置不具合を認めず。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:37:01.919Z"
+  },
+  {
+    "sheet": "article-overviews-r20/1440-dark-17.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "暗色で記事全体の区切りと図解配置を確認。16番の暗号処理の重複フローはR25で修正し別途再撮影する。その他は追加の配置不具合を認めず。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:37:01.919Z"
+  },
+  {
+    "sheet": "article-overviews-r20/1440-dark-18.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "暗色で記事全体の区切りと図解配置を確認。16番の暗号処理の重複フローはR25で修正し別途再撮影する。その他は追加の配置不具合を認めず。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:37:01.919Z"
+  },
+  {
+    "sheet": "article-overviews-r20/1440-dark-19.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "暗色で記事全体の区切りと図解配置を確認。16番の暗号処理の重複フローはR25で修正し別途再撮影する。その他は追加の配置不具合を認めず。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:37:01.919Z"
+  },
+  {
+    "sheet": "article-overviews-r20/1440-dark-20.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "前後の文章と図解の配置を確認。既に記録したR23〜R25の修正対象以外に追加の配置上の問題を認めず。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:40:46.472Z"
+  },
+  {
+    "sheet": "article-overviews-r20/1440-dark-21.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "前後の文章と図解の配置を確認。既に記録したR23〜R25の修正対象以外に追加の配置上の問題を認めず。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:40:46.474Z"
+  },
+  {
+    "sheet": "article-overviews-r20/1440-dark-22.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "前後の文章と図解の配置を確認。既に記録したR23〜R25の修正対象以外に追加の配置上の問題を認めず。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:40:46.474Z"
+  },
+  {
+    "sheet": "article-overviews-r20/1440-dark-23.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "前後の文章と図解の配置を確認。既に記録したR23〜R25の修正対象以外に追加の配置上の問題を認めず。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:40:46.474Z"
+  },
+  {
+    "sheet": "article-overviews-r20/1440-dark-24.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "前後の文章と図解の配置を確認。既に記録したR23〜R25の修正対象以外に追加の配置上の問題を認めず。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:40:46.474Z"
+  },
+  {
+    "sheet": "article-overviews-r20/1440-dark-25.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "前後の文章と図解の配置を確認。既に記録したR23〜R25の修正対象以外に追加の配置上の問題を認めず。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:40:46.474Z"
+  },
+  {
+    "sheet": "article-overviews-r20/1440-dark-26.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "前後の文章と図解の配置を確認。既に記録したR23〜R25の修正対象以外に追加の配置上の問題を認めず。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:40:46.474Z"
+  },
+  {
+    "sheet": "article-overviews-r20/1440-dark-27.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "前後の文章と図解の配置を確認。既に記録したR23〜R25の修正対象以外に追加の配置上の問題を認めず。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:40:46.474Z"
+  },
+  {
+    "sheet": "article-overviews-r20/1440-dark-28.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "前後の文章と図解の配置を確認。既に記録したR23〜R25の修正対象以外に追加の配置上の問題を認めず。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:40:46.474Z"
+  },
+  {
+    "sheet": "article-overviews-r20/1440-dark-29.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "前後の文章と図解の配置を確認。既に記録したR23〜R25の修正対象以外に追加の配置上の問題を認めず。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:40:46.474Z"
+  },
+  {
+    "sheet": "article-overviews-r20/1440-dark-30.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "前後の文章と図解の配置を確認。既に記録したR23〜R25の修正対象以外に追加の配置上の問題を認めず。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:40:46.474Z"
+  },
+  {
+    "sheet": "article-overviews-r20/1440-dark-31.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "前後の文章と図解の配置を確認。既に記録したR23〜R25の修正対象以外に追加の配置上の問題を認めず。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:40:46.474Z"
+  },
+  {
+    "sheet": "article-overviews-r20/1440-dark-32.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "前後の文章と図解の配置を確認。既に記録したR23〜R25の修正対象以外に追加の配置上の問題を認めず。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:40:46.474Z"
+  },
+  {
+    "sheet": "article-overviews-r20/1440-dark-33.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "前後の文章と図解の配置を確認。既に記録したR23〜R25の修正対象以外に追加の配置上の問題を認めず。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:40:46.474Z"
+  },
+  {
+    "sheet": "article-overviews-r20/1440-dark-34.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "前後の文章と図解の配置を確認。既に記録したR23〜R25の修正対象以外に追加の配置上の問題を認めず。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:40:46.474Z"
+  },
+  {
+    "sheet": "article-overviews-r20/1440-dark-35.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "前後の文章と図解の配置を確認。既に記録したR23〜R25の修正対象以外に追加の配置上の問題を認めず。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:40:46.474Z"
+  },
+  {
+    "sheet": "article-overviews-r20/1440-dark-36.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "前後の文章と図解の配置を確認。既に記録したR23〜R25の修正対象以外に追加の配置上の問題を認めず。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:40:46.474Z"
+  },
+  {
+    "sheet": "article-overviews-r20/1440-dark-37.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "前後の文章と図解の配置を確認。既に記録したR23〜R25の修正対象以外に追加の配置上の問題を認めず。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:40:46.474Z"
+  },
+  {
+    "sheet": "article-overviews-r20/320-light-00.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "前後の文章と図解の配置を確認。既に記録したR23〜R25の修正対象以外に追加の配置上の問題を認めず。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:40:46.474Z"
+  },
+  {
+    "sheet": "article-overviews-r20/320-light-01.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "前後の文章と図解の配置を確認。既に記録したR23〜R25の修正対象以外に追加の配置上の問題を認めず。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:40:46.474Z"
+  },
+  {
+    "sheet": "article-overviews-r20/320-light-02.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "前後の文章と図解の配置を確認。既に記録したR23〜R25の修正対象以外に追加の配置上の問題を認めず。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:40:46.474Z"
+  },
+  {
+    "sheet": "article-overviews-r20/320-light-03.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "前後の文章と図解の配置を確認。既に記録したR23〜R25の修正対象以外に追加の配置上の問題を認めず。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:40:46.474Z"
+  },
+  {
+    "sheet": "article-overviews-r20/320-light-04.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "前後の文章と図解の配置を確認。既に記録したR23〜R25の修正対象以外に追加の配置上の問題を認めず。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:40:46.474Z"
+  },
+  {
+    "sheet": "article-overviews-r20/320-light-05.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "前後の文章と図解の配置を確認。既に記録したR23〜R25の修正対象以外に追加の配置上の問題を認めず。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:40:46.474Z"
+  },
+  {
+    "sheet": "article-overviews-r20/320-light-06.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "前後の文章と図解の配置を確認。既に記録したR23〜R25の修正対象以外に追加の配置上の問題を認めず。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:40:46.474Z"
+  },
+  {
+    "sheet": "article-overviews-r20/320-light-07.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "前後の文章と図解の配置を確認。既に記録したR23〜R25の修正対象以外に追加の配置上の問題を認めず。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:40:46.474Z"
+  },
+  {
+    "sheet": "article-overviews-r20/320-light-08.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "前後の文章と図解の配置を確認。既に記録したR23〜R25の修正対象以外に追加の配置上の問題を認めず。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:40:46.474Z"
+  },
+  {
+    "sheet": "article-overviews-r20/320-light-09.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "前後の文章と図解の配置を確認。既に記録したR23〜R25の修正対象以外に追加の配置上の問題を認めず。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:40:46.474Z"
+  },
+  {
+    "sheet": "article-overviews-r20/320-light-10.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "前後の文章と図解の配置を確認。既に記録したR23〜R25の修正対象以外に追加の配置上の問題を認めず。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:40:46.474Z"
+  },
+  {
+    "sheet": "article-overviews-r20/320-light-11.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "前後の文章と図解の配置を確認。既に記録したR23〜R25の修正対象以外に追加の配置上の問題を認めず。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:40:46.474Z"
+  },
+  {
+    "sheet": "article-overviews-r20/320-light-12.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "320pxで前後の文章と図解の配置を確認。既知の修正箇所以外に新たな配置不具合を認めず。用語集の長大な縮小画面は文字精読の証跡に含めない。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:45:28.536Z"
+  },
+  {
+    "sheet": "article-overviews-r20/320-light-13.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "320pxで前後の文章と図解の配置を確認。既知の修正箇所以外に新たな配置不具合を認めず。用語集の長大な縮小画面は文字精読の証跡に含めない。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:45:28.538Z"
+  },
+  {
+    "sheet": "article-overviews-r20/320-light-14.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "320pxで前後の文章と図解の配置を確認。既知の修正箇所以外に新たな配置不具合を認めず。用語集の長大な縮小画面は文字精読の証跡に含めない。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:45:28.538Z"
+  },
+  {
+    "sheet": "article-overviews-r20/320-light-15.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "320pxで前後の文章と図解の配置を確認。既知の修正箇所以外に新たな配置不具合を認めず。用語集の長大な縮小画面は文字精読の証跡に含めない。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:45:28.538Z"
+  },
+  {
+    "sheet": "article-overviews-r20/320-light-16.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "320pxで前後の文章と図解の配置を確認。既知の修正箇所以外に新たな配置不具合を認めず。用語集の長大な縮小画面は文字精読の証跡に含めない。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:45:28.538Z"
+  },
+  {
+    "sheet": "article-overviews-r20/320-light-17.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "320pxで前後の文章と図解の配置を確認。既知の修正箇所以外に新たな配置不具合を認めず。用語集の長大な縮小画面は文字精読の証跡に含めない。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:45:28.538Z"
+  },
+  {
+    "sheet": "article-overviews-r20/320-light-18.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "320pxで前後の文章と図解の配置を確認。既知の修正箇所以外に新たな配置不具合を認めず。用語集の長大な縮小画面は文字精読の証跡に含めない。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:45:28.538Z"
+  },
+  {
+    "sheet": "article-overviews-r20/320-light-19.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "320pxで前後の文章と図解の配置を確認。既知の修正箇所以外に新たな配置不具合を認めず。用語集の長大な縮小画面は文字精読の証跡に含めない。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:45:28.538Z"
+  },
+  {
+    "sheet": "article-overviews-r20/320-light-20.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "320pxで前後の文章と図解の配置を確認。既知の修正箇所以外に新たな配置不具合を認めず。用語集の長大な縮小画面は文字精読の証跡に含めない。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:45:28.538Z"
+  },
+  {
+    "sheet": "article-overviews-r20/320-light-21.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "320pxで前後の文章と図解の配置を確認。既知の修正箇所以外に新たな配置不具合を認めず。用語集の長大な縮小画面は文字精読の証跡に含めない。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:45:28.538Z"
+  },
+  {
+    "sheet": "article-overviews-r20/320-light-22.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "320pxで前後の文章と図解の配置を確認。既知の修正箇所以外に新たな配置不具合を認めず。用語集の長大な縮小画面は文字精読の証跡に含めない。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:45:28.538Z"
+  },
+  {
+    "sheet": "article-overviews-r20/320-light-23.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "320pxで前後の文章と図解の配置を確認。既知の修正箇所以外に新たな配置不具合を認めず。用語集の長大な縮小画面は文字精読の証跡に含めない。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:45:28.538Z"
+  },
+  {
+    "sheet": "article-overviews-r20/320-light-24.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "320pxで前後の文章と図解の配置を確認。既知の修正箇所以外に新たな配置不具合を認めず。用語集の長大な縮小画面は文字精読の証跡に含めない。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:45:28.538Z"
+  },
+  {
+    "sheet": "article-overviews-r20/320-light-25.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "320pxで前後の文章と図解の配置を確認。既知の修正箇所以外に新たな配置不具合を認めず。用語集の長大な縮小画面は文字精読の証跡に含めない。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:45:28.538Z"
+  },
+  {
+    "sheet": "article-overviews-r20/320-light-26.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "320pxで前後の文章と図解の配置を確認。既知の修正箇所以外に新たな配置不具合を認めず。用語集の長大な縮小画面は文字精読の証跡に含めない。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:45:28.538Z"
+  },
+  {
+    "sheet": "article-overviews-r20/320-light-27.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "320pxで前後の文章と図解の配置を確認。既知の修正箇所以外に新たな配置不具合を認めず。用語集の長大な縮小画面は文字精読の証跡に含めない。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:45:28.538Z"
+  },
+  {
+    "sheet": "article-overviews-r20/320-light-28.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "320pxで前後の文章と図解の配置を確認。既知の修正箇所以外に新たな配置不具合を認めず。用語集の長大な縮小画面は文字精読の証跡に含めない。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:45:28.538Z"
+  },
+  {
+    "sheet": "article-overviews-r20/320-light-29.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "320pxで前後の文章と図解の配置を確認。既知の修正箇所以外に新たな配置不具合を認めず。用語集の長大な縮小画面は文字精読の証跡に含めない。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:45:28.538Z"
+  },
+  {
+    "sheet": "article-overviews-r20/320-light-30.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "320pxで前後の文章と図解の配置を確認。既知の修正箇所以外に新たな配置不具合を認めず。用語集の長大な縮小画面は文字精読の証跡に含めない。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:45:28.538Z"
+  },
+  {
+    "sheet": "article-overviews-r20/320-light-31.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "320pxで前後の文章と図解の配置を確認。既知の修正箇所以外に新たな配置不具合を認めず。用語集の長大な縮小画面は文字精読の証跡に含めない。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:45:28.538Z"
+  },
+  {
+    "sheet": "article-overviews-r20/320-light-32.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "320pxで前後の文章と図解の配置を確認。既知の修正箇所以外に新たな配置不具合を認めず。用語集の長大な縮小画面は文字精読の証跡に含めない。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:45:28.538Z"
+  },
+  {
+    "sheet": "article-overviews-r20/320-light-33.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "320pxで前後の文章と図解の配置を確認。既知の修正箇所以外に新たな配置不具合を認めず。用語集の長大な縮小画面は文字精読の証跡に含めない。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:45:28.538Z"
+  },
+  {
+    "sheet": "article-overviews-r20/320-light-34.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "320pxで前後の文章と図解の配置を確認。既知の修正箇所以外に新たな配置不具合を認めず。用語集の長大な縮小画面は文字精読の証跡に含めない。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:45:28.538Z"
+  },
+  {
+    "sheet": "article-overviews-r20/320-light-35.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "320pxで前後の文章と図解の配置を確認。既知の修正箇所以外に新たな配置不具合を認めず。用語集の長大な縮小画面は文字精読の証跡に含めない。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:45:28.538Z"
+  },
+  {
+    "sheet": "article-overviews-r20/320-light-36.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "320pxで前後の文章と図解の配置を確認。既知の修正箇所以外に新たな配置不具合を認めず。用語集の長大な縮小画面は文字精読の証跡に含めない。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:45:28.538Z"
+  },
+  {
+    "sheet": "article-overviews-r20/320-light-37.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "320pxで前後の文章と図解の配置を確認。既知の修正箇所以外に新たな配置不具合を認めず。用語集の長大な縮小画面は文字精読の証跡に含めない。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:45:28.538Z"
+  },
+  {
+    "sheet": "article-overviews-r20/320-dark-00.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "320pxで前後の文章と図解の配置を確認。既知の修正箇所以外に新たな配置不具合を認めず。用語集の長大な縮小画面は文字精読の証跡に含めない。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:45:28.538Z"
+  },
+  {
+    "sheet": "article-overviews-r20/320-dark-01.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "320pxで前後の文章と図解の配置を確認。既知の修正箇所以外に新たな配置不具合を認めず。用語集の長大な縮小画面は文字精読の証跡に含めない。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:45:28.538Z"
+  },
+  {
+    "sheet": "article-overviews-r20/320-dark-02.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "320pxで前後の文章と図解の配置を確認。既知の修正箇所以外に新たな配置不具合を認めず。用語集の長大な縮小画面は文字精読の証跡に含めない。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:45:28.538Z"
+  },
+  {
+    "sheet": "article-overviews-r20/320-dark-03.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "320pxで前後の文章と図解の配置を確認。既知の修正箇所以外に新たな配置不具合を認めず。用語集の長大な縮小画面は文字精読の証跡に含めない。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:45:28.538Z"
+  },
+  {
+    "sheet": "article-overviews-r20/320-dark-04.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "320pxで前後の文章と図解の配置を確認。既知の修正箇所以外に新たな配置不具合を認めず。用語集の長大な縮小画面は文字精読の証跡に含めない。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:45:28.538Z"
+  },
+  {
+    "sheet": "article-overviews-r20/320-dark-05.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "320pxで前後の文章と図解の配置を確認。既知の修正箇所以外に新たな配置不具合を認めず。用語集の長大な縮小画面は文字精読の証跡に含めない。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:45:28.538Z"
+  },
+  {
+    "sheet": "article-overviews-r20/320-dark-06.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "320pxで前後の文章と図解の配置を確認。既知の修正箇所以外に新たな配置不具合を認めず。用語集の長大な縮小画面は文字精読の証跡に含めない。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:45:28.538Z"
+  },
+  {
+    "sheet": "article-overviews-r20/320-dark-07.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "320pxで前後の文章と図解の配置を確認。既知の修正箇所以外に新たな配置不具合を認めず。用語集の長大な縮小画面は文字精読の証跡に含めない。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:45:28.538Z"
+  },
+  {
+    "sheet": "article-overviews-r20/320-dark-08.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "320pxで前後の文章と図解の配置を確認。既知の修正箇所以外に新たな配置不具合を認めず。用語集の長大な縮小画面は文字精読の証跡に含めない。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:45:28.538Z"
+  },
+  {
+    "sheet": "article-overviews-r20/320-dark-09.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "320pxで前後の文章と図解の配置を確認。既知の修正箇所以外に新たな配置不具合を認めず。用語集の長大な縮小画面は文字精読の証跡に含めない。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:45:28.538Z"
+  },
+  {
+    "sheet": "article-overviews-r20/320-dark-10.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "320pxで前後の文章と図解の配置を確認。既知の修正箇所以外に新たな配置不具合を認めず。用語集の長大な縮小画面は文字精読の証跡に含めない。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:45:28.538Z"
+  },
+  {
+    "sheet": "article-overviews-r20/320-dark-11.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "320pxで前後の文章と図解の配置を確認。既知の修正箇所以外に新たな配置不具合を認めず。用語集の長大な縮小画面は文字精読の証跡に含めない。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:45:28.538Z"
+  },
+  {
+    "sheet": "article-overviews-r20/320-dark-12.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "320pxで前後の文章と図解の配置を確認。既知の修正箇所以外に新たな配置不具合を認めず。用語集の長大な縮小画面は文字精読の証跡に含めない。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:45:28.538Z"
+  },
+  {
+    "sheet": "article-overviews-r20/320-dark-13.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "320pxで前後の文章と図解の配置を確認。既知の修正箇所以外に新たな配置不具合を認めず。用語集の長大な縮小画面は文字精読の証跡に含めない。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:45:28.538Z"
+  },
+  {
+    "sheet": "article-overviews-r20/320-dark-14.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "320pxで前後の文章と図解の配置を確認。既知の修正箇所以外に新たな配置不具合を認めず。用語集の長大な縮小画面は文字精読の証跡に含めない。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:45:28.538Z"
+  },
+  {
+    "sheet": "article-overviews-r20/320-dark-15.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "320pxで前後の文章と図解の配置を確認。既知の修正箇所以外に新たな配置不具合を認めず。用語集の長大な縮小画面は文字精読の証跡に含めない。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:45:28.538Z"
+  },
+  {
+    "sheet": "article-overviews-r20/320-dark-16.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "320pxで前後の文章と図解の配置を確認。既知の修正箇所以外に新たな配置不具合を認めず。用語集の長大な縮小画面は文字精読の証跡に含めない。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:45:28.538Z"
+  },
+  {
+    "sheet": "article-overviews-r20/320-dark-17.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "320pxで前後の文章と図解の配置を確認。既知の修正箇所以外に新たな配置不具合を認めず。用語集の長大な縮小画面は文字精読の証跡に含めない。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:45:28.538Z"
+  },
+  {
+    "sheet": "article-overviews-r20/320-dark-18.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "320pxで前後の文章と図解の配置を確認。既知の修正箇所以外に新たな配置不具合を認めず。用語集の長大な縮小画面は文字精読の証跡に含めない。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:45:28.538Z"
+  },
+  {
+    "sheet": "article-overviews-r20/320-dark-19.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "320pxで前後の文章と図解の配置を確認。既知の修正箇所以外に新たな配置不具合を認めず。用語集の長大な縮小画面は文字精読の証跡に含めない。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:45:28.538Z"
+  },
+  {
+    "sheet": "article-overviews-r20/320-dark-20.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "320pxで前後の文章と図解の配置を確認。既知の修正箇所以外に新たな配置不具合を認めず。用語集の長大な縮小画面は文字精読の証跡に含めない。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:45:28.538Z"
+  },
+  {
+    "sheet": "article-overviews-r20/320-dark-21.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "320pxで前後の文章と図解の配置を確認。既知の修正箇所以外に新たな配置不具合を認めず。用語集の長大な縮小画面は文字精読の証跡に含めない。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:45:28.538Z"
+  },
+  {
+    "sheet": "article-overviews-r20/320-dark-22.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "320pxで前後の文章と図解の配置を確認。既知の修正箇所以外に新たな配置不具合を認めず。用語集の長大な縮小画面は文字精読の証跡に含めない。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:45:28.538Z"
+  },
+  {
+    "sheet": "article-overviews-r20/320-dark-23.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "320pxで前後の文章と図解の配置を確認。既知の修正箇所以外に新たな配置不具合を認めず。用語集の長大な縮小画面は文字精読の証跡に含めない。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:45:28.538Z"
+  },
+  {
+    "sheet": "article-overviews-r20/320-dark-24.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "320pxで前後の文章と図解の配置を確認。既知の修正箇所以外に新たな配置不具合を認めず。用語集の長大な縮小画面は文字精読の証跡に含めない。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:45:28.538Z"
+  },
+  {
+    "sheet": "article-overviews-r20/320-dark-25.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "320pxで前後の文章と図解の配置を確認。既知の修正箇所以外に新たな配置不具合を認めず。用語集の長大な縮小画面は文字精読の証跡に含めない。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:45:28.538Z"
+  },
+  {
+    "sheet": "article-overviews-r20/320-dark-26.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "320pxで前後の文章と図解の配置を確認。既知の修正箇所以外に新たな配置不具合を認めず。用語集の長大な縮小画面は文字精読の証跡に含めない。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:45:28.538Z"
+  },
+  {
+    "sheet": "article-overviews-r20/320-dark-27.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "320pxで前後の文章と図解の配置を確認。既知の修正箇所以外に新たな配置不具合を認めず。用語集の長大な縮小画面は文字精読の証跡に含めない。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:45:28.538Z"
+  },
+  {
+    "sheet": "article-overviews-r20/320-dark-28.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "320pxで前後の文章と図解の配置を確認。既知の修正箇所以外に新たな配置不具合を認めず。用語集の長大な縮小画面は文字精読の証跡に含めない。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:45:28.538Z"
+  },
+  {
+    "sheet": "article-overviews-r20/320-dark-29.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "320pxで前後の文章と図解の配置を確認。既知の修正箇所以外に新たな配置不具合を認めず。用語集の長大な縮小画面は文字精読の証跡に含めない。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:45:28.538Z"
+  },
+  {
+    "sheet": "article-overviews-r20/320-dark-30.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "320pxで前後の文章と図解の配置を確認。既知の修正箇所以外に新たな配置不具合を認めず。用語集の長大な縮小画面は文字精読の証跡に含めない。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:45:28.538Z"
+  },
+  {
+    "sheet": "article-overviews-r20/320-dark-31.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "320pxで前後の文章と図解の配置を確認。既知の修正箇所以外に新たな配置不具合を認めず。用語集の長大な縮小画面は文字精読の証跡に含めない。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:45:28.538Z"
+  },
+  {
+    "sheet": "article-overviews-r20/320-dark-32.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "320pxで前後の文章と図解の配置を確認。既知の修正箇所以外に新たな配置不具合を認めず。用語集の長大な縮小画面は文字精読の証跡に含めない。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:45:28.538Z"
+  },
+  {
+    "sheet": "article-overviews-r20/320-dark-33.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "320pxで前後の文章と図解の配置を確認。既知の修正箇所以外に新たな配置不具合を認めず。用語集の長大な縮小画面は文字精読の証跡に含めない。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:45:28.538Z"
+  },
+  {
+    "sheet": "article-overviews-r20/320-dark-34.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "320pxで前後の文章と図解の配置を確認。既知の修正箇所以外に新たな配置不具合を認めず。用語集の長大な縮小画面は文字精読の証跡に含めない。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:45:28.538Z"
+  },
+  {
+    "sheet": "article-overviews-r20/320-dark-35.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "320pxで前後の文章と図解の配置を確認。既知の修正箇所以外に新たな配置不具合を認めず。用語集の長大な縮小画面は文字精読の証跡に含めない。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:45:28.538Z"
+  },
+  {
+    "sheet": "article-overviews-r20/320-dark-36.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "320pxで前後の文章と図解の配置を確認。既知の修正箇所以外に新たな配置不具合を認めず。用語集の長大な縮小画面は文字精読の証跡に含めない。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:45:28.538Z"
+  },
+  {
+    "sheet": "article-overviews-r20/320-dark-37.jpg",
+    "scope": "記事全体の縮小画面による配置・密度・前後段落の接続確認。微細な文字は個別図解の原寸確認と分離する。",
+    "finding": "320pxで前後の文章と図解の配置を確認。既知の修正箇所以外に新たな配置不具合を認めず。用語集の長大な縮小画面は文字精読の証跡に含めない。",
+    "status": "全体配置確認済み",
+    "recordedAt": "2026-12-03T16:45:28.538Z"
+  },
+  {
+    "sheet": "diagrams-r25/*-1-*.png",
+    "scope": "異常処理図の6条件の実表示",
+    "finding": "aria-labelだけ変更され図内ラベルが旧表示のままであることを発見。描画用label選択にもdiagramLabelを適用し再検証する。",
+    "status": "要修正・R26再検証",
+    "recordedAt": "2026-12-03T16:45:28.538Z"
+  },
+  {
+    "sheet": "diagrams-r26/cases--three-ai-maintenance--cryptography-and-failure-modes-1-1440-light.png",
+    "scope": "最新版の異常系図の原寸確認",
+    "finding": "失敗位置と影響のラベルを確認。通常フローとの差別化、2行の収まり、文字と枠の余白、線との重なりを確認。詳細見出しとアンカーは維持。",
+    "status": "修正再確認済み",
+    "recordedAt": "2026-12-03T16:49:16.671Z"
+  },
+  {
+    "sheet": "diagrams-r26/cases--three-ai-maintenance--cryptography-and-failure-modes-1-1440-dark.png",
+    "scope": "最新版の異常系図の原寸確認",
+    "finding": "失敗位置と影響のラベルを確認。通常フローとの差別化、2行の収まり、文字と枠の余白、線との重なりを確認。詳細見出しとアンカーは維持。",
+    "status": "修正再確認済み",
+    "recordedAt": "2026-12-03T16:49:16.672Z"
+  },
+  {
+    "sheet": "diagrams-r26/cases--three-ai-maintenance--cryptography-and-failure-modes-1-390-light.png",
+    "scope": "最新版の異常系図の原寸確認",
+    "finding": "失敗位置と影響のラベルを確認。通常フローとの差別化、2行の収まり、文字と枠の余白、線との重なりを確認。詳細見出しとアンカーは維持。",
+    "status": "修正再確認済み",
+    "recordedAt": "2026-12-03T16:49:16.672Z"
+  },
+  {
+    "sheet": "diagrams-r26/cases--three-ai-maintenance--cryptography-and-failure-modes-1-390-dark.png",
+    "scope": "最新版の異常系図の原寸確認",
+    "finding": "失敗位置と影響のラベルを確認。通常フローとの差別化、2行の収まり、文字と枠の余白、線との重なりを確認。詳細見出しとアンカーは維持。",
+    "status": "修正再確認済み",
+    "recordedAt": "2026-12-03T16:49:16.672Z"
+  },
+  {
+    "sheet": "diagrams-r26/cases--three-ai-maintenance--cryptography-and-failure-modes-1-320-light.png",
+    "scope": "最新版の異常系図の原寸確認",
+    "finding": "失敗位置と影響のラベルを確認。通常フローとの差別化、2行の収まり、文字と枠の余白、線との重なりを確認。詳細見出しとアンカーは維持。",
+    "status": "修正再確認済み",
+    "recordedAt": "2026-12-03T16:49:16.672Z"
+  },
+  {
+    "sheet": "diagrams-r26/cases--three-ai-maintenance--cryptography-and-failure-modes-1-320-dark.png",
+    "scope": "最新版の異常系図の原寸確認",
+    "finding": "失敗位置と影響のラベルを確認。通常フローとの差別化、2行の収まり、文字と枠の余白、線との重なりを確認。詳細見出しとアンカーは維持。",
+    "status": "修正再確認済み",
+    "recordedAt": "2026-12-03T16:49:16.672Z"
+  },
+  {
+    "sheet": "whole-r26-light.png",
+    "scope": "R26変更記事の全体画面・1440/390/320幅",
+    "finding": "通常フローと失敗位置図の役割分担、前後本文の流れ、図の近接配置、各図の段落境界を確認。全体縮図の細字判断は個別原寸図で補完。",
+    "status": "全体配置の再確認",
+    "recordedAt": "2026-12-03T16:58:58.583Z"
+  },
+  {
+    "sheet": "whole-r26-dark.png",
+    "scope": "R26変更記事の全体画面・1440/390/320幅",
+    "finding": "通常フローと失敗位置図の役割分担、前後本文の流れ、図の近接配置、各図の段落境界を確認。全体縮図の細字判断は個別原寸図で補完。",
+    "status": "全体配置の再確認",
+    "recordedAt": "2026-12-03T16:58:58.584Z"
+  },
+  {
+    "sheet": "panel-six.png",
+    "scope": "最新版の個別再確認",
+    "finding": "共通パネル6条件を実表示。110%の数式・検索・カテゴリと操作ボタンの収まり、320pxで閉じるボタンが折返しても操作できることを確認。個々の記事と全パネル状態の確認とは区別。",
+    "status": "目視再確認済み",
+    "recordedAt": "2026-12-03T17:09:49.962Z"
+  },
+  {
+    "sheet": "math-final.png",
+    "scope": "最新版の個別再確認",
+    "finding": "計算モデルの条件ラベル、k(n)/W(n)と数値の分割防止、6条件の文字と線を確認。",
+    "status": "目視再確認済み",
+    "recordedAt": "2026-12-03T17:09:49.963Z"
+  },
+  {
+    "sheet": "math-final-1.png",
+    "scope": "最新版の個別再確認",
+    "finding": "状態列abbaの0→1→0→1→2、ab/baの非可換性、O(log n)/O(n)の不分割と6条件の収まりを確認。",
+    "status": "目視再確認済み",
+    "recordedAt": "2026-12-03T17:09:49.963Z"
+  },
+  {
+    "sheet": "guardrail-final-0.png",
+    "scope": "最新版の個別再確認",
+    "finding": "4段階と受理判断・分岐ラベルの対応、日本語、矢印との分離を6条件で再確認。",
+    "status": "目視再確認済み",
+    "recordedAt": "2026-12-03T17:09:49.963Z"
+  },
+  {
+    "sheet": "guardrail-final-1.png",
+    "scope": "最新版の個別再確認",
+    "finding": "受理集合と許容集合の交差・差集合と本文定義の対応、C⊆Aの条件、6条件の図説まで確認。",
+    "status": "目視再確認済み",
+    "recordedAt": "2026-12-03T17:09:49.963Z"
+  },
+  {
+    "sheet": "long-html-1.png",
+    "scope": "長いHTML図・対応表の細部を6条件で再確認",
+    "finding": "現行有人対応と初期構想の比較を6条件で再読。自動回答と有人引継ぎの二つの判定経路、実務に基づく設計事例と初期要件の区別、図説を確認。",
+    "status": "目視再確認済み",
+    "recordedAt": "2026-12-03T17:12:32.700Z"
+  },
+  {
+    "sheet": "long-html-2.png",
+    "scope": "長いHTML図・対応表の細部を6条件で再確認",
+    "finding": "仕様書・コード・関連情報の照合からAI候補、人間確認・比較・判断・仕様書反映までを6条件で再読。追加調査の破線戻りと入力の合流、ノード内の文字と操作記号の分離を確認。",
+    "status": "目視再確認済み",
+    "recordedAt": "2026-12-03T17:12:32.701Z"
+  },
+  {
+    "sheet": "long-html-3.png",
+    "scope": "長いHTML図・対応表の細部を6条件で再確認",
+    "finding": "引継ぎ情報の7行を再読。事実・検索候補・未確認の区別、保持内容と再開判断の対応、PC表とスマホ縦配置で内容が欠けていないことを6条件で確認。",
+    "status": "目視再確認済み",
+    "recordedAt": "2026-12-03T17:12:32.701Z"
+  },
+  {
+    "sheet": "enlarged-r29-sheet-1440-light.png",
+    "scope": "拡大可能な20数式を全件表示・6条件で目視",
+    "finding": "分数、添字、積、総和、条件、右端の句読点まで確認。長い式も末尾まで表示。外側だけでなく内側の数式はみ出し0。同一端末モード内の幅変更後も再計測。端末モードを跨ぐ際の既存の閉じる動作は別試験で確認。",
+    "status": "修正後の目視確認済み",
+    "recordedAt": "2026-12-03T17:35:11.504Z"
+  },
+  {
+    "sheet": "enlarged-r29-sheet-1440-dark.png",
+    "scope": "拡大可能な20数式を全件表示・6条件で目視",
+    "finding": "分数、添字、積、総和、条件、右端の句読点まで確認。長い式も末尾まで表示。外側だけでなく内側の数式はみ出し0。同一端末モード内の幅変更後も再計測。端末モードを跨ぐ際の既存の閉じる動作は別試験で確認。",
+    "status": "修正後の目視確認済み",
+    "recordedAt": "2026-12-03T17:35:11.505Z"
+  },
+  {
+    "sheet": "enlarged-r29-sheet-390-light.png",
+    "scope": "拡大可能な20数式を全件表示・6条件で目視",
+    "finding": "分数、添字、積、総和、条件、右端の句読点まで確認。長い式も末尾まで表示。外側だけでなく内側の数式はみ出し0。同一端末モード内の幅変更後も再計測。端末モードを跨ぐ際の既存の閉じる動作は別試験で確認。",
+    "status": "修正後の目視確認済み",
+    "recordedAt": "2026-12-03T17:35:11.505Z"
+  },
+  {
+    "sheet": "enlarged-r29-sheet-390-dark.png",
+    "scope": "拡大可能な20数式を全件表示・6条件で目視",
+    "finding": "分数、添字、積、総和、条件、右端の句読点まで確認。長い式も末尾まで表示。外側だけでなく内側の数式はみ出し0。同一端末モード内の幅変更後も再計測。端末モードを跨ぐ際の既存の閉じる動作は別試験で確認。",
+    "status": "修正後の目視確認済み",
+    "recordedAt": "2026-12-03T17:35:11.505Z"
+  },
+  {
+    "sheet": "enlarged-r29-sheet-320-light.png",
+    "scope": "拡大可能な20数式を全件表示・6条件で目視",
+    "finding": "分数、添字、積、総和、条件、右端の句読点まで確認。長い式も末尾まで表示。外側だけでなく内側の数式はみ出し0。同一端末モード内の幅変更後も再計測。端末モードを跨ぐ際の既存の閉じる動作は別試験で確認。",
+    "status": "修正後の目視確認済み",
+    "recordedAt": "2026-12-03T17:35:11.505Z"
+  },
+  {
+    "sheet": "enlarged-r29-sheet-320-dark.png",
+    "scope": "拡大可能な20数式を全件表示・6条件で目視",
+    "finding": "分数、添字、積、総和、条件、右端の句読点まで確認。長い式も末尾まで表示。外側だけでなく内側の数式はみ出し0。同一端末モード内の幅変更後も再計測。端末モードを跨ぐ際の既存の閉じる動作は別試験で確認。",
+    "status": "修正後の目視確認済み",
+    "recordedAt": "2026-12-03T17:35:11.505Z"
+  },
+  {
+    "sheet": "diagrams-nojs-r26/cases--specification-debt-review-0-320-light.png; diagrams-nojs-r26/foundations--compute-optimal-scaling-1-320-light.png",
+    "scope": "JS無効時に通常画像との復号画素差があった2件",
+    "finding": "同寸法で差は合計3画素。両画像を実表示し、図説・接続・数値・数式・文字の欠落や状態の相違がないことを確認。自動一致判定を合格へ変更せず、相違は記録したまま残す。",
+    "status": "相違箇所の目視確認済み",
+    "recordedAt": "2026-12-03T17:35:11.505Z"
+  },
+  {
+    "sheet": "diagrams-r29/cases--ai-technical-investigation--memory-leak-investigation-0-1440-light.png",
+    "scope": "R29通常表示の全件差分検査で一致しなかった画像",
+    "finding": "実表示で文字・接続・図説を再確認。差4画素。意味・配置・内容に変化なし。",
+    "status": "差分再目視済み",
+    "recordedAt": "2026-12-03T17:42:49.285Z"
+  },
+  {
+    "sheet": "diagrams-r29/cases--specification-debt-review-0-320-light.png",
+    "scope": "R29通常表示の全件差分検査で一致しなかった画像",
+    "finding": "実表示で文字・接続・図説を再確認。差2画素。意味・配置・内容に変化なし。",
+    "status": "差分再目視済み",
+    "recordedAt": "2026-12-03T17:42:49.286Z"
+  },
+  {
+    "sheet": "diagrams-r29/cases--system-understanding--visualizing-process-flows-0-1440-light.png",
+    "scope": "R29通常表示の全件差分検査で一致しなかった画像",
+    "finding": "実表示で文字・接続・図説を再確認。差62画素。意味・配置・内容に変化なし。",
+    "status": "差分再目視済み",
+    "recordedAt": "2026-12-03T17:42:49.286Z"
+  },
+  {
+    "sheet": "diagrams-r29/foundations--compute-optimal-scaling-1-320-dark.png",
+    "scope": "R29通常表示の全件差分検査で一致しなかった画像",
+    "finding": "実表示で文字・接続・図説を再確認。差1画素。意味・配置・内容に変化なし。",
+    "status": "差分再目視済み",
+    "recordedAt": "2026-12-03T17:42:49.286Z"
+  },
+  {
+    "sheet": "diagrams-r29/foundations--compute-optimal-scaling-1-320-light.png",
+    "scope": "R29通常表示の全件差分検査で一致しなかった画像",
+    "finding": "実表示で文字・接続・図説を再確認。差1画素。意味・配置・内容に変化なし。",
+    "status": "差分再目視済み",
+    "recordedAt": "2026-12-03T17:42:49.286Z"
+  }
+]

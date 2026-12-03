@@ -6,7 +6,7 @@ title: AI業務システムの参照アーキテクチャ
 kind: architecture
 section: architecture
 status: published
-last_updated: "2026-10-12"
+last_updated: "2026-12-03"
 entry_points:
   - ai
   - dx
@@ -25,13 +25,13 @@ source:
 update_type: revised
 publication_date_basis: fallback
 ---
-## AI業務システムの参照アーキテクチャ
+<span id="ai業務システムの参照アーキテクチャ" aria-hidden="true"></span>
 
 > 種別：参照アーキテクチャ / 設計原則 / 実務上の仮説  
 > 適用対象：生成AI、RAG、QAチャット、AIエージェント、コード生成、業務自動化  
 > 対象工程：入力 / Context構築 / 生成 / 検証 / 承認 / 実行 / 監視  
 
-### 結論
+## 結論
 
 AI業務システムは、モデルへ入力を渡して回答を受け取るだけの構成ではない。
 
@@ -53,12 +53,12 @@ AI業務システムは、モデルへ入力を渡して回答を受け取るだ
 
 ---
 
-### 要求から構成を導く記事との役割分担
+## 要求から構成を導く記事との役割分担
 
 本記事は構成要素、責任境界、検証・承認・実行の配置を扱う。
 要求を機能へ分解し、技術の採用理由と不採用理由を比較する前段は[業務要求からシステム方式を設計する](/architecture/requirements-to-system-method/)で扱う。
 
-### 1. 全体構造
+## 1. 全体構造
 
 <figure class="diagram diagram-static">
   <img class="diagram-light" src="/Rosarium/diagrams/static/architecture--reference-architecture-1-light.svg" alt="1. 全体構造の構造図" width="337.3160095214844" height="926" loading="lazy" />
@@ -69,7 +69,7 @@ AI業務システムは、モデルへ入力を渡して回答を受け取るだ
 
 ---
 
-### 2. Systemを構成要素の組として表す
+## 2. Systemを構成要素の組として表す
 
 AI業務システムを、説明用に次の組として置く。
 
@@ -94,7 +94,7 @@ $$
 
 ---
 
-### 3. Planeで責務を分ける
+## 3. Planeで責務を分ける
 
 | Plane | 含むもの | 守る対象 |
 |---|---|---|
@@ -111,7 +111,7 @@ Model Planeの品質が高くても、Execution Planeの権限が過大なら安
 
 ---
 
-### 4. Input Boundary
+## 4. Input Boundary
 
 入力時点で、次を確定する。
 
@@ -128,7 +128,7 @@ Model Planeの品質が高くても、Execution Planeの権限が過大なら安
 
 ---
 
-### 5. Context Assembly
+## 5. Context Assembly
 
 一回の処理 $k$ に渡すContextを、次のように分ける。
 
@@ -155,7 +155,7 @@ Context Assemblyの責務は、情報を最大量入れることではない。
 
 RAGの検索結果はEvidence候補であり、正答そのものではない。
 
-#### 属性による検索対象制御と類似度を分ける
+### 属性による検索対象制御と類似度を分ける
 
 意味的に類似することと、業務上の回答根拠として適格であることは別である。
 対象・版・権限などの適用条件を入力から収集し、文書へ対応するメタデータを付与する。
@@ -171,7 +171,7 @@ RAGの検索結果はEvidence候補であり、正答そのものではない。
 
 ---
 
-### 6. Model Runtime
+## 6. Model Runtime
 
 Modelの責務は、許可されたContextから候補を生成することである。
 
@@ -197,7 +197,7 @@ Model Runtimeだけへ持たせないもの：
 
 ---
 
-### 7. ValidatorとDecision Gate
+## 7. ValidatorとDecision Gate
 
 検証を一つの「AI評価」にまとめない。
 
@@ -227,7 +227,7 @@ $$
 
 ---
 
-### 8. Approval BoundaryとExecution Boundary
+## 8. Approval BoundaryとExecution Boundary
 
 AIが返すのは候補であり、既存システムへ登録する確定値ではない。形式が正しい候補でも、対象の誤り、根拠不足、権限不足が残るため、承認と実行を分ける。
 
@@ -258,7 +258,7 @@ AIの候補
 
 ---
 
-### 9. 誤りを影響へ変えない
+## 9. 誤りを影響へ変えない
 
 生成の誤り、検証の見逃し、未承認の実行、復旧の失敗は、異なる境界で制御する。モデル精度が高くても、生成器に実行権限と承認権限を集めれば、残った誤りが業務へ届く。
 
@@ -266,7 +266,7 @@ AIの候補
 
 ---
 
-### 10. Riskに応じた最小構成
+## 10. Riskに応じた最小構成
 
 | Risk | 自動化範囲 | 必須境界 |
 |---|---|---|
@@ -278,21 +278,21 @@ Riskが高いほどAIを使えない、という意味ではない。自動確�
 
 ---
 
-### 11. 三つの適用例
+## 11. 三つの適用例
 
-#### QAチャット
+### QAチャット
 
 `質問 → 範囲判定 → 検索 → 回答候補 → 根拠検証 → 回答／追加質問／拒否／移管`
 
 自動回答率だけでなく、Coverage、Selective Risk、検索失敗、移管後の解決を測る。
 
-#### コード保守
+### コード保守
 
 `変更要求 → Repository調査 → 影響候補 → 人間の方針判断 → 差分生成 → Build・Test → Review → Release承認`
 
 AIへ書込み権限を与えても、本番Release権限まで与える必要はない。
 
-#### 複数AI
+### 複数AI
 
 各AIを人格ではなく、Task、Context、Tool、Permission、Artifact、Verifierの組として定義する。
 
@@ -300,7 +300,7 @@ AIへ書込み権限を与えても、本番Release権限まで与える必要�
 
 ---
 
-### 12. Observationと運用
+## 12. Observationと運用
 
 次を一つのTraceとして追跡できるようにする。
 
@@ -317,7 +317,7 @@ AIへ書込み権限を与えても、本番Release権限まで与える必要�
 
 ---
 
-### 13. 参照アーキテクチャの確認項目
+## 13. 参照アーキテクチャの確認項目
 
 - [ ] 生成、受理、承認、実行を分離した
 - [ ] Instruction、Knowledge、Evidence、状態を識別できる
@@ -331,26 +331,26 @@ AIへ書込み権限を与えても、本番Release権限まで与える必要�
 
 ---
 
-### 事実・説明モデル・設計仮説
+## 事実・説明モデル・設計仮説
 
-#### 一般的なSystem設計として扱うもの
+### 一般的なSystem設計として扱うもの
 
 - 最小権限、認証・認可、監査、変更管理、段階Release、Rollback
 - Software Componentを責務と境界で分離する考え方
 - AI RiskをModelだけでなくSystem Lifecycleで管理すること
 
-#### このページの説明モデル
+### このページの説明モデル
 
 - $\mathcal{S}=(X,C,M,V,G,A,E,O)$
 - 六つのPlane
 
-#### 設計仮説
+### 設計仮説
 
 AI固有の不確実性をModel内部だけで解消しようとせず、検証、権限、実行、監視の境界へ分散すると、誤りを業務影響へ変える経路を制御しやすくなる。
 
 ---
 
-### 参考資料
+## 参考資料
 
 - NIST, [Artificial Intelligence Risk Management Framework 1.0](https://doi.org/10.6028/NIST.AI.100-1), 2023
 - NIST, [Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile](https://doi.org/10.6028/NIST.AI.600-1), 2024

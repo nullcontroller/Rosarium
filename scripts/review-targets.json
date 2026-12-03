@@ -37,5 +37,10 @@
   "cases/asset-management-app-a-architecture/cashflow-and-input",
   "cases/asset-management-app-a-architecture/backup-and-recovery",
   "cases/asset-management-app-a-architecture/development-management",
-  "cases/asset-management-app-a-architecture/review-and-quality"
+  "cases/asset-management-app-a-architecture/review-and-quality",
+  "essays/it-strategy-and-not-building",
+  "practices/adoption-governance",
+  "knowledge-context/prompt-structure",
+  "evaluation-hitl/qa-evaluation",
+  "architecture/change-and-reevaluation"
 ]

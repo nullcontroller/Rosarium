@@ -6,7 +6,7 @@ title: "AIのモデルルーティング設計"
 kind: architecture
 section: architecture
 status: published
-last_updated: "2026-11-27"
+last_updated: "2026-12-03"
 tags:
   - architecture
 published_at: "2026-09-23"
@@ -18,13 +18,13 @@ source:
   topics: []
 publication_date_basis: fallback
 ---
-## AIのモデルルーティング設計
+<span id="aiのモデルルーティング設計" aria-hidden="true"></span>
 
 > 種別：モデル選択 / Routing設計 / 経済性評価
 > 適用対象：生成AI、QAチャット、AIエージェント、コード生成、複数Model構成
 > 対象工程：Task分類 / Model選択 / 実行 / Fallback / Cost監視 / 再評価
 
-### 結論
+## 結論
 
 すべてのTaskを最も高性能なModelへ送る構成が、品質、費用、Latency、Riskの全体最適になるとは限らない。
 
@@ -36,7 +36,7 @@ publication_date_basis: fallback
 
 ---
 
-### Routing対象はModelだけではない
+## Routing対象はModelだけではない
 
 Taskは次へRoutingできる。
 
@@ -53,7 +53,7 @@ Taskは次へRoutingできる。
 
 ---
 
-### 単価と総費用を分ける
+## 単価と総費用を分ける
 
 Task $x$ を経路 $r$ で処理する総費用を次のように分解する。
 
@@ -82,7 +82,7 @@ $$
 
 ---
 
-### 品質・費用・Latency・Riskを同時に扱う
+## 品質・費用・Latency・Riskを同時に扱う
 
 経路 $r$ の損失を説明モデルとして次のように置く。
 
@@ -104,7 +104,7 @@ $\lambda$ は用途ごとの重みである。
 
 ---
 
-### Taskを分類する
+## Taskを分類する
 
 Routing前に、Task Featureを明示する。
 
@@ -128,9 +128,9 @@ Model自身にすべてのRouting判断を任せると、誤分類、Cost増大�
 
 ---
 
-### Routing Pattern
+## Routing Pattern
 
-#### Rule-based Routing
+### Rule-based Routing
 
 ```text
 郵便番号の形式確認 → 通常プログラム
@@ -143,7 +143,7 @@ Error Code検索 → Keyword Search
 
 説明しやすく、監査しやすい。Task境界が明確な場合に向く。
 
-#### Learned Router
+### Learned Router
 
 入力や過去のPreference Dataから、強いModelが必要かを推定する。
 
@@ -156,18 +156,18 @@ $$
 
 Router自身にも誤りとDriftがあるため、評価、版管理、Fallbackが必要になる。
 
-#### Cascade
+### Cascade
 
 安価な経路から開始し、条件を満たさない場合だけ強い経路へEscalateする。
 
 <figure class="diagram diagram-static">
-  <img class="diagram-light" src="/Rosarium/diagrams/static/architecture--cost-latency-routing-1-light.svg" alt="Cascadeの構造図" width="300.07421875" height="760.296875" loading="lazy" />
-  <img class="diagram-dark" src="/Rosarium/diagrams/static/architecture--cost-latency-routing-1-dark.svg" alt="Cascadeの構造図" width="300.07421875" height="760.296875" loading="lazy" />
+  <img class="diagram-light" src="/Rosarium/diagrams/static/architecture--cost-latency-routing-1-light.svg" alt="段階的なモデル利用の構造図" width="300.07421875" height="760.296875" loading="lazy" />
+  <img class="diagram-dark" src="/Rosarium/diagrams/static/architecture--cost-latency-routing-1-dark.svg" alt="段階的なモデル利用の構造図" width="300.07421875" height="760.296875" loading="lazy" />
 </figure>
 
 品質Gateが弱いと、誤答を安価に大量採用する構成になる。
 
-#### Parallel Ensemble
+### Parallel Ensemble
 
 複数Modelを並列実行し、比較または統合する。
 
@@ -175,7 +175,7 @@ Router自身にも誤りとDriftがあるため、評価、版管理、Fallback�
 
 ---
 
-### Confidenceを誤用しない
+## Confidenceを誤用しない
 
 Modelが「自信があります」と出力することは、正解確率の校正ではない。
 
@@ -195,7 +195,7 @@ Routing Gateには、Taskごとに検証したSignalを使う。
 
 ---
 
-### Fallbackを設計する
+## Fallbackを設計する
 
 Fallbackは単に別Modelへ再送することではない。
 
@@ -213,7 +213,7 @@ Fallback先へ権限、Data、Promptをそのまま渡してよいとは限ら�
 
 ---
 
-### Latencyを分解する
+## Latencyを分解する
 
 End-to-End Latencyを次へ分ける。
 
@@ -243,7 +243,7 @@ Streamingは体感待ち時間を下げても、完了時間や総費用を必�
 
 ---
 
-### Cacheを設計する
+## Cacheを設計する
 
 CacheはCostとLatencyを下げるが、正しさと権限の問題を増やす。
 
@@ -273,7 +273,7 @@ effective_date
 
 ---
 
-### BudgetとRate Limit
+## BudgetとRate Limit
 
 Model Call、Token、Tool Call、Loopへ上限を置く。
 
@@ -302,7 +302,7 @@ Fallbackでは別Modelへの再送だけでなく、機能を限定する、検�
 
 ---
 
-### Router評価
+## Router評価
 
 Routerを含むSystemでは、Model単体だけでなくRouting判断を評価する。
 
@@ -330,7 +330,7 @@ $$
 
 ---
 
-### Shadow評価
+## Shadow評価
 
 Routing変更を直ちに本番採用しない。
 
@@ -345,7 +345,7 @@ Model価格、能力、Rate Limit、利用者分布が変わればRouterを再�
 
 ---
 
-### 設計Checklist
+## 設計Checklist
 
 - [ ] 非AI経路と人間経路を候補に含めた
 - [ ] Model Callではなく検証済み成功を比較単位にした
@@ -362,7 +362,7 @@ Model価格、能力、Rate Limit、利用者分布が変わればRouterを再�
 
 ---
 
-### このページの定義
+## このページの定義
 
 モデルルーティングとは、入力を安価なModelへ振り分けることではない。
 
@@ -370,7 +370,7 @@ Model価格、能力、Rate Limit、利用者分布が変わればRouterを再�
 
 ---
 
-### 参考資料
+## 参考資料
 
 - Ong et al., [RouteLLM: Learning to Route LLMs with Preference Data](https://arxiv.org/abs/2406.18665), 2024
 - Chen, Zaharia, and Zou, [FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance](https://arxiv.org/abs/2305.05176), 2023

@@ -33,16 +33,23 @@ test("the selected method is consistent in prose, the interactive diagram and Ca
 test("observed counts and duration remain distinct from unmeasured superiority and coverage",()=>{
  const text=manuscript(),data=YAML.parse(text.split("---")[1]);
  assert.equal(data.published_at,"2026-10-07");
- assert.equal(data.last_updated,"2026-11-26");
+ assert.equal(data.last_updated,"2026-12-03"); // Author-approved editorial removal; initial publication stays fixed.
  assert.equal(data.layer,"case");
  for(const phrase of ["約30,000文字・68ページ", "Markdownは68ファイル", "約40件は修正件数ではなく", "一連のレビューと修正を約3時間で完了した", "三方式の比較実験は実施していない", "全ファイルを漏れなくレビューできることは同義ではない", "工数上の優位性は定量的に評価しない", "最終修正は人間が行う"])assert(text.includes(phrase),phrase);
  assert(text.includes("Rosariumの公開リポジトリではない"));
 });
 
-test("three numbered figures have both themes, conceptual labels and reserved dimensions",()=>{
- const text=manuscript();assert.equal((text.match(/<figcaption>/g)||[]).length,3);
+test("retained structure figures and the legacy third anchor remain accessible",()=>{
+ const text=manuscript();assert.equal((text.match(/<figcaption>/g)||[]).length,2);
  for(const n of [1,2,3])assert(text.includes(`id="spec-reference-figure-${n}"`));
- for(const slug of ["comparison","architecture","decision"])for(const theme of ["light","dark"]){
+ assert(text.includes('<span id="spec-reference-figure-3" aria-hidden="true"></span>'));
+ assert(!text.includes('<figure class="diagram diagram-static" id="spec-reference-figure-3"'));
+ assert(!text.includes("図3では"));
+ for(const theme of ["light","dark"]){
+  assert(fs.existsSync(`public/diagrams/spec-reference/decision-${theme}.svg`),"Unadopted original must remain available");
+  assert(!text.includes(`/diagrams/spec-reference/decision-${theme}.svg`),"Summary diagram must not duplicate the comparison table");
+ }
+ for(const slug of ["comparison","architecture"])for(const theme of ["light","dark"]){
   const svg=fs.readFileSync(`public/diagrams/spec-reference/${slug}-${theme}.svg`,"utf8");
   assert(svg.includes('<title id="title">')&&svg.includes('<desc id="desc">'));
   assert(!/<script|foreignObject/.test(svg));

@@ -6,7 +6,7 @@ title: AI間インターフェースとしてのプロンプト
 kind: architecture
 section: architecture
 status: published
-last_updated: "2026-10-08"
+last_updated: "2026-12-03"
 tags:
   - architecture
 published_at: "2026-09-23"
@@ -20,7 +20,7 @@ updated_at: "2026-10-08"
 update_type: revised
 publication_date_basis: fallback
 ---
-## AI間インターフェースとしてのプロンプト
+<span id="ai間インターフェースとしてのプロンプト" aria-hidden="true"></span>
 
 > 種別：インターフェース設計 / オーケストレーション / 出力契約
 > 適用対象：複数AI、AIエージェント、業務Workflow
@@ -40,7 +40,7 @@ publication_date_basis: fallback
 
 ---
 
-### AIを増やしても品質は自動的に上がらない
+## AIを増やしても品質は自動的に上がらない
 
 二つのAIを直列につないだ工程を考えます。
 
@@ -68,7 +68,7 @@ AI Bが高性能でも、与えられたContext内で誤った前提と正しい
 
 ---
 
-### 会話とインターフェースを区別する
+## 会話とインターフェースを区別する
 
 AI同士が自然言語で会話できることと、システム上の契約が成立していることは違います。
 
@@ -87,7 +87,7 @@ AI同士が自然言語で会話できることと、システム上の契約が
 
 ---
 
-### Handoff Messageを定義する
+## Handoff Messageを定義する
 
 AI $i$からAI $j$へ渡すMessageを、次のように表します。
 
@@ -125,7 +125,7 @@ Message全体を一つの文章へ埋め込む必要はありません。
 
 ---
 
-### Producer ContractとConsumer Contractを分ける
+## Producer ContractとConsumer Contractを分ける
 
 AI $i$をProducer、AI $j$をConsumerとします。
 
@@ -161,11 +161,11 @@ $$
 
 ---
 
-### 型と意味を分けて検証する
+## 型と意味を分けて検証する
 
 Messageの検証には、少なくとも二種類あります。
 
-#### 構文・型の検証
+### 構文・型の検証
 
 - 必須Fieldが存在する
 - 型が正しい
@@ -181,7 +181,7 @@ V_{schema}(M)
 \{0,1\}
 $$
 
-#### 意味・根拠の検証
+### 意味・根拠の検証
 
 - Evidenceが実在する
 - Evidenceが主張を支持する
@@ -206,7 +206,7 @@ $$
 
 ---
 
-### Promptと成果物を分ける
+## Promptと成果物を分ける
 
 AI間受渡しでは、次の二つを混ぜないようにします。
 
@@ -234,7 +234,7 @@ Instruction ChannelとData Channelを、論理的・可能なら技術的に分�
 
 ---
 
-### 根拠と由来を失わない
+## 根拠と由来を失わない
 
 AI Aが複数の資料を要約し、AI Bへ文章だけを渡すと、どの主張がどの資料に基づくか分からなくなる場合があります。
 
@@ -261,7 +261,7 @@ AI Bは、主張本文だけでなく、そのProvenanceを使って検証でき
 
 ---
 
-### 要約による情報損失を扱う
+## 要約による情報損失を扱う
 
 元情報を $S$、AI Aが作成した中間表現を $Z$、AI Bへ渡すMessageを $M$ とします。
 
@@ -295,7 +295,7 @@ $$
 
 ---
 
-### AI出力を確定事実へ昇格させる条件を決める
+## AI出力を確定事実へ昇格させる条件を決める
 
 Message内の情報状態を区別します。
 
@@ -332,7 +332,7 @@ AIが生成した文章を、自動的に`verified`や`approved`へしません�
 
 ---
 
-### Quality Gateは四値以上で設計する
+## Quality Gateは四値以上で設計する
 
 単純なPass／Failだけでは、不足情報や修復可能な形式不良を扱いにくくなります。
 
@@ -355,7 +355,7 @@ $$
 
 ---
 
-### すべての境界に人間を置く必要はない
+## すべての境界に人間を置く必要はない
 
 受け渡し契約では、機械検証で通過できる条件と、人間の判断を必要とする条件を区別する。高影響、根拠の矛盾、検証不能などの状態では、未解決事項を残したまま確認者へ渡す。
 
@@ -365,7 +365,7 @@ $$
 
 ---
 
-### 誤りの伝播確率を分解する
+## 誤りの伝播確率を分解する
 
 AI Aの成果物に誤りがある事象を $E_A$、Gateが見逃す事象を $M_A$、AI Bがその誤りを採用する事象を $U_B$ とします。
 
@@ -399,13 +399,13 @@ Producerだけを改善する設計より、Consumer側にもPreconditionと停�
 
 ---
 
-### Reviewerを増やすだけでは独立検証にならない
+## Reviewerを増やすだけでは独立検証にならない
 
 同じ根拠や前提を使うAIは、同じ誤りを見逃す可能性がある。受け渡しでは「確認済み」という文字列だけでなく、何を、どの方法と根拠で確認したかを記録する。複数AIの役割分担と検証経路の独立性は、[複数AIの役割分担と工程設計](/software-engineering/multi-ai-orchestration/)で確認する。
 
 ---
 
-### Schema Versionと互換性を管理する
+## Schema Versionと互換性を管理する
 
 ProducerがSchema Version $v_p$でMessageを出力し、ConsumerがVersion $v_c$を期待するとします。
 
@@ -434,7 +434,7 @@ Adapter、Migration、Producer更新、処理停止のいずれかを選びま�
 
 ---
 
-### 実行IDと状態を引き継ぐ
+## 実行IDと状態を引き継ぐ
 
 複数AIの工程では、同じTaskの再試行、分岐、並列処理が発生します。
 
@@ -463,7 +463,7 @@ created_at
 
 ---
 
-### 冪等性と重複実行を制御する
+## 冪等性と重複実行を制御する
 
 AI Bが同じMessageを二度受信する場合があります。
 
@@ -486,7 +486,7 @@ Promptへ「二重実行しないでください」と書くだけでなく、�
 
 ---
 
-### Loopの終了条件を定義する
+## Loopの終了条件を定義する
 
 修復不能、同じ不備の反復、承認待ちなどの状態を、次工程が判別できる形で返す。受け渡し先が不足情報を補ったふりをして処理を続けないことが重要である。
 
@@ -494,7 +494,7 @@ Promptへ「二重実行しないでください」と書くだけでなく、�
 
 ---
 
-### 受渡し形式は情報の性質で選ぶ
+## 受渡し形式は情報の性質で選ぶ
 
 すべてを自然言語Promptへ変換する必要はありません。
 
@@ -515,7 +515,7 @@ AIへ渡すために、既存の正本を長い自然言語へ書き直す必要
 
 ---
 
-### 複数AI Frameworkは契約を自動的に与えない
+## 複数AI Frameworkは契約を自動的に与えない
 
 [AutoGen](https://arxiv.org/abs/2308.08155)は、LLM、人間、Toolを組み合わせた会話可能なAgentと、そのInteraction Behaviorを構成できるFrameworkを示しています。
 
@@ -538,11 +538,11 @@ Frameworkの会話機能と、業務システムの受渡し契約を分けて�
 
 ---
 
-### コード保守工程での例
+## コード保守工程での例
 
 複数AIを使うコード保守を考えます。
 
-#### AI A：既存コード調査
+### AI A：既存コード調査
 
 出力するArtifact：
 
@@ -558,14 +558,14 @@ repository_commit
 
 推測した仕様は`observed_behavior`へ混ぜず、`assumptions`へ分けます。
 
-#### Quality Gate
+### Quality Gate
 
 - Symbolと参照位置が実在する
 - Commitが固定されている
 - Test結果を再現できる
 - Unknownが隠されていない
 
-#### AI B：影響分析
+### AI B：影響分析
 
 Precondition：
 
@@ -585,7 +585,7 @@ test_scope
 unresolved
 ```
 
-#### AI C：設計レビュー
+### AI C：設計レビュー
 
 設計案と元Evidenceの対応、未解決事項、Test Scopeを確認します。
 
@@ -595,7 +595,7 @@ AIを三つ使うことより、各工程のInput、Output、Evidence、Gateが�
 
 ---
 
-### AI間インターフェースを評価する
+## AI間インターフェースを評価する
 
 評価対象は、最終回答の正しさだけではありません。
 
@@ -617,7 +617,7 @@ AIを三つ使うことより、各工程のInput、Output、Evidence、Gateが�
 
 ---
 
-### このページの定義
+## このページの定義
 
 AI間インターフェースとしてのプロンプトを、次のように定義します。
 
@@ -660,7 +660,7 @@ $$
 
 ---
 
-### 参考資料
+## 参考資料
 
 - Qingyun Wu et al., [AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation](https://arxiv.org/abs/2308.08155), 2023
 - Guohao Li et al., [CAMEL: Communicative Agents for “Mind” Exploration of Large Scale Language Model Society](https://arxiv.org/abs/2303.17760), NeurIPS 2023

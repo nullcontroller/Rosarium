@@ -1,0 +1,11 @@
+{
+  "baseline": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+  "approvedEditorialBase": "8dbd326c980ae4c703aa294d0c5f056ce702f3c9",
+  "rejectedBatchPreservedAt": "a553f4d4c2f763e04f33d4c805ec50d4880dd524",
+  "wholeSiteRolloutApproval": true,
+  "productionApproval": false,
+  "quantityTargets": null,
+  "activeRoutes": 126,
+  "oldPlacementsEvaluated": 277,
+  "languagePolicy": "Japanese explanatory labels; specialist names/abbreviations/formal identifiers/math retained by context"
+}

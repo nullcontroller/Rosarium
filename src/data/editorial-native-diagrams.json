@@ -1,0 +1,478 @@
+{
+  "/diagrams/ai-development-management/bottleneck-dark.svg": {
+    "src": "/diagrams/editorial/native--ai-development-management--bottleneck-dark.svg",
+    "width": 320,
+    "height": 920.0,
+    "routes": [
+      "/cases/asset-management-app-a-architecture/development-management/"
+    ]
+  },
+  "/diagrams/ai-development-management/bottleneck-light.svg": {
+    "src": "/diagrams/editorial/native--ai-development-management--bottleneck-light.svg",
+    "width": 320,
+    "height": 920.0,
+    "routes": [
+      "/cases/asset-management-app-a-architecture/development-management/"
+    ]
+  },
+  "/diagrams/ai-math-connections/lm-policy-dark.svg": {
+    "src": "/diagrams/editorial/native--ai-math-connections--lm-policy-dark.svg",
+    "width": 320,
+    "height": 595.0
+  },
+  "/diagrams/ai-math-connections/lm-policy-light.svg": {
+    "src": "/diagrams/editorial/native--ai-math-connections--lm-policy-light.svg",
+    "width": 320,
+    "height": 595.0
+  },
+  "/diagrams/ai-math-connections/lm-scaling-dark.svg": {
+    "src": "/diagrams/editorial/native--ai-math-connections--lm-scaling-dark.svg",
+    "width": 320,
+    "height": 595.0
+  },
+  "/diagrams/ai-math-connections/lm-scaling-light.svg": {
+    "src": "/diagrams/editorial/native--ai-math-connections--lm-scaling-light.svg",
+    "width": 320,
+    "height": 595.0
+  },
+  "/diagrams/asset-management-app-a-architecture/development-cycle-dark.svg": {
+    "src": "/diagrams/editorial/native--asset-management-app-a-architecture--development-cycle-dark.svg",
+    "width": 320,
+    "height": 1147.0
+  },
+  "/diagrams/asset-management-app-a-architecture/development-cycle-light.svg": {
+    "src": "/diagrams/editorial/native--asset-management-app-a-architecture--development-cycle-light.svg",
+    "width": 320,
+    "height": 1147.0
+  },
+  "/diagrams/asset-management-app-a-architecture/monthly-backup-dark.svg": {
+    "src": "/diagrams/editorial/native--asset-management-app-a-architecture--monthly-backup-dark.svg",
+    "width": 320,
+    "height": 516.0
+  },
+  "/diagrams/asset-management-app-a-architecture/monthly-backup-light.svg": {
+    "src": "/diagrams/editorial/native--asset-management-app-a-architecture--monthly-backup-light.svg",
+    "width": 320,
+    "height": 516.0
+  },
+  "/diagrams/asset-management-app-a-architecture/monthly-input-dark.svg": {
+    "src": "/diagrams/editorial/native--asset-management-app-a-architecture--monthly-input-dark.svg",
+    "width": 320,
+    "height": 516.0
+  },
+  "/diagrams/asset-management-app-a-architecture/monthly-input-light.svg": {
+    "src": "/diagrams/editorial/native--asset-management-app-a-architecture--monthly-input-light.svg",
+    "width": 320,
+    "height": 516.0
+  },
+  "/diagrams/asset-management-app-a-architecture/scope-dark.svg": {
+    "src": "/diagrams/editorial/native--asset-management-app-a-architecture--scope-dark.svg",
+    "width": 320,
+    "height": 600.0
+  },
+  "/diagrams/asset-management-app-a-architecture/scope-light.svg": {
+    "src": "/diagrams/editorial/native--asset-management-app-a-architecture--scope-light.svg",
+    "width": 320,
+    "height": 600.0
+  },
+  "/diagrams/investigation/architecture-dark.svg": {
+    "src": "/diagrams/editorial/native--investigation--architecture-dark.svg",
+    "width": 320,
+    "height": 742.0
+  },
+  "/diagrams/investigation/architecture-light.svg": {
+    "src": "/diagrams/editorial/native--investigation--architecture-light.svg",
+    "width": 320,
+    "height": 742.0
+  },
+  "/diagrams/investigation/handoff-dark.svg": {
+    "src": "/diagrams/editorial/native--investigation--handoff-dark.svg",
+    "width": 320,
+    "height": 884.0
+  },
+  "/diagrams/investigation/handoff-light.svg": {
+    "src": "/diagrams/editorial/native--investigation--handoff-light.svg",
+    "width": 320,
+    "height": 884.0
+  },
+  "/diagrams/investigation/input-dark.svg": {
+    "src": "/diagrams/editorial/native--investigation--input-dark.svg",
+    "width": 320,
+    "height": 844.0
+  },
+  "/diagrams/investigation/input-light.svg": {
+    "src": "/diagrams/editorial/native--investigation--input-light.svg",
+    "width": 320,
+    "height": 844.0
+  },
+  "/diagrams/investigation/leak-investigation-dark.svg": {
+    "src": "/diagrams/editorial/native--investigation--leak-investigation-dark.svg",
+    "width": 320,
+    "height": 1004.0
+  },
+  "/diagrams/investigation/leak-investigation-light.svg": {
+    "src": "/diagrams/editorial/native--investigation--leak-investigation-light.svg",
+    "width": 320,
+    "height": 1004.0
+  },
+  "/diagrams/investigation/lock-paths-dark.svg": {
+    "src": "/diagrams/editorial/native--investigation--lock-paths-dark.svg",
+    "width": 320,
+    "height": 822.0
+  },
+  "/diagrams/investigation/lock-paths-light.svg": {
+    "src": "/diagrams/editorial/native--investigation--lock-paths-light.svg",
+    "width": 320,
+    "height": 822.0
+  },
+  "/diagrams/investigation/method-dark.svg": {
+    "src": "/diagrams/editorial/native--investigation--method-dark.svg",
+    "width": 320,
+    "height": 850.0
+  },
+  "/diagrams/investigation/method-light.svg": {
+    "src": "/diagrams/editorial/native--investigation--method-light.svg",
+    "width": 320,
+    "height": 850.0
+  },
+  "/diagrams/investigation/scope-comparison-dark.svg": {
+    "src": "/diagrams/editorial/native--investigation--scope-comparison-dark.svg",
+    "width": 320,
+    "height": 1028.0
+  },
+  "/diagrams/investigation/scope-comparison-light.svg": {
+    "src": "/diagrams/editorial/native--investigation--scope-comparison-light.svg",
+    "width": 320,
+    "height": 1028.0
+  },
+  "/diagrams/investigation/scope-dark.svg": {
+    "src": "/diagrams/editorial/native--investigation--scope-dark.svg",
+    "width": 320,
+    "height": 778.0
+  },
+  "/diagrams/investigation/scope-light.svg": {
+    "src": "/diagrams/editorial/native--investigation--scope-light.svg",
+    "width": 320,
+    "height": 778.0
+  },
+  "/diagrams/investigation/separate-problems-dark.svg": {
+    "src": "/diagrams/editorial/native--investigation--separate-problems-dark.svg",
+    "width": 320,
+    "height": 990.0
+  },
+  "/diagrams/investigation/separate-problems-light.svg": {
+    "src": "/diagrams/editorial/native--investigation--separate-problems-light.svg",
+    "width": 320,
+    "height": 990.0
+  },
+  "/diagrams/investigation/swimlanes-dark.svg": {
+    "src": "/diagrams/editorial/native--investigation--swimlanes-dark.svg",
+    "width": 320,
+    "height": 590
+  },
+  "/diagrams/investigation/swimlanes-light.svg": {
+    "src": "/diagrams/editorial/native--investigation--swimlanes-light.svg",
+    "width": 320,
+    "height": 590
+  },
+  "/diagrams/investigation/variable-management-dark.svg": {
+    "src": "/diagrams/editorial/native--investigation--variable-management-dark.svg",
+    "width": 320,
+    "height": 900.0
+  },
+  "/diagrams/investigation/variable-management-light.svg": {
+    "src": "/diagrams/editorial/native--investigation--variable-management-light.svg",
+    "width": 320,
+    "height": 900.0
+  },
+  "/diagrams/investigation/version-diff-dark.svg": {
+    "src": "/diagrams/editorial/native--investigation--version-diff-dark.svg",
+    "width": 320,
+    "height": 1052.0
+  },
+  "/diagrams/investigation/version-diff-light.svg": {
+    "src": "/diagrams/editorial/native--investigation--version-diff-light.svg",
+    "width": 320,
+    "height": 1052.0
+  },
+  "/diagrams/math-phase-four/computation-contract-dark.svg": {
+    "src": "/diagrams/editorial/native--math-phase-four--computation-contract-dark.svg",
+    "width": 320,
+    "height": 668.0
+  },
+  "/diagrams/math-phase-four/computation-contract-light.svg": {
+    "src": "/diagrams/editorial/native--math-phase-four--computation-contract-light.svg",
+    "width": 320,
+    "height": 668.0
+  },
+  "/diagrams/math-phase-four/interpretation-flow-dark.svg": {
+    "src": "/diagrams/editorial/native--math-phase-four--interpretation-flow-dark.svg",
+    "width": 320,
+    "height": 640.0
+  },
+  "/diagrams/math-phase-four/interpretation-flow-light.svg": {
+    "src": "/diagrams/editorial/native--math-phase-four--interpretation-flow-light.svg",
+    "width": 320,
+    "height": 640.0
+  },
+  "/diagrams/math-phase-four/patching-comparison-dark.svg": {
+    "src": "/diagrams/editorial/native--math-phase-four--patching-comparison-dark.svg",
+    "width": 320,
+    "height": 652.0
+  },
+  "/diagrams/math-phase-four/patching-comparison-light.svg": {
+    "src": "/diagrams/editorial/native--math-phase-four--patching-comparison-light.svg",
+    "width": 320,
+    "height": 652.0
+  },
+  "/diagrams/math-phase-four/proof-pipeline-dark.svg": {
+    "src": "/diagrams/editorial/native--math-phase-four--proof-pipeline-dark.svg",
+    "width": 320,
+    "height": 640.0
+  },
+  "/diagrams/math-phase-four/proof-pipeline-light.svg": {
+    "src": "/diagrams/editorial/native--math-phase-four--proof-pipeline-light.svg",
+    "width": 320,
+    "height": 640.0
+  },
+  "/diagrams/math-phase-four/proof-steps-dark.svg": {
+    "src": "/diagrams/editorial/native--math-phase-four--proof-steps-dark.svg",
+    "width": 320,
+    "height": 594.0
+  },
+  "/diagrams/math-phase-four/proof-steps-light.svg": {
+    "src": "/diagrams/editorial/native--math-phase-four--proof-steps-light.svg",
+    "width": 320,
+    "height": 594.0
+  },
+  "/diagrams/math-phase-four/state-composition-dark.svg": {
+    "src": "/diagrams/editorial/native--math-phase-four--state-composition-dark.svg",
+    "width": 320,
+    "height": 632.0
+  },
+  "/diagrams/math-phase-four/state-composition-light.svg": {
+    "src": "/diagrams/editorial/native--math-phase-four--state-composition-light.svg",
+    "width": 320,
+    "height": 632.0
+  },
+  "/diagrams/math-phase-one/attention-dark.svg": {
+    "src": "/diagrams/editorial/native--math-phase-one--attention-dark.svg",
+    "width": 320,
+    "height": 433.0
+  },
+  "/diagrams/math-phase-one/attention-light.svg": {
+    "src": "/diagrams/editorial/native--math-phase-one--attention-light.svg",
+    "width": 320,
+    "height": 433.0
+  },
+  "/diagrams/math-phase-one/efficiency-dark.svg": {
+    "src": "/diagrams/editorial/native--math-phase-one--efficiency-dark.svg",
+    "width": 320,
+    "height": 433.0
+  },
+  "/diagrams/math-phase-one/efficiency-light.svg": {
+    "src": "/diagrams/editorial/native--math-phase-one--efficiency-light.svg",
+    "width": 320,
+    "height": 433.0
+  },
+  "/diagrams/math-phase-one/guardrail-dark.svg": {
+    "src": "/diagrams/editorial/native--math-phase-one--guardrail-dark.svg",
+    "width": 320,
+    "height": 536.0
+  },
+  "/diagrams/math-phase-one/guardrail-light.svg": {
+    "src": "/diagrams/editorial/native--math-phase-one--guardrail-light.svg",
+    "width": 320,
+    "height": 536.0
+  },
+  "/diagrams/math-phase-one/loss-dark.svg": {
+    "src": "/diagrams/editorial/native--math-phase-one--loss-dark.svg",
+    "width": 320,
+    "height": 433.0
+  },
+  "/diagrams/math-phase-one/loss-light.svg": {
+    "src": "/diagrams/editorial/native--math-phase-one--loss-light.svg",
+    "width": 320,
+    "height": 433.0
+  },
+  "/diagrams/math-phase-one/search-dark.svg": {
+    "src": "/diagrams/editorial/native--math-phase-one--search-dark.svg",
+    "width": 320,
+    "height": 433.0
+  },
+  "/diagrams/math-phase-one/search-light.svg": {
+    "src": "/diagrams/editorial/native--math-phase-one--search-light.svg",
+    "width": 320,
+    "height": 433.0
+  },
+  "/diagrams/math-phase-one/truth-dark.svg": {
+    "src": "/diagrams/editorial/native--math-phase-one--truth-dark.svg",
+    "width": 320,
+    "height": 433.0
+  },
+  "/diagrams/math-phase-one/truth-light.svg": {
+    "src": "/diagrams/editorial/native--math-phase-one--truth-light.svg",
+    "width": 320,
+    "height": 433.0
+  },
+  "/diagrams/math-phase-three/diffusion-generation-dark.svg": {
+    "src": "/diagrams/editorial/native--math-phase-three--diffusion-generation-dark.svg",
+    "width": 320,
+    "height": 734.0
+  },
+  "/diagrams/math-phase-three/diffusion-generation-light.svg": {
+    "src": "/diagrams/editorial/native--math-phase-three--diffusion-generation-light.svg",
+    "width": 320,
+    "height": 734.0
+  },
+  "/diagrams/math-phase-three/diffusion-mask-dark.svg": {
+    "src": "/diagrams/editorial/native--math-phase-three--diffusion-mask-dark.svg",
+    "width": 320,
+    "height": 411.0
+  },
+  "/diagrams/math-phase-three/diffusion-mask-light.svg": {
+    "src": "/diagrams/editorial/native--math-phase-three--diffusion-mask-light.svg",
+    "width": 320,
+    "height": 411.0
+  },
+  "/diagrams/math-phase-three/icl-context-dark.svg": {
+    "src": "/diagrams/editorial/native--math-phase-three--icl-context-dark.svg",
+    "width": 320,
+    "height": 605.0
+  },
+  "/diagrams/math-phase-three/icl-context-light.svg": {
+    "src": "/diagrams/editorial/native--math-phase-three--icl-context-light.svg",
+    "width": 320,
+    "height": 605.0
+  },
+  "/diagrams/math-phase-three/icl-posterior-dark.svg": {
+    "src": "/diagrams/editorial/native--math-phase-three--icl-posterior-dark.svg",
+    "width": 320,
+    "height": 421.0
+  },
+  "/diagrams/math-phase-three/icl-posterior-light.svg": {
+    "src": "/diagrams/editorial/native--math-phase-three--icl-posterior-light.svg",
+    "width": 320,
+    "height": 421.0
+  },
+  "/diagrams/math-phase-three/moe-load-dark.svg": {
+    "src": "/diagrams/editorial/native--math-phase-three--moe-load-dark.svg",
+    "width": 320,
+    "height": 431.0
+  },
+  "/diagrams/math-phase-three/moe-load-light.svg": {
+    "src": "/diagrams/editorial/native--math-phase-three--moe-load-light.svg",
+    "width": 320,
+    "height": 431.0
+  },
+  "/diagrams/math-phase-three/moe-routing-dark.svg": {
+    "src": "/diagrams/editorial/native--math-phase-three--moe-routing-dark.svg",
+    "width": 320,
+    "height": 790.0
+  },
+  "/diagrams/math-phase-three/moe-routing-light.svg": {
+    "src": "/diagrams/editorial/native--math-phase-three--moe-routing-light.svg",
+    "width": 320,
+    "height": 790.0
+  },
+  "/diagrams/math-phase-three/ssm-memory-dark.svg": {
+    "src": "/diagrams/editorial/native--math-phase-three--ssm-memory-dark.svg",
+    "width": 320,
+    "height": 557.0
+  },
+  "/diagrams/math-phase-three/ssm-memory-light.svg": {
+    "src": "/diagrams/editorial/native--math-phase-three--ssm-memory-light.svg",
+    "width": 320,
+    "height": 557.0
+  },
+  "/diagrams/math-phase-three/ssm-structure-dark.svg": {
+    "src": "/diagrams/editorial/native--math-phase-three--ssm-structure-dark.svg",
+    "width": 320,
+    "height": 692.0
+  },
+  "/diagrams/math-phase-three/ssm-structure-light.svg": {
+    "src": "/diagrams/editorial/native--math-phase-three--ssm-structure-light.svg",
+    "width": 320,
+    "height": 692.0
+  },
+  "/diagrams/math-phase-two/policy-clip-dark.svg": {
+    "src": "/diagrams/editorial/native--math-phase-two--policy-clip-dark.svg",
+    "width": 320,
+    "height": 520.0
+  },
+  "/diagrams/math-phase-two/policy-clip-light.svg": {
+    "src": "/diagrams/editorial/native--math-phase-two--policy-clip-light.svg",
+    "width": 320,
+    "height": 520.0
+  },
+  "/diagrams/math-phase-two/policy-dark.svg": {
+    "src": "/diagrams/editorial/native--math-phase-two--policy-dark.svg",
+    "width": 320,
+    "height": 588.0
+  },
+  "/diagrams/math-phase-two/policy-light.svg": {
+    "src": "/diagrams/editorial/native--math-phase-two--policy-light.svg",
+    "width": 320,
+    "height": 588.0
+  },
+  "/diagrams/math-phase-two/preference-dark.svg": {
+    "src": "/diagrams/editorial/native--math-phase-two--preference-dark.svg",
+    "width": 320,
+    "height": 706.0
+  },
+  "/diagrams/math-phase-two/preference-light.svg": {
+    "src": "/diagrams/editorial/native--math-phase-two--preference-light.svg",
+    "width": 320,
+    "height": 706.0
+  },
+  "/diagrams/math-phase-two/rlvr-dark.svg": {
+    "src": "/diagrams/editorial/native--math-phase-two--rlvr-dark.svg",
+    "width": 320,
+    "height": 650.0
+  },
+  "/diagrams/math-phase-two/rlvr-light.svg": {
+    "src": "/diagrams/editorial/native--math-phase-two--rlvr-light.svg",
+    "width": 320,
+    "height": 650.0
+  },
+  "/diagrams/math-phase-two/scaling-dark.svg": {
+    "src": "/diagrams/editorial/native--math-phase-two--scaling-dark.svg",
+    "width": 320,
+    "height": 676.0
+  },
+  "/diagrams/math-phase-two/scaling-light.svg": {
+    "src": "/diagrams/editorial/native--math-phase-two--scaling-light.svg",
+    "width": 320,
+    "height": 676.0
+  },
+  "/diagrams/math-phase-two/speculation-dark.svg": {
+    "src": "/diagrams/editorial/native--math-phase-two--speculation-dark.svg",
+    "width": 320,
+    "height": 734.0
+  },
+  "/diagrams/math-phase-two/speculation-light.svg": {
+    "src": "/diagrams/editorial/native--math-phase-two--speculation-light.svg",
+    "width": 320,
+    "height": 734.0
+  },
+  "/diagrams/spec-reference/architecture-dark.svg": {
+    "src": "/diagrams/editorial/native--spec-reference--architecture-dark.svg",
+    "width": 320,
+    "height": 924.0
+  },
+  "/diagrams/spec-reference/architecture-light.svg": {
+    "src": "/diagrams/editorial/native--spec-reference--architecture-light.svg",
+    "width": 320,
+    "height": 924.0
+  },
+  "/diagrams/spec-reference/comparison-dark.svg": {
+    "src": "/diagrams/editorial/native--spec-reference--comparison-dark.svg",
+    "width": 320,
+    "height": 1205.0
+  },
+  "/diagrams/spec-reference/comparison-light.svg": {
+    "src": "/diagrams/editorial/native--spec-reference--comparison-light.svg",
+    "width": 320,
+    "height": 1205.0
+  }
+}

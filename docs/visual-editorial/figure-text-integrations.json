@@ -1,0 +1,38 @@
+[
+  {
+    "file": "public/diagrams/investigation/variable-management-light.svg",
+    "omitted": [
+      "著者自身の原因確定・修正ではない",
+      "実クラス名・変数名・コードは非掲載",
+      "残存リークの原因を示す図ではない"
+    ],
+    "added": [
+      "対象：クラッシュの解消"
+    ],
+    "retainedIn": "src/content/cases/ai-technical-investigation/crash-resolution.md",
+    "requiredPhrases": [
+      "これは私自身が原因箇所を確定した結果ではなく",
+      "内部クラス名、変数名、関数名、正確な修正コード、メモリ配置は再現していない",
+      "第5章で修正されたものとは別のメモリリーク"
+    ],
+    "reason": "責任境界と図の対象範囲は本文・alt・SVG descで維持。重複注記を対象範囲の肯定的な1行へ整理し、余白を縮小。曲線・接続・状態・結果は不変。"
+  },
+  {
+    "file": "public/diagrams/investigation/variable-management-dark.svg",
+    "omitted": [
+      "著者自身の原因確定・修正ではない",
+      "実クラス名・変数名・コードは非掲載",
+      "残存リークの原因を示す図ではない"
+    ],
+    "added": [
+      "対象：クラッシュの解消"
+    ],
+    "retainedIn": "src/content/cases/ai-technical-investigation/crash-resolution.md",
+    "requiredPhrases": [
+      "これは私自身が原因箇所を確定した結果ではなく",
+      "内部クラス名、変数名、関数名、正確な修正コード、メモリ配置は再現していない",
+      "第5章で修正されたものとは別のメモリリーク"
+    ],
+    "reason": "責任境界と図の対象範囲は本文・alt・SVG descで維持。重複注記を対象範囲の肯定的な1行へ整理し、余白を縮小。曲線・接続・状態・結果は不変。"
+  }
+]

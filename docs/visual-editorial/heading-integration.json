@@ -1,0 +1,158 @@
+[
+  {
+    "source": "src/content/architecture/change-and-reevaluation.md",
+    "oldAnchor": "aiシステムの変更再評価設計",
+    "promoted": 26,
+    "reason": "The page header already supplies the title. Preserve the old title anchor, remove duplicate visible title, and promote real sections without changing their wording, formulas or fenced examples."
+  },
+  {
+    "source": "src/content/architecture/cost-latency-routing.md",
+    "oldAnchor": "aiのモデルルーティング設計",
+    "promoted": 20,
+    "reason": "The page header already supplies the title. Preserve the old title anchor, remove duplicate visible title, and promote real sections without changing their wording, formulas or fenced examples."
+  },
+  {
+    "source": "src/content/architecture/observability-and-slo.md",
+    "oldAnchor": "aiシステムのオブザーバビリティとslo設計",
+    "promoted": 15,
+    "reason": "The page header already supplies the title. Preserve the old title anchor, remove duplicate visible title, and promote real sections without changing their wording, formulas or fenced examples."
+  },
+  {
+    "source": "src/content/architecture/prompts-as-interfaces.md",
+    "oldAnchor": "ai間インターフェースとしてのプロンプト",
+    "promoted": 29,
+    "reason": "The page header already supplies the title. Preserve the old title anchor, remove duplicate visible title, and promote real sections without changing their wording, formulas or fenced examples."
+  },
+  {
+    "source": "src/content/architecture/reference-architecture.md",
+    "oldAnchor": "ai業務システムの参照アーキテクチャ",
+    "promoted": 24,
+    "reason": "The page header already supplies the title. Preserve the old title anchor, remove duplicate visible title, and promote real sections without changing their wording, formulas or fenced examples."
+  },
+  {
+    "source": "src/content/architecture/security-threat-modeling.md",
+    "oldAnchor": "生成aiセキュリティと脅威モデリング",
+    "promoted": 11,
+    "reason": "The page header already supplies the title. Preserve the old title anchor, remove duplicate visible title, and promote real sections without changing their wording, formulas or fenced examples."
+  },
+  {
+    "source": "src/content/evaluation-hitl/code-evaluation-acceptance.md",
+    "oldAnchor": "コード生成aiの評価と採用設計",
+    "promoted": 48,
+    "reason": "The page header already supplies the title. Preserve the old title anchor, remove duplicate visible title, and promote real sections without changing their wording, formulas or fenced examples."
+  },
+  {
+    "source": "src/content/evaluation-hitl/datasets-and-regression.md",
+    "oldAnchor": "ai評価データセットと回帰評価設計",
+    "promoted": 17,
+    "reason": "The page header already supplies the title. Preserve the old title anchor, remove duplicate visible title, and promote real sections without changing their wording, formulas or fenced examples."
+  },
+  {
+    "source": "src/content/evaluation-hitl/qa-evaluation.md",
+    "oldAnchor": "qaチャットの品質評価設計",
+    "promoted": 21,
+    "reason": "The page header already supplies the title. Preserve the old title anchor, remove duplicate visible title, and promote real sections without changing their wording, formulas or fenced examples."
+  },
+  {
+    "source": "src/content/evaluation-hitl/responsibility-and-hitl.md",
+    "oldAnchor": "ai出力の責任境界とhitl",
+    "promoted": 49,
+    "reason": "The page header already supplies the title. Preserve the old title anchor, remove duplicate visible title, and promote real sections without changing their wording, formulas or fenced examples."
+  },
+  {
+    "source": "src/content/foundations/answer-scope.md",
+    "oldAnchor": "aiの回答範囲と回答可否の設計",
+    "promoted": 12,
+    "reason": "The page header already supplies the title. Preserve the old title anchor, remove duplicate visible title, and promote real sections without changing their wording, formulas or fenced examples."
+  },
+  {
+    "source": "src/content/foundations/applicability-and-delegation.md",
+    "oldAnchor": "ai適用可否と委任レベルの設計",
+    "promoted": 16,
+    "reason": "The page header already supplies the title. Preserve the old title anchor, remove duplicate visible title, and promote real sections without changing their wording, formulas or fenced examples."
+  },
+  {
+    "source": "src/content/foundations/conditional-probability.md",
+    "oldAnchor": "自己回帰型生成aiの条件付き確率モデル",
+    "promoted": 15,
+    "reason": "The page header already supplies the title. Preserve the old title anchor, remove duplicate visible title, and promote real sections without changing their wording, formulas or fenced examples."
+  },
+  {
+    "source": "src/content/foundations/guardrail-models.md",
+    "oldAnchor": "ガードレールの数理モデル",
+    "promoted": 20,
+    "reason": "The page header already supplies the title. Preserve the old title anchor, remove duplicate visible title, and promote real sections without changing their wording, formulas or fenced examples."
+  },
+  {
+    "source": "src/content/foundations/hallucination-mechanisms.md",
+    "oldAnchor": "ハルシネーションの発生原理",
+    "promoted": 14,
+    "reason": "The page header already supplies the title. Preserve the old title anchor, remove duplicate visible title, and promote real sections without changing their wording, formulas or fenced examples."
+  },
+  {
+    "source": "src/content/foundations/layered-hallucination-controls.md",
+    "oldAnchor": "ハルシネーションの多層制御設計",
+    "promoted": 17,
+    "reason": "The page header already supplies the title. Preserve the old title anchor, remove duplicate visible title, and promote real sections without changing their wording, formulas or fenced examples."
+  },
+  {
+    "source": "src/content/knowledge-context/human-and-ai-documentation.md",
+    "oldAnchor": "単一の正本から設計する人向け資料とai向け資料",
+    "promoted": 23,
+    "reason": "The page header already supplies the title. Preserve the old title anchor, remove duplicate visible title, and promote real sections without changing their wording, formulas or fenced examples."
+  },
+  {
+    "source": "src/content/knowledge-context/instruction-knowledge-evidence.md",
+    "oldAnchor": "instructionknowledgeevidenceの責務分離",
+    "promoted": 13,
+    "reason": "The page header already supplies the title. Preserve the old title anchor, remove duplicate visible title, and promote real sections without changing their wording, formulas or fenced examples."
+  },
+  {
+    "source": "src/content/knowledge-context/prompt-failure-modes.md",
+    "oldAnchor": "プロンプト設計の失敗モード",
+    "promoted": 22,
+    "reason": "The page header already supplies the title. Preserve the old title anchor, remove duplicate visible title, and promote real sections without changing their wording, formulas or fenced examples."
+  },
+  {
+    "source": "src/content/knowledge-context/prompt-structure.md",
+    "oldAnchor": "プロンプト設計の基本構造",
+    "promoted": 22,
+    "reason": "The page header already supplies the title. Preserve the old title anchor, remove duplicate visible title, and promote real sections without changing their wording, formulas or fenced examples."
+  },
+  {
+    "source": "src/content/knowledge-context/qa-behavior-constraints.md",
+    "oldAnchor": "qaチャットの回答停止移管設計",
+    "promoted": 22,
+    "reason": "The page header already supplies the title. Preserve the old title anchor, remove duplicate visible title, and promote real sections without changing their wording, formulas or fenced examples."
+  },
+  {
+    "source": "src/content/knowledge-context/qa-operations.md",
+    "oldAnchor": "qaチャットの運用設計",
+    "promoted": 15,
+    "reason": "The page header already supplies the title. Preserve the old title anchor, remove duplicate visible title, and promote real sections without changing their wording, formulas or fenced examples."
+  },
+  {
+    "source": "src/content/software-engineering/code-generation-models.md",
+    "oldAnchor": "コード生成aiの構成と動作原理",
+    "promoted": 37,
+    "reason": "The page header already supplies the title. Preserve the old title anchor, remove duplicate visible title, and promote real sections without changing their wording, formulas or fenced examples."
+  },
+  {
+    "source": "src/content/software-engineering/code-maintenance-context.md",
+    "oldAnchor": "aiによるコード保守を支える情報と検証条件",
+    "promoted": 49,
+    "reason": "The page header already supplies the title. Preserve the old title anchor, remove duplicate visible title, and promote real sections without changing their wording, formulas or fenced examples."
+  },
+  {
+    "source": "src/content/software-engineering/development-workflow.md",
+    "oldAnchor": "aiを開発工程に組み込む",
+    "promoted": 46,
+    "reason": "The page header already supplies the title. Preserve the old title anchor, remove duplicate visible title, and promote real sections without changing their wording, formulas or fenced examples."
+  },
+  {
+    "source": "src/content/software-engineering/multi-ai-orchestration.md",
+    "oldAnchor": "複数aiの役割分担と工程設計",
+    "promoted": 60,
+    "reason": "The page header already supplies the title. Preserve the old title anchor, remove duplicate visible title, and promote real sections without changing their wording, formulas or fenced examples."
+  }
+]

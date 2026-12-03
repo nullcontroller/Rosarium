@@ -1,0 +1,162 @@
+{
+  "/diagrams/static/architecture--prompts-as-interfaces-1-light.svg": {
+    "src": "/diagrams/editorial/architecture--prompts-as-interfaces-1-narrow-light.svg",
+    "width": 320,
+    "height": 570
+  },
+  "/diagrams/static/architecture--prompts-as-interfaces-1-dark.svg": {
+    "src": "/diagrams/editorial/architecture--prompts-as-interfaces-1-narrow-dark.svg",
+    "width": 320,
+    "height": 570
+  },
+  "/diagrams/static/evaluation-hitl--code-evaluation-acceptance-1-light.svg": {
+    "src": "/diagrams/editorial/evaluation-hitl--code-evaluation-acceptance-1-narrow-light.svg",
+    "width": 320,
+    "height": 877
+  },
+  "/diagrams/static/evaluation-hitl--code-evaluation-acceptance-1-dark.svg": {
+    "src": "/diagrams/editorial/evaluation-hitl--code-evaluation-acceptance-1-narrow-dark.svg",
+    "width": 320,
+    "height": 877
+  },
+  "/diagrams/static/evaluation-hitl--responsibility-and-hitl-3-light.svg": {
+    "src": "/diagrams/editorial/evaluation-hitl--responsibility-and-hitl-3-narrow-light.svg",
+    "width": 320,
+    "height": 605
+  },
+  "/diagrams/static/evaluation-hitl--responsibility-and-hitl-3-dark.svg": {
+    "src": "/diagrams/editorial/evaluation-hitl--responsibility-and-hitl-3-narrow-dark.svg",
+    "width": 320,
+    "height": 605
+  },
+  "/diagrams/static/foundations--ai-business-design--asking-versus-delegating-1-light.svg": {
+    "src": "/diagrams/editorial/foundations--ai-business-design--asking-versus-delegating-1-narrow-light.svg",
+    "width": 320,
+    "height": 653
+  },
+  "/diagrams/static/foundations--ai-business-design--asking-versus-delegating-1-dark.svg": {
+    "src": "/diagrams/editorial/foundations--ai-business-design--asking-versus-delegating-1-narrow-dark.svg",
+    "width": 320,
+    "height": 653
+  },
+  "/diagrams/static/foundations--ai-business-design--delegation-and-responsibility-1-light.svg": {
+    "src": "/diagrams/editorial/foundations--ai-business-design--delegation-and-responsibility-1-narrow-light.svg",
+    "width": 320,
+    "height": 765
+  },
+  "/diagrams/static/foundations--ai-business-design--delegation-and-responsibility-1-dark.svg": {
+    "src": "/diagrams/editorial/foundations--ai-business-design--delegation-and-responsibility-1-narrow-dark.svg",
+    "width": 320,
+    "height": 765
+  },
+  "/diagrams/static/foundations--ai-business-design--delegation-and-responsibility-2-light.svg": {
+    "src": "/diagrams/editorial/foundations--ai-business-design--delegation-and-responsibility-2-narrow-light.svg",
+    "width": 320,
+    "height": 517
+  },
+  "/diagrams/static/foundations--ai-business-design--delegation-and-responsibility-2-dark.svg": {
+    "src": "/diagrams/editorial/foundations--ai-business-design--delegation-and-responsibility-2-narrow-dark.svg",
+    "width": 320,
+    "height": 517
+  },
+  "/diagrams/static/foundations--guardrail-models-1-light.svg": {
+    "src": "/diagrams/editorial/foundations--guardrail-models-1-narrow-light.svg",
+    "width": 320,
+    "height": 794
+  },
+  "/diagrams/static/foundations--guardrail-models-1-dark.svg": {
+    "src": "/diagrams/editorial/foundations--guardrail-models-1-narrow-dark.svg",
+    "width": 320,
+    "height": 794
+  },
+  "/diagrams/static/knowledge-context--human-and-ai-documentation-1-light.svg": {
+    "src": "/diagrams/editorial/knowledge-context--human-and-ai-documentation-1-narrow-light.svg",
+    "width": 320,
+    "height": 725
+  },
+  "/diagrams/static/knowledge-context--human-and-ai-documentation-1-dark.svg": {
+    "src": "/diagrams/editorial/knowledge-context--human-and-ai-documentation-1-narrow-dark.svg",
+    "width": 320,
+    "height": 725
+  },
+  "/diagrams/static/knowledge-context--human-and-ai-documentation-2-light.svg": {
+    "src": "/diagrams/editorial/knowledge-context--human-and-ai-documentation-2-narrow-light.svg",
+    "width": 320,
+    "height": 458
+  },
+  "/diagrams/static/knowledge-context--human-and-ai-documentation-2-dark.svg": {
+    "src": "/diagrams/editorial/knowledge-context--human-and-ai-documentation-2-narrow-dark.svg",
+    "width": 320,
+    "height": 458
+  },
+  "/diagrams/static/knowledge-context--qa-behavior-constraints-1-light.svg": {
+    "src": "/diagrams/editorial/knowledge-context--qa-behavior-constraints-1-narrow-light.svg",
+    "width": 320,
+    "height": 570
+  },
+  "/diagrams/static/knowledge-context--qa-behavior-constraints-1-dark.svg": {
+    "src": "/diagrams/editorial/knowledge-context--qa-behavior-constraints-1-narrow-dark.svg",
+    "width": 320,
+    "height": 570
+  },
+  "/diagrams/static/software-engineering--code-generation-models-1-light.svg": {
+    "src": "/diagrams/editorial/software-engineering--code-generation-models-1-narrow-light.svg",
+    "width": 320,
+    "height": 989
+  },
+  "/diagrams/static/software-engineering--code-generation-models-1-dark.svg": {
+    "src": "/diagrams/editorial/software-engineering--code-generation-models-1-narrow-dark.svg",
+    "width": 320,
+    "height": 989
+  },
+  "/diagrams/static/software-engineering--development-workflow-1-light.svg": {
+    "src": "/diagrams/editorial/software-engineering--development-workflow-1-narrow-light.svg",
+    "width": 320,
+    "height": 877
+  },
+  "/diagrams/static/software-engineering--development-workflow-1-dark.svg": {
+    "src": "/diagrams/editorial/software-engineering--development-workflow-1-narrow-dark.svg",
+    "width": 320,
+    "height": 877
+  },
+  "/diagrams/static/software-engineering--multi-ai-orchestration-1-light.svg": {
+    "src": "/diagrams/editorial/software-engineering--multi-ai-orchestration-1-narrow-light.svg",
+    "width": 320,
+    "height": 770
+  },
+  "/diagrams/static/software-engineering--multi-ai-orchestration-1-dark.svg": {
+    "src": "/diagrams/editorial/software-engineering--multi-ai-orchestration-1-narrow-dark.svg",
+    "width": 320,
+    "height": 770
+  },
+  "/diagrams/static/software-engineering--multi-ai-orchestration-2-light.svg": {
+    "src": "/diagrams/editorial/software-engineering--multi-ai-orchestration-2-narrow-light.svg",
+    "width": 320,
+    "height": 434
+  },
+  "/diagrams/static/software-engineering--multi-ai-orchestration-2-dark.svg": {
+    "src": "/diagrams/editorial/software-engineering--multi-ai-orchestration-2-narrow-dark.svg",
+    "width": 320,
+    "height": 434
+  },
+  "/diagrams/static/software-engineering--multi-ai-orchestration-3-light.svg": {
+    "src": "/diagrams/editorial/software-engineering--multi-ai-orchestration-3-narrow-light.svg",
+    "width": 320,
+    "height": 434
+  },
+  "/diagrams/static/software-engineering--multi-ai-orchestration-3-dark.svg": {
+    "src": "/diagrams/editorial/software-engineering--multi-ai-orchestration-3-narrow-dark.svg",
+    "width": 320,
+    "height": 434
+  },
+  "/diagrams/static/knowledge-context--prompt-structure-1-light.svg": {
+    "src": "/diagrams/editorial/prompt-assembly-narrow-light.svg",
+    "width": 320,
+    "height": 345
+  },
+  "/diagrams/static/knowledge-context--prompt-structure-1-dark.svg": {
+    "src": "/diagrams/editorial/prompt-assembly-narrow-dark.svg",
+    "width": 320,
+    "height": 345
+  }
+}

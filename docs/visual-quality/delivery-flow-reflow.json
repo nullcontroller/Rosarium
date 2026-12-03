@@ -1,0 +1,94 @@
+{
+  "diagram": "maintenance-delivery-flow",
+  "reason": "狭幅5列の48pxノードを縦配置へ変更。主工程の正式名を表示し、参照情報を左側へ分離。戻りは隣接2工程の短い経路とする。。日本語の語のまとまりで改行し、操作記号と戻り矢印をviewBox内へ収める。",
+  "preserved": [
+    "7ノードのID・本文・責務",
+    "8接続の方向・条件・参照関係",
+    "既存アンカー",
+    "著者の判断・成果"
+  ],
+  "geometry": {
+    "width": 320,
+    "height": 644,
+    "nodes": {
+      "premise": {
+        "x": 112,
+        "y": 20,
+        "w": 184,
+        "h": 92
+      },
+      "investigate": {
+        "x": 112,
+        "y": 148,
+        "w": 184,
+        "h": 92
+      },
+      "review": {
+        "x": 112,
+        "y": 276,
+        "w": 184,
+        "h": 92
+      },
+      "correct": {
+        "x": 112,
+        "y": 404,
+        "w": 184,
+        "h": 92
+      },
+      "implement": {
+        "x": 112,
+        "y": 532,
+        "w": 184,
+        "h": 92
+      },
+      "approve": {
+        "x": 8,
+        "y": 302,
+        "w": 88,
+        "h": 110
+      },
+      "existing": {
+        "x": 8,
+        "y": 532,
+        "w": 88,
+        "h": 92
+      }
+    },
+    "edges": {
+      "premise:investigate": {
+        "path": "M204 112V148"
+      },
+      "investigate:review": {
+        "path": "M204 240V276"
+      },
+      "review:correct": {
+        "path": "M204 368V404"
+      },
+      "correct:implement": {
+        "path": "M204 496V532",
+        "x": 264,
+        "y": 522
+      },
+      "correct:review": {
+        "path": "M296 450H312V322H296",
+        "x": 264,
+        "y": 392
+      },
+      "review:approve": {
+        "path": "M112 322H96",
+        "x": 52,
+        "y": 292
+      },
+      "correct:approve": {
+        "path": "M112 450H104V390H96",
+        "x": 52,
+        "y": 442
+      },
+      "implement:existing": {
+        "path": "M112 578H96",
+        "x": 52,
+        "y": 522
+      }
+    }
+  }
+}

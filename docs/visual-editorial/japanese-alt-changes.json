@@ -1,0 +1,18 @@
+[
+  {
+    "source": "src/content/architecture/change-and-reevaluation.md",
+    "reason": "Same Japanese explanatory label in figure and alternative text; no ID/anchor/math change"
+  },
+  {
+    "source": "src/content/architecture/cost-latency-routing.md",
+    "reason": "Same Japanese explanatory label in figure and alternative text; no ID/anchor/math change"
+  },
+  {
+    "source": "src/content/software-engineering/code-maintenance-context.md",
+    "reason": "Same Japanese explanatory label in figure and alternative text; no ID/anchor/math change"
+  },
+  {
+    "source": "src/content/software-engineering/multi-ai-orchestration.md",
+    "reason": "Same Japanese explanatory label in figure and alternative text; no ID/anchor/math change"
+  }
+]

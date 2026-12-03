@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="516" viewBox="0 0 320 516" role="img" aria-labelledby="title desc">
+<title id="title">月末の入力業務</title>
+<desc id="desc">業務上の役割と設計判断を整理する。</desc>
+<rect x="24.333" y="56" width="271.333" height="76" rx="9" fill="#20392f" stroke="#9ad1ad" stroke-width="2" />
+<text x="160" y="82" text-anchor="middle" fill="#edf5ef" font-family="sans-serif" font-size="18" font-weight="600" style="font-size:18px"><tspan x="160" dy="0">固定額は事前登録</tspan></text>
+<text x="160" y="118" text-anchor="middle" fill="#c5d8cd" font-family="sans-serif" font-size="18" style="font-size:18px"><tspan x="160" dy="0">繰り返し利用する情報</tspan></text>
+<path d="M49 154 L271 154" fill="none" stroke="#9ad1ad" stroke-dasharray="3 5" />
+<rect x="24.333" y="176" width="271.333" height="76" rx="9" fill="#20392f" stroke="#9ad1ad" stroke-width="2" />
+<text x="160" y="202" text-anchor="middle" fill="#edf5ef" font-family="sans-serif" font-size="18" font-weight="600" style="font-size:18px"><tspan x="160" dy="0">変動額は月末入力</tspan></text>
+<text x="160" y="238" text-anchor="middle" fill="#c5d8cd" font-family="sans-serif" font-size="18" style="font-size:18px"><tspan x="160" dy="0">その月の金額を利用者が確認</tspan></text>
+<path d="M49 274 L271 274" fill="none" stroke="#9ad1ad" stroke-dasharray="3 5" />
+<rect x="24.333" y="296" width="271.333" height="76" rx="9" fill="#20392f" stroke="#9ad1ad" stroke-width="2" />
+<text x="160" y="322" text-anchor="middle" fill="#edf5ef" font-family="sans-serif" font-size="18" font-weight="600" style="font-size:18px"><tspan x="160" dy="0">未入力なら月末に通知</tspan></text>
+<text x="160" y="358" text-anchor="middle" fill="#c5d8cd" font-family="sans-serif" font-size="18" style="font-size:18px"><tspan x="160" dy="0">月末にスマートフォンへ</tspan></text>
+<path d="M49 394 L271 394" fill="none" stroke="#9ad1ad" stroke-dasharray="3 5" />
+<rect x="24.333" y="416" width="271.333" height="76" rx="9" fill="#20392f" stroke="#9ad1ad" stroke-width="2" />
+<text x="160" y="442" text-anchor="middle" fill="#edf5ef" font-family="sans-serif" font-size="18" font-weight="600" style="font-size:18px"><tspan x="160" dy="0">収支と資産状態を確認</tspan></text>
+<text x="160" y="478" text-anchor="middle" fill="#c5d8cd" font-family="sans-serif" font-size="18" style="font-size:18px"><tspan x="160" dy="0">収入と利用金額の差額</tspan></text>
+</svg>
