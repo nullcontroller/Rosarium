@@ -5,7 +5,7 @@ layer: reference
 kind: principle
 section: evaluation-hitl
 status: stable
-last_updated: "2026-11-29"
+last_updated: "2026-12-03"
 order: 40
 tags: [責任境界, HITL]
 updated_at: "2026-09-22"
@@ -72,6 +72,9 @@ AIが候補生成や検査を担うことは、業務上の最終責任の移転
 |<!-- reference-category: operations; tags: quality -->監視中<br /><span lang="en">Monitored</span>|実行後の結果を所定の方法で観測している|観測対象・期間・逸脱と対応|
 
 根拠の関連付けは、根拠の正しさの確認そのものではない。レビュー済みは指摘の解消や承認を自動的に意味しない。監視中も、過去の全処理が正しかったことを示す状態ではない。
+
+<figure class="diagram diagram-static" data-visual-enrichment="reference-verification-approval"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/reference-verification-approval-mobile-light.svg" width="320" height="515"><img class="diagram-light" src="/assets/visual-enrichment/reference-verification-approval-desktop-light.svg" width="800" height="300" alt="Verifiedは指定機械検査への合格、Reviewedは指定担当の内容確認、Approvedは権限者による特定版と範囲の利用許可。成果物の状態のうち三つの確認を抜き出し、必須の直線的順序や自動承認を表さない。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/reference-verification-approval-mobile-dark.svg" width="320" height="515"><img class="diagram-dark" src="/assets/visual-enrichment/reference-verification-approval-desktop-dark.svg" width="800" height="300" alt="Verifiedは指定機械検査への合格、Reviewedは指定担当の内容確認、Approvedは権限者による特定版と範囲の利用許可。成果物の状態のうち三つの確認を抜き出し、必須の直線的順序や自動承認を表さない。" loading="lazy" decoding="async"></picture><figcaption>機械検証・内容確認・承認は、別の確認を表す</figcaption></figure>
+
 
 <!-- reference-category: quality; tags: gen-ai -->
 

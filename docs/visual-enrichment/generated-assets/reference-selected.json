@@ -1,0 +1,92 @@
+[
+  {
+    "id": "reference-value-types",
+    "route": "/reference/evaluation-metrics/",
+    "assets": [
+      {
+        "name": "reference-value-types-desktop-light.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2308
+      },
+      {
+        "name": "reference-value-types-desktop-dark.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2308
+      },
+      {
+        "name": "reference-value-types-mobile-light.svg",
+        "width": 320,
+        "height": 515,
+        "bytes": 2318
+      },
+      {
+        "name": "reference-value-types-mobile-dark.svg",
+        "width": 320,
+        "height": 515,
+        "bytes": 2318
+      }
+    ]
+  },
+  {
+    "id": "reference-attention-dimensions",
+    "route": "/reference/mathematical-reference/",
+    "assets": [
+      {
+        "name": "reference-attention-dimensions-desktop-light.svg",
+        "width": 800,
+        "height": 520,
+        "bytes": 4346
+      },
+      {
+        "name": "reference-attention-dimensions-desktop-dark.svg",
+        "width": 800,
+        "height": 520,
+        "bytes": 4346
+      },
+      {
+        "name": "reference-attention-dimensions-mobile-light.svg",
+        "width": 320,
+        "height": 620,
+        "bytes": 4405
+      },
+      {
+        "name": "reference-attention-dimensions-mobile-dark.svg",
+        "width": 320,
+        "height": 620,
+        "bytes": 4405
+      }
+    ]
+  },
+  {
+    "id": "reference-verification-approval",
+    "route": "/reference/responsibility-state-model/",
+    "assets": [
+      {
+        "name": "reference-verification-approval-desktop-light.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2366
+      },
+      {
+        "name": "reference-verification-approval-desktop-dark.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2366
+      },
+      {
+        "name": "reference-verification-approval-mobile-light.svg",
+        "width": 320,
+        "height": 515,
+        "bytes": 2438
+      },
+      {
+        "name": "reference-verification-approval-mobile-dark.svg",
+        "width": 320,
+        "height": 515,
+        "bytes": 2438
+      }
+    ]
+  }
+]

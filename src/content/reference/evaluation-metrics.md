@@ -5,7 +5,7 @@ layer: reference
 kind: principle
 section: evaluation-hitl
 status: stable
-last_updated: "2026-11-29"
+last_updated: "2026-12-03"
 order: 30
 tags: [Evaluation, RAG]
 updated_at: "2026-09-22"
@@ -36,6 +36,9 @@ publication_date_basis: fallback
 |<!-- reference-category: statistics -->目標値|運用上の採否基準として定める値|閾値、適用対象、決定者|
 
 実測比率が0でも母集団の事象確率が0とは限らない。無作為抽出・独立性などの前提が満たされない場合、通常の二項標本の誤差評価をそのまま使わない。母集団が変われば、過去の測定値が現在の性能を表すとも限らない。
+
+<figure class="diagram diagram-static" data-visual-enrichment="reference-value-types"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/reference-value-types-mobile-light.svg" width="320" height="515"><img class="diagram-light" src="/assets/visual-enrichment/reference-value-types-desktop-light.svg" width="800" height="300" alt="理論確率と期待値は分布や仮定から定義し、実測比率と推定値は標本と観測から求め、目標値は適用範囲と決定者を伴う採否条件として置く。これらは相互に置換できない。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/reference-value-types-mobile-dark.svg" width="320" height="515"><img class="diagram-dark" src="/assets/visual-enrichment/reference-value-types-desktop-dark.svg" width="800" height="300" alt="理論確率と期待値は分布や仮定から定義し、実測比率と推定値は標本と観測から求め、目標値は適用範囲と決定者を伴う採否条件として置く。これらは相互に置換できない。" loading="lazy" decoding="async"></picture><figcaption>理論モデル・観測・採否条件を区別する</figcaption></figure>
+
 
 <span id="retrieval"></span>
 

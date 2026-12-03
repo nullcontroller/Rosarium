@@ -1,0 +1,65 @@
+[
+  {
+    "id": "reference-value-types",
+    "source": "src/content/reference/evaluation-metrics.md",
+    "route": "/reference/evaluation-metrics/",
+    "afterHeading": "理論値・実測値・目標値",
+    "title": "理論モデル・観測・採否条件を区別する",
+    "alt": "理論確率と期待値は分布や仮定から定義し、実測比率と推定値は標本と観測から求め、目標値は適用範囲と決定者を伴う採否条件として置く。これらは相互に置換できない。",
+    "kind": "compare",
+    "nodes": [
+      {
+        "icon": "book",
+        "label": "理論値",
+        "detail": "モデル・分布・仮定"
+      },
+      {
+        "icon": "data",
+        "label": "実測値・推定値",
+        "detail": "観測・標本・ばらつき"
+      },
+      {
+        "icon": "target",
+        "label": "目標値",
+        "detail": "採否の条件と決定者"
+      }
+    ]
+  },
+  {
+    "id": "reference-attention-dimensions",
+    "source": "src/content/reference/mathematical-reference.md",
+    "route": "/reference/mathematical-reference/",
+    "afterHeading": "Attentionの次元と正規化",
+    "title": "行列の内側の次元をそろえ、出力の形を追う",
+    "alt": "Qはn_q×d_k、K転置はd_k×n_k、SとマスクMはn_q×n_k。行ごとのsoftmaxで正規化した重みにn_k×d_vのVを掛け、Oはn_q×d_vとなる。すべての次元は正の整数。枠の形は次元の実際の比率を示さない。",
+    "kind": "attention-dimensions",
+    "nodes": [],
+    "graphicTitle": "Attentionの次元を追う"
+  },
+  {
+    "id": "reference-verification-approval",
+    "source": "src/content/reference/responsibility-state-model.md",
+    "route": "/reference/responsibility-state-model/",
+    "afterHeading": "成果物の状態",
+    "title": "機械検証・内容確認・承認は、別の確認を表す",
+    "alt": "Verifiedは指定機械検査への合格、Reviewedは指定担当の内容確認、Approvedは権限者による特定版と範囲の利用許可。成果物の状態のうち三つの確認を抜き出し、必須の直線的順序や自動承認を表さない。",
+    "kind": "compare",
+    "nodes": [
+      {
+        "icon": "gear",
+        "label": "検証済み Verified",
+        "detail": "指定した機械検査に合格"
+      },
+      {
+        "icon": "search",
+        "label": "レビュー済み",
+        "detail": "指定担当が内容を確認"
+      },
+      {
+        "icon": "person",
+        "label": "承認済み Approved",
+        "detail": "権限者が対象版の利用を許可"
+      }
+    ]
+  }
+]
