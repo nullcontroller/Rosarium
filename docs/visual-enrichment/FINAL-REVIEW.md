@@ -39,7 +39,7 @@ https://nullcontroller.tail8bbb3b.ts.net:8453/ （Tailscale参加端末向け。
 
 ## 容量予算
 
-通常・レビューの既存検証をともに通過。通常出力は約20.97MiB、上限21.23MiB。最大HTML約669.6KiB（辞書専用のraw768KiB/gzip128KiB検証対象）、JS171.4KiB、CSS99.8KiB、最大bitmap1001.1KiB。閾値は変更せず、画像・各ページの詳細は計測JSON/ログを参照。全図を初期取得せず、テーマ/幅別pictureと遅延読込みを使用する。
+通常・レビューの既存検証をともに通過。通常出力は約20.90MiB、上限21.23MiB。最大HTML約669.6KiB（辞書専用のraw768KiB/gzip128KiB検証対象）、JS171.4KiB、CSS99.8KiB、最大bitmap1001.1KiB。閾値は変更せず、画像・各ページの詳細は計測JSON/ログを参照。全図を初期取得せず、テーマ/幅別pictureと遅延読込みを使用する。
 
 ## 初期表示ラボ比較（中央値ms / 最大DOM）
 
