@@ -6,7 +6,7 @@ design_topic: architecture
 kind: architecture
 section: architecture
 status: published
-last_updated: "2026-11-26"
+last_updated: "2026-12-03"
 published_at: "2026-10-12"
 entry_points: [ai, dx]
 primaryCategory: system-transformation
@@ -34,6 +34,9 @@ source:
 
 「RAGを使う」は方式の候補であり、業務要求ではない。
 要求と方式を分けることで、別の技術やAIを使わない構成でも同じ条件で比較できる。
+
+<figure class="diagram diagram-static" data-visual-enrichment="system-trace"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-trace-mobile-light.svg" width="320" height="634"><img class="diagram-light" src="/assets/visual-enrichment/system-trace-desktop-light.svg" width="800" height="300" alt="業務目的、業務要求、システム要件、方式、実装、評価の関係を示す説明用の流れ。方式を先に目的として固定しない。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-trace-mobile-dark.svg" width="320" height="634"><img class="diagram-dark" src="/assets/visual-enrichment/system-trace-desktop-dark.svg" width="800" height="300" alt="業務目的、業務要求、システム要件、方式、実装、評価の関係を示す説明用の流れ。方式を先に目的として固定しない。" loading="lazy" decoding="async"></picture><figcaption>目的から、満たす条件と方式を考える</figcaption></figure>
+
 
 <span id="planning-decisions"></span>
 
@@ -91,6 +94,9 @@ source:
 固定的な処理で満たせる要件へ生成AIを追加する必要はない。
 一方、動的な追加確認が必要な場面を固定フォームだけに任せると、利用者へ分類知識を要求する制約が残る。
 委任する範囲とリスクの判断は[AI適用可否と委任レベルの設計](/foundations/applicability-and-delegation/)を使う。
+
+<figure class="diagram diagram-static" data-visual-enrichment="system-matrix"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-matrix-mobile-light.svg" width="320" height="530"><img class="diagram-light" src="/assets/visual-enrichment/system-matrix-desktop-light.svg" width="880" height="405" alt="明示条件の判定、既知語の探索、柔軟な候補生成、確定値と実行を、本文の候補方式へ対応させる。順位や採点を付けない。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-matrix-mobile-dark.svg" width="320" height="530"><img class="diagram-dark" src="/assets/visual-enrichment/system-matrix-desktop-dark.svg" width="880" height="405" alt="明示条件の判定、既知語の探索、柔軟な候補生成、確定値と実行を、本文の候補方式へ対応させる。順位や採点を付けない。" loading="lazy" decoding="async"></picture><figcaption>必要な仕事から方式を比較する</figcaption></figure>
+
 
 ## 機能の組合せとして方式を設計する
 

@@ -6,7 +6,7 @@ title: 『生成AIを業務へ組み込む設計原則 ― AI・人間・既存�
 kind: principle
 section: foundations
 status: published
-last_updated: "2026-10-08"
+last_updated: "2026-12-03"
 entry_points:
   - ai
   - dx
@@ -129,3 +129,7 @@ AIを「とりあえず使う」段階から、
 AI導入の終点は、AIを入れることやシステムを完成させることではありません。実現したい価値を決め、変えるべき対象を確かめ、AIを使うか判断し、人・AI・既存システムの役割を全体構成と要件へ落とします。そこから実装、本番導入、組織への定着、利用と評価、改善へ進み、必要なら統合・終了も選びます。
 
 この流れは一度きりではなく、利用から得た情報を次の設計へ戻す循環です。AIは調査、生成、評価の支援などを通じて全体を助ける手段であり、導入すること自体を目的にしない、という立場で考えます。
+
+<figure class="diagram diagram-static" data-visual-enrichment="system-delegation-reading"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-delegation-reading-mobile-light.svg" width="320" height="634"><img class="diagram-light" src="/assets/visual-enrichment/system-delegation-reading-desktop-light.svg" width="800" height="300" alt="連載の五章を、委任と責任、業務全体の効果、人間の判断能力、必要な情報、説明と対応という読書の観点で結ぶ。必須の実装順序を示すものではない。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-delegation-reading-mobile-dark.svg" width="320" height="634"><img class="diagram-dark" src="/assets/visual-enrichment/system-delegation-reading-desktop-dark.svg" width="800" height="300" alt="連載の五章を、委任と責任、業務全体の効果、人間の判断能力、必要な情報、説明と対応という読書の観点で結ぶ。必須の実装順序を示すものではない。" loading="lazy" decoding="async"></picture><figcaption>業務委任を、五つの問いから読む</figcaption></figure>
+
+<figure class="diagram diagram-static" data-visual-enrichment="system-delegation-roles"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-delegation-roles-mobile-light.svg" width="320" height="515"><img class="diagram-light" src="/assets/visual-enrichment/system-delegation-roles-desktop-light.svg" width="800" height="300" alt="連載が扱う業務設計の観点。AIは探索・候補生成を支援し、人間は確認と採否の判断を担い、既存システムの確定処理と権限を組み合わせる。実務の担当構成を固定する図ではない。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-delegation-roles-mobile-dark.svg" width="320" height="515"><img class="diagram-dark" src="/assets/visual-enrichment/system-delegation-roles-desktop-dark.svg" width="800" height="300" alt="連載が扱う業務設計の観点。AIは探索・候補生成を支援し、人間は確認と採否の判断を担い、既存システムの確定処理と権限を組み合わせる。実務の担当構成を固定する図ではない。" loading="lazy" decoding="async"></picture><figcaption>AI・人間・既存システムの責務を分ける</figcaption></figure>

@@ -1,0 +1,272 @@
+[
+  {
+    "id": "system-total-cost",
+    "route": "/architecture/cost-latency-routing/",
+    "assets": [
+      {
+        "name": "system-total-cost-desktop-light.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2414
+      },
+      {
+        "name": "system-total-cost-desktop-dark.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2414
+      },
+      {
+        "name": "system-total-cost-mobile-light.svg",
+        "width": 320,
+        "height": 655,
+        "bytes": 2597
+      },
+      {
+        "name": "system-total-cost-mobile-dark.svg",
+        "width": 320,
+        "height": 655,
+        "bytes": 2597
+      }
+    ]
+  },
+  {
+    "id": "system-observability-trace",
+    "route": "/architecture/observability-and-slo/",
+    "assets": [
+      {
+        "name": "system-observability-trace-desktop-light.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 3068
+      },
+      {
+        "name": "system-observability-trace-desktop-dark.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 3068
+      },
+      {
+        "name": "system-observability-trace-mobile-light.svg",
+        "width": 320,
+        "height": 634,
+        "bytes": 3334
+      },
+      {
+        "name": "system-observability-trace-mobile-dark.svg",
+        "width": 320,
+        "height": 634,
+        "bytes": 3334
+      }
+    ]
+  },
+  {
+    "id": "system-observation",
+    "route": "/architecture/observability-and-slo/",
+    "assets": [
+      {
+        "name": "system-observation-desktop-light.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2116
+      },
+      {
+        "name": "system-observation-desktop-dark.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2116
+      },
+      {
+        "name": "system-observation-mobile-light.svg",
+        "width": 320,
+        "height": 515,
+        "bytes": 2095
+      },
+      {
+        "name": "system-observation-mobile-dark.svg",
+        "width": 320,
+        "height": 515,
+        "bytes": 2095
+      }
+    ]
+  },
+  {
+    "id": "system-contract-check",
+    "route": "/architecture/prompts-as-interfaces/",
+    "assets": [
+      {
+        "name": "system-contract-check-desktop-light.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 1586
+      },
+      {
+        "name": "system-contract-check-desktop-dark.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 1586
+      },
+      {
+        "name": "system-contract-check-mobile-light.svg",
+        "width": 320,
+        "height": 375,
+        "bytes": 1692
+      },
+      {
+        "name": "system-contract-check-mobile-dark.svg",
+        "width": 320,
+        "height": 375,
+        "bytes": 1692
+      }
+    ]
+  },
+  {
+    "id": "system-boundaries",
+    "route": "/architecture/reference-architecture/",
+    "assets": [
+      {
+        "name": "system-boundaries-desktop-light.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2808
+      },
+      {
+        "name": "system-boundaries-desktop-dark.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2808
+      },
+      {
+        "name": "system-boundaries-mobile-light.svg",
+        "width": 320,
+        "height": 530,
+        "bytes": 2783
+      },
+      {
+        "name": "system-boundaries-mobile-dark.svg",
+        "width": 320,
+        "height": 530,
+        "bytes": 2783
+      }
+    ]
+  },
+  {
+    "id": "system-trace",
+    "route": "/architecture/requirements-to-system-method/",
+    "assets": [
+      {
+        "name": "system-trace-desktop-light.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 3091
+      },
+      {
+        "name": "system-trace-desktop-dark.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 3091
+      },
+      {
+        "name": "system-trace-mobile-light.svg",
+        "width": 320,
+        "height": 634,
+        "bytes": 3357
+      },
+      {
+        "name": "system-trace-mobile-dark.svg",
+        "width": 320,
+        "height": 634,
+        "bytes": 3357
+      }
+    ]
+  },
+  {
+    "id": "system-matrix",
+    "route": "/architecture/requirements-to-system-method/",
+    "assets": [
+      {
+        "name": "system-matrix-desktop-light.svg",
+        "width": 880,
+        "height": 405,
+        "bytes": 2417
+      },
+      {
+        "name": "system-matrix-desktop-dark.svg",
+        "width": 880,
+        "height": 405,
+        "bytes": 2417
+      },
+      {
+        "name": "system-matrix-mobile-light.svg",
+        "width": 320,
+        "height": 530,
+        "bytes": 2318
+      },
+      {
+        "name": "system-matrix-mobile-dark.svg",
+        "width": 320,
+        "height": 530,
+        "bytes": 2318
+      }
+    ]
+  },
+  {
+    "id": "system-permission-boundary",
+    "route": "/architecture/security-threat-modeling/",
+    "assets": [
+      {
+        "name": "system-permission-boundary-desktop-light.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2164
+      },
+      {
+        "name": "system-permission-boundary-desktop-dark.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2164
+      },
+      {
+        "name": "system-permission-boundary-mobile-light.svg",
+        "width": 320,
+        "height": 426,
+        "bytes": 2314
+      },
+      {
+        "name": "system-permission-boundary-mobile-dark.svg",
+        "width": 320,
+        "height": 426,
+        "bytes": 2314
+      }
+    ]
+  },
+  {
+    "id": "system-output-check",
+    "route": "/architecture/security-threat-modeling/",
+    "assets": [
+      {
+        "name": "system-output-check-desktop-light.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2155
+      },
+      {
+        "name": "system-output-check-desktop-dark.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2155
+      },
+      {
+        "name": "system-output-check-mobile-light.svg",
+        "width": 320,
+        "height": 515,
+        "bytes": 2165
+      },
+      {
+        "name": "system-output-check-mobile-dark.svg",
+        "width": 320,
+        "height": 515,
+        "bytes": 2165
+      }
+    ]
+  }
+]

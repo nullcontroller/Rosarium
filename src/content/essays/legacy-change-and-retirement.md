@@ -11,7 +11,7 @@ secondaryCategories: [selection-retirement]
 featuredInCategory: true
 published_at: "2026-10-03"
 updated_at: "2026-10-08"
-last_updated: "2026-10-08"
+last_updated: "2026-12-03"
 entry_points: ["dx"]
 tags: ["レガシーモダナイゼーション", "ライフサイクル", "変更容易性"]
 update_type: new
@@ -123,6 +123,12 @@ source:
 **終焉設計と変更容易性はセット**
 
 で考える必要があります。
+
+<figure class="diagram diagram-static" data-visual-enrichment="system-retirement-prerequisites"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-retirement-prerequisites-mobile-light.svg" width="320" height="395"><img class="diagram-light" src="/assets/visual-enrichment/system-retirement-prerequisites-desktop-light.svg" width="800" height="460" alt="利用者、データ、周辺システム、契約を移行・整理する必要がある。各要素は完了順序や実測期間ではなく、終了へ向けて確認する対象を示す。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-retirement-prerequisites-mobile-dark.svg" width="320" height="395"><img class="diagram-dark" src="/assets/visual-enrichment/system-retirement-prerequisites-desktop-dark.svg" width="800" height="460" alt="利用者、データ、周辺システム、契約を移行・整理する必要がある。各要素は完了順序や実測期間ではなく、終了へ向けて確認する対象を示す。" loading="lazy" decoding="async"></picture><figcaption>終了判断の後にも、移行する対象が残る</figcaption></figure>
+
+<figure class="diagram diagram-static" data-visual-enrichment="system-maintain-and-finish"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-maintain-and-finish-mobile-light.svg" width="320" height="375"><img class="diagram-light" src="/assets/visual-enrichment/system-maintain-and-finish-desktop-light.svg" width="800" height="300" alt="終了を決めても、移行までの法改正、仕様変更、障害対応、追加要求は残る。終えるための設計と、終えるまでの変更容易性を一緒に考える。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-maintain-and-finish-mobile-dark.svg" width="320" height="375"><img class="diagram-dark" src="/assets/visual-enrichment/system-maintain-and-finish-desktop-dark.svg" width="800" height="300" alt="終了を決めても、移行までの法改正、仕様変更、障害対応、追加要求は残る。終えるための設計と、終えるまでの変更容易性を一緒に考える。" loading="lazy" decoding="async"></picture><figcaption>移行する間も、既存システムを維持する</figcaption></figure>
+
+
 
 ## 「楽に与件対応できる状態」を作る
 

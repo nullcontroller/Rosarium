@@ -1,0 +1,62 @@
+[
+  {
+    "file": "src/content/knowledge-context/context-before-model-performance.md",
+    "status": "applied",
+    "baselineSha256": "cf21f6d99f1bbcb4bf8199aeb8d7430f6179b175cdeb0bacbcd39158f1be68d7",
+    "figures": [
+      "system-information-environments",
+      "system-evidence-eligibility"
+    ]
+  },
+  {
+    "file": "src/content/knowledge-context/human-and-ai-documentation.md",
+    "status": "applied",
+    "baselineSha256": "c165bdc315e82586b7e48f8fc4a63e08e163ccec8c74242a46f5f757eeb83215",
+    "figures": [
+      "system-version-divergence"
+    ]
+  },
+  {
+    "file": "src/content/knowledge-context/instruction-knowledge-evidence.md",
+    "status": "applied",
+    "baselineSha256": "731d62cd07424a7e94ea238cb36ad25832109c31f72406ae7b9f92ea7a35ac1d",
+    "figures": [
+      "system-context-roles",
+      "system-retrieved-evidence"
+    ]
+  },
+  {
+    "file": "src/content/knowledge-context/prompt-failure-modes.md",
+    "status": "applied",
+    "baselineSha256": "3410761fb9909e6adff6415dd769ccb9eee2cfe5243b18931d97fe17a23eab4b",
+    "figures": [
+      "system-symptom-hypothesis",
+      "system-ablation-comparison"
+    ]
+  },
+  {
+    "file": "src/content/knowledge-context/prompt-structure.md",
+    "status": "applied",
+    "baselineSha256": "addeb5cffb10dc3aebabcd5e77023952f8965d9f1c37f9b157051761e76c4f05",
+    "figures": [
+      "system-instruction-data"
+    ]
+  },
+  {
+    "file": "src/content/knowledge-context/qa-behavior-constraints.md",
+    "status": "applied",
+    "baselineSha256": "24b8f91f1b43e200f2c269234a94991a38664141ebc5dada70607b0d31b74d09",
+    "figures": [
+      "system-rule-gates"
+    ]
+  },
+  {
+    "file": "src/content/knowledge-context/qa-operations.md",
+    "status": "applied",
+    "baselineSha256": "0c481bf116b4b40508760ab2a0800c46ab1a95b209c9297a3014c1d329c62c85",
+    "figures": [
+      "system-qa-process",
+      "system-answer-package"
+    ]
+  }
+]

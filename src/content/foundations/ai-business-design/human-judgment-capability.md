@@ -6,7 +6,7 @@ title: 05. AI時代、人間には「判断する力」が求められる
 kind: principle
 section: foundations
 status: published
-last_updated: "2026-10-08"
+last_updated: "2026-12-03"
 entry_points:
   - ai
   - dx
@@ -113,6 +113,9 @@ AIを導入すれば、人間が何も考えなくてよくなるわけではあ
 > **AIでは確定できない問題を、人間が判断する**
 
 という役割が増えていきます。
+
+<figure class="diagram diagram-static" data-visual-enrichment="system-remaining-judgment"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-remaining-judgment-mobile-light.svg" width="320" height="375"><img class="diagram-light" src="/assets/visual-enrichment/system-remaining-judgment-desktop-light.svg" width="800" height="300" alt="AIが処理しやすい定型・明確・低影響の仕事と、人間へ残る例外・情報不足・高影響の判断を比較する。担当の変化についての本文の考察であり、実測値ではない。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-remaining-judgment-mobile-dark.svg" width="320" height="375"><img class="diagram-dark" src="/assets/visual-enrichment/system-remaining-judgment-desktop-dark.svg" width="800" height="300" alt="AIが処理しやすい定型・明確・低影響の仕事と、人間へ残る例外・情報不足・高影響の判断を比較する。担当の変化についての本文の考察であり、実測値ではない。" loading="lazy" decoding="async"></picture><figcaption>担当件数と、判断の難しさは別に変わる</figcaption></figure>
+
 
 ---
 
@@ -225,6 +228,9 @@ AIの回答を評価するには、AIがどのような性質を持つ技術な�
 AIが答えを作ってくれるから、知識が不要になるのではありません。
 
 AIが大量の答えを作れるからこそ、**その中から正しいものを選ぶための知識**が必要になります。
+
+<figure class="diagram diagram-static" data-visual-enrichment="system-judgment-knowledge"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-judgment-knowledge-mobile-light.svg" width="320" height="395"><img class="diagram-light" src="/assets/visual-enrichment/system-judgment-knowledge-desktop-light.svg" width="800" height="460" alt="ソフトウェア、セキュリティ、業務、AIの性質に関する知識が、それぞれの設計、リスク、影響、出力の評価を支えるという著者の考え方。知識量を測った図ではない。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-judgment-knowledge-mobile-dark.svg" width="320" height="395"><img class="diagram-dark" src="/assets/visual-enrichment/system-judgment-knowledge-desktop-dark.svg" width="800" height="460" alt="ソフトウェア、セキュリティ、業務、AIの性質に関する知識が、それぞれの設計、リスク、影響、出力の評価を支えるという著者の考え方。知識量を測った図ではない。" loading="lazy" decoding="async"></picture><figcaption>何を確認するかを、基礎知識から見極める</figcaption></figure>
+
 
 ---
 

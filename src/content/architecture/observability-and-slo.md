@@ -6,7 +6,7 @@ title: AIシステムのオブザーバビリティとSLO設計
 kind: architecture
 section: architecture
 status: published
-last_updated: "2026-09-28"
+last_updated: "2026-12-03"
 tags:
   - architecture
 published_at: "2026-09-23"
@@ -76,6 +76,9 @@ AIの誤回答は原因が一つとは限らない。
 
 この一連の記録をトレースという。
 
+<figure class="diagram diagram-static" data-visual-enrichment="system-observability-trace"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-observability-trace-mobile-light.svg" width="320" height="634"><img class="diagram-light" src="/assets/visual-enrichment/system-observability-trace-desktop-light.svg" width="800" height="300" alt="検索、生成、検証、承認、外部反映を、一回の依頼に対応する共通識別番号で追う概念図。各工程の版も再現の手がかりとして記録する。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-observability-trace-mobile-dark.svg" width="320" height="634"><img class="diagram-dark" src="/assets/visual-enrichment/system-observability-trace-desktop-dark.svg" width="800" height="300" alt="検索、生成、検証、承認、外部反映を、一回の依頼に対応する共通識別番号で追う概念図。各工程の版も再現の手がかりとして記録する。" loading="lazy" decoding="async"></picture><figcaption>同じ依頼の記録を、識別番号でつなぐ</figcaption></figure>
+
+
 ---
 
 ### 版を記録する
@@ -125,6 +128,9 @@ AIの誤回答は原因が一つとは限らない。
 一回の依頼が、どの処理を通ったかをつなげた記録である。
 
 三つは代替関係ではない。傾向をメトリクスで見つけ、ログとトレースで原因を調べる。
+
+<figure class="diagram diagram-static" data-visual-enrichment="system-observation"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-observation-mobile-light.svg" width="320" height="515"><img class="diagram-light" src="/assets/visual-enrichment/system-observation-desktop-light.svg" width="800" height="300" alt="メトリクスは件数や割合、ログは個別の出来事、トレースは一連の処理を調べるという本文の区別。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-observation-mobile-dark.svg" width="320" height="515"><img class="diagram-dark" src="/assets/visual-enrichment/system-observation-desktop-dark.svg" width="800" height="300" alt="メトリクスは件数や割合、ログは個別の出来事、トレースは一連の処理を調べるという本文の区別。" loading="lazy" decoding="async"></picture><figcaption>傾向・出来事・処理経路を見る</figcaption></figure>
+
 
 ---
 

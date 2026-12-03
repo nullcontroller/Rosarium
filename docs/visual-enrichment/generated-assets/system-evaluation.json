@@ -1,0 +1,182 @@
+[
+  {
+    "id": "system-code-acceptance",
+    "route": "/evaluation-hitl/code-evaluation-acceptance/",
+    "assets": [
+      {
+        "name": "system-code-acceptance-desktop-light.svg",
+        "width": 800,
+        "height": 500,
+        "bytes": 3396
+      },
+      {
+        "name": "system-code-acceptance-desktop-dark.svg",
+        "width": 800,
+        "height": 500,
+        "bytes": 3396
+      },
+      {
+        "name": "system-code-acceptance-mobile-light.svg",
+        "width": 320,
+        "height": 577,
+        "bytes": 3439
+      },
+      {
+        "name": "system-code-acceptance-mobile-dark.svg",
+        "width": 320,
+        "height": 577,
+        "bytes": 3439
+      }
+    ]
+  },
+  {
+    "id": "system-evaluation-case",
+    "route": "/evaluation-hitl/datasets-and-regression/",
+    "assets": [
+      {
+        "name": "system-evaluation-case-desktop-light.svg",
+        "width": 800,
+        "height": 460,
+        "bytes": 2443
+      },
+      {
+        "name": "system-evaluation-case-desktop-dark.svg",
+        "width": 800,
+        "height": 460,
+        "bytes": 2443
+      },
+      {
+        "name": "system-evaluation-case-mobile-light.svg",
+        "width": 320,
+        "height": 395,
+        "bytes": 2462
+      },
+      {
+        "name": "system-evaluation-case-mobile-dark.svg",
+        "width": 320,
+        "height": 395,
+        "bytes": 2462
+      }
+    ]
+  },
+  {
+    "id": "system-regression-comparison",
+    "route": "/evaluation-hitl/datasets-and-regression/",
+    "assets": [
+      {
+        "name": "system-regression-comparison-desktop-light.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2198
+      },
+      {
+        "name": "system-regression-comparison-desktop-dark.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2198
+      },
+      {
+        "name": "system-regression-comparison-mobile-light.svg",
+        "width": 320,
+        "height": 515,
+        "bytes": 2208
+      },
+      {
+        "name": "system-regression-comparison-mobile-dark.svg",
+        "width": 320,
+        "height": 515,
+        "bytes": 2208
+      }
+    ]
+  },
+  {
+    "id": "system-rag-quality",
+    "route": "/evaluation-hitl/qa-evaluation/",
+    "assets": [
+      {
+        "name": "system-rag-quality-desktop-light.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 1591
+      },
+      {
+        "name": "system-rag-quality-desktop-dark.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 1591
+      },
+      {
+        "name": "system-rag-quality-mobile-light.svg",
+        "width": 320,
+        "height": 375,
+        "bytes": 1697
+      },
+      {
+        "name": "system-rag-quality-mobile-dark.svg",
+        "width": 320,
+        "height": 375,
+        "bytes": 1697
+      }
+    ]
+  },
+  {
+    "id": "system-evidence-levels",
+    "route": "/evaluation-hitl/qa-evaluation/",
+    "assets": [
+      {
+        "name": "system-evidence-levels-desktop-light.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2520
+      },
+      {
+        "name": "system-evidence-levels-desktop-dark.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2520
+      },
+      {
+        "name": "system-evidence-levels-mobile-light.svg",
+        "width": 320,
+        "height": 655,
+        "bytes": 2734
+      },
+      {
+        "name": "system-evidence-levels-mobile-dark.svg",
+        "width": 320,
+        "height": 655,
+        "bytes": 2734
+      }
+    ]
+  },
+  {
+    "id": "system-responsibility-gap",
+    "route": "/evaluation-hitl/responsibility-and-hitl/",
+    "assets": [
+      {
+        "name": "system-responsibility-gap-desktop-light.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2836
+      },
+      {
+        "name": "system-responsibility-gap-desktop-dark.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2836
+      },
+      {
+        "name": "system-responsibility-gap-mobile-light.svg",
+        "width": 320,
+        "height": 530,
+        "bytes": 2811
+      },
+      {
+        "name": "system-responsibility-gap-mobile-dark.svg",
+        "width": 320,
+        "height": 530,
+        "bytes": 2811
+      }
+    ]
+  }
+]

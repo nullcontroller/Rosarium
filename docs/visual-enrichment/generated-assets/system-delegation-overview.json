@@ -1,0 +1,62 @@
+[
+  {
+    "id": "system-delegation-reading",
+    "route": "/foundations/ai-business-design/",
+    "assets": [
+      {
+        "name": "system-delegation-reading-desktop-light.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 3158
+      },
+      {
+        "name": "system-delegation-reading-desktop-dark.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 3158
+      },
+      {
+        "name": "system-delegation-reading-mobile-light.svg",
+        "width": 320,
+        "height": 634,
+        "bytes": 3424
+      },
+      {
+        "name": "system-delegation-reading-mobile-dark.svg",
+        "width": 320,
+        "height": 634,
+        "bytes": 3424
+      }
+    ]
+  },
+  {
+    "id": "system-delegation-roles",
+    "route": "/foundations/ai-business-design/",
+    "assets": [
+      {
+        "name": "system-delegation-roles-desktop-light.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2246
+      },
+      {
+        "name": "system-delegation-roles-desktop-dark.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2246
+      },
+      {
+        "name": "system-delegation-roles-mobile-light.svg",
+        "width": 320,
+        "height": 515,
+        "bytes": 2256
+      },
+      {
+        "name": "system-delegation-roles-mobile-dark.svg",
+        "width": 320,
+        "height": 515,
+        "bytes": 2256
+      }
+    ]
+  }
+]

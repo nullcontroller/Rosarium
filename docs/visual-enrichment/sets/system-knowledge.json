@@ -1,0 +1,293 @@
+[
+  {
+    "id": "system-information-environments",
+    "source": "src/content/knowledge-context/context-before-model-performance.md",
+    "route": "/knowledge-context/context-before-model-performance/",
+    "afterHeading": "私は3つのAIを「情報環境」で使い分けている",
+    "title": "問いに必要な情報へ、届く環境を選ぶ",
+    "alt": "本文での著者の使い分け。GitHub Copilotはコードとプロジェクト、Microsoft 365 Copilotは権限内の会議・資料・メール、GPTは本人が構成した資料・条件・ルールを主に扱う。製品能力の固定的分類ではない。",
+    "kind": "compare",
+    "nodes": [
+      {
+        "icon": "computer",
+        "label": "GitHub Copilot",
+        "detail": "コード・関連ファイル"
+      },
+      {
+        "icon": "book",
+        "label": "Microsoft 365 Copilot",
+        "detail": "権限内の業務情報"
+      },
+      {
+        "icon": "person",
+        "label": "GPT",
+        "detail": "構成した資料と条件"
+      }
+    ]
+  },
+  {
+    "id": "system-evidence-eligibility",
+    "source": "src/content/knowledge-context/context-before-model-performance.md",
+    "route": "/knowledge-context/context-before-model-performance/",
+    "afterHeading": "情報を取得できることと、根拠にできることは違う",
+    "title": "取得した文書を、今回使える根拠へ絞る",
+    "alt": "文書へアクセスできても今回の回答へ採用できるとは限らない。対象、版、公開可否、利用目的を確認し、不明・矛盾なら追加確認や保留を選ぶ。",
+    "kind": "chain",
+    "nodes": [
+      {
+        "icon": "data",
+        "label": "取得",
+        "detail": "アクセスできた文書"
+      },
+      {
+        "icon": "search",
+        "label": "適合性の確認",
+        "detail": "対象・版・公開可否"
+      },
+      {
+        "icon": "check",
+        "label": "今回の根拠",
+        "detail": "利用目的へ適合"
+      }
+    ]
+  },
+  {
+    "id": "system-version-divergence",
+    "source": "src/content/knowledge-context/human-and-ai-documentation.md",
+    "route": "/knowledge-context/human-and-ai-documentation/",
+    "afterHeading": "同じ事実を二重管理すると何が起きるか",
+    "title": "同じ事実を、別々の版で管理しない",
+    "alt": "人向け資料とAI向け資料を別々に更新すると、版や例外条件がずれ得る。事実ごとの版を照合し、一つの正本から用途別の表現を作る必要を示す。",
+    "kind": "compare",
+    "nodes": [
+      {
+        "icon": "book",
+        "label": "人向け資料",
+        "detail": "版 v_H・例外条件"
+      },
+      {
+        "icon": "data",
+        "label": "AI向け資料",
+        "detail": "版 v_A・取得情報"
+      },
+      {
+        "icon": "search",
+        "label": "照合",
+        "detail": "同じ事実の差分を確認"
+      }
+    ]
+  },
+  {
+    "id": "system-context-roles",
+    "source": "src/content/knowledge-context/instruction-knowledge-evidence.md",
+    "route": "/knowledge-context/instruction-knowledge-evidence/",
+    "afterHeading": "3. Retrieved Evidence：今回、何を根拠として使うか",
+    "title": "指示・正本知識・今回の根拠を区別する",
+    "alt": "Instructionは仕事と振る舞い、Canonical Knowledgeは正式に管理する知識、Retrieved Evidenceは今回取得した根拠候補という責務を区別する。取得候補はそのまま真実にはならない。",
+    "kind": "compare",
+    "nodes": [
+      {
+        "icon": "gear",
+        "label": "Instruction",
+        "detail": "行動・出力の指示"
+      },
+      {
+        "icon": "book",
+        "label": "Canonical Knowledge",
+        "detail": "正本として管理"
+      },
+      {
+        "icon": "search",
+        "label": "Retrieved Evidence",
+        "detail": "今回の根拠候補"
+      }
+    ]
+  },
+  {
+    "id": "system-retrieved-evidence",
+    "source": "src/content/knowledge-context/instruction-knowledge-evidence.md",
+    "route": "/knowledge-context/instruction-knowledge-evidence/",
+    "afterHeading": "3. Retrieved Evidence：今回、何を根拠として使うか",
+    "title": "問いに応じた候補を、生成の条件へ渡す",
+    "alt": "RAGは今回の入力に応じて根拠候補を取得し、生成へ渡す仕組み。古さ、欠落、矛盾、対象違いを確認する必要があり、情報の種類そのものではない。",
+    "kind": "chain",
+    "nodes": [
+      {
+        "icon": "person",
+        "label": "今回の入力",
+        "detail": "質問・対象"
+      },
+      {
+        "icon": "data",
+        "label": "取得",
+        "detail": "関連する根拠候補"
+      },
+      {
+        "icon": "computer",
+        "label": "生成",
+        "detail": "入力と根拠で条件付け"
+      }
+    ]
+  },
+  {
+    "id": "system-symptom-hypothesis",
+    "source": "src/content/knowledge-context/prompt-failure-modes.md",
+    "route": "/knowledge-context/prompt-failure-modes/",
+    "afterHeading": "3. 症状から原因を断定しない",
+    "title": "観測した症状と、原因の仮説を分ける",
+    "alt": "失敗事象を観測し、入力や文脈、制約、検証のどの条件が関係するかを仮説として切り分ける。出力の症状だけで内部原因を確定しない。",
+    "kind": "chain",
+    "nodes": [
+      {
+        "icon": "search",
+        "label": "症状を記録",
+        "detail": "観測した失敗事象"
+      },
+      {
+        "icon": "book",
+        "label": "仮説を立てる",
+        "detail": "欠落・競合・境界"
+      },
+      {
+        "icon": "check",
+        "label": "条件を比べる",
+        "detail": "原因候補を検証"
+      }
+    ]
+  },
+  {
+    "id": "system-ablation-comparison",
+    "source": "src/content/knowledge-context/prompt-failure-modes.md",
+    "route": "/knowledge-context/prompt-failure-modes/",
+    "afterHeading": "5. 改善はAblationで確認する",
+    "title": "同じ評価集合で、一つの要素を変える",
+    "alt": "現行版を保存し、ブロックを一つ追加・削除・置換して、正常・境界・対象外・攻撃的入力を比較する。品質、拒否、待ち時間、費用を合わせて確認するという検証方法。",
+    "kind": "compare",
+    "nodes": [
+      {
+        "icon": "book",
+        "label": "基準版",
+        "detail": "失敗事象・評価集合を固定"
+      },
+      {
+        "icon": "gear",
+        "label": "一要素を変更",
+        "detail": "追加・削除・置換"
+      },
+      {
+        "icon": "search",
+        "label": "差分を確認",
+        "detail": "品質・拒否・時間・費用"
+      }
+    ]
+  },
+  {
+    "id": "system-instruction-data",
+    "source": "src/content/knowledge-context/prompt-structure.md",
+    "route": "/knowledge-context/prompt-structure/",
+    "afterHeading": "2. Input：今回の処理対象を分離する",
+    "title": "命令と、命令を含み得る対象データを分ける",
+    "alt": "正当な仕事の指示と、要約や変換の対象として受け取る文章を区別する。対象文内の命令を上位の指示として扱わず、区切りを検証や権限管理へ接続する。",
+    "kind": "compare",
+    "nodes": [
+      {
+        "icon": "gear",
+        "label": "仕事の指示",
+        "detail": "何を行うか"
+      },
+      {
+        "icon": "data",
+        "label": "処理対象のデータ",
+        "detail": "内容を読む・変換する"
+      }
+    ]
+  },
+  {
+    "id": "system-rule-gates",
+    "source": "src/content/knowledge-context/qa-behavior-constraints.md",
+    "route": "/knowledge-context/qa-behavior-constraints/",
+    "afterHeading": "制約違反は、規則選択と規則遵守へ分解する",
+    "title": "正しい規則の取得と、候補・実行の制御を分ける",
+    "alt": "適用できる現行規則を選ぶこと、生成候補が規則へ適合すること、不適合を実行前に遮断することを別の制御点とする。各制御にも不備や迂回の可能性がある。",
+    "kind": "chain",
+    "nodes": [
+      {
+        "icon": "book",
+        "label": "規則を選ぶ",
+        "detail": "対象・版・正当性"
+      },
+      {
+        "icon": "computer",
+        "label": "候補を作る",
+        "detail": "規則への適合"
+      },
+      {
+        "icon": "check",
+        "label": "実行前に制御",
+        "detail": "違反を採用しない"
+      }
+    ]
+  },
+  {
+    "id": "system-qa-process",
+    "source": "src/content/knowledge-context/qa-operations.md",
+    "route": "/knowledge-context/qa-operations/",
+    "afterHeading": "一つの回答は、複数工程の結果である",
+    "title": "回答の前後にある工程も、担当を持つ",
+    "alt": "認証・権限、対象条件、検索、根拠充足、生成と検証、回答・質問・拒否・移管、記録を含むQA運用をまとめる。失敗した工程に改善を戻す。",
+    "kind": "chain",
+    "nodes": [
+      {
+        "icon": "person",
+        "label": "受付・条件確認",
+        "detail": "認証・権限・対象"
+      },
+      {
+        "icon": "data",
+        "label": "根拠の取得",
+        "detail": "検索・再順位付け"
+      },
+      {
+        "icon": "computer",
+        "label": "生成と検証",
+        "detail": "根拠・形式・禁止"
+      },
+      {
+        "icon": "check",
+        "label": "終了と記録",
+        "detail": "回答・質問・移管等"
+      }
+    ]
+  },
+  {
+    "id": "system-answer-package",
+    "source": "src/content/knowledge-context/qa-operations.md",
+    "route": "/knowledge-context/qa-operations/",
+    "afterHeading": "回答には根拠と適用条件を付ける",
+    "title": "回答の要点と、判断に必要な情報を渡す",
+    "alt": "回答、文書名と版と箇所、対象と権限等の適用条件、未確認や矛盾、次の行動を揃える。引用の存在だけではなく、主張を支持するかも検証する。",
+    "kind": "ring",
+    "nodes": [
+      {
+        "icon": "book",
+        "label": "回答と根拠",
+        "detail": "要点・原文へ戻る"
+      },
+      {
+        "icon": "data",
+        "label": "適用条件",
+        "detail": "製品・版・権限"
+      },
+      {
+        "icon": "search",
+        "label": "不確実性",
+        "detail": "未確認・矛盾"
+      },
+      {
+        "icon": "person",
+        "label": "次の行動",
+        "detail": "確認・追加質問・移管"
+      }
+    ]
+  }
+]

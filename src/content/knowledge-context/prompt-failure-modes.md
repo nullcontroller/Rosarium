@@ -6,7 +6,7 @@ title: プロンプト設計の失敗モード
 kind: guide
 section: knowledge-context
 status: published
-last_updated: "2026-10-04"
+last_updated: "2026-12-03"
 tags:
   - knowledge-context
 published_at: "2026-09-23"
@@ -250,6 +250,9 @@ Agent Loopで「良くなるまで続ける」「問題がなくなるまで修�
 | Agentが止まらない | 完了条件・上限がない | Step履歴、停止理由 | Budgetと終了状態を追加 |
 | Toolを誤用する | 権限過多、引数検証不足 | Tool Call、認可Log | Allowlist、承認、Sandbox |
 
+<figure class="diagram diagram-static" data-visual-enrichment="system-symptom-hypothesis"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-symptom-hypothesis-mobile-light.svg" width="320" height="426"><img class="diagram-light" src="/assets/visual-enrichment/system-symptom-hypothesis-desktop-light.svg" width="800" height="300" alt="失敗事象を観測し、入力や文脈、制約、検証のどの条件が関係するかを仮説として切り分ける。出力の症状だけで内部原因を確定しない。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-symptom-hypothesis-mobile-dark.svg" width="320" height="426"><img class="diagram-dark" src="/assets/visual-enrichment/system-symptom-hypothesis-desktop-dark.svg" width="800" height="300" alt="失敗事象を観測し、入力や文脈、制約、検証のどの条件が関係するかを仮説として切り分ける。出力の症状だけで内部原因を確定しない。" loading="lazy" decoding="async"></picture><figcaption>観測した症状と、原因の仮説を分ける</figcaption></figure>
+
+
 ---
 
 ### 4. Prompt Blockの限界価値を測る
@@ -298,6 +301,9 @@ Block同士には相互作用があるため、個別の効果を単純加算し
 7. 変更理由と対象Versionを記録する
 
 Promptは文章ではなく、評価対象となるVersioned Componentとして扱う。
+
+<figure class="diagram diagram-static" data-visual-enrichment="system-ablation-comparison"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-ablation-comparison-mobile-light.svg" width="320" height="515"><img class="diagram-light" src="/assets/visual-enrichment/system-ablation-comparison-desktop-light.svg" width="800" height="300" alt="現行版を保存し、ブロックを一つ追加・削除・置換して、正常・境界・対象外・攻撃的入力を比較する。品質、拒否、待ち時間、費用を合わせて確認するという検証方法。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-ablation-comparison-mobile-dark.svg" width="320" height="515"><img class="diagram-dark" src="/assets/visual-enrichment/system-ablation-comparison-desktop-dark.svg" width="800" height="300" alt="現行版を保存し、ブロックを一つ追加・削除・置換して、正常・境界・対象外・攻撃的入力を比較する。品質、拒否、待ち時間、費用を合わせて確認するという検証方法。" loading="lazy" decoding="async"></picture><figcaption>同じ評価集合で、一つの要素を変える</figcaption></figure>
+
 
 ---
 

@@ -6,7 +6,7 @@ title: AIを開発工程に組み込む
 kind: guide
 section: software-engineering
 status: published
-last_updated: "2026-10-08"
+last_updated: "2026-12-03"
 updated_at: "2026-10-08"
 update_type: revised
 tags:
@@ -69,6 +69,9 @@ AIの利用には、少なくとも二つの段階がある。
 個人利用では、AI出力を読み捨てたり、利用者の頭の中で補正したりできる。
 
 一方、工程へ組み込まれた出力は、設計、コード、テスト、リリース判断などの後工程へ影響する。したがって、会話として自然であることより、**検証可能な中間成果物として扱えること**が重要になる。
+
+<figure class="diagram diagram-static" data-visual-enrichment="system-workflow-artifacts"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-workflow-artifacts-mobile-light.svg" width="320" height="375"><img class="diagram-light" src="/assets/visual-enrichment/system-workflow-artifacts-desktop-light.svg" width="800" height="300" alt="工程へ組み込む場合は、入力条件、版管理できる成果物、根拠、検証、停止・差し戻し・移管、作成者・検証者・承認者を明示する。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-workflow-artifacts-mobile-dark.svg" width="320" height="375"><img class="diagram-dark" src="/assets/visual-enrichment/system-workflow-artifacts-desktop-dark.svg" width="800" height="300" alt="工程へ組み込む場合は、入力条件、版管理できる成果物、根拠、検証、停止・差し戻し・移管、作成者・検証者・承認者を明示する。" loading="lazy" decoding="async"></picture><figcaption>会話の出力を、工程で検証できる成果物へ変える</figcaption></figure>
+
 
 ---
 

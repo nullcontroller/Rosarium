@@ -1,0 +1,215 @@
+[
+  {
+    "id": "system-local-knowledge",
+    "source": "src/content/foundations/ai-business-design/asking-versus-delegating.md",
+    "route": "/foundations/ai-business-design/asking-versus-delegating/",
+    "afterHeading": "業務では、その会社にしかない情報が必要になる",
+    "title": "一般知識だけでは、業務の前提がそろわない",
+    "alt": "既存システムの変更には、仕様とコード、変更経緯、製品や顧客固有の制約、障害履歴、確認担当等の組織内情報が必要になる。分散した情報を集める必要を示す。",
+    "kind": "ring",
+    "nodes": [
+      {
+        "icon": "computer",
+        "label": "仕様とコード",
+        "detail": "現在の実装"
+      },
+      {
+        "icon": "book",
+        "label": "変更経緯",
+        "detail": "過去の判断"
+      },
+      {
+        "icon": "data",
+        "label": "固有の制約",
+        "detail": "製品・顧客"
+      },
+      {
+        "icon": "search",
+        "label": "障害と確認",
+        "detail": "履歴・担当"
+      }
+    ]
+  },
+  {
+    "id": "system-return-to-human",
+    "source": "src/content/foundations/ai-business-design/delegation-and-responsibility.md",
+    "route": "/foundations/ai-business-design/delegation-and-responsibility/",
+    "afterHeading": "人間へ戻す工程にも時間と担当者が必要",
+    "title": "戻す先に、判断できる条件を用意する",
+    "alt": "人間へ確認を依頼するときは、担当者だけでなく根拠、時間、承認と差し戻しの権限を確保する。確認負担も業務全体の評価へ含める。",
+    "kind": "ring",
+    "nodes": [
+      {
+        "icon": "person",
+        "label": "確認者",
+        "detail": "担当を定める"
+      },
+      {
+        "icon": "book",
+        "label": "根拠",
+        "detail": "判断に必要な情報"
+      },
+      {
+        "icon": "target",
+        "label": "時間",
+        "detail": "確認できる余力"
+      },
+      {
+        "icon": "check",
+        "label": "権限",
+        "detail": "承認・差し戻し"
+      }
+    ]
+  },
+  {
+    "id": "system-work-and-elapsed",
+    "source": "src/content/foundations/ai-business-design/evaluating-business-efficiency.md",
+    "route": "/foundations/ai-business-design/evaluating-business-efficiency/",
+    "afterHeading": "総工数と完了までの経過時間を見る",
+    "title": "作業量と、完了までの時間を分ける",
+    "alt": "総工数には各人の確認、修正、形式変換、合意形成等を含める。経過時間には待ちと並行工程が影響する。図の形や位置は測定時間を示さない。",
+    "kind": "compare",
+    "nodes": [
+      {
+        "icon": "gear",
+        "label": "総工数",
+        "detail": "各工程の作業量"
+      },
+      {
+        "icon": "person",
+        "label": "経過時間",
+        "detail": "待ち・並行工程"
+      },
+      {
+        "icon": "check",
+        "label": "比較の前提",
+        "detail": "同じ完成条件"
+      }
+    ]
+  },
+  {
+    "id": "system-artifact-audience",
+    "source": "src/content/foundations/ai-business-design/evaluating-business-efficiency.md",
+    "route": "/foundations/ai-business-design/evaluating-business-efficiency/",
+    "afterHeading": "中間成果物と最終成果物を分ける",
+    "title": "次工程が判断できる形へ整える",
+    "alt": "AIとの交換に適した中間成果物と、他人が構造や変更差分や選択肢を判断できる成果物は用途が異なる。用途に合う表現を選ぶ。",
+    "kind": "chain",
+    "nodes": [
+      {
+        "icon": "computer",
+        "label": "中間成果物",
+        "detail": "情報交換・構造化"
+      },
+      {
+        "icon": "search",
+        "label": "用途の確認",
+        "detail": "構造・差分・選択肢"
+      },
+      {
+        "icon": "person",
+        "label": "レビュー",
+        "detail": "判断できる表現"
+      }
+    ]
+  },
+  {
+    "id": "system-explain-and-recover",
+    "source": "src/content/foundations/ai-business-design/explainable-delegation.md",
+    "route": "/foundations/ai-business-design/explainable-delegation/",
+    "afterHeading": "責任には、説明と対応の二つがある",
+    "title": "採用理由と、誤りへの対応を持つ",
+    "alt": "採用理由を説明できる責任と、誤りを訂正して影響へ対応できる責任を分けて確認する。",
+    "kind": "compare",
+    "nodes": [
+      {
+        "icon": "book",
+        "label": "説明",
+        "detail": "採用理由と根拠"
+      },
+      {
+        "icon": "gear",
+        "label": "対応",
+        "detail": "訂正と影響への対処"
+      }
+    ]
+  },
+  {
+    "id": "system-stop-conditions",
+    "source": "src/content/foundations/ai-business-design/explainable-delegation.md",
+    "route": "/foundations/ai-business-design/explainable-delegation/",
+    "afterHeading": "AIに任せない条件を先に決める",
+    "title": "条件がそろわないときは、続行を選び直す",
+    "alt": "根拠、対象固有の情報、影響、説明と訂正担当などが不足する場合には、推測で確定せず追加情報、人間への確認、中止を選ぶ。本文の停止条件を示す。",
+    "kind": "compare",
+    "nodes": [
+      {
+        "icon": "data",
+        "label": "追加情報",
+        "detail": "不足する条件を確認"
+      },
+      {
+        "icon": "person",
+        "label": "人間への確認",
+        "detail": "判断を引き取る"
+      },
+      {
+        "icon": "check",
+        "label": "中止",
+        "detail": "根拠不足を流さない"
+      }
+    ]
+  },
+  {
+    "id": "system-remaining-judgment",
+    "source": "src/content/foundations/ai-business-design/human-judgment-capability.md",
+    "route": "/foundations/ai-business-design/human-judgment-capability/",
+    "afterHeading": "AIが簡単な仕事を引き受けると、人間には難しい仕事が残る",
+    "title": "担当件数と、判断の難しさは別に変わる",
+    "alt": "AIが処理しやすい定型・明確・低影響の仕事と、人間へ残る例外・情報不足・高影響の判断を比較する。担当の変化についての本文の考察であり、実測値ではない。",
+    "kind": "compare",
+    "nodes": [
+      {
+        "icon": "computer",
+        "label": "AIへ任せやすい",
+        "detail": "定型・明確・低影響"
+      },
+      {
+        "icon": "person",
+        "label": "人間に残る判断",
+        "detail": "例外・不足・高影響"
+      }
+    ]
+  },
+  {
+    "id": "system-judgment-knowledge",
+    "source": "src/content/foundations/ai-business-design/human-judgment-capability.md",
+    "route": "/foundations/ai-business-design/human-judgment-capability/",
+    "afterHeading": "判断するためには、広い知識が必要になる",
+    "title": "何を確認するかを、基礎知識から見極める",
+    "alt": "ソフトウェア、セキュリティ、業務、AIの性質に関する知識が、それぞれの設計、リスク、影響、出力の評価を支えるという著者の考え方。知識量を測った図ではない。",
+    "kind": "ring",
+    "nodes": [
+      {
+        "icon": "computer",
+        "label": "ソフトウェア",
+        "detail": "設計の判断"
+      },
+      {
+        "icon": "check",
+        "label": "セキュリティ",
+        "detail": "リスクの判断"
+      },
+      {
+        "icon": "person",
+        "label": "業務",
+        "detail": "影響の判断"
+      },
+      {
+        "icon": "search",
+        "label": "AIの性質",
+        "detail": "出力の評価"
+      }
+    ]
+  }
+]

@@ -1,0 +1,242 @@
+[
+  {
+    "id": "system-local-knowledge",
+    "route": "/foundations/ai-business-design/asking-versus-delegating/",
+    "assets": [
+      {
+        "name": "system-local-knowledge-desktop-light.svg",
+        "width": 800,
+        "height": 460,
+        "bytes": 2470
+      },
+      {
+        "name": "system-local-knowledge-desktop-dark.svg",
+        "width": 800,
+        "height": 460,
+        "bytes": 2470
+      },
+      {
+        "name": "system-local-knowledge-mobile-light.svg",
+        "width": 320,
+        "height": 395,
+        "bytes": 2489
+      },
+      {
+        "name": "system-local-knowledge-mobile-dark.svg",
+        "width": 320,
+        "height": 395,
+        "bytes": 2489
+      }
+    ]
+  },
+  {
+    "id": "system-return-to-human",
+    "route": "/foundations/ai-business-design/delegation-and-responsibility/",
+    "assets": [
+      {
+        "name": "system-return-to-human-desktop-light.svg",
+        "width": 800,
+        "height": 460,
+        "bytes": 2410
+      },
+      {
+        "name": "system-return-to-human-desktop-dark.svg",
+        "width": 800,
+        "height": 460,
+        "bytes": 2410
+      },
+      {
+        "name": "system-return-to-human-mobile-light.svg",
+        "width": 320,
+        "height": 395,
+        "bytes": 2429
+      },
+      {
+        "name": "system-return-to-human-mobile-dark.svg",
+        "width": 320,
+        "height": 395,
+        "bytes": 2429
+      }
+    ]
+  },
+  {
+    "id": "system-work-and-elapsed",
+    "route": "/foundations/ai-business-design/evaluating-business-efficiency/",
+    "assets": [
+      {
+        "name": "system-work-and-elapsed-desktop-light.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2183
+      },
+      {
+        "name": "system-work-and-elapsed-desktop-dark.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2183
+      },
+      {
+        "name": "system-work-and-elapsed-mobile-light.svg",
+        "width": 320,
+        "height": 515,
+        "bytes": 2193
+      },
+      {
+        "name": "system-work-and-elapsed-mobile-dark.svg",
+        "width": 320,
+        "height": 515,
+        "bytes": 2193
+      }
+    ]
+  },
+  {
+    "id": "system-artifact-audience",
+    "route": "/foundations/ai-business-design/evaluating-business-efficiency/",
+    "assets": [
+      {
+        "name": "system-artifact-audience-desktop-light.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2083
+      },
+      {
+        "name": "system-artifact-audience-desktop-dark.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2083
+      },
+      {
+        "name": "system-artifact-audience-mobile-light.svg",
+        "width": 320,
+        "height": 426,
+        "bytes": 2171
+      },
+      {
+        "name": "system-artifact-audience-mobile-dark.svg",
+        "width": 320,
+        "height": 426,
+        "bytes": 2171
+      }
+    ]
+  },
+  {
+    "id": "system-explain-and-recover",
+    "route": "/foundations/ai-business-design/explainable-delegation/",
+    "assets": [
+      {
+        "name": "system-explain-and-recover-desktop-light.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 1536
+      },
+      {
+        "name": "system-explain-and-recover-desktop-dark.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 1536
+      },
+      {
+        "name": "system-explain-and-recover-mobile-light.svg",
+        "width": 320,
+        "height": 375,
+        "bytes": 1642
+      },
+      {
+        "name": "system-explain-and-recover-mobile-dark.svg",
+        "width": 320,
+        "height": 375,
+        "bytes": 1642
+      }
+    ]
+  },
+  {
+    "id": "system-stop-conditions",
+    "route": "/foundations/ai-business-design/explainable-delegation/",
+    "assets": [
+      {
+        "name": "system-stop-conditions-desktop-light.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2205
+      },
+      {
+        "name": "system-stop-conditions-desktop-dark.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2205
+      },
+      {
+        "name": "system-stop-conditions-mobile-light.svg",
+        "width": 320,
+        "height": 515,
+        "bytes": 2215
+      },
+      {
+        "name": "system-stop-conditions-mobile-dark.svg",
+        "width": 320,
+        "height": 515,
+        "bytes": 2215
+      }
+    ]
+  },
+  {
+    "id": "system-remaining-judgment",
+    "route": "/foundations/ai-business-design/human-judgment-capability/",
+    "assets": [
+      {
+        "name": "system-remaining-judgment-desktop-light.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 1612
+      },
+      {
+        "name": "system-remaining-judgment-desktop-dark.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 1612
+      },
+      {
+        "name": "system-remaining-judgment-mobile-light.svg",
+        "width": 320,
+        "height": 375,
+        "bytes": 1718
+      },
+      {
+        "name": "system-remaining-judgment-mobile-dark.svg",
+        "width": 320,
+        "height": 375,
+        "bytes": 1718
+      }
+    ]
+  },
+  {
+    "id": "system-judgment-knowledge",
+    "route": "/foundations/ai-business-design/human-judgment-capability/",
+    "assets": [
+      {
+        "name": "system-judgment-knowledge-desktop-light.svg",
+        "width": 800,
+        "height": 460,
+        "bytes": 2400
+      },
+      {
+        "name": "system-judgment-knowledge-desktop-dark.svg",
+        "width": 800,
+        "height": 460,
+        "bytes": 2400
+      },
+      {
+        "name": "system-judgment-knowledge-mobile-light.svg",
+        "width": 320,
+        "height": 395,
+        "bytes": 2419
+      },
+      {
+        "name": "system-judgment-knowledge-mobile-dark.svg",
+        "width": 320,
+        "height": 395,
+        "bytes": 2419
+      }
+    ]
+  }
+]

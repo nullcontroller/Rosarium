@@ -1,0 +1,64 @@
+[
+  {
+    "source": "src/content/foundations/ai-business-design.md",
+    "route": "/foundations/ai-business-design/",
+    "atBodyEnd": true,
+    "id": "system-delegation-reading",
+    "title": "業務委任を、五つの問いから読む",
+    "alt": "連載の五章を、委任と責任、業務全体の効果、人間の判断能力、必要な情報、説明と対応という読書の観点で結ぶ。必須の実装順序を示すものではない。",
+    "kind": "chain",
+    "nodes": [
+      {
+        "icon": "person",
+        "label": "委任と責任",
+        "detail": "何を任せるか"
+      },
+      {
+        "icon": "target",
+        "label": "業務全体の効果",
+        "detail": "何で評価するか"
+      },
+      {
+        "icon": "book",
+        "label": "人間の判断能力",
+        "detail": "何を理解するか"
+      },
+      {
+        "icon": "data",
+        "label": "必要な情報",
+        "detail": "何を集めるか"
+      },
+      {
+        "icon": "search",
+        "label": "説明と対応",
+        "detail": "どう引き受けるか"
+      }
+    ]
+  },
+  {
+    "source": "src/content/foundations/ai-business-design.md",
+    "route": "/foundations/ai-business-design/",
+    "atBodyEnd": true,
+    "id": "system-delegation-roles",
+    "title": "AI・人間・既存システムの責務を分ける",
+    "alt": "連載が扱う業務設計の観点。AIは探索・候補生成を支援し、人間は確認と採否の判断を担い、既存システムの確定処理と権限を組み合わせる。実務の担当構成を固定する図ではない。",
+    "kind": "compare",
+    "nodes": [
+      {
+        "icon": "computer",
+        "label": "AI",
+        "detail": "探索・候補生成"
+      },
+      {
+        "icon": "person",
+        "label": "人間",
+        "detail": "確認・採否判断"
+      },
+      {
+        "icon": "gear",
+        "label": "既存システム",
+        "detail": "確定処理・権限"
+      }
+    ]
+  }
+]

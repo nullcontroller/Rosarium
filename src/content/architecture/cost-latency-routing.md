@@ -6,7 +6,7 @@ title: "AIのモデルルーティング設計"
 kind: architecture
 section: architecture
 status: published
-last_updated: "2026-11-27"
+last_updated: "2026-12-03"
 tags:
   - architecture
 published_at: "2026-09-23"
@@ -79,6 +79,9 @@ CostPerVerifiedSuccess
 =
 \frac{TotalCost}{N_{verified\ success}}
 $$
+
+<figure class="diagram diagram-static" data-visual-enrichment="system-total-cost"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-total-cost-mobile-light.svg" width="320" height="655"><img class="diagram-light" src="/assets/visual-enrichment/system-total-cost-desktop-light.svg" width="800" height="300" alt="本文の総費用モデルに含まれる入力・出力、検索・ツール、再試行・検証、人間・復旧を並べる。面積や位置は費用の比率を示さない。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-total-cost-mobile-dark.svg" width="320" height="655"><img class="diagram-dark" src="/assets/visual-enrichment/system-total-cost-desktop-dark.svg" width="800" height="300" alt="本文の総費用モデルに含まれる入力・出力、検索・ツール、再試行・検証、人間・復旧を並べる。面積や位置は費用の比率を示さない。" loading="lazy" decoding="async"></picture><figcaption>成果物一件までの費用を数える</figcaption></figure>
+
 
 ---
 

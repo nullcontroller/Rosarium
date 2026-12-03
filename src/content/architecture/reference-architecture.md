@@ -6,7 +6,7 @@ title: AI業務システムの参照アーキテクチャ
 kind: architecture
 section: architecture
 status: published
-last_updated: "2026-10-12"
+last_updated: "2026-12-03"
 entry_points:
   - ai
   - dx
@@ -255,6 +255,9 @@ AIの候補
 通信が途切れた場合は、失敗したと推測して再実行せず、要求IDから結果を照会する。部分的に実行された場合も、成功と一括扱いせず、回復できる状態を記録する。
 
 承認者と確認対象の設計は[AI出力の責任境界とHITL](/evaluation-hitl/responsibility-and-hitl/)、情報漏えいと権限逸脱の対策は[生成AIセキュリティと脅威モデリング](/architecture/security-threat-modeling/)で扱う。ここでは、それらを生成・検証・承認・実行の境界へ配置する。
+
+<figure class="diagram diagram-static" data-visual-enrichment="system-boundaries"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-boundaries-mobile-light.svg" width="320" height="530"><img class="diagram-light" src="/assets/visual-enrichment/system-boundaries-desktop-light.svg" width="800" height="300" alt="本文の説明モデル。候補の生成後、検証と意思決定を行い、必要な承認を経て、権限と現在状態を確認した上で実行する。用途に応じた制御を示す。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-boundaries-mobile-dark.svg" width="320" height="530"><img class="diagram-dark" src="/assets/visual-enrichment/system-boundaries-desktop-dark.svg" width="800" height="300" alt="本文の説明モデル。候補の生成後、検証と意思決定を行い、必要な承認を経て、権限と現在状態を確認した上で実行する。用途に応じた制御を示す。" loading="lazy" decoding="async"></picture><figcaption>候補・承認・実行の境界を分ける</figcaption></figure>
+
 
 ---
 

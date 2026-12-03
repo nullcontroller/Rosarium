@@ -6,7 +6,7 @@ title: プロンプト設計の基本構造
 kind: guide
 section: knowledge-context
 status: published
-last_updated: "2026-10-08"
+last_updated: "2026-12-03"
 tags:
   - knowledge-context
 published_at: "2026-09-23"
@@ -181,6 +181,9 @@ InstructionとInputを同じ文章へ混ぜると、どこまでが命令で、�
 区切りを付けるだけでPrompt Injectionを完全に防げるわけではありません。
 
 しかし、設計上の信頼境界を明示し、後段の検証や権限制御へ接続しやすくなります。
+
+<figure class="diagram diagram-static" data-visual-enrichment="system-instruction-data"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-instruction-data-mobile-light.svg" width="320" height="375"><img class="diagram-light" src="/assets/visual-enrichment/system-instruction-data-desktop-light.svg" width="800" height="300" alt="正当な仕事の指示と、要約や変換の対象として受け取る文章を区別する。対象文内の命令を上位の指示として扱わず、区切りを検証や権限管理へ接続する。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-instruction-data-mobile-dark.svg" width="320" height="375"><img class="diagram-dark" src="/assets/visual-enrichment/system-instruction-data-desktop-dark.svg" width="800" height="300" alt="正当な仕事の指示と、要約や変換の対象として受け取る文章を区別する。対象文内の命令を上位の指示として扱わず、区切りを検証や権限管理へ接続する。" loading="lazy" decoding="async"></picture><figcaption>命令と、命令を含み得る対象データを分ける</figcaption></figure>
+
 
 ---
 

@@ -1,0 +1,36 @@
+[
+  {
+    "file": "src/content/evaluation-hitl/code-evaluation-acceptance.md",
+    "status": "applied",
+    "baselineSha256": "e5b8723b800d2f553cdc694126979981381a4cddecfd3f4d5a76eafb2f05e311",
+    "figures": [
+      "system-code-acceptance"
+    ]
+  },
+  {
+    "file": "src/content/evaluation-hitl/datasets-and-regression.md",
+    "status": "applied",
+    "baselineSha256": "e5ffcbe67c402e769abb8ae3d1c17be09c6ee8a4e6a4111ca92c5cc7cc9aaf32",
+    "figures": [
+      "system-evaluation-case",
+      "system-regression-comparison"
+    ]
+  },
+  {
+    "file": "src/content/evaluation-hitl/qa-evaluation.md",
+    "status": "applied",
+    "baselineSha256": "6b2a9c879154ff3b6591515af17587bbf33c1c16ac34c562196170623e93790c",
+    "figures": [
+      "system-rag-quality",
+      "system-evidence-levels"
+    ]
+  },
+  {
+    "file": "src/content/evaluation-hitl/responsibility-and-hitl.md",
+    "status": "applied",
+    "baselineSha256": "fd5c95a6174e2f9e3ca7aa4ee53e8924fa58428e076b93b217455b937c0984ce",
+    "figures": [
+      "system-responsibility-gap"
+    ]
+  }
+]

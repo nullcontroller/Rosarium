@@ -6,7 +6,7 @@ title: AI適用可否と委任レベルの設計
 kind: principle
 section: foundations
 status: published
-last_updated: "2026-10-08"
+last_updated: "2026-12-03"
 entry_points:
   - ai
   - dx
@@ -91,6 +91,9 @@ AIを採用する場合も、モデルの能力ではなく、価値へ必要な
 導入後は、誤回答や有人対応の結果を、参照資料、分類、検索条件、回答範囲、移管条件の改善へ戻す。評価はモデルの正答率だけでなく、自己解決率、専門担当者へ届く問い合わせの質、回答時間、誤案内の影響まで見る。
 
 この設計順序についての思考の変化は、[DXを学んで、「価値」という言葉が気になるようになった](/essays/dx-and-value/)にまとめている。
+
+<figure class="diagram diagram-static" data-visual-enrichment="system-value-first"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-value-first-mobile-light.svg" width="320" height="530"><img class="diagram-light" src="/assets/visual-enrichment/system-value-first-desktop-light.svg" width="800" height="300" alt="実現したい価値と業務変化を定め、AI、人間、既存システムの役割と必要な技術を選ぶ。AIを使わない方式も選択肢に含む。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-value-first-mobile-dark.svg" width="320" height="530"><img class="diagram-dark" src="/assets/visual-enrichment/system-value-first-desktop-dark.svg" width="800" height="300" alt="実現したい価値と業務変化を定め、AI、人間、既存システムの役割と必要な技術を選ぶ。AIを使わない方式も選択肢に含む。" loading="lazy" decoding="async"></picture><figcaption>価値から、業務と必要な役割を選ぶ</figcaption></figure>
+
 
 ---
 
@@ -191,6 +194,9 @@ AIの能力を上げることより、権限を必要最小限に保つことの
 - 人間確認が形だけになった
 
 問題が起きたときに、機能全体を止める以外にも、L4からL3へ戻す、L3からL2へ戻すという縮小ができるようにする。
+
+<figure class="diagram diagram-static" data-visual-enrichment="system-delegation-review"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-delegation-review-mobile-light.svg" width="320" height="426"><img class="diagram-light" src="/assets/visual-enrichment/system-delegation-review-desktop-light.svg" width="800" height="307" alt="モデル、指示、文書、用途、利用者、事故やレビュー実態の変化を受け、委任レベルを再評価する。必要なら自動化の範囲を縮小できるようにする。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-delegation-review-mobile-dark.svg" width="320" height="426"><img class="diagram-dark" src="/assets/visual-enrichment/system-delegation-review-desktop-dark.svg" width="800" height="307" alt="モデル、指示、文書、用途、利用者、事故やレビュー実態の変化を受け、委任レベルを再評価する。必要なら自動化の範囲を縮小できるようにする。" loading="lazy" decoding="async"></picture><figcaption>変更と運用結果から、任せる範囲を見直す</figcaption></figure>
+
 
 ---
 

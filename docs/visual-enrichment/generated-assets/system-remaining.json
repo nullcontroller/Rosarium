@@ -1,0 +1,392 @@
+[
+  {
+    "id": "system-retirement-prerequisites",
+    "route": "/essays/legacy-change-and-retirement/",
+    "assets": [
+      {
+        "name": "system-retirement-prerequisites-desktop-light.svg",
+        "width": 800,
+        "height": 460,
+        "bytes": 2436
+      },
+      {
+        "name": "system-retirement-prerequisites-desktop-dark.svg",
+        "width": 800,
+        "height": 460,
+        "bytes": 2436
+      },
+      {
+        "name": "system-retirement-prerequisites-mobile-light.svg",
+        "width": 320,
+        "height": 395,
+        "bytes": 2455
+      },
+      {
+        "name": "system-retirement-prerequisites-mobile-dark.svg",
+        "width": 320,
+        "height": 395,
+        "bytes": 2455
+      }
+    ]
+  },
+  {
+    "id": "system-maintain-and-finish",
+    "route": "/essays/legacy-change-and-retirement/",
+    "assets": [
+      {
+        "name": "system-maintain-and-finish-desktop-light.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 1693
+      },
+      {
+        "name": "system-maintain-and-finish-desktop-dark.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 1693
+      },
+      {
+        "name": "system-maintain-and-finish-mobile-light.svg",
+        "width": 320,
+        "height": 375,
+        "bytes": 1830
+      },
+      {
+        "name": "system-maintain-and-finish-mobile-dark.svg",
+        "width": 320,
+        "height": 375,
+        "bytes": 1830
+      }
+    ]
+  },
+  {
+    "id": "system-answer-boundaries",
+    "route": "/foundations/answer-scope/",
+    "assets": [
+      {
+        "name": "system-answer-boundaries-desktop-light.svg",
+        "width": 800,
+        "height": 500,
+        "bytes": 3319
+      },
+      {
+        "name": "system-answer-boundaries-desktop-dark.svg",
+        "width": 800,
+        "height": 500,
+        "bytes": 3319
+      },
+      {
+        "name": "system-answer-boundaries-mobile-light.svg",
+        "width": 320,
+        "height": 577,
+        "bytes": 3363
+      },
+      {
+        "name": "system-answer-boundaries-mobile-dark.svg",
+        "width": 320,
+        "height": 577,
+        "bytes": 3363
+      }
+    ]
+  },
+  {
+    "id": "system-coverage-risk",
+    "route": "/foundations/answer-scope/",
+    "assets": [
+      {
+        "name": "system-coverage-risk-desktop-light.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 1602
+      },
+      {
+        "name": "system-coverage-risk-desktop-dark.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 1602
+      },
+      {
+        "name": "system-coverage-risk-mobile-light.svg",
+        "width": 320,
+        "height": 375,
+        "bytes": 1739
+      },
+      {
+        "name": "system-coverage-risk-mobile-dark.svg",
+        "width": 320,
+        "height": 375,
+        "bytes": 1739
+      }
+    ]
+  },
+  {
+    "id": "system-delegation-review",
+    "route": "/foundations/applicability-and-delegation/",
+    "assets": [
+      {
+        "name": "system-delegation-review-desktop-light.svg",
+        "width": 800,
+        "height": 307,
+        "bytes": 2295
+      },
+      {
+        "name": "system-delegation-review-desktop-dark.svg",
+        "width": 800,
+        "height": 307,
+        "bytes": 2295
+      },
+      {
+        "name": "system-delegation-review-mobile-light.svg",
+        "width": 320,
+        "height": 426,
+        "bytes": 2322
+      },
+      {
+        "name": "system-delegation-review-mobile-dark.svg",
+        "width": 320,
+        "height": 426,
+        "bytes": 2322
+      }
+    ]
+  },
+  {
+    "id": "system-value-first",
+    "route": "/foundations/applicability-and-delegation/",
+    "assets": [
+      {
+        "name": "system-value-first-desktop-light.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2893
+      },
+      {
+        "name": "system-value-first-desktop-dark.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2893
+      },
+      {
+        "name": "system-value-first-mobile-light.svg",
+        "width": 320,
+        "height": 530,
+        "bytes": 2823
+      },
+      {
+        "name": "system-value-first-mobile-dark.svg",
+        "width": 320,
+        "height": 530,
+        "bytes": 2823
+      }
+    ]
+  },
+  {
+    "id": "system-guardrail-stages",
+    "route": "/foundations/guardrail-models/",
+    "assets": [
+      {
+        "name": "system-guardrail-stages-desktop-light.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2134
+      },
+      {
+        "name": "system-guardrail-stages-desktop-dark.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2134
+      },
+      {
+        "name": "system-guardrail-stages-mobile-light.svg",
+        "width": 320,
+        "height": 426,
+        "bytes": 2222
+      },
+      {
+        "name": "system-guardrail-stages-mobile-dark.svg",
+        "width": 320,
+        "height": 426,
+        "bytes": 2222
+      }
+    ]
+  },
+  {
+    "id": "system-layered-qa",
+    "route": "/foundations/layered-hallucination-controls/",
+    "assets": [
+      {
+        "name": "system-layered-qa-desktop-light.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2992
+      },
+      {
+        "name": "system-layered-qa-desktop-dark.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2992
+      },
+      {
+        "name": "system-layered-qa-mobile-light.svg",
+        "width": 320,
+        "height": 530,
+        "bytes": 2892
+      },
+      {
+        "name": "system-layered-qa-mobile-dark.svg",
+        "width": 320,
+        "height": 530,
+        "bytes": 2892
+      }
+    ]
+  },
+  {
+    "id": "system-error-and-impact",
+    "route": "/foundations/layered-hallucination-controls/",
+    "assets": [
+      {
+        "name": "system-error-and-impact-desktop-light.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2245
+      },
+      {
+        "name": "system-error-and-impact-desktop-dark.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2245
+      },
+      {
+        "name": "system-error-and-impact-mobile-light.svg",
+        "width": 320,
+        "height": 515,
+        "bytes": 2255
+      },
+      {
+        "name": "system-error-and-impact-mobile-dark.svg",
+        "width": 320,
+        "height": 515,
+        "bytes": 2255
+      }
+    ]
+  },
+  {
+    "id": "system-training-and-inference",
+    "route": "/software-engineering/code-generation-models/",
+    "assets": [
+      {
+        "name": "system-training-and-inference-desktop-light.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 1592
+      },
+      {
+        "name": "system-training-and-inference-desktop-dark.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 1592
+      },
+      {
+        "name": "system-training-and-inference-mobile-light.svg",
+        "width": 320,
+        "height": 375,
+        "bytes": 1760
+      },
+      {
+        "name": "system-training-and-inference-mobile-dark.svg",
+        "width": 320,
+        "height": 375,
+        "bytes": 1760
+      }
+    ]
+  },
+  {
+    "id": "system-maintenance-verification",
+    "route": "/software-engineering/code-maintenance-context/",
+    "assets": [
+      {
+        "name": "system-maintenance-verification-desktop-light.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2219
+      },
+      {
+        "name": "system-maintenance-verification-desktop-dark.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2219
+      },
+      {
+        "name": "system-maintenance-verification-mobile-light.svg",
+        "width": 320,
+        "height": 426,
+        "bytes": 2338
+      },
+      {
+        "name": "system-maintenance-verification-mobile-dark.svg",
+        "width": 320,
+        "height": 426,
+        "bytes": 2338
+      }
+    ]
+  },
+  {
+    "id": "system-workflow-artifacts",
+    "route": "/software-engineering/development-workflow/",
+    "assets": [
+      {
+        "name": "system-workflow-artifacts-desktop-light.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 1616
+      },
+      {
+        "name": "system-workflow-artifacts-desktop-dark.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 1616
+      },
+      {
+        "name": "system-workflow-artifacts-mobile-light.svg",
+        "width": 320,
+        "height": 375,
+        "bytes": 1753
+      },
+      {
+        "name": "system-workflow-artifacts-mobile-dark.svg",
+        "width": 320,
+        "height": 375,
+        "bytes": 1753
+      }
+    ]
+  },
+  {
+    "id": "system-coordination-cost",
+    "route": "/software-engineering/multi-ai-orchestration/",
+    "assets": [
+      {
+        "name": "system-coordination-cost-desktop-light.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2311
+      },
+      {
+        "name": "system-coordination-cost-desktop-dark.svg",
+        "width": 800,
+        "height": 300,
+        "bytes": 2311
+      },
+      {
+        "name": "system-coordination-cost-mobile-light.svg",
+        "width": 320,
+        "height": 515,
+        "bytes": 2321
+      },
+      {
+        "name": "system-coordination-cost-mobile-dark.svg",
+        "width": 320,
+        "height": 515,
+        "bytes": 2321
+      }
+    ]
+  }
+]

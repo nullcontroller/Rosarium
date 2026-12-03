@@ -6,7 +6,7 @@ title: "AIの回答範囲と回答可否の設計"
 kind: principle
 section: foundations
 status: published
-last_updated: "2026-11-27"
+last_updated: "2026-12-03"
 tags:
   - foundations
 published_at: "2026-09-23"
@@ -72,6 +72,9 @@ publication_date_basis: fallback
 ```
 
 これで初めて、「このAIは何に答えるシステムなのか」を評価できます。
+
+<figure class="diagram diagram-static" data-visual-enrichment="system-answer-boundaries"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-answer-boundaries-mobile-light.svg" width="320" height="577"><img class="diagram-light" src="/assets/visual-enrichment/system-answer-boundaries-desktop-light.svg" width="800" height="500" alt="対象、時点・版、根拠、入力条件、行為、利用者・権限を区別する。話題の一致だけで回答や本番操作を許可しない。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-answer-boundaries-mobile-dark.svg" width="320" height="577"><img class="diagram-dark" src="/assets/visual-enrichment/system-answer-boundaries-desktop-dark.svg" width="800" height="500" alt="対象、時点・版、根拠、入力条件、行為、利用者・権限を区別する。話題の一致だけで回答や本番操作を許可しない。" loading="lazy" decoding="async"></picture><figcaption>話題だけでなく、回答できる条件を定義する</figcaption></figure>
+
 
 ---
 
@@ -193,6 +196,9 @@ $$
 目標は回答率を最大化することではありません。
 
 業務上許容できるリスクを満たしながら、必要なCoverageを確保することです。
+
+<figure class="diagram diagram-static" data-visual-enrichment="system-coverage-risk"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-coverage-risk-mobile-light.svg" width="320" height="375"><img class="diagram-light" src="/assets/visual-enrichment/system-coverage-risk-desktop-light.svg" width="800" height="300" alt="Coverageは対象全体のうち回答した割合。Selective Riskは回答した案件に条件付けた平均損失で、Coverageが正の場合に定義する。二指標の関係は測定して評価する。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-coverage-risk-mobile-dark.svg" width="320" height="375"><img class="diagram-dark" src="/assets/visual-enrichment/system-coverage-risk-desktop-dark.svg" width="800" height="300" alt="Coverageは対象全体のうち回答した割合。Selective Riskは回答した案件に条件付けた平均損失で、Coverageが正の場合に定義する。二指標の関係は測定して評価する。" loading="lazy" decoding="async"></picture><figcaption>答えた割合と、答えた案件の損失を分ける</figcaption></figure>
+
 
 ---
 

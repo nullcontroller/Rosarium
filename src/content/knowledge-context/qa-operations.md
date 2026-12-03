@@ -6,7 +6,7 @@ title: "QAチャットの運用設計"
 kind: guide
 section: knowledge-context
 status: published
-last_updated: "2026-11-27"
+last_updated: "2026-12-03"
 tags:
   - knowledge-context
 published_at: "2026-09-23"
@@ -102,6 +102,9 @@ QAチャットの成功を、単に「文章が自然だった」と定義して
 各工程の失敗を区別して記録する。検索失敗なら索引やKnowledgeを確認し、根拠にない回答なら生成・検証を確認する。最終回答だけを直すのではなく、原因工程の担当者へ改善を戻す。
 
 検索・生成・拒否の評価指標は[QAチャットの品質評価設計](/evaluation-hitl/qa-evaluation/)で扱う。運用ではその評価結果に、担当者、対応期限、修正後の確認結果を結び付ける。
+
+<figure class="diagram diagram-static" data-visual-enrichment="system-qa-process"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-qa-process-mobile-light.svg" width="320" height="530"><img class="diagram-light" src="/assets/visual-enrichment/system-qa-process-desktop-light.svg" width="800" height="300" alt="認証・権限、対象条件、検索、根拠充足、生成と検証、回答・質問・拒否・移管、記録を含むQA運用をまとめる。失敗した工程に改善を戻す。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-qa-process-mobile-dark.svg" width="320" height="530"><img class="diagram-dark" src="/assets/visual-enrichment/system-qa-process-desktop-dark.svg" width="800" height="300" alt="認証・権限、対象条件、検索、根拠充足、生成と検証、回答・質問・拒否・移管、記録を含むQA運用をまとめる。失敗した工程に改善を戻す。" loading="lazy" decoding="async"></picture><figcaption>回答の前後にある工程も、担当を持つ</figcaption></figure>
+
 
 ---
 
@@ -204,6 +207,9 @@ Version 3.2以降では設定Aが必要です。
 引用があることと、その引用が回答を支持していることは別です。
 
 根拠の有無だけでなく、回答中の主張と根拠の対応も検証します。
+
+<figure class="diagram diagram-static" data-visual-enrichment="system-answer-package"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-answer-package-mobile-light.svg" width="320" height="423"><img class="diagram-light" src="/assets/visual-enrichment/system-answer-package-desktop-light.svg" width="800" height="460" alt="回答、文書名と版と箇所、対象と権限等の適用条件、未確認や矛盾、次の行動を揃える。引用の存在だけではなく、主張を支持するかも検証する。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-answer-package-mobile-dark.svg" width="320" height="423"><img class="diagram-dark" src="/assets/visual-enrichment/system-answer-package-desktop-dark.svg" width="800" height="460" alt="回答、文書名と版と箇所、対象と権限等の適用条件、未確認や矛盾、次の行動を揃える。引用の存在だけではなく、主張を支持するかも検証する。" loading="lazy" decoding="async"></picture><figcaption>回答の要点と、判断に必要な情報を渡す</figcaption></figure>
+
 
 ---
 

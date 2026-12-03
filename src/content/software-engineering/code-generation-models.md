@@ -6,7 +6,7 @@ title: "コード生成AIの構成と動作原理"
 kind: guide
 section: software-engineering
 status: published
-last_updated: "2026-11-27"
+last_updated: "2026-12-03"
 tags:
   - software-engineering
 published_at: "2026-09-23"
@@ -161,6 +161,9 @@ Modelは、完成済みのProgram候補一覧から一つを選んでいるわ�
 すべて同じ系列生成の出力形態です。
 
 Codeだけが別の確定的推論Engineから生成される、と一般化することはできません。
+
+<figure class="diagram diagram-static" data-visual-enrichment="system-training-and-inference"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-training-and-inference-mobile-light.svg" width="320" height="375"><img class="diagram-light" src="/assets/visual-enrichment/system-training-and-inference-desktop-light.svg" width="800" height="300" alt="学習時の重みの調整と、推論時の入力・文脈に条件付けた生成を区別する。製品の検索やツール実行も、重み自体を更新することとは別の処理。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-training-and-inference-mobile-dark.svg" width="320" height="375"><img class="diagram-dark" src="/assets/visual-enrichment/system-training-and-inference-desktop-dark.svg" width="800" height="300" alt="学習時の重みの調整と、推論時の入力・文脈に条件付けた生成を区別する。製品の検索やツール実行も、重み自体を更新することとは別の処理。" loading="lazy" decoding="async"></picture><figcaption>学習で重みを変え、推論で候補を生成する</figcaption></figure>
+
 
 ---
 

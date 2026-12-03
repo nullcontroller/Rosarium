@@ -6,7 +6,7 @@ title: "AIによるコード保守を支える情報と検証条件"
 kind: guide
 section: software-engineering
 status: published
-last_updated: "2026-11-27"
+last_updated: "2026-12-03"
 tags:
   - software-engineering
 published_at: "2026-09-23"
@@ -131,6 +131,9 @@ $$
 - 正しいEvidenceを誤解する
 
 既存情報が存在することと、AIがその情報を取得・利用できることは別です。
+
+<figure class="diagram diagram-static" data-visual-enrichment="system-maintenance-verification"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-maintenance-verification-mobile-light.svg" width="320" height="426"><img class="diagram-light" src="/assets/visual-enrichment/system-maintenance-verification-desktop-light.svg" width="800" height="300" alt="インターフェース、型、呼出し関係、履歴、互換性条件は変更候補を絞る情報になる。一方、取得・版・利用の誤りがあり得るため、情報を大量に渡すだけで性能や正しさを保証しない。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-maintenance-verification-mobile-dark.svg" width="320" height="426"><img class="diagram-dark" src="/assets/visual-enrichment/system-maintenance-verification-desktop-dark.svg" width="800" height="300" alt="インターフェース、型、呼出し関係、履歴、互換性条件は変更候補を絞る情報になる。一方、取得・版・利用の誤りがあり得るため、情報を大量に渡すだけで性能や正しさを保証しない。" loading="lazy" decoding="async"></picture><figcaption>既存情報で候補を絞り、実際の適合は検証する</figcaption></figure>
+
 
 ---
 
