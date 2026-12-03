@@ -1,0 +1,12 @@
+/** Test-only reconstruction: prove the current manuscript is an exact diagram-only revision before applying historical assertions. */
+import assert from'node:assert/strict';import fs from'node:fs';import{execFileSync}from'node:child_process';import{visualFigure}from'../src/lib/visual-figures.mjs';
+const normalize=s=>s.replaceAll('\r\n','\n').replace(/\n{3,}/g,'\n\n').trim();
+const figures=s=>[...s.matchAll(/<figure\b[^>]*>[\s\S]*?<\/figure>/g)].map(m=>m[0]);
+export function reconstructVisualRevision({source,baseline,specs,render=visualFigure,date='2026-12-03'}){
+ const actual=[...source.matchAll(/data-visual-enrichment="([^"]+)"/g)].map(m=>m[1]).sort();assert.deepEqual(actual,specs.map(d=>d.id).sort(),'Unregistered, missing or repeated visual insertion');
+ assert.equal(source.match(/^last_updated:.*$/m)?.[0],`last_updated: "${date}"`,'Diagram revision must have its actual editorial date');let restored=source;
+ for(const d of specs){const markup=render(d);assert.equal(restored.split(markup).length-1,1,'Current figure must match its registered markup exactly');let replacement='';if(d.replaceAsset){const original=figures(baseline).filter(f=>f.includes(d.replaceAsset));assert.equal(original.length,1);replacement=original[0];for(const id of [...replacement.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]))assert(markup.includes(`id="${id}"`),'Figure anchor lost');}restored=restored.replace(markup,replacement);}
+ restored=restored.replace(/^last_updated:.*$/m,baseline.match(/^last_updated:.*$/m)[0]);assert.equal(normalize(restored),normalize(baseline),'Original prose, metadata or an existing figure changed outside the approved visual revision');return baseline;
+}
+const directory='docs/visual-enrichment/sets',all=fs.existsSync(directory)?fs.readdirSync(directory).filter(f=>f.endsWith('.json')).flatMap(f=>JSON.parse(fs.readFileSync(`${directory}/${f}`))):[],cache=new Map();
+export function historicalManuscript(id,raw){const source=(raw??fs.readFileSync(`src/content/${id}.md`,'utf8')).replaceAll('\r\n','\n'),specs=all.filter(d=>d.source===`src/content/${id}.md`);if(!specs.length)return source;const old=cache.get(id);if(old?.source===source)return old.baseline;const baseline=execFileSync('git',['show',`fee37ff1142140f82816cd207e35bf9ab24049c7:src/content/${id}.md`],{encoding:'utf8'}).replaceAll('\r\n','\n');reconstructVisualRevision({source,baseline,specs});cache.set(id,{source,baseline});return baseline;}
