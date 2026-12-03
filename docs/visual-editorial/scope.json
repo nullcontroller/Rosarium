@@ -1,0 +1,13 @@
+{
+  "baseline": "fee37ff1142140f82816cd207e35bf9ab24049c7",
+  "rejectedBatchPreservedAt": "a553f4d4c2f763e04f33d4c805ec50d4880dd524",
+  "representativeSources": [
+    "src/content/essays/rethink-work-before-ai.md",
+    "src/content/foundations/temperature-design.md",
+    "src/content/cases/asset-management-app-a-architecture/architecture.md"
+  ],
+  "productionApproval": false,
+  "wholeSiteRolloutApproval": false,
+  "quantityTargets": null,
+  "displayedMathExpressionsPreserved": 14
+}

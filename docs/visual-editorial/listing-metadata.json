@@ -1,0 +1,8 @@
+[
+  {
+    "route": "dx",
+    "date": "2026-12-03",
+    "source": "src/lib/site.ts",
+    "reason": "Changed card is actually displayed in this static index"
+  }
+]

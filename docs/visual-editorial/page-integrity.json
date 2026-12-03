@@ -1,0 +1,38 @@
+{
+  "rows": [
+    {
+      "source": "src/content/essays/rethink-work-before-ai.md",
+      "originalHeadingAnchors": 10,
+      "missingAnchors": [],
+      "htmlBytes": 41233,
+      "htmlGzipBytes": 11834,
+      "domElements": 364,
+      "cssInHead": true,
+      "noindex": true,
+      "figures": 1
+    },
+    {
+      "source": "src/content/foundations/temperature-design.md",
+      "originalHeadingAnchors": 16,
+      "missingAnchors": [],
+      "htmlBytes": 168361,
+      "htmlGzipBytes": 23710,
+      "domElements": 3792,
+      "cssInHead": true,
+      "noindex": true,
+      "figures": 2
+    },
+    {
+      "source": "src/content/cases/asset-management-app-a-architecture/architecture.md",
+      "originalHeadingAnchors": 5,
+      "missingAnchors": [],
+      "htmlBytes": 38684,
+      "htmlGzipBytes": 10601,
+      "domElements": 373,
+      "cssInHead": true,
+      "noindex": true,
+      "figures": 1
+    }
+  ],
+  "environment": "Windows Chrome viewport emulation; HTML measurements from review build. No field performance, physical device or editorial acceptance claimed."
+}
