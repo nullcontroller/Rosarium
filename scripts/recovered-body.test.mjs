@@ -39,12 +39,3 @@ test('approved title references are reversible without weakening recovered body 
  assert.throws(()=>verifyRecoveredBody(renamed.replace('Original','Changed'),record,'2026-11-27'));
  assert.throws(()=>verifyRecoveredBody(renamed,record,'2026-11-26'));
 });
-
-test('recorded figure insertion preserves immutable recovered text and rejects tampering', () => {
- const markup='<figure data-visual-enrichment="example">Diagram</figure>\n';
- const record={destination:'example',destination_body_sha256:digest(original),visual_revision:{date:'2026-12-03',previous_last_updated:'2026-10-05',reason:'Approved diagram',insertions:[{offset:0,markup,sha256:digest(markup)}]}};
- verifyRecoveredBody(markup+original,record,'2026-12-03');
- assert.throws(()=>verifyRecoveredBody(markup+original.replace('Original','Changed'),record,'2026-12-03'));
- assert.throws(()=>verifyRecoveredBody(markup.replace('Diagram','Other')+original,record,'2026-12-03'));
- assert.throws(()=>verifyRecoveredBody(markup+original,record,'2026-12-02'));
-});

@@ -9,7 +9,7 @@ status: published
 public: true
 lifecycle: active
 published_at: "2026-11-26"
-last_updated: "2026-12-03"
+last_updated: "2026-11-27"
 tags: [数理基礎, 言語モデル, 第4段階]
 ---
 
@@ -129,9 +129,6 @@ example (P Q R : Prop) (hp : P) (hpq : P → Q) (hqr : Q → R) : R :=
 これは公式資料の関数適用と命題の対応に基づく説明用の記述である。今回の環境にはLean実行系がなく、このコードをLeanで実行したとは報告しない。Python検算は前節の独立した小さな命題検査器を対象とする。
 
 カーネルに対する信頼、採用した公理、実装の不具合、未証明部分を許す宣言も保証の境界となる。未証明の仮定を追加して検査を通すことと、元の前提から証明を完成させることは異なる。
-
-<figure class="diagram diagram-static" data-visual-enrichment="math-proof-boundary"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/math-proof-boundary-mobile-light.svg" width="320" height="515"><img class="diagram-light" src="/assets/visual-enrichment/math-proof-boundary-desktop-light.svg" width="800" height="300" alt="LLMが証明候補や補題を探索し、証明カーネルが固定した規則と前提の下で確認する。形式化した命題が現実の目的を表しているかは別の確認対象となる。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/math-proof-boundary-mobile-dark.svg" width="320" height="515"><img class="diagram-dark" src="/assets/visual-enrichment/math-proof-boundary-desktop-dark.svg" width="800" height="300" alt="LLMが証明候補や補題を探索し、証明カーネルが固定した規則と前提の下で確認する。形式化した命題が現実の目的を表しているかは別の確認対象となる。" loading="lazy" decoding="async"></picture><figcaption>候補探索と、選んだ体系での検査を分ける</figcaption></figure>
-
 
 ## AIに任せる探索と、人間が確認する前提
 

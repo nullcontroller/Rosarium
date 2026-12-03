@@ -6,7 +6,7 @@ title: AI間インターフェースとしてのプロンプト
 kind: architecture
 section: architecture
 status: published
-last_updated: "2026-12-03"
+last_updated: "2026-10-08"
 tags:
   - architecture
 published_at: "2026-09-23"
@@ -203,9 +203,6 @@ V_{schema}(M)=1
 \not\Rightarrow
 V_{semantic}(M,E)=pass
 $$
-
-<figure class="diagram diagram-static" data-visual-enrichment="system-contract-check"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-contract-check-mobile-light.svg" width="320" height="375"><img class="diagram-light" src="/assets/visual-enrichment/system-contract-check-desktop-light.svg" width="800" height="300" alt="構文・型の確認と、意味・根拠の確認を独立した観点として示す。形式に合格しても内容の正しさは別に確認する。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-contract-check-mobile-dark.svg" width="320" height="375"><img class="diagram-dark" src="/assets/visual-enrichment/system-contract-check-desktop-dark.svg" width="800" height="300" alt="構文・型の確認と、意味・根拠の確認を独立した観点として示す。形式に合格しても内容の正しさは別に確認する。" loading="lazy" decoding="async"></picture><figcaption>受け取れる形式と、使える内容を分ける</figcaption></figure>
-
 
 ---
 

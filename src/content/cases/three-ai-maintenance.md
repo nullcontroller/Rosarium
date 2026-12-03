@@ -6,7 +6,7 @@ title: 複数AIを使い分けるレガシー保守
 kind: case
 section: cases
 status: published
-last_updated: "2026-12-03"
+last_updated: "2026-11-27"
 entry_points:
   - ai
   - dx
@@ -97,9 +97,6 @@ GPTには、人間が与えた条件や調査結果を基に、問題整理、�
 全体のつなぎ方と、人間が確認する位置を次の図に示す。
 
 <div data-case-diagram="three-ai-maintenance"></div>
-
-<figure class="diagram diagram-static" data-visual-enrichment="case-maintenance-environments"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-maintenance-environments-mobile-light.svg" width="320" height="515"><img class="diagram-light" src="/assets/visual-enrichment/case-maintenance-environments-desktop-light.svg" width="800" height="300" alt="GitHub Copilotはコードと変更影響、Microsoft 365 CopilotはOffice文書と過去背景、ChatGPT（本文のGPT）は人が渡す条件や調査結果から設計を検討した。固定的な役割分担や製品順位ではない。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-maintenance-environments-mobile-dark.svg" width="320" height="515"><img class="diagram-dark" src="/assets/visual-enrichment/case-maintenance-environments-desktop-dark.svg" width="800" height="300" alt="GitHub Copilotはコードと変更影響、Microsoft 365 CopilotはOffice文書と過去背景、ChatGPT（本文のGPT）は人が渡す条件や調査結果から設計を検討した。固定的な役割分担や製品順位ではない。" loading="lazy" decoding="async"></picture><figcaption>今回の問いに届く情報から、AIを使い分ける</figcaption></figure>
-
 
 ## 自動復旧を増やす前に、止める条件と責務を決める
 

@@ -23,7 +23,6 @@ import { url, referenceTitle } from "../lib/site";
   <div data-reference-detail-content></div>
 </dialog>
 <script>
-  import { fitResponsiveFigures } from "../lib/responsive-figures";
   import { panelPreferences, panelWidthBounds, prefixIdentifiers, fitReferenceMath } from "../lib/reference-panel.mjs";
   (() => {
   const panel = document.querySelector<HTMLElement>("#reference-panel")!;
@@ -36,7 +35,7 @@ import { url, referenceTitle } from "../lib/site";
   const toc = host?.querySelector<HTMLElement>("#page-toc-panel");
   const tabs = [...(host?.querySelectorAll<HTMLButtonElement>('[role="tab"]') ?? [])];
   const referenceUrl = panel.dataset.referenceRoot!;
-  const isReferencePath = (path: string | undefined) => typeof path === "string" && (path === referenceUrl || path.startsWith(referenceUrl));
+  const isReferencePath = (path: string) => path === referenceUrl || path.startsWith(referenceUrl);
   let opener: HTMLElement | null = null;
   let savedScroll = 0;
   let mobileHistory = false;
@@ -58,7 +57,6 @@ import { url, referenceTitle } from "../lib/site";
   function savePreferences() { try { localStorage.setItem(preferenceKey, JSON.stringify(preferences)); } catch {} }
   function fitContent() {
     if (panel.hidden) return;
-    fitResponsiveFigures(panel);
     fitReferenceMath(panel);
   }
 
@@ -130,11 +128,6 @@ import { url, referenceTitle } from "../lib/site";
     const clone = element.cloneNode(true) as HTMLElement;
     prefixIdentifiers(clone, "reference-detail-");
     clone.removeAttribute("tabindex"); clone.removeAttribute("role");
-    if (clone instanceof HTMLImageElement && element instanceof HTMLImageElement) {
-      clone.src = element.currentSrc || element.src;
-      clone.style.width = `${Math.max(element.naturalWidth, 640)}px`;
-      clone.style.maxWidth = "none";
-    }
     clone.querySelectorAll<HTMLElement>(".katex").forEach(math => math.style.removeProperty("font-size"));
     detailContent.replaceChildren(clone); detail.showModal();
   }
@@ -142,7 +135,7 @@ import { url, referenceTitle } from "../lib/site";
     body.querySelectorAll<HTMLElement>(".katex-display, svg, img").forEach(element => {
       if (element.closest(".katex") || element.closest("a,button")) return;
       element.tabIndex = 0; element.setAttribute("role", "button"); element.setAttribute("aria-haspopup", "dialog");
-      element.setAttribute("aria-label", element.classList.contains("katex-display") ? "数式を拡大表示" : element instanceof HTMLImageElement && element.alt ? `${element.alt}（図解を拡大表示）` : "図解を拡大表示");
+      element.setAttribute("aria-label", element.classList.contains("katex-display") ? "数式を拡大表示" : "図解を拡大表示");
       element.addEventListener("click", () => enlarge(element));
       element.addEventListener("keydown", event => { if (event.key === "Enter" || event.key === " ") { event.preventDefault(); enlarge(element); } });
     });

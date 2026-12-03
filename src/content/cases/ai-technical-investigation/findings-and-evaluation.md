@@ -6,7 +6,7 @@ kind: case
 section: cases
 status: published
 published_at: "2026-11-26"
-last_updated: "2026-12-03"
+last_updated: "2026-11-27"
 entry_points:
   - ai
 tags:
@@ -32,9 +32,6 @@ order: 8
 
 この区別によって、当初の仮説が外れた結果にも調査上の意味を持たせられる。修正後も現象が残ったことは、調査が失敗したという一言で終えるのではなく、次の対象と必要な証拠を選び直す材料となった。
 
-<figure class="diagram diagram-static" data-visual-enrichment="case-investigation-phenomena"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-investigation-phenomena-mobile-light.svg" width="320" height="515"><img class="diagram-light" src="/assets/visual-enrichment/case-investigation-phenomena-desktop-light.svg" width="800" height="300" alt="Bの潜在不具合とCの先行リークを直してもクラッシュの直接解決とはならず、担当チームのクラッシュ修正後にも残存リークの調査が必要だった。各修正を、対象現象の再評価で判定する。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-investigation-phenomena-mobile-dark.svg" width="320" height="515"><img class="diagram-dark" src="/assets/visual-enrichment/case-investigation-phenomena-desktop-dark.svg" width="800" height="300" alt="Bの潜在不具合とCの先行リークを直してもクラッシュの直接解決とはならず、担当チームのクラッシュ修正後にも残存リークの調査が必要だった。各修正を、対象現象の再評価で判定する。" loading="lazy" decoding="async"></picture><figcaption>見つかった不具合と、対象障害の結果を対応付ける</figcaption></figure>
-
-
 ## 私・生成AI・関係担当者が担ったこと
 
 | 主体 | 実際に担った作業 | 他の主体に委ねたこと |
@@ -52,9 +49,6 @@ order: 8
 生成AIを利用しなかった場合との比較データや、同等の障害に対する従来の調査工数はない。したがって、工数削減効果は不明であり、期間短縮率も算出できない。2人日を人時に換算せず、私、AI、関係担当者の貢献を数値で配分しない。
 
 比較評価ができないことは、確認済みの解決を否定する理由にはならない。評価できるのは、どの情報を使い、どの候補を確認し、誰の修正と検証につないだかという経緯と、対象のリークが解決した結果である。
-
-<figure class="diagram diagram-static" data-visual-enrichment="case-investigation-effort"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-investigation-effort-mobile-light.svg" width="320" height="515"><img class="diagram-light" src="/assets/visual-enrichment/case-investigation-effort-desktop-light.svg" width="800" height="300" alt="著者の残存リーク対応の稼働は2人日。担当者の修正・検証工数や待ち時間、先行クラッシュ調査を含む経過期間はこの値から算出しない。AI不使用との比較効果は不明。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-investigation-effort-mobile-dark.svg" width="320" height="515"><img class="diagram-dark" src="/assets/visual-enrichment/case-investigation-effort-desktop-dark.svg" width="800" height="300" alt="著者の残存リーク対応の稼働は2人日。担当者の修正・検証工数や待ち時間、先行クラッシュ調査を含む経過期間はこの値から算出しない。AI不使用との比較効果は不明。" loading="lazy" decoding="async"></picture><figcaption>2人日は、著者が稼働した工数を表す</figcaption></figure>
-
 
 ## 残る確認範囲
 

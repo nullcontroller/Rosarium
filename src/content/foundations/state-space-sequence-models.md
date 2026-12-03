@@ -9,7 +9,7 @@ status: published
 public: true
 lifecycle: active
 published_at: "2026-11-26"
-last_updated: "2026-12-03"
+last_updated: "2026-11-27"
 tags: [数理基礎, 言語モデル, 第3段階]
 ---
 
@@ -128,9 +128,6 @@ $K_\ell\in\mathbb R^{r\times d}$は、$\ell$位置前の入力が出力へどう
 </figure>
 
 状態容量は、保持できる状態成分数やその精度などに制約される。例えば一成分$b$ビット・$s$成分なら、有限精度の状態は最大$2^{bs}$通りである。同じ状態へ圧縮された履歴を、その後の同一入力から必ず区別することはできない。これは有限表現の数え上げであり、実数の無限精度まで仮定して同じ結論を無条件に述べない。
-
-<figure class="diagram diagram-static" data-visual-enrichment="math-ssm-state"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/math-ssm-state-mobile-light.svg" width="320" height="520"><img class="diagram-light" src="/assets/visual-enrichment/math-ssm-state-desktop-light.svg" width="800" height="520" alt="本文の一次元例。h0=0、B=C=1、D=0、A=0.5、入力1,0,2,0に対する状態と出力は1,0.5,2.25,1.125。LLMやMambaの実測ではない。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/math-ssm-state-mobile-dark.svg" width="320" height="520"><img class="diagram-dark" src="/assets/visual-enrichment/math-ssm-state-desktop-dark.svg" width="800" height="520" alt="本文の一次元例。h0=0、B=C=1、D=0、A=0.5、入力1,0,2,0に対する状態と出力は1,0.5,2.25,1.125。LLMやMambaの実測ではない。" loading="lazy" decoding="async"></picture><figcaption>入力を受け、前の状態を減衰させて引き継ぐ</figcaption></figure>
-
 
 ## S4から、入力に応じて状態を選ぶMambaへ
 

@@ -5,7 +5,7 @@ title: 04. 分散した検討結果を、レビュー可能な仕様書へ集約
 kind: case
 section: cases
 status: published
-last_updated: "2026-12-03"
+last_updated: "2026-09-28"
 tags:
   - ソフトウェア設計
   - 生成AI
@@ -48,9 +48,6 @@ order: 4
 Excelへ並べたことで、検討時には見えにくかった認識の違いも確認できた。
 
 ただし、表に整っていることは、仕様が正しいことを意味しない。コード上の事実、設計方針、承認した内容との整合を人間がレビューした。
-
-<figure class="diagram diagram-static" data-visual-enrichment="case-maintenance-review-evidence"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-maintenance-review-evidence-mobile-light.svg" width="320" height="451"><img class="diagram-light" src="/assets/visual-enrichment/case-maintenance-review-evidence-desktop-light.svg" width="800" height="460" alt="Excel仕様書に正常・異常、停止・復旧、範囲、判断理由、試験観点を整理した。人間がコード、設計方針、承認内容と照合し、表が整っていることだけを正しさの根拠にしなかった。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-maintenance-review-evidence-mobile-dark.svg" width="320" height="451"><img class="diagram-dark" src="/assets/visual-enrichment/case-maintenance-review-evidence-desktop-dark.svg" width="800" height="460" alt="Excel仕様書に正常・異常、停止・復旧、範囲、判断理由、試験観点を整理した。人間がコード、設計方針、承認内容と照合し、表が整っていることだけを正しさの根拠にしなかった。" loading="lazy" decoding="async"></picture><figcaption>仕様の形を整え、事実と方針への整合を確認する</figcaption></figure>
-
 
 ## 誤りを見つけたら、表の修正より先に現行仕様へ戻る
 

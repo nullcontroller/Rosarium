@@ -1,7 +1,6 @@
 ---
 import { getCollection } from "astro:content";
 import Site from "../layouts/Site.astro";
-import VisualFigure from "../components/VisualFigure.astro";
 import PageHeader from "../components/PageHeader.astro";
 import { aiKnowledgeGroups } from "../data/ai-knowledge-groups.mjs";
 import { activeEntry, url } from "../lib/site";
@@ -16,8 +15,6 @@ const headings = groups.map(group => ({depth:2,slug:group.id,text:group.title}))
 <Site title="AI・数理" section="ai" headings={headings}>
   <PageHeader alignHero navigationPath="ai" title="AI・数理" />
   <p>数学によってAIの仕組みを理解する。確率・学習・モデルの計算構造から、推論と計算効率、解釈と理論的限界へ進みます。</p>
-  <VisualFigure id="ai-fields" />
-  <VisualFigure id="ai-train-infer" />
   <span id="math-principles" aria-hidden="true"></span><span id="generation-errors" aria-hidden="true"></span>
   {groups.map(group => <section aria-labelledby={group.id} data-ai-knowledge-group>
     <h2 id={group.id}>{group.title}</h2>

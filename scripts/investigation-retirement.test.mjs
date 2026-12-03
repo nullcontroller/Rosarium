@@ -1,13 +1,13 @@
-import { historicalManuscript } from "./visual-revision-test-support.mjs";
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import fs from 'node:fs';
 import {execFileSync} from 'node:child_process';
 import YAML from 'yaml';
 import {recentGrowth} from '../src/data/recent-growth.ts';
 
 const baseline='38ccce9fb4329e472281e4a8f8c1fb69d3d0d217';
 const id='software-engineering/engineering-judgment-in-ai-code-review';
-const read=f=>historicalManuscript(f.replace(/^src\/content\//,'').replace(/\.md$/,''));
+const read=f=>fs.readFileSync(f,'utf8').replaceAll('\r\n','\n');
 const old=f=>execFileSync('git',['show',`${baseline}:${f}`],{encoding:'utf8'}).replaceAll('\r\n','\n');
 const metadata=t=>YAML.parse(t.match(/^---\n([\s\S]*?)\n---/)[1]);
 const body=t=>t.replace(/^---\n[\s\S]*?\n---/,'');

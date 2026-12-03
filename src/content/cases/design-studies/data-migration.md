@@ -7,7 +7,7 @@ kind: case
 section: cases
 status: published
 public: true
-last_updated: "2026-12-03"
+last_updated: "2026-11-25"
 published_at: "2026-11-25"
 entry_points: [ai, dx]
 primaryCategory: system-transformation
@@ -55,9 +55,6 @@ Printer-Aの製品マニュアルを「文書A」と呼びます。第2版には
 <div data-case-diagram="design-study-migration-data"></div>
 
 第2版・第3版は文書の改訂版です。問い合わせ対象の製品の対応版数は別に照合し、文書版から推測しません。
-
-<figure class="diagram diagram-static" data-visual-enrichment="case-virtual-sections"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-virtual-sections-mobile-light.svg" width="320" height="515"><img class="diagram-light" src="/assets/visual-enrichment/case-virtual-sections-desktop-light.svg" width="800" height="300" alt="仮想設計事例。文書A第2版のUSB手順の節Aと無線LAN手順の節Bを分け、同じ原本ID・版・製品に対応付ける。製品の対応版数を文書版から推定しない。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-virtual-sections-mobile-dark.svg" width="320" height="515"><img class="diagram-dark" src="/assets/visual-enrichment/case-virtual-sections-desktop-dark.svg" width="800" height="300" alt="仮想設計事例。文書A第2版のUSB手順の節Aと無線LAN手順の節Bを分け、同じ原本ID・版・製品に対応付ける。製品の対応版数を文書版から推定しない。" loading="lazy" decoding="async"></picture><figcaption>仮想設計：同じ原本に、異なる適用範囲を持たせる</figcaption></figure>
-
 
 <a id="採用する設計方式" aria-hidden="true"></a>
 <a id="システム全体の処理フロー" aria-hidden="true"></a>

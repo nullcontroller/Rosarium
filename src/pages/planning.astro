@@ -1,7 +1,6 @@
 ---
 import { getCollection } from "astro:content";
 import Site from "../layouts/Site.astro";
-import VisualFigure from "../components/VisualFigure.astro";
 import PageHeader from "../components/PageHeader.astro";
 import ContentLink from "../components/ContentLink.astro";
 import { activeEntry } from "../lib/site";
@@ -17,8 +16,6 @@ const headings = groups.map(group => ({depth:2,slug:group.id,text:group.title}))
   <span id="handoff" aria-hidden="true"></span>
   <span id="purpose" aria-hidden="true"></span>
   <p>経営課題と事業価値から、投資の目的、業務要求、システム化する範囲を整理します。</p>
-  <VisualFigure id="planning-fields" />
-  <VisualFigure id="planning-method" />
   {groups.map(group => <section aria-labelledby={group.id}>
     <h2 id={group.id}>{group.title}</h2>
     <p>{group.summary}</p>

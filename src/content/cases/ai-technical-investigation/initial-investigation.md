@@ -6,7 +6,7 @@ kind: case
 section: cases
 status: published
 published_at: "2026-10-29"
-last_updated: "2026-12-03"
+last_updated: "2026-11-26"
 updated_at: "2026-10-29"
 entry_points:
   - ai
@@ -56,9 +56,6 @@ Copilotは、Bの終了処理における排他制御の扱いを問題として
 修正は実施されたが、対象のクラッシュは解消しなかった。**実在するバグの発見・修正と、当初のクラッシュの解決は別の成果だった。** 私は、Bの不備だけで対象のクラッシュを説明する仮説を維持せず、残る現象について追加調査が必要だと判断した。
 
 この結果から、B全体に問題がないと証明されたわけではない。今回直した不備が、残存するクラッシュの直接原因とは確認できなかったということである。修正箇所が妥当であることだけで障害を解決済みとせず、対象現象の再評価を判断の基準にした。
-
-<figure class="diagram diagram-static" data-visual-enrichment="case-investigation-retest"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-investigation-retest-mobile-light.svg" width="320" height="426"><img class="diagram-light" src="/assets/visual-enrichment/case-investigation-retest-desktop-light.svg" width="800" height="300" alt="Bの不備は実在し修正されたが、対象クラッシュは残った。この不備だけでクラッシュを説明する仮説を維持せず、追加調査へ進んだ。B全体が無欠陥と分かったわけではない。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-investigation-retest-mobile-dark.svg" width="320" height="426"><img class="diagram-dark" src="/assets/visual-enrichment/case-investigation-retest-desktop-dark.svg" width="800" height="300" alt="Bの不備は実在し修正されたが、対象クラッシュは残った。この不備だけでクラッシュを説明する仮説を維持せず、追加調査へ進んだ。B全体が無欠陥と分かったわけではない。" loading="lazy" decoding="async"></picture><figcaption>不備の修正後も、対象の現象を確かめる</figcaption></figure>
-
 
 ## 実行時の証拠を集め、引き継ぎ情報を作った
 

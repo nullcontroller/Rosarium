@@ -5,7 +5,7 @@ title: 01. AIに仕事を任せても、責任は消えない
 kind: principle
 section: foundations
 status: published
-last_updated: "2026-12-03"
+last_updated: "2026-10-08"
 entry_points:
   - ai
   - dx
@@ -169,9 +169,6 @@ HITLとは、人間を置くことではありません。
 人間へ戻す場合は、確認者が判断できる根拠と時間、承認・差し戻しの権限を確保します。影響別の確認方式や移管条件は[AI出力の責任境界とHITL](/evaluation-hitl/responsibility-and-hitl/)で詳しく扱っています。
 
 確認工程にもコストがあるため、その負担を含めて業務全体の効果を評価する必要があります。
-
-<figure class="diagram diagram-static" data-visual-enrichment="system-return-to-human"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-return-to-human-mobile-light.svg" width="320" height="395"><img class="diagram-light" src="/assets/visual-enrichment/system-return-to-human-desktop-light.svg" width="800" height="460" alt="人間へ確認を依頼するときは、担当者だけでなく根拠、時間、承認と差し戻しの権限を確保する。確認負担も業務全体の評価へ含める。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-return-to-human-mobile-dark.svg" width="320" height="395"><img class="diagram-dark" src="/assets/visual-enrichment/system-return-to-human-desktop-dark.svg" width="800" height="460" alt="人間へ確認を依頼するときは、担当者だけでなく根拠、時間、承認と差し戻しの権限を確保する。確認負担も業務全体の評価へ含める。" loading="lazy" decoding="async"></picture><figcaption>戻す先に、判断できる条件を用意する</figcaption></figure>
-
 
 ### AI・人間・既存システムを一つの系として設計する
 

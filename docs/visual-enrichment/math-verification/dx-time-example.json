@@ -1,9 +1,0 @@
-{
-  "type": "illustrative source assumption, not measured outcome",
-  "beforeHours": 10,
-  "afterHours": 2,
-  "differenceHours": 8,
-  "remainingRatio": "1/5",
-  "verifiedUsing": "Python fractions.Fraction",
-  "allocationOfDifference": "not inferred"
-}

@@ -6,7 +6,7 @@ title: 生成AI / RAGによる顧客サポートDX
 kind: case
 section: cases
 status: published
-last_updated: "2026-12-03"
+last_updated: "2026-11-27"
 entry_points:
   - ai
   - dx
@@ -45,9 +45,6 @@ cover_alt: 顧客問い合わせから参照資料の検索、RAG、生成AI、�
 
 生成AIの追加質問とRAGを組み合わせました。ただし、意味が近い文書を取得できることと、顧客へ自動回答してよいことは別です。対象製品・版数・利用環境を管理するRAG管理システムを新規設計・構築しました。原本文書、検索用データ、顧客向けQAの責務を分け、検索対象制御と回答許可を独立させる方式です。
 
-<figure class="diagram diagram-static" data-visual-enrichment="case-support-book"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-support-book-mobile-light.svg" width="320" height="530"><img class="diagram-light" src="/assets/visual-enrichment/case-support-book-desktop-light.svg" width="800" height="300" alt="生成AIの追加質問とRAGに、対象製品・版数・環境を管理するRAG管理システムを組み合わせた事例。原本、検索用データ、QAの責務を分け、PoCで確認した。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-support-book-mobile-dark.svg" width="320" height="530"><img class="diagram-dark" src="/assets/visual-enrichment/case-support-book-desktop-dark.svg" width="800" height="300" alt="生成AIの追加質問とRAGに、対象製品・版数・環境を管理するRAG管理システムを組み合わせた事例。原本、検索用データ、QAの責務を分け、PoCで確認した。" loading="lazy" decoding="async"></picture><figcaption>問いの確認から、使える根拠と回答許可を設計する</figcaption></figure>
-
-
 <a id="シナリオの評価と効果試算" aria-hidden="true"></a>
 
 <a id="評価の見積もりと効果試算" aria-hidden="true"></a>
@@ -57,9 +54,6 @@ cover_alt: 顧客問い合わせから参照資料の検索、RAG、生成AI、�
 第1回PoCの回答正答率72％から、RAG管理システムとメタデータによる検索対象制御を導入した第2回PoCで96％へ改善し、目標を達成しました。改善幅は24パーセントポイントです。残る4％は、自動回答できる問い合わせを保守的に有人へ回したケースです。誤った回答の提示ではなく、今回は追加改善を行っていません。検索文書だけの適合率や本番成果とは区別します。
 
 月720件は実測の問い合わせ件数です。この720件を顧客自身で解決できると想定すると、対応工数は月400時間から280時間へ減る計算です。自己解決件数や削減後工数の実測ではなく、資料整備や保守などの増加工数は含みません。
-
-<figure class="diagram diagram-static" data-visual-enrichment="case-support-measured-estimated"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-support-measured-estimated-mobile-light.svg" width="320" height="515"><img class="diagram-light" src="/assets/visual-enrichment/case-support-measured-estimated-desktop-light.svg" width="800" height="300" alt="回答正答率72％から96％はPoC報告値。問い合わせ月720件は実測件数だが、すべて自己解決すると仮定した月400時間から280時間は効果試算。本番の自己解決率や総工数削減の実測ではない。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-support-measured-estimated-mobile-dark.svg" width="320" height="515"><img class="diagram-dark" src="/assets/visual-enrichment/case-support-measured-estimated-desktop-dark.svg" width="800" height="300" alt="回答正答率72％から96％はPoC報告値。問い合わせ月720件は実測件数だが、すべて自己解決すると仮定した月400時間から280時間は効果試算。本番の自己解決率や総工数削減の実測ではない。" loading="lazy" decoding="async"></picture><figcaption>観測した値と、条件を置いた試算を分ける</figcaption></figure>
-
 
 ## 詳細の読み方
 

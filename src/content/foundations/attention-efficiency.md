@@ -9,7 +9,7 @@ status: published
 public: true
 lifecycle: active
 published_at: "2026-11-26"
-last_updated: "2026-12-03"
+last_updated: "2026-11-27"
 tags: [数理基礎, 第1段階]
 ---
 
@@ -64,9 +64,6 @@ $$
 上の集計を複数行・複数Keyのブロックへ拡張し、GPU内部の高速メモリに置いたブロックを再利用するのがFlashAttentionを理解する入口である。巨大なスコア行列を外部メモリへ書いてから読み直す代わりに、ブロックを計算して出力統計へ合流させる。
 
 FlashAttention原論文§3.1、Algorithm 1の要点は、密なAttentionの結果を近似せずにIOを減らすことである。密な行列積のFLOPsが線形になるという主張ではない。逆伝播では中間結果を再計算する設計もあり、計算を増やして転送と保存を減らすトレードオフがある。
-
-<figure class="diagram diagram-static" data-visual-enrichment="math-attention-tiles"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/math-attention-tiles-mobile-light.svg" width="320" height="620"><img class="diagram-light" src="/assets/visual-enrichment/math-attention-tiles-desktop-light.svg" width="800" height="380" alt="8×8の升目は説明用の配置であり、実モデルの系列長ではない。大きな中間行列を外部メモリへ書き戻す方式と、小さいブロックを高速メモリで再利用する方式を対比する。密なAttentionのFLOPsが線形になるという意味ではない。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/math-attention-tiles-mobile-dark.svg" width="320" height="620"><img class="diagram-dark" src="/assets/visual-enrichment/math-attention-tiles-desktop-dark.svg" width="800" height="380" alt="8×8の升目は説明用の配置であり、実モデルの系列長ではない。大きな中間行列を外部メモリへ書き戻す方式と、小さいブロックを高速メモリで再利用する方式を対比する。密なAttentionのFLOPsが線形になるという意味ではない。" loading="lazy" decoding="async"></picture><figcaption>中間行列を丸ごと保存せず、ブロックを使う</figcaption></figure>
-
 
 ### 同じ「節約」でも保証が異なる
 

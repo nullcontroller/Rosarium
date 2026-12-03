@@ -1,4 +1,3 @@
-import { historicalManuscript } from "./visual-revision-test-support.mjs";
 import { compatibilityFor } from "../src/data/compatibility-urls.mjs";
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -6,7 +5,7 @@ import fs from 'node:fs';
 import {caseDiagrams} from '../src/data/case-diagrams.ts';
 import YAML from 'yaml';
 const root='src/content/cases/customer-support-ai-dx';
-const read=(name='')=>historicalManuscript(`cases/customer-support-ai-dx${name?'/'+name:''}`);
+const read=(name='')=>fs.readFileSync(`${root}${name?'/'+name:''}.md`,'utf8');
 const body=name=>read(name).split('---').slice(2).join('---');
 const rows=text=>text.split(/\r?\n/).filter(x=>x.startsWith('|')).map(x=>x.split('|').slice(1,-1).map(c=>c.replaceAll('**','').replace(/<[^>]+>/g,'').trim()));
 const names=['executive-summary','why-ai','responsibility-boundary','poc-evaluation','human-handoff','customer-experience','poc-effect-evaluation','knowledge-design','stopping-conditions','poc-metadata-improvement','design-principles'];

@@ -6,7 +6,7 @@ title: Instruction・Knowledge・Evidenceの責務分離
 kind: guide
 section: knowledge-context
 status: published
-last_updated: "2026-12-03"
+last_updated: "2026-10-04"
 tags:
   - knowledge-context
 published_at: "2026-09-23"
@@ -148,12 +148,6 @@ $$
 といった問題があり得ます。
 
 Retrieved Evidenceは「真実」ではなく、**回答時に利用する根拠候補**です。
-
-<figure class="diagram diagram-static" data-visual-enrichment="system-context-roles"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-context-roles-mobile-light.svg" width="320" height="515"><img class="diagram-light" src="/assets/visual-enrichment/system-context-roles-desktop-light.svg" width="800" height="300" alt="Instructionは仕事と振る舞い、Canonical Knowledgeは正式に管理する知識、Retrieved Evidenceは今回取得した根拠候補という責務を区別する。取得候補はそのまま真実にはならない。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-context-roles-mobile-dark.svg" width="320" height="515"><img class="diagram-dark" src="/assets/visual-enrichment/system-context-roles-desktop-dark.svg" width="800" height="300" alt="Instructionは仕事と振る舞い、Canonical Knowledgeは正式に管理する知識、Retrieved Evidenceは今回取得した根拠候補という責務を区別する。取得候補はそのまま真実にはならない。" loading="lazy" decoding="async"></picture><figcaption>指示・正本知識・今回の根拠を区別する</figcaption></figure>
-
-<figure class="diagram diagram-static" data-visual-enrichment="system-retrieved-evidence"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-retrieved-evidence-mobile-light.svg" width="320" height="426"><img class="diagram-light" src="/assets/visual-enrichment/system-retrieved-evidence-desktop-light.svg" width="800" height="300" alt="RAGは今回の入力に応じて根拠候補を取得し、生成へ渡す仕組み。古さ、欠落、矛盾、対象違いを確認する必要があり、情報の種類そのものではない。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-retrieved-evidence-mobile-dark.svg" width="320" height="426"><img class="diagram-dark" src="/assets/visual-enrichment/system-retrieved-evidence-desktop-dark.svg" width="800" height="300" alt="RAGは今回の入力に応じて根拠候補を取得し、生成へ渡す仕組み。古さ、欠落、矛盾、対象違いを確認する必要があり、情報の種類そのものではない。" loading="lazy" decoding="async"></picture><figcaption>問いに応じた候補を、生成の条件へ渡す</figcaption></figure>
-
-
 
 ---
 

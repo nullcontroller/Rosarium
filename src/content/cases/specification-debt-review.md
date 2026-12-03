@@ -6,7 +6,7 @@ kind: case
 section: cases
 status: published
 lifecycle: active
-last_updated: "2026-12-03"
+last_updated: "2026-11-26"
 updated_at: "2026-11-26"
 update_type: revised
 published_at: "2026-10-07"
@@ -29,9 +29,6 @@ tags: [ドキュメントの負債, コンテキスト設計, HITL, 保守開発
 当初は、WordからMarkdownへの変換によって情報欠落、表崩れ、参照切れ、記述差異が発生していないかを確認することが目的だった。
 
 しかし、変換が正確でも、元の説明が現在の実装と一致しているとは限らない。変換結果の確認に加え、仕様書の内容を現在の実装と照合する必要があった。
-
-<figure class="diagram diagram-static" data-visual-enrichment="case-specification-two-checks"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-specification-two-checks-mobile-light.svg" width="320" height="375"><img class="diagram-light" src="/assets/visual-enrichment/case-specification-two-checks-desktop-light.svg" width="800" height="300" alt="WordからMarkdownへの変換で欠落・表崩れ・参照切れ・記述差異を確認することと、元の説明が現行実装に合うかを確認することは別。変換できただけで現行仕様の正しさを確定しない。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-specification-two-checks-mobile-dark.svg" width="320" height="375"><img class="diagram-dark" src="/assets/visual-enrichment/case-specification-two-checks-desktop-dark.svg" width="800" height="300" alt="WordからMarkdownへの変換で欠落・表崩れ・参照切れ・記述差異を確認することと、元の説明が現行実装に合うかを確認することは別。変換できただけで現行仕様の正しさを確定しない。" loading="lazy" decoding="async"></picture><figcaption>変換の正確さと、現行実装への適合を分ける</figcaption></figure>
-
 
 ## 68ファイル・約3万文字・68ページを照合する難しさ
 

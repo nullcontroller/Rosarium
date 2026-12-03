@@ -6,7 +6,7 @@ title: "QAチャットの回答・停止・移管設計"
 kind: guide
 section: knowledge-context
 status: published
-last_updated: "2026-12-03"
+last_updated: "2026-11-27"
 tags:
   - knowledge-context
 published_at: "2026-09-23"
@@ -199,9 +199,6 @@ $$
 ただし、検証器や権限制御にもバグ、設定漏れ、迂回経路があり得ます。
 
 この式は「外部制御を置けば絶対安全」という意味ではなく、失敗箇所を分けて測るための説明モデルです。
-
-<figure class="diagram diagram-static" data-visual-enrichment="system-rule-gates"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-rule-gates-mobile-light.svg" width="320" height="426"><img class="diagram-light" src="/assets/visual-enrichment/system-rule-gates-desktop-light.svg" width="800" height="300" alt="適用できる現行規則を選ぶこと、生成候補が規則へ適合すること、不適合を実行前に遮断することを別の制御点とする。各制御にも不備や迂回の可能性がある。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-rule-gates-mobile-dark.svg" width="320" height="426"><img class="diagram-dark" src="/assets/visual-enrichment/system-rule-gates-desktop-dark.svg" width="800" height="300" alt="適用できる現行規則を選ぶこと、生成候補が規則へ適合すること、不適合を実行前に遮断することを別の制御点とする。各制御にも不備や迂回の可能性がある。" loading="lazy" decoding="async"></picture><figcaption>正しい規則の取得と、候補・実行の制御を分ける</figcaption></figure>
-
 
 ---
 

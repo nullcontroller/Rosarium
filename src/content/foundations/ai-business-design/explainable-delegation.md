@@ -5,7 +5,7 @@ title: 04. AIに任せない条件を、先に決める
 kind: principle
 section: foundations
 status: published
-last_updated: "2026-12-03"
+last_updated: "2026-10-08"
 entry_points:
   - ai
   - dx
@@ -123,9 +123,6 @@ AI自身へ理由を聞けば、もっともらしい説明を返すことがあ
 
 採用理由を説明できることと、誤りを訂正して影響へ対応できることの両方が必要です。工程ごとの承認・是正責任は[AI出力の責任境界とHITL](/evaluation-hitl/responsibility-and-hitl/)で扱っています。
 
-<figure class="diagram diagram-static" data-visual-enrichment="system-explain-and-recover"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-explain-and-recover-mobile-light.svg" width="320" height="375"><img class="diagram-light" src="/assets/visual-enrichment/system-explain-and-recover-desktop-light.svg" width="800" height="300" alt="採用理由を説明できる責任と、誤りを訂正して影響へ対応できる責任を分けて確認する。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-explain-and-recover-mobile-dark.svg" width="320" height="375"><img class="diagram-dark" src="/assets/visual-enrichment/system-explain-and-recover-desktop-dark.svg" width="800" height="300" alt="採用理由を説明できる責任と、誤りを訂正して影響へ対応できる責任を分けて確認する。" loading="lazy" decoding="async"></picture><figcaption>採用理由と、誤りへの対応を持つ</figcaption></figure>
-
-
 ---
 
 ### 仕事によって、必要な説明の深さは異なる
@@ -222,9 +219,6 @@ AIを導入するときは、何を自動化できるかに注目しがちです
 停止することは、AIの失敗ではありません。
 
 説明できない判断を業務へ流さないために、あらかじめ設計された動作です。
-
-<figure class="diagram diagram-static" data-visual-enrichment="system-stop-conditions"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-stop-conditions-mobile-light.svg" width="320" height="515"><img class="diagram-light" src="/assets/visual-enrichment/system-stop-conditions-desktop-light.svg" width="800" height="300" alt="根拠、対象固有の情報、影響、説明と訂正担当などが不足する場合には、推測で確定せず追加情報、人間への確認、中止を選ぶ。本文の停止条件を示す。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-stop-conditions-mobile-dark.svg" width="320" height="515"><img class="diagram-dark" src="/assets/visual-enrichment/system-stop-conditions-desktop-dark.svg" width="800" height="300" alt="根拠、対象固有の情報、影響、説明と訂正担当などが不足する場合には、推測で確定せず追加情報、人間への確認、中止を選ぶ。本文の停止条件を示す。" loading="lazy" decoding="async"></picture><figcaption>条件がそろわないときは、続行を選び直す</figcaption></figure>
-
 
 ---
 

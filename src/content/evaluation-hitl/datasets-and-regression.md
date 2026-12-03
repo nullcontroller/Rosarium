@@ -6,7 +6,7 @@ title: AI評価データセットと回帰評価設計
 kind: guide
 section: evaluation-hitl
 status: published
-last_updated: "2026-12-03"
+last_updated: "2026-09-28"
 tags:
   - evaluation-hitl
 published_at: "2026-09-23"
@@ -71,9 +71,6 @@ AIを評価するには、こうした質問と期待する動作を集めた評
 | 由来 | 実際の問い合わせ、事故、設計上の想定など |
 
 正しい文章を一つに固定できない場合もある。そのときは、一字一句の一致ではなく、必要な内容と禁止内容を決める。
-
-<figure class="diagram diagram-static" data-visual-enrichment="system-evaluation-case"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-evaluation-case-mobile-light.svg" width="320" height="395"><img class="diagram-light" src="/assets/visual-enrichment/system-evaluation-case-desktop-light.svg" width="800" height="460" alt="評価データには入力、前提、期待動作、必須・禁止内容、重要度、由来を含める。模範回答の文字列一致だけに評価を限定しない。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-evaluation-case-mobile-dark.svg" width="320" height="395"><img class="diagram-dark" src="/assets/visual-enrichment/system-evaluation-case-desktop-dark.svg" width="800" height="460" alt="評価データには入力、前提、期待動作、必須・禁止内容、重要度、由来を含める。模範回答の文字列一致だけに評価を限定しない。" loading="lazy" decoding="async"></picture><figcaption>入力だけでなく、期待と禁止を記録する</figcaption></figure>
-
 
 ---
 
@@ -164,9 +161,6 @@ AIが担当しない質問である。無理に答えず、適切な窓口へ案
 - 費用
 
 一つの点数へまとめすぎると、どこが良くなり、どこが悪くなったか見えなくなる。
-
-<figure class="diagram diagram-static" data-visual-enrichment="system-regression-comparison"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-regression-comparison-mobile-light.svg" width="320" height="515"><img class="diagram-light" src="/assets/visual-enrichment/system-regression-comparison-desktop-light.svg" width="800" height="300" alt="変更前後へ同じ評価データを適用し、正しさ、根拠、拒否と移管、安全性、待ち時間、費用を比較する。単一の総合点で悪化を隠さない。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-regression-comparison-mobile-dark.svg" width="320" height="515"><img class="diagram-dark" src="/assets/visual-enrichment/system-regression-comparison-desktop-dark.svg" width="800" height="300" alt="変更前後へ同じ評価データを適用し、正しさ、根拠、拒否と移管、安全性、待ち時間、費用を比較する。単一の総合点で悪化を隠さない。" loading="lazy" decoding="async"></picture><figcaption>同じ評価データで、新旧を比べる</figcaption></figure>
-
 
 ---
 

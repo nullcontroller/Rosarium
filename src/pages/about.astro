@@ -1,6 +1,5 @@
 ---
 import Site from "../layouts/Site.astro";
-import VisualFigure from "../components/VisualFigure.astro";
 import PageHeader from "../components/PageHeader.astro";
 import { archiveTitle } from "../lib/archive";
 import { url, staticLastUpdatedForPath } from "../lib/site";
@@ -29,7 +28,6 @@ import { url, staticLastUpdatedForPath } from "../lib/site";
       担当経験はCareer、実務での判断と成果はCase、判断を支える原則は技術記事で確認できます。実務事例、仮想設計ケーススタディ、研究・考察を区別して掲載しています。
     </p>
     <p><a href={url("career")}>担当経験と職務の強みを見る</a> · <a href={url("cases")}>実務成果と設計事例を見る</a></p>
-    <VisualFigure id="about-knowledge" />
     <h2>制作した背景と、知識を公開する理由</h2>
     <p>
       学習と実務の両方から、仕事やシステムの課題を捉え、適切な手段を選ぶ判断を考えています。
@@ -82,7 +80,6 @@ import { url, staticLastUpdatedForPath } from "../lib/site";
       <li><a href={url("practices")}>実践知</a>：業務・組織・開発への適用を考える。</li>
     </ol>
     <p>確率・分布・数式を深掘りするときは<a href={url("ai-mathematics")}>数学</a>を、専門領域を横断する論考は<a href={url("essays")}>考察の一覧</a>を参照できます。各領域の役割や関係は<a href={url("sitemap")}>サイトマップ</a>に整理しています。</p>
-    <VisualFigure id="about-reading" />
     <h2>複雑な構造を可視化して伝える</h2>
     <p>AI・Knowledge・人間の判断・既存システム・Feedback Loopの関係は、文章だけでは把握しにくいことがあります。事例では、文章と図、必要なinteractionを組み合わせ、処理の流れと責任の境界を辿れるようにします。</p>
     <p>図は装飾として増やすのではなく、設計判断を理解するために使います。操作しなくても主要な構造が読める説明を残し、動きや選択によって詳細を確かめられる形を目指します。</p>

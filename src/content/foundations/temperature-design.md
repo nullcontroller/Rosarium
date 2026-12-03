@@ -6,7 +6,7 @@ title: "Temperatureの数理原理"
 kind: principle
 section: foundations
 status: published
-last_updated: "2026-12-03"
+last_updated: "2026-11-27"
 tags:
   - foundations
 published_at: "2026-09-23"
@@ -96,9 +96,6 @@ softmax後の確率は、およそ次のようになります。
 
 変わったのは、下位候補が実際に選ばれる余地です。
 
-<figure class="diagram diagram-static" data-visual-enrichment="temperature-bars"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/temperature-bars-mobile-light.svg" width="320" height="850"><img class="diagram-light" src="/assets/visual-enrichment/temperature-bars-desktop-light.svg" width="880" height="335" alt="本文の人工logit z=(2,1,0)を固定した確率。Temperature0.5、1、2を比較。候補の順位は同じまま確率差が変わる。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/temperature-bars-mobile-dark.svg" width="320" height="850"><img class="diagram-dark" src="/assets/visual-enrichment/temperature-bars-desktop-dark.svg" width="880" height="335" alt="本文の人工logit z=(2,1,0)を固定した確率。Temperature0.5、1、2を比較。候補の順位は同じまま確率差が変わる。" loading="lazy" decoding="async"></picture><figcaption>同じスコアから、異なる確率分布へ</figcaption></figure>
-
-
 ---
 
 ### エントロピーで分布の広がりを見る
@@ -165,9 +162,6 @@ $$
   <img class="diagram-dark" src="/diagrams/math-phase-one/temperature-dark.svg" alt="固定logitから分布を作り、平均と分散を通じてエントロピーの微分を導く" width="480" height="480" loading="lazy" />
   <figcaption>図1 固定logitでの温度とエントロピー。固定logitから分布を作り、平均と分散を通じてエントロピーの微分を導く。式との対応を示す模式図であり、実測したモデル性能ではない。</figcaption>
 </figure>
-
-<figure class="diagram diagram-static" data-visual-enrichment="temperature-entropy"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/temperature-entropy-mobile-light.svg" width="320" height="420"><img class="diagram-light" src="/assets/visual-enrichment/temperature-entropy-desktop-light.svg" width="880" height="420" alt="本文と同じ有限固定logitと正のTを使う。自然対数でH=-Σp log p。T=0.2から3の計算値を描く。知識量や回答の正しさのグラフではない。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/temperature-entropy-mobile-dark.svg" width="320" height="420"><img class="diagram-dark" src="/assets/visual-enrichment/temperature-entropy-desktop-dark.svg" width="880" height="420" alt="本文と同じ有限固定logitと正のTを使う。自然対数でH=-Σp log p。T=0.2から3の計算値を描く。知識量や回答の正しさのグラフではない。" loading="lazy" decoding="async"></picture><figcaption>分布の広がりをエントロピーで見る</figcaption></figure>
-
 
 ### 文章全体では、小さな差が連鎖する
 

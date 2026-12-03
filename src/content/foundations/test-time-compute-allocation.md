@@ -9,7 +9,7 @@ status: published
 public: true
 lifecycle: active
 published_at: "2026-11-26"
-last_updated: "2026-12-03"
+last_updated: "2026-11-27"
 tags: [数理基礎, 第1段階]
 ---
 
@@ -51,9 +51,6 @@ P_{\mathrm{oracle}}(k+1)-P_{\mathrm{oracle}}(k)=p(1-p)^k
 $$
 
 となる。この単純モデルでは増分が減る。同じ式から、一定の追加生成が常に検証より有利とは結論しない。$p$ 自体が長さや探索に依存すれば比較対象が変わる。
-
-<figure class="diagram diagram-static" data-visual-enrichment="math-oracle-and-selection"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/math-oracle-and-selection-mobile-light.svg" width="320" height="520"><img class="diagram-light" src="/assets/visual-enrichment/math-oracle-and-selection-desktop-light.svg" width="800" height="520" alt="独立同分布で候補単体の成功確率p=0.2、成功候補がある条件での選択成功率s=0.6を固定した説明モデル。実線は候補内成功、破線は選択後成功。実測の検証器性能ではない。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/math-oracle-and-selection-mobile-dark.svg" width="320" height="520"><img class="diagram-dark" src="/assets/visual-enrichment/math-oracle-and-selection-desktop-dark.svg" width="800" height="520" alt="独立同分布で候補単体の成功確率p=0.2、成功候補がある条件での選択成功率s=0.6を固定した説明モデル。実線は候補内成功、破線は選択後成功。実測の検証器性能ではない。" loading="lazy" decoding="async"></picture><figcaption>候補中に正解があることと、選べることを分ける</figcaption></figure>
-
 
 ### 検証器が選んだ後を評価する
 

@@ -6,7 +6,7 @@ title: AI出力の責任境界とHITL
 kind: guide
 section: evaluation-hitl
 status: published
-last_updated: "2026-12-03"
+last_updated: "2026-10-08"
 entry_points:
   - ai
   - dx
@@ -137,9 +137,6 @@ $$
 | 実行権限 | 誰または何が外部へ作用できるか |
 | 記録・監査 | 入力、根拠、判断、実行結果をどう残すか |
 | 最終責任 | 誰が説明、是正、再発防止を担うか |
-
-<figure class="diagram diagram-static" data-visual-enrichment="system-responsibility-gap"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-responsibility-gap-mobile-light.svg" width="320" height="530"><img class="diagram-light" src="/assets/visual-enrichment/system-responsibility-gap-desktop-light.svg" width="800" height="300" alt="AIによる生成・入力だけを工程へ置くと、人間が担っていた異常検知、修正、承認、実行、説明の担当が消えることがある。それぞれの判断主体と権限を定義する。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-responsibility-gap-mobile-dark.svg" width="320" height="530"><img class="diagram-dark" src="/assets/visual-enrichment/system-responsibility-gap-desktop-dark.svg" width="800" height="300" alt="AIによる生成・入力だけを工程へ置くと、人間が担っていた異常検知、修正、承認、実行、説明の担当が消えることがある。それぞれの判断主体と権限を定義する。" loading="lazy" decoding="async"></picture><figcaption>生成を置き換えても、確認と確定は残る</figcaption></figure>
-
 
 ---
 

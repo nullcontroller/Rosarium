@@ -21,15 +21,8 @@ for(const domain of ["planning","dx","system-design","ai"]){
 }
 assert.equal(guide.find("figure[aria-labelledby=relationship-caption]").length,1);
 assert.equal(guide.find("#relationship-caption").length,1);
-// Check the same relationship contract across the external SVG and its caption.
-// The former pair/feedback classes described the old HTML drawing's layout.
-const relationship=guide.find("figure[aria-labelledby=relationship-caption]");
-assert(relationship.find("figcaption").text().includes("相互に整合"));
-assert(relationship.find("figcaption").text().includes("構想"));
-const svgSource=relationship.find("img").first().attr("src");
-assert(svgSource && svgSource.endsWith(".svg"));
-const visual=load(fs.readFileSync(path.join("public",svgSource),"utf8"),{xmlMode:true});
-for(const domain of ["planning","dx","system-design","ai"])assert(visual("text").text().includes(domainLabels[domain]),`SVG must retain ${domain}`);
+assert(guide.find(".relationship-pair").text().includes("相互に整合"));
+assert(guide.find(".relationship-feedback").text().includes("構想"));
 assert(guide.find("#cross-domain-cases").parent().text().includes("仮想"));
 for(const el of links){const href=$(el).attr("href");const target=path.join(root,href,"index.html");assert(fs.existsSync(target),href);const page=load(fs.readFileSync(target,"utf8"));assert.equal(page('meta[http-equiv="refresh"]').length,0,href);assert.equal(new URL(page('link[rel="canonical"]').attr('href')).pathname,href);}
 assert.deepEqual($(".breadcrumb [data-breadcrumb-item]").map((_,el)=>$(el).text()).get(),["庭","サイトマップ"]);

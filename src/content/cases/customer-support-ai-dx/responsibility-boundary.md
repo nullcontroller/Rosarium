@@ -5,7 +5,7 @@ title: 03. 何をAIに任せ、何を人間に残したか
 kind: case
 section: cases
 status: published
-last_updated: "2026-12-03"
+last_updated: "2026-11-24"
 entry_points: [ai, dx]
 primaryCategory: business-transformation
 secondaryCategories: [system-transformation]
@@ -53,9 +53,6 @@ order: 3
 
 **AIの自動回答対象は1とし、2と3は人間が担当します。** 判断の具体的な範囲は[第02章の問い合わせ分類](/cases/customer-support-ai-dx/why-ai/#問い合わせ三分類と工数構造)で定めます。 自動化率を上げるために専門判断までAIへ任せる構想にはしません。
 
-<figure class="diagram diagram-static" data-visual-enrichment="case-support-automation-boundary"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-support-automation-boundary-mobile-light.svg" width="320" height="515"><img class="diagram-light" src="/assets/visual-enrichment/case-support-automation-boundary-desktop-light.svg" width="800" height="300" alt="定型で自動回答条件を満たす案件だけをQAの自動回答対象とする。根拠があっても専門判断が必要な案件、根拠不足で追加調査が必要な案件は人間へ渡す。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-support-automation-boundary-mobile-dark.svg" width="320" height="515"><img class="diagram-dark" src="/assets/visual-enrichment/case-support-automation-boundary-desktop-dark.svg" width="800" height="300" alt="定型で自動回答条件を満たす案件だけをQAの自動回答対象とする。根拠があっても専門判断が必要な案件、根拠不足で追加調査が必要な案件は人間へ渡す。" loading="lazy" decoding="async"></picture><figcaption>自動回答できる条件と、人が判断する条件を分ける</figcaption></figure>
-
-
 <span id="responsibility-boundary"></span>
 
 ## AI・QAシステム、人間、知識基盤の役割
@@ -67,9 +64,6 @@ order: 3
 - 顧客向けWeb QAと、生成AIによる追加質問。
 - 製品仕様書・FAQ・障害情報の検索対象への登録、ベクトル検索、RAGによる回答生成。
 - 自動回答できない場合に、問い合わせと調査情報を担当者へ引き継ぐ経路。
-
-<figure class="diagram diagram-static" data-visual-enrichment="case-support-responsibilities"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-support-responsibilities-mobile-light.svg" width="320" height="515"><img class="diagram-light" src="/assets/visual-enrichment/case-support-responsibilities-desktop-light.svg" width="800" height="300" alt="第1回PoC前の初期構想における分担。AI・QAは質問・検索・候補生成、担当者は適用や採否と追加調査、製品資料は外部根拠という役割。判定の十分性は開発後の評価対象。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-support-responsibilities-mobile-dark.svg" width="320" height="515"><img class="diagram-dark" src="/assets/visual-enrichment/case-support-responsibilities-desktop-dark.svg" width="800" height="300" alt="第1回PoC前の初期構想における分担。AI・QAは質問・検索・候補生成、担当者は適用や採否と追加調査、製品資料は外部根拠という役割。判定の十分性は開発後の評価対象。" loading="lazy" decoding="async"></picture><figcaption>候補を作る機能と、専門判断を担う人を分ける</figcaption></figure>
-
 
 ## 問い合わせごとに回答の責任を分ける
 

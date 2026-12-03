@@ -6,7 +6,7 @@ title: コード生成AIの評価と採用設計
 kind: guide
 section: evaluation-hitl
 status: published
-last_updated: "2026-12-03"
+last_updated: "2026-10-04"
 tags:
   - evaluation-hitl
 published_at: "2026-09-23"
@@ -200,9 +200,6 @@ $$
 また、保守性のように完全な二値へ落とし込めない条件もあります。
 
 したがって、実務では観測可能な検証結果から、受入可能性を推定します。
-
-<figure class="diagram diagram-static" data-visual-enrichment="system-code-acceptance"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-code-acceptance-mobile-light.svg" width="320" height="577"><img class="diagram-light" src="/assets/visual-enrichment/system-code-acceptance-desktop-light.svg" width="800" height="500" alt="受入集合は構文、ビルド、テスト、仕様、セキュリティ、互換性、保守性の条件の共通部分として説明される。観測できる検証だけで完全な正しさを証明するという意味ではない。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-code-acceptance-mobile-dark.svg" width="320" height="577"><img class="diagram-dark" src="/assets/visual-enrichment/system-code-acceptance-desktop-dark.svg" width="800" height="500" alt="受入集合は構文、ビルド、テスト、仕様、セキュリティ、互換性、保守性の条件の共通部分として説明される。観測できる検証だけで完全な正しさを証明するという意味ではない。" loading="lazy" decoding="async"></picture><figcaption>採用には、複数の条件を合わせて確認する</figcaption></figure>
-
 
 ---
 

@@ -6,7 +6,7 @@ title: ハルシネーションの多層制御設計
 kind: principle
 section: foundations
 status: published
-last_updated: "2026-12-03"
+last_updated: "2026-10-08"
 tags:
   - foundations
 published_at: "2026-09-23"
@@ -81,9 +81,6 @@ $$
 3. 未検出の誤答がそのまま使われないようにする
 
 生成前の対策だけで、すべてを解決する必要はありません。
-
-<figure class="diagram diagram-static" data-visual-enrichment="system-error-and-impact"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-error-and-impact-mobile-light.svg" width="320" height="515"><img class="diagram-light" src="/assets/visual-enrichment/system-error-and-impact-desktop-light.svg" width="800" height="300" alt="誤答の生成を抑える対策と、検出・不採用によって後続の作用を抑える対策を区別する。制御が存在するだけで安全性が保証されるわけではない。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-error-and-impact-mobile-dark.svg" width="320" height="515"><img class="diagram-dark" src="/assets/visual-enrichment/system-error-and-impact-desktop-dark.svg" width="800" height="300" alt="誤答の生成を抑える対策と、検出・不採用によって後続の作用を抑える対策を区別する。制御が存在するだけで安全性が保証されるわけではない。" loading="lazy" decoding="async"></picture><figcaption>誤答ができることと、業務へ流れることを分ける</figcaption></figure>
-
 
 ---
 
@@ -354,9 +351,6 @@ $$
 この設計では、モデルへ完全な正答を期待していません。
 
 各段階で失敗を検知し、誤答がそのまま業務へ流れる確率を下げています。
-
-<figure class="diagram diagram-static" data-visual-enrichment="system-layered-qa"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-layered-qa-mobile-light.svg" width="320" height="530"><img class="diagram-light" src="/assets/visual-enrichment/system-layered-qa-desktop-light.svg" width="800" height="300" alt="対象情報が不足すれば追加質問し、権限内の文書を検索し、根拠がなければ回答せず、主張の支持を検査する。必要に応じて削除・移管・承認へ進む設計例。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-layered-qa-mobile-dark.svg" width="320" height="530"><img class="diagram-dark" src="/assets/visual-enrichment/system-layered-qa-desktop-dark.svg" width="800" height="300" alt="対象情報が不足すれば追加質問し、権限内の文書を検索し、根拠がなければ回答せず、主張の支持を検査する。必要に応じて削除・移管・承認へ進む設計例。" loading="lazy" decoding="async"></picture><figcaption>不足や未支持の主張を、工程ごとに止める</figcaption></figure>
-
 
 ---
 

@@ -5,7 +5,7 @@ title: 02. AI導入は効率化とは限らない
 kind: principle
 section: foundations
 status: published
-last_updated: "2026-12-03"
+last_updated: "2026-10-08"
 entry_points:
   - ai
   - dx
@@ -62,9 +62,6 @@ Markdownは、AIとの情報交換や要件の構造化、中間成果物とし�
 
 文章で列挙した要件が正しくても、既存システムとの関係や変更前後の差分を追いにくければ、追加の説明が必要です。次工程で必要なのは全文を読むことなのか、構造を確認することなのか、選択肢を比較することなのかを考え、用途に合う表現を選びます。
 
-<figure class="diagram diagram-static" data-visual-enrichment="system-artifact-audience"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-artifact-audience-mobile-light.svg" width="320" height="426"><img class="diagram-light" src="/assets/visual-enrichment/system-artifact-audience-desktop-light.svg" width="800" height="300" alt="AIとの交換に適した中間成果物と、他人が構造や変更差分や選択肢を判断できる成果物は用途が異なる。用途に合う表現を選ぶ。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-artifact-audience-mobile-dark.svg" width="320" height="426"><img class="diagram-dark" src="/assets/visual-enrichment/system-artifact-audience-desktop-dark.svg" width="800" height="300" alt="AIとの交換に適した中間成果物と、他人が構造や変更差分や選択肢を判断できる成果物は用途が異なる。用途に合う表現を選ぶ。" loading="lazy" decoding="async"></picture><figcaption>次工程が判断できる形へ整える</figcaption></figure>
-
-
 ## 成果物の品質には、レビューしやすさも含まれる
 
 内容の正しさだけでなく、読み手が理解でき、確認対象、判断の根拠、確定事項と未確定事項が分かり、必要な比較ができることも品質条件です。
@@ -100,9 +97,6 @@ Markdownは、AIとの情報交換や要件の構造化、中間成果物とし�
 | 工程時間の合計 | 100分 |
 
 この仮例では、並行作業も待ち時間もないため、経過時間も100分になります。生成が10分でも、後工程が増えれば仕事は早く終わりません。この数字から実際の削減率やROIを主張することはできません。
-
-<figure class="diagram diagram-static" data-visual-enrichment="system-work-and-elapsed"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-work-and-elapsed-mobile-light.svg" width="320" height="515"><img class="diagram-light" src="/assets/visual-enrichment/system-work-and-elapsed-desktop-light.svg" width="800" height="300" alt="総工数には各人の確認、修正、形式変換、合意形成等を含める。経過時間には待ちと並行工程が影響する。図の形や位置は測定時間を示さない。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-work-and-elapsed-mobile-dark.svg" width="320" height="515"><img class="diagram-dark" src="/assets/visual-enrichment/system-work-and-elapsed-desktop-dark.svg" width="800" height="300" alt="総工数には各人の確認、修正、形式変換、合意形成等を含める。経過時間には待ちと並行工程が影響する。図の形や位置は測定時間を示さない。" loading="lazy" decoding="async"></picture><figcaption>作業量と、完了までの時間を分ける</figcaption></figure>
-
 
 ## 人間によるレビューにもコストがある
 

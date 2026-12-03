@@ -10,7 +10,7 @@ public: true
 primaryCategory: continuous-value
 entry_points: [ai, dx]
 tags: [AI活用, 業務設計, 判断]
-last_updated: "2026-12-03"
+last_updated: "2026-11-26"
 published_at: "2026-11-25"
 series: ai-essence
 series_title: "AI活用の本質を問う"
@@ -33,9 +33,3 @@ order: 0
    利用実績と、企業が得る価値の違い
 6. [AIの能力と、人間のAI活用能力はなぜ一致しないのか](/essays/ai-capability-and-organization/)  
    更新周期差と運用負担の仮説から、組織の仕事を再設計する
-
-<figure class="diagram diagram-static" data-visual-enrichment="dx-essay-questions"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/dx-essay-questions-mobile-light.svg" width="320" height="395"><img class="diagram-light" src="/assets/visual-enrichment/dx-essay-questions-desktop-light.svg" width="800" height="460" alt="この連載で扱う操作・運用・改善、費用、組織、判断、知的協働、成功、信頼を、読書の観点として示す。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/dx-essay-questions-mobile-dark.svg" width="320" height="395"><img class="diagram-dark" src="/assets/visual-enrichment/dx-essay-questions-desktop-dark.svg" width="800" height="460" alt="この連載で扱う操作・運用・改善、費用、組織、判断、知的協働、成功、信頼を、読書の観点として示す。" loading="lazy" decoding="async"></picture><figcaption>AI活用を、仕事と組織の問いから読む</figcaption></figure>
-
-<figure class="diagram diagram-static" data-visual-enrichment="dx-essay-knowledge"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/dx-essay-knowledge-mobile-light.svg" width="320" height="515"><img class="diagram-light" src="/assets/visual-enrichment/dx-essay-knowledge-desktop-light.svg" width="800" height="300" alt="利用の手順と、その条件で採用する理由を行き来しながら読む。連載の記事を一本道の成熟段階として扱わない。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/dx-essay-knowledge-mobile-dark.svg" width="320" height="515"><img class="diagram-dark" src="/assets/visual-enrichment/dx-essay-knowledge-desktop-dark.svg" width="800" height="300" alt="利用の手順と、その条件で採用する理由を行き来しながら読む。連載の記事を一本道の成熟段階として扱わない。" loading="lazy" decoding="async"></picture><figcaption>操作方法と、判断の知識をつなぐ</figcaption></figure>
-
-

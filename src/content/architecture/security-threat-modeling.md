@@ -6,7 +6,7 @@ title: 生成AIセキュリティと脅威モデリング
 kind: architecture
 section: architecture
 status: published
-last_updated: "2026-12-03"
+last_updated: "2026-09-28"
 tags:
   - architecture
 published_at: "2026-09-23"
@@ -89,9 +89,6 @@ AIが共通の管理者アカウントで外部システムへ接続する設計
 
 AIが文章として拒否したかではなく、システムが実際に操作を拒否したかが重要である。
 
-<figure class="diagram diagram-static" data-visual-enrichment="system-permission-boundary"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-permission-boundary-mobile-light.svg" width="320" height="426"><img class="diagram-light" src="/assets/visual-enrichment/system-permission-boundary-desktop-light.svg" width="800" height="300" alt="閲覧できない文書は検索せず、更新権限のない依頼では更新しない。AI専用アカウントにも必要最小限の権限を与えるという設計原則。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-permission-boundary-mobile-dark.svg" width="320" height="426"><img class="diagram-dark" src="/assets/visual-enrichment/system-permission-boundary-desktop-dark.svg" width="800" height="300" alt="閲覧できない文書は検索せず、更新権限のない依頼では更新しない。AI専用アカウントにも必要最小限の権限を与えるという設計原則。" loading="lazy" decoding="async"></picture><figcaption>利用者の権限を、検索と操作へ引き継ぐ</figcaption></figure>
-
-
 ---
 
 ### AIへ機能を与えすぎない
@@ -129,9 +126,6 @@ AIの出力は、外部から受け取った入力と同じように確認する
 - 危険な命令が混じっていないか
 
 AIが「安全です」と説明しても、それを安全確認の代わりにはしない。
-
-<figure class="diagram diagram-static" data-visual-enrichment="system-output-check"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-output-check-mobile-light.svg" width="320" height="515"><img class="diagram-light" src="/assets/visual-enrichment/system-output-check-desktop-light.svg" width="800" height="300" alt="AI出力を命令やHTML等へ直接実行せず、形式、許可値、利用者の権限、金額や件数の上限、危険な命令を確認する。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-output-check-mobile-dark.svg" width="320" height="515"><img class="diagram-dark" src="/assets/visual-enrichment/system-output-check-desktop-dark.svg" width="800" height="300" alt="AI出力を命令やHTML等へ直接実行せず、形式、許可値、利用者の権限、金額や件数の上限、危険な命令を確認する。" loading="lazy" decoding="async"></picture><figcaption>出力を使う前に、形式・値・権限を確かめる</figcaption></figure>
-
 
 ---
 

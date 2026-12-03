@@ -5,7 +5,7 @@ title: 09. メタデータ管理方式の設計
 kind: case
 section: cases
 status: published
-last_updated: "2026-12-03"
+last_updated: "2026-11-25"
 entry_points: [ai, dx]
 primaryCategory: business-transformation
 secondaryCategories: [system-transformation]
@@ -41,9 +41,6 @@ order: 9
 
 版数は対応範囲や例外も表現する必要があります。条件が不明な節を全製品向けと解釈せず、確認まで検索対象から保留する設計とします。本文と属性が食い違えば、属性があるだけでは検索品質を維持できません。
 
-<figure class="diagram diagram-static" data-visual-enrichment="case-support-metadata-scopes"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-support-metadata-scopes-mobile-light.svg" width="320" height="515"><img class="diagram-light" src="/assets/visual-enrichment/case-support-metadata-scopes-desktop-light.svg" width="800" height="300" alt="文書はID・原本版・出典・公開範囲、節や検索用分割単位は製品・対応版・環境と原本との対応、回答項目は自動回答可否と適用条件と専門判断を管理する。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-support-metadata-scopes-mobile-dark.svg" width="320" height="515"><img class="diagram-dark" src="/assets/visual-enrichment/case-support-metadata-scopes-desktop-dark.svg" width="800" height="300" alt="文書はID・原本版・出典・公開範囲、節や検索用分割単位は製品・対応版・環境と原本との対応、回答項目は自動回答可否と適用条件と専門判断を管理する。" loading="lazy" decoding="async"></picture><figcaption>管理する単位ごとに、持たせる条件を分ける</figcaption></figure>
-
-
 ## 09.2 生成AIは候補を作り、人間が採否を確認する
 
 メタデータ候補は生成AIが出力し、担当者が確定する方式を設計しました。対象製品・版数・環境をAIの推測だけで確定させません。候補を原文の節と対応付け、担当者が内容をレビューし、必要に応じて修正・承認した情報を検索DBへ反映する責任分担です。
@@ -51,9 +48,6 @@ order: 9
 <div data-case-diagram="support-metadata-review"></div>
 
 生成AIは候補を作成し、担当者が原文への適合性を判断して確定します。候補の生成と、業務で使える情報としての承認を分ける設計です。
-
-<figure class="diagram diagram-static" data-visual-enrichment="case-support-metadata-approval"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-support-metadata-approval-mobile-light.svg" width="320" height="426"><img class="diagram-light" src="/assets/visual-enrichment/case-support-metadata-approval-desktop-light.svg" width="800" height="300" alt="AIがメタデータ候補を作成し、担当者が原文の節に照らして修正・承認し、確定情報を検索DBへ反映する。AIの推測だけで対象条件を確定しない。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-support-metadata-approval-mobile-dark.svg" width="320" height="426"><img class="diagram-dark" src="/assets/visual-enrichment/case-support-metadata-approval-desktop-dark.svg" width="800" height="300" alt="AIがメタデータ候補を作成し、担当者が原文の節に照らして修正・承認し、確定情報を検索DBへ反映する。AIの推測だけで対象条件を確定しない。" loading="lazy" decoding="async"></picture><figcaption>原文に対応した候補を、担当者が確認してから使う</figcaption></figure>
-
 
 ## 09.3 文書改訂時の更新と整合性を設計する
 

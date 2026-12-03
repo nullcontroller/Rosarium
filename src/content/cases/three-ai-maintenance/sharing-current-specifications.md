@@ -5,7 +5,7 @@ title: 05. 確認した現行仕様をAI間で渡し、仕様書へ反映する
 kind: case
 section: cases
 status: published
-last_updated: "2026-12-03"
+last_updated: "2026-10-04"
 tags:
   - ソフトウェア設計
   - 生成AI
@@ -56,9 +56,6 @@ GPTによる構造化の前には、コード調査から作ったプロンプ�
 AI Aの出力をAI Bへ自動投入する方式は採らなかった。人間が確認し、必要なら修正してから次へ渡すことで、誤った前提の連鎖を防ぎ、中間成果物と判断の変化を追えるようにした。
 
 ここで受け渡したのは、未確認の回答ではなく、次の問いに必要な確認済みの情報である。
-
-<figure class="diagram diagram-static" data-visual-enrichment="case-maintenance-confirmed-handoff"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-maintenance-confirmed-handoff-mobile-light.svg" width="320" height="530"><img class="diagram-light" src="/assets/visual-enrichment/case-maintenance-confirmed-handoff-desktop-light.svg" width="800" height="307" alt="コードから確認した構造をMicrosoft 365 Copilotへ渡してExcel仕様書へ反映し、再び人間が整合を確認した。未確認のAI出力を別のAIへ自動投入した方式ではない。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-maintenance-confirmed-handoff-mobile-dark.svg" width="320" height="530"><img class="diagram-dark" src="/assets/visual-enrichment/case-maintenance-confirmed-handoff-desktop-dark.svg" width="800" height="307" alt="コードから確認した構造をMicrosoft 365 Copilotへ渡してExcel仕様書へ反映し、再び人間が整合を確認した。未確認のAI出力を別のAIへ自動投入した方式ではない。" loading="lazy" decoding="async"></picture><figcaption>次のAIへ渡す前に、人間が前提を確認する</figcaption></figure>
-
 
 ## 仕様を承認し、実装の前提を揃える
 

@@ -5,7 +5,7 @@ layer: reference
 kind: principle
 section: foundations
 status: stable
-last_updated: "2026-12-03"
+last_updated: "2026-11-29"
 order: 20
 tags: [数学, 確率]
 updated_at: "2026-09-22"
@@ -241,9 +241,6 @@ $$
 加算マスクMは照会位置数×参照位置数の行列で、各成分は実数または−∞である。出力Oの形は照会位置数×値次元になる。各行に少なくとも一つ有限なスコアが必要となる。Attentionの重みは参照先の集約係数で、出力の真偽確率や因果的寄与とは異なる。
 
 原著：[Attention Is All You Need §3.2](https://arxiv.org/html/1706.03762v7)。計算例：[Attentionの計算原理](/foundations/attention-information-flow/)。
-
-<figure class="diagram diagram-static" data-visual-enrichment="reference-attention-dimensions"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/reference-attention-dimensions-mobile-light.svg" width="320" height="620"><img class="diagram-light" src="/assets/visual-enrichment/reference-attention-dimensions-desktop-light.svg" width="800" height="520" alt="Qはn_q×d_k、K転置はd_k×n_k、SとマスクMはn_q×n_k。行ごとのsoftmaxで正規化した重みにn_k×d_vのVを掛け、Oはn_q×d_vとなる。すべての次元は正の整数。枠の形は次元の実際の比率を示さない。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/reference-attention-dimensions-mobile-dark.svg" width="320" height="620"><img class="diagram-dark" src="/assets/visual-enrichment/reference-attention-dimensions-desktop-dark.svg" width="800" height="520" alt="Qはn_q×d_k、K転置はd_k×n_k、SとマスクMはn_q×n_k。行ごとのsoftmaxで正規化した重みにn_k×d_vのVを掛け、Oはn_q×d_vとなる。すべての次元は正の整数。枠の形は次元の実際の比率を示さない。" loading="lazy" decoding="async"></picture><figcaption>行列の内側の次元をそろえ、出力の形を追う</figcaption></figure>
-
 
 <!-- reference-category: mathematics; tags: ai-ml -->
 

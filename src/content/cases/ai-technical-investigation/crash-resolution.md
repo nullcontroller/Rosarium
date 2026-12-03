@@ -6,7 +6,7 @@ kind: case
 section: cases
 status: published
 published_at: "2026-10-29"
-last_updated: "2026-12-03"
+last_updated: "2026-11-26"
 updated_at: "2026-10-29"
 entry_points:
   - ai
@@ -34,9 +34,6 @@ order: 6
   <a class="diagram-dark" href="/diagrams/investigation/swimlanes-dark.svg" aria-label="図6をDark配色で拡大して表示"><img class="diagram-dark" src="/diagrams/investigation/swimlanes-dark.svg" alt="引継ぎ後の約2週間、著者は追加調査・修正に不関与。C担当者と委託先が原因特定・修正を進め、その後、著者が残存リークを再調査した。共同欄は個別の実施分担を示さない。" width="480" height="1050" /></a>
   <figcaption>図6　調査の三段階と担当者別スイムレーン。引継ぎ後の約2週間、著者は追加調査・修正に不関与。C担当者と委託先が原因特定・修正を進め、その後、著者が残存リークを再調査した。共同欄は個別の実施分担を示さない。 図を選択すると拡大できる。</figcaption>
 </figure>
-
-<figure class="diagram diagram-static" data-visual-enrichment="case-investigation-handoff-time"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-investigation-handoff-time-mobile-light.svg" width="320" height="375"><img class="diagram-light" src="/assets/visual-enrichment/case-investigation-handoff-time-desktop-light.svg" width="800" height="300" alt="引継ぎ後の約2週間、著者は追加調査や修正に不関与。原因特定と修正はC担当者・委託先が進めたという報告に基づく。期間と著者の後段の2人日は別の値である。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-investigation-handoff-time-mobile-dark.svg" width="320" height="375"><img class="diagram-dark" src="/assets/visual-enrichment/case-investigation-handoff-time-desktop-dark.svg" width="800" height="300" alt="引継ぎ後の約2週間、著者は追加調査や修正に不関与。原因特定と修正はC担当者・委託先が進めたという報告に基づく。期間と著者の後段の2人日は別の値である。" loading="lazy" decoding="async"></picture><figcaption>引継ぎ後の調査・修正は、担当チームの仕事として示す</figcaption></figure>
-
 
 ### 報告された原因――OSS更新とCの既存カスタマイズとの不整合
 

@@ -6,7 +6,7 @@ title: "QAチャットの品質評価設計"
 kind: guide
 section: evaluation-hitl
 status: published
-last_updated: "2026-12-03"
+last_updated: "2026-11-27"
 tags:
   - evaluation-hitl
 published_at: "2026-09-23"
@@ -84,9 +84,6 @@ PoCを単なるAIのデモではなく、採用・修正・棄却のための評
 PoCで回答可能でも、利用者の離脱、問い合わせ構成の違い、再問い合わせ、有人引継ぎの負荷によって実運用の自己解決率は変わる。
 回答可能率をそのまま自己解決率や工数削減率に置き換えない。
 試験論述資料の評価値を本人の実測成果へ転用せず、指標の母数と条件、推計か実測かを明示する。
-
-<figure class="diagram diagram-static" data-visual-enrichment="system-evidence-levels"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-evidence-levels-mobile-light.svg" width="320" height="655"><img class="diagram-light" src="/assets/visual-enrichment/system-evidence-levels-desktop-light.svg" width="800" height="300" alt="要求目標、シナリオ上の評価、仮定を伴う効果試算、本番での測定は意味と対象が異なる。位置は精度の順位や確実性の序列を示さない。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-evidence-levels-mobile-dark.svg" width="320" height="655"><img class="diagram-dark" src="/assets/visual-enrichment/system-evidence-levels-desktop-dark.svg" width="800" height="300" alt="要求目標、シナリオ上の評価、仮定を伴う効果試算、本番での測定は意味と対象が異なる。位置は精度の順位や確実性の序列を示さない。" loading="lazy" decoding="async"></picture><figcaption>目標・評価・推計・観測を区別する</figcaption></figure>
-
 
 ### 「通常ソフトウェアと本質的に別」ではない
 
@@ -299,9 +296,6 @@ $$
 - 回答に必要な重要主張が欠けていないか
 
 引用数が多くても、主張と結び付いていなければGroundednessは高くありません。
-
-<figure class="diagram diagram-static" data-visual-enrichment="system-rag-quality"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-rag-quality-mobile-light.svg" width="320" height="375"><img class="diagram-light" src="/assets/visual-enrichment/system-rag-quality-desktop-light.svg" width="800" height="300" alt="検索は必要な根拠を取得できたか、生成は適合する根拠が主張を支持するかを見る。引用が存在することだけで根拠の適合性を判定しない。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-rag-quality-mobile-dark.svg" width="320" height="375"><img class="diagram-dark" src="/assets/visual-enrichment/system-rag-quality-desktop-dark.svg" width="800" height="300" alt="検索は必要な根拠を取得できたか、生成は適合する根拠が主張を支持するかを見る。引用が存在することだけで根拠の適合性を判定しない。" loading="lazy" decoding="async"></picture><figcaption>取得した根拠と、主張への利用を分けて見る</figcaption></figure>
-
 
 ---
 

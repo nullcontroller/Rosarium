@@ -1,7 +1,6 @@
 ---
 import { getCollection } from "astro:content";
 import Site from "../layouts/Site.astro";
-import VisualFigure from "../components/VisualFigure.astro";
 import PageHeader from "../components/PageHeader.astro";
 import ContentLink from "../components/ContentLink.astro";
 import SeriesIndex from "../components/SeriesIndex.astro";
@@ -16,8 +15,6 @@ const headings = [{depth:2,slug:"dx-series-heading",text:"連載"},{depth:2,slug
 <Site title="DX" section="dx" headings={headings}>
   <PageHeader alignHero navigationPath="dx" title="DX" eyebrow="DIGITAL TRANSFORMATION" />
   <p>デジタル技術によって業務・組織・価値をどう変えるか。業務分析、AI活用、教育、知識共有、定着と改善を扱います。</p>
-  <VisualFigure id="dx-relations" />
-  <VisualFigure id="dx-adoption" />
   <section id="practice-adoption"><h2>導入・教育・定着で確認すること</h2><p>誰が確認して責任を持つか、確認・修正まで含め業務全体が改善するか、必要情報を利用できるか、どこまで任せるか、どこで止めるか、人間が判断できるか、どう改善し続けるかを確かめます。</p></section>
   <span id="business-transformation" aria-hidden="true"></span>
   <span id="continuous-value" aria-hidden="true"></span>

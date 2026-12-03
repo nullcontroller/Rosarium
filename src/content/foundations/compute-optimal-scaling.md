@@ -9,7 +9,7 @@ status: published
 public: true
 lifecycle: active
 published_at: "2026-11-26"
-last_updated: "2026-12-03"
+last_updated: "2026-11-27"
 tags: [数理基礎, スケーリング則, 第2段階]
 ---
 
@@ -123,9 +123,6 @@ $$
   <img class="diagram-dark" src="/diagrams/math-phase-two/scaling-dark.svg" alt="人工損失の色付き曲面に計算予算100、400、1600の等計算量線と、対角上の最適点を重ねる" width="480" height="570" loading="lazy" />
   <figcaption>図2 人工的な損失曲面と予算制約。色は上の式の損失、線はND = C。実モデルを学習した図ではない。</figcaption>
 </figure>
-
-<figure class="diagram diagram-static" data-visual-enrichment="math-scaling-slice"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/math-scaling-slice-mobile-light.svg" width="320" height="520"><img class="diagram-light" src="/assets/visual-enrichment/math-scaling-slice-desktop-light.svg" width="800" height="520" alt="本文の人工係数E=A=B=1、alpha=beta=0.5、kappa=1、予算C=100で、D=100/Nと置いた損失の断面。NとDは正規化した任意単位。実モデルの性能曲線ではない。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/math-scaling-slice-mobile-dark.svg" width="320" height="520"><img class="diagram-dark" src="/assets/visual-enrichment/math-scaling-slice-desktop-dark.svg" width="800" height="520" alt="本文の人工係数E=A=B=1、alpha=beta=0.5、kappa=1、予算C=100で、D=100/Nと置いた損失の断面。NとDは正規化した任意単位。実モデルの性能曲線ではない。" loading="lazy" decoding="async"></picture><figcaption>固定予算で、モデルとデータの配分を比べる</figcaption></figure>
-
 
 ## 推論需要を含めると最適化問題が変わる
 

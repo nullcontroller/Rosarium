@@ -1,7 +1,6 @@
 ---
 import { getCollection } from "astro:content";
 import Site from "../layouts/Site.astro";
-import VisualFigure from "../components/VisualFigure.astro";
 import PageHeader from "../components/PageHeader.astro";
 import ContentLink from "../components/ContentLink.astro";
 import { activeEntry } from "../lib/site";
@@ -13,8 +12,6 @@ const headings = groups.map(group => ({depth:2,slug:group.id,text:group.title}))
 <Site title="システム設計" section="system-design" headings={headings}>
   <PageHeader alignHero navigationPath="system-design" title="システム設計" eyebrow="SYSTEM DESIGN" />
   <p>要求を機能・品質・構成・処理・データ・運用へ具体化します。AIの採用を前提とせず、実現方式と品質を設計します。</p>
-  <VisualFigure id="system-fields" />
-  <VisualFigure id="system-context" />
   {groups.map(group => <section aria-labelledby={group.id}>
     <h2 id={group.id}>{group.title}</h2>
     <p>{group.summary}</p>

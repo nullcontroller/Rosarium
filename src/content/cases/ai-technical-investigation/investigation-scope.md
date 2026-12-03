@@ -6,7 +6,7 @@ kind: case
 section: cases
 status: published
 published_at: "2026-11-26"
-last_updated: "2026-12-03"
+last_updated: "2026-11-26"
 entry_points:
   - ai
 tags:
@@ -44,9 +44,6 @@ order: 2
   </a>
   <figcaption>図2　初期調査範囲の比較。Bを先に調べる案を採用した。Cの直接調査は否定せず、証拠を得てから移行する選択肢として残した。 図を選択すると拡大できる。</figcaption>
 </figure>
-
-<figure class="diagram diagram-static" data-visual-enrichment="case-investigation-human-evaluation"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-investigation-human-evaluation-mobile-light.svg" width="320" height="375"><img class="diagram-light" src="/assets/visual-enrichment/case-investigation-human-evaluation-desktop-light.svg" width="800" height="300" alt="Bを先に調べた理由は著者がコードを読んでAIの候補を評価できたこと。Bが原因と確定したからではない。証拠が増えればCへ広げる余地を残した。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-investigation-human-evaluation-mobile-dark.svg" width="320" height="375"><img class="diagram-dark" src="/assets/visual-enrichment/case-investigation-human-evaluation-desktop-dark.svg" width="800" height="300" alt="Bを先に調べた理由は著者がコードを読んでAIの候補を評価できたこと。Bが原因と確定したからではない。証拠が増えればCへ広げる余地を残した。" loading="lazy" decoding="async"></picture><figcaption>原因を決めつけず、自分が検証できる範囲から始める</figcaption></figure>
-
 
 ## 実施事項――Bの実装を踏まえた調査方針を求める
 

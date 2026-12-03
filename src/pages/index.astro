@@ -1,7 +1,6 @@
 ---
 import NavIcon from "../components/NavIcon.astro";
 import Site from "../layouts/Site.astro";
-import VisualFigure from "../components/VisualFigure.astro";
 import GrowthEntry from "../components/GrowthEntry.astro";
 import { recentGrowth } from "../data/recent-growth";
 import PageHeader from "../components/PageHeader.astro";
@@ -42,8 +41,6 @@ const recent = recentGrowth.slice(0, 3);
       <a class="cta-link" href={url("cases/customer-support-ai-dx")}>問い合わせDXの設計事例を見る <span aria-hidden="true">→</span></a>
     </aside>
   </div>
-
-  <VisualFigure id="home-domains" />
 
   <section class="home-section home-panel home-garden-notes" aria-labelledby="recent-growth-heading">
     <SectionHeading icon="updates" eyebrow="GARDEN NOTES" title="最近の手入れ" id="recent-growth-heading" />

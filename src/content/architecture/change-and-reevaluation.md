@@ -6,7 +6,7 @@ title: AIシステムの変更・再評価設計
 kind: architecture
 section: architecture
 status: published
-last_updated: "2026-12-03"
+last_updated: "2026-10-04"
 tags:
   - architecture
 published_at: "2026-09-23"

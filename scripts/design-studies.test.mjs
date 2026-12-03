@@ -1,13 +1,13 @@
-import { historicalManuscript } from "./visual-revision-test-support.mjs";
 import test from "node:test";
 import assert from "node:assert/strict";
+import fs from "node:fs";
 import YAML from "yaml";
 import { designStudies, selectedDesignStudies } from "../src/data/design-studies.mjs";
 import { isDraftPreview } from "../src/lib/draft-preview.mjs";
 import { designStudyDiagrams } from "../src/data/design-study-diagrams.ts";
 
 const entries = designStudies.map(study => {
-  const source = historicalManuscript(study.id);
+  const source = fs.readFileSync(`src/content/${study.id}.md`, "utf8");
   const front = source.match(/^---\r?\n([\s\S]*?)\r?\n---/);
   return { ...study, data: YAML.parse(front[1]), body: source.slice(front[0].length) };
 });

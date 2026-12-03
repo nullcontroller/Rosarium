@@ -7,7 +7,7 @@ kind: guide
 section: knowledge-context
 status: published
 lifecycle: active
-last_updated: "2026-12-03"
+last_updated: "2026-11-27"
 tags:
   - githubcopilot
   - コンテキスト
@@ -201,9 +201,6 @@ GPTでは、私は目的に応じてコンテキストを自分で構成して�
 
 です。
 
-<figure class="diagram diagram-static" data-visual-enrichment="system-information-environments"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-information-environments-mobile-light.svg" width="320" height="515"><img class="diagram-light" src="/assets/visual-enrichment/system-information-environments-desktop-light.svg" width="800" height="300" alt="本文での著者の使い分け。GitHub Copilotはコードとプロジェクト、Microsoft 365 Copilotは権限内の会議・資料・メール、GPTは本人が構成した資料・条件・ルールを主に扱う。製品能力の固定的分類ではない。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-information-environments-mobile-dark.svg" width="320" height="515"><img class="diagram-dark" src="/assets/visual-enrichment/system-information-environments-desktop-dark.svg" width="800" height="300" alt="本文での著者の使い分け。GitHub Copilotはコードとプロジェクト、Microsoft 365 Copilotは権限内の会議・資料・メール、GPTは本人が構成した資料・条件・ルールを主に扱う。製品能力の固定的分類ではない。" loading="lazy" decoding="async"></picture><figcaption>問いに必要な情報へ、届く環境を選ぶ</figcaption></figure>
-
-
 ### 一つの仕事で、複数のAIを使うこともある
 
 AIを一つに決める必要はありません。
@@ -258,9 +255,6 @@ AIを一つに決める必要はありません。
 したがって、コンテキストを選ぶ際は、関連性だけでなく、対象・版・公開可否・利用目的を確かめます。条件が分からなければ追加確認し、資料同士が矛盾していれば、AIに都合よくつなぎ合わせさせず保留します。
 
 この違いは、[顧客サポートDXのRAG / Knowledge設計](/cases/customer-support-ai-dx/knowledge-design/)で具体化しています。本記事の使い分け経験とは別の設計ケースですが、「情報がある」から「今回使える根拠がある」へ進める考え方は共通しています。
-
-<figure class="diagram diagram-static" data-visual-enrichment="system-evidence-eligibility"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-evidence-eligibility-mobile-light.svg" width="320" height="426"><img class="diagram-light" src="/assets/visual-enrichment/system-evidence-eligibility-desktop-light.svg" width="800" height="300" alt="文書へアクセスできても今回の回答へ採用できるとは限らない。対象、版、公開可否、利用目的を確認し、不明・矛盾なら追加確認や保留を選ぶ。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-evidence-eligibility-mobile-dark.svg" width="320" height="426"><img class="diagram-dark" src="/assets/visual-enrichment/system-evidence-eligibility-desktop-dark.svg" width="800" height="300" alt="文書へアクセスできても今回の回答へ採用できるとは限らない。対象、版、公開可否、利用目的を確認し、不明・矛盾なら追加確認や保留を選ぶ。" loading="lazy" decoding="async"></picture><figcaption>取得した文書を、今回使える根拠へ絞る</figcaption></figure>
-
 
 ### AI選びを、モデルランキングだけで決めない
 

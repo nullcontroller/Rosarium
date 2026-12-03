@@ -7,7 +7,7 @@ kind: case
 section: cases
 status: published
 public: true
-last_updated: "2026-12-03"
+last_updated: "2026-11-27"
 published_at: "2026-11-25"
 entry_points: [ai, dx]
 primaryCategory: continuous-value
@@ -29,9 +29,6 @@ tags: [仮想設計, RAG, 差分更新, 承認, 版管理]
 RAGは、文書を検索してAIの回答根拠にする方式です。メタデータは製品・版数・利用環境など、使える根拠を選ぶための属性です。ここでは、原本の改訂を検知してから担当者が承認するまでを追います。
 
 実務事例で節単位の属性を管理した経験から、「一部の節しか変わらなくても、全節を確認し直す必要があるのか」という問いへ広げました。本ケースでは、変更箇所の確認と承認を中心に更新の負担を考えます。
-
-<figure class="diagram diagram-static" data-visual-enrichment="case-virtual-revision"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-virtual-revision-mobile-light.svg" width="320" height="515"><img class="diagram-light" src="/assets/visual-enrichment/case-virtual-revision-desktop-light.svg" width="800" height="300" alt="仮想設計事例。文書新旧の差分から変更節を担当者へ提示し、未変更節の承認済み属性は再利用する。変更節は候補または修正不要の判定を確認し、承認後に本文と属性を反映する。実装済み成果の報告ではない。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-virtual-revision-mobile-dark.svg" width="320" height="515"><img class="diagram-dark" src="/assets/visual-enrichment/case-virtual-revision-desktop-dark.svg" width="800" height="300" alt="仮想設計事例。文書新旧の差分から変更節を担当者へ提示し、未変更節の承認済み属性は再利用する。変更節は候補または修正不要の判定を確認し、承認後に本文と属性を反映する。実装済み成果の報告ではない。" loading="lazy" decoding="async"></picture><figcaption>仮想設計：変わった節を確認し、検索へ反映する</figcaption></figure>
-
 
 <a id="背景と制約" aria-hidden="true"></a>
 <a id="具体的な業務・データの例" aria-hidden="true"></a>

@@ -49,7 +49,7 @@
 .case-edge-label {
   fill: var(--ink);
   font:
-    18px system-ui,
+    14px system-ui,
     sans-serif;
   paint-order: stroke;
   stroke: var(--surface);
@@ -87,13 +87,13 @@
 .case-node-label {
   fill: var(--ink);
   font:
-    600 18px system-ui,
+    600 16px system-ui,
     sans-serif;
 }
 .case-node-kind {
   fill: var(--muted);
   font:
-    18px system-ui,
+    12px system-ui,
     sans-serif;
 }
 .case-selected-mark {

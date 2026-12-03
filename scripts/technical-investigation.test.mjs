@@ -1,10 +1,10 @@
-import { historicalManuscript } from "./visual-revision-test-support.mjs";
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import YAML from 'yaml';
+const root='src/content/cases/ai-technical-investigation/';
 const slugs=['background','investigation-scope','investigation-input','initial-investigation','shared-library-investigation','crash-resolution','memory-leak-investigation','findings-and-evaluation','reusable-method'];
-const read=slug=>historicalManuscript('cases/ai-technical-investigation/'+slug);
+const read=slug=>fs.readFileSync(root+slug+'.md','utf8');
 const parse=text=>({data:YAML.parse(text.split('---')[1]),body:text.split('---').slice(2).join('---')});
 test('one existing Case has nine ordered chapters and preserves old publication dates and retired URLs',()=>{
  const chapters=slugs.map(slug=>parse(read(slug)).data);

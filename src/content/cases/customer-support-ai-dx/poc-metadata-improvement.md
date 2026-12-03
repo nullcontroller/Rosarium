@@ -5,7 +5,7 @@ title: 10. 第2回PoC：改善方式の評価
 kind: case
 section: cases
 status: published
-last_updated: "2026-12-03"
+last_updated: "2026-11-25"
 entry_points: [ai, dx]
 primaryCategory: continuous-value
 secondaryCategories: [system-transformation]
@@ -44,17 +44,11 @@ order: 10
 
 この4％は今後の見直し対象となり得ますが、今回はPoCの目標を達成したため、追加改善は行いませんでした。96％は本番運用の成果ではありません。
 
-<figure class="diagram diagram-static" data-visual-enrichment="case-support-poc-bars"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-support-poc-bars-mobile-light.svg" width="320" height="440"><img class="diagram-light" src="/assets/visual-enrichment/case-support-poc-bars-desktop-light.svg" width="800" height="440" alt="第1回PoC72％、第2回PoC96％という既存報告値。RAG管理システムとメタデータによる検索対象制御の導入後に再評価した。検索文書だけの適合率や本番効果の実測ではない。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-support-poc-bars-mobile-dark.svg" width="320" height="440"><img class="diagram-dark" src="/assets/visual-enrichment/case-support-poc-bars-desktop-dark.svg" width="800" height="440" alt="第1回PoC72％、第2回PoC96％という既存報告値。RAG管理システムとメタデータによる検索対象制御の導入後に再評価した。検索文書だけの適合率や本番効果の実測ではない。" loading="lazy" decoding="async"></picture><figcaption>PoC回答正答率の報告値を比較する</figcaption></figure>
-
-
 ## 10.3 回答と有人振り分けは独立した指標である
 
 回答正答率と、有人判断が必要な案件を適切に振り分ける割合は別の評価です。従来の有人振り分け94％から100％は別指標の見積もりとして扱い、今回のPoCで測定した回答正答率とは混在させません。
 
 引継ぎ情報の受渡し成功率や引継ぎ後の対応品質も、回答正答率96％だけで保証されるものではありません。
-
-<figure class="diagram diagram-static" data-visual-enrichment="case-support-separate-metrics"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-support-separate-metrics-mobile-light.svg" width="320" height="515"><img class="diagram-light" src="/assets/visual-enrichment/case-support-separate-metrics-desktop-light.svg" width="800" height="300" alt="PoCで測った回答正答率と、別指標である有人振分けの見積もりを混同しない。引継ぎ成功や対応品質も独立して確認する。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-support-separate-metrics-mobile-dark.svg" width="320" height="515"><img class="diagram-dark" src="/assets/visual-enrichment/case-support-separate-metrics-desktop-dark.svg" width="800" height="300" alt="PoCで測った回答正答率と、別指標である有人振分けの見積もりを混同しない。引継ぎ成功や対応品質も独立して確認する。" loading="lazy" decoding="async"></picture><figcaption>回答正答率と、有人判断への振分けを分ける</figcaption></figure>
-
 
 ## 10.4 月750件への適用から業務改善の見込みを判断する
 

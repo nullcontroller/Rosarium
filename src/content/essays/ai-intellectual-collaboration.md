@@ -10,7 +10,7 @@ public: true
 primaryCategory: business-transformation
 entry_points: [ai, dx]
 tags: [AI活用, 知性拡張, 人間とAI, 判断]
-last_updated: "2026-12-03"
+last_updated: "2026-11-25"
 published_at: "2026-11-25"
 series: ai-essence
 series_title: "AI活用の本質を問う"
@@ -53,9 +53,6 @@ AIは、その案を具体化することもできる。一方で、前提条件
 重要なのは、高度な対話型AIによって、こうした支援を自然言語で利用しやすくなったことである。
 
 AIを作業の実行にしか利用しなければ、検討や評価を支援する能力を十分に活用できない可能性がある。
-
-<figure class="diagram diagram-static" data-visual-enrichment="dx-collaboration"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/dx-collaboration-mobile-light.svg" width="320" height="395"><img class="diagram-light" src="/assets/visual-enrichment/dx-collaboration-desktop-light.svg" width="800" height="460" alt="作業の実行に加え、前提の点検、論点整理、代替案の検討へAIを利用するという本文の考え方を示す。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/dx-collaboration-mobile-dark.svg" width="320" height="395"><img class="diagram-dark" src="/assets/visual-enrichment/dx-collaboration-desktop-dark.svg" width="800" height="460" alt="作業の実行に加え、前提の点検、論点整理、代替案の検討へAIを利用するという本文の考え方を示す。" loading="lazy" decoding="async"></picture><figcaption>AIを、考えを検討する相手として使う</figcaption></figure>
-
 
 ## 2. AIは判断を誤る
 
@@ -110,9 +107,6 @@ AIを活用するには、一定の信頼が必要になる。
 信頼とは、確認を放棄することではない。
 
 AIが得意な作業を活用しながら、誤りが問題になる場面では適切に検証する。その両立が重要である。
-
-<figure class="diagram diagram-static" data-visual-enrichment="dx-trust-verification"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/dx-trust-verification-mobile-light.svg" width="320" height="426"><img class="diagram-light" src="/assets/visual-enrichment/dx-trust-verification-desktop-light.svg" width="800" height="300" alt="AIの提案を参考にしながら、前提と根拠を確認して採否を判断する。信頼と検証を対立する二択にしない。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/dx-trust-verification-mobile-dark.svg" width="320" height="426"><img class="diagram-dark" src="/assets/visual-enrichment/dx-trust-verification-desktop-dark.svg" width="800" height="300" alt="AIの提案を参考にしながら、前提と根拠を確認して採否を判断する。信頼と検証を対立する二択にしない。" loading="lazy" decoding="async"></picture><figcaption>提案を受け取り、根拠から採用する</figcaption></figure>
-
 
 ## 5. AIとの協働は、どう設計すべきか
 

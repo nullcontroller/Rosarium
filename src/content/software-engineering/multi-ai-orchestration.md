@@ -6,7 +6,7 @@ title: 複数AIの役割分担と工程設計
 kind: guide
 section: software-engineering
 status: published
-last_updated: "2026-12-03"
+last_updated: "2026-10-08"
 tags:
   - software-engineering
 published_at: "2026-09-23"
@@ -85,9 +85,6 @@ $$
 左辺は複数AI化による損失削減、右辺は複数AI化そのものが生む費用である。
 
 これは実測せずに値を決められる公式ではない。複数AIを採用する理由を、見栄えや流行ではなく比較可能な仮説にするための判断式である。
-
-<figure class="diagram diagram-static" data-visual-enrichment="system-coordination-cost"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-coordination-cost-mobile-light.svg" width="320" height="515"><img class="diagram-light" src="/assets/visual-enrichment/system-coordination-cost-desktop-light.svg" width="800" height="300" alt="タスク分割、受渡し、同期、複数出力の検証・統合、実行・監視・保守の追加費用を、複数AI化による損失の減少と比較する。図の面積は費用額や効果量を示さない。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-coordination-cost-mobile-dark.svg" width="320" height="515"><img class="diagram-dark" src="/assets/visual-enrichment/system-coordination-cost-desktop-dark.svg" width="800" height="300" alt="タスク分割、受渡し、同期、複数出力の検証・統合、実行・監視・保守の追加費用を、複数AI化による損失の減少と比較する。図の面積は費用額や効果量を示さない。" loading="lazy" decoding="async"></picture><figcaption>複数化で得る改善と、増える調整費用を比べる</figcaption></figure>
-
 
 ---
 

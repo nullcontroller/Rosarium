@@ -5,7 +5,7 @@ title: "02. 業務要求と方式選定"
 kind: case
 section: cases
 status: published
-last_updated: "2026-12-03"
+last_updated: "2026-11-27"
 entry_points: [ai, dx]
 primaryCategory: business-transformation
 secondaryCategories: []
@@ -30,9 +30,6 @@ order: 2
 
 企画部門の要求として、8名から6名への体制見直しと残業抑制がありました。ただし、対応工数の削減だけで2名分の配置変更が可能とは判断できません。受付時間帯、繁閑差、専門技能、他業務を含む要員計画は別に確認する必要があります。
 対応工数の月400時間から300時間以下への削減、定型750件中600件以上の自己解決を目標とし、必要なシステム能力と実現方式を検討します。
-
-<figure class="diagram diagram-static" data-visual-enrichment="case-support-as-is-to-be"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-support-as-is-to-be-mobile-light.svg" width="320" height="375"><img class="diagram-light" src="/assets/visual-enrichment/case-support-as-is-to-be-desktop-light.svg" width="800" height="300" alt="現行は担当者が顧客への追加確認、資料検索、回答を行う。新しい方式では条件を満たす定型案件をQAへ、専門判断や根拠不足を担当者へ引き継ぐ。人員配置の実現や本番効果を図から断定しない。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-support-as-is-to-be-mobile-dark.svg" width="320" height="375"><img class="diagram-dark" src="/assets/visual-enrichment/case-support-as-is-to-be-desktop-dark.svg" width="800" height="300" alt="現行は担当者が顧客への追加確認、資料検索、回答を行う。新しい方式では条件を満たす定型案件をQAへ、専門判断や根拠不足を担当者へ引き継ぐ。人員配置の実現や本番効果を図から断定しない。" loading="lazy" decoding="async"></picture><figcaption>人が担う一次調査を、回答と有人対応へ分ける</figcaption></figure>
-
 
 ## 問い合わせ三分類と工数構造
 
@@ -68,9 +65,6 @@ order: 2
 業務目標は定型750件／月のうち600件／月以上の自己解決です。600件／月 × 10分／件 ＝ 6,000分／月 ＝ **100時間／月の削減**、400時間／月 − 100時間／月 ＝ **300時間／月**となります。これは業務目標から必要な自己解決件数を逆算した条件であり、達成結果ではありません。
 
 通常の機種・環境・版数の照合はシステムの役割です。ここでいう専門判断は、定型条件では決められない個別の適用可否や追加調査の要否を判断することです。公開上の分類では、既存根拠で回答できる定型、個別判断が必要な案件、根拠不足で追加調査が必要な案件を区別します。
-
-<figure class="diagram diagram-static" data-visual-enrichment="case-support-inquiry-types"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-support-inquiry-types-mobile-light.svg" width="320" height="515"><img class="diagram-light" src="/assets/visual-enrichment/case-support-inquiry-types-desktop-light.svg" width="800" height="300" alt="定型回答可能、専門判断が必要、回答根拠が不足の三分類を、必要な作業で区別する。文書の存在だけで自動回答の資格は得られない。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-support-inquiry-types-mobile-dark.svg" width="320" height="515"><img class="diagram-dark" src="/assets/visual-enrichment/case-support-inquiry-types-desktop-dark.svg" width="800" height="300" alt="定型回答可能、専門判断が必要、回答根拠が不足の三分類を、必要な作業で区別する。文書の存在だけで自動回答の資格は得られない。" loading="lazy" decoding="async"></picture><figcaption>文書があることと、自動回答できることを分ける</figcaption></figure>
-
 
 ## システム化を妨げていた判断
 

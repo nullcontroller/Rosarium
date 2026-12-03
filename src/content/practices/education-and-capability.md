@@ -5,7 +5,7 @@ layer: "practice"
 kind: "guide"
 section: "practices"
 status: published
-last_updated: "2026-12-03"
+last_updated: "2026-10-08"
 order: 20
 entry_points:
   - ai
@@ -41,9 +41,6 @@ AI教育では、製品の操作方法だけを教えても、別の業務や別
 
 実践知は、製品更新や業務変更に合わせて見直す。
 
-<figure class="diagram diagram-static" data-visual-enrichment="dx-learning-layers"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/dx-learning-layers-mobile-light.svg" width="320" height="375"><img class="diagram-light" src="/assets/visual-enrichment/dx-learning-layers-desktop-light.svg" width="800" height="300" alt="原則として責任と検証を学び、実践として製品・業務データ・承認手順・評価方法を学ぶ。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/dx-learning-layers-mobile-dark.svg" width="320" height="375"><img class="diagram-dark" src="/assets/visual-enrichment/dx-learning-layers-desktop-dark.svg" width="800" height="300" alt="原則として責任と検証を学び、実践として製品・業務データ・承認手順・評価方法を学ぶ。" loading="lazy" decoding="async"></picture><figcaption>変わりにくい原則と、更新する実践</figcaption></figure>
-
-
 ## 操作の習得だけでは足りなかった経験
 
 QAチャット、質問表への自動入力、コード理解の支援を使う中で、同じAIでも仕事によって必要な確認が異なることが分かった。質問表の入力を速めても、根拠と条件を人間が確認できなければ、業務が改善したとは言えない。
@@ -59,9 +56,6 @@ QAチャット、質問表への自動入力、コード理解の支援を使う
 - 出力の根拠と不確実性を確認できる
 - 人間が承認すべき条件を定義できる
 - 失敗時の代替手順を設計できる
-
-<figure class="diagram diagram-static" data-visual-enrichment="dx-learning-application"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/dx-learning-application-mobile-light.svg" width="320" height="426"><img class="diagram-light" src="/assets/visual-enrichment/dx-learning-application-desktop-light.svg" width="800" height="300" alt="用語や操作を知ることに加え、対象・情報・根拠・承認を業務の中で判断できるか確認する。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/dx-learning-application-mobile-dark.svg" width="320" height="426"><img class="diagram-dark" src="/assets/visual-enrichment/dx-learning-application-desktop-dark.svg" width="800" height="300" alt="用語や操作を知ることに加え、対象・情報・根拠・承認を業務の中で判断できるか確認する。" loading="lazy" decoding="async"></picture><figcaption>学んだことを、業務の判断へつなぐ</figcaption></figure>
-
 
 ## 判断能力を学習目標へ落とす
 

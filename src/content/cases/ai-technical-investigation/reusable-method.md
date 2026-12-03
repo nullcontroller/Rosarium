@@ -6,7 +6,7 @@ kind: case
 section: cases
 status: published
 published_at: "2026-11-26"
-last_updated: "2026-12-03"
+last_updated: "2026-11-27"
 entry_points:
   - ai
 tags:
@@ -46,9 +46,6 @@ order: 9
 AIの原因候補、私自身によるコード確認、修正案の提案、担当者による実環境での効果確認は異なる工程である。今回も、AIの見立てをそのまま採用せず、説明とコードが一致するかを確認した。静的な説明で現象を確定できない段階では、例外情報・呼出し履歴・変数状態などの実行時証拠を加えた。最終的な効果は、環境を持つ担当者側の検証結果で確認した。
 
 一般に回答を採用する際は、用途に応じてコード、ログ、テスト結果と照合する必要がある。ただし、本Bookは私が全テストを実行したとする記録ではない。私自身の確認と、担当者から報告された検証を分ける。
-
-<figure class="diagram diagram-static" data-visual-enrichment="case-investigation-adoption"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-investigation-adoption-mobile-light.svg" width="320" height="426"><img class="diagram-light" src="/assets/visual-enrichment/case-investigation-adoption-desktop-light.svg" width="800" height="300" alt="探索された候補をコードや実行時証拠と照合し、適合する修正案として引き継ぐ。効果は環境を持つ担当者の検証結果で確かめる。著者の確認と報告された確認を区別する。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-investigation-adoption-mobile-dark.svg" width="320" height="426"><img class="diagram-dark" src="/assets/visual-enrichment/case-investigation-adoption-desktop-dark.svg" width="800" height="300" alt="探索された候補をコードや実行時証拠と照合し、適合する修正案として引き継ぐ。効果は環境を持つ担当者の検証結果で確かめる。著者の確認と報告された確認を区別する。" loading="lazy" decoding="async"></picture><figcaption>AIの原因候補を、そのまま結論にしない</figcaption></figure>
-
 
 ### AIへ任せる作業と、人間が担う判断を分離する
 

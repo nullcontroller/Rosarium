@@ -7,7 +7,7 @@ kind: case
 section: cases
 status: published
 public: true
-last_updated: "2026-12-03"
+last_updated: "2026-11-25"
 published_at: "2026-11-25"
 entry_points: [ai, dx]
 primaryCategory: system-transformation
@@ -66,9 +66,6 @@ tags: [仮想設計, RAG, セキュリティ, アクセス制御]
 5. 公開根拠が足りない場合や専門判断が必要な場合は回答を止め、CSへ引き継ぐ。
 
 社内報告書は、検索DBへ連携する段階で除外します。QAには公開用DBを読む権限だけを与え、社内原本の読取りや索引への書込みを許しません。CSが社内資料を調査する経路は顧客向けAIと分け、引継ぎには確認済み条件、公開根拠、停止理由、未解決事項を渡します。
-
-<figure class="diagram diagram-static" data-visual-enrichment="case-virtual-public-gate"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-virtual-public-gate-mobile-light.svg" width="320" height="530"><img class="diagram-light" src="/assets/visual-enrichment/case-virtual-public-gate-desktop-light.svg" width="800" height="300" alt="仮想設計事例。連携時に文書ID・版・公開区分・承認を確認し、未承認・未設定は許可しない。社内報告書は連携段階で除外し、QAは公開DBだけを読み、根拠不足や専門判断はCSへ返す。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-virtual-public-gate-mobile-dark.svg" width="320" height="530"><img class="diagram-dark" src="/assets/visual-enrichment/case-virtual-public-gate-desktop-dark.svg" width="800" height="300" alt="仮想設計事例。連携時に文書ID・版・公開区分・承認を確認し、未承認・未設定は許可しない。社内報告書は連携段階で除外し、QAは公開DBだけを読み、根拠不足や専門判断はCSへ返す。" loading="lazy" decoding="async"></picture><figcaption>仮想設計：承認済みの公開根拠だけをQAへ渡す</figcaption></figure>
-
 
 <a id="設計上の選択肢" aria-hidden="true"></a>
 <a id="設計上の問題と採用方式" aria-hidden="true"></a>

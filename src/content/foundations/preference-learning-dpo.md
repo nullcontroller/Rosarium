@@ -9,7 +9,7 @@ status: published
 public: true
 lifecycle: active
 published_at: "2026-11-26"
-last_updated: "2026-12-03"
+last_updated: "2026-11-26"
 tags: [数理基礎, 選好学習, 第2段階]
 ---
 
@@ -147,9 +147,6 @@ DPOの対応は、上で置いたKL正則化目的、同じ入力の選好モデ
 最適方策を代入すると $\beta$ と対数確率比の変化が打ち消し合い、選好確率は同じになる。一方、方策は大きい $\beta$ ほど参照へ近づく。この区別が重要である。初期方策が参照そのものならmarginは0で、同じ対の損失は $\log2=0.693147$ である。
 
 検算 `python scripts/math-phase-two/n04_preference.py` は正規化定数の相殺、$F(\pi)$ のKL分解、DPO損失を確認する。さらに $\beta=1$ の三回答単体で確率単体上の格子探索を行い、解析最適解と目的値を比較する。DPOのmargin微分は有限差分で確認する。Python標準ライブラリのみ、乱数なし、恒等式の許容誤差 $10^{-10}$、有限差分 $10^{-8}$、格子の確率刻み0.002である。少数データの例を一回学習しただけで実モデルの選好を推定できるとは主張しない。
-
-<figure class="diagram diagram-static" data-visual-enrichment="math-dpo-probabilities"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/math-dpo-probabilities-mobile-light.svg" width="320" height="500"><img class="diagram-light" src="/assets/visual-enrichment/math-dpo-probabilities-desktop-light.svg" width="800" height="500" alt="本文の三候補y1,y2,y3を列A,B,Cへ対応付ける。参照(0.5,0.3,0.2)、人工報酬(1,0,−1)の解析最適方策。βを大きくすると参照へ近づく。実際の人間の選好測定ではない。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/math-dpo-probabilities-mobile-dark.svg" width="320" height="500"><img class="diagram-dark" src="/assets/visual-enrichment/math-dpo-probabilities-desktop-dark.svg" width="800" height="500" alt="本文の三候補y1,y2,y3を列A,B,Cへ対応付ける。参照(0.5,0.3,0.2)、人工報酬(1,0,−1)の解析最適方策。βを大きくすると参照へ近づく。実際の人間の選好測定ではない。" loading="lazy" decoding="async"></picture><figcaption>同じ人工報酬でも、参照からの離れ方は変わる</figcaption></figure>
-
 
 ## 偏り、Reward Hacking、費用
 

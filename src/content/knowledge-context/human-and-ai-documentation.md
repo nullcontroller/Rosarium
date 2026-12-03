@@ -6,7 +6,7 @@ title: "単一の正本から設計する人向け資料とAI向け資料"
 kind: guide
 section: knowledge-context
 status: published
-last_updated: "2026-12-03"
+last_updated: "2026-11-27"
 tags:
   - knowledge-context
 published_at: "2026-09-23"
@@ -160,9 +160,6 @@ $$
 - 例外条件を人向け資料へ追記したが、AI用Chunkには反映されていない
 
 したがって、単純な二重執筆ではなく、一つの正本から派生物を作る構成が必要です。
-
-<figure class="diagram diagram-static" data-visual-enrichment="system-version-divergence"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-version-divergence-mobile-light.svg" width="320" height="515"><img class="diagram-light" src="/assets/visual-enrichment/system-version-divergence-desktop-light.svg" width="800" height="300" alt="人向け資料とAI向け資料を別々に更新すると、版や例外条件がずれ得る。事実ごとの版を照合し、一つの正本から用途別の表現を作る必要を示す。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-version-divergence-mobile-dark.svg" width="320" height="515"><img class="diagram-dark" src="/assets/visual-enrichment/system-version-divergence-desktop-dark.svg" width="800" height="300" alt="人向け資料とAI向け資料を別々に更新すると、版や例外条件がずれ得る。事実ごとの版を照合し、一つの正本から用途別の表現を作る必要を示す。" loading="lazy" decoding="async"></picture><figcaption>同じ事実を、別々の版で管理しない</figcaption></figure>
-
 
 ---
 

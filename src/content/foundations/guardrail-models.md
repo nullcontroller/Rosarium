@@ -6,7 +6,7 @@ title: "ガードレールの数理モデル"
 kind: principle
 section: foundations
 status: published
-last_updated: "2026-12-03"
+last_updated: "2026-11-27"
 tags:
   - foundations
 published_at: "2026-09-23"
@@ -321,9 +321,6 @@ $$
 3. $P(E\mid B,\neg D)$を下げる：認可、承認、Sandbox、権限・影響範囲の制限
 
 三つの条件付き確率を測定し、それぞれを下げられるかを確認します。多層化という構成だけで堅牢性が保証されるわけではありません。
-
-<figure class="diagram diagram-static" data-visual-enrichment="system-guardrail-stages"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-guardrail-stages-mobile-light.svg" width="320" height="426"><img class="diagram-light" src="/assets/visual-enrichment/system-guardrail-stages-desktop-light.svg" width="800" height="300" alt="危険な候補が作られること、検出されないこと、実行されることを別の事象として扱う。生成を誘導し、候補を検証し、権限や承認で作用を制限する。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-guardrail-stages-mobile-dark.svg" width="320" height="426"><img class="diagram-dark" src="/assets/visual-enrichment/system-guardrail-stages-desktop-dark.svg" width="800" height="300" alt="危険な候補が作られること、検出されないこと、実行されることを別の事象として扱う。生成を誘導し、候補を検証し、権限や承認で作用を制限する。" loading="lazy" decoding="async"></picture><figcaption>生成・検出・実行で、別の制御を持つ</figcaption></figure>
-
 
 ---
 

@@ -5,7 +5,7 @@ title: 03. AIに聞くことと、AIに仕事を任せることは違う
 kind: principle
 section: foundations
 status: published
-last_updated: "2026-12-03"
+last_updated: "2026-10-08"
 entry_points:
   - ai
   - dx
@@ -160,9 +160,6 @@ AIは一般知識として知っている
 この違いを無視してAIへ仕事を任せると、AIは一般論や推測によって不足部分を埋めます。
 
 回答は自然な文章になっていても、実際の業務とは合っていない可能性があります。
-
-<figure class="diagram diagram-static" data-visual-enrichment="system-local-knowledge"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-local-knowledge-mobile-light.svg" width="320" height="395"><img class="diagram-light" src="/assets/visual-enrichment/system-local-knowledge-desktop-light.svg" width="800" height="460" alt="既存システムの変更には、仕様とコード、変更経緯、製品や顧客固有の制約、障害履歴、確認担当等の組織内情報が必要になる。分散した情報を集める必要を示す。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/system-local-knowledge-mobile-dark.svg" width="320" height="395"><img class="diagram-dark" src="/assets/visual-enrichment/system-local-knowledge-desktop-dark.svg" width="800" height="460" alt="既存システムの変更には、仕様とコード、変更経緯、製品や顧客固有の制約、障害履歴、確認担当等の組織内情報が必要になる。分散した情報を集める必要を示す。" loading="lazy" decoding="async"></picture><figcaption>一般知識だけでは、業務の前提がそろわない</figcaption></figure>
-
 
 ---
 

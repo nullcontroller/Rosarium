@@ -5,7 +5,7 @@ layer: "practice"
 kind: "guide"
 section: "practices"
 status: published
-last_updated: "2026-12-03"
+last_updated: "2026-10-08"
 order: 10
 entry_points:
   - ai
@@ -41,9 +41,6 @@ AIには、候補生成、分類、要約、検索支援など、検証可能な
 
 対象業務の委任範囲は[AI適用可否と委任レベルの設計](/foundations/applicability-and-delegation/)に沿って決め、試行の対象と受入条件を固定する。
 
-<figure class="diagram diagram-static" data-visual-enrichment="dx-operation-responsibility"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/dx-operation-responsibility-mobile-light.svg" width="320" height="375"><img class="diagram-light" src="/assets/visual-enrichment/dx-operation-responsibility-desktop-light.svg" width="800" height="300" alt="AIへ任せる単位を定義し、承認・確定・実行へは影響と可逆性に応じた追加制御を設ける。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/dx-operation-responsibility-mobile-dark.svg" width="320" height="375"><img class="diagram-dark" src="/assets/visual-enrichment/dx-operation-responsibility-desktop-dark.svg" width="800" height="300" alt="AIへ任せる単位を定義し、承認・確定・実行へは影響と可逆性に応じた追加制御を設ける。" loading="lazy" decoding="async"></picture><figcaption>候補生成と、承認・実行を分ける</figcaption></figure>
-
-
 ## 3. 小さな運用単位で検証する
 
 試行では、成功例だけでなく、誤りや判断保留を記録する。評価データ、レビュー結果、例外の種類を残し、対象範囲を広げる条件を明確にする。
@@ -62,9 +59,6 @@ AI出力を採用できない場合の代替手段を用意する。
 ## 5. 運用結果を設計へ戻す
 
 導入後は、品質、時間、コスト、レビュー負荷、差し戻し理由を確認する。結果に応じて参照資料、対象条件、評価基準、委任範囲を更新する。業務全体の工数と経過時間の比較は[第02章　AI導入は効率化とは限らない](/foundations/ai-business-design/evaluating-business-efficiency/)に沿って行う。
-
-<figure class="diagram diagram-static" data-visual-enrichment="dx-operation-cycle"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/dx-operation-cycle-mobile-light.svg" width="320" height="426"><img class="diagram-light" src="/assets/visual-enrichment/dx-operation-cycle-desktop-light.svg" width="800" height="300" alt="小さな運用で成功・誤り・例外を記録し、結果から対象範囲や委任の条件を見直す。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/dx-operation-cycle-mobile-dark.svg" width="320" height="426"><img class="diagram-dark" src="/assets/visual-enrichment/dx-operation-cycle-desktop-dark.svg" width="800" height="300" alt="小さな運用で成功・誤り・例外を記録し、結果から対象範囲や委任の条件を見直す。" loading="lazy" decoding="async"></picture><figcaption>例外と結果を、次の運用へ戻す</figcaption></figure>
-
 
 ## 6. 続けるための責任と、見直す条件を持つ
 

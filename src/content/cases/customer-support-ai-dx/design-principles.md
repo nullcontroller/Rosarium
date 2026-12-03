@@ -5,7 +5,7 @@ title: "11. 検索対象制御と回答許可の設計判断"
 kind: case
 section: cases
 status: published
-last_updated: "2026-12-03"
+last_updated: "2026-11-27"
 entry_points: [ai, dx]
 primaryCategory: business-transformation
 secondaryCategories: []
@@ -40,9 +40,6 @@ order: 11
 
 同じ症状が書かれた文書でも、製品・版数・利用環境が違えば適用できません。意味検索の順位だけに判断を任せず、適用条件を検索前に扱うことが重要でした。
 
-<figure class="diagram diagram-static" data-visual-enrichment="case-support-two-axes"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-support-two-axes-mobile-light.svg" width="320" height="375"><img class="diagram-light" src="/assets/visual-enrichment/case-support-two-axes-desktop-light.svg" width="800" height="300" alt="意味検索は内容の近さを見つける。業務適用には製品、版数、環境の条件を検索前から扱い、文書が今回の顧客へ使えるか確認する。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-support-two-axes-mobile-dark.svg" width="320" height="375"><img class="diagram-dark" src="/assets/visual-enrichment/case-support-two-axes-desktop-dark.svg" width="800" height="300" alt="意味検索は内容の近さを見つける。業務適用には製品、版数、環境の条件を検索前から扱い、文書が今回の顧客へ使えるか確認する。" loading="lazy" decoding="async"></picture><figcaption>似た説明でも、適用できる対象は別に確かめる</figcaption></figure>
-
-
 ## 11.2 検索品質をデータ管理基盤から支える
 
 検索条件を設定しても、原本と属性の対応が崩れていれば適合する根拠を選べません。RAG管理システムを新規構築し、原本管理・検索用データ管理・顧客向け対話を分けることが、この事例の設計判断です。
@@ -54,9 +51,6 @@ order: 11
 意味が近いこと、根拠として適合すること、自動回答が許されることは異なります。条件を満たす定型問い合わせは自動回答し、人間が資料・回答候補の採否を判断する案件はCS部へ渡す責任分担です。
 
 AIは不足情報の追加質問や回答候補の生成を担い、システムは条件と状態を保持し、人間は業務上の採否を判断します。有人対応へは、確認済み事項・根拠・未確認事項・停止理由を引き継ぎます。
-
-<figure class="diagram diagram-static" data-visual-enrichment="case-support-search-permission"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-support-search-permission-mobile-light.svg" width="320" height="426"><img class="diagram-light" src="/assets/visual-enrichment/case-support-search-permission-desktop-light.svg" width="800" height="300" alt="適用条件で検索対象を制御しても、専門判断を要する案件の回答を許可したことにはならない。定型条件なら自動回答し、それ以外は確認済み事項と停止理由を人へ渡す。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/case-support-search-permission-mobile-dark.svg" width="320" height="426"><img class="diagram-dark" src="/assets/visual-enrichment/case-support-search-permission-desktop-dark.svg" width="800" height="300" alt="適用条件で検索対象を制御しても、専門判断を要する案件の回答を許可したことにはならない。定型条件なら自動回答し、それ以外は確認済み事項と停止理由を人へ渡す。" loading="lazy" decoding="async"></picture><figcaption>根拠の取得資格と、自動回答の資格を分ける</figcaption></figure>
-
 
 <a id="114-pocの確認範囲と本番適用を分ける" aria-hidden="true"></a>
 

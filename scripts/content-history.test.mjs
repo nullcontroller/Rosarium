@@ -1,4 +1,3 @@
-import { beforeApprovedVisualPublication } from "./visual-publication-test-support.mjs";
 import test from "node:test";
 import assert from "node:assert/strict";
 import { contentHistory } from "../src/data/content-history.ts";
@@ -19,7 +18,7 @@ test("publication starts history and preserves original date precision", () => {
 });
 
 test("new publication is not duplicated as a revision; revisions stay chronological", () => {
-  const events = beforeApprovedVisualPublication(contentHistory("cases/specification-debt-review", { published_at: "2026-10-07" }));
+  const events = contentHistory("cases/specification-debt-review", { published_at: "2026-10-07" });
   assert.equal(events.length, 5);
   assert.equal(events[2].date, "2026-10-19");
   assert.equal(events[2].type, "revised");
@@ -50,11 +49,11 @@ test("aggregate counts separate publication, revision and Case without titles", 
 test("update_note is preserved in the dated revision without duplicating an event", () => {
   const id = "foundations/applicability-and-delegation";
   const data = { updated_at: "2026-10-08", update_note: "価値・Riskに加え、検証・修正・復旧の負担を含む委任判断を追加" };
-  const events = beforeApprovedVisualPublication(contentHistory(id, data));
+  const events = contentHistory(id, data);
   assert.equal(events.filter(event => event.date === "2026-10-08").length, 1);
   assert(events.at(-1).text.includes(data.update_note));
   assert.equal(contentHistory("example/article", data).at(-1).type, "revised");
-  const long = beforeApprovedVisualPublication(contentHistory("practices/adoption-governance", { updated_at: "2026-10-09", update_note: "追加の実質改訂" }));
+  const long = contentHistory("practices/adoption-governance", { updated_at: "2026-10-09", update_note: "追加の実質改訂" });
   assert.equal(long.length, 4);
   assert.equal(long[0].type, "published");
 });

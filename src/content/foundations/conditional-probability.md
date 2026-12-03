@@ -6,7 +6,7 @@ title: "自己回帰型生成AIの条件付き確率モデル"
 kind: principle
 section: foundations
 status: published
-last_updated: "2026-12-03"
+last_updated: "2026-11-27"
 tags:
   - foundations
 published_at: "2026-09-23"
@@ -79,9 +79,6 @@ $$
 ただし、**トークン列の確率と、回答内容の正しさは同じではありません。**
 
 文章として自然に続きやすいことは、その内容が事実であることを保証しません。
-
-<figure class="diagram diagram-static" data-visual-enrichment="math-sequence-product"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/math-sequence-product-mobile-light.svg" width="320" height="426"><img class="diagram-light" src="/assets/visual-enrichment/math-sequence-product-desktop-light.svg" width="800" height="300" alt="本文の人工例。一つ目の候補を選ぶ確率0.6と、その後に二つ目を選ぶ条件付き確率0.5の積は0.3。二トークン列の選ばれやすさであり、内容が真である確率ではない。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/math-sequence-product-mobile-dark.svg" width="320" height="426"><img class="diagram-dark" src="/assets/visual-enrichment/math-sequence-product-desktop-dark.svg" width="800" height="300" alt="本文の人工例。一つ目の候補を選ぶ確率0.6と、その後に二つ目を選ぶ条件付き確率0.5の積は0.3。二トークン列の選ばれやすさであり、内容が真である確率ではない。" loading="lazy" decoding="async"></picture><figcaption>二つの選択を、条件付き確率の積でつなぐ</figcaption></figure>
-
 
 ---
 

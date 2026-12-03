@@ -10,7 +10,7 @@ public: true
 primaryCategory: value-design
 entry_points: [ai, dx]
 tags: [AI活用, 価値設計, 効果検証, 判断]
-last_updated: "2026-12-03"
+last_updated: "2026-11-25"
 published_at: "2026-11-25"
 series: ai-essence
 series_title: "AI活用の本質を問う"
@@ -64,9 +64,6 @@ AI導入の成果は、次の四つに分けて考えられる。
 
 AIを導入したこと、利用されたこと、業務が改善したこと、事業目的を達成したことは、それぞれ異なる。
 
-<figure class="diagram diagram-static" data-visual-enrichment="dx-success-stages"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/dx-success-stages-mobile-light.svg" width="320" height="655"><img class="diagram-light" src="/assets/visual-enrichment/dx-success-stages-desktop-light.svg" width="800" height="300" alt="導入できたこと、継続利用されたこと、業務が変わったこと、価値が得られたことは異なる確認対象。自動的に次の成果へ進むという意味ではない。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/dx-success-stages-mobile-dark.svg" width="320" height="655"><img class="diagram-dark" src="/assets/visual-enrichment/dx-success-stages-desktop-dark.svg" width="800" height="300" alt="導入できたこと、継続利用されたこと、業務が変わったこと、価値が得られたことは異なる確認対象。自動的に次の成果へ進むという意味ではない。" loading="lazy" decoding="async"></picture><figcaption>導入と、成果の評価対象を分ける</figcaption></figure>
-
-
 ## 2. 工数削減が、利益の増加につながるとは限らない
 
 AI導入の効果として、作業時間の短縮が示されることがある。
@@ -86,9 +83,6 @@ AI導入の効果として、作業時間の短縮が示されることがある
 また、AIには利用料金だけでなく、教育、運用、品質確認、保守、セキュリティ対策などの費用も発生する。
 
 作業時間の短縮を、企業利益の増加と同一視することはできない。
-
-<figure class="diagram diagram-static" data-visual-enrichment="dx-time-and-value"><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/dx-time-and-value-mobile-light.svg" width="320" height="426"><img class="diagram-light" src="/assets/visual-enrichment/dx-time-and-value-desktop-light.svg" width="800" height="300" alt="生成だけでなく、確認・修正・採用までを同じ仕事の範囲で見る。時間短縮と支出・利益の変化は別に評価する。" loading="lazy" decoding="async"></picture><picture><source media="(max-width:700px)" srcset="/assets/visual-enrichment/dx-time-and-value-mobile-dark.svg" width="320" height="426"><img class="diagram-dark" src="/assets/visual-enrichment/dx-time-and-value-desktop-dark.svg" width="800" height="300" alt="生成だけでなく、確認・修正・採用までを同じ仕事の範囲で見る。時間短縮と支出・利益の変化は別に評価する。" loading="lazy" decoding="async"></picture><figcaption>短縮した作業と、業務全体の負担</figcaption></figure>
-
 
 ## 3. 成功条件は、導入する前に決める
 
