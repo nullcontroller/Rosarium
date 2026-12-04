@@ -1,0 +1,24 @@
+{
+  "pass": true,
+  "method": "Fresh isolated Chrome context; actual user Android profile not accessed; no data deletion",
+  "initial": {
+    "registrations": 1,
+    "caches": [
+      "rosarium-pwa-production-85e43bdf439fbd0a"
+    ]
+  },
+  "src": "/diagrams/editorial/case-families-narrow-light.svg",
+  "fetched": {
+    "status": 200,
+    "hash": "afcbe3fb1fbfe739e6c93f178a9d4fd12d6717f1587f83d04199536cdc0cb065"
+  },
+  "cached": [
+    {
+      "name": "rosarium-pwa-production-85e43bdf439fbd0a",
+      "stamp": "1796419349350",
+      "hash": "afcbe3fb1fbfe739e6c93f178a9d4fd12d6717f1587f83d04199536cdc0cb065"
+    }
+  ],
+  "offlineStatus": 200,
+  "offlineOldFigure": true
+}

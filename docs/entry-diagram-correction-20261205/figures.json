@@ -1,0 +1,42 @@
+[
+  {
+    "file": "case-families-wide-light.svg",
+    "width": 680,
+    "height": 208
+  },
+  {
+    "file": "case-families-wide-dark.svg",
+    "width": 680,
+    "height": 208
+  },
+  {
+    "file": "case-families-narrow-light.svg",
+    "width": 280,
+    "height": 208
+  },
+  {
+    "file": "case-families-narrow-dark.svg",
+    "width": 280,
+    "height": 208
+  },
+  {
+    "file": "knowledge-map-wide-light.svg",
+    "width": 680,
+    "height": 318
+  },
+  {
+    "file": "knowledge-map-wide-dark.svg",
+    "width": 680,
+    "height": 318
+  },
+  {
+    "file": "knowledge-map-narrow-light.svg",
+    "width": 280,
+    "height": 462
+  },
+  {
+    "file": "knowledge-map-narrow-dark.svg",
+    "width": 280,
+    "height": 462
+  }
+]

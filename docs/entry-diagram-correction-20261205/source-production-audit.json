@@ -1,0 +1,138 @@
+{
+  "at": "2026-12-04T21:19:48.808654+00:00",
+  "commit": "9d42ddc2f2c39222277f5262f0fa2ded203bdff8",
+  "rows": [
+    {
+      "file": "case-families-wide-light.svg",
+      "sourceSha256": "f5f47f97f33ccad6f23aaa29b08da6de40f8ecd938d201b81a2c64039bac1406",
+      "builtMatchesSource": true,
+      "liveMatchesSource": true,
+      "http": 200,
+      "headers": {
+        "Last-Modified": "Fri, 04 Dec 2026 03:07:19 GMT",
+        "ETag": "\"6b122e67-6a4\"",
+        "Cache-Control": "max-age=600",
+        "Age": "0"
+      },
+      "rectangles": 0,
+      "dottedPaths": 0
+    },
+    {
+      "file": "case-families-wide-dark.svg",
+      "sourceSha256": "832bffd49bc19045de213ee120b304e39ae8c86db7f7c901e19589594d21f70a",
+      "builtMatchesSource": true,
+      "liveMatchesSource": true,
+      "http": 200,
+      "headers": {
+        "Last-Modified": "Fri, 04 Dec 2026 03:07:19 GMT",
+        "ETag": "\"6b122e67-6a4\"",
+        "Cache-Control": "max-age=600",
+        "Age": "0"
+      },
+      "rectangles": 0,
+      "dottedPaths": 0
+    },
+    {
+      "file": "case-families-narrow-light.svg",
+      "sourceSha256": "afcbe3fb1fbfe739e6c93f178a9d4fd12d6717f1587f83d04199536cdc0cb065",
+      "builtMatchesSource": true,
+      "liveMatchesSource": true,
+      "http": 200,
+      "headers": {
+        "Last-Modified": "Fri, 04 Dec 2026 03:07:19 GMT",
+        "ETag": "\"6b122e67-6e7\"",
+        "Cache-Control": "max-age=600",
+        "Age": "0"
+      },
+      "rectangles": 0,
+      "dottedPaths": 1
+    },
+    {
+      "file": "case-families-narrow-dark.svg",
+      "sourceSha256": "56d005556ec83c41d311ef96b05c2c41f655da8530fca02b43efabe5eb7f5673",
+      "builtMatchesSource": true,
+      "liveMatchesSource": true,
+      "http": 200,
+      "headers": {
+        "Last-Modified": "Fri, 04 Dec 2026 03:07:19 GMT",
+        "ETag": "\"6b122e67-6e7\"",
+        "Cache-Control": "max-age=600",
+        "Age": "0"
+      },
+      "rectangles": 0,
+      "dottedPaths": 1
+    },
+    {
+      "file": "knowledge-map-wide-light.svg",
+      "sourceSha256": "06b2dad4b160084f2e579fd772903084a017528c1fd6065e4108f8d3a314e081",
+      "builtMatchesSource": true,
+      "liveMatchesSource": true,
+      "http": 200,
+      "headers": {
+        "Last-Modified": "Fri, 04 Dec 2026 03:07:19 GMT",
+        "ETag": "\"6b122e67-9d1\"",
+        "Cache-Control": "max-age=600",
+        "Age": "0"
+      },
+      "rectangles": 0,
+      "dottedPaths": 0
+    },
+    {
+      "file": "knowledge-map-wide-dark.svg",
+      "sourceSha256": "15ae3154eb5a4040bdb1edb58c2d33a9148e3333a7896ae597bc142da3ec466e",
+      "builtMatchesSource": true,
+      "liveMatchesSource": true,
+      "http": 200,
+      "headers": {
+        "Last-Modified": "Fri, 04 Dec 2026 03:07:19 GMT",
+        "ETag": "\"6b122e67-9d1\"",
+        "Cache-Control": "max-age=600",
+        "Age": "0"
+      },
+      "rectangles": 0,
+      "dottedPaths": 0
+    },
+    {
+      "file": "knowledge-map-narrow-light.svg",
+      "sourceSha256": "1ce521990b3fd50c9d4c117ff49d9c7ea2eb5ccf28362770d9d2c313629d87d3",
+      "builtMatchesSource": true,
+      "liveMatchesSource": true,
+      "http": 200,
+      "headers": {
+        "Last-Modified": "Fri, 04 Dec 2026 03:07:19 GMT",
+        "ETag": "\"6b122e67-8cf\"",
+        "Cache-Control": "max-age=600",
+        "Age": "0"
+      },
+      "rectangles": 0,
+      "dottedPaths": 0
+    },
+    {
+      "file": "knowledge-map-narrow-dark.svg",
+      "sourceSha256": "14fd904f8e1a828c85d383c86fed1e235f0a3c26e330e11d6c7fa36fca148753",
+      "builtMatchesSource": true,
+      "liveMatchesSource": true,
+      "http": 200,
+      "headers": {
+        "Last-Modified": "Fri, 04 Dec 2026 03:07:19 GMT",
+        "ETag": "\"6b122e67-8cf\"",
+        "Cache-Control": "max-age=600",
+        "Age": "0"
+      },
+      "rectangles": 0,
+      "dottedPaths": 0
+    },
+    {
+      "file": "sw.js",
+      "sourceBuildMatchesLive": false,
+      "version": "85e43bdf439fbd0a",
+      "headers": {
+        "Last-Modified": "Fri, 04 Dec 2026 03:07:19 GMT",
+        "ETag": "\"6b122e67-7cf0\"",
+        "Cache-Control": "max-age=600",
+        "Age": "0"
+      }
+    }
+  ],
+  "scope": "Public server and isolated-browser evidence; actual user Android cache not accessed"
+}

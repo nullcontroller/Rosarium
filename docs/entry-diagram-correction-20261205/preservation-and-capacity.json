@@ -1,0 +1,446 @@
+{
+  "pass": true,
+  "allArticleSourcesUnchanged": true,
+  "pages": [
+    {
+      "page": "cases",
+      "nonFigureTextPreserved": true,
+      "linksPreserved": true,
+      "oldHtmlBytes": 40138,
+      "newHtmlBytes": 39993,
+      "oldGzipBytes": 11681,
+      "newGzipBytes": 11649
+    },
+    {
+      "page": "about",
+      "nonFigureTextPreserved": true,
+      "linksPreserved": true,
+      "oldHtmlBytes": 34216,
+      "newHtmlBytes": 34216,
+      "oldGzipBytes": 10933,
+      "newGzipBytes": 10933
+    }
+  ],
+  "assets": [
+    {
+      "file": "case-families-wide-light.svg",
+      "beforeBytes": 1700,
+      "afterBytes": 2095
+    },
+    {
+      "file": "case-families-wide-dark.svg",
+      "beforeBytes": 1700,
+      "afterBytes": 2095
+    },
+    {
+      "file": "case-families-narrow-light.svg",
+      "beforeBytes": 1767,
+      "afterBytes": 2091
+    },
+    {
+      "file": "case-families-narrow-dark.svg",
+      "beforeBytes": 1767,
+      "afterBytes": 2091
+    },
+    {
+      "file": "knowledge-map-wide-light.svg",
+      "beforeBytes": 2513,
+      "afterBytes": 3588
+    },
+    {
+      "file": "knowledge-map-wide-dark.svg",
+      "beforeBytes": 2513,
+      "afterBytes": 3588
+    },
+    {
+      "file": "knowledge-map-narrow-light.svg",
+      "beforeBytes": 2255,
+      "afterBytes": 3457
+    },
+    {
+      "file": "knowledge-map-narrow-dark.svg",
+      "beforeBytes": 2255,
+      "afterBytes": 3457
+    }
+  ],
+  "comparisons": [
+    {
+      "route": "/",
+      "width": 1440,
+      "theme": "light",
+      "anchorsPreserved": true,
+      "caseCardsPreserved": true
+    },
+    {
+      "route": "/about/",
+      "width": 1440,
+      "theme": "light",
+      "anchorsPreserved": true,
+      "caseCardsPreserved": true
+    },
+    {
+      "route": "/planning/",
+      "width": 1440,
+      "theme": "light",
+      "anchorsPreserved": true,
+      "caseCardsPreserved": true
+    },
+    {
+      "route": "/dx/",
+      "width": 1440,
+      "theme": "light",
+      "anchorsPreserved": true,
+      "caseCardsPreserved": true
+    },
+    {
+      "route": "/system-design/",
+      "width": 1440,
+      "theme": "light",
+      "anchorsPreserved": true,
+      "caseCardsPreserved": true
+    },
+    {
+      "route": "/ai/",
+      "width": 1440,
+      "theme": "light",
+      "anchorsPreserved": true,
+      "caseCardsPreserved": true
+    },
+    {
+      "route": "/cases/",
+      "width": 1440,
+      "theme": "light",
+      "anchorsPreserved": true,
+      "caseCardsPreserved": true
+    },
+    {
+      "route": "/career/",
+      "width": 1440,
+      "theme": "light",
+      "anchorsPreserved": true,
+      "caseCardsPreserved": true
+    },
+    {
+      "route": "/sitemap/",
+      "width": 1440,
+      "theme": "light",
+      "anchorsPreserved": true,
+      "caseCardsPreserved": true
+    },
+    {
+      "route": "/",
+      "width": 1440,
+      "theme": "dark",
+      "anchorsPreserved": true,
+      "caseCardsPreserved": true
+    },
+    {
+      "route": "/about/",
+      "width": 1440,
+      "theme": "dark",
+      "anchorsPreserved": true,
+      "caseCardsPreserved": true
+    },
+    {
+      "route": "/planning/",
+      "width": 1440,
+      "theme": "dark",
+      "anchorsPreserved": true,
+      "caseCardsPreserved": true
+    },
+    {
+      "route": "/dx/",
+      "width": 1440,
+      "theme": "dark",
+      "anchorsPreserved": true,
+      "caseCardsPreserved": true
+    },
+    {
+      "route": "/system-design/",
+      "width": 1440,
+      "theme": "dark",
+      "anchorsPreserved": true,
+      "caseCardsPreserved": true
+    },
+    {
+      "route": "/ai/",
+      "width": 1440,
+      "theme": "dark",
+      "anchorsPreserved": true,
+      "caseCardsPreserved": true
+    },
+    {
+      "route": "/cases/",
+      "width": 1440,
+      "theme": "dark",
+      "anchorsPreserved": true,
+      "caseCardsPreserved": true
+    },
+    {
+      "route": "/career/",
+      "width": 1440,
+      "theme": "dark",
+      "anchorsPreserved": true,
+      "caseCardsPreserved": true
+    },
+    {
+      "route": "/sitemap/",
+      "width": 1440,
+      "theme": "dark",
+      "anchorsPreserved": true,
+      "caseCardsPreserved": true
+    },
+    {
+      "route": "/",
+      "width": 390,
+      "theme": "light",
+      "anchorsPreserved": true,
+      "caseCardsPreserved": true
+    },
+    {
+      "route": "/about/",
+      "width": 390,
+      "theme": "light",
+      "anchorsPreserved": true,
+      "caseCardsPreserved": true
+    },
+    {
+      "route": "/planning/",
+      "width": 390,
+      "theme": "light",
+      "anchorsPreserved": true,
+      "caseCardsPreserved": true
+    },
+    {
+      "route": "/dx/",
+      "width": 390,
+      "theme": "light",
+      "anchorsPreserved": true,
+      "caseCardsPreserved": true
+    },
+    {
+      "route": "/system-design/",
+      "width": 390,
+      "theme": "light",
+      "anchorsPreserved": true,
+      "caseCardsPreserved": true
+    },
+    {
+      "route": "/ai/",
+      "width": 390,
+      "theme": "light",
+      "anchorsPreserved": true,
+      "caseCardsPreserved": true
+    },
+    {
+      "route": "/cases/",
+      "width": 390,
+      "theme": "light",
+      "anchorsPreserved": true,
+      "caseCardsPreserved": true
+    },
+    {
+      "route": "/career/",
+      "width": 390,
+      "theme": "light",
+      "anchorsPreserved": true,
+      "caseCardsPreserved": true
+    },
+    {
+      "route": "/sitemap/",
+      "width": 390,
+      "theme": "light",
+      "anchorsPreserved": true,
+      "caseCardsPreserved": true
+    },
+    {
+      "route": "/",
+      "width": 390,
+      "theme": "dark",
+      "anchorsPreserved": true,
+      "caseCardsPreserved": true
+    },
+    {
+      "route": "/about/",
+      "width": 390,
+      "theme": "dark",
+      "anchorsPreserved": true,
+      "caseCardsPreserved": true
+    },
+    {
+      "route": "/planning/",
+      "width": 390,
+      "theme": "dark",
+      "anchorsPreserved": true,
+      "caseCardsPreserved": true
+    },
+    {
+      "route": "/dx/",
+      "width": 390,
+      "theme": "dark",
+      "anchorsPreserved": true,
+      "caseCardsPreserved": true
+    },
+    {
+      "route": "/system-design/",
+      "width": 390,
+      "theme": "dark",
+      "anchorsPreserved": true,
+      "caseCardsPreserved": true
+    },
+    {
+      "route": "/ai/",
+      "width": 390,
+      "theme": "dark",
+      "anchorsPreserved": true,
+      "caseCardsPreserved": true
+    },
+    {
+      "route": "/cases/",
+      "width": 390,
+      "theme": "dark",
+      "anchorsPreserved": true,
+      "caseCardsPreserved": true
+    },
+    {
+      "route": "/career/",
+      "width": 390,
+      "theme": "dark",
+      "anchorsPreserved": true,
+      "caseCardsPreserved": true
+    },
+    {
+      "route": "/sitemap/",
+      "width": 390,
+      "theme": "dark",
+      "anchorsPreserved": true,
+      "caseCardsPreserved": true
+    },
+    {
+      "route": "/",
+      "width": 320,
+      "theme": "light",
+      "anchorsPreserved": true,
+      "caseCardsPreserved": true
+    },
+    {
+      "route": "/about/",
+      "width": 320,
+      "theme": "light",
+      "anchorsPreserved": true,
+      "caseCardsPreserved": true
+    },
+    {
+      "route": "/planning/",
+      "width": 320,
+      "theme": "light",
+      "anchorsPreserved": true,
+      "caseCardsPreserved": true
+    },
+    {
+      "route": "/dx/",
+      "width": 320,
+      "theme": "light",
+      "anchorsPreserved": true,
+      "caseCardsPreserved": true
+    },
+    {
+      "route": "/system-design/",
+      "width": 320,
+      "theme": "light",
+      "anchorsPreserved": true,
+      "caseCardsPreserved": true
+    },
+    {
+      "route": "/ai/",
+      "width": 320,
+      "theme": "light",
+      "anchorsPreserved": true,
+      "caseCardsPreserved": true
+    },
+    {
+      "route": "/cases/",
+      "width": 320,
+      "theme": "light",
+      "anchorsPreserved": true,
+      "caseCardsPreserved": true
+    },
+    {
+      "route": "/career/",
+      "width": 320,
+      "theme": "light",
+      "anchorsPreserved": true,
+      "caseCardsPreserved": true
+    },
+    {
+      "route": "/sitemap/",
+      "width": 320,
+      "theme": "light",
+      "anchorsPreserved": true,
+      "caseCardsPreserved": true
+    },
+    {
+      "route": "/",
+      "width": 320,
+      "theme": "dark",
+      "anchorsPreserved": true,
+      "caseCardsPreserved": true
+    },
+    {
+      "route": "/about/",
+      "width": 320,
+      "theme": "dark",
+      "anchorsPreserved": true,
+      "caseCardsPreserved": true
+    },
+    {
+      "route": "/planning/",
+      "width": 320,
+      "theme": "dark",
+      "anchorsPreserved": true,
+      "caseCardsPreserved": true
+    },
+    {
+      "route": "/dx/",
+      "width": 320,
+      "theme": "dark",
+      "anchorsPreserved": true,
+      "caseCardsPreserved": true
+    },
+    {
+      "route": "/system-design/",
+      "width": 320,
+      "theme": "dark",
+      "anchorsPreserved": true,
+      "caseCardsPreserved": true
+    },
+    {
+      "route": "/ai/",
+      "width": 320,
+      "theme": "dark",
+      "anchorsPreserved": true,
+      "caseCardsPreserved": true
+    },
+    {
+      "route": "/cases/",
+      "width": 320,
+      "theme": "dark",
+      "anchorsPreserved": true,
+      "caseCardsPreserved": true
+    },
+    {
+      "route": "/career/",
+      "width": 320,
+      "theme": "dark",
+      "anchorsPreserved": true,
+      "caseCardsPreserved": true
+    },
+    {
+      "route": "/sitemap/",
+      "width": 320,
+      "theme": "dark",
+      "anchorsPreserved": true,
+      "caseCardsPreserved": true
+    }
+  ]
+}

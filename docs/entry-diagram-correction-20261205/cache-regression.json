@@ -1,0 +1,27 @@
+{
+  "pass": true,
+  "method": "Local isolated native Service Worker test; manual local registration because automatic registration is restricted to the production origin; synthetic bookmark only; actual user data untouched",
+  "seededOldCache": true,
+  "networkRetrievedNewSvg": true,
+  "offlineSvgDecoded": true,
+  "bookmarksUnchanged": true,
+  "before": [
+    {
+      "collection": "pages",
+      "id": "cases/specification-debt-review",
+      "addedAt": "2026-12-05T00:00:00.000Z",
+      "titleSnapshot": "検証用の保存項目",
+      "urlSnapshot": "http://127.0.0.1:4470/cases/specification-debt-review/"
+    }
+  ],
+  "after": [
+    {
+      "collection": "pages",
+      "id": "cases/specification-debt-review",
+      "addedAt": "2026-12-05T00:00:00.000Z",
+      "titleSnapshot": "検証用の保存項目",
+      "urlSnapshot": "http://127.0.0.1:4470/cases/specification-debt-review/"
+    }
+  ],
+  "cache": "rosarium-pwa-production-d368165168431be0"
+}
