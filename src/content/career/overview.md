@@ -38,43 +38,39 @@ publication_date_basis: fallback
 <div class="career-case-grid">
 <section class="career-case" aria-labelledby="career-support" data-career-case="customer-support-ai-dx">
 <p class="career-domain">専門領域：要件定義・システム設計</p>
-<h3 id="career-support">顧客サポートDX</h3>
+<h3 id="career-support" class="content-title"><a href="/cases/customer-support-ai-dx/">顧客サポートDX</a></h3>
 <dl>
 <dt>主要成果</dt><dd class="career-result"><strong>PoC回答正答率72％から96％へ改善し、目標達成。</strong></dd>
 <dt>担当内容</dt><dd>業務要求の整理、RAG管理システムの設計・構築、検索対象制御、評価方式の設計を担当しました。</dd>
 <dt>評価条件・制約</dt><dd>本番運用での業務効果は未測定です。</dd>
 </dl>
-<p class="career-case-link"><a href="/cases/customer-support-ai-dx/">顧客サポートDXの詳細を見る</a></p>
 </section>
 <section class="career-case" aria-labelledby="career-investigation" data-career-case="ai-technical-investigation">
 <p class="career-domain">専門領域：品質保証・障害解析</p>
-<h3 id="career-investigation">複数のソフトウェアにまたがる障害調査</h3>
+<h3 id="career-investigation" class="content-title"><a href="/cases/ai-technical-investigation/">複数のソフトウェアにまたがる障害調査</a></h3>
 <dl>
 <dt>主要成果</dt><dd class="career-result"><strong>メモリリーク解消。</strong><span>著者本人の稼働工数：2人日。</span></dd>
 <dt>担当内容</dt><dd>仮説検証、コード調査、原因候補の評価、修正案の提案を担当しました。</dd>
 <dt>評価条件・制約</dt><dd>担当チームが修正・効果検証を実施しました。工数削減効果は不明です。</dd>
 </dl>
-<p class="career-case-link"><a href="/cases/ai-technical-investigation/">障害調査の詳細を見る</a></p>
 </section>
 <section class="career-case" aria-labelledby="career-maintenance" data-career-case="three-ai-maintenance">
 <p class="career-domain">専門領域：保守設計・内製化</p>
-<h3 id="career-maintenance">レガシーソフトウェアの保守・改修</h3>
+<h3 id="career-maintenance" class="content-title"><a href="/cases/three-ai-maintenance/">レガシーソフトウェアの保守・改修</a></h3>
 <dl>
 <dt>主要成果</dt><dd class="career-result"><strong>開発期間約7割短縮。</strong></dd>
 <dt>担当内容</dt><dd>要件整理から設計・実装・単体テストまで内製し、外部委託を不要にしました。</dd>
 <dt>評価条件・制約</dt><dd>当初想定期間との比較です。AI単独の効果ではありません。</dd>
 </dl>
-<p class="career-case-link"><a href="/cases/three-ai-maintenance/">レガシー保守・改修の詳細を見る</a></p>
 </section>
 <section class="career-case" aria-labelledby="career-specification" data-career-case="specification-debt-review">
 <p class="career-domain">専門領域：仕様管理・品質保証</p>
-<h3 id="career-specification">仕様書の横断レビュー</h3>
+<h3 id="career-specification" class="content-title"><a href="/cases/specification-debt-review/">仕様書の横断レビュー</a></h3>
 <dl>
 <dt>主要成果</dt><dd class="career-result"><strong>約40件の問題を確認し、レビュー・修正を約3時間で完了。</strong></dd>
 <dt>担当内容</dt><dd>仕様書と現行コードの横断照合及び修正判断を担当しました。</dd>
 <dt>評価条件・制約</dt><dd>従来手法との工数削減率は未評価です。約3時間は移行などの準備を含む全工程の所要時間ではありません。</dd>
 </dl>
-<p class="career-case-link"><a href="/cases/specification-debt-review/">仕様書レビューの詳細を見る</a></p>
 </section>
 </div>
 
