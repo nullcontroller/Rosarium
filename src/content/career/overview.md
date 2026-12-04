@@ -4,7 +4,7 @@ seo_title: "Career | 立林裕太朗のソフトウェア開発・保守とAI活
 summary: "立林裕太朗の専門性、技術的バックグラウンド、代表実績と担当範囲、今後のキャリアを紹介します。詳細な経歴・資格・スキルセットはLinkedInにまとめています。"
 layer: career
 status: stable
-last_updated: "2026-11-26"
+last_updated: "2026-12-04"
 source:
   type: repository
   url: https://github.com/nullcontroller/Rosarium/blob/master/src/content/career/overview.md
@@ -17,11 +17,34 @@ publication_date_basis: fallback
 
 **既存ソフトウェアの問題を調べ、仕様と変更影響を確認し、設計・改修・検証につなぐエンジニアです。** 要件整理から実装・評価までを経験してきました。AIにはコードや資料の探索を支援させ、根拠の確認と技術的な判断は自分で行います。
 
+<figure class="diagram diagram-static editorial-figure" data-career-diagram="expertise">
+<div class="editorial-wide">
+<img class="diagram-light" src="/diagrams/editorial/career-expertise-wide-light.svg" width="680" height="350" alt="現在の三つの専門性が、根拠を確認する技術的な判断力と調査・設計・検証・改善を支える。その基盤からITストラテジストとシステムアーキテクトを目指す。" loading="lazy" decoding="async" />
+<img class="diagram-dark" src="/diagrams/editorial/career-expertise-wide-dark.svg" width="680" height="350" alt="現在の三つの専門性が、根拠を確認する技術的な判断力と調査・設計・検証・改善を支える。その基盤からITストラテジストとシステムアーキテクトを目指す。" loading="lazy" decoding="async" />
+</div>
+<div class="editorial-narrow">
+<img class="diagram-light" src="/diagrams/editorial/career-expertise-narrow-light.svg" width="280" height="550" alt="現在の三つの専門性が、根拠を確認する技術的な判断力と調査・設計・検証・改善を支える。その基盤からITストラテジストとシステムアーキテクトを目指す。" loading="lazy" decoding="async" />
+<img class="diagram-dark" src="/diagrams/editorial/career-expertise-narrow-dark.svg" width="280" height="550" alt="現在の三つの専門性が、根拠を確認する技術的な判断力と調査・設計・検証・改善を支える。その基盤からITストラテジストとシステムアーキテクトを目指す。" loading="lazy" decoding="async" />
+</div>
+</figure>
+
 ## 現在の専門性
 
 - **既存システムの理解・保守・改善：** コード・仕様・動作を照合し、仮説と根拠、互換性、異常系、変更影響を確認します。
 - **要件定義・システム設計：** 要求と制約を整理し、処理方式と責任分担、品質・評価条件を具体化します。
 - **AIの業務適用：** 調査に必要な情報へアクセスできるAI環境を選び、探索・比較を支援させます。AI・検索・人間の役割と停止条件を設計します。
+
+<figure class="diagram diagram-static editorial-figure" data-career-diagram="problem-solving">
+<div class="editorial-wide">
+<img class="diagram-light" src="/diagrams/editorial/career-problem-solving-wide-light.svg" width="680" height="350" alt="調査、要件整理、設計・実装、検証の各工程を通じ、著者が根拠と要求・制約を確認し、方式と成果物の採否を判断する。AIは探索・情報整理・仮説提示・実装検証を支援する。工程は必要に応じて往復する。" loading="lazy" decoding="async" />
+<img class="diagram-dark" src="/diagrams/editorial/career-problem-solving-wide-dark.svg" width="680" height="350" alt="調査、要件整理、設計・実装、検証の各工程を通じ、著者が根拠と要求・制約を確認し、方式と成果物の採否を判断する。AIは探索・情報整理・仮説提示・実装検証を支援する。工程は必要に応じて往復する。" loading="lazy" decoding="async" />
+</div>
+<div class="editorial-narrow">
+<img class="diagram-light" src="/diagrams/editorial/career-problem-solving-narrow-light.svg" width="280" height="620" alt="調査、要件整理、設計・実装、検証の各工程を通じ、著者が根拠と要求・制約を確認し、方式と成果物の採否を判断する。AIは探索・情報整理・仮説提示・実装検証を支援する。工程は必要に応じて往復する。" loading="lazy" decoding="async" />
+<img class="diagram-dark" src="/diagrams/editorial/career-problem-solving-narrow-dark.svg" width="280" height="620" alt="調査、要件整理、設計・実装、検証の各工程を通じ、著者が根拠と要求・制約を確認し、方式と成果物の採否を判断する。AIは探索・情報整理・仮説提示・実装検証を支援する。工程は必要に応じて往復する。" loading="lazy" decoding="async" />
+</div>
+<figcaption>工程は必要に応じて往復し、著者自身が根拠を確認して技術判断を行います。</figcaption>
+</figure>
 
 ## 技術的バックグラウンド
 

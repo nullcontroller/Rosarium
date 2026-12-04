@@ -67,6 +67,7 @@ const curatedRecentGrowth = [
   "category": "Rosarium",
   "icon": "updates",
   "topics": [
+    { "title": "キャリアの専門性と技術判断の役割を可視化", "summary": "現在の専門性と今後の方向性、人間による技術判断とAIによる作業支援の関係を図解しました。", "links": [{ "path": "career", "title": "キャリア" }] },
     {
       "title": "関連する技術記事の統合と説明構造の改善",
       "summary": "IT投資、AIの業務定着、プロンプト、品質評価、運用管理、Attention、生成確率に関する技術記事を主題ごとに整理しました。関連する原理と設計判断を一つの記事でたどれる構成にしました。",
@@ -107,6 +108,7 @@ const curatedRecentGrowth = [
     }
   ],
   "changes": [
+    { "action": "revised", "text": "キャリアの専門性と技術判断の役割を図解", "contentIds": ["career/overview"] },
     {
       "action": "revised",
       "text": "関連する技術記事の統合と説明構造の改善",

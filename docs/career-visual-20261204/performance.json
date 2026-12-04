@@ -1,0 +1,131 @@
+{
+  "baseline": {
+    "commit": "99f287d25e3600d15ac1e1c1646b9591af6f0750",
+    "htmlBytes": 38344,
+    "gzipBytes": 11764,
+    "figures": 0
+  },
+  "current": {
+    "htmlBytes": 42096,
+    "gzipBytes": 12421,
+    "svgBytes": 28194
+  },
+  "mainDomBefore": 125,
+  "mainDomAfter": 140,
+  "resourceSamples": [
+    {
+      "width": 1440,
+      "theme": "light",
+      "svg": [
+        {
+          "name": "career-expertise-wide-light.svg",
+          "transfer": 3405,
+          "decoded": 3105
+        },
+        {
+          "name": "career-problem-solving-wide-light.svg",
+          "transfer": 4096,
+          "decoded": 3796
+        }
+      ],
+      "cls": 0,
+      "domContentLoadedMs": 311.5,
+      "dom": 395
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "svg": [
+        {
+          "name": "career-expertise-wide-dark.svg",
+          "transfer": 3405,
+          "decoded": 3105
+        },
+        {
+          "name": "career-problem-solving-wide-dark.svg",
+          "transfer": 4096,
+          "decoded": 3796
+        }
+      ],
+      "cls": 0,
+      "domContentLoadedMs": 340.69999998807907,
+      "dom": 395
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "svg": [
+        {
+          "name": "career-expertise-narrow-light.svg",
+          "transfer": 3214,
+          "decoded": 2914
+        },
+        {
+          "name": "career-problem-solving-narrow-light.svg",
+          "transfer": 4582,
+          "decoded": 4282
+        }
+      ],
+      "cls": 0,
+      "domContentLoadedMs": 262.30000001192093,
+      "dom": 395
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "svg": [
+        {
+          "name": "career-expertise-narrow-dark.svg",
+          "transfer": 3214,
+          "decoded": 2914
+        },
+        {
+          "name": "career-problem-solving-narrow-dark.svg",
+          "transfer": 4582,
+          "decoded": 4282
+        }
+      ],
+      "cls": 0,
+      "domContentLoadedMs": 288.2000000476837,
+      "dom": 395
+    },
+    {
+      "width": 320,
+      "theme": "light",
+      "svg": [
+        {
+          "name": "career-expertise-narrow-light.svg",
+          "transfer": 3214,
+          "decoded": 2914
+        },
+        {
+          "name": "career-problem-solving-narrow-light.svg",
+          "transfer": 4582,
+          "decoded": 4282
+        }
+      ],
+      "cls": 0,
+      "domContentLoadedMs": 272.39999997615814,
+      "dom": 395
+    },
+    {
+      "width": 320,
+      "theme": "dark",
+      "svg": [
+        {
+          "name": "career-expertise-narrow-dark.svg",
+          "transfer": 3214,
+          "decoded": 2914
+        },
+        {
+          "name": "career-problem-solving-narrow-dark.svg",
+          "transfer": 4582,
+          "decoded": 4282
+        }
+      ],
+      "cls": 0,
+      "domContentLoadedMs": 251.30000001192093,
+      "dom": 395
+    }
+  ]
+}

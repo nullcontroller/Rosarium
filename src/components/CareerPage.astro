@@ -3,7 +3,7 @@ import { getEntry, render } from "astro:content";
 import Site from "../layouts/Site.astro";
 import MarkdownBody from "./MarkdownBody.astro";
 
-import { statusLabel, publicEntry } from "../lib/site";
+import { statusLabel, publicEntry, base } from "../lib/site";
 import Icon from "./Icon.astro";
 const entry = await getEntry("career", "overview");
 if (!entry) throw new Error("Career content missing");
@@ -29,6 +29,7 @@ const d = entry.data;
   lastUpdated={d.last_updated}
   headings={headings}
 >
+  <link slot="head" rel="stylesheet" href={`${base}/diagrams/editorial/figures.css`} />
   <article data-pagefind-body>
     <div class="document-title-row">
       <Icon name="career" size="page" />
