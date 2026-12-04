@@ -1,0 +1,1010 @@
+{
+  "pass": true,
+  "origin": "https://nullcontroller.tail8bbb3b.ts.net:8453",
+  "phase": "supplement-staging",
+  "method": "Chrome viewport emulation; analytics blocked; not physical-device testing",
+  "rows": [
+    {
+      "route": "/cases/",
+      "width": 1440,
+      "theme": "light",
+      "http": 200,
+      "images": [
+        "/reviews/entry-diagram-correction-20261205-r2/assets/case-families-wide-light.svg"
+      ],
+      "svgIssues": [],
+      "errors": [],
+      "overflow": false,
+      "dom": 15696,
+      "figures": [
+        {
+          "class": "diagram diagram-static editorial-figure",
+          "images": [
+            "/reviews/entry-diagram-correction-20261205-r2/assets/case-families-wide-light.svg",
+            "/reviews/entry-diagram-correction-20261205-r2/assets/case-families-wide-dark.svg",
+            "/reviews/entry-diagram-correction-20261205-r2/assets/case-families-narrow-light.svg",
+            "/reviews/entry-diagram-correction-20261205-r2/assets/case-families-narrow-dark.svg"
+          ]
+        }
+      ],
+      "title": "事例",
+      "caseCards": [
+        {
+          "id": "cases/customer-support-ai-dx",
+          "text": "生成AI / RAGによる顧客サポートDX実務に基づきRAG管理システムを新規設計・構築し、メタデータによる検索対象制御後のPoCで回答正答率72％から96％への改善を確認した事例です。本番での回答品質と業務削減効果は確認していません。状態：公開実務事例Book最終更新：2026年11月27日実務に基づく設計事例：第1回PoCの回答正答率72％を受けRAG管理基盤を構築し、第2回PoCで96％を確認。業務効果は試算です。課題企画から与えられた工数削減・自己解決の目標を、回答と有人対応をつなぐシステム要件へ落とす。設計追加質問で条件を特定し、検索対象を制限してRAGへ渡す。回答項目の許可・適用条件を別に検証し、根拠不足・専門判断では人へ引き継ぐ。設計の到達点RAG管理基盤と対象条件の整備後、PoCで回答正答率72％から96％への改善を確認した。本番品質・業務効果とは区別する。仮想設計顧客サポートDXの実務経験を起点として、異なる条件下でのシステム設計を検討する。",
+          "links": [
+            {
+              "href": "/cases/customer-support-ai-dx/",
+              "text": "生成AI / RAGによる顧客サポートDX"
+            },
+            {
+              "href": "/cases/customer-support-ai-dx/#virtual-designs",
+              "text": "仮想設計"
+            }
+          ]
+        },
+        {
+          "id": "cases/specification-debt-review",
+          "text": "仕様書と実装の不整合をどう解消するか長期保守されたソフトウェアを対象に、仕様書と現行コードの整合性を確認した実務事例。AIによる横断調査と人間による根拠確認・修正判断を組み合わせ、約40件の問題を確認した過程を示す。実務事例最終更新：2026年12月4日実務実績課題変換レビューで、長期保守された仕様書と現在の実装の整合確認が必要になった。設計仕様書と現在のコードをAIが横断調査し、人間が根拠と変更前後を確認して修正を判断した。結果約40件の問題を確認し、修正するものと現状維持するものを人間が判断した。工数削減率は未測定。",
+          "links": [
+            {
+              "href": "/cases/specification-debt-review/",
+              "text": "仕様書と実装の不整合をどう解消するか"
+            }
+          ]
+        },
+        {
+          "id": "cases/three-ai-maintenance",
+          "text": "複数AIを使い分けるレガシー保守要件整理から単体テストまで内製し、外部委託を不要にした保守事例です。開発期間は当初想定との比較で約7割短縮。複数AIの調査支援と、人間の仕様・異常系の判断をつなぎました。実務事例Book最終更新：2026年11月27日実務実績課題コード、過去資料、仕様検討に必要な情報が分散し、一つのAIだけでは保守判断に必要な情報が揃わなかった。設計コードはGitHub Copilot、過去資料はMicrosoft 365 Copilot、仕様検討はGPTを中心に使い分け、人が確認して結果をつないだ。結果要件整理から単体テストまで内製し、外部委託を不要にした。当初想定の開発期間と比べ約7割短縮。各AI単体の効果を切り分けた値ではない。",
+          "links": [
+            {
+              "href": "/cases/three-ai-maintenance/",
+              "text": "複数AIを使い分けるレガシー保守"
+            }
+          ]
+        },
+        {
+          "id": "cases/ai-technical-investigation",
+          "text": "複数のソフトウェアにまたがる障害調査の設計私の稼働工数：2人日。最終成果：残存メモリリークの解消。工数削減効果は不明（比較データなし）。生成AIを活用した仮説検証と技術判断、関係担当者の修正・検証を全9章で追う。状態：公開実務事例Book最終更新：2026年11月27日実務経験を公開用に抽象化した調査記録課題共通コンポーネント更新後のクラッシュと、別に残ったメモリリークの原因候補を調べる。設計担当領域からコード確認・証拠の収集・版間比較を進め、未確定の候補と根拠を担当チームへ引き継ぐ。結果私の稼働工数は2人日。私の調査・技術判断・修正依頼と担当者の修正・検証により、残存メモリリークが解消した。経過日数や総工数とは区別し、比較データがなく工数削減効果は不明。",
+          "links": [
+            {
+              "href": "/cases/ai-technical-investigation/",
+              "text": "複数のソフトウェアにまたがる障害調査の設計"
+            }
+          ]
+        },
+        {
+          "id": "cases/asset-management-app-a-architecture",
+          "text": "個人資産管理Webアプリの設計と開発 ― 低コスト・低保守負担を目指したシステム構築個人資産管理の負担を減らす目的から対応範囲・費用・保守性・セキュリティを整理し、方式と運用を決めた事例。生成AIを活用した開発管理と品質保証も扱う。個人開発事例最終更新：2026年11月29日",
+          "links": [
+            {
+              "href": "/cases/asset-management-app-a-architecture/",
+              "text": "個人資産管理Webアプリの設計と開発 ― 低コスト・低保守負担を目指したシステム構築"
+            }
+          ]
+        }
+      ],
+      "anchors": [
+        "active-cases",
+        "active-cases-heading",
+        "case-customer-support-ai-dx",
+        "design-studies-cases-customer-support-ai-dx",
+        "case-specification-debt-review",
+        "case-three-ai-maintenance",
+        "case-ai-technical-investigation",
+        "personal-cases",
+        "personal-cases-heading",
+        "past-cases",
+        "past-cases-heading"
+      ]
+    },
+    {
+      "route": "/about/",
+      "width": 1440,
+      "theme": "light",
+      "http": 200,
+      "images": [
+        "/reviews/entry-diagram-correction-20261205-r2/assets/knowledge-map-wide-light.svg"
+      ],
+      "svgIssues": [],
+      "errors": [],
+      "overflow": false,
+      "dom": 311,
+      "figures": [
+        {
+          "class": "diagram diagram-static editorial-figure",
+          "images": [
+            "/reviews/entry-diagram-correction-20261205-r2/assets/knowledge-map-wide-light.svg",
+            "/reviews/entry-diagram-correction-20261205-r2/assets/knowledge-map-wide-dark.svg",
+            "/reviews/entry-diagram-correction-20261205-r2/assets/knowledge-map-narrow-light.svg",
+            "/reviews/entry-diagram-correction-20261205-r2/assets/knowledge-map-narrow-dark.svg"
+          ]
+        }
+      ],
+      "title": "Rosariumとは？",
+      "caseCards": [],
+      "anchors": [
+        "toc-rosariumの目的",
+        "toc-制作した背景と-知識を公開する理由",
+        "toc-rosariumという名前について",
+        "toc-公開した知識にも手を入れる",
+        "toc-扱う専門領域",
+        "toc-コンテンツの構成と読み方",
+        "toc-複雑な構造を可視化して伝える",
+        "toc-発信-編集方針"
+      ]
+    },
+    {
+      "route": "/sitemap/",
+      "width": 1440,
+      "theme": "light",
+      "http": 200,
+      "images": [],
+      "svgIssues": [],
+      "errors": [],
+      "overflow": false,
+      "dom": 453,
+      "figures": [
+        {
+          "class": "domain-relationships diagram diagram-static editorial-figure",
+          "caption": "四つの専門領域は上下の優劣や一方向の工程ではありません。業務とシステムを照合し、結果を構想へ戻します。AIは実現手段の一つであり、採用を前提としません。",
+          "images": []
+        }
+      ],
+      "title": "サイトマップ",
+      "caseCards": [],
+      "anchors": [
+        "domain-relationships",
+        "relationship-title-680",
+        "relationship-desc-680",
+        "relationship-arrow-680",
+        "relationship-title-280",
+        "relationship-desc-280",
+        "relationship-arrow-280",
+        "relationship-caption",
+        "choose-domain",
+        "domain-planning",
+        "domain-dx",
+        "domain-system-design",
+        "domain-ai",
+        "cross-domain-cases",
+        "site-gateways"
+      ]
+    },
+    {
+      "route": "/cases/",
+      "width": 1440,
+      "theme": "dark",
+      "http": 200,
+      "images": [
+        "/reviews/entry-diagram-correction-20261205-r2/assets/case-families-wide-dark.svg"
+      ],
+      "svgIssues": [],
+      "errors": [],
+      "overflow": false,
+      "dom": 15696,
+      "figures": [
+        {
+          "class": "diagram diagram-static editorial-figure",
+          "images": [
+            "/reviews/entry-diagram-correction-20261205-r2/assets/case-families-wide-light.svg",
+            "/reviews/entry-diagram-correction-20261205-r2/assets/case-families-wide-dark.svg",
+            "/reviews/entry-diagram-correction-20261205-r2/assets/case-families-narrow-light.svg",
+            "/reviews/entry-diagram-correction-20261205-r2/assets/case-families-narrow-dark.svg"
+          ]
+        }
+      ],
+      "title": "事例",
+      "caseCards": [
+        {
+          "id": "cases/customer-support-ai-dx",
+          "text": "生成AI / RAGによる顧客サポートDX実務に基づきRAG管理システムを新規設計・構築し、メタデータによる検索対象制御後のPoCで回答正答率72％から96％への改善を確認した事例です。本番での回答品質と業務削減効果は確認していません。状態：公開実務事例Book最終更新：2026年11月27日実務に基づく設計事例：第1回PoCの回答正答率72％を受けRAG管理基盤を構築し、第2回PoCで96％を確認。業務効果は試算です。課題企画から与えられた工数削減・自己解決の目標を、回答と有人対応をつなぐシステム要件へ落とす。設計追加質問で条件を特定し、検索対象を制限してRAGへ渡す。回答項目の許可・適用条件を別に検証し、根拠不足・専門判断では人へ引き継ぐ。設計の到達点RAG管理基盤と対象条件の整備後、PoCで回答正答率72％から96％への改善を確認した。本番品質・業務効果とは区別する。仮想設計顧客サポートDXの実務経験を起点として、異なる条件下でのシステム設計を検討する。",
+          "links": [
+            {
+              "href": "/cases/customer-support-ai-dx/",
+              "text": "生成AI / RAGによる顧客サポートDX"
+            },
+            {
+              "href": "/cases/customer-support-ai-dx/#virtual-designs",
+              "text": "仮想設計"
+            }
+          ]
+        },
+        {
+          "id": "cases/specification-debt-review",
+          "text": "仕様書と実装の不整合をどう解消するか長期保守されたソフトウェアを対象に、仕様書と現行コードの整合性を確認した実務事例。AIによる横断調査と人間による根拠確認・修正判断を組み合わせ、約40件の問題を確認した過程を示す。実務事例最終更新：2026年12月4日実務実績課題変換レビューで、長期保守された仕様書と現在の実装の整合確認が必要になった。設計仕様書と現在のコードをAIが横断調査し、人間が根拠と変更前後を確認して修正を判断した。結果約40件の問題を確認し、修正するものと現状維持するものを人間が判断した。工数削減率は未測定。",
+          "links": [
+            {
+              "href": "/cases/specification-debt-review/",
+              "text": "仕様書と実装の不整合をどう解消するか"
+            }
+          ]
+        },
+        {
+          "id": "cases/three-ai-maintenance",
+          "text": "複数AIを使い分けるレガシー保守要件整理から単体テストまで内製し、外部委託を不要にした保守事例です。開発期間は当初想定との比較で約7割短縮。複数AIの調査支援と、人間の仕様・異常系の判断をつなぎました。実務事例Book最終更新：2026年11月27日実務実績課題コード、過去資料、仕様検討に必要な情報が分散し、一つのAIだけでは保守判断に必要な情報が揃わなかった。設計コードはGitHub Copilot、過去資料はMicrosoft 365 Copilot、仕様検討はGPTを中心に使い分け、人が確認して結果をつないだ。結果要件整理から単体テストまで内製し、外部委託を不要にした。当初想定の開発期間と比べ約7割短縮。各AI単体の効果を切り分けた値ではない。",
+          "links": [
+            {
+              "href": "/cases/three-ai-maintenance/",
+              "text": "複数AIを使い分けるレガシー保守"
+            }
+          ]
+        },
+        {
+          "id": "cases/ai-technical-investigation",
+          "text": "複数のソフトウェアにまたがる障害調査の設計私の稼働工数：2人日。最終成果：残存メモリリークの解消。工数削減効果は不明（比較データなし）。生成AIを活用した仮説検証と技術判断、関係担当者の修正・検証を全9章で追う。状態：公開実務事例Book最終更新：2026年11月27日実務経験を公開用に抽象化した調査記録課題共通コンポーネント更新後のクラッシュと、別に残ったメモリリークの原因候補を調べる。設計担当領域からコード確認・証拠の収集・版間比較を進め、未確定の候補と根拠を担当チームへ引き継ぐ。結果私の稼働工数は2人日。私の調査・技術判断・修正依頼と担当者の修正・検証により、残存メモリリークが解消した。経過日数や総工数とは区別し、比較データがなく工数削減効果は不明。",
+          "links": [
+            {
+              "href": "/cases/ai-technical-investigation/",
+              "text": "複数のソフトウェアにまたがる障害調査の設計"
+            }
+          ]
+        },
+        {
+          "id": "cases/asset-management-app-a-architecture",
+          "text": "個人資産管理Webアプリの設計と開発 ― 低コスト・低保守負担を目指したシステム構築個人資産管理の負担を減らす目的から対応範囲・費用・保守性・セキュリティを整理し、方式と運用を決めた事例。生成AIを活用した開発管理と品質保証も扱う。個人開発事例最終更新：2026年11月29日",
+          "links": [
+            {
+              "href": "/cases/asset-management-app-a-architecture/",
+              "text": "個人資産管理Webアプリの設計と開発 ― 低コスト・低保守負担を目指したシステム構築"
+            }
+          ]
+        }
+      ],
+      "anchors": [
+        "active-cases",
+        "active-cases-heading",
+        "case-customer-support-ai-dx",
+        "design-studies-cases-customer-support-ai-dx",
+        "case-specification-debt-review",
+        "case-three-ai-maintenance",
+        "case-ai-technical-investigation",
+        "personal-cases",
+        "personal-cases-heading",
+        "past-cases",
+        "past-cases-heading"
+      ]
+    },
+    {
+      "route": "/about/",
+      "width": 1440,
+      "theme": "dark",
+      "http": 200,
+      "images": [
+        "/reviews/entry-diagram-correction-20261205-r2/assets/knowledge-map-wide-dark.svg"
+      ],
+      "svgIssues": [],
+      "errors": [],
+      "overflow": false,
+      "dom": 311,
+      "figures": [
+        {
+          "class": "diagram diagram-static editorial-figure",
+          "images": [
+            "/reviews/entry-diagram-correction-20261205-r2/assets/knowledge-map-wide-light.svg",
+            "/reviews/entry-diagram-correction-20261205-r2/assets/knowledge-map-wide-dark.svg",
+            "/reviews/entry-diagram-correction-20261205-r2/assets/knowledge-map-narrow-light.svg",
+            "/reviews/entry-diagram-correction-20261205-r2/assets/knowledge-map-narrow-dark.svg"
+          ]
+        }
+      ],
+      "title": "Rosariumとは？",
+      "caseCards": [],
+      "anchors": [
+        "toc-rosariumの目的",
+        "toc-制作した背景と-知識を公開する理由",
+        "toc-rosariumという名前について",
+        "toc-公開した知識にも手を入れる",
+        "toc-扱う専門領域",
+        "toc-コンテンツの構成と読み方",
+        "toc-複雑な構造を可視化して伝える",
+        "toc-発信-編集方針"
+      ]
+    },
+    {
+      "route": "/sitemap/",
+      "width": 1440,
+      "theme": "dark",
+      "http": 200,
+      "images": [],
+      "svgIssues": [],
+      "errors": [],
+      "overflow": false,
+      "dom": 453,
+      "figures": [
+        {
+          "class": "domain-relationships diagram diagram-static editorial-figure",
+          "caption": "四つの専門領域は上下の優劣や一方向の工程ではありません。業務とシステムを照合し、結果を構想へ戻します。AIは実現手段の一つであり、採用を前提としません。",
+          "images": []
+        }
+      ],
+      "title": "サイトマップ",
+      "caseCards": [],
+      "anchors": [
+        "domain-relationships",
+        "relationship-title-680",
+        "relationship-desc-680",
+        "relationship-arrow-680",
+        "relationship-title-280",
+        "relationship-desc-280",
+        "relationship-arrow-280",
+        "relationship-caption",
+        "choose-domain",
+        "domain-planning",
+        "domain-dx",
+        "domain-system-design",
+        "domain-ai",
+        "cross-domain-cases",
+        "site-gateways"
+      ]
+    },
+    {
+      "route": "/cases/",
+      "width": 390,
+      "theme": "light",
+      "http": 200,
+      "images": [
+        "/reviews/entry-diagram-correction-20261205-r2/assets/case-families-narrow-light.svg"
+      ],
+      "svgIssues": [],
+      "errors": [],
+      "overflow": false,
+      "dom": 376,
+      "figures": [
+        {
+          "class": "diagram diagram-static editorial-figure",
+          "images": [
+            "/reviews/entry-diagram-correction-20261205-r2/assets/case-families-wide-light.svg",
+            "/reviews/entry-diagram-correction-20261205-r2/assets/case-families-wide-dark.svg",
+            "/reviews/entry-diagram-correction-20261205-r2/assets/case-families-narrow-light.svg",
+            "/reviews/entry-diagram-correction-20261205-r2/assets/case-families-narrow-dark.svg"
+          ]
+        }
+      ],
+      "title": "事例",
+      "caseCards": [
+        {
+          "id": "cases/customer-support-ai-dx",
+          "text": "生成AI / RAGによる顧客サポートDX実務に基づきRAG管理システムを新規設計・構築し、メタデータによる検索対象制御後のPoCで回答正答率72％から96％への改善を確認した事例です。本番での回答品質と業務削減効果は確認していません。状態：公開実務事例Book最終更新：2026年11月27日実務に基づく設計事例：第1回PoCの回答正答率72％を受けRAG管理基盤を構築し、第2回PoCで96％を確認。業務効果は試算です。課題企画から与えられた工数削減・自己解決の目標を、回答と有人対応をつなぐシステム要件へ落とす。設計追加質問で条件を特定し、検索対象を制限してRAGへ渡す。回答項目の許可・適用条件を別に検証し、根拠不足・専門判断では人へ引き継ぐ。設計の到達点RAG管理基盤と対象条件の整備後、PoCで回答正答率72％から96％への改善を確認した。本番品質・業務効果とは区別する。仮想設計顧客サポートDXの実務経験を起点として、異なる条件下でのシステム設計を検討する。",
+          "links": [
+            {
+              "href": "/cases/customer-support-ai-dx/",
+              "text": "生成AI / RAGによる顧客サポートDX"
+            },
+            {
+              "href": "/cases/customer-support-ai-dx/#virtual-designs",
+              "text": "仮想設計"
+            }
+          ]
+        },
+        {
+          "id": "cases/specification-debt-review",
+          "text": "仕様書と実装の不整合をどう解消するか長期保守されたソフトウェアを対象に、仕様書と現行コードの整合性を確認した実務事例。AIによる横断調査と人間による根拠確認・修正判断を組み合わせ、約40件の問題を確認した過程を示す。実務事例最終更新：2026年12月4日実務実績課題変換レビューで、長期保守された仕様書と現在の実装の整合確認が必要になった。設計仕様書と現在のコードをAIが横断調査し、人間が根拠と変更前後を確認して修正を判断した。結果約40件の問題を確認し、修正するものと現状維持するものを人間が判断した。工数削減率は未測定。",
+          "links": [
+            {
+              "href": "/cases/specification-debt-review/",
+              "text": "仕様書と実装の不整合をどう解消するか"
+            }
+          ]
+        },
+        {
+          "id": "cases/three-ai-maintenance",
+          "text": "複数AIを使い分けるレガシー保守要件整理から単体テストまで内製し、外部委託を不要にした保守事例です。開発期間は当初想定との比較で約7割短縮。複数AIの調査支援と、人間の仕様・異常系の判断をつなぎました。実務事例Book最終更新：2026年11月27日実務実績課題コード、過去資料、仕様検討に必要な情報が分散し、一つのAIだけでは保守判断に必要な情報が揃わなかった。設計コードはGitHub Copilot、過去資料はMicrosoft 365 Copilot、仕様検討はGPTを中心に使い分け、人が確認して結果をつないだ。結果要件整理から単体テストまで内製し、外部委託を不要にした。当初想定の開発期間と比べ約7割短縮。各AI単体の効果を切り分けた値ではない。",
+          "links": [
+            {
+              "href": "/cases/three-ai-maintenance/",
+              "text": "複数AIを使い分けるレガシー保守"
+            }
+          ]
+        },
+        {
+          "id": "cases/ai-technical-investigation",
+          "text": "複数のソフトウェアにまたがる障害調査の設計私の稼働工数：2人日。最終成果：残存メモリリークの解消。工数削減効果は不明（比較データなし）。生成AIを活用した仮説検証と技術判断、関係担当者の修正・検証を全9章で追う。状態：公開実務事例Book最終更新：2026年11月27日実務経験を公開用に抽象化した調査記録課題共通コンポーネント更新後のクラッシュと、別に残ったメモリリークの原因候補を調べる。設計担当領域からコード確認・証拠の収集・版間比較を進め、未確定の候補と根拠を担当チームへ引き継ぐ。結果私の稼働工数は2人日。私の調査・技術判断・修正依頼と担当者の修正・検証により、残存メモリリークが解消した。経過日数や総工数とは区別し、比較データがなく工数削減効果は不明。",
+          "links": [
+            {
+              "href": "/cases/ai-technical-investigation/",
+              "text": "複数のソフトウェアにまたがる障害調査の設計"
+            }
+          ]
+        },
+        {
+          "id": "cases/asset-management-app-a-architecture",
+          "text": "個人資産管理Webアプリの設計と開発 ― 低コスト・低保守負担を目指したシステム構築個人資産管理の負担を減らす目的から対応範囲・費用・保守性・セキュリティを整理し、方式と運用を決めた事例。生成AIを活用した開発管理と品質保証も扱う。個人開発事例最終更新：2026年11月29日",
+          "links": [
+            {
+              "href": "/cases/asset-management-app-a-architecture/",
+              "text": "個人資産管理Webアプリの設計と開発 ― 低コスト・低保守負担を目指したシステム構築"
+            }
+          ]
+        }
+      ],
+      "anchors": [
+        "active-cases",
+        "active-cases-heading",
+        "case-customer-support-ai-dx",
+        "design-studies-cases-customer-support-ai-dx",
+        "case-specification-debt-review",
+        "case-three-ai-maintenance",
+        "case-ai-technical-investigation",
+        "personal-cases",
+        "personal-cases-heading",
+        "past-cases",
+        "past-cases-heading"
+      ]
+    },
+    {
+      "route": "/about/",
+      "width": 390,
+      "theme": "light",
+      "http": 200,
+      "images": [
+        "/reviews/entry-diagram-correction-20261205-r2/assets/knowledge-map-narrow-light.svg"
+      ],
+      "svgIssues": [],
+      "errors": [],
+      "overflow": false,
+      "dom": 311,
+      "figures": [
+        {
+          "class": "diagram diagram-static editorial-figure",
+          "images": [
+            "/reviews/entry-diagram-correction-20261205-r2/assets/knowledge-map-wide-light.svg",
+            "/reviews/entry-diagram-correction-20261205-r2/assets/knowledge-map-wide-dark.svg",
+            "/reviews/entry-diagram-correction-20261205-r2/assets/knowledge-map-narrow-light.svg",
+            "/reviews/entry-diagram-correction-20261205-r2/assets/knowledge-map-narrow-dark.svg"
+          ]
+        }
+      ],
+      "title": "Rosariumとは？",
+      "caseCards": [],
+      "anchors": [
+        "toc-rosariumの目的",
+        "toc-制作した背景と-知識を公開する理由",
+        "toc-rosariumという名前について",
+        "toc-公開した知識にも手を入れる",
+        "toc-扱う専門領域",
+        "toc-コンテンツの構成と読み方",
+        "toc-複雑な構造を可視化して伝える",
+        "toc-発信-編集方針"
+      ]
+    },
+    {
+      "route": "/sitemap/",
+      "width": 390,
+      "theme": "light",
+      "http": 200,
+      "images": [],
+      "svgIssues": [],
+      "errors": [],
+      "overflow": false,
+      "dom": 453,
+      "figures": [
+        {
+          "class": "domain-relationships diagram diagram-static editorial-figure",
+          "caption": "四つの専門領域は上下の優劣や一方向の工程ではありません。業務とシステムを照合し、結果を構想へ戻します。AIは実現手段の一つであり、採用を前提としません。",
+          "images": []
+        }
+      ],
+      "title": "サイトマップ",
+      "caseCards": [],
+      "anchors": [
+        "domain-relationships",
+        "relationship-title-680",
+        "relationship-desc-680",
+        "relationship-arrow-680",
+        "relationship-title-280",
+        "relationship-desc-280",
+        "relationship-arrow-280",
+        "relationship-caption",
+        "choose-domain",
+        "domain-planning",
+        "domain-dx",
+        "domain-system-design",
+        "domain-ai",
+        "cross-domain-cases",
+        "site-gateways"
+      ]
+    },
+    {
+      "route": "/cases/",
+      "width": 390,
+      "theme": "dark",
+      "http": 200,
+      "images": [
+        "/reviews/entry-diagram-correction-20261205-r2/assets/case-families-narrow-dark.svg"
+      ],
+      "svgIssues": [],
+      "errors": [],
+      "overflow": false,
+      "dom": 376,
+      "figures": [
+        {
+          "class": "diagram diagram-static editorial-figure",
+          "images": [
+            "/reviews/entry-diagram-correction-20261205-r2/assets/case-families-wide-light.svg",
+            "/reviews/entry-diagram-correction-20261205-r2/assets/case-families-wide-dark.svg",
+            "/reviews/entry-diagram-correction-20261205-r2/assets/case-families-narrow-light.svg",
+            "/reviews/entry-diagram-correction-20261205-r2/assets/case-families-narrow-dark.svg"
+          ]
+        }
+      ],
+      "title": "事例",
+      "caseCards": [
+        {
+          "id": "cases/customer-support-ai-dx",
+          "text": "生成AI / RAGによる顧客サポートDX実務に基づきRAG管理システムを新規設計・構築し、メタデータによる検索対象制御後のPoCで回答正答率72％から96％への改善を確認した事例です。本番での回答品質と業務削減効果は確認していません。状態：公開実務事例Book最終更新：2026年11月27日実務に基づく設計事例：第1回PoCの回答正答率72％を受けRAG管理基盤を構築し、第2回PoCで96％を確認。業務効果は試算です。課題企画から与えられた工数削減・自己解決の目標を、回答と有人対応をつなぐシステム要件へ落とす。設計追加質問で条件を特定し、検索対象を制限してRAGへ渡す。回答項目の許可・適用条件を別に検証し、根拠不足・専門判断では人へ引き継ぐ。設計の到達点RAG管理基盤と対象条件の整備後、PoCで回答正答率72％から96％への改善を確認した。本番品質・業務効果とは区別する。仮想設計顧客サポートDXの実務経験を起点として、異なる条件下でのシステム設計を検討する。",
+          "links": [
+            {
+              "href": "/cases/customer-support-ai-dx/",
+              "text": "生成AI / RAGによる顧客サポートDX"
+            },
+            {
+              "href": "/cases/customer-support-ai-dx/#virtual-designs",
+              "text": "仮想設計"
+            }
+          ]
+        },
+        {
+          "id": "cases/specification-debt-review",
+          "text": "仕様書と実装の不整合をどう解消するか長期保守されたソフトウェアを対象に、仕様書と現行コードの整合性を確認した実務事例。AIによる横断調査と人間による根拠確認・修正判断を組み合わせ、約40件の問題を確認した過程を示す。実務事例最終更新：2026年12月4日実務実績課題変換レビューで、長期保守された仕様書と現在の実装の整合確認が必要になった。設計仕様書と現在のコードをAIが横断調査し、人間が根拠と変更前後を確認して修正を判断した。結果約40件の問題を確認し、修正するものと現状維持するものを人間が判断した。工数削減率は未測定。",
+          "links": [
+            {
+              "href": "/cases/specification-debt-review/",
+              "text": "仕様書と実装の不整合をどう解消するか"
+            }
+          ]
+        },
+        {
+          "id": "cases/three-ai-maintenance",
+          "text": "複数AIを使い分けるレガシー保守要件整理から単体テストまで内製し、外部委託を不要にした保守事例です。開発期間は当初想定との比較で約7割短縮。複数AIの調査支援と、人間の仕様・異常系の判断をつなぎました。実務事例Book最終更新：2026年11月27日実務実績課題コード、過去資料、仕様検討に必要な情報が分散し、一つのAIだけでは保守判断に必要な情報が揃わなかった。設計コードはGitHub Copilot、過去資料はMicrosoft 365 Copilot、仕様検討はGPTを中心に使い分け、人が確認して結果をつないだ。結果要件整理から単体テストまで内製し、外部委託を不要にした。当初想定の開発期間と比べ約7割短縮。各AI単体の効果を切り分けた値ではない。",
+          "links": [
+            {
+              "href": "/cases/three-ai-maintenance/",
+              "text": "複数AIを使い分けるレガシー保守"
+            }
+          ]
+        },
+        {
+          "id": "cases/ai-technical-investigation",
+          "text": "複数のソフトウェアにまたがる障害調査の設計私の稼働工数：2人日。最終成果：残存メモリリークの解消。工数削減効果は不明（比較データなし）。生成AIを活用した仮説検証と技術判断、関係担当者の修正・検証を全9章で追う。状態：公開実務事例Book最終更新：2026年11月27日実務経験を公開用に抽象化した調査記録課題共通コンポーネント更新後のクラッシュと、別に残ったメモリリークの原因候補を調べる。設計担当領域からコード確認・証拠の収集・版間比較を進め、未確定の候補と根拠を担当チームへ引き継ぐ。結果私の稼働工数は2人日。私の調査・技術判断・修正依頼と担当者の修正・検証により、残存メモリリークが解消した。経過日数や総工数とは区別し、比較データがなく工数削減効果は不明。",
+          "links": [
+            {
+              "href": "/cases/ai-technical-investigation/",
+              "text": "複数のソフトウェアにまたがる障害調査の設計"
+            }
+          ]
+        },
+        {
+          "id": "cases/asset-management-app-a-architecture",
+          "text": "個人資産管理Webアプリの設計と開発 ― 低コスト・低保守負担を目指したシステム構築個人資産管理の負担を減らす目的から対応範囲・費用・保守性・セキュリティを整理し、方式と運用を決めた事例。生成AIを活用した開発管理と品質保証も扱う。個人開発事例最終更新：2026年11月29日",
+          "links": [
+            {
+              "href": "/cases/asset-management-app-a-architecture/",
+              "text": "個人資産管理Webアプリの設計と開発 ― 低コスト・低保守負担を目指したシステム構築"
+            }
+          ]
+        }
+      ],
+      "anchors": [
+        "active-cases",
+        "active-cases-heading",
+        "case-customer-support-ai-dx",
+        "design-studies-cases-customer-support-ai-dx",
+        "case-specification-debt-review",
+        "case-three-ai-maintenance",
+        "case-ai-technical-investigation",
+        "personal-cases",
+        "personal-cases-heading",
+        "past-cases",
+        "past-cases-heading"
+      ]
+    },
+    {
+      "route": "/about/",
+      "width": 390,
+      "theme": "dark",
+      "http": 200,
+      "images": [
+        "/reviews/entry-diagram-correction-20261205-r2/assets/knowledge-map-narrow-dark.svg"
+      ],
+      "svgIssues": [],
+      "errors": [],
+      "overflow": false,
+      "dom": 311,
+      "figures": [
+        {
+          "class": "diagram diagram-static editorial-figure",
+          "images": [
+            "/reviews/entry-diagram-correction-20261205-r2/assets/knowledge-map-wide-light.svg",
+            "/reviews/entry-diagram-correction-20261205-r2/assets/knowledge-map-wide-dark.svg",
+            "/reviews/entry-diagram-correction-20261205-r2/assets/knowledge-map-narrow-light.svg",
+            "/reviews/entry-diagram-correction-20261205-r2/assets/knowledge-map-narrow-dark.svg"
+          ]
+        }
+      ],
+      "title": "Rosariumとは？",
+      "caseCards": [],
+      "anchors": [
+        "toc-rosariumの目的",
+        "toc-制作した背景と-知識を公開する理由",
+        "toc-rosariumという名前について",
+        "toc-公開した知識にも手を入れる",
+        "toc-扱う専門領域",
+        "toc-コンテンツの構成と読み方",
+        "toc-複雑な構造を可視化して伝える",
+        "toc-発信-編集方針"
+      ]
+    },
+    {
+      "route": "/sitemap/",
+      "width": 390,
+      "theme": "dark",
+      "http": 200,
+      "images": [],
+      "svgIssues": [],
+      "errors": [],
+      "overflow": false,
+      "dom": 453,
+      "figures": [
+        {
+          "class": "domain-relationships diagram diagram-static editorial-figure",
+          "caption": "四つの専門領域は上下の優劣や一方向の工程ではありません。業務とシステムを照合し、結果を構想へ戻します。AIは実現手段の一つであり、採用を前提としません。",
+          "images": []
+        }
+      ],
+      "title": "サイトマップ",
+      "caseCards": [],
+      "anchors": [
+        "domain-relationships",
+        "relationship-title-680",
+        "relationship-desc-680",
+        "relationship-arrow-680",
+        "relationship-title-280",
+        "relationship-desc-280",
+        "relationship-arrow-280",
+        "relationship-caption",
+        "choose-domain",
+        "domain-planning",
+        "domain-dx",
+        "domain-system-design",
+        "domain-ai",
+        "cross-domain-cases",
+        "site-gateways"
+      ]
+    },
+    {
+      "route": "/cases/",
+      "width": 320,
+      "theme": "light",
+      "http": 200,
+      "images": [
+        "/reviews/entry-diagram-correction-20261205-r2/assets/case-families-narrow-light.svg"
+      ],
+      "svgIssues": [],
+      "errors": [],
+      "overflow": false,
+      "dom": 376,
+      "figures": [
+        {
+          "class": "diagram diagram-static editorial-figure",
+          "images": [
+            "/reviews/entry-diagram-correction-20261205-r2/assets/case-families-wide-light.svg",
+            "/reviews/entry-diagram-correction-20261205-r2/assets/case-families-wide-dark.svg",
+            "/reviews/entry-diagram-correction-20261205-r2/assets/case-families-narrow-light.svg",
+            "/reviews/entry-diagram-correction-20261205-r2/assets/case-families-narrow-dark.svg"
+          ]
+        }
+      ],
+      "title": "事例",
+      "caseCards": [
+        {
+          "id": "cases/customer-support-ai-dx",
+          "text": "生成AI / RAGによる顧客サポートDX実務に基づきRAG管理システムを新規設計・構築し、メタデータによる検索対象制御後のPoCで回答正答率72％から96％への改善を確認した事例です。本番での回答品質と業務削減効果は確認していません。状態：公開実務事例Book最終更新：2026年11月27日実務に基づく設計事例：第1回PoCの回答正答率72％を受けRAG管理基盤を構築し、第2回PoCで96％を確認。業務効果は試算です。課題企画から与えられた工数削減・自己解決の目標を、回答と有人対応をつなぐシステム要件へ落とす。設計追加質問で条件を特定し、検索対象を制限してRAGへ渡す。回答項目の許可・適用条件を別に検証し、根拠不足・専門判断では人へ引き継ぐ。設計の到達点RAG管理基盤と対象条件の整備後、PoCで回答正答率72％から96％への改善を確認した。本番品質・業務効果とは区別する。仮想設計顧客サポートDXの実務経験を起点として、異なる条件下でのシステム設計を検討する。",
+          "links": [
+            {
+              "href": "/cases/customer-support-ai-dx/",
+              "text": "生成AI / RAGによる顧客サポートDX"
+            },
+            {
+              "href": "/cases/customer-support-ai-dx/#virtual-designs",
+              "text": "仮想設計"
+            }
+          ]
+        },
+        {
+          "id": "cases/specification-debt-review",
+          "text": "仕様書と実装の不整合をどう解消するか長期保守されたソフトウェアを対象に、仕様書と現行コードの整合性を確認した実務事例。AIによる横断調査と人間による根拠確認・修正判断を組み合わせ、約40件の問題を確認した過程を示す。実務事例最終更新：2026年12月4日実務実績課題変換レビューで、長期保守された仕様書と現在の実装の整合確認が必要になった。設計仕様書と現在のコードをAIが横断調査し、人間が根拠と変更前後を確認して修正を判断した。結果約40件の問題を確認し、修正するものと現状維持するものを人間が判断した。工数削減率は未測定。",
+          "links": [
+            {
+              "href": "/cases/specification-debt-review/",
+              "text": "仕様書と実装の不整合をどう解消するか"
+            }
+          ]
+        },
+        {
+          "id": "cases/three-ai-maintenance",
+          "text": "複数AIを使い分けるレガシー保守要件整理から単体テストまで内製し、外部委託を不要にした保守事例です。開発期間は当初想定との比較で約7割短縮。複数AIの調査支援と、人間の仕様・異常系の判断をつなぎました。実務事例Book最終更新：2026年11月27日実務実績課題コード、過去資料、仕様検討に必要な情報が分散し、一つのAIだけでは保守判断に必要な情報が揃わなかった。設計コードはGitHub Copilot、過去資料はMicrosoft 365 Copilot、仕様検討はGPTを中心に使い分け、人が確認して結果をつないだ。結果要件整理から単体テストまで内製し、外部委託を不要にした。当初想定の開発期間と比べ約7割短縮。各AI単体の効果を切り分けた値ではない。",
+          "links": [
+            {
+              "href": "/cases/three-ai-maintenance/",
+              "text": "複数AIを使い分けるレガシー保守"
+            }
+          ]
+        },
+        {
+          "id": "cases/ai-technical-investigation",
+          "text": "複数のソフトウェアにまたがる障害調査の設計私の稼働工数：2人日。最終成果：残存メモリリークの解消。工数削減効果は不明（比較データなし）。生成AIを活用した仮説検証と技術判断、関係担当者の修正・検証を全9章で追う。状態：公開実務事例Book最終更新：2026年11月27日実務経験を公開用に抽象化した調査記録課題共通コンポーネント更新後のクラッシュと、別に残ったメモリリークの原因候補を調べる。設計担当領域からコード確認・証拠の収集・版間比較を進め、未確定の候補と根拠を担当チームへ引き継ぐ。結果私の稼働工数は2人日。私の調査・技術判断・修正依頼と担当者の修正・検証により、残存メモリリークが解消した。経過日数や総工数とは区別し、比較データがなく工数削減効果は不明。",
+          "links": [
+            {
+              "href": "/cases/ai-technical-investigation/",
+              "text": "複数のソフトウェアにまたがる障害調査の設計"
+            }
+          ]
+        },
+        {
+          "id": "cases/asset-management-app-a-architecture",
+          "text": "個人資産管理Webアプリの設計と開発 ― 低コスト・低保守負担を目指したシステム構築個人資産管理の負担を減らす目的から対応範囲・費用・保守性・セキュリティを整理し、方式と運用を決めた事例。生成AIを活用した開発管理と品質保証も扱う。個人開発事例最終更新：2026年11月29日",
+          "links": [
+            {
+              "href": "/cases/asset-management-app-a-architecture/",
+              "text": "個人資産管理Webアプリの設計と開発 ― 低コスト・低保守負担を目指したシステム構築"
+            }
+          ]
+        }
+      ],
+      "anchors": [
+        "active-cases",
+        "active-cases-heading",
+        "case-customer-support-ai-dx",
+        "design-studies-cases-customer-support-ai-dx",
+        "case-specification-debt-review",
+        "case-three-ai-maintenance",
+        "case-ai-technical-investigation",
+        "personal-cases",
+        "personal-cases-heading",
+        "past-cases",
+        "past-cases-heading"
+      ]
+    },
+    {
+      "route": "/about/",
+      "width": 320,
+      "theme": "light",
+      "http": 200,
+      "images": [
+        "/reviews/entry-diagram-correction-20261205-r2/assets/knowledge-map-narrow-light.svg"
+      ],
+      "svgIssues": [],
+      "errors": [],
+      "overflow": false,
+      "dom": 311,
+      "figures": [
+        {
+          "class": "diagram diagram-static editorial-figure",
+          "images": [
+            "/reviews/entry-diagram-correction-20261205-r2/assets/knowledge-map-wide-light.svg",
+            "/reviews/entry-diagram-correction-20261205-r2/assets/knowledge-map-wide-dark.svg",
+            "/reviews/entry-diagram-correction-20261205-r2/assets/knowledge-map-narrow-light.svg",
+            "/reviews/entry-diagram-correction-20261205-r2/assets/knowledge-map-narrow-dark.svg"
+          ]
+        }
+      ],
+      "title": "Rosariumとは？",
+      "caseCards": [],
+      "anchors": [
+        "toc-rosariumの目的",
+        "toc-制作した背景と-知識を公開する理由",
+        "toc-rosariumという名前について",
+        "toc-公開した知識にも手を入れる",
+        "toc-扱う専門領域",
+        "toc-コンテンツの構成と読み方",
+        "toc-複雑な構造を可視化して伝える",
+        "toc-発信-編集方針"
+      ]
+    },
+    {
+      "route": "/sitemap/",
+      "width": 320,
+      "theme": "light",
+      "http": 200,
+      "images": [],
+      "svgIssues": [],
+      "errors": [],
+      "overflow": false,
+      "dom": 453,
+      "figures": [
+        {
+          "class": "domain-relationships diagram diagram-static editorial-figure",
+          "caption": "四つの専門領域は上下の優劣や一方向の工程ではありません。業務とシステムを照合し、結果を構想へ戻します。AIは実現手段の一つであり、採用を前提としません。",
+          "images": []
+        }
+      ],
+      "title": "サイトマップ",
+      "caseCards": [],
+      "anchors": [
+        "domain-relationships",
+        "relationship-title-680",
+        "relationship-desc-680",
+        "relationship-arrow-680",
+        "relationship-title-280",
+        "relationship-desc-280",
+        "relationship-arrow-280",
+        "relationship-caption",
+        "choose-domain",
+        "domain-planning",
+        "domain-dx",
+        "domain-system-design",
+        "domain-ai",
+        "cross-domain-cases",
+        "site-gateways"
+      ]
+    },
+    {
+      "route": "/cases/",
+      "width": 320,
+      "theme": "dark",
+      "http": 200,
+      "images": [
+        "/reviews/entry-diagram-correction-20261205-r2/assets/case-families-narrow-dark.svg"
+      ],
+      "svgIssues": [],
+      "errors": [],
+      "overflow": false,
+      "dom": 376,
+      "figures": [
+        {
+          "class": "diagram diagram-static editorial-figure",
+          "images": [
+            "/reviews/entry-diagram-correction-20261205-r2/assets/case-families-wide-light.svg",
+            "/reviews/entry-diagram-correction-20261205-r2/assets/case-families-wide-dark.svg",
+            "/reviews/entry-diagram-correction-20261205-r2/assets/case-families-narrow-light.svg",
+            "/reviews/entry-diagram-correction-20261205-r2/assets/case-families-narrow-dark.svg"
+          ]
+        }
+      ],
+      "title": "事例",
+      "caseCards": [
+        {
+          "id": "cases/customer-support-ai-dx",
+          "text": "生成AI / RAGによる顧客サポートDX実務に基づきRAG管理システムを新規設計・構築し、メタデータによる検索対象制御後のPoCで回答正答率72％から96％への改善を確認した事例です。本番での回答品質と業務削減効果は確認していません。状態：公開実務事例Book最終更新：2026年11月27日実務に基づく設計事例：第1回PoCの回答正答率72％を受けRAG管理基盤を構築し、第2回PoCで96％を確認。業務効果は試算です。課題企画から与えられた工数削減・自己解決の目標を、回答と有人対応をつなぐシステム要件へ落とす。設計追加質問で条件を特定し、検索対象を制限してRAGへ渡す。回答項目の許可・適用条件を別に検証し、根拠不足・専門判断では人へ引き継ぐ。設計の到達点RAG管理基盤と対象条件の整備後、PoCで回答正答率72％から96％への改善を確認した。本番品質・業務効果とは区別する。仮想設計顧客サポートDXの実務経験を起点として、異なる条件下でのシステム設計を検討する。",
+          "links": [
+            {
+              "href": "/cases/customer-support-ai-dx/",
+              "text": "生成AI / RAGによる顧客サポートDX"
+            },
+            {
+              "href": "/cases/customer-support-ai-dx/#virtual-designs",
+              "text": "仮想設計"
+            }
+          ]
+        },
+        {
+          "id": "cases/specification-debt-review",
+          "text": "仕様書と実装の不整合をどう解消するか長期保守されたソフトウェアを対象に、仕様書と現行コードの整合性を確認した実務事例。AIによる横断調査と人間による根拠確認・修正判断を組み合わせ、約40件の問題を確認した過程を示す。実務事例最終更新：2026年12月4日実務実績課題変換レビューで、長期保守された仕様書と現在の実装の整合確認が必要になった。設計仕様書と現在のコードをAIが横断調査し、人間が根拠と変更前後を確認して修正を判断した。結果約40件の問題を確認し、修正するものと現状維持するものを人間が判断した。工数削減率は未測定。",
+          "links": [
+            {
+              "href": "/cases/specification-debt-review/",
+              "text": "仕様書と実装の不整合をどう解消するか"
+            }
+          ]
+        },
+        {
+          "id": "cases/three-ai-maintenance",
+          "text": "複数AIを使い分けるレガシー保守要件整理から単体テストまで内製し、外部委託を不要にした保守事例です。開発期間は当初想定との比較で約7割短縮。複数AIの調査支援と、人間の仕様・異常系の判断をつなぎました。実務事例Book最終更新：2026年11月27日実務実績課題コード、過去資料、仕様検討に必要な情報が分散し、一つのAIだけでは保守判断に必要な情報が揃わなかった。設計コードはGitHub Copilot、過去資料はMicrosoft 365 Copilot、仕様検討はGPTを中心に使い分け、人が確認して結果をつないだ。結果要件整理から単体テストまで内製し、外部委託を不要にした。当初想定の開発期間と比べ約7割短縮。各AI単体の効果を切り分けた値ではない。",
+          "links": [
+            {
+              "href": "/cases/three-ai-maintenance/",
+              "text": "複数AIを使い分けるレガシー保守"
+            }
+          ]
+        },
+        {
+          "id": "cases/ai-technical-investigation",
+          "text": "複数のソフトウェアにまたがる障害調査の設計私の稼働工数：2人日。最終成果：残存メモリリークの解消。工数削減効果は不明（比較データなし）。生成AIを活用した仮説検証と技術判断、関係担当者の修正・検証を全9章で追う。状態：公開実務事例Book最終更新：2026年11月27日実務経験を公開用に抽象化した調査記録課題共通コンポーネント更新後のクラッシュと、別に残ったメモリリークの原因候補を調べる。設計担当領域からコード確認・証拠の収集・版間比較を進め、未確定の候補と根拠を担当チームへ引き継ぐ。結果私の稼働工数は2人日。私の調査・技術判断・修正依頼と担当者の修正・検証により、残存メモリリークが解消した。経過日数や総工数とは区別し、比較データがなく工数削減効果は不明。",
+          "links": [
+            {
+              "href": "/cases/ai-technical-investigation/",
+              "text": "複数のソフトウェアにまたがる障害調査の設計"
+            }
+          ]
+        },
+        {
+          "id": "cases/asset-management-app-a-architecture",
+          "text": "個人資産管理Webアプリの設計と開発 ― 低コスト・低保守負担を目指したシステム構築個人資産管理の負担を減らす目的から対応範囲・費用・保守性・セキュリティを整理し、方式と運用を決めた事例。生成AIを活用した開発管理と品質保証も扱う。個人開発事例最終更新：2026年11月29日",
+          "links": [
+            {
+              "href": "/cases/asset-management-app-a-architecture/",
+              "text": "個人資産管理Webアプリの設計と開発 ― 低コスト・低保守負担を目指したシステム構築"
+            }
+          ]
+        }
+      ],
+      "anchors": [
+        "active-cases",
+        "active-cases-heading",
+        "case-customer-support-ai-dx",
+        "design-studies-cases-customer-support-ai-dx",
+        "case-specification-debt-review",
+        "case-three-ai-maintenance",
+        "case-ai-technical-investigation",
+        "personal-cases",
+        "personal-cases-heading",
+        "past-cases",
+        "past-cases-heading"
+      ]
+    },
+    {
+      "route": "/about/",
+      "width": 320,
+      "theme": "dark",
+      "http": 200,
+      "images": [
+        "/reviews/entry-diagram-correction-20261205-r2/assets/knowledge-map-narrow-dark.svg"
+      ],
+      "svgIssues": [],
+      "errors": [],
+      "overflow": false,
+      "dom": 311,
+      "figures": [
+        {
+          "class": "diagram diagram-static editorial-figure",
+          "images": [
+            "/reviews/entry-diagram-correction-20261205-r2/assets/knowledge-map-wide-light.svg",
+            "/reviews/entry-diagram-correction-20261205-r2/assets/knowledge-map-wide-dark.svg",
+            "/reviews/entry-diagram-correction-20261205-r2/assets/knowledge-map-narrow-light.svg",
+            "/reviews/entry-diagram-correction-20261205-r2/assets/knowledge-map-narrow-dark.svg"
+          ]
+        }
+      ],
+      "title": "Rosariumとは？",
+      "caseCards": [],
+      "anchors": [
+        "toc-rosariumの目的",
+        "toc-制作した背景と-知識を公開する理由",
+        "toc-rosariumという名前について",
+        "toc-公開した知識にも手を入れる",
+        "toc-扱う専門領域",
+        "toc-コンテンツの構成と読み方",
+        "toc-複雑な構造を可視化して伝える",
+        "toc-発信-編集方針"
+      ]
+    },
+    {
+      "route": "/sitemap/",
+      "width": 320,
+      "theme": "dark",
+      "http": 200,
+      "images": [],
+      "svgIssues": [],
+      "errors": [],
+      "overflow": false,
+      "dom": 453,
+      "figures": [
+        {
+          "class": "domain-relationships diagram diagram-static editorial-figure",
+          "caption": "四つの専門領域は上下の優劣や一方向の工程ではありません。業務とシステムを照合し、結果を構想へ戻します。AIは実現手段の一つであり、採用を前提としません。",
+          "images": []
+        }
+      ],
+      "title": "サイトマップ",
+      "caseCards": [],
+      "anchors": [
+        "domain-relationships",
+        "relationship-title-680",
+        "relationship-desc-680",
+        "relationship-arrow-680",
+        "relationship-title-280",
+        "relationship-desc-280",
+        "relationship-arrow-280",
+        "relationship-caption",
+        "choose-domain",
+        "domain-planning",
+        "domain-dx",
+        "domain-system-design",
+        "domain-ai",
+        "cross-domain-cases",
+        "site-gateways"
+      ]
+    }
+  ]
+}

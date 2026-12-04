@@ -1,0 +1,45 @@
+
+> check
+> astro check && node scripts/verify-content.mjs && node scripts/verify-content-health.mjs && node scripts/verify-prose-layout.mjs && node scripts/verify-content-ids.mjs
+
+06:44:56 [content] Syncing content
+06:44:57 [content] Synced content
+06:44:57 [types] Generated 821ms
+06:44:57 [check] Getting diagnostics for Astro files in D:\50.GitHub\50.Rosarium\case-card-links-20261204...
+[96mdocs/entry-diagram-correction-20261205/verify-preservation.mjs[0m:[93m2[0m:[93m1438[0m - [93mwarning[0m[90m ts(6133): [0m'audit' is declared but its value is never read.
+
+[7m2[0m const dir='docs/entry-diagram-correction-20261205',art='../review-artifacts/entry-diagram-correction-20261205',before=JSON.parse(fs.readFileSync(art+'/before/browser.json')),after=JSON.parse(fs.readFileSync(art+'/after/browser.json'));const comparisons=[];for(const r of before.rows){const next=after.rows.find(n=>n.route===r.route&&n.width===r.width&&n.theme===r.theme);assert(next);assert.deepEqual(next.anchors,r.anchors);assert.deepEqual(next.caseCards,r.caseCards);comparisons.push({route:r.route,width:r.width,theme:r.theme,anchorsPreserved:true,caseCardsPreserved:true});}const changed=execFileSync('git',['diff','--name-only','9d42ddc','--','src/content']).toString().trim();assert.equal(changed,'');const pages=[];for(const name of ['cases','about']){const old=fs.readFileSync(art+'/before-live-'+name+'.html'),html=fs.readFileSync('dist/'+name+'/index.html'),a=load(old),b=load(html);const oldMain=a('main').clone(),newMain=b('main').clone();oldMain.find('figure').remove();newMain.find('figure').remove();assert.equal(newMain.text().replace(/\s+/g,' ').trim(),oldMain.text().replace(/\s+/g,' ').trim());assert.deepEqual(newMain.find('a').map((_,n)=>a(n).attr('href')).get(),oldMain.find('a').map((_,n)=>a(n).attr('href')).get());pages.push({page:name,nonFigureTextPreserved:true,linksPreserved:true,oldHtmlBytes:old.length,newHtmlBytes:html.length,oldGzipBytes:gzipSync(old).length,newGzipBytes:gzipSync(html).length});}const audit=JSON.parse(fs.readFileSync(dir+'/source-production-audit.json'));const sizes=JSON.parse(fs.readFileSync(dir+'/figures.json')).map(r=>({file:r.file,beforeBytes:fs.statSync(art+'/before-assets/'+r.file).size,afterBytes:fs.statSync('public/diagrams/editorial/'+r.file).size}));const data={pass:true,allArticleSourcesUnchanged:true,pages,assets:sizes,comparisons};fs.writeFileSync(dir+'/preservation-and-capacity.json',JSON.stringify(data,null,2));console.log(JSON.stringify({pass:true,pages,conditions:comparisons.length}));
+[7m [0m [93m                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             ~~~~~[0m
+
+[96mdocs/standalone-integration/compose.mjs[0m:[93m45[0m:[93m145[0m - [93mwarning[0m[90m ts(6133): [0m'm' is declared but its value is never read.
+
+[7m45[0m  if(moved){text=text.replace(/\bid=(['"])([^'"]+)\1/g,(m,q,v)=>v===headingId?m:'id='+q+prefix+v+q);text=text.replace(/href=(['"])#([^'"]+)\1/g,(m,q,v)=>'href='+q+'#'+prefix+v+q);}
+[7m  [0m [93m                                                                                                                                                ~[0m
+
+[96mscripts/editorial-preservation.mjs[0m:[93m5[0m:[93m7[0m - [93mwarning[0m[90m ts(6133): [0m'sha' is declared but its value is never read.
+
+[7m5[0m const sha=b=>createHash('sha256').update(b).digest('hex');
+[7m [0m [93m      ~~~[0m
+
+[96mscripts/pwa.test.mjs[0m:[93m20[0m:[93m172[0m - [93mwarning[0m[90m ts(80007): [0m'await' has no effect on the type of this expression.
+
+[7m20[0m   return { stores, caches, activate: async () => { /** @type {Promise<void> | undefined} */ let complete; handlers.activate({ waitUntil: promise => complete = promise }); await complete; }, request: (path, mode = 'navigate') => {
+[7m  [0m [93m                                                                                                                                                                           ~~~~~~~~~~~~~~[0m
+
+[96msrc/pages/[...id].astro[0m:[93m245[0m:[93m25[0m - [93mwarning[0m[90m ts(2570): [0mCould not find name 'legacyPocFragments'. Did you mean 'followLegacyPocFragment'?
+
+[7m245[0m       if (Object.hasOwn(legacyPocFragments, alias)) location.replace(legacyPocFragments[alias]);
+[7m   [0m [93m                        ~~~~~~~~~~~~~~~~~~[0m
+
+Result (297 files):
+- 0 errors
+- 0 warnings
+- 5 hints
+
+Verified: 16 articles, 3 books, 24 chapters, 30 Wiki pages, 15 assets; provenance metadata, coverage audits, order and slugs.
+Verified the public Career gateway, retired private profile and provenance.
+Revision-date diff check: 157 manuscripts against HEAD; editorial date 2026-12-05.
+Verified content health: 157 audited Markdown pages, 155 public pages, 4 canonical references, 3 canonical practices; entry points AI-only=92, DX-only=1, AI+DX=56.
+Verified explicit primary domains for all manuscripts; legacy metadata does not determine ownership.
+Prose layout: 157 sources, 31 structural breaks preserved, 0 HTML pages checked
+Content ID guard: 157 current identities; 155 ever-public identities protected; 16 historical deleted identities reserved; no duplicate, rename or reuse.

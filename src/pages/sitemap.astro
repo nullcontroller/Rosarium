@@ -4,7 +4,7 @@ import PageHeader from "../components/PageHeader.astro";
 import NavIcon from "../components/NavIcon.astro";
 import { navigationItemForPath } from "../lib/navigation";
 import { domainResponsibilities } from "../data/knowledge-domains.mjs";
-import { introductionForPath, url } from "../lib/site";
+import { introductionForPath, url, base } from "../lib/site";
 import { iconForPath } from "../lib/icons";
 const domains = ["planning", "dx", "system-design", "ai"].map(path => ({ ...navigationItemForPath(path)!, ...domainResponsibilities[path] }));
 const cases = navigationItemForPath("cases")!;
@@ -15,6 +15,7 @@ const supporting = [
   { path: "garden-notes", title: "GARDEN NOTES", icon: iconForPath("updates"), detail: "何を新しく公開し、何を改訂したかを辿る更新履歴です。専門知識の分類や記事検索とは役割を分けています。" },
   { ...navigationItemForPath("retired")!, detail: "旧前提の参考記事と、役割を終えた退役記事を保全する場所です。現在の推奨内容とは区別して読みます。" },
 ];
+const diagramLayouts = [{ narrow: false, width: 680, height: 448 }, { narrow: true, width: 280, height: 666 }];
 const headings = [
   { depth:2, slug:"domain-relationships", text:"専門領域の関係" },
   { depth:2, slug:"choose-domain", text:"関心に応じて読む領域" },
@@ -25,20 +26,53 @@ const headings = [
 ---
 <Site title="サイトマップ" section="sitemap" summary="Rosariumが扱うIT戦略・企画、DX、システム設計、AI・数理の役割と関係、関心に応じた読み分けを案内します。" headings={headings}>
   <PageHeader title="サイトマップ" summary="Rosariumは、価値と構想、業務・組織の変革、技術による実現、その基礎原理を扱う技術ポートフォリオです。" />
+  <link slot="head" rel="stylesheet" href={`${base}/diagrams/editorial/figures.css`} />
   <div class="architecture-map" data-architecture-guide>
     <section aria-labelledby="domain-relationships">
       <h2 id="domain-relationships">専門領域の関係</h2>
-      <figure class="domain-relationships" aria-labelledby="relationship-caption">
-        <div class="relationship-purpose"><NavIcon name={domains[0].icon} /><strong>{domains[0].title}</strong><span>目的・価値・実現する範囲を定める</span></div>
-        <p class="relationship-connector">↓ 目的と範囲を共有する</p>
-        <div class="relationship-pair">
-          <div><NavIcon name={domains[1].icon} /><strong>{domains[1].title}</strong><span>業務・組織・価値を変える</span></div>
-          <span class="relationship-align">相互に整合</span>
-          <div><NavIcon name={domains[2].icon} /><strong>{domains[2].title}</strong><span>要件・方式・品質を具体化する</span></div>
-        </div>
-        <p class="relationship-feedback">成果と制約を、次の構想・業務・設計へ戻す</p>
-        <div class="relationship-foundation"><NavIcon name={domains[3].icon} /><strong>{domains[3].title}</strong><span>AIを使う設計を、数学的・計算的原理から支える</span></div>
-        <div class="relationship-cases"><NavIcon name={cases.icon} /><strong>{cases.title}</strong><span>各領域を横断し、具体的な判断と検証から学ぶ</span></div>
+      <figure class="domain-relationships diagram diagram-static editorial-figure" aria-labelledby="relationship-caption">
+        {diagramLayouts.map(({ narrow, width, height }) => (
+          <div class={narrow ? "editorial-narrow" : "editorial-wide"}>
+            <svg class="map-svg" width={width} height={height} viewBox={`0 0 ${width} ${height}`} role="img" aria-labelledby={`relationship-title-${width} relationship-desc-${width}`}>
+              <title id={`relationship-title-${width}`}>専門領域の役割と関係</title>
+              <desc id={`relationship-desc-${width}`}>IT戦略・企画が目的と範囲を示し、DXとシステム設計が相互に整合する。成果と制約は次の構想・業務・設計へ戻す。AI・数理はAIを使う設計の基礎原理、事例は領域を横断した判断と検証を示す。一方向の工程や上下の優劣ではない。</desc>
+              <defs><marker id={`relationship-arrow-${width}`} viewBox="0 0 7 7" refX="6" refY="3.5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L6 3.5L0 7" class="map-edge" /></marker></defs>
+              <g class="relationship-purpose">
+                <rect class="map-node" x={narrow ? 20 : 170} y="8" width={narrow ? 240 : 340} height={narrow ? 88 : 78} rx="7" />
+                <text class="map-title" x={width / 2} y="36">{domains[0].title}</text>
+                {narrow ? <><text class="map-label" x="140" y="62">目的・価値・実現する範囲を</text><text class="map-label" x="140" y="82">定める</text></> : <text class="map-label" x="340" y="64">目的・価値・実現する範囲を定める</text>}
+              </g>
+              <g class="relationship-connector">
+                <path class="map-edge" d={narrow ? "M140 96V110H8V342 M8 196H17 M8 342H17" : "M340 86V110 M145 110H535 M145 110V143 M535 110V143"} />
+                <path class="map-edge" d={narrow ? "M12 191L17 196L12 201 M12 337L17 342L12 347" : "M140 138L145 143L150 138 M530 138L535 143L540 138"} />
+                <text class="map-small" x={width / 2} y={narrow ? 138 : 132}>目的と範囲を共有する</text>
+              </g>
+              <g class="relationship-pair">
+                <rect class="map-node" x={narrow ? 20 : 8} y={narrow ? 160 : 146} width={narrow ? 240 : 274} height={narrow ? 72 : 86} rx="7" />
+                <text class="map-title" x={narrow ? 140 : 145} y={narrow ? 186 : 174}>{domains[1].title}</text>
+                <text class="map-label" x={narrow ? 140 : 145} y={narrow ? 213 : 204}>業務・組織・価値を変える</text>
+                <rect class="map-node" x={narrow ? 20 : 398} y={narrow ? 306 : 146} width={narrow ? 240 : 274} height={narrow ? 72 : 86} rx="7" />
+                <text class="map-title" x={narrow ? 140 : 535} y={narrow ? 332 : 174}>{domains[2].title}</text>
+                <text class="map-label" x={narrow ? 140 : 535} y={narrow ? 359 : 204}>要件・方式・品質を具体化する</text>
+                <path class="map-edge" d={narrow ? "M140 238V300" : "M288 184H392"} marker-start={`url(#relationship-arrow-${width})`} marker-end={`url(#relationship-arrow-${width})`} />
+                <text class="map-small" x={narrow ? 211 : 340} y={narrow ? 275 : 211}>相互に整合</text>
+              </g>
+              <g class="relationship-feedback">
+                {narrow ? <><text class="map-small" x="140" y="409">成果と制約を、次の構想・</text><text class="map-small" x="140" y="429">業務・設計へ戻す</text></> : <text class="map-small" x="340" y="260">成果と制約を、次の構想・業務・設計へ戻す</text>}
+              </g>
+              <g class="relationship-foundation">
+                <rect class="map-node" x={narrow ? 20 : 8} y={narrow ? 452 : 280} width={narrow ? 240 : 664} height={narrow ? 94 : 72} rx="7" />
+                <text class="map-title" x={width / 2} y={narrow ? 478 : 307}>{domains[3].title}</text>
+                {narrow ? <><text class="map-label" x="140" y="504">AIを使う設計を、数学的・</text><text class="map-label" x="140" y="526">計算的原理から支える</text></> : <text class="map-label" x="340" y="334">AIを使う設計を、数学的・計算的原理から支える</text>}
+              </g>
+              <g class="relationship-cases">
+                <rect class="map-node" x={narrow ? 20 : 8} y={narrow ? 564 : 368} width={narrow ? 240 : 664} height={narrow ? 94 : 72} rx="7" />
+                <text class="map-title" x={width / 2} y={narrow ? 590 : 395}>{cases.title}</text>
+                {narrow ? <><text class="map-label" x="140" y="616">各領域を横断し、具体的な</text><text class="map-label" x="140" y="638">判断と検証から学ぶ</text></> : <text class="map-label" x="340" y="422">各領域を横断し、具体的な判断と検証から学ぶ</text>}
+              </g>
+            </svg>
+          </div>
+        ))}
         <figcaption id="relationship-caption">四つの専門領域は上下の優劣や一方向の工程ではありません。業務とシステムを照合し、結果を構想へ戻します。AIは実現手段の一つであり、採用を前提としません。</figcaption>
       </figure>
     </section>
@@ -66,14 +100,13 @@ const headings = [
 .architecture-map > section + section {border-top:1px solid var(--line);padding-top:1.25rem;margin-top:1.5rem;}
 .architecture-map h2,.architecture-map h3,.site-roles dt {display:flex;align-items:center;flex-wrap:wrap;gap:.45rem;}
 .domain-relationships {margin:1rem 0;}
-.relationship-purpose,.relationship-pair > div,.relationship-foundation,.relationship-cases {display:flex;align-items:center;flex-wrap:wrap;gap:.35rem .5rem;padding:.65rem .85rem;border-inline-start:3px solid var(--accent);background:var(--aux-surface);}
-.domain-relationships strong {color:var(--accent);}
-.domain-relationships span:not(.relationship-align):not(.icon) {flex-basis:100%;font-size:.9rem;}
-.relationship-purpose {max-width:32rem;margin-inline:auto;}
-.relationship-connector,.relationship-feedback {text-align:center;font-size:.85rem;color:var(--muted);margin:.5rem 0;}
-.relationship-pair {display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:stretch;gap:.5rem;}
-.relationship-align {align-self:center;font-size:.8rem;color:var(--muted);}
-.relationship-foundation,.relationship-cases {margin-top:.6rem;}
+.map-svg {display:block;max-width:100%;height:auto;margin-inline:auto;font-family:inherit;}
+.map-node {fill:var(--surface);stroke:var(--muted);stroke-width:1.5;}
+.map-edge {fill:none;stroke:var(--muted);stroke-width:1.5;}
+.map-title,.map-label,.map-small {text-anchor:middle;fill:var(--ink);}
+.map-title {fill:var(--accent);font-size:18px;font-weight:600;}
+.map-label {font-size:14px;}
+.map-small {font-size:13px;}
 .domain-relationships figcaption {font-size:.85rem;color:var(--muted);margin-top:.75rem;}
 .domain-description {border-top:1px solid var(--line);padding-block:1rem;}
 .domain-description h3 {margin-block:0 .5rem;}
@@ -83,5 +116,5 @@ const headings = [
 .domain-description dd,.site-roles dd {margin:0;}
 .site-roles > div {padding-block:.75rem;border-top:1px solid var(--line);}
 .site-roles dt {font-weight:650;margin-bottom:.35rem;}
-@media(max-width:600px){.relationship-pair {grid-template-columns:minmax(0,1fr);}.relationship-align {text-align:center;}.domain-description dl {grid-template-columns:minmax(0,1fr);gap:.25rem;}.domain-description dd {margin-bottom:.5rem;}}
+@media(max-width:600px){.domain-description dl {grid-template-columns:minmax(0,1fr);gap:.25rem;}.domain-description dd {margin-bottom:.5rem;}}
 </style>

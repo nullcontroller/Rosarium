@@ -3,12 +3,16 @@
   "isolatedAssetNamespace": true,
   "rows": [
     {
-      "route": "https://nullcontroller.tail8bbb3b.ts.net:8453/reviews/entry-diagram-correction-20261205/cases/",
-      "sha256": "a5db21fde4f8608d5d5d958497ac8c8094c806e47f0d459bdb01492196eeff36"
+      "route": "https://nullcontroller.tail8bbb3b.ts.net:8453/reviews/entry-diagram-correction-20261205-r2/cases/",
+      "sha256": "342e8852186187fe22908530dcf851020940c4cd681b85022cd2fb6758518a0a"
     },
     {
-      "route": "https://nullcontroller.tail8bbb3b.ts.net:8453/reviews/entry-diagram-correction-20261205/about/",
-      "sha256": "b27f4fd271096271cea5b8d83145a04c86532ecc3c4f2d5421f2ee173baeb659"
+      "route": "https://nullcontroller.tail8bbb3b.ts.net:8453/reviews/entry-diagram-correction-20261205-r2/about/",
+      "sha256": "ae703dbe3a94cb6db95b4489e4a583c465c151c0494c2e5f8beffc9736a337ed"
+    },
+    {
+      "route": "https://nullcontroller.tail8bbb3b.ts.net:8453/reviews/entry-diagram-correction-20261205-r2/sitemap/",
+      "sha256": "eceb16967ad52e3c2a1d6c8c58a660d67cc06ff792eed14a4b20e3e0f6985cf8"
     }
   ]
 }

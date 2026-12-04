@@ -1,0 +1,468 @@
+{
+  "pass": true,
+  "conditions": 66,
+  "rows": [
+    {
+      "route": "/",
+      "width": 1440,
+      "theme": "light",
+      "existingAnchorsPreserved": true,
+      "caseContentPreserved": true
+    },
+    {
+      "route": "/about/",
+      "width": 1440,
+      "theme": "light",
+      "existingAnchorsPreserved": true,
+      "caseContentPreserved": true
+    },
+    {
+      "route": "/planning/",
+      "width": 1440,
+      "theme": "light",
+      "existingAnchorsPreserved": true,
+      "caseContentPreserved": true
+    },
+    {
+      "route": "/dx/",
+      "width": 1440,
+      "theme": "light",
+      "existingAnchorsPreserved": true,
+      "caseContentPreserved": true
+    },
+    {
+      "route": "/system-design/",
+      "width": 1440,
+      "theme": "light",
+      "existingAnchorsPreserved": true,
+      "caseContentPreserved": true
+    },
+    {
+      "route": "/ai/",
+      "width": 1440,
+      "theme": "light",
+      "existingAnchorsPreserved": true,
+      "caseContentPreserved": true
+    },
+    {
+      "route": "/cases/",
+      "width": 1440,
+      "theme": "light",
+      "existingAnchorsPreserved": true,
+      "caseContentPreserved": true
+    },
+    {
+      "route": "/career/",
+      "width": 1440,
+      "theme": "light",
+      "existingAnchorsPreserved": true,
+      "caseContentPreserved": true
+    },
+    {
+      "route": "/sitemap/",
+      "width": 1440,
+      "theme": "light",
+      "existingAnchorsPreserved": true,
+      "caseContentPreserved": true
+    },
+    {
+      "route": "/reference/",
+      "width": 1440,
+      "theme": "light",
+      "existingAnchorsPreserved": true,
+      "caseContentPreserved": true
+    },
+    {
+      "route": "/retired/",
+      "width": 1440,
+      "theme": "light",
+      "existingAnchorsPreserved": true,
+      "caseContentPreserved": true
+    },
+    {
+      "route": "/",
+      "width": 1440,
+      "theme": "dark",
+      "existingAnchorsPreserved": true,
+      "caseContentPreserved": true
+    },
+    {
+      "route": "/about/",
+      "width": 1440,
+      "theme": "dark",
+      "existingAnchorsPreserved": true,
+      "caseContentPreserved": true
+    },
+    {
+      "route": "/planning/",
+      "width": 1440,
+      "theme": "dark",
+      "existingAnchorsPreserved": true,
+      "caseContentPreserved": true
+    },
+    {
+      "route": "/dx/",
+      "width": 1440,
+      "theme": "dark",
+      "existingAnchorsPreserved": true,
+      "caseContentPreserved": true
+    },
+    {
+      "route": "/system-design/",
+      "width": 1440,
+      "theme": "dark",
+      "existingAnchorsPreserved": true,
+      "caseContentPreserved": true
+    },
+    {
+      "route": "/ai/",
+      "width": 1440,
+      "theme": "dark",
+      "existingAnchorsPreserved": true,
+      "caseContentPreserved": true
+    },
+    {
+      "route": "/cases/",
+      "width": 1440,
+      "theme": "dark",
+      "existingAnchorsPreserved": true,
+      "caseContentPreserved": true
+    },
+    {
+      "route": "/career/",
+      "width": 1440,
+      "theme": "dark",
+      "existingAnchorsPreserved": true,
+      "caseContentPreserved": true
+    },
+    {
+      "route": "/sitemap/",
+      "width": 1440,
+      "theme": "dark",
+      "existingAnchorsPreserved": true,
+      "caseContentPreserved": true
+    },
+    {
+      "route": "/reference/",
+      "width": 1440,
+      "theme": "dark",
+      "existingAnchorsPreserved": true,
+      "caseContentPreserved": true
+    },
+    {
+      "route": "/retired/",
+      "width": 1440,
+      "theme": "dark",
+      "existingAnchorsPreserved": true,
+      "caseContentPreserved": true
+    },
+    {
+      "route": "/",
+      "width": 390,
+      "theme": "light",
+      "existingAnchorsPreserved": true,
+      "caseContentPreserved": true
+    },
+    {
+      "route": "/about/",
+      "width": 390,
+      "theme": "light",
+      "existingAnchorsPreserved": true,
+      "caseContentPreserved": true
+    },
+    {
+      "route": "/planning/",
+      "width": 390,
+      "theme": "light",
+      "existingAnchorsPreserved": true,
+      "caseContentPreserved": true
+    },
+    {
+      "route": "/dx/",
+      "width": 390,
+      "theme": "light",
+      "existingAnchorsPreserved": true,
+      "caseContentPreserved": true
+    },
+    {
+      "route": "/system-design/",
+      "width": 390,
+      "theme": "light",
+      "existingAnchorsPreserved": true,
+      "caseContentPreserved": true
+    },
+    {
+      "route": "/ai/",
+      "width": 390,
+      "theme": "light",
+      "existingAnchorsPreserved": true,
+      "caseContentPreserved": true
+    },
+    {
+      "route": "/cases/",
+      "width": 390,
+      "theme": "light",
+      "existingAnchorsPreserved": true,
+      "caseContentPreserved": true
+    },
+    {
+      "route": "/career/",
+      "width": 390,
+      "theme": "light",
+      "existingAnchorsPreserved": true,
+      "caseContentPreserved": true
+    },
+    {
+      "route": "/sitemap/",
+      "width": 390,
+      "theme": "light",
+      "existingAnchorsPreserved": true,
+      "caseContentPreserved": true
+    },
+    {
+      "route": "/reference/",
+      "width": 390,
+      "theme": "light",
+      "existingAnchorsPreserved": true,
+      "caseContentPreserved": true
+    },
+    {
+      "route": "/retired/",
+      "width": 390,
+      "theme": "light",
+      "existingAnchorsPreserved": true,
+      "caseContentPreserved": true
+    },
+    {
+      "route": "/",
+      "width": 390,
+      "theme": "dark",
+      "existingAnchorsPreserved": true,
+      "caseContentPreserved": true
+    },
+    {
+      "route": "/about/",
+      "width": 390,
+      "theme": "dark",
+      "existingAnchorsPreserved": true,
+      "caseContentPreserved": true
+    },
+    {
+      "route": "/planning/",
+      "width": 390,
+      "theme": "dark",
+      "existingAnchorsPreserved": true,
+      "caseContentPreserved": true
+    },
+    {
+      "route": "/dx/",
+      "width": 390,
+      "theme": "dark",
+      "existingAnchorsPreserved": true,
+      "caseContentPreserved": true
+    },
+    {
+      "route": "/system-design/",
+      "width": 390,
+      "theme": "dark",
+      "existingAnchorsPreserved": true,
+      "caseContentPreserved": true
+    },
+    {
+      "route": "/ai/",
+      "width": 390,
+      "theme": "dark",
+      "existingAnchorsPreserved": true,
+      "caseContentPreserved": true
+    },
+    {
+      "route": "/cases/",
+      "width": 390,
+      "theme": "dark",
+      "existingAnchorsPreserved": true,
+      "caseContentPreserved": true
+    },
+    {
+      "route": "/career/",
+      "width": 390,
+      "theme": "dark",
+      "existingAnchorsPreserved": true,
+      "caseContentPreserved": true
+    },
+    {
+      "route": "/sitemap/",
+      "width": 390,
+      "theme": "dark",
+      "existingAnchorsPreserved": true,
+      "caseContentPreserved": true
+    },
+    {
+      "route": "/reference/",
+      "width": 390,
+      "theme": "dark",
+      "existingAnchorsPreserved": true,
+      "caseContentPreserved": true
+    },
+    {
+      "route": "/retired/",
+      "width": 390,
+      "theme": "dark",
+      "existingAnchorsPreserved": true,
+      "caseContentPreserved": true
+    },
+    {
+      "route": "/",
+      "width": 320,
+      "theme": "light",
+      "existingAnchorsPreserved": true,
+      "caseContentPreserved": true
+    },
+    {
+      "route": "/about/",
+      "width": 320,
+      "theme": "light",
+      "existingAnchorsPreserved": true,
+      "caseContentPreserved": true
+    },
+    {
+      "route": "/planning/",
+      "width": 320,
+      "theme": "light",
+      "existingAnchorsPreserved": true,
+      "caseContentPreserved": true
+    },
+    {
+      "route": "/dx/",
+      "width": 320,
+      "theme": "light",
+      "existingAnchorsPreserved": true,
+      "caseContentPreserved": true
+    },
+    {
+      "route": "/system-design/",
+      "width": 320,
+      "theme": "light",
+      "existingAnchorsPreserved": true,
+      "caseContentPreserved": true
+    },
+    {
+      "route": "/ai/",
+      "width": 320,
+      "theme": "light",
+      "existingAnchorsPreserved": true,
+      "caseContentPreserved": true
+    },
+    {
+      "route": "/cases/",
+      "width": 320,
+      "theme": "light",
+      "existingAnchorsPreserved": true,
+      "caseContentPreserved": true
+    },
+    {
+      "route": "/career/",
+      "width": 320,
+      "theme": "light",
+      "existingAnchorsPreserved": true,
+      "caseContentPreserved": true
+    },
+    {
+      "route": "/sitemap/",
+      "width": 320,
+      "theme": "light",
+      "existingAnchorsPreserved": true,
+      "caseContentPreserved": true
+    },
+    {
+      "route": "/reference/",
+      "width": 320,
+      "theme": "light",
+      "existingAnchorsPreserved": true,
+      "caseContentPreserved": true
+    },
+    {
+      "route": "/retired/",
+      "width": 320,
+      "theme": "light",
+      "existingAnchorsPreserved": true,
+      "caseContentPreserved": true
+    },
+    {
+      "route": "/",
+      "width": 320,
+      "theme": "dark",
+      "existingAnchorsPreserved": true,
+      "caseContentPreserved": true
+    },
+    {
+      "route": "/about/",
+      "width": 320,
+      "theme": "dark",
+      "existingAnchorsPreserved": true,
+      "caseContentPreserved": true
+    },
+    {
+      "route": "/planning/",
+      "width": 320,
+      "theme": "dark",
+      "existingAnchorsPreserved": true,
+      "caseContentPreserved": true
+    },
+    {
+      "route": "/dx/",
+      "width": 320,
+      "theme": "dark",
+      "existingAnchorsPreserved": true,
+      "caseContentPreserved": true
+    },
+    {
+      "route": "/system-design/",
+      "width": 320,
+      "theme": "dark",
+      "existingAnchorsPreserved": true,
+      "caseContentPreserved": true
+    },
+    {
+      "route": "/ai/",
+      "width": 320,
+      "theme": "dark",
+      "existingAnchorsPreserved": true,
+      "caseContentPreserved": true
+    },
+    {
+      "route": "/cases/",
+      "width": 320,
+      "theme": "dark",
+      "existingAnchorsPreserved": true,
+      "caseContentPreserved": true
+    },
+    {
+      "route": "/career/",
+      "width": 320,
+      "theme": "dark",
+      "existingAnchorsPreserved": true,
+      "caseContentPreserved": true
+    },
+    {
+      "route": "/sitemap/",
+      "width": 320,
+      "theme": "dark",
+      "existingAnchorsPreserved": true,
+      "caseContentPreserved": true
+    },
+    {
+      "route": "/reference/",
+      "width": 320,
+      "theme": "dark",
+      "existingAnchorsPreserved": true,
+      "caseContentPreserved": true
+    },
+    {
+      "route": "/retired/",
+      "width": 320,
+      "theme": "dark",
+      "existingAnchorsPreserved": true,
+      "caseContentPreserved": true
+    }
+  ]
+}
