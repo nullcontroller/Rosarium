@@ -1,0 +1,12 @@
+{
+  "currentTargetDenominator": 119,
+  "policyAllowedDenominator": 134,
+  "obsoleteAllowed": 15,
+  "intentionalNoindex": 70,
+  "actualIndexedCurrentNumerator": null,
+  "actualIndexedPolicyNumerator": null,
+  "currentRegistrationRate": null,
+  "policyRegistrationRate": null,
+  "unindexedReasons": null,
+  "reason": "Search ConsoleのURL別登録データ未提供。公開HTMLの登録許可はGoogleの登録結果ではない。"
+}
