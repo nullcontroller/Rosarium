@@ -1,5 +1,5 @@
 ---
-title: "言語モデルは、人間の選好をどのように学習するのか"
+title: "言語モデルは、人間の選好をどのように学習するのか ― RLHF・DPOの数理"
 summary: "回答の比較をBradley–Terryモデルへ写し、KL正則化付き報酬最大化の最適方策からDPO損失を導く。正規化定数の相殺、RLHFとの関係、選好と正しさの違いを人工例で確認する。"
 layer: ai-mathematics
 ai_theme: ai-mathematics

@@ -1,5 +1,6 @@
 ---
 title: "AI化する前に、業務そのものを疑う"
+seo_title: "AI化する前に、業務そのものを疑う ― ECRSで考える業務改善"
 summary: "AIへ任せる前に、その仕事をなくす・まとめる・変える・単純化できないか考えます。業務改善の手順（ECRS）を踏まえ、残る仕事を人間・既存ソフトウェア・AIのどれへ任せるか判断します。"
 layer: publication
 publication_format: essay

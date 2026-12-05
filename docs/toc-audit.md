@@ -20,7 +20,7 @@
 | /architecture/security-threat-modeling/ | 生成AIセキュリティと脅威モデリング | あり | あり | あり | 11 | 主要見出しが複数 |
 | /career/ | Career | あり | あり | あり | 6 | 主要見出しが複数 |
 | /cases/ | 事例 | あり | なし | あり | 0 | 入口・Reference・検索・404・互換リダイレクト |
-| /cases/ai-technical-investigation/ | 複数のソフトウェアにまたがる障害調査の設計 | あり | あり | あり | 13 | 主要見出しが複数 |
+| /cases/ai-technical-investigation/ | 生成AIを活用した障害調査の設計 ― 複数ソフトウェアにまたがるクラッシュ・メモリリークの原因追跡 | あり | あり | あり | 13 | 主要見出しが複数 |
 | /cases/ai-technical-investigation/background/ | 01. 対象システムと障害調査の背景 | あり | あり | あり | 13 | 主要見出しが複数 |
 | /cases/ai-technical-investigation/crash-resolution/ | 06. クラッシュの解消と残存するメモリリーク | あり | あり | あり | 17 | 主要見出しが複数 |
 | /cases/ai-technical-investigation/findings-and-evaluation/ | 08. 障害調査の成果と評価範囲 | あり | あり | あり | 14 | 主要見出しが複数 |
@@ -117,16 +117,16 @@
 | /foundations/language-model-loss/ | 言語モデルは何を損失として学習するのか | あり | あり | あり | 8 | 長文の複数h3セクション |
 | /foundations/layered-hallucination-controls/ | ハルシネーションの多層制御設計 | あり | あり | あり | 17 | 主要見出しが複数 |
 | /foundations/llm-as-probabilistic-model/ | LLMを確率モデルとして設計するという立場 | なし | あり | あり | 5 | 主要見出しが複数 |
-| /foundations/mechanistic-interpretability/ | 機構的解釈可能性 | あり | あり | あり | 7 | 主要見出しが複数 |
+| /foundations/mechanistic-interpretability/ | 機構的解釈可能性（Mechanistic Interpretability）― 内部表現と介入 | あり | あり | あり | 7 | 主要見出しが複数 |
 | /foundations/mixture-of-experts/ | Mixture of Expertsは、なぜ一部のネットワークだけを使って計算するのか | あり | あり | あり | 7 | 主要見出しが複数 |
 | /foundations/neural-symbolic-proof/ | 神経記号推論と形式的検証 | あり | あり | あり | 10 | 主要見出しが複数 |
 | /foundations/policy-gradient-learning/ | 強化学習は、報酬からどのように方策を改善するのか | あり | あり | あり | 8 | 主要見出しが複数 |
-| /foundations/preference-learning-dpo/ | 言語モデルは、人間の選好をどのように学習するのか | あり | あり | あり | 9 | 主要見出しが複数 |
+| /foundations/preference-learning-dpo/ | 言語モデルは、人間の選好をどのように学習するのか ― RLHF・DPOの数理 | あり | あり | あり | 9 | 主要見出しが複数 |
 | /foundations/speculative-decoding/ | 投機的復号の分布保存と高速化条件 | あり | あり | あり | 8 | 主要見出しが複数 |
 | /foundations/state-space-sequence-models/ | 状態空間モデル（SSM）の計算原理 | あり | あり | あり | 8 | 主要見出しが複数 |
 | /foundations/test-time-compute-allocation/ | 推論時計算の予算配分 | あり | あり | あり | 9 | 長文の複数h3セクション |
 | /foundations/transformer-computational-limits/ | Transformerの計算能力と理論的限界 | あり | あり | あり | 11 | 主要見出しが複数 |
-| /foundations/verifiable-reward-reasoning/ | 検証可能な報酬は、言語モデルの推論能力をどう変えるのか | あり | あり | あり | 8 | 主要見出しが複数 |
+| /foundations/verifiable-reward-reasoning/ | 検証可能な報酬は、言語モデルの推論能力をどう変えるのか ― RLVR・GRPOの数理 | あり | あり | あり | 8 | 主要見出しが複数 |
 | /garden-notes/ | Garden Notes | あり | あり | なし | 51 | 主要見出しが複数 |
 | /knowledge-context/context-before-model-performance/ | コンテキストに基づくAIと調査経路の選択 | あり | あり | あり | 9 | 長文の複数h3セクション |
 | /knowledge-context/human-and-ai-documentation/ | 単一の正本から設計する人向け資料とAI向け資料 | あり | あり | あり | 23 | 主要見出しが複数 |

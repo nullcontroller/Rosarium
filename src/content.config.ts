@@ -29,6 +29,7 @@ const pages = defineCollection({
     .object({
       public: z.boolean().default(true),
       title: z.string().min(1),
+      seo_title: z.string().min(1).optional(),
       summary: z.string().trim().min(1),
       layer: z.enum([
         "ai-design",

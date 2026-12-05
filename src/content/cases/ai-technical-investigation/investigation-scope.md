@@ -15,7 +15,7 @@ tags:
   - 品質保証
   - 責任境界
 series: ai-technical-investigation
-series_title: "複数のソフトウェアにまたがる障害調査の設計"
+series_title: "生成AIを活用した障害調査の設計 ― 複数ソフトウェアにまたがるクラッシュ・メモリリークの原因追跡"
 order: 2
 ---
 

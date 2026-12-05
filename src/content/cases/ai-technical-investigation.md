@@ -1,5 +1,5 @@
 ---
-title: "複数のソフトウェアにまたがる障害調査の設計"
+title: "生成AIを活用した障害調査の設計 ― 複数ソフトウェアにまたがるクラッシュ・メモリリークの原因追跡"
 summary: "私の稼働工数：2人日。最終成果：残存メモリリークの解消。工数削減効果は不明（比較データなし）。生成AIを活用した仮説検証と技術判断、関係担当者の修正・検証を全9章で追う。"
 layer: publication
 kind: case
@@ -17,7 +17,7 @@ tags:
   - 責任境界
   - HITL
 series: ai-technical-investigation
-series_title: "複数のソフトウェアにまたがる障害調査の設計"
+series_title: "生成AIを活用した障害調査の設計 ― 複数ソフトウェアにまたがるクラッシュ・メモリリークの原因追跡"
 publication_format: book
 publication_status: published
 order: 0

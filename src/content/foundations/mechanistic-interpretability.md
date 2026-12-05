@@ -1,5 +1,5 @@
 ---
-title: "機構的解釈可能性"
+title: "機構的解釈可能性（Mechanistic Interpretability）― 内部表現と介入"
 summary: "活性化の可視化から、重ね合わせ・SAE・活性化置換へ進む。人工辞書と介入例を検算し、相関、再構成、条件付きの因果的証拠と説明の限界を分ける。"
 layer: ai-mathematics
 ai_theme: ai-mathematics

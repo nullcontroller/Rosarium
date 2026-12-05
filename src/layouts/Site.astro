@@ -42,6 +42,7 @@ import { analyticsMetadata } from "../lib/analytics";
 interface Props {
   title: string;
   analyticsTitle?: string;
+  seoTitle?: string;
   summary?: string;
   canonical?: string;
   ogImage?: string;
@@ -72,6 +73,7 @@ interface Props {
 const {
   title,
   analyticsTitle = title,
+  seoTitle,
   summary = introductionForPath(Astro.url.pathname) ?? siteDescription,
   canonical,
   ogImage = "og/site.png",
@@ -123,6 +125,7 @@ const analyticsEntry = (await getCollection("pages", publicEntry)).find(
 const analyticsPage = analyticsMetadata(Astro.url.pathname, analyticsTitle, analyticsEntry);
 const documentTitle =
   title === "Home" ? "Rosarium" : `${title} | Rosarium`;
+const htmlTitle = seoTitle ? `${seoTitle} | Rosarium` : documentTitle;
 const canonicalUrl = canonical?.startsWith(
   "https://rosarium-tech.com/",
 )
@@ -236,7 +239,7 @@ const bingVerification = import.meta.env.PUBLIC_BING_SITE_VERIFICATION;
     {bingVerification && (
       <meta name="msvalidate.01" content={bingVerification} />
     )}
-    <title>{documentTitle}</title>
+    <title>{htmlTitle}</title>
     <link rel="canonical" href={canonicalUrl} />
     <link rel="icon" type="image/svg+xml" href={pwa.favicon} />
     {pwa.staging && <link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" />}
