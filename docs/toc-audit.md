@@ -2,7 +2,7 @@
 
 `npm run build`で本文レイアウトを持つ全ページを検査。noindexのアーカイブも含め、検索エンジン向け公開と区別する。互換HTML54件は別のIA監査で検証する。
 
-対象 142ページ。目次あり 130、なし 12。Referenceあり 133、なし 9。
+対象 143ページ。目次あり 130、なし 13。Referenceあり 133、なし 10。
 
 共通ルール：描画済み本文のh2/h3から生成し、h2が2件以上で表示。一覧の移動単位が複数ある場合、本文1000文字以上でh3が複数ある構造、Book章構造も対象。Home、Reference本体、検索、404、互換リダイレクトは明示除外。既存IDとmetadata由来の一覧アンカーを保持。
 
@@ -150,3 +150,4 @@
 | /software-engineering/engineering-judgment-in-ai-code-review/ | AIがコードを読めても、違和感に気づくには技術力がいる | なし | あり | あり | 6 | 主要見出しが複数 |
 | /software-engineering/multi-ai-orchestration/ | 複数AIの役割分担と工程設計 | あり | あり | あり | 60 | 主要見出しが複数 |
 | /system-design/ | システム設計 | あり | あり | あり | 5 | 主要見出しが複数 |
+| /tools/client-id/ | ブラウザ識別IDの確認 | なし | なし | なし | 0 | 入口・Reference・検索・404・互換リダイレクト |

@@ -1,0 +1,21 @@
+{
+  "baseline": "69d9b17b05fb5608f3d2031129fade8c08e02e76",
+  "branch": "codex/browser-client-id-20261205",
+  "implementation": "saved in working tree",
+  "commit": "not performed",
+  "push": "not performed",
+  "production": "not performed",
+  "staging": "https://nullcontroller.tail8bbb3b.ts.net:8453/tools/client-id/",
+  "checks": {
+    "check": true,
+    "tests": 269,
+    "build": true,
+    "stageBrowser": true,
+    "clipboardApi": true
+  },
+  "pending": [
+    "author review and publication authorization",
+    "physical Android Chrome test",
+    "actual production browser ID comparison after approved publication"
+  ]
+}

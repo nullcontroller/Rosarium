@@ -1,0 +1,3 @@
+import fs from 'node:fs';import path from 'node:path';import {createHash} from 'node:crypto';
+const snapshot=path.resolve('../review-artifacts/release-candidate-20261204/site-r1'),target=snapshot+'/tools/client-id';fs.mkdirSync(target,{recursive:true});fs.copyFileSync('dist/tools/client-id/index.html',target+'/index.html');const sha=f=>createHash('sha256').update(fs.readFileSync(f)).digest('hex');let added=0;for(const f of fs.readdirSync('dist/_astro')){const src='dist/_astro/'+f,dst=snapshot+'/_astro/'+f;if(!fs.statSync(src).isFile())continue;if(fs.existsSync(dst)){if(sha(src)!==sha(dst))throw Error('Conflicting hash asset '+f);}else{fs.copyFileSync(src,dst);added++;}}
+console.log(JSON.stringify({target,added,sha256:sha(target+'/index.html')}));

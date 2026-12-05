@@ -1,0 +1,110 @@
+{
+  "pass": true,
+  "origin": "https://nullcontroller.tail8bbb3b.ts.net:8453",
+  "method": "Chrome desktop and Android-UA viewport/touch emulation, not Android hardware; synthetic IDs only; clipboard stub tests click wiring; analytics blocked before navigation",
+  "rows": [
+    {
+      "width": 1440,
+      "theme": "light",
+      "http": 200,
+      "copyStub": true,
+      "refresh": true,
+      "cookiesUnchanged": true,
+      "noAnalyticsRequests": true,
+      "device": "PC",
+      "os": "Windows",
+      "errors": []
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "http": 200,
+      "copyStub": true,
+      "refresh": true,
+      "cookiesUnchanged": true,
+      "noAnalyticsRequests": true,
+      "device": "PC",
+      "os": "Windows",
+      "errors": []
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "http": 200,
+      "copyStub": true,
+      "refresh": true,
+      "cookiesUnchanged": true,
+      "noAnalyticsRequests": true,
+      "device": "スマートフォン",
+      "os": "Android",
+      "errors": []
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "http": 200,
+      "copyStub": true,
+      "refresh": true,
+      "cookiesUnchanged": true,
+      "noAnalyticsRequests": true,
+      "device": "スマートフォン",
+      "os": "Android",
+      "errors": []
+    },
+    {
+      "width": 320,
+      "theme": "light",
+      "http": 200,
+      "copyStub": true,
+      "refresh": true,
+      "cookiesUnchanged": true,
+      "noAnalyticsRequests": true,
+      "device": "スマートフォン",
+      "os": "Android",
+      "errors": []
+    },
+    {
+      "width": 320,
+      "theme": "dark",
+      "http": 200,
+      "copyStub": true,
+      "refresh": true,
+      "cookiesUnchanged": true,
+      "noAnalyticsRequests": true,
+      "device": "スマートフォン",
+      "os": "Android",
+      "errors": []
+    },
+    {
+      "scenario": "missing",
+      "idShown": true,
+      "message": "このブラウザに既存のIDがありません。初回利用、Cookieの削除・制限、シークレットモード、計測除外や広告ブロックなどが考えられます。"
+    },
+    {
+      "scenario": "malformed",
+      "idShown": true,
+      "message": "_ga Cookieの形式を解釈できませんでした。IDは生成していません。"
+    },
+    {
+      "scenario": "blocked",
+      "idShown": true,
+      "message": "Cookieの読み取りが制限されています。ブラウザのプライバシー設定をご確認ください。"
+    },
+    {
+      "scenario": "late-tag",
+      "idShown": true,
+      "message": "GoogleタグとCookieのIDが一致しません。Googleタグの値を表示しています。"
+    },
+    {
+      "scenario": "no-callback",
+      "idShown": true,
+      "message": "_ga Cookieから取得しました。"
+    },
+    {
+      "scenario": "copy-denied",
+      "idShown": true,
+      "message": "_ga Cookieから取得しました。"
+    }
+  ],
+  "noJs": true
+}

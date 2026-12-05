@@ -1,0 +1,82 @@
+---
+import Site from '../../layouts/Site.astro';
+import PageHeader from '../../components/PageHeader.astro';
+import { measurementId } from '../../components/GoogleAnalytics.astro';
+---
+
+<Site title="ブラウザ識別IDの確認" summary="このブラウザに保存されているGA4クライアントIDを確認します。" noindex showLastUpdated={false} showRightSidebar={false}>
+  <PageHeader title="ブラウザ識別IDの確認" summary="このブラウザ自身のGA4識別情報を表示します。" />
+  <section class="client-identity" data-client-identity data-measurement-id={measurementId} aria-label="ブラウザ識別情報">
+    <h2>GA4クライアントID</h2>
+    <output class="client-id" data-client-id aria-label="GA4クライアントID">未取得</output>
+    <div class="client-actions">
+      <button type="button" data-copy-client-id disabled>IDをコピー</button>
+      <button type="button" data-refresh-client-id disabled>再取得</button>
+    </div>
+    <p class="client-status" data-client-status role="status" aria-live="polite"></p>
+    <dl>
+      <dt>_ga Cookie</dt><dd data-ga-cookie>未取得</dd>
+      <dt>デバイス種別</dt><dd data-device>—</dd>
+      <dt>OS</dt><dd data-os>—</dd>
+      <dt>ブラウザ</dt><dd data-browser>—</dd>
+    </dl>
+    <p class="client-note">このページはアクセス計測を行いません。IDやCookieの作成・変更、取得した情報の送信・保存も行いません。</p>
+    <noscript><p>確認するにはJavaScriptを有効にしてください。</p></noscript>
+  </section>
+</Site>
+
+<script>
+  import { readClientIdentity, browserLabels } from '../../lib/client-id.mjs';
+  const root = document.querySelector<HTMLElement>('[data-client-identity]')!;
+  const idDisplay = root.querySelector<HTMLOutputElement>('[data-client-id]')!;
+  const cookieDisplay = root.querySelector<HTMLElement>('[data-ga-cookie]')!;
+  const status = root.querySelector<HTMLElement>('[data-client-status]')!;
+  const copy = root.querySelector<HTMLButtonElement>('[data-copy-client-id]')!;
+  const refresh = root.querySelector<HTMLButtonElement>('[data-refresh-client-id]')!;
+  let currentId: string | null = null;
+  const labels = browserLabels(navigator);
+  for (const key of ['device', 'os', 'browser'] as const) root.querySelector<HTMLElement>(`[data-${key}]`)!.textContent = labels[key];
+  async function retrieve() {
+    refresh.disabled = true;
+    copy.disabled = true;
+    currentId = null;
+    idDisplay.textContent = '取得中…';
+    status.textContent = '';
+    const result = await readClientIdentity(window, root.dataset.measurementId);
+    currentId = result.clientId;
+    idDisplay.textContent = currentId ?? '取得できません';
+    cookieDisplay.textContent = result.cookieReadable ? result.cookieValues.join('\n') || '存在しません' : '読み取れません';
+    copy.disabled = !currentId;
+    refresh.disabled = false;
+    if (result.mismatch) status.textContent = 'GoogleタグとCookieのIDが一致しません。Googleタグの値を表示しています。';
+    else if (result.clientId) status.textContent = result.source === 'tag' ? 'Googleタグから取得しました。' : '_ga Cookieから取得しました。';
+    else if (!result.cookieReadable) status.textContent = 'Cookieの読み取りが制限されています。ブラウザのプライバシー設定をご確認ください。';
+    else if (result.ambiguous) status.textContent = '同名のCookieが複数あり、IDを特定できません。';
+    else if (result.cookieValues.length) status.textContent = '_ga Cookieの形式を解釈できませんでした。IDは生成していません。';
+    else status.textContent = 'このブラウザに既存のIDがありません。初回利用、Cookieの削除・制限、シークレットモード、計測除外や広告ブロックなどが考えられます。';
+  }
+  copy.addEventListener('click', async () => {
+    if (!currentId) return;
+    try {
+      await navigator.clipboard.writeText(currentId);
+      status.textContent = 'IDをコピーしました。';
+    } catch {
+      status.textContent = 'コピーできませんでした。表示中のIDを選択・長押ししてコピーしてください。';
+    }
+  });
+  refresh.addEventListener('click', () => { void retrieve(); });
+  void retrieve();
+</script>
+
+<style>
+  .client-identity { max-width: 46rem; }
+  .client-identity h2 { font-size: 1rem; margin-block-end: .5rem; }
+  .client-id { display: block; font-size: clamp(1.25rem, 4.5vw, 2rem); font-weight: 600; overflow-wrap: anywhere; user-select: all; line-height: 1.5; }
+  .client-actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-block: 1rem; }
+  .client-status { min-height: 1.5em; }
+  dl { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: .75rem 1rem; margin-block: 1.5rem; }
+  dt { font-weight: 600; }
+  dd { margin: 0; overflow-wrap: anywhere; white-space: pre-wrap; }
+  .client-note { font-size: .875rem; }
+  @media (max-width: 380px) { dl { grid-template-columns: minmax(0, 1fr); gap: .25rem; } dd { margin-block-end: .75rem; } }
+</style>

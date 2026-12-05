@@ -1,0 +1,16 @@
+✔ only the known _ga client format is decoded, preserving full numeric precision (0.8469ms)
+✔ Cookie Store requests only _ga and ignores unrelated results (0.8247ms)
+✔ legacy fallback retains exact _ga only; denied cookies are reported without exceptions (0.8446ms)
+✔ official get takes precedence and issues no configuration or event commands (0.516ms)
+✔ late initialization is queried once; absent or non-responsive tags time out to existing cookie (43.9358ms)
+✔ late callbacks cannot overwrite a completed timeout result (16.0596ms)
+✔ missing, unsupported and ambiguous cookies do not manufacture or silently choose IDs (76.9223ms)
+✔ coarse labels distinguish PC, Android Chrome, iOS and Chromium-derived browsers (0.9138ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 235.3234
