@@ -1,0 +1,201 @@
+[
+  {
+    "id": "統合記事の入口",
+    "exists": true,
+    "next": "個人資産管理で、作る範囲を分けた",
+    "top": 104.09375,
+    "scrollY": 846
+  },
+  {
+    "id": "作る前に何を選ぶのか",
+    "exists": true,
+    "next": "標準AI環境を比較の出発点にする",
+    "previous": "内製・既製品・作らないを比較する",
+    "top": 104,
+    "scrollY": 4887
+  },
+  {
+    "id": "作ったという成果は見えやすい",
+    "exists": true,
+    "next": "自律化も、成果を得るための手段として評価する",
+    "previous": "価値と総コストを、同じ範囲で比較する",
+    "top": 104.453125,
+    "scrollY": 4311
+  },
+  {
+    "id": "要求があることと新しく作る必要があることは別",
+    "exists": true,
+    "next": "標準AI環境を比較の出発点にする",
+    "previous": "内製・既製品・作らないを比較する",
+    "top": 104,
+    "scrollY": 4887
+  },
+  {
+    "id": "作りやすさが選択を難しくする",
+    "exists": true,
+    "next": "機能の価値と、維持する仕事を一緒に見る",
+    "previous": "AIが広げる開発能力と、継続的な保守能力",
+    "top": 103.90625,
+    "scrollY": 2258
+  },
+  {
+    "id": "価値と総コストを同じ範囲で比較する",
+    "exists": true,
+    "next": "価値と総コストを、同じ範囲で比較する",
+    "previous": "機能の価値と、維持する仕事を一緒に見る",
+    "top": 104.171875,
+    "scrollY": 3623
+  },
+  {
+    "id": "former-ai-investment-value-cost-evolution",
+    "exists": true,
+    "next": "価値と総コストを、同じ範囲で比較する",
+    "previous": "機能の価値と、維持する仕事を一緒に見る",
+    "top": 104.171875,
+    "scrollY": 3623
+  },
+  {
+    "id": "former-ai-investment-value-cost-evolution--自律化は成果を得るための手段",
+    "exists": true,
+    "next": "自律化も、成果を得るための手段として評価する",
+    "previous": "価値と総コストを、同じ範囲で比較する",
+    "top": 84.59375,
+    "scrollY": 4502
+  },
+  {
+    "id": "former-ai-investment-value-cost-evolution--価値とコストを業務の終わりまで見積もる",
+    "exists": true,
+    "next": "価値と総コストを、同じ範囲で比較する",
+    "previous": "機能の価値と、維持する仕事を一緒に見る",
+    "top": 84.890625,
+    "scrollY": 3660
+  },
+  {
+    "id": "標準環境と追加開発の差を確かめる",
+    "exists": true,
+    "next": "標準AI環境を比較の出発点にする",
+    "previous": "内製・既製品・作らないを比較する",
+    "top": 103.890625,
+    "scrollY": 6517
+  },
+  {
+    "id": "former-ai-investment-value-cost-evolution--標準のai環境を比較の出発点にする",
+    "exists": true,
+    "next": "標準AI環境を比較の出発点にする",
+    "previous": "内製・既製品・作らないを比較する",
+    "top": 84.609375,
+    "scrollY": 6554
+  },
+  {
+    "id": "新規開発をデフォルトの答えにしない",
+    "exists": true,
+    "next": "標準AI環境を比較の出発点にする",
+    "previous": "内製・既製品・作らないを比較する",
+    "top": 104,
+    "scrollY": 4887
+  },
+  {
+    "id": "人の判断と維持責任を費用に含める",
+    "exists": true,
+    "next": "人の判断を、負担と価値の両面から見る",
+    "previous": "現場に近いシステムアーキテクトが担う判断",
+    "top": 104.203125,
+    "scrollY": 9436
+  },
+  {
+    "id": "former-ai-investment-value-cost-evolution--人間の介在を負担と価値の両面から見る",
+    "exists": true,
+    "next": "人の判断を、負担と価値の両面から見る",
+    "previous": "現場に近いシステムアーキテクトが担う判断",
+    "top": 84.921875,
+    "scrollY": 9473
+  },
+  {
+    "id": "ソフトウェアを作ることは将来の維持責任を引き受けること",
+    "exists": true,
+    "next": "価値と総コストを、同じ範囲で比較する",
+    "previous": "機能の価値と、維持する仕事を一緒に見る",
+    "top": 104.328125,
+    "scrollY": 3316
+  },
+  {
+    "id": "作らないは消極策ではない",
+    "exists": true,
+    "next": "技術が変わっても、選び直せる構成にする",
+    "previous": "保守能力をシステム化範囲の制約にする",
+    "top": 104.4375,
+    "scrollY": 7175
+  },
+  {
+    "id": "移行と廃止の選択肢を残す",
+    "exists": true,
+    "next": "技術進化への追随と、やめやすさを含める",
+    "previous": "技術が変わっても、選び直せる構成にする",
+    "top": 103.71875,
+    "scrollY": 7983
+  },
+  {
+    "id": "ソフトウェアは終わらせるにもコストがかかる",
+    "exists": true,
+    "next": "技術進化への追随と、やめやすさを含める",
+    "previous": "技術が変わっても、選び直せる構成にする",
+    "top": 103.71875,
+    "scrollY": 7983
+  },
+  {
+    "id": "終わらせたいのに終わらせられない",
+    "exists": true,
+    "next": "技術進化への追随と、やめやすさを含める",
+    "previous": "技術が変わっても、選び直せる構成にする",
+    "top": 104.3125,
+    "scrollY": 8108
+  },
+  {
+    "id": "作るなら終わらせ方まで考える",
+    "exists": true,
+    "next": "技術進化への追随と、やめやすさを含める",
+    "previous": "技術が変わっても、選び直せる構成にする",
+    "top": 103.5625,
+    "scrollY": 8290
+  },
+  {
+    "id": "former-ai-investment-value-cost-evolution--技術進化への追随とやめやすさを含める",
+    "exists": true,
+    "next": "技術進化への追随と、やめやすさを含める",
+    "previous": "技術が変わっても、選び直せる構成にする",
+    "top": 84.703125,
+    "scrollY": 8480
+  },
+  {
+    "id": "統合記事のまとめ",
+    "exists": true,
+    "next": "まとめ",
+    "previous": "機能追加前に確かめること",
+    "top": 542.265625,
+    "scrollY": 9896
+  },
+  {
+    "id": "まとめ",
+    "exists": true,
+    "next": "まとめ",
+    "previous": "機能追加前に確かめること",
+    "top": 567.984375,
+    "scrollY": 9896
+  },
+  {
+    "id": "ソフトウェアは作った後の方が長い",
+    "exists": true,
+    "next": "価値と総コストを、同じ範囲で比較する",
+    "previous": "機能の価値と、維持する仕事を一緒に見る",
+    "top": 104.328125,
+    "scrollY": 3316
+  },
+  {
+    "id": "former-ai-investment-value-cost-evolution--最適化するのは価値と総コストの関係",
+    "exists": true,
+    "next": "まとめ",
+    "previous": "機能追加前に確かめること",
+    "top": 542.265625,
+    "scrollY": 9896
+  }
+]

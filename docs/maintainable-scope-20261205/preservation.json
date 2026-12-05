@@ -1,0 +1,23 @@
+{
+  "pass": true,
+  "base": "11fea0f497c692de96c3e2174cd56da57f2fda5b",
+  "oldAnchorCount": 25,
+  "publishedAt": "2026-10-03",
+  "canonical": "https://rosarium-tech.com/essays/it-strategy-and-not-building/",
+  "firstHeading": "個人資産管理で、作る範囲を分けた",
+  "headings": [
+    "個人資産管理で、作る範囲を分けた",
+    "AIが広げる開発能力と、継続的な保守能力",
+    "機能の価値と、維持する仕事を一緒に見る",
+    "内製・既製品・作らないを比較する",
+    "保守能力をシステム化範囲の制約にする",
+    "技術が変わっても、選び直せる構成にする",
+    "現場に近いシステムアーキテクトが担う判断",
+    "機能追加前に確かめること",
+    "まとめ"
+  ],
+  "bookUnchanged": true,
+  "otherManuscriptsUnchanged": true,
+  "formulaPreserved": true,
+  "onlyArticleRetitled": true
+}

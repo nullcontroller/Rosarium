@@ -1,0 +1,253 @@
+{
+  "pass": true,
+  "method": "Chrome viewport emulation; not physical-device verification; analytics blocked",
+  "rows": [
+    {
+      "width": 1440,
+      "theme": "light",
+      "http": 200,
+      "errors": [],
+      "overflow": false,
+      "dom": 513,
+      "h2": [
+        "個人資産管理で、作る範囲を分けた",
+        "AIが広げる開発能力と、継続的な保守能力",
+        "機能の価値と、維持する仕事を一緒に見る",
+        "内製・既製品・作らないを比較する",
+        "保守能力をシステム化範囲の制約にする",
+        "技術が変わっても、選び直せる構成にする",
+        "現場に近いシステムアーキテクトが担う判断",
+        "機能追加前に確かめること",
+        "まとめ"
+      ],
+      "figures": [
+        {
+          "src": "/diagrams/editorial/scope-roles-wide-light.svg",
+          "width": 680,
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/scope-capacity-wide-light.svg",
+          "width": 680,
+          "complete": true
+        }
+      ],
+      "tableRows": 11,
+      "navigation": [
+        {
+          "domContentLoaded": 514,
+          "responseEnd": 155.89999997615814,
+          "duration": 520.2999999523163
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "http": 200,
+      "errors": [],
+      "overflow": false,
+      "dom": 513,
+      "h2": [
+        "個人資産管理で、作る範囲を分けた",
+        "AIが広げる開発能力と、継続的な保守能力",
+        "機能の価値と、維持する仕事を一緒に見る",
+        "内製・既製品・作らないを比較する",
+        "保守能力をシステム化範囲の制約にする",
+        "技術が変わっても、選び直せる構成にする",
+        "現場に近いシステムアーキテクトが担う判断",
+        "機能追加前に確かめること",
+        "まとめ"
+      ],
+      "figures": [
+        {
+          "src": "/diagrams/editorial/scope-roles-wide-dark.svg",
+          "width": 680,
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/scope-capacity-wide-dark.svg",
+          "width": 680,
+          "complete": true
+        }
+      ],
+      "tableRows": 11,
+      "navigation": [
+        {
+          "domContentLoaded": 437.10000002384186,
+          "responseEnd": 11.800000011920929,
+          "duration": 443.60000002384186
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "http": 200,
+      "errors": [],
+      "overflow": false,
+      "dom": 513,
+      "h2": [
+        "個人資産管理で、作る範囲を分けた",
+        "AIが広げる開発能力と、継続的な保守能力",
+        "機能の価値と、維持する仕事を一緒に見る",
+        "内製・既製品・作らないを比較する",
+        "保守能力をシステム化範囲の制約にする",
+        "技術が変わっても、選び直せる構成にする",
+        "現場に近いシステムアーキテクトが担う判断",
+        "機能追加前に確かめること",
+        "まとめ"
+      ],
+      "figures": [
+        {
+          "src": "/diagrams/editorial/scope-roles-narrow-light.svg",
+          "width": 280,
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/scope-capacity-narrow-light.svg",
+          "width": 280,
+          "complete": true
+        }
+      ],
+      "tableRows": 11,
+      "navigation": [
+        {
+          "domContentLoaded": 326.80000001192093,
+          "responseEnd": 7.800000011920929,
+          "duration": 369.4000000357628
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "http": 200,
+      "errors": [],
+      "overflow": false,
+      "dom": 513,
+      "h2": [
+        "個人資産管理で、作る範囲を分けた",
+        "AIが広げる開発能力と、継続的な保守能力",
+        "機能の価値と、維持する仕事を一緒に見る",
+        "内製・既製品・作らないを比較する",
+        "保守能力をシステム化範囲の制約にする",
+        "技術が変わっても、選び直せる構成にする",
+        "現場に近いシステムアーキテクトが担う判断",
+        "機能追加前に確かめること",
+        "まとめ"
+      ],
+      "figures": [
+        {
+          "src": "/diagrams/editorial/scope-roles-narrow-dark.svg",
+          "width": 280,
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/scope-capacity-narrow-dark.svg",
+          "width": 280,
+          "complete": true
+        }
+      ],
+      "tableRows": 11,
+      "navigation": [
+        {
+          "domContentLoaded": 314.30000001192093,
+          "responseEnd": 7.100000023841858,
+          "duration": 352.80000001192093
+        }
+      ]
+    },
+    {
+      "width": 320,
+      "theme": "light",
+      "http": 200,
+      "errors": [],
+      "overflow": false,
+      "dom": 513,
+      "h2": [
+        "個人資産管理で、作る範囲を分けた",
+        "AIが広げる開発能力と、継続的な保守能力",
+        "機能の価値と、維持する仕事を一緒に見る",
+        "内製・既製品・作らないを比較する",
+        "保守能力をシステム化範囲の制約にする",
+        "技術が変わっても、選び直せる構成にする",
+        "現場に近いシステムアーキテクトが担う判断",
+        "機能追加前に確かめること",
+        "まとめ"
+      ],
+      "figures": [
+        {
+          "src": "/diagrams/editorial/scope-roles-narrow-light.svg",
+          "width": 280,
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/scope-capacity-narrow-light.svg",
+          "width": 280,
+          "complete": true
+        }
+      ],
+      "tableRows": 11,
+      "navigation": [
+        {
+          "domContentLoaded": 287.5,
+          "responseEnd": 7,
+          "duration": 330.0999999642372
+        }
+      ]
+    },
+    {
+      "width": 320,
+      "theme": "dark",
+      "http": 200,
+      "errors": [],
+      "overflow": false,
+      "dom": 513,
+      "h2": [
+        "個人資産管理で、作る範囲を分けた",
+        "AIが広げる開発能力と、継続的な保守能力",
+        "機能の価値と、維持する仕事を一緒に見る",
+        "内製・既製品・作らないを比較する",
+        "保守能力をシステム化範囲の制約にする",
+        "技術が変わっても、選び直せる構成にする",
+        "現場に近いシステムアーキテクトが担う判断",
+        "機能追加前に確かめること",
+        "まとめ"
+      ],
+      "figures": [
+        {
+          "src": "/diagrams/editorial/scope-roles-narrow-dark.svg",
+          "width": 280,
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/scope-capacity-narrow-dark.svg",
+          "width": 280,
+          "complete": true
+        }
+      ],
+      "tableRows": 11,
+      "navigation": [
+        {
+          "domContentLoaded": 275.2999999523163,
+          "responseEnd": 6.399999976158142,
+          "duration": 277.69999998807907
+        }
+      ]
+    }
+  ],
+  "capacity": {
+    "before": {
+      "bytes": 58849,
+      "gzip": 17628,
+      "dom": 625
+    },
+    "after": {
+      "bytes": 60002,
+      "gzip": 17767,
+      "dom": 493
+    },
+    "svgBytes": 18330
+  }
+}

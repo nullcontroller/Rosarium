@@ -61,6 +61,16 @@ const informationArchitectureChanges = [
 ];
 const curatedRecentGrowth = [
 {
+  date: "2026-12-05",
+  type: "revised",
+  title: "AI時代のシステム設計における保守能力と実装範囲の判断を拡充",
+  category: "IT戦略・企画",
+  icon: "updates",
+  changes: [{ text: "AI時代のシステム設計における保守能力と実装範囲の判断を拡充", contentIds: ["essays/it-strategy-and-not-building"], action: "revised" }],
+  topics: [{ title: "AI時代のシステム設計における保守能力と実装範囲の判断を拡充", summary: "個人資産管理での役割分担を起点に、開発能力と保守能力、内製・既製品・作らないの比較、将来の維持責任を説明しました。", links: [{ path: "essays/it-strategy-and-not-building", title: "AIで作れる時代に、保守できる範囲を設計する ― 作る・使う・作らないの判断" }] }],
+},
+
+{
   "date": "2026-12-04",
   "type": "revised",
   "title": "関連する技術記事の統合と説明構造の改善",

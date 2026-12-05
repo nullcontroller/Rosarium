@@ -1,0 +1,13 @@
+{
+  "noJs": [
+    1440,
+    320
+  ],
+  "panel": [
+    1440,
+    320
+  ],
+  "offline": true,
+  "bookmarks": true,
+  "method": "Isolated local native Service Worker registered explicitly for QA; synthetic bookmarks only; no user data touched; Chrome viewport emulation"
+}

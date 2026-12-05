@@ -114,62 +114,6 @@
     }
   },
   {
-    "id": "src/content/essays/it-strategy-and-not-building.md::1",
-    "body": "作る\n↓\n運用する\n↓\n変更する\n↓\nモダナイズする\n↓\n移行する\n↓\n終わらせる",
-    "presentation": {
-      "kind": "flow",
-      "steps": [
-        "作る",
-        "運用する",
-        "変更する",
-        "モダナイズする",
-        "移行する",
-        "終わらせる"
-      ]
-    }
-  },
-  {
-    "id": "src/content/essays/it-strategy-and-not-building.md::2",
-    "body": "開発コスト\n↓\n維持・変更コスト\n↓\n移行コスト\n↓\n廃止コスト",
-    "presentation": {
-      "kind": "table",
-      "rows": [
-        [
-          "費用を評価する段階"
-        ],
-        [
-          "開発コスト"
-        ],
-        [
-          "維持・変更コスト"
-        ],
-        [
-          "移行コスト"
-        ],
-        [
-          "廃止コスト"
-        ]
-      ],
-      "after": null
-    }
-  },
-  {
-    "id": "src/content/essays/it-strategy-and-not-building.md::3",
-    "body": "業務上の目的\n↓\nその業務自体をなくせないか\n↓\n簡素化できないか\n↓\n既存機能で対応できないか\n↓\n設定変更・SaaS・市販ツールで対応できないか\n↓\n他システムへ統合できないか\n↓\nそれでも必要なら新しく作る",
-    "presentation": {
-      "kind": "flow",
-      "steps": [
-        "業務上の目的",
-        "その業務自体をなくせないか",
-        "簡素化できないか",
-        "既存機能で対応できないか",
-        "設定変更・SaaS・市販ツールで対応できないか",
-        "他システムへ統合できないか",
-        "それでも必要なら新しく作る"
-      ]
-    }
-  },
-  {
     "id": "src/content/essays/what-not-to-build-with-ai.md::1",
     "body": "価値を確かめる\n  ↓\n既存の業務とシステムを理解する\n  ↓\n残す・変える・統合する・移行する・終えるを比較する\n  ↓\n必要な範囲だけ作る\n  ↓\n利用と評価から、続けるかを決め直す",
     "presentation": {

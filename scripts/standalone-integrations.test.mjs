@@ -22,6 +22,6 @@ test('every registered old fragment goes directly to its preserved section witho
 test('existing bookmark identity and saved object survive; successor opens the corresponding section',()=>{
  for(const p of plans){const entries=[p.sourceId,p.targetId].map(id=>({collection:'pages',id,data:data(read(id))}));const catalog=buildBookmarkCatalog(entries);const saved={collection:'pages',id:p.sourceId,addedAt:'2026-11-01T00:00:00.000Z',titleSnapshot:'保存済み',urlSnapshot:'https://rosarium-tech.com/'+p.sourceId+'/'};const before=JSON.stringify(saved);assert.equal(resolveBookmark(saved,catalog).url,p.compatibility.to);assert.equal(JSON.stringify(saved),before);assert.equal(catalog.records.find(r=>r.id===p.sourceId).canAdd,false);assert.equal(catalog.records.find(r=>r.id===p.targetId).canAdd,true);}
 });
-test('the same staged release records seven revisions and seven integrations without changing first publication',()=>{
- for(const p of plans){for(const [id,type] of [[p.sourceId,'integrated'],[p.targetId,'revised']]){const d=data(read(id)),history=contentHistory(id,d);assert.equal(history[0].type,'published');assert(history.some(e=>e.date==='2026-12-04'&&e.type===type));assert.equal(d.last_updated,'2026-12-04');}}
+test('the original integration history survives subsequent revisions and dates match latest lifecycle events',()=>{
+ for(const p of plans){for(const [id,type] of [[p.sourceId,'integrated'],[p.targetId,'revised']]){const d=data(read(id)),history=contentHistory(id,d);assert.equal(history[0].type,'published');assert(history.some(e=>e.date==='2026-12-04'&&e.type===type));assert.equal(d.last_updated,history.filter(e=>e.type===type).map(e=>e.date).sort().at(-1));if(type==='integrated')assert.equal(d.last_updated,'2026-12-04');}}
 });

@@ -1,0 +1,15 @@
+✔ seven approved sources keep original body, publication date and identity while retiring (383.0235ms)
+✔ every registered old fragment goes directly to its preserved section without redirect chains (62.3198ms)
+✔ existing bookmark identity and saved object survive; successor opens the corresponding section (19.7746ms)
+✔ the original integration history survives subsequent revisions and dates match latest lifecycle events (16.069ms)
+✔ every presentation is tied to a real canonical fenced example (26.6549ms)
+✔ flows retain every step and tables retain every cell without executable markup (25.8315ms)
+✔ all retained real code, templates and unknown blocks remain untouched (0.2503ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 747.876

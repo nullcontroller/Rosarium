@@ -1,0 +1,61 @@
+{
+  "pass": true,
+  "url": "https://nullcontroller.tail8bbb3b.ts.net:8453/reviews/maintainable-scope-20261205/",
+  "method": "Actual private HTTPS staging; Chrome viewport emulation, analytics blocked; not physical devices",
+  "rows": [
+    {
+      "width": 1440,
+      "theme": "light",
+      "http": 200,
+      "errors": [],
+      "bad": [],
+      "noindex": true,
+      "figures": 2
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "http": 200,
+      "errors": [],
+      "bad": [],
+      "noindex": true,
+      "figures": 2
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "http": 200,
+      "errors": [],
+      "bad": [],
+      "noindex": true,
+      "figures": 2
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "http": 200,
+      "errors": [],
+      "bad": [],
+      "noindex": true,
+      "figures": 2
+    },
+    {
+      "width": 320,
+      "theme": "light",
+      "http": 200,
+      "errors": [],
+      "bad": [],
+      "noindex": true,
+      "figures": 2
+    },
+    {
+      "width": 320,
+      "theme": "dark",
+      "http": 200,
+      "errors": [],
+      "bad": [],
+      "noindex": true,
+      "figures": 2
+    }
+  ]
+}
