@@ -1,0 +1,17 @@
+{
+  "commit": "c1cc4fe00200e300b465c2caea73fdca63344762",
+  "runId": 47625411767,
+  "url": "https://github.com/nullcontroller/Rosarium/actions/runs/47625411767",
+  "build": "success",
+  "deploy": "success",
+  "excerpts": [
+    "2026-12-06T07:58:30.3526603Z - 0 errors",
+    "2026-12-06T07:58:30.3527136Z - 0 warnings",
+    "2026-12-06T07:58:40.5320211Z ℹ tests 278",
+    "2026-12-06T07:58:40.5320976Z ℹ pass 278",
+    "2026-12-06T07:58:40.5321273Z ℹ fail 0",
+    "2026-12-06T07:59:06.2930083Z Performance budget: HTML 671.4 KiB, JS 171.4 KiB, CSS 99.8 KiB, image 1001.1 KiB, total 20.59 MiB / 22.03 MiB (221 pages).",
+    "2026-12-06T07:59:08.4047424Z SEO audit: 220 HTML pages, 143 TechArticles, 148 sitemap URLs, no indexable orphans, RSS/JSON Feed/robots/OpenSearch/llms.txt verified. 1 shared description group(s) retained where context is equivalent.",
+    "2026-12-06T07:59:22.1636053Z PWA audit: Rosarium; 148 eligible HTML routes, no private drafts, native waiting lifecycle; worker 90925624a3eb98f0."
+  ]
+}

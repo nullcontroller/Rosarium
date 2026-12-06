@@ -1,0 +1,612 @@
+{
+  "status": "passed",
+  "method": "Fresh isolated Edge contexts, analytics blocked before first navigation. Viewport emulation, not physical devices.",
+  "pages": [
+    {
+      "id": "essays/ai-investment-strategy",
+      "status": 200,
+      "title": "AI時代のIT投資戦略",
+      "bodyMatches": true
+    },
+    {
+      "id": "essays/ai-investment-strategy/investment-lifetime",
+      "status": 200,
+      "title": "01. 技術の寿命とIT投資の評価",
+      "bodyMatches": true
+    },
+    {
+      "id": "essays/ai-investment-strategy/fde-and-capabilities",
+      "status": 200,
+      "title": "02. FDEへの投資と判断能力の所在",
+      "bodyMatches": true
+    },
+    {
+      "id": "essays/ai-investment-strategy/business-analysis",
+      "status": 200,
+      "title": "03. 現業から業務を構造的に理解する",
+      "bodyMatches": true
+    },
+    {
+      "id": "essays/ai-investment-strategy/to-be-and-requirements",
+      "status": 200,
+      "title": "04. 業務を見直し、要求と要件へつなぐ",
+      "bodyMatches": true
+    },
+    {
+      "id": "essays/ai-investment-strategy/delegation-and-responsibility",
+      "status": 200,
+      "title": "05. 人間・AI・システムの役割と責任",
+      "bodyMatches": true
+    },
+    {
+      "id": "essays/ai-investment-strategy/knowledge-and-context",
+      "status": 200,
+      "title": "06. 業務知識とコンテキストを継承する",
+      "bodyMatches": true
+    },
+    {
+      "id": "essays/ai-investment-strategy/validation-and-outcomes",
+      "status": 200,
+      "title": "07. 小さく検証し、業務成果を評価する",
+      "bodyMatches": true
+    },
+    {
+      "id": "essays/ai-investment-strategy/organization-models",
+      "status": 200,
+      "title": "08. 判断能力が残る組織モデル",
+      "bodyMatches": true
+    },
+    {
+      "id": "essays/ai-investment-strategy/governance-and-risks",
+      "status": 200,
+      "title": "09. 現業の自律性と専門支援・統制",
+      "bodyMatches": true
+    },
+    {
+      "id": "essays/ai-investment-strategy/learning-and-inheritance",
+      "status": 200,
+      "title": "10. 人材育成・評価・知識継承",
+      "bodyMatches": true
+    },
+    {
+      "id": "essays/ai-investment-strategy/resource-allocation",
+      "status": 200,
+      "title": "11. システムと組織能力への資源配分",
+      "bodyMatches": true
+    },
+    {
+      "id": "essays/ai-investment-strategy/conclusion",
+      "status": 200,
+      "title": "12. 終章：企業自身が改革を続けるために",
+      "bodyMatches": true
+    },
+    {
+      "id": "essays/ai-investment-strategy/references",
+      "status": 200,
+      "title": "13. 付録：参考資料と参照先",
+      "bodyMatches": true
+    }
+  ],
+  "anchors": [
+    {
+      "sourceId": "essays/ai-investment-and-organizational-judgment",
+      "oldAnchor": "aiの進化によって投資すべき能力が変わる",
+      "destination": "/essays/ai-investment-strategy/#第ⅰ部なぜ業務改革の習慣を変えるのか",
+      "arrived": true,
+      "httpStatus": 200
+    },
+    {
+      "sourceId": "essays/ai-investment-and-organizational-judgment",
+      "oldAnchor": "依頼先ではなく業務改革の習慣を変える",
+      "destination": "/essays/ai-investment-strategy/#第ⅰ部なぜ業務改革の習慣を変えるのか",
+      "arrived": true,
+      "httpStatus": 200
+    },
+    {
+      "sourceId": "essays/ai-investment-and-organizational-judgment",
+      "oldAnchor": "ai技術の陳腐化と投資回収",
+      "destination": "/essays/ai-investment-strategy/investment-lifetime/#技術の寿命と総コストから投資回収を考える",
+      "arrived": true,
+      "httpStatus": 200
+    },
+    {
+      "sourceId": "essays/ai-investment-and-organizational-judgment",
+      "oldAnchor": "動く期間と維持する合理性がある期間を分ける",
+      "destination": "/essays/ai-investment-strategy/investment-lifetime/#動く期間と維持する合理性がある期間を分ける",
+      "arrived": true,
+      "httpStatus": 200
+    },
+    {
+      "sourceId": "essays/ai-investment-and-organizational-judgment",
+      "oldAnchor": "tcoは作った後まで含める",
+      "destination": "/essays/ai-investment-strategy/investment-lifetime/#総コストは作った後まで含める",
+      "arrived": true,
+      "httpStatus": 200
+    },
+    {
+      "sourceId": "essays/ai-investment-and-organizational-judgment",
+      "oldAnchor": "総コストは作った後まで含める",
+      "destination": "/essays/ai-investment-strategy/investment-lifetime/#総コストは作った後まで含める",
+      "arrived": true,
+      "httpStatus": 200
+    },
+    {
+      "sourceId": "essays/ai-investment-and-organizational-judgment",
+      "oldAnchor": "要件定義書を得ることと要件定義能力を得ることは違う",
+      "destination": "/essays/ai-investment-strategy/to-be-and-requirements/#不要な仕事を見直しto-beと要件を具体化する",
+      "arrived": true,
+      "httpStatus": 200
+    },
+    {
+      "sourceId": "essays/ai-investment-and-organizational-judgment",
+      "oldAnchor": "fdeへの投資によって企業に何が残るのか",
+      "destination": "/essays/ai-investment-strategy/fde-and-capabilities/#fdeへの投資と三つの内製化",
+      "arrived": true,
+      "httpStatus": 200
+    },
+    {
+      "sourceId": "essays/ai-investment-and-organizational-judgment",
+      "oldAnchor": "内製化するものを三つに分ける",
+      "destination": "/essays/ai-investment-strategy/fde-and-capabilities/#内製化するものを三つに分ける",
+      "arrived": true,
+      "httpStatus": 200
+    },
+    {
+      "sourceId": "essays/ai-investment-and-organizational-judgment",
+      "oldAnchor": "社内fdeを設置すれば解決するのか",
+      "destination": "/essays/ai-investment-strategy/fde-and-capabilities/#社内fdeでも越える必要がある業務知識の境界",
+      "arrived": true,
+      "httpStatus": 200
+    },
+    {
+      "sourceId": "essays/ai-investment-and-organizational-judgment",
+      "oldAnchor": "企業固有の知識を再利用できる利点",
+      "destination": "/essays/ai-investment-strategy/fde-and-capabilities/#企業固有の知識を再利用できる利点",
+      "arrived": true,
+      "httpStatus": 200
+    },
+    {
+      "sourceId": "essays/ai-investment-and-organizational-judgment",
+      "oldAnchor": "同じ会社でも業務分析は省略できない",
+      "destination": "/essays/ai-investment-strategy/business-analysis/#目的境界タスクから現状を理解する",
+      "arrived": true,
+      "httpStatus": 200
+    },
+    {
+      "sourceId": "essays/ai-investment-and-organizational-judgment",
+      "oldAnchor": "三つの組織モデルを判断能力が残る場所から比較する",
+      "destination": "/essays/ai-investment-strategy/organization-models/#三つの組織モデルを判断能力が残る場所から比較する",
+      "arrived": true,
+      "httpStatus": 200
+    },
+    {
+      "sourceId": "essays/ai-investment-and-organizational-judgment",
+      "oldAnchor": "現業を理解する社員をストラテジストへ育成する",
+      "destination": "/essays/ai-investment-strategy/business-analysis/#第ⅱ部現業担当者はどう改革を構想するか",
+      "arrived": true,
+      "httpStatus": 200
+    },
+    {
+      "sourceId": "essays/ai-investment-and-organizational-judgment",
+      "oldAnchor": "現業主体の改革にも弱点がある",
+      "destination": "/essays/ai-investment-strategy/governance-and-risks/#現業主体にもあるリスクを組織で抑える",
+      "arrived": true,
+      "httpStatus": 200
+    },
+    {
+      "sourceId": "essays/ai-investment-and-organizational-judgment",
+      "oldAnchor": "既存業務への固執",
+      "destination": "/essays/ai-investment-strategy/governance-and-risks/#現業主体にもあるリスクを組織で抑える",
+      "arrived": true,
+      "httpStatus": 200
+    },
+    {
+      "sourceId": "essays/ai-investment-and-organizational-judgment",
+      "oldAnchor": "部門単位の局所最適",
+      "destination": "/essays/ai-investment-strategy/governance-and-risks/#現業主体にもあるリスクを組織で抑える",
+      "arrived": true,
+      "httpStatus": 200
+    },
+    {
+      "sourceId": "essays/ai-investment-and-organizational-judgment",
+      "oldAnchor": "技術的専門性の不足",
+      "destination": "/essays/ai-investment-strategy/governance-and-risks/#現業主体にもあるリスクを組織で抑える",
+      "arrived": true,
+      "httpStatus": 200
+    },
+    {
+      "sourceId": "essays/ai-investment-and-organizational-judgment",
+      "oldAnchor": "判断能力の属人化",
+      "destination": "/essays/ai-investment-strategy/learning-and-inheritance/#育成評価知識継承を日常の改革へ結び付ける",
+      "arrived": true,
+      "httpStatus": 200
+    },
+    {
+      "sourceId": "essays/ai-investment-and-organizational-judgment",
+      "oldAnchor": "現業主体と横断的専門支援を両立する",
+      "destination": "/essays/ai-investment-strategy/governance-and-risks/#現業の自律性と横断的専門支援統制を両立する",
+      "arrived": true,
+      "httpStatus": 200
+    },
+    {
+      "sourceId": "essays/ai-investment-and-organizational-judgment",
+      "oldAnchor": "fdeを活用することとfdeに依存することは違う",
+      "destination": "/essays/ai-investment-strategy/governance-and-risks/#現業の自律性と横断的専門支援統制を両立する",
+      "arrived": true,
+      "httpStatus": 200
+    },
+    {
+      "sourceId": "essays/ai-investment-and-organizational-judgment",
+      "oldAnchor": "人材育成を成立させる組織設計",
+      "destination": "/essays/ai-investment-strategy/learning-and-inheritance/#育成評価知識継承を日常の改革へ結び付ける",
+      "arrived": true,
+      "httpStatus": 200
+    },
+    {
+      "sourceId": "essays/ai-investment-and-organizational-judgment",
+      "oldAnchor": "システムへの投資と組織能力への投資",
+      "destination": "/essays/ai-investment-strategy/resource-allocation/#システムと組織能力へ経営資源を配分する",
+      "arrived": true,
+      "httpStatus": 200
+    },
+    {
+      "sourceId": "essays/ai-investment-and-organizational-judgment",
+      "oldAnchor": "支援者の配置も費用と残る能力で評価する",
+      "destination": "/essays/ai-investment-strategy/resource-allocation/#支援者の配置も費用と残る能力で評価する",
+      "arrived": true,
+      "httpStatus": 200
+    },
+    {
+      "sourceId": "essays/ai-investment-and-organizational-judgment",
+      "oldAnchor": "it投資の判断チェック",
+      "destination": "/essays/ai-investment-strategy/resource-allocation/#システムと組織能力へ経営資源を配分する",
+      "arrived": true,
+      "httpStatus": 200
+    },
+    {
+      "sourceId": "essays/ai-investment-and-organizational-judgment",
+      "oldAnchor": "まとめ",
+      "destination": "/essays/ai-investment-strategy/conclusion/#まとめ",
+      "arrived": true,
+      "httpStatus": 200
+    },
+    {
+      "sourceId": "essays/ai-investment-and-organizational-judgment",
+      "oldAnchor": "ai時代に変えるべきは業務改革の習慣である",
+      "destination": "/essays/ai-investment-strategy/conclusion/#ai時代に変えるべきは業務改革の習慣である",
+      "arrived": true,
+      "httpStatus": 200
+    },
+    {
+      "sourceId": "essays/ai-investment-and-organizational-judgment",
+      "oldAnchor": "参考資料",
+      "destination": "/essays/ai-investment-strategy/references/#参考資料",
+      "arrived": true,
+      "httpStatus": 200
+    },
+    {
+      "sourceId": "essays/ai-operational-reform-and-strategist",
+      "oldAnchor": "依頼先ではなく改革の主体を変える",
+      "destination": "/essays/ai-investment-strategy/#第ⅰ部なぜ業務改革の習慣を変えるのか",
+      "arrived": true,
+      "httpStatus": 200
+    },
+    {
+      "sourceId": "essays/ai-operational-reform-and-strategist",
+      "oldAnchor": "現業担当者から改革を構想するストラテジストへ",
+      "destination": "/essays/ai-investment-strategy/business-analysis/#第ⅱ部現業担当者はどう改革を構想するか",
+      "arrived": true,
+      "httpStatus": 200
+    },
+    {
+      "sourceId": "essays/ai-operational-reform-and-strategist",
+      "oldAnchor": "現状を目的に応じた見方で分析する",
+      "destination": "/essays/ai-investment-strategy/business-analysis/#目的境界タスクから現状を理解する",
+      "arrived": true,
+      "httpStatus": 200
+    },
+    {
+      "sourceId": "essays/ai-operational-reform-and-strategist",
+      "oldAnchor": "自動化の前に残す仕事を選ぶ",
+      "destination": "/essays/ai-investment-strategy/to-be-and-requirements/#不要な仕事を見直しto-beと要件を具体化する",
+      "arrived": true,
+      "httpStatus": 200
+    },
+    {
+      "sourceId": "essays/ai-operational-reform-and-strategist",
+      "oldAnchor": "to-be業務を要求と実現条件に分ける",
+      "destination": "/essays/ai-investment-strategy/to-be-and-requirements/#不要な仕事を見直しto-beと要件を具体化する",
+      "arrived": true,
+      "httpStatus": 200
+    },
+    {
+      "sourceId": "essays/ai-operational-reform-and-strategist",
+      "oldAnchor": "人間aiシステムの役割を選び直す",
+      "destination": "/essays/ai-investment-strategy/delegation-and-responsibility/#人間aiシステムへ何を任せるか",
+      "arrived": true,
+      "httpStatus": 200
+    },
+    {
+      "sourceId": "essays/ai-operational-reform-and-strategist",
+      "oldAnchor": "委任する作業と残る責任を設計する",
+      "destination": "/essays/ai-investment-strategy/delegation-and-responsibility/#人間aiシステムへ何を任せるか",
+      "arrived": true,
+      "httpStatus": 200
+    },
+    {
+      "sourceId": "essays/ai-operational-reform-and-strategist",
+      "oldAnchor": "業務知識をaiと組織の両方で使える形にする",
+      "destination": "/essays/ai-investment-strategy/knowledge-and-context/#業務知識とコンテキストを更新継承できる形にする",
+      "arrived": true,
+      "httpStatus": 200
+    },
+    {
+      "sourceId": "essays/ai-operational-reform-and-strategist",
+      "oldAnchor": "小さく試し結果から設計へ戻る",
+      "destination": "/essays/ai-investment-strategy/validation-and-outcomes/#小さく検証し出力ではなく業務成果まで評価する",
+      "arrived": true,
+      "httpStatus": 200
+    },
+    {
+      "sourceId": "essays/ai-operational-reform-and-strategist",
+      "oldAnchor": "精度利用業務成果を分けて評価する",
+      "destination": "/essays/ai-investment-strategy/validation-and-outcomes/#小さく検証し出力ではなく業務成果まで評価する",
+      "arrived": true,
+      "httpStatus": 200
+    },
+    {
+      "sourceId": "essays/ai-operational-reform-and-strategist",
+      "oldAnchor": "現業と横断的専門支援を組み合わせる",
+      "destination": "/essays/ai-investment-strategy/governance-and-risks/#現業の自律性と横断的専門支援統制を両立する",
+      "arrived": true,
+      "httpStatus": 200
+    },
+    {
+      "sourceId": "essays/ai-operational-reform-and-strategist",
+      "oldAnchor": "現業主体にもあるリスクを抑える",
+      "destination": "/essays/ai-investment-strategy/governance-and-risks/#現業主体にもあるリスクを組織で抑える",
+      "arrived": true,
+      "httpStatus": 200
+    },
+    {
+      "sourceId": "essays/ai-operational-reform-and-strategist",
+      "oldAnchor": "人材育成と評価制度を改革の実践へ結び付ける",
+      "destination": "/essays/ai-investment-strategy/learning-and-inheritance/#育成評価知識継承を日常の改革へ結び付ける",
+      "arrived": true,
+      "httpStatus": 200
+    },
+    {
+      "sourceId": "essays/ai-operational-reform-and-strategist",
+      "oldAnchor": "it投資戦略との接続",
+      "destination": "/essays/ai-investment-strategy/resource-allocation/#システムと組織能力へ経営資源を配分する",
+      "arrived": true,
+      "httpStatus": 200
+    },
+    {
+      "sourceId": "essays/ai-operational-reform-and-strategist",
+      "oldAnchor": "現業担当者の業務改革チェック",
+      "destination": "/essays/ai-investment-strategy/to-be-and-requirements/#不要な仕事を見直しto-beと要件を具体化する",
+      "arrived": true,
+      "httpStatus": 200
+    },
+    {
+      "sourceId": "essays/ai-operational-reform-and-strategist",
+      "oldAnchor": "まとめ",
+      "destination": "/essays/ai-investment-strategy/conclusion/#まとめ",
+      "arrived": true,
+      "httpStatus": 200
+    },
+    {
+      "sourceId": "essays/ai-operational-reform-and-strategist",
+      "oldAnchor": "参考資料と本稿の位置づけ",
+      "destination": "/essays/ai-investment-strategy/references/#参考資料",
+      "arrived": true,
+      "httpStatus": 200
+    }
+  ],
+  "screens": [
+    {
+      "route": "/essays/ai-investment-strategy/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "route": "/essays/ai-investment-strategy/conclusion/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "route": "/planning/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "route": "/essays/ai-investment-strategy/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "route": "/essays/ai-investment-strategy/conclusion/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "route": "/planning/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "route": "/essays/ai-investment-strategy/",
+      "width": 390,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "route": "/essays/ai-investment-strategy/conclusion/",
+      "width": 390,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "route": "/planning/",
+      "width": 390,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "route": "/essays/ai-investment-strategy/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "route": "/essays/ai-investment-strategy/conclusion/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "route": "/planning/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "route": "/essays/ai-investment-strategy/",
+      "width": 320,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "route": "/essays/ai-investment-strategy/conclusion/",
+      "width": 320,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "route": "/planning/",
+      "width": 320,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "route": "/essays/ai-investment-strategy/",
+      "width": 320,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "route": "/essays/ai-investment-strategy/conclusion/",
+      "width": 320,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "route": "/planning/",
+      "width": 320,
+      "theme": "dark",
+      "overflow": false
+    }
+  ],
+  "sitemap": true,
+  "search": {
+    "SIPOC": [
+      "/essays/ai-investment-strategy/business-analysis/",
+      "/essays/ai-investment-strategy/references/",
+      "/reference/glossary/"
+    ],
+    "NPV": [
+      "/essays/ai-investment-strategy/investment-lifetime/",
+      "/reference/glossary/"
+    ],
+    "ストラテジスト": [
+      "/career/",
+      "/essays/ai-investment-strategy/conclusion/",
+      "/essays/ai-investment-strategy/business-analysis/",
+      "/essays/ai-investment-strategy/resource-allocation/"
+    ]
+  },
+  "gardenNotes": true,
+  "offline": [
+    {
+      "id": "essays/ai-investment-strategy",
+      "status": 200,
+      "figures": 1
+    },
+    {
+      "id": "essays/ai-investment-strategy/investment-lifetime",
+      "status": 200,
+      "figures": 1
+    },
+    {
+      "id": "essays/ai-investment-strategy/fde-and-capabilities",
+      "status": 200,
+      "figures": 2
+    },
+    {
+      "id": "essays/ai-investment-strategy/business-analysis",
+      "status": 200,
+      "figures": 1
+    },
+    {
+      "id": "essays/ai-investment-strategy/to-be-and-requirements",
+      "status": 200,
+      "figures": 1
+    },
+    {
+      "id": "essays/ai-investment-strategy/delegation-and-responsibility",
+      "status": 200,
+      "figures": 1
+    },
+    {
+      "id": "essays/ai-investment-strategy/knowledge-and-context",
+      "status": 200,
+      "figures": 1
+    },
+    {
+      "id": "essays/ai-investment-strategy/validation-and-outcomes",
+      "status": 200,
+      "figures": 1
+    },
+    {
+      "id": "essays/ai-investment-strategy/organization-models",
+      "status": 200,
+      "figures": 1
+    },
+    {
+      "id": "essays/ai-investment-strategy/governance-and-risks",
+      "status": 200,
+      "figures": 1
+    },
+    {
+      "id": "essays/ai-investment-strategy/learning-and-inheritance",
+      "status": 200,
+      "figures": 1
+    },
+    {
+      "id": "essays/ai-investment-strategy/resource-allocation",
+      "status": 200,
+      "figures": 0
+    },
+    {
+      "id": "essays/ai-investment-strategy/conclusion",
+      "status": 200,
+      "figures": 0
+    },
+    {
+      "id": "essays/ai-investment-strategy/references",
+      "status": 200,
+      "figures": 0
+    }
+  ],
+  "offlineSearch": true,
+  "caches": [
+    "rosarium-pwa-production-90925624a3eb98f0"
+  ]
+}
