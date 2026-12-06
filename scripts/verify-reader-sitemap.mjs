@@ -1,10 +1,10 @@
+import { walkFiles as walk } from "./lib/build-files.mjs";
 import fs from "node:fs";
 import path from "node:path";
 import assert from "node:assert/strict";
 import {load} from "cheerio";
 import {domainLabels,domainResponsibilities} from "../src/data/knowledge-domains.mjs";
 const root=process.argv[2]||"dist";
-const walk=d=>fs.readdirSync(d,{withFileTypes:true}).flatMap(e=>e.isDirectory()?walk(path.join(d,e.name)):[path.join(d,e.name)]);
 const $=load(fs.readFileSync(path.join(root,"sitemap/index.html"),"utf8"));
 const guide=$("[data-architecture-guide]");assert.equal(guide.length,1);
 const expected=["/planning/","/dx/","/system-design/","/ai/","/cases/","/","/about/","/career/","/garden-notes/","/retired/"];

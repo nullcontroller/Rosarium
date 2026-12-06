@@ -1,10 +1,10 @@
+import { walkFiles as walk } from "./lib/build-files.mjs";
 import fs from "node:fs";
 import path from "node:path";
 import assert from "node:assert/strict";
 import { load } from "cheerio";
 import { caseIntegrationPlans } from "../src/data/case-integrations.mjs";
 const root = process.argv[2] || "dist";
-const walk = dir => fs.readdirSync(dir,{withFileTypes:true}).flatMap(e=>e.isDirectory()?walk(path.join(dir,e.name)):[path.join(dir,e.name)]);
 const report=[];
 for(const file of walk(root).filter(f=>f.endsWith(".html"))) {
   const $=load(fs.readFileSync(file,"utf8"));

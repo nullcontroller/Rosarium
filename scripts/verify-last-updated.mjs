@@ -1,19 +1,15 @@
+import { walkFiles as walk, readSearchFragments } from "./lib/build-files.mjs";
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
 import { load } from "cheerio";
 import { parse } from "yaml";
 import { readReviewTargets } from "./review-targets.mjs";
-import { gunzipSync } from "node:zlib";
 import { recentGrowth } from "../src/data/recent-growth.ts";
 
 const buildRoot = process.argv[2] || "dist";
 const previewIds = new Set(buildRoot === "dist-review" ? readReviewTargets() : []);
 
-const walk = (dir) => fs.readdirSync(dir, { withFileTypes: true }).flatMap((entry) => {
-  const file = path.join(dir, entry.name);
-  return entry.isDirectory() ? walk(file) : [file];
-});
 const dates = new Map();
 for (const file of walk("src/pages").filter(file => file.endsWith(".astro"))) {
   assert(!/lastUpdated\s*=\s*"\d{4}-\d{2}-\d{2}"/.test(fs.readFileSync(file,"utf8")), `Duplicate page-specific date literal: ${file}`);
@@ -70,9 +66,7 @@ for (const file of walk(buildRoot).filter((file) => file.endsWith(".html") && !f
   report.push({route, title: $("title").text(), last_updated: date, source: expected.source, visible: Boolean(visible.length)});
 }
 const feed = JSON.parse(fs.readFileSync(`${buildRoot}/feed.json`, "utf8"));
-for (const file of fs.readdirSync(`${buildRoot}/pagefind/fragment`)) {
-  const text = gunzipSync(fs.readFileSync(`${buildRoot}/pagefind/fragment/${file}`)).toString("utf8");
-  const fragment = JSON.parse(text.slice(text.indexOf("{")));
+for (const fragment of readSearchFragments(buildRoot)) {
   const route = decodeURIComponent(new URL(fragment.url, "https://rosarium-tech.com").pathname).replace(/^\/+|\/+$/g, "");
   assert.equal(fragment.meta.last_updated, dates.get(route)?.date, `Pagefind fragment date: ${route}`);
 }

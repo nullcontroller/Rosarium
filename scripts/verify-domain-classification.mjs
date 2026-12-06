@@ -1,3 +1,4 @@
+import { walkFiles as walk } from "./lib/build-files.mjs";
 import { compatibilityFor } from "../src/data/compatibility-urls.mjs";
 import fs from "node:fs";
 import path from "node:path";
@@ -8,7 +9,6 @@ import { primaryDomain, domainLabels, domainAssignments } from "../src/data/know
 import { designStudies } from "../src/data/design-studies.mjs";
 
 const root = process.argv[2] || "dist";
-const walk = dir => fs.readdirSync(dir, {withFileTypes:true}).flatMap(item => item.isDirectory() ? walk(path.join(dir,item.name)) : [path.join(dir,item.name)]);
 const entries = walk("src/content").filter(file => file.endsWith(".md")).map(file => ({
   id:path.relative("src/content",file).replaceAll("\\","/").replace(/\.md$/,""),
   data:YAML.parse(fs.readFileSync(file,"utf8").match(/^---\r?\n([\s\S]*?)\r?\n---/)[1]),

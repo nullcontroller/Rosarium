@@ -1,3 +1,4 @@
+import { walkFiles as files } from "./lib/build-files.mjs";
 import fs from "node:fs";
 import path from "node:path";
 import assert from "node:assert/strict";
@@ -43,7 +44,6 @@ const hub = load(fs.readFileSync("dist-review/cases/customer-support-ai-dx/index
 assert.equal(hub('meta[name="robots"]').attr("content"), "noindex, follow");
 for(const id of ids.filter(id=>id.startsWith("cases/design-studies/"))) assert(hub(`a[href='/${id}/']`).length>0,id);
 // A review build must never ship the GA initializer, including public pages.
-const files = dir => fs.readdirSync(dir,{withFileTypes:true}).flatMap(e=>e.isDirectory()?files(path.join(dir,e.name)):[path.join(dir,e.name)]);
 for(const file of files("dist/pagefind")) assert.deepEqual(fs.readFileSync(file),fs.readFileSync(file.replace(/^dist/,"dist-review")),file);
 console.log(`Verified ${ids.length} selected review targets, published promotions, draft isolation and identical public-only search.`);
 

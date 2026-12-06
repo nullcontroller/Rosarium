@@ -1,12 +1,9 @@
+import { walkFiles as walk } from "./lib/build-files.mjs";
 import fs from "node:fs";
 import path from "node:path";
 import assert from "node:assert/strict";
 import { load } from "cheerio";
 
-const walk = (directory) => fs.readdirSync(directory, { withFileTypes: true }).flatMap((entry) => {
-  const file = path.join(directory, entry.name);
-  return entry.isDirectory() ? walk(file) : [file];
-});
 const rows = [];
 for (const file of walk("dist").filter((file) => file.endsWith(".html"))) {
   const $ = load(fs.readFileSync(file, "utf8"));

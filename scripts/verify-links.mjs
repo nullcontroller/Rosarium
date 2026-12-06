@@ -1,3 +1,4 @@
+import { walkFiles as walk } from "./lib/build-files.mjs";
 import YAML from "yaml";
 import fs from "node:fs";
 import path from "node:path";
@@ -5,12 +6,6 @@ import { load } from "cheerio";
 import assert from "node:assert/strict";
 const root = path.resolve("dist"),
   base = "";
-const walk = (d) =>
-  fs
-    .readdirSync(d, { withFileTypes: true })
-    .flatMap((e) =>
-      e.isDirectory() ? walk(path.join(d, e.name)) : [path.join(d, e.name)],
-    );
 for (const name of ["zenn", "wiki"]) {
   const manifest = YAML.parse(
     fs.readFileSync("migration/" + name + "-migration-manifest.yaml", "utf8"),

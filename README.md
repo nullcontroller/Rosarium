@@ -1,26 +1,21 @@
 # Rosarium
 
-Rosariumは、AIを主軸に、設計・実務・思想を考察するPersonal Technical Siteです。AIだけでなく、文脈に応じてDXなど周辺の技術・設計領域も扱います。
+Rosariumは、IT戦略・企画、DX、システム設計、AI・数理の専門知識と事例を整理・公開する技術ポートフォリオです。Markdownを正本として、レビューと品質検証を経てAstroから静的HTMLを生成します。
 
-MarkdownをGitで管理し、レビュー・検証を経てAstroから静的HTMLを生成します。
+**[公開サイト](https://rosarium-tech.com/)**
 
-**[サイトを見る](https://rosarium-tech.com/)**
+[IT戦略・企画](https://rosarium-tech.com/planning/) / [DX](https://rosarium-tech.com/dx/) / [システム設計](https://rosarium-tech.com/system-design/) / [AI・数理](https://rosarium-tech.com/ai/) / [事例](https://rosarium-tech.com/cases/) / [キャリア](https://rosarium-tech.com/career/) / [用語・数式集](https://rosarium-tech.com/reference/)
 
-[キャリア](https://rosarium-tech.com/career/) / [AI](https://rosarium-tech.com/ai/) / [DX](https://rosarium-tech.com/dx/) / [企画](https://rosarium-tech.com/planning/)
+## 分類と制作ルールの正本
 
-中心テーマ：Applied AI / System Architecture / Knowledge・Context / Evaluation・HITL / AI-Assisted Software Engineering / AI System Lifecycle。
-既存システムの改善・モダナイゼーションは、設計原則を適用した実務事例として扱います。
+- 専門領域の問いと責務: [専門領域と主分類](docs/knowledge-domains.md)。実装定義はsrc/data/knowledge-domains.mjs。
+- 原稿・日付・記事ID: [Authoring Guide](docs/authoring-guide.md)。
+- 公開・統合・退役と旧URL: [コンテンツライフサイクル](docs/content-lifecycle.md)。
+- 読者向け更新履歴と原記録: [更新履歴方針](docs/content-history-policy.md)。
+- 図解と本文の統合: [共通図解規約](docs/visual-editorial/design-standard.md)。
+- レビュー証跡・一時資材・スクリプト: [リポジトリ保守](docs/repository-maintenance.md)。
 
-価値発見と業務要件の定義を、今後深めたい専門領域として[企画](https://rosarium-tech.com/planning/#purpose)に整理しています。現在の実務実績とは区別して扱います。
-
-## 領域の境界
-
-- **企画**：何を、なぜ、どこまでシステム化するか。業務課題、業務要件・業務目標、価値・KPI、対象と対象外、投資・優先順位を決め、業務要件を要件定義へ渡します。
-- **要件定義・システムアーキテクチャ**：与えられた業務要件を、実現可能な機能・非機能要件、役割分担、方式、検証・移行・運用へ具体化します。
-- **DX**：デジタル技術による業務・価値・組織の変化を扱います。企画と同義ではありません。
-- **AI**：AIの性質と、AI・人間・既存システムを組み合わせる設計・実践を扱います。**実践事例**は実際の担当範囲と確認できた結果を示します。
-
-企画 → 業務要件・業務目標 → システム要件 → 実現方式を区別します。PoCや利用者評価から前段へ戻る反復も含めます。企画入口は既存の知識記事を横断参照し、現時点では企画担当の実務Caseを掲載していません。分類の詳細は[執筆ガイド](docs/authoring-guide.md#企画要件定義dxの判断基準)を参照してください。
+分類はキーワードや物理ディレクトリではなく本文の中心的な問いで決定します。現在の実務経験、個人開発、仮想設計、将来の志向は区別します。上記文書を正本とし、このREADMEに分類規則の全文を複製しません。
 
 ## Authoring
 

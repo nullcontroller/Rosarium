@@ -1238,13 +1238,6 @@ blockquote {
   overflow: auto;
   padding: 0.4rem 0;
 }
-.pagefind-ui {
-  --pagefind-ui-primary: var(--accent);
-  --pagefind-ui-text: var(--ink);
-  --pagefind-ui-background: var(--surface);
-  --pagefind-ui-border: var(--line);
-  --pagefind-ui-font: inherit;
-}
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) .astro-code,
   :root:not([data-theme="light"]) .astro-code span {
@@ -1538,9 +1531,6 @@ blockquote {
 .library-links a {
   text-decoration: none;
 }
-.library-links .action-link {
-  text-decoration-line: underline;
-}
 .library-links strong {
   margin-left: 0.5rem;
 }
@@ -1746,22 +1736,6 @@ blockquote {
 }
 .compact-heading > .icon-heading {
   margin-top: 0;
-}
-.action-link {
-  display: inline-flex;
-  min-height: 44px;
-  align-items: center;
-  gap: 0.35rem;
-  font-weight: 650;
-  text-decoration-line: underline;
-  text-underline-offset: 0.25em;
-}
-.action-link .icon {
-  transition: transform 0.15s ease;
-}
-.action-link:hover .icon,
-.action-link:focus-visible .icon {
-  transform: translateX(0.15rem);
 }
 .about-index {
   list-style: none;

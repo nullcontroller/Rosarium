@@ -1,16 +1,12 @@
+import { walkFiles as walk } from "./lib/build-files.mjs";
 import assert from "node:assert/strict";
 import fs from "node:fs";
-import path from "node:path";
 import { load } from "cheerio";
 import { runAnalytics } from "./analytics-runtime.mjs";
 
 const source = fs.readFileSync("src/components/GoogleAnalytics.astro", "utf8");
 const measurementId = source.match(/const measurementId = "(G-[A-Z0-9]+)";/)?.[1];
 assert(measurementId, "GA4 Measurement ID must have a single source");
-const walk = (dir) => fs.readdirSync(dir, { withFileTypes: true }).flatMap((entry) => {
-  const file = path.join(dir, entry.name);
-  return entry.isDirectory() ? walk(file) : [file];
-});
 const pages = walk("dist").filter((file) => file.endsWith(".html") && !file.endsWith("google57af630fc0ce16af.html"));
 const representativeTypes = new Map([
   ["/", "home"], ["/about/", "about"],

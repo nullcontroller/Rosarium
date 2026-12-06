@@ -1,3 +1,4 @@
+import { walkFiles as walk } from "./lib/build-files.mjs";
 import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
@@ -8,7 +9,6 @@ import {aiKnowledgeGroups} from '../src/data/ai-knowledge-groups.mjs';
 import {primaryDomain,domainEntries} from '../src/data/knowledge-domains.mjs';
 import {designStudies,designStudyGroups} from '../src/data/design-studies.mjs';
 const root=process.argv[2]||'dist';
-const walk=d=>fs.readdirSync(d,{withFileTypes:true}).flatMap(e=>e.isDirectory()?walk(path.join(d,e.name)):[path.join(d,e.name)]);
 const page=id=>load(fs.readFileSync(path.join(root,id,'index.html'),'utf8'));
 const sources=walk('src/content').filter(f=>f.endsWith('.md')).map(f=>({id:path.relative('src/content',f).replaceAll('\\','/').replace(/\.md$/,''),data:YAML.parse(fs.readFileSync(f,'utf8').match(/^---\r?\n([\s\S]*?)\r?\n---/)[1])}));
 const active=sources.filter(e=>e.data.public!==false&&['published','stable'].includes(e.data.status)&&(e.data.lifecycle??'active')==='active'&&!compatibilityFor(e.id));

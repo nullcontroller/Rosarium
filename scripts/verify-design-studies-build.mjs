@@ -1,7 +1,7 @@
+import { readSearchFragments } from "./lib/build-files.mjs";
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
-import { gunzipSync } from "node:zlib";
 import { load } from "cheerio";
 import { designStudies } from "../src/data/design-studies.mjs";
 
@@ -145,10 +145,7 @@ assert.equal(book('[data-design-studies-list][data-design-studies-source="cases/
 assert.equal(read("dist", "cases/customer-support-ai-dx")('[data-design-studies-list]').length,1);
 console.log("Verified six published virtual studies, public hub/context links, indexing, breadcrumbs and responsive diagrams.");
 
-const fragments = fs.readdirSync("dist/pagefind/fragment").map(file => {
-  const text = gunzipSync(fs.readFileSync(`dist/pagefind/fragment/${file}`)).toString("utf8");
-  return JSON.parse(text.slice(text.indexOf("{")));
-});
+const fragments = readSearchFragments("dist");
 for (const id of designStudies.map(study => study.id)) {
   assert(fragments.some(fragment => fragment.url === `/${id}/`), `Search missing: ${id}`);
   for (const file of ["sitemap.xml", "rss.xml", "feed.json"]) assert(fs.readFileSync(`dist/${file}`, "utf8").includes(`/${id}/`), `Publication missing: ${file} ${id}`);

@@ -1,7 +1,7 @@
+import { walkFiles as walk, readSearchFragments } from "./lib/build-files.mjs";
 import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
-import { gunzipSync } from 'node:zlib';
 import { load } from 'cheerio';
 import { runAnalytics } from './analytics-runtime.mjs';
 
@@ -27,14 +27,11 @@ assert(!fs.readFileSync(root + '/sitemap.xml', 'utf8').includes('https://rosariu
 const worker = fs.readFileSync(root + (fs.existsSync(root + '/sw.js') ? '/sw.js' : '/sw-staging.js'), 'utf8');
 const config = JSON.parse(worker.match(/const CONFIG = (.+);/)[1]);
 assert(!config.paths.includes(route), 'Do not cache the diagnostic document for offline reuse');
-const walk = dir => fs.readdirSync(dir, { withFileTypes: true }).flatMap(e => e.isDirectory() ? walk(path.join(dir, e.name)) : [path.join(dir, e.name)]);
 for (const file of walk(root).filter(f => f.endsWith('.html'))) {
   const page = load(fs.readFileSync(file, 'utf8'));
   assert.equal(page('a[href]').filter((_, e) => new URL(page(e).attr('href'), 'https://rosarium-tech.com').pathname === route).length, 0, 'No navigational discovery link: ' + file);
 }
-for (const file of fs.readdirSync(root + '/pagefind/fragment')) {
-  const text = gunzipSync(fs.readFileSync(root + '/pagefind/fragment/' + file)).toString('utf8');
-  const fragment = JSON.parse(text.slice(text.indexOf('{')));
+for (const fragment of readSearchFragments(root)) {
   assert.notEqual(new URL(fragment.url, 'https://rosarium-tech.com').pathname, route, 'No diagnostic search result');
 }
 console.log('Client ID diagnostic: noindex, no sitemap/search/navigation/PWA document, existing measurement ID, no tag loader or measurement events.');

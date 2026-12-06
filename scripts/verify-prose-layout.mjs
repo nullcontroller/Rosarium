@@ -1,9 +1,8 @@
+import { walkFiles as walk } from "./lib/build-files.mjs";
 import fs from 'node:fs';
-import path from 'node:path';
 import assert from 'node:assert/strict';
 import { load } from 'cheerio';
 import { proseLineBreaks } from './prose-line-breaks.mjs';
-const walk = d => fs.readdirSync(d,{withFileTypes:true}).flatMap(e=>e.isDirectory()?walk(path.join(d,e.name)):[path.join(d,e.name)]);
 let sources=0, retained=0;
 for(const file of walk('src/content').filter(f=>f.endsWith('.md'))){
  const body=fs.readFileSync(file,'utf8').replace(/^---\r?\n[\s\S]*?\r?\n---\r?\n/,'');
