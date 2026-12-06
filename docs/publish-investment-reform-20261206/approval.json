@@ -19,5 +19,9 @@
       "lastUpdated": "2026-12-06"
     }
   ],
-  "productionDeployment": "not started"
+  "productionDeployment": {
+    "sha": "9bce378ec282c117117f6a9e8c83e3c84561f9d3",
+    "conclusion": "success",
+    "workflowRun": "https://github.com/nullcontroller/Rosarium/actions/runs/47616349178"
+  }
 }

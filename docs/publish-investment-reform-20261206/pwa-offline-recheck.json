@@ -1,0 +1,31 @@
+{
+  "scope": "Fresh isolated Edge context on production origin; no existing user browser storage touched",
+  "startedAt": "2026-12-06T06:10:01.116Z",
+  "baselineVersion": "385ed49348f0492e",
+  "baselineCaches": [
+    "rosarium-pwa-production-385ed49348f0492e"
+  ],
+  "bookmarkBefore": true,
+  "status": "passed",
+  "updateTest": "Current deployed worker; original old-to-new update evidence is in pwa-update-first-run.json",
+  "cachesAfter": [
+    "rosarium-pwa-production-385ed49348f0492e"
+  ],
+  "versionAfter": "385ed49348f0492e",
+  "bookmarkAfter": true,
+  "onlineSearch": true,
+  "offline": [
+    {
+      "id": "ai-investment-and-organizational-judgment",
+      "status": 200,
+      "figures": 12
+    },
+    {
+      "id": "ai-operational-reform-and-strategist",
+      "status": 200,
+      "figures": 8
+    }
+  ],
+  "offlineSearch": true,
+  "completedAt": "2026-12-06T06:10:12.982Z"
+}

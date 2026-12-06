@@ -6,5 +6,14 @@
     "rosarium-pwa-production-07aef7f677b1d017"
   ],
   "bookmarkBefore": true,
-  "status": "baseline ready; awaiting deployment"
+  "status": "failed",
+  "nativeWaitingObserved": true,
+  "cachesAfter": [
+    "rosarium-pwa-production-385ed49348f0492e"
+  ],
+  "versionAfter": "385ed49348f0492e",
+  "bookmarkAfter": true,
+  "onlineSearch": true,
+  "offline": [],
+  "error": "AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:\n\n  assert(await img.evaluate(e=>e.complete&&e.naturalWidth>0))\n"
 }

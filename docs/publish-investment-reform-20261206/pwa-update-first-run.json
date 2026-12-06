@@ -1,0 +1,19 @@
+{
+  "scope": "Fresh isolated Edge context on production origin; no existing user browser storage touched",
+  "startedAt": "2026-12-06T06:00:42.809Z",
+  "baselineVersion": "07aef7f677b1d017",
+  "baselineCaches": [
+    "rosarium-pwa-production-07aef7f677b1d017"
+  ],
+  "bookmarkBefore": true,
+  "status": "failed",
+  "nativeWaitingObserved": true,
+  "cachesAfter": [
+    "rosarium-pwa-production-385ed49348f0492e"
+  ],
+  "versionAfter": "385ed49348f0492e",
+  "bookmarkAfter": true,
+  "onlineSearch": true,
+  "offline": [],
+  "error": "AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:\n\n  assert(await img.evaluate(e=>e.complete&&e.naturalWidth>0))\n"
+}
