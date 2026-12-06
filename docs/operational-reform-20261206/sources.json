@@ -1,0 +1,65 @@
+[
+  {
+    "concept": "IPO",
+    "url": "https://www.open.edu/openlearn/money-business/business-strategy-studies/introduction-operations-management/content-section-2",
+    "checked": "2026-12-06",
+    "basisAndLimit": "入力・変換・出力の関係。図は転載せず今回の架空業務から作成。",
+    "method": "public page retrieved using web tool; no private textbook"
+  },
+  {
+    "concept": "SIPOC",
+    "url": "https://digital.ahrq.gov/health-it-tools-and-resources/evaluation-resources/workflow-assessment-health-it-toolkit/all-workflow-tools/sipoc",
+    "checked": "2026-12-06",
+    "basisAndLimit": "供給者・入力・プロセス・出力・利用者。全工程に必須とは扱わない。",
+    "method": "public page retrieved using web tool; no private textbook"
+  },
+  {
+    "concept": "HTA",
+    "url": "https://digital.ahrq.gov/health-it-tools-and-resources/evaluation-resources/workflow-assessment-health-it-toolkit/all-workflow-tools/hierarchical-task-analysis",
+    "checked": "2026-12-06",
+    "basisAndLimit": "目標・下位目標・タスク・実行計画。作業リストと区別。",
+    "method": "public page retrieved using web tool; no private textbook"
+  },
+  {
+    "concept": "ワークフローとエージェント",
+    "url": "https://www.anthropic.com/research/building-effective-agents",
+    "checked": "2026-12-06",
+    "basisAndLimit": "事前定義した経路と動的な手順・ツール選択を区別。2024年の概念整理として参照し、現行製品の仕様一覧にはしない。",
+    "method": "public page retrieved using web tool; no private textbook"
+  },
+  {
+    "concept": "コンテキストエンジニアリング",
+    "url": "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
+    "checked": "2026-12-06",
+    "basisAndLimit": "推論時に渡す情報の選択・維持。モデル内部構造や定量的効果は転記しない。",
+    "method": "public page retrieved using web tool; no private textbook"
+  },
+  {
+    "concept": "RAG",
+    "url": "https://learn.microsoft.com/en-us/azure/foundry/concepts/retrieval-augmented-generation?view=foundry-classic",
+    "checked": "2026-12-06",
+    "basisAndLimit": "検索・情報追加・生成。本文は取得できたがページに認証案内もある。製品推奨・認証不要の全機能閲覧は主張しない。",
+    "method": "public page retrieved using web tool; no private textbook"
+  },
+  {
+    "concept": "AIリスク管理",
+    "url": "https://airc.nist.gov/airmf-resources/airmf/5-sec-core/",
+    "checked": "2026-12-06",
+    "basisAndLimit": "Govern/Map/Measure/Manageと継続的管理。AI RMF 1.0の公開本文を参照。改訂進行中の注記があり最新標準への適合宣言はしない。",
+    "method": "public page retrieved using web tool; no private textbook"
+  },
+  {
+    "concept": "目的と成果指標",
+    "url": "https://www.gov.uk/service-manual/measuring-success/how-to-set-performance-metrics-for-your-service",
+    "checked": "2026-12-06",
+    "basisAndLimit": "目的から便益・仮説・指標を設計する考え方。英国の必須KPIを企業へ転用しない。",
+    "method": "public page retrieved using web tool; no private textbook"
+  },
+  {
+    "concept": "人材と役割",
+    "url": "https://www.ipa.go.jp/pressrelease/2026/press20260416.html",
+    "checked": "2026-12-06",
+    "basisAndLimit": "デジタルスキル標準ver.2.0改訂説明。著者の役割定義・取得資格とは同一視しない。",
+    "method": "public page retrieved using web tool; no private textbook"
+  }
+]

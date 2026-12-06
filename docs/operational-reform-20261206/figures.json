@@ -1,0 +1,237 @@
+[
+  {
+    "id": "habit",
+    "title": "業務改革の習慣の転換",
+    "alt": "依存型では現業が専門家へ改善を依頼し、専門家の分析・構想・設計と導入の後も次の改善を依頼する。目指す現業主体型では現業自身が業務を分析し改善を構想、専門家とAIで補完して実装・成果評価を行い、知識と判断根拠を次の改革へ戻す。すべてのSIerや企業の実態ではなく責任分担と行動様式を比較する概念モデル。",
+    "reason": "同じ説明目的の既存資材を再利用。技術や実績を追加せず、本文で説明用モデルと明示する。",
+    "change": "modified",
+    "assets": [
+      {
+        "path": "/diagrams/editorial/it-investment-cycle-wide-light.svg",
+        "width": 680,
+        "height": 660
+      },
+      {
+        "path": "/diagrams/editorial/it-investment-cycle-wide-dark.svg",
+        "width": 680,
+        "height": 660
+      },
+      {
+        "path": "/diagrams/editorial/it-investment-cycle-narrow-light.svg",
+        "width": 280,
+        "height": 1110
+      },
+      {
+        "path": "/diagrams/editorial/it-investment-cycle-narrow-dark.svg",
+        "width": 280,
+        "height": 1110
+      }
+    ],
+    "reuse": true
+  },
+  {
+    "id": "capability",
+    "title": "現業知識から改革を判断する力へ",
+    "alt": "現業知識を基盤に、課題設定と業務設計、要求・要件、投資判断と成果評価を結び付ける。教育・実践・専門家レビューが全体を支える。自動的な成長や資格取得の段階を表すものではない。",
+    "reason": "同じ説明目的の既存資材を再利用。技術や実績を追加せず、本文で説明用モデルと明示する。",
+    "change": "retained",
+    "assets": [
+      {
+        "path": "/diagrams/editorial/it-investment-capability-wide-light.svg",
+        "width": 680,
+        "height": 330
+      },
+      {
+        "path": "/diagrams/editorial/it-investment-capability-wide-dark.svg",
+        "width": 680,
+        "height": 330
+      },
+      {
+        "path": "/diagrams/editorial/it-investment-capability-narrow-light.svg",
+        "width": 280,
+        "height": 430
+      },
+      {
+        "path": "/diagrams/editorial/it-investment-capability-narrow-dark.svg",
+        "width": 280,
+        "height": 430
+      }
+    ],
+    "reuse": true
+  },
+  {
+    "id": "analysis",
+    "title": "申請業務の境界とタスクの構造",
+    "alt": "仮想の申請業務を、申請者、申請内容、受付・確認、決定・記録、結果利用者のSIPOCで捉え、入力・処理・出力と業務目標から分解したタスクを対応させる。実行計画では不備時に確認へ戻る。",
+    "reason": "情報の流れと目標分解の違いを同じ例で示す。",
+    "reuse": false,
+    "assets": [
+      {
+        "path": "/diagrams/editorial/operational-reform-analysis-wide-light.svg",
+        "width": 680,
+        "height": 390
+      },
+      {
+        "path": "/diagrams/editorial/operational-reform-analysis-wide-dark.svg",
+        "width": 680,
+        "height": 390
+      },
+      {
+        "path": "/diagrams/editorial/operational-reform-analysis-narrow-light.svg",
+        "width": 280,
+        "height": 880
+      },
+      {
+        "path": "/diagrams/editorial/operational-reform-analysis-narrow-dark.svg",
+        "width": 280,
+        "height": 880
+      }
+    ]
+  },
+  {
+    "id": "redesign",
+    "title": "申請業務の現状と改善案",
+    "alt": "説明用の仮想例。現状の受付・繰り返し照会・承認に対し、改善案では提出時のルール確認、AIの整理、人間の承認、記録を分ける。重複台帳は必要性を確認して統合する。実装済みや効果測定済みの構成ではない。",
+    "reason": "同じ業務を単にAI化せず、入力・重複・役割を変える構造を示す。",
+    "reuse": false,
+    "assets": [
+      {
+        "path": "/diagrams/editorial/operational-reform-redesign-wide-light.svg",
+        "width": 680,
+        "height": 350
+      },
+      {
+        "path": "/diagrams/editorial/operational-reform-redesign-wide-dark.svg",
+        "width": 680,
+        "height": 350
+      },
+      {
+        "path": "/diagrams/editorial/operational-reform-redesign-narrow-light.svg",
+        "width": 280,
+        "height": 820
+      },
+      {
+        "path": "/diagrams/editorial/operational-reform-redesign-narrow-dark.svg",
+        "width": 280,
+        "height": 820
+      }
+    ]
+  },
+  {
+    "id": "delegation",
+    "title": "候補の生成と、承認・実行の境界",
+    "alt": "権限内の申請と有効規程からAIが候補を作り、人間が根拠と例外を確認して承認し、正式記録へ反映する。根拠不足や例外なら止めて人間へ引き継ぐ。AIが承認を代行しない仮想設計。",
+    "reason": "参照・生成・承認・確定を異なる権限として可視化する。",
+    "reuse": false,
+    "assets": [
+      {
+        "path": "/diagrams/editorial/operational-reform-delegation-wide-light.svg",
+        "width": 680,
+        "height": 360
+      },
+      {
+        "path": "/diagrams/editorial/operational-reform-delegation-wide-dark.svg",
+        "width": 680,
+        "height": 360
+      },
+      {
+        "path": "/diagrams/editorial/operational-reform-delegation-narrow-light.svg",
+        "width": 280,
+        "height": 610
+      },
+      {
+        "path": "/diagrams/editorial/operational-reform-delegation-narrow-dark.svg",
+        "width": 280,
+        "height": 610
+      }
+    ]
+  },
+  {
+    "id": "knowledge",
+    "title": "業務知識の正本と二つの利用経路",
+    "alt": "版・有効期間・権限を管理する規程と判断記録を、検索を経てAIへ渡す一方、人間も正本と根拠を確認する。例外の評価を人間が記録へ反映する。検索やAIの出力だけを正本にしない。",
+    "reason": "AI向け検索と人間の知識継承が同じ正本へ接続することを示す。",
+    "reuse": false,
+    "assets": [
+      {
+        "path": "/diagrams/editorial/operational-reform-knowledge-wide-light.svg",
+        "width": 680,
+        "height": 365
+      },
+      {
+        "path": "/diagrams/editorial/operational-reform-knowledge-wide-dark.svg",
+        "width": 680,
+        "height": 365
+      },
+      {
+        "path": "/diagrams/editorial/operational-reform-knowledge-narrow-light.svg",
+        "width": 280,
+        "height": 650
+      },
+      {
+        "path": "/diagrams/editorial/operational-reform-knowledge-narrow-dark.svg",
+        "width": 280,
+        "height": 650
+      }
+    ]
+  },
+  {
+    "id": "evaluation",
+    "title": "出力品質・利用・業務成果を分ける",
+    "alt": "AIの出力品質、現業による利用と確認、業務全体の成果を別々の対象として測定する。目的と導入前の基準に照らして合わせて評価し、次の改善を決める。精度から成果への自動的な因果関係は示さない。",
+    "reason": "精度・利用回数・成果の混同を避け、並列の評価対象へ分ける。",
+    "reuse": false,
+    "assets": [
+      {
+        "path": "/diagrams/editorial/operational-reform-evaluation-wide-light.svg",
+        "width": 680,
+        "height": 330
+      },
+      {
+        "path": "/diagrams/editorial/operational-reform-evaluation-wide-dark.svg",
+        "width": 680,
+        "height": 330
+      },
+      {
+        "path": "/diagrams/editorial/operational-reform-evaluation-narrow-light.svg",
+        "width": 280,
+        "height": 600
+      },
+      {
+        "path": "/diagrams/editorial/operational-reform-evaluation-narrow-dark.svg",
+        "width": 280,
+        "height": 600
+      }
+    ]
+  },
+  {
+    "id": "organization",
+    "title": "現業主体と横断的専門支援",
+    "alt": "経営・IT戦略が投資方針・全社最適・承認を担い、各現業部門が課題・改革構想・要求・成果評価を担う。社内外のFDE、アーキテクト、専門家が補完し、AIは作業を支援する。現業社員だけに全決裁を集中させない説明用組織モデル。",
+    "reason": "同じ説明目的の既存資材を再利用。技術や実績を追加せず、本文で説明用モデルと明示する。",
+    "change": "retained",
+    "assets": [
+      {
+        "path": "/diagrams/editorial/it-investment-boundary-wide-light.svg",
+        "width": 680,
+        "height": 425
+      },
+      {
+        "path": "/diagrams/editorial/it-investment-boundary-wide-dark.svg",
+        "width": 680,
+        "height": 425
+      },
+      {
+        "path": "/diagrams/editorial/it-investment-boundary-narrow-light.svg",
+        "width": 280,
+        "height": 565
+      },
+      {
+        "path": "/diagrams/editorial/it-investment-boundary-narrow-dark.svg",
+        "width": 280,
+        "height": 565
+      }
+    ],
+    "reuse": true
+  }
+]

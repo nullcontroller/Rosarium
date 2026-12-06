@@ -1,0 +1,38 @@
+[
+  {
+    "text": "AI化する前に、業務そのものを疑う",
+    "sourceTarget": "/essays/rethink-work-before-ai/",
+    "reviewTarget": "/essays/rethink-work-before-ai/",
+    "publicationDependency": "既存公開記事"
+  },
+  {
+    "text": "要求とシステム方式の設計",
+    "sourceTarget": "/architecture/requirements-to-system-method/",
+    "reviewTarget": "/architecture/requirements-to-system-method/",
+    "publicationDependency": "既存公開記事"
+  },
+  {
+    "text": "AI出力の責任境界とHITL",
+    "sourceTarget": "/evaluation-hitl/responsibility-and-hitl/",
+    "reviewTarget": "/evaluation-hitl/responsibility-and-hitl/",
+    "publicationDependency": "既存公開記事"
+  },
+  {
+    "text": "モデル性能より先に、参照情報を整える",
+    "sourceTarget": "/knowledge-context/context-before-model-performance/",
+    "reviewTarget": "/knowledge-context/context-before-model-performance/",
+    "publicationDependency": "既存公開記事"
+  },
+  {
+    "text": "役割・教育・評価を一つの運用にする",
+    "sourceTarget": "/practices/adoption-governance/",
+    "reviewTarget": "/practices/adoption-governance/",
+    "publicationDependency": "既存公開記事"
+  },
+  {
+    "text": "AI時代のIT投資戦略 ― 企業が蓄積すべきは技術ではなく判断力である",
+    "sourceTarget": "/essays/ai-investment-and-organizational-judgment/",
+    "reviewTarget": "/reviews/it-investment-conclusion-20261206-r1/",
+    "publicationDependency": "先行記事の公開又は同時公開の承認が必要"
+  }
+]

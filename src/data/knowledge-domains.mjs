@@ -34,6 +34,7 @@ export const domainResponsibilities = {
 };
 /** @type {Record<string,{primary:string,reason:string}>} */
 export const domainAssignments = {
+  "essays/ai-operational-reform-and-strategist": { primary: "dx", reason: "現業担当者が業務を分析・再設計し、専門家とAIを補完的に活用して継続改善する方法を扱う。" },
   "essays/ai-investment-and-organizational-judgment": { primary: "planning", reason: "技術の経済的寿命と、自社に残す要求・要件の判断能力から企業の投資対象を論じる。" },
   "foundations/in-context-learning": { primary: "ai", reason: "文脈への条件付けと、限定した適応機構の数理的説明を扱う。" },
   "foundations/mixture-of-experts": { primary: "ai", reason: "条件付き計算の構造、負荷分散と通信費用の数理的関係を扱う。" },

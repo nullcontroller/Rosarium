@@ -419,3 +419,7 @@ status:draft・public:false・初回公開日なしでレビューする。通�
 ## 2026-12-06 新規制作レビュー
 
 - `src/content/essays/ai-investment-and-organizational-judgment.md`：新規・draft。企業が蓄積すべき要求・要件の判断能力をIT投資戦略として論じる。既存の保守範囲設計、ECRS、AI活用能力、定着運用とは中心的な問いを分け、詳細は文脈リンクへ委ねる。旧FDE資料は調査用として確認し、現行へ復帰しない。初回公開日・公開GARDEN NOTESは本番承認後に確定する。
+
+## 2026-12-06：業務改革方法論の非公開原稿
+
+- `src/content/essays/ai-operational-reform-and-strategist.md`：新規・レビュー用draft/public:false。DXとして現業主体の分析・再設計・委任・成果評価を仮想申請業務で扱う。投資戦略記事は投資の理由、既存技術記事は個別方式・品質、事例は確認済み経験を担い、本稿では全体を進める判断を接続する。独立レビュー・本番承認前に公開しない。

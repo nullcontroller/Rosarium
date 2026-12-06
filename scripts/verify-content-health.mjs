@@ -145,7 +145,8 @@ assert.equal(
   "Legacy lifecycle essay has a DX entry point; AI case links remain discovery paths",
 );
 assert.equal(aiAndDx.length, 56, "AI + DX content retains both PoC chapters; the removed pre-production chapter is a redirect");
-assert.equal(files.length, 158, "Audited content includes the new IT investment draft; existing publications and lifecycle decisions remain unchanged");
+assert.equal(files.length, 159, "Audited content includes the investment and operational-reform drafts; existing publications and lifecycle decisions remain unchanged");
+{ const {data} = parse(`${root}/essays/ai-operational-reform-and-strategist.md`); assert.equal(data.status, "draft"); assert.equal(data.public, false); }
 for (const id of ["what-is-ai", "cognitive-surrender"]) {
   assert(!fs.existsSync(`${root}/essays/${id}.md`), `Rejected manuscript must stay removed: ${id}`);
 }

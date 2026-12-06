@@ -1,0 +1,1 @@
+import fs from'node:fs';import{load}from'cheerio';const $=load(fs.readFileSync('dist-review/essays/ai-operational-reform-and-strategist/index.html','utf8'));console.log($('main p').filter((i,e)=>$(e).text().includes('**')).map((i,e)=>$(e).text()).get());console.log($('main figure').length);

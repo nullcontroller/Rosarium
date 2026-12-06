@@ -1,0 +1,86 @@
+[
+  {
+    "requirement": "結論と立場",
+    "location": "冒頭・人材像・まとめ",
+    "selfCheck": "現業が改善を構想し専門家AIで補完する。人材像は本稿の役割定義で、資格取得や職務実績の主張ではない。",
+    "independentReview": "pending"
+  },
+  {
+    "requirement": "仮想事例",
+    "location": "全編",
+    "selfCheck": "申請の受付・確認・承認を継続使用。導入成果や実測値を創作しない。",
+    "independentReview": "pending"
+  },
+  {
+    "requirement": "構造分析",
+    "location": "現状分析",
+    "selfCheck": "IPO/SIPOC/HTA/業務フローの違いと選択条件。As-Isの事実とTo-Beの仮説を分離。",
+    "independentReview": "pending"
+  },
+  {
+    "requirement": "業務見直し",
+    "location": "ECRS・To-Be",
+    "selfCheck": "排除・結合・順序変更・簡素化。規程や統制の確認前に工程を消さない。",
+    "independentReview": "pending"
+  },
+  {
+    "requirement": "実現方式",
+    "location": "役割選択",
+    "selfCheck": "廃止、人間、ルール、RPA、生成AI、ワークフロー、エージェント。自律性・起動・構造・権限を別軸とする。",
+    "independentReview": "pending"
+  },
+  {
+    "requirement": "委任と責任",
+    "location": "責任分界",
+    "selfCheck": "情報・判断・操作・承認・停止・例外・復旧・ログを区分。承認と説明責任はAIへ移さない。",
+    "independentReview": "pending"
+  },
+  {
+    "requirement": "情報と継承",
+    "location": "業務知識",
+    "selfCheck": "正本、暗黙知、版、期限、権限、検索、文脈、RAGと人間の知識継承を接続。",
+    "independentReview": "pending"
+  },
+  {
+    "requirement": "検証",
+    "location": "小さく試す",
+    "selfCheck": "12工程は往復可能な本稿の説明用整理。PoC/MVP/パイロットを区別しAI不採用も正当とする。",
+    "independentReview": "pending"
+  },
+  {
+    "requirement": "成果",
+    "location": "評価",
+    "selfCheck": "出力・利用・業務成果を別測定。KPI/KGI、ベースライン、期間、分母、品質、後続負担を確認。",
+    "independentReview": "pending"
+  },
+  {
+    "requirement": "組織",
+    "location": "専門支援とリスク",
+    "selfCheck": "経営・現業・専門支援を分担。集権・分散・混合を比較し普遍的優劣を主張しない。",
+    "independentReview": "pending"
+  },
+  {
+    "requirement": "反論",
+    "location": "現業主体のリスク",
+    "selfCheck": "固執、局所最適、専門性不足、属人化、シャドーAI、セキュリティ・法務、負荷・通常業務との競合。",
+    "independentReview": "pending"
+  },
+  {
+    "requirement": "育成",
+    "location": "文化と評価",
+    "selfCheck": "リスキリング／アップスキリング、実践、レビュー、記録、共有、後任、時間、成果評価。AI利用数だけで評価しない。",
+    "independentReview": "pending"
+  },
+  {
+    "requirement": "投資・責務",
+    "location": "投資接続・RESPONSIBILITIES.md",
+    "selfCheck": "個別投資と能力を区分。NPV等の詳細は先行記事へ。未公開記事のリンクはレビュー内で置換。",
+    "independentReview": "pending"
+  },
+  {
+    "requirement": "保護",
+    "location": "検証スクリプト",
+    "selfCheck": "既存原稿・用語集・URL・公開方針・GA・PWA・保存データ・予算を変更しない。",
+    "independentReview": "pending"
+  }
+]

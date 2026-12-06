@@ -1,0 +1,31 @@
+{
+  "base": "045fd3dfd04decedf91b7e7c10c553930db4b797",
+  "otherManuscriptsUnchanged": true,
+  "publicDiscoveryDocumentsIdentical": true,
+  "draftIsolated": true,
+  "reusedAssetsByteIdentical": [
+    "/diagrams/editorial/it-investment-cycle-wide-light.svg",
+    "/diagrams/editorial/it-investment-cycle-wide-dark.svg",
+    "/diagrams/editorial/it-investment-cycle-narrow-light.svg",
+    "/diagrams/editorial/it-investment-cycle-narrow-dark.svg",
+    "/diagrams/editorial/it-investment-capability-wide-light.svg",
+    "/diagrams/editorial/it-investment-capability-wide-dark.svg",
+    "/diagrams/editorial/it-investment-capability-narrow-light.svg",
+    "/diagrams/editorial/it-investment-capability-narrow-dark.svg",
+    "/diagrams/editorial/it-investment-boundary-wide-light.svg",
+    "/diagrams/editorial/it-investment-boundary-wide-dark.svg",
+    "/diagrams/editorial/it-investment-boundary-narrow-light.svg",
+    "/diagrams/editorial/it-investment-boundary-narrow-dark.svg"
+  ],
+  "uniqueAnchors": true,
+  "stats": {
+    "rawHtmlBytes": 90362,
+    "gzipHtmlBytes": 24622,
+    "staticDom": 670,
+    "figures": 8,
+    "svgFiles": 32,
+    "svgBytes": 113290,
+    "newSvgFiles": 20,
+    "reusedSvgFiles": 12
+  }
+}

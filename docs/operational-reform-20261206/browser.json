@@ -1,0 +1,1418 @@
+{
+  "url": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/operational-reform-20261206-r3/",
+  "method": "Windows Edge Chromium headless; viewport emulation, not physical Android or iOS",
+  "analyticsBlocked": true,
+  "rows": [
+    {
+      "width": 1440,
+      "theme": "light",
+      "metrics": {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "dom": 691,
+        "h1": "AI時代の業務改革 ― 現業担当者からストラテジストへ",
+        "headings": [
+          "依頼先ではなく、改革の主体を変える",
+          "現業担当者から、改革を構想するストラテジストへ",
+          "現状を、目的に応じた見方で分析する",
+          "自動化の前に、残す仕事を選ぶ",
+          "To-Be業務を、要求と実現条件に分ける",
+          "人間・AI・システムの役割を選び直す",
+          "委任する作業と、残る責任を設計する",
+          "業務知識を、AIと組織の両方で使える形にする",
+          "小さく試し、結果から設計へ戻る",
+          "精度・利用・業務成果を分けて評価する",
+          "現業と横断的専門支援を組み合わせる",
+          "現業主体にもあるリスクを抑える",
+          "人材育成と評価制度を、改革の実践へ結び付ける",
+          "IT投資戦略との接続",
+          "現業担当者の業務改革チェック",
+          "まとめ",
+          "参考資料と本稿の位置づけ"
+        ],
+        "figures": [
+          {
+            "src": "/reviews/operational-reform-20261206-r3/assets/it-investment-cycle-wide-light.svg",
+            "complete": true,
+            "width": 680,
+            "height": 660
+          },
+          {
+            "src": "/reviews/operational-reform-20261206-r3/assets/it-investment-capability-wide-light.svg",
+            "complete": true,
+            "width": 680,
+            "height": 330
+          },
+          {
+            "src": "/reviews/operational-reform-20261206-r3/assets/operational-reform-analysis-wide-light.svg",
+            "complete": true,
+            "width": 680,
+            "height": 390
+          },
+          {
+            "src": "/reviews/operational-reform-20261206-r3/assets/operational-reform-redesign-wide-light.svg",
+            "complete": true,
+            "width": 680,
+            "height": 350
+          },
+          {
+            "src": "/reviews/operational-reform-20261206-r3/assets/operational-reform-delegation-wide-light.svg",
+            "complete": true,
+            "width": 680,
+            "height": 360
+          },
+          {
+            "src": "/reviews/operational-reform-20261206-r3/assets/operational-reform-knowledge-wide-light.svg",
+            "complete": true,
+            "width": 680,
+            "height": 365
+          },
+          {
+            "src": "/reviews/operational-reform-20261206-r3/assets/operational-reform-evaluation-wide-light.svg",
+            "complete": true,
+            "width": 680,
+            "height": 330
+          },
+          {
+            "src": "/reviews/operational-reform-20261206-r3/assets/it-investment-boundary-wide-light.svg",
+            "complete": true,
+            "width": 680,
+            "height": 425
+          }
+        ],
+        "math": 0,
+        "theme": "light",
+        "load": [
+          {
+            "responseEnd": 16.899999991059303,
+            "domContentLoaded": 499.5,
+            "duration": 504.59999999403954
+          }
+        ],
+        "resources": [
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/navigation-utilities.DmnuQs4B.css",
+            "transferSize": 1715,
+            "encodedBodySize": 1415
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/MarkdownBody.D8FYkRbV.css",
+            "transferSize": 9034,
+            "encodedBodySize": 8734
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/Site.BbiQOotV.css",
+            "transferSize": 102450,
+            "encodedBodySize": 102150
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/diagrams/editorial/figures.css",
+            "transferSize": 1292,
+            "encodedBodySize": 992
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/GlobalSearch.astro_astro_type_script_index_0_lang.C9jcItiF.js",
+            "transferSize": 21640,
+            "encodedBodySize": 21340
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/icons/staging/favicon.svg",
+            "transferSize": 1467,
+            "encodedBodySize": 1167
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/reference-search.Blxn2agk.css",
+            "transferSize": 4109,
+            "encodedBodySize": 3809
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/BookmarkPanel.astro_astro_type_script_index_0_lang.Dm3G1p3U.js",
+            "transferSize": 11564,
+            "encodedBodySize": 11264
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/ReferenceSearch.astro_astro_type_script_index_0_lang.DtZttqXE.js",
+            "transferSize": 11321,
+            "encodedBodySize": 11021
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/ReferencePanel.astro_astro_type_script_index_0_lang.rvrcY0Fn.js",
+            "transferSize": 9734,
+            "encodedBodySize": 9434
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/reference-panel.B9f96ONl.js",
+            "transferSize": 1525,
+            "encodedBodySize": 1225
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/operational-reform-20261206-r3/assets/it-investment-cycle-wide-light.svg",
+            "transferSize": 5718,
+            "encodedBodySize": 5418
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/favicon.ico",
+            "transferSize": 0,
+            "encodedBodySize": 0
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/icons/staging/favicon.svg",
+            "transferSize": 1467,
+            "encodedBodySize": 1167
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/operational-reform-20261206-r3/assets/it-investment-capability-wide-light.svg",
+            "transferSize": 2808,
+            "encodedBodySize": 2508
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/operational-reform-20261206-r3/assets/operational-reform-analysis-wide-light.svg",
+            "transferSize": 4859,
+            "encodedBodySize": 4559
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/operational-reform-20261206-r3/assets/operational-reform-redesign-wide-light.svg",
+            "transferSize": 4149,
+            "encodedBodySize": 3849
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/operational-reform-20261206-r3/assets/operational-reform-knowledge-wide-light.svg",
+            "transferSize": 3170,
+            "encodedBodySize": 2870
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/operational-reform-20261206-r3/assets/operational-reform-delegation-wide-light.svg",
+            "transferSize": 3263,
+            "encodedBodySize": 2963
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/operational-reform-20261206-r3/assets/operational-reform-evaluation-wide-light.svg",
+            "transferSize": 3429,
+            "encodedBodySize": 3129
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/operational-reform-20261206-r3/assets/it-investment-boundary-wide-light.svg",
+            "transferSize": 3538,
+            "encodedBodySize": 3238
+          }
+        ]
+      },
+      "panelMetrics": {
+        "documentWidth": 1440,
+        "width": 1440,
+        "visibleFigures": [
+          {
+            "width": 680,
+            "src": "/reviews/operational-reform-20261206-r3/assets/it-investment-cycle-wide-light.svg"
+          },
+          {
+            "width": 680,
+            "src": "/reviews/operational-reform-20261206-r3/assets/it-investment-capability-wide-light.svg"
+          },
+          {
+            "width": 680,
+            "src": "/reviews/operational-reform-20261206-r3/assets/operational-reform-analysis-wide-light.svg"
+          },
+          {
+            "width": 680,
+            "src": "/reviews/operational-reform-20261206-r3/assets/operational-reform-redesign-wide-light.svg"
+          },
+          {
+            "width": 680,
+            "src": "/reviews/operational-reform-20261206-r3/assets/operational-reform-delegation-wide-light.svg"
+          },
+          {
+            "width": 680,
+            "src": "/reviews/operational-reform-20261206-r3/assets/operational-reform-knowledge-wide-light.svg"
+          },
+          {
+            "width": 680,
+            "src": "/reviews/operational-reform-20261206-r3/assets/operational-reform-evaluation-wide-light.svg"
+          },
+          {
+            "width": 680,
+            "src": "/reviews/operational-reform-20261206-r3/assets/it-investment-boundary-wide-light.svg"
+          }
+        ]
+      },
+      "errors": [],
+      "bad": []
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "metrics": {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "dom": 691,
+        "h1": "AI時代の業務改革 ― 現業担当者からストラテジストへ",
+        "headings": [
+          "依頼先ではなく、改革の主体を変える",
+          "現業担当者から、改革を構想するストラテジストへ",
+          "現状を、目的に応じた見方で分析する",
+          "自動化の前に、残す仕事を選ぶ",
+          "To-Be業務を、要求と実現条件に分ける",
+          "人間・AI・システムの役割を選び直す",
+          "委任する作業と、残る責任を設計する",
+          "業務知識を、AIと組織の両方で使える形にする",
+          "小さく試し、結果から設計へ戻る",
+          "精度・利用・業務成果を分けて評価する",
+          "現業と横断的専門支援を組み合わせる",
+          "現業主体にもあるリスクを抑える",
+          "人材育成と評価制度を、改革の実践へ結び付ける",
+          "IT投資戦略との接続",
+          "現業担当者の業務改革チェック",
+          "まとめ",
+          "参考資料と本稿の位置づけ"
+        ],
+        "figures": [
+          {
+            "src": "/reviews/operational-reform-20261206-r3/assets/it-investment-cycle-wide-dark.svg",
+            "complete": true,
+            "width": 680,
+            "height": 660
+          },
+          {
+            "src": "/reviews/operational-reform-20261206-r3/assets/it-investment-capability-wide-dark.svg",
+            "complete": true,
+            "width": 680,
+            "height": 330
+          },
+          {
+            "src": "/reviews/operational-reform-20261206-r3/assets/operational-reform-analysis-wide-dark.svg",
+            "complete": true,
+            "width": 680,
+            "height": 390
+          },
+          {
+            "src": "/reviews/operational-reform-20261206-r3/assets/operational-reform-redesign-wide-dark.svg",
+            "complete": true,
+            "width": 680,
+            "height": 350
+          },
+          {
+            "src": "/reviews/operational-reform-20261206-r3/assets/operational-reform-delegation-wide-dark.svg",
+            "complete": true,
+            "width": 680,
+            "height": 360
+          },
+          {
+            "src": "/reviews/operational-reform-20261206-r3/assets/operational-reform-knowledge-wide-dark.svg",
+            "complete": true,
+            "width": 680,
+            "height": 365
+          },
+          {
+            "src": "/reviews/operational-reform-20261206-r3/assets/operational-reform-evaluation-wide-dark.svg",
+            "complete": true,
+            "width": 680,
+            "height": 330
+          },
+          {
+            "src": "/reviews/operational-reform-20261206-r3/assets/it-investment-boundary-wide-dark.svg",
+            "complete": true,
+            "width": 680,
+            "height": 425
+          }
+        ],
+        "math": 0,
+        "theme": "dark",
+        "load": [
+          {
+            "responseEnd": 9.100000008940697,
+            "domContentLoaded": 369,
+            "duration": 372.5
+          }
+        ],
+        "resources": [
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/navigation-utilities.DmnuQs4B.css",
+            "transferSize": 1715,
+            "encodedBodySize": 1415
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/diagrams/editorial/figures.css",
+            "transferSize": 1292,
+            "encodedBodySize": 992
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/Site.BbiQOotV.css",
+            "transferSize": 102450,
+            "encodedBodySize": 102150
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/MarkdownBody.D8FYkRbV.css",
+            "transferSize": 9034,
+            "encodedBodySize": 8734
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/icons/staging/favicon.svg",
+            "transferSize": 1467,
+            "encodedBodySize": 1167
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/GlobalSearch.astro_astro_type_script_index_0_lang.C9jcItiF.js",
+            "transferSize": 21640,
+            "encodedBodySize": 21340
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/reference-search.Blxn2agk.css",
+            "transferSize": 4109,
+            "encodedBodySize": 3809
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/BookmarkPanel.astro_astro_type_script_index_0_lang.Dm3G1p3U.js",
+            "transferSize": 11564,
+            "encodedBodySize": 11264
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/ReferenceSearch.astro_astro_type_script_index_0_lang.DtZttqXE.js",
+            "transferSize": 11321,
+            "encodedBodySize": 11021
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/ReferencePanel.astro_astro_type_script_index_0_lang.rvrcY0Fn.js",
+            "transferSize": 9734,
+            "encodedBodySize": 9434
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/operational-reform-20261206-r3/assets/it-investment-cycle-wide-dark.svg",
+            "transferSize": 5718,
+            "encodedBodySize": 5418
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/reference-panel.B9f96ONl.js",
+            "transferSize": 1525,
+            "encodedBodySize": 1225
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/favicon.ico",
+            "transferSize": 0,
+            "encodedBodySize": 0
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/icons/staging/favicon.svg",
+            "transferSize": 1467,
+            "encodedBodySize": 1167
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/operational-reform-20261206-r3/assets/it-investment-capability-wide-dark.svg",
+            "transferSize": 2808,
+            "encodedBodySize": 2508
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/operational-reform-20261206-r3/assets/operational-reform-analysis-wide-dark.svg",
+            "transferSize": 4859,
+            "encodedBodySize": 4559
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/operational-reform-20261206-r3/assets/operational-reform-redesign-wide-dark.svg",
+            "transferSize": 4149,
+            "encodedBodySize": 3849
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/operational-reform-20261206-r3/assets/operational-reform-delegation-wide-dark.svg",
+            "transferSize": 3263,
+            "encodedBodySize": 2963
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/operational-reform-20261206-r3/assets/operational-reform-knowledge-wide-dark.svg",
+            "transferSize": 3170,
+            "encodedBodySize": 2870
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/operational-reform-20261206-r3/assets/operational-reform-evaluation-wide-dark.svg",
+            "transferSize": 3429,
+            "encodedBodySize": 3129
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/operational-reform-20261206-r3/assets/it-investment-boundary-wide-dark.svg",
+            "transferSize": 3538,
+            "encodedBodySize": 3238
+          }
+        ]
+      },
+      "panelMetrics": {
+        "documentWidth": 1440,
+        "width": 1440,
+        "visibleFigures": [
+          {
+            "width": 680,
+            "src": "/reviews/operational-reform-20261206-r3/assets/it-investment-cycle-wide-dark.svg"
+          },
+          {
+            "width": 680,
+            "src": "/reviews/operational-reform-20261206-r3/assets/it-investment-capability-wide-dark.svg"
+          },
+          {
+            "width": 680,
+            "src": "/reviews/operational-reform-20261206-r3/assets/operational-reform-analysis-wide-dark.svg"
+          },
+          {
+            "width": 680,
+            "src": "/reviews/operational-reform-20261206-r3/assets/operational-reform-redesign-wide-dark.svg"
+          },
+          {
+            "width": 680,
+            "src": "/reviews/operational-reform-20261206-r3/assets/operational-reform-delegation-wide-dark.svg"
+          },
+          {
+            "width": 680,
+            "src": "/reviews/operational-reform-20261206-r3/assets/operational-reform-knowledge-wide-dark.svg"
+          },
+          {
+            "width": 680,
+            "src": "/reviews/operational-reform-20261206-r3/assets/operational-reform-evaluation-wide-dark.svg"
+          },
+          {
+            "width": 680,
+            "src": "/reviews/operational-reform-20261206-r3/assets/it-investment-boundary-wide-dark.svg"
+          }
+        ]
+      },
+      "errors": [],
+      "bad": []
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "metrics": {
+        "width": 390,
+        "scrollWidth": 390,
+        "dom": 691,
+        "h1": "AI時代の業務改革 ― 現業担当者からストラテジストへ",
+        "headings": [
+          "依頼先ではなく、改革の主体を変える",
+          "現業担当者から、改革を構想するストラテジストへ",
+          "現状を、目的に応じた見方で分析する",
+          "自動化の前に、残す仕事を選ぶ",
+          "To-Be業務を、要求と実現条件に分ける",
+          "人間・AI・システムの役割を選び直す",
+          "委任する作業と、残る責任を設計する",
+          "業務知識を、AIと組織の両方で使える形にする",
+          "小さく試し、結果から設計へ戻る",
+          "精度・利用・業務成果を分けて評価する",
+          "現業と横断的専門支援を組み合わせる",
+          "現業主体にもあるリスクを抑える",
+          "人材育成と評価制度を、改革の実践へ結び付ける",
+          "IT投資戦略との接続",
+          "現業担当者の業務改革チェック",
+          "まとめ",
+          "参考資料と本稿の位置づけ"
+        ],
+        "figures": [
+          {
+            "src": "/reviews/operational-reform-20261206-r3/assets/it-investment-cycle-narrow-light.svg",
+            "complete": true,
+            "width": 280,
+            "height": 1110
+          },
+          {
+            "src": "/reviews/operational-reform-20261206-r3/assets/it-investment-capability-narrow-light.svg",
+            "complete": true,
+            "width": 280,
+            "height": 430
+          },
+          {
+            "src": "/reviews/operational-reform-20261206-r3/assets/operational-reform-analysis-narrow-light.svg",
+            "complete": true,
+            "width": 280,
+            "height": 880
+          },
+          {
+            "src": "/reviews/operational-reform-20261206-r3/assets/operational-reform-redesign-narrow-light.svg",
+            "complete": true,
+            "width": 280,
+            "height": 820
+          },
+          {
+            "src": "/reviews/operational-reform-20261206-r3/assets/operational-reform-delegation-narrow-light.svg",
+            "complete": true,
+            "width": 280,
+            "height": 610
+          },
+          {
+            "src": "/reviews/operational-reform-20261206-r3/assets/operational-reform-knowledge-narrow-light.svg",
+            "complete": true,
+            "width": 280,
+            "height": 650
+          },
+          {
+            "src": "/reviews/operational-reform-20261206-r3/assets/operational-reform-evaluation-narrow-light.svg",
+            "complete": true,
+            "width": 280,
+            "height": 600
+          },
+          {
+            "src": "/reviews/operational-reform-20261206-r3/assets/it-investment-boundary-narrow-light.svg",
+            "complete": true,
+            "width": 280,
+            "height": 565
+          }
+        ],
+        "math": 0,
+        "theme": "light",
+        "load": [
+          {
+            "responseEnd": 11.800000011920929,
+            "domContentLoaded": 350.40000000596046,
+            "duration": 392.40000000596046
+          }
+        ],
+        "resources": [
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/navigation-utilities.DmnuQs4B.css",
+            "transferSize": 1715,
+            "encodedBodySize": 1415
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/diagrams/editorial/figures.css",
+            "transferSize": 1292,
+            "encodedBodySize": 992
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/MarkdownBody.D8FYkRbV.css",
+            "transferSize": 9034,
+            "encodedBodySize": 8734
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/Site.BbiQOotV.css",
+            "transferSize": 102450,
+            "encodedBodySize": 102150
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/icons/staging/favicon.svg",
+            "transferSize": 1467,
+            "encodedBodySize": 1167
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/BookmarkPanel.astro_astro_type_script_index_0_lang.Dm3G1p3U.js",
+            "transferSize": 11564,
+            "encodedBodySize": 11264
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/GlobalSearch.astro_astro_type_script_index_0_lang.C9jcItiF.js",
+            "transferSize": 21640,
+            "encodedBodySize": 21340
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/reference-search.Blxn2agk.css",
+            "transferSize": 4109,
+            "encodedBodySize": 3809
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/ReferencePanel.astro_astro_type_script_index_0_lang.rvrcY0Fn.js",
+            "transferSize": 9734,
+            "encodedBodySize": 9434
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/ReferenceSearch.astro_astro_type_script_index_0_lang.DtZttqXE.js",
+            "transferSize": 11321,
+            "encodedBodySize": 11021
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/reference-panel.B9f96ONl.js",
+            "transferSize": 1525,
+            "encodedBodySize": 1225
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/operational-reform-20261206-r3/assets/it-investment-cycle-narrow-light.svg",
+            "transferSize": 5701,
+            "encodedBodySize": 5401
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/favicon.ico",
+            "transferSize": 0,
+            "encodedBodySize": 0
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/icons/staging/favicon.svg",
+            "transferSize": 1467,
+            "encodedBodySize": 1167
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/operational-reform-20261206-r3/assets/it-investment-capability-narrow-light.svg",
+            "transferSize": 2606,
+            "encodedBodySize": 2306
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/operational-reform-20261206-r3/assets/operational-reform-analysis-narrow-light.svg",
+            "transferSize": 5109,
+            "encodedBodySize": 4809
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/operational-reform-20261206-r3/assets/operational-reform-redesign-narrow-light.svg",
+            "transferSize": 3891,
+            "encodedBodySize": 3591
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/operational-reform-20261206-r3/assets/operational-reform-knowledge-narrow-light.svg",
+            "transferSize": 3150,
+            "encodedBodySize": 2850
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/operational-reform-20261206-r3/assets/operational-reform-delegation-narrow-light.svg",
+            "transferSize": 2885,
+            "encodedBodySize": 2585
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/operational-reform-20261206-r3/assets/operational-reform-evaluation-narrow-light.svg",
+            "transferSize": 3542,
+            "encodedBodySize": 3242
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/operational-reform-20261206-r3/assets/it-investment-boundary-narrow-light.svg",
+            "transferSize": 3627,
+            "encodedBodySize": 3327
+          }
+        ]
+      },
+      "panelMetrics": {
+        "documentWidth": 390,
+        "width": 390,
+        "visibleFigures": [
+          {
+            "width": 280,
+            "src": "/reviews/operational-reform-20261206-r3/assets/it-investment-cycle-narrow-light.svg"
+          },
+          {
+            "width": 280,
+            "src": "/reviews/operational-reform-20261206-r3/assets/it-investment-capability-narrow-light.svg"
+          },
+          {
+            "width": 280,
+            "src": "/reviews/operational-reform-20261206-r3/assets/operational-reform-analysis-narrow-light.svg"
+          },
+          {
+            "width": 280,
+            "src": "/reviews/operational-reform-20261206-r3/assets/operational-reform-redesign-narrow-light.svg"
+          },
+          {
+            "width": 280,
+            "src": "/reviews/operational-reform-20261206-r3/assets/operational-reform-delegation-narrow-light.svg"
+          },
+          {
+            "width": 280,
+            "src": "/reviews/operational-reform-20261206-r3/assets/operational-reform-knowledge-narrow-light.svg"
+          },
+          {
+            "width": 280,
+            "src": "/reviews/operational-reform-20261206-r3/assets/operational-reform-evaluation-narrow-light.svg"
+          },
+          {
+            "width": 280,
+            "src": "/reviews/operational-reform-20261206-r3/assets/it-investment-boundary-narrow-light.svg"
+          }
+        ]
+      },
+      "errors": [],
+      "bad": []
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "metrics": {
+        "width": 390,
+        "scrollWidth": 390,
+        "dom": 691,
+        "h1": "AI時代の業務改革 ― 現業担当者からストラテジストへ",
+        "headings": [
+          "依頼先ではなく、改革の主体を変える",
+          "現業担当者から、改革を構想するストラテジストへ",
+          "現状を、目的に応じた見方で分析する",
+          "自動化の前に、残す仕事を選ぶ",
+          "To-Be業務を、要求と実現条件に分ける",
+          "人間・AI・システムの役割を選び直す",
+          "委任する作業と、残る責任を設計する",
+          "業務知識を、AIと組織の両方で使える形にする",
+          "小さく試し、結果から設計へ戻る",
+          "精度・利用・業務成果を分けて評価する",
+          "現業と横断的専門支援を組み合わせる",
+          "現業主体にもあるリスクを抑える",
+          "人材育成と評価制度を、改革の実践へ結び付ける",
+          "IT投資戦略との接続",
+          "現業担当者の業務改革チェック",
+          "まとめ",
+          "参考資料と本稿の位置づけ"
+        ],
+        "figures": [
+          {
+            "src": "/reviews/operational-reform-20261206-r3/assets/it-investment-cycle-narrow-dark.svg",
+            "complete": true,
+            "width": 280,
+            "height": 1110
+          },
+          {
+            "src": "/reviews/operational-reform-20261206-r3/assets/it-investment-capability-narrow-dark.svg",
+            "complete": true,
+            "width": 280,
+            "height": 430
+          },
+          {
+            "src": "/reviews/operational-reform-20261206-r3/assets/operational-reform-analysis-narrow-dark.svg",
+            "complete": true,
+            "width": 280,
+            "height": 880
+          },
+          {
+            "src": "/reviews/operational-reform-20261206-r3/assets/operational-reform-redesign-narrow-dark.svg",
+            "complete": true,
+            "width": 280,
+            "height": 820
+          },
+          {
+            "src": "/reviews/operational-reform-20261206-r3/assets/operational-reform-delegation-narrow-dark.svg",
+            "complete": true,
+            "width": 280,
+            "height": 610
+          },
+          {
+            "src": "/reviews/operational-reform-20261206-r3/assets/operational-reform-knowledge-narrow-dark.svg",
+            "complete": true,
+            "width": 280,
+            "height": 650
+          },
+          {
+            "src": "/reviews/operational-reform-20261206-r3/assets/operational-reform-evaluation-narrow-dark.svg",
+            "complete": true,
+            "width": 280,
+            "height": 600
+          },
+          {
+            "src": "/reviews/operational-reform-20261206-r3/assets/it-investment-boundary-narrow-dark.svg",
+            "complete": true,
+            "width": 280,
+            "height": 565
+          }
+        ],
+        "math": 0,
+        "theme": "dark",
+        "load": [
+          {
+            "responseEnd": 10.300000011920929,
+            "domContentLoaded": 296.80000001192093,
+            "duration": 321.6000000089407
+          }
+        ],
+        "resources": [
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/navigation-utilities.DmnuQs4B.css",
+            "transferSize": 1715,
+            "encodedBodySize": 1415
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/diagrams/editorial/figures.css",
+            "transferSize": 1292,
+            "encodedBodySize": 992
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/Site.BbiQOotV.css",
+            "transferSize": 102450,
+            "encodedBodySize": 102150
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/MarkdownBody.D8FYkRbV.css",
+            "transferSize": 9034,
+            "encodedBodySize": 8734
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/icons/staging/favicon.svg",
+            "transferSize": 1467,
+            "encodedBodySize": 1167
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/GlobalSearch.astro_astro_type_script_index_0_lang.C9jcItiF.js",
+            "transferSize": 21640,
+            "encodedBodySize": 21340
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/reference-search.Blxn2agk.css",
+            "transferSize": 4109,
+            "encodedBodySize": 3809
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/BookmarkPanel.astro_astro_type_script_index_0_lang.Dm3G1p3U.js",
+            "transferSize": 11564,
+            "encodedBodySize": 11264
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/ReferenceSearch.astro_astro_type_script_index_0_lang.DtZttqXE.js",
+            "transferSize": 11321,
+            "encodedBodySize": 11021
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/ReferencePanel.astro_astro_type_script_index_0_lang.rvrcY0Fn.js",
+            "transferSize": 9734,
+            "encodedBodySize": 9434
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/reference-panel.B9f96ONl.js",
+            "transferSize": 1525,
+            "encodedBodySize": 1225
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/operational-reform-20261206-r3/assets/it-investment-cycle-narrow-dark.svg",
+            "transferSize": 5701,
+            "encodedBodySize": 5401
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/favicon.ico",
+            "transferSize": 0,
+            "encodedBodySize": 0
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/icons/staging/favicon.svg",
+            "transferSize": 1467,
+            "encodedBodySize": 1167
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/operational-reform-20261206-r3/assets/it-investment-capability-narrow-dark.svg",
+            "transferSize": 2606,
+            "encodedBodySize": 2306
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/operational-reform-20261206-r3/assets/operational-reform-analysis-narrow-dark.svg",
+            "transferSize": 5109,
+            "encodedBodySize": 4809
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/operational-reform-20261206-r3/assets/operational-reform-redesign-narrow-dark.svg",
+            "transferSize": 3891,
+            "encodedBodySize": 3591
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/operational-reform-20261206-r3/assets/operational-reform-delegation-narrow-dark.svg",
+            "transferSize": 2885,
+            "encodedBodySize": 2585
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/operational-reform-20261206-r3/assets/operational-reform-knowledge-narrow-dark.svg",
+            "transferSize": 3150,
+            "encodedBodySize": 2850
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/operational-reform-20261206-r3/assets/operational-reform-evaluation-narrow-dark.svg",
+            "transferSize": 3542,
+            "encodedBodySize": 3242
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/operational-reform-20261206-r3/assets/it-investment-boundary-narrow-dark.svg",
+            "transferSize": 3627,
+            "encodedBodySize": 3327
+          }
+        ]
+      },
+      "panelMetrics": {
+        "documentWidth": 390,
+        "width": 390,
+        "visibleFigures": [
+          {
+            "width": 280,
+            "src": "/reviews/operational-reform-20261206-r3/assets/it-investment-cycle-narrow-dark.svg"
+          },
+          {
+            "width": 280,
+            "src": "/reviews/operational-reform-20261206-r3/assets/it-investment-capability-narrow-dark.svg"
+          },
+          {
+            "width": 280,
+            "src": "/reviews/operational-reform-20261206-r3/assets/operational-reform-analysis-narrow-dark.svg"
+          },
+          {
+            "width": 280,
+            "src": "/reviews/operational-reform-20261206-r3/assets/operational-reform-redesign-narrow-dark.svg"
+          },
+          {
+            "width": 280,
+            "src": "/reviews/operational-reform-20261206-r3/assets/operational-reform-delegation-narrow-dark.svg"
+          },
+          {
+            "width": 280,
+            "src": "/reviews/operational-reform-20261206-r3/assets/operational-reform-knowledge-narrow-dark.svg"
+          },
+          {
+            "width": 280,
+            "src": "/reviews/operational-reform-20261206-r3/assets/operational-reform-evaluation-narrow-dark.svg"
+          },
+          {
+            "width": 280,
+            "src": "/reviews/operational-reform-20261206-r3/assets/it-investment-boundary-narrow-dark.svg"
+          }
+        ]
+      },
+      "errors": [],
+      "bad": []
+    },
+    {
+      "width": 320,
+      "theme": "light",
+      "metrics": {
+        "width": 320,
+        "scrollWidth": 320,
+        "dom": 691,
+        "h1": "AI時代の業務改革 ― 現業担当者からストラテジストへ",
+        "headings": [
+          "依頼先ではなく、改革の主体を変える",
+          "現業担当者から、改革を構想するストラテジストへ",
+          "現状を、目的に応じた見方で分析する",
+          "自動化の前に、残す仕事を選ぶ",
+          "To-Be業務を、要求と実現条件に分ける",
+          "人間・AI・システムの役割を選び直す",
+          "委任する作業と、残る責任を設計する",
+          "業務知識を、AIと組織の両方で使える形にする",
+          "小さく試し、結果から設計へ戻る",
+          "精度・利用・業務成果を分けて評価する",
+          "現業と横断的専門支援を組み合わせる",
+          "現業主体にもあるリスクを抑える",
+          "人材育成と評価制度を、改革の実践へ結び付ける",
+          "IT投資戦略との接続",
+          "現業担当者の業務改革チェック",
+          "まとめ",
+          "参考資料と本稿の位置づけ"
+        ],
+        "figures": [
+          {
+            "src": "/reviews/operational-reform-20261206-r3/assets/it-investment-cycle-narrow-light.svg",
+            "complete": true,
+            "width": 280,
+            "height": 1110
+          },
+          {
+            "src": "/reviews/operational-reform-20261206-r3/assets/it-investment-capability-narrow-light.svg",
+            "complete": true,
+            "width": 280,
+            "height": 430
+          },
+          {
+            "src": "/reviews/operational-reform-20261206-r3/assets/operational-reform-analysis-narrow-light.svg",
+            "complete": true,
+            "width": 280,
+            "height": 880
+          },
+          {
+            "src": "/reviews/operational-reform-20261206-r3/assets/operational-reform-redesign-narrow-light.svg",
+            "complete": true,
+            "width": 280,
+            "height": 820
+          },
+          {
+            "src": "/reviews/operational-reform-20261206-r3/assets/operational-reform-delegation-narrow-light.svg",
+            "complete": true,
+            "width": 280,
+            "height": 610
+          },
+          {
+            "src": "/reviews/operational-reform-20261206-r3/assets/operational-reform-knowledge-narrow-light.svg",
+            "complete": true,
+            "width": 280,
+            "height": 650
+          },
+          {
+            "src": "/reviews/operational-reform-20261206-r3/assets/operational-reform-evaluation-narrow-light.svg",
+            "complete": true,
+            "width": 280,
+            "height": 600
+          },
+          {
+            "src": "/reviews/operational-reform-20261206-r3/assets/it-investment-boundary-narrow-light.svg",
+            "complete": true,
+            "width": 280,
+            "height": 565
+          }
+        ],
+        "math": 0,
+        "theme": "light",
+        "load": [
+          {
+            "responseEnd": 8.400000005960464,
+            "domContentLoaded": 321.90000000596046,
+            "duration": 349.20000000298023
+          }
+        ],
+        "resources": [
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/navigation-utilities.DmnuQs4B.css",
+            "transferSize": 1715,
+            "encodedBodySize": 1415
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/diagrams/editorial/figures.css",
+            "transferSize": 1292,
+            "encodedBodySize": 992
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/Site.BbiQOotV.css",
+            "transferSize": 102450,
+            "encodedBodySize": 102150
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/MarkdownBody.D8FYkRbV.css",
+            "transferSize": 9034,
+            "encodedBodySize": 8734
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/icons/staging/favicon.svg",
+            "transferSize": 1467,
+            "encodedBodySize": 1167
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/reference-search.Blxn2agk.css",
+            "transferSize": 4109,
+            "encodedBodySize": 3809
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/BookmarkPanel.astro_astro_type_script_index_0_lang.Dm3G1p3U.js",
+            "transferSize": 11564,
+            "encodedBodySize": 11264
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/GlobalSearch.astro_astro_type_script_index_0_lang.C9jcItiF.js",
+            "transferSize": 21640,
+            "encodedBodySize": 21340
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/ReferenceSearch.astro_astro_type_script_index_0_lang.DtZttqXE.js",
+            "transferSize": 11321,
+            "encodedBodySize": 11021
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/ReferencePanel.astro_astro_type_script_index_0_lang.rvrcY0Fn.js",
+            "transferSize": 9734,
+            "encodedBodySize": 9434
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/reference-panel.B9f96ONl.js",
+            "transferSize": 1525,
+            "encodedBodySize": 1225
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/operational-reform-20261206-r3/assets/it-investment-cycle-narrow-light.svg",
+            "transferSize": 5701,
+            "encodedBodySize": 5401
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/favicon.ico",
+            "transferSize": 0,
+            "encodedBodySize": 0
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/icons/staging/favicon.svg",
+            "transferSize": 1467,
+            "encodedBodySize": 1167
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/operational-reform-20261206-r3/assets/it-investment-capability-narrow-light.svg",
+            "transferSize": 2606,
+            "encodedBodySize": 2306
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/operational-reform-20261206-r3/assets/operational-reform-analysis-narrow-light.svg",
+            "transferSize": 5109,
+            "encodedBodySize": 4809
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/operational-reform-20261206-r3/assets/operational-reform-redesign-narrow-light.svg",
+            "transferSize": 3891,
+            "encodedBodySize": 3591
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/operational-reform-20261206-r3/assets/operational-reform-delegation-narrow-light.svg",
+            "transferSize": 2885,
+            "encodedBodySize": 2585
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/operational-reform-20261206-r3/assets/operational-reform-knowledge-narrow-light.svg",
+            "transferSize": 3150,
+            "encodedBodySize": 2850
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/operational-reform-20261206-r3/assets/operational-reform-evaluation-narrow-light.svg",
+            "transferSize": 3542,
+            "encodedBodySize": 3242
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/operational-reform-20261206-r3/assets/it-investment-boundary-narrow-light.svg",
+            "transferSize": 3627,
+            "encodedBodySize": 3327
+          }
+        ]
+      },
+      "panelMetrics": {
+        "documentWidth": 320,
+        "width": 320,
+        "visibleFigures": [
+          {
+            "width": 280,
+            "src": "/reviews/operational-reform-20261206-r3/assets/it-investment-cycle-narrow-light.svg"
+          },
+          {
+            "width": 280,
+            "src": "/reviews/operational-reform-20261206-r3/assets/it-investment-capability-narrow-light.svg"
+          },
+          {
+            "width": 280,
+            "src": "/reviews/operational-reform-20261206-r3/assets/operational-reform-analysis-narrow-light.svg"
+          },
+          {
+            "width": 280,
+            "src": "/reviews/operational-reform-20261206-r3/assets/operational-reform-redesign-narrow-light.svg"
+          },
+          {
+            "width": 280,
+            "src": "/reviews/operational-reform-20261206-r3/assets/operational-reform-delegation-narrow-light.svg"
+          },
+          {
+            "width": 280,
+            "src": "/reviews/operational-reform-20261206-r3/assets/operational-reform-knowledge-narrow-light.svg"
+          },
+          {
+            "width": 280,
+            "src": "/reviews/operational-reform-20261206-r3/assets/operational-reform-evaluation-narrow-light.svg"
+          },
+          {
+            "width": 280,
+            "src": "/reviews/operational-reform-20261206-r3/assets/it-investment-boundary-narrow-light.svg"
+          }
+        ]
+      },
+      "errors": [],
+      "bad": []
+    },
+    {
+      "width": 320,
+      "theme": "dark",
+      "metrics": {
+        "width": 320,
+        "scrollWidth": 320,
+        "dom": 691,
+        "h1": "AI時代の業務改革 ― 現業担当者からストラテジストへ",
+        "headings": [
+          "依頼先ではなく、改革の主体を変える",
+          "現業担当者から、改革を構想するストラテジストへ",
+          "現状を、目的に応じた見方で分析する",
+          "自動化の前に、残す仕事を選ぶ",
+          "To-Be業務を、要求と実現条件に分ける",
+          "人間・AI・システムの役割を選び直す",
+          "委任する作業と、残る責任を設計する",
+          "業務知識を、AIと組織の両方で使える形にする",
+          "小さく試し、結果から設計へ戻る",
+          "精度・利用・業務成果を分けて評価する",
+          "現業と横断的専門支援を組み合わせる",
+          "現業主体にもあるリスクを抑える",
+          "人材育成と評価制度を、改革の実践へ結び付ける",
+          "IT投資戦略との接続",
+          "現業担当者の業務改革チェック",
+          "まとめ",
+          "参考資料と本稿の位置づけ"
+        ],
+        "figures": [
+          {
+            "src": "/reviews/operational-reform-20261206-r3/assets/it-investment-cycle-narrow-dark.svg",
+            "complete": true,
+            "width": 280,
+            "height": 1110
+          },
+          {
+            "src": "/reviews/operational-reform-20261206-r3/assets/it-investment-capability-narrow-dark.svg",
+            "complete": true,
+            "width": 280,
+            "height": 430
+          },
+          {
+            "src": "/reviews/operational-reform-20261206-r3/assets/operational-reform-analysis-narrow-dark.svg",
+            "complete": true,
+            "width": 280,
+            "height": 880
+          },
+          {
+            "src": "/reviews/operational-reform-20261206-r3/assets/operational-reform-redesign-narrow-dark.svg",
+            "complete": true,
+            "width": 280,
+            "height": 820
+          },
+          {
+            "src": "/reviews/operational-reform-20261206-r3/assets/operational-reform-delegation-narrow-dark.svg",
+            "complete": true,
+            "width": 280,
+            "height": 610
+          },
+          {
+            "src": "/reviews/operational-reform-20261206-r3/assets/operational-reform-knowledge-narrow-dark.svg",
+            "complete": true,
+            "width": 280,
+            "height": 650
+          },
+          {
+            "src": "/reviews/operational-reform-20261206-r3/assets/operational-reform-evaluation-narrow-dark.svg",
+            "complete": true,
+            "width": 280,
+            "height": 600
+          },
+          {
+            "src": "/reviews/operational-reform-20261206-r3/assets/it-investment-boundary-narrow-dark.svg",
+            "complete": true,
+            "width": 280,
+            "height": 565
+          }
+        ],
+        "math": 0,
+        "theme": "dark",
+        "load": [
+          {
+            "responseEnd": 12.400000005960464,
+            "domContentLoaded": 438.20000000298023,
+            "duration": 439.40000000596046
+          }
+        ],
+        "resources": [
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/navigation-utilities.DmnuQs4B.css",
+            "transferSize": 1715,
+            "encodedBodySize": 1415
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/diagrams/editorial/figures.css",
+            "transferSize": 1292,
+            "encodedBodySize": 992
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/Site.BbiQOotV.css",
+            "transferSize": 102450,
+            "encodedBodySize": 102150
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/MarkdownBody.D8FYkRbV.css",
+            "transferSize": 9034,
+            "encodedBodySize": 8734
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/icons/staging/favicon.svg",
+            "transferSize": 1467,
+            "encodedBodySize": 1167
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/GlobalSearch.astro_astro_type_script_index_0_lang.C9jcItiF.js",
+            "transferSize": 21640,
+            "encodedBodySize": 21340
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/BookmarkPanel.astro_astro_type_script_index_0_lang.Dm3G1p3U.js",
+            "transferSize": 11564,
+            "encodedBodySize": 11264
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/reference-search.Blxn2agk.css",
+            "transferSize": 4109,
+            "encodedBodySize": 3809
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/ReferenceSearch.astro_astro_type_script_index_0_lang.DtZttqXE.js",
+            "transferSize": 11321,
+            "encodedBodySize": 11021
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/ReferencePanel.astro_astro_type_script_index_0_lang.rvrcY0Fn.js",
+            "transferSize": 9734,
+            "encodedBodySize": 9434
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/operational-reform-20261206-r3/assets/it-investment-cycle-narrow-dark.svg",
+            "transferSize": 5701,
+            "encodedBodySize": 5401
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/reference-panel.B9f96ONl.js",
+            "transferSize": 1525,
+            "encodedBodySize": 1225
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/favicon.ico",
+            "transferSize": 0,
+            "encodedBodySize": 0
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/icons/staging/favicon.svg",
+            "transferSize": 1467,
+            "encodedBodySize": 1167
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/operational-reform-20261206-r3/assets/it-investment-capability-narrow-dark.svg",
+            "transferSize": 2606,
+            "encodedBodySize": 2306
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/operational-reform-20261206-r3/assets/operational-reform-analysis-narrow-dark.svg",
+            "transferSize": 5109,
+            "encodedBodySize": 4809
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/operational-reform-20261206-r3/assets/operational-reform-redesign-narrow-dark.svg",
+            "transferSize": 3891,
+            "encodedBodySize": 3591
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/operational-reform-20261206-r3/assets/operational-reform-delegation-narrow-dark.svg",
+            "transferSize": 2885,
+            "encodedBodySize": 2585
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/operational-reform-20261206-r3/assets/operational-reform-knowledge-narrow-dark.svg",
+            "transferSize": 3150,
+            "encodedBodySize": 2850
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/operational-reform-20261206-r3/assets/operational-reform-evaluation-narrow-dark.svg",
+            "transferSize": 3542,
+            "encodedBodySize": 3242
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/operational-reform-20261206-r3/assets/it-investment-boundary-narrow-dark.svg",
+            "transferSize": 3627,
+            "encodedBodySize": 3327
+          }
+        ]
+      },
+      "panelMetrics": {
+        "documentWidth": 320,
+        "width": 320,
+        "visibleFigures": [
+          {
+            "width": 280,
+            "src": "/reviews/operational-reform-20261206-r3/assets/it-investment-cycle-narrow-dark.svg"
+          },
+          {
+            "width": 280,
+            "src": "/reviews/operational-reform-20261206-r3/assets/it-investment-capability-narrow-dark.svg"
+          },
+          {
+            "width": 280,
+            "src": "/reviews/operational-reform-20261206-r3/assets/operational-reform-analysis-narrow-dark.svg"
+          },
+          {
+            "width": 280,
+            "src": "/reviews/operational-reform-20261206-r3/assets/operational-reform-redesign-narrow-dark.svg"
+          },
+          {
+            "width": 280,
+            "src": "/reviews/operational-reform-20261206-r3/assets/operational-reform-delegation-narrow-dark.svg"
+          },
+          {
+            "width": 280,
+            "src": "/reviews/operational-reform-20261206-r3/assets/operational-reform-knowledge-narrow-dark.svg"
+          },
+          {
+            "width": 280,
+            "src": "/reviews/operational-reform-20261206-r3/assets/operational-reform-evaluation-narrow-dark.svg"
+          },
+          {
+            "width": 280,
+            "src": "/reviews/operational-reform-20261206-r3/assets/it-investment-boundary-narrow-dark.svg"
+          }
+        ]
+      },
+      "errors": [],
+      "bad": []
+    }
+  ],
+  "javascriptDisabled": "all eight diagrams and article remain visible; no new formula"
+}
