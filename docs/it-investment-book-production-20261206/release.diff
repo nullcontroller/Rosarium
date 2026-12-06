@@ -382,4 +382,3 @@ index 1d6ee47..f63b916 100644
 @@ -77 +78 @@ const curatedRecentGrowth = [
 -    { title: "AI時代の業務改革と、現業担当者に求められるストラテジストとしての判断能力に関する論考を追加", summary: "仮想の申請業務を通じ、現業が業務を分析・再設計し、専門家とAIを活用して成果を評価する方法を説明します。", links: [{ path: "essays/ai-investment-and-organizational-judgment", title: "AI時代の業務改革 ― 現業担当者からストラテジストへ" }] },
 +    { title: "AI時代の業務改革と、現業担当者に求められるストラテジストとしての判断能力に関する論考を追加", summary: "仮想の申請業務を通じ、現業が業務を分析・再設計し、専門家とAIを活用して成果を評価する方法を説明します。", links: [{ path: "essays/ai-operational-reform-and-strategist", title: "AI時代の業務改革 ― 現業担当者からストラテジストへ" }] },
-
