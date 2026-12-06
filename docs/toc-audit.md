@@ -2,7 +2,7 @@
 
 `npm run build`で本文レイアウトを持つ全ページを検査。noindexのアーカイブも含め、検索エンジン向け公開と区別する。互換HTML54件は別のIA監査で検証する。
 
-対象 144ページ。目次あり 132、なし 12。Referenceあり 134、なし 10。
+対象 157ページ。目次あり 145、なし 12。Referenceあり 147、なし 10。
 
 共通ルール：描画済み本文のh2/h3から生成し、h2が2件以上で表示。一覧の移動単位が複数ある場合、本文1000文字以上でh3が複数ある構造、Book章構造も対象。Home、Reference本体、検索、404、互換リダイレクトは明示除外。既存IDとmetadata由来の一覧アンカーを保持。
 
@@ -85,7 +85,20 @@
 | /essays/ai-case-sharing-and-judgment/ | AI活用事例は、なぜノウハウにならないのか | あり | あり | あり | 14 | 主要見出しが複数 |
 | /essays/ai-essence/ | AI活用の本質を問う | あり | あり | あり | 7 | Book章構造 |
 | /essays/ai-intellectual-collaboration/ | AIを効率化ツールとして捉えることの限界 | あり | あり | あり | 14 | 主要見出しが複数 |
-| /essays/ai-investment-and-organizational-judgment/ | AI時代のIT投資戦略 ― 企業が蓄積すべきは技術ではなく判断力である | あり | あり | あり | 20 | 主要見出しが複数 |
+| /essays/ai-investment-strategy/ | AI時代のIT投資戦略 | あり | あり | あり | 16 | 主要見出しが複数 |
+| /essays/ai-investment-strategy/business-analysis/ | 03. 現業から業務を構造的に理解する | あり | あり | あり | 16 | 主要見出しが複数 |
+| /essays/ai-investment-strategy/conclusion/ | 12. 終章：企業自身が改革を続けるために | あり | あり | あり | 14 | Book章構造 |
+| /essays/ai-investment-strategy/delegation-and-responsibility/ | 05. 人間・AI・システムの役割と責任 | あり | あり | あり | 14 | Book章構造 |
+| /essays/ai-investment-strategy/fde-and-capabilities/ | 02. FDEへの投資と判断能力の所在 | あり | あり | あり | 18 | 主要見出しが複数 |
+| /essays/ai-investment-strategy/governance-and-risks/ | 09. 現業の自律性と専門支援・統制 | あり | あり | あり | 16 | 主要見出しが複数 |
+| /essays/ai-investment-strategy/investment-lifetime/ | 01. 技術の寿命とIT投資の評価 | あり | あり | あり | 17 | 長文の複数h3セクション |
+| /essays/ai-investment-strategy/knowledge-and-context/ | 06. 業務知識とコンテキストを継承する | あり | あり | あり | 14 | Book章構造 |
+| /essays/ai-investment-strategy/learning-and-inheritance/ | 10. 人材育成・評価・知識継承 | あり | あり | あり | 14 | Book章構造 |
+| /essays/ai-investment-strategy/organization-models/ | 08. 判断能力が残る組織モデル | あり | あり | あり | 16 | 主要見出しが複数 |
+| /essays/ai-investment-strategy/references/ | 13. 付録：参考資料と参照先 | あり | あり | あり | 14 | Book章構造 |
+| /essays/ai-investment-strategy/resource-allocation/ | 11. システムと組織能力への資源配分 | あり | あり | あり | 14 | Book章構造 |
+| /essays/ai-investment-strategy/to-be-and-requirements/ | 04. 業務を見直し、要求と要件へつなぐ | あり | あり | あり | 14 | Book章構造 |
+| /essays/ai-investment-strategy/validation-and-outcomes/ | 07. 小さく検証し、業務成果を評価する | あり | あり | あり | 14 | Book章構造 |
 | /essays/ai-operation-management-improvement/ | AIを使うことと、成果を生むことはなぜ違うのか | あり | あり | あり | 15 | 主要見出しが複数 |
 | /essays/ai-roles-beyond-fde/ | AI人材はFDEだけではない――これから進む専門職の細分化 | あり | あり | あり | 12 | 主要見出しが複数 |
 | /essays/ai-verification-cost-and-learning/ | AIを使えば、本当に工数は削減されるのか | あり | あり | あり | 14 | 主要見出しが複数 |
@@ -128,7 +141,7 @@
 | /foundations/test-time-compute-allocation/ | 推論時計算の予算配分 | あり | あり | あり | 9 | 長文の複数h3セクション |
 | /foundations/transformer-computational-limits/ | Transformerの計算能力と理論的限界 | あり | あり | あり | 11 | 主要見出しが複数 |
 | /foundations/verifiable-reward-reasoning/ | 検証可能な報酬は、言語モデルの推論能力をどう変えるのか ― RLVR・GRPOの数理 | あり | あり | あり | 8 | 主要見出しが複数 |
-| /garden-notes/ | Garden Notes | あり | あり | なし | 53 | 主要見出しが複数 |
+| /garden-notes/ | Garden Notes | あり | あり | なし | 54 | 主要見出しが複数 |
 | /knowledge-context/context-before-model-performance/ | コンテキストに基づくAIと調査経路の選択 | あり | あり | あり | 9 | 長文の複数h3セクション |
 | /knowledge-context/human-and-ai-documentation/ | 単一の正本から設計する人向け資料とAI向け資料 | あり | あり | あり | 23 | 主要見出しが複数 |
 | /knowledge-context/prompt-failure-modes/ | プロンプト設計の失敗モード | あり | あり | あり | 22 | 主要見出しが複数 |
