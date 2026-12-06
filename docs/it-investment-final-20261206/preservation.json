@@ -1,0 +1,96 @@
+{
+  "base": "cfd4dfb170a939c792b4545508694be54fff45a2",
+  "metadataPreserved": true,
+  "npvFormulaAndConditionsIdentical": true,
+  "oldAnchorsPreserved": [
+    {
+      "id": "aiの進化によって投資すべき能力が変わる",
+      "text": "AIの進化によって、投資すべき能力が変わる"
+    },
+    {
+      "id": "ai技術の陳腐化と投資回収",
+      "text": "AI技術の陳腐化と投資回収"
+    },
+    {
+      "id": "動く期間と維持する合理性がある期間を分ける",
+      "text": "動く期間と、維持する合理性がある期間を分ける"
+    },
+    {
+      "id": "tcoは作った後まで含める",
+      "text": "TCOは、作った後まで含める"
+    },
+    {
+      "id": "要件定義書を得ることと要件定義能力を得ることは違う",
+      "text": "要件定義書を得ることと、要件定義能力を得ることは違う"
+    },
+    {
+      "id": "fdeへの投資によって企業に何が残るのか",
+      "text": "FDEへの投資によって企業に何が残るのか"
+    },
+    {
+      "id": "現業を理解する社員をストラテジストへ育成する",
+      "text": "現業を理解する社員をストラテジストへ育成する"
+    },
+    {
+      "id": "人材育成を成立させる組織設計",
+      "text": "人材育成を成立させる組織設計"
+    },
+    {
+      "id": "fdeを活用することとfdeに依存することは違う",
+      "text": "FDEを活用することと、FDEに依存することは違う"
+    },
+    {
+      "id": "システムへの投資と組織能力への投資",
+      "text": "システムへの投資と組織能力への投資"
+    },
+    {
+      "id": "it投資の判断チェック",
+      "text": "IT投資の判断チェック"
+    },
+    {
+      "id": "まとめ",
+      "text": "まとめ"
+    },
+    {
+      "id": "参考資料",
+      "text": "参考資料"
+    }
+  ],
+  "retainedAssetsByteIdentical": [
+    "/diagrams/editorial/it-investment-judgment-wide-light.svg",
+    "/diagrams/editorial/it-investment-judgment-wide-dark.svg",
+    "/diagrams/editorial/it-investment-judgment-narrow-light.svg",
+    "/diagrams/editorial/it-investment-judgment-narrow-dark.svg",
+    "/diagrams/editorial/it-investment-lifetime-wide-light.svg",
+    "/diagrams/editorial/it-investment-lifetime-wide-dark.svg",
+    "/diagrams/editorial/it-investment-lifetime-narrow-light.svg",
+    "/diagrams/editorial/it-investment-lifetime-narrow-dark.svg",
+    "/diagrams/editorial/it-investment-handover-wide-light.svg",
+    "/diagrams/editorial/it-investment-handover-wide-dark.svg",
+    "/diagrams/editorial/it-investment-handover-narrow-light.svg",
+    "/diagrams/editorial/it-investment-handover-narrow-dark.svg",
+    "/diagrams/editorial/it-investment-capability-wide-light.svg",
+    "/diagrams/editorial/it-investment-capability-wide-dark.svg",
+    "/diagrams/editorial/it-investment-capability-narrow-light.svg",
+    "/diagrams/editorial/it-investment-capability-narrow-dark.svg",
+    "/diagrams/editorial/it-investment-cycle-wide-light.svg",
+    "/diagrams/editorial/it-investment-cycle-wide-dark.svg",
+    "/diagrams/editorial/it-investment-cycle-narrow-light.svg",
+    "/diagrams/editorial/it-investment-cycle-narrow-dark.svg",
+    "/diagrams/editorial/it-investment-decision-wide-light.svg",
+    "/diagrams/editorial/it-investment-decision-wide-dark.svg",
+    "/diagrams/editorial/it-investment-decision-narrow-light.svg",
+    "/diagrams/editorial/it-investment-decision-narrow-dark.svg"
+  ],
+  "otherManuscriptsUnchanged": true,
+  "publicSitemapAndBookmarksIdentical": true,
+  "notInPublicDiscoveryOrCache": true,
+  "stats": {
+    "rawHtmlBytes": 117976,
+    "gzipHtmlBytes": 27876,
+    "staticDom": 1089,
+    "figures": 12,
+    "svgFiles": 48,
+    "svgBytes": 146496
+  }
+}

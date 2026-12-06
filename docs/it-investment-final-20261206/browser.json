@@ -1,0 +1,1850 @@
+{
+  "url": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-final-20261206-r2/",
+  "method": "Windows Edge Chromium headless; viewport emulation, not physical Android or iOS",
+  "analyticsBlocked": true,
+  "rows": [
+    {
+      "width": 1440,
+      "theme": "light",
+      "metrics": {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "dom": 1109,
+        "h1": "AI時代のIT投資戦略 ― 企業が蓄積すべきは技術ではなく判断力である",
+        "headings": [
+          "AIの進化によって、投資すべき能力が変わる",
+          "AI技術の陳腐化と投資回収",
+          "要件定義書を得ることと、要件定義能力を得ることは違う",
+          "FDEへの投資によって企業に何が残るのか",
+          "社内FDEを設置すれば解決するのか",
+          "三つの組織モデルを、判断能力が残る場所から比較する",
+          "現業を理解する社員をストラテジストへ育成する",
+          "現業主体の改革にも、弱点がある",
+          "現業主体と横断的専門支援を両立する",
+          "人材育成を成立させる組織設計",
+          "システムへの投資と組織能力への投資",
+          "IT投資の判断チェック",
+          "まとめ",
+          "参考資料"
+        ],
+        "figures": [
+          {
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-judgment-wide-light.svg",
+            "complete": true,
+            "width": 680,
+            "height": 300
+          },
+          {
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-lifetime-wide-light.svg",
+            "complete": true,
+            "width": 680,
+            "height": 490
+          },
+          {
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-handover-wide-light.svg",
+            "complete": true,
+            "width": 680,
+            "height": 310
+          },
+          {
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-internalization-wide-light.svg",
+            "complete": true,
+            "width": 680,
+            "height": 295
+          },
+          {
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-knowledge-boundaries-wide-light.svg",
+            "complete": true,
+            "width": 680,
+            "height": 360
+          },
+          {
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-analysis-wide-light.svg",
+            "complete": true,
+            "width": 680,
+            "height": 495
+          },
+          {
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-models-wide-light.svg",
+            "complete": true,
+            "width": 680,
+            "height": 430
+          },
+          {
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-capability-wide-light.svg",
+            "complete": true,
+            "width": 680,
+            "height": 330
+          },
+          {
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-local-optimum-wide-light.svg",
+            "complete": true,
+            "width": 680,
+            "height": 290
+          },
+          {
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-boundary-wide-light.svg",
+            "complete": true,
+            "width": 680,
+            "height": 425
+          },
+          {
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-cycle-wide-light.svg",
+            "complete": true,
+            "width": 680,
+            "height": 290
+          },
+          {
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-decision-wide-light.svg",
+            "complete": true,
+            "width": 680,
+            "height": 560
+          }
+        ],
+        "math": 8,
+        "theme": "light",
+        "load": [
+          {
+            "responseEnd": 34,
+            "domContentLoaded": 473.19999999552965,
+            "duration": 478.59999999403954
+          }
+        ],
+        "resources": [
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/navigation-utilities.DmnuQs4B.css",
+            "transferSize": 1715,
+            "encodedBodySize": 1415
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/diagrams/editorial/figures.css",
+            "transferSize": 1292,
+            "encodedBodySize": 992
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/Site.BbiQOotV.css",
+            "transferSize": 102450,
+            "encodedBodySize": 102150
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/MarkdownBody.D8FYkRbV.css",
+            "transferSize": 9034,
+            "encodedBodySize": 8734
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/icons/staging/favicon.svg",
+            "transferSize": 1467,
+            "encodedBodySize": 1167
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/GlobalSearch.astro_astro_type_script_index_0_lang.C9jcItiF.js",
+            "transferSize": 21640,
+            "encodedBodySize": 21340
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/BookmarkPanel.astro_astro_type_script_index_0_lang.Dm3G1p3U.js",
+            "transferSize": 11564,
+            "encodedBodySize": 11264
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/reference-search.Blxn2agk.css",
+            "transferSize": 4109,
+            "encodedBodySize": 3809
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/ReferenceSearch.astro_astro_type_script_index_0_lang.DtZttqXE.js",
+            "transferSize": 11321,
+            "encodedBodySize": 11021
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/ReferencePanel.astro_astro_type_script_index_0_lang.rvrcY0Fn.js",
+            "transferSize": 9734,
+            "encodedBodySize": 9434
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/KaTeX_Math-Italic.t53AETM-.woff2",
+            "transferSize": 16740,
+            "encodedBodySize": 16440
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/KaTeX_Main-Regular.B22Nviop.woff2",
+            "transferSize": 26572,
+            "encodedBodySize": 26272
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/KaTeX_Size2-Regular.Dy4dx90m.woff2",
+            "transferSize": 5508,
+            "encodedBodySize": 5208
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-final-20261206-r2/assets/it-investment-judgment-wide-light.svg",
+            "transferSize": 2640,
+            "encodedBodySize": 2340
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/reference-panel.B9f96ONl.js",
+            "transferSize": 1525,
+            "encodedBodySize": 1225
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/favicon.ico",
+            "transferSize": 0,
+            "encodedBodySize": 0
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/icons/staging/favicon.svg",
+            "transferSize": 1467,
+            "encodedBodySize": 1167
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-final-20261206-r2/assets/it-investment-lifetime-wide-light.svg",
+            "transferSize": 3556,
+            "encodedBodySize": 3256
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-final-20261206-r2/assets/it-investment-internalization-wide-light.svg",
+            "transferSize": 3025,
+            "encodedBodySize": 2725
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-final-20261206-r2/assets/it-investment-handover-wide-light.svg",
+            "transferSize": 2967,
+            "encodedBodySize": 2667
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-final-20261206-r2/assets/it-investment-knowledge-boundaries-wide-light.svg",
+            "transferSize": 3740,
+            "encodedBodySize": 3440
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-final-20261206-r2/assets/it-investment-analysis-wide-light.svg",
+            "transferSize": 4339,
+            "encodedBodySize": 4039
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-final-20261206-r2/assets/it-investment-models-wide-light.svg",
+            "transferSize": 5273,
+            "encodedBodySize": 4973
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-final-20261206-r2/assets/it-investment-capability-wide-light.svg",
+            "transferSize": 2808,
+            "encodedBodySize": 2508
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-final-20261206-r2/assets/it-investment-local-optimum-wide-light.svg",
+            "transferSize": 2804,
+            "encodedBodySize": 2504
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-final-20261206-r2/assets/it-investment-boundary-wide-light.svg",
+            "transferSize": 3538,
+            "encodedBodySize": 3238
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-final-20261206-r2/assets/it-investment-cycle-wide-light.svg",
+            "transferSize": 2685,
+            "encodedBodySize": 2385
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-final-20261206-r2/assets/it-investment-decision-wide-light.svg",
+            "transferSize": 4371,
+            "encodedBodySize": 4071
+          }
+        ]
+      },
+      "panelMetrics": {
+        "documentWidth": 1440,
+        "width": 1440,
+        "visibleFigures": [
+          {
+            "width": 680,
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-judgment-wide-light.svg"
+          },
+          {
+            "width": 680,
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-lifetime-wide-light.svg"
+          },
+          {
+            "width": 680,
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-handover-wide-light.svg"
+          },
+          {
+            "width": 680,
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-internalization-wide-light.svg"
+          },
+          {
+            "width": 680,
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-knowledge-boundaries-wide-light.svg"
+          },
+          {
+            "width": 680,
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-analysis-wide-light.svg"
+          },
+          {
+            "width": 680,
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-models-wide-light.svg"
+          },
+          {
+            "width": 680,
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-capability-wide-light.svg"
+          },
+          {
+            "width": 680,
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-local-optimum-wide-light.svg"
+          },
+          {
+            "width": 680,
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-boundary-wide-light.svg"
+          },
+          {
+            "width": 680,
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-cycle-wide-light.svg"
+          },
+          {
+            "width": 680,
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-decision-wide-light.svg"
+          }
+        ]
+      },
+      "errors": [],
+      "bad": []
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "metrics": {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "dom": 1109,
+        "h1": "AI時代のIT投資戦略 ― 企業が蓄積すべきは技術ではなく判断力である",
+        "headings": [
+          "AIの進化によって、投資すべき能力が変わる",
+          "AI技術の陳腐化と投資回収",
+          "要件定義書を得ることと、要件定義能力を得ることは違う",
+          "FDEへの投資によって企業に何が残るのか",
+          "社内FDEを設置すれば解決するのか",
+          "三つの組織モデルを、判断能力が残る場所から比較する",
+          "現業を理解する社員をストラテジストへ育成する",
+          "現業主体の改革にも、弱点がある",
+          "現業主体と横断的専門支援を両立する",
+          "人材育成を成立させる組織設計",
+          "システムへの投資と組織能力への投資",
+          "IT投資の判断チェック",
+          "まとめ",
+          "参考資料"
+        ],
+        "figures": [
+          {
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-judgment-wide-dark.svg",
+            "complete": true,
+            "width": 680,
+            "height": 300
+          },
+          {
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-lifetime-wide-dark.svg",
+            "complete": true,
+            "width": 680,
+            "height": 490
+          },
+          {
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-handover-wide-dark.svg",
+            "complete": true,
+            "width": 680,
+            "height": 310
+          },
+          {
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-internalization-wide-dark.svg",
+            "complete": true,
+            "width": 680,
+            "height": 295
+          },
+          {
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-knowledge-boundaries-wide-dark.svg",
+            "complete": true,
+            "width": 680,
+            "height": 360
+          },
+          {
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-analysis-wide-dark.svg",
+            "complete": true,
+            "width": 680,
+            "height": 495
+          },
+          {
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-models-wide-dark.svg",
+            "complete": true,
+            "width": 680,
+            "height": 430
+          },
+          {
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-capability-wide-dark.svg",
+            "complete": true,
+            "width": 680,
+            "height": 330
+          },
+          {
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-local-optimum-wide-dark.svg",
+            "complete": true,
+            "width": 680,
+            "height": 290
+          },
+          {
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-boundary-wide-dark.svg",
+            "complete": true,
+            "width": 680,
+            "height": 425
+          },
+          {
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-cycle-wide-dark.svg",
+            "complete": true,
+            "width": 680,
+            "height": 290
+          },
+          {
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-decision-wide-dark.svg",
+            "complete": true,
+            "width": 680,
+            "height": 560
+          }
+        ],
+        "math": 8,
+        "theme": "dark",
+        "load": [
+          {
+            "responseEnd": 9.5,
+            "domContentLoaded": 415.19999999552965,
+            "duration": 422.29999999701977
+          }
+        ],
+        "resources": [
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/navigation-utilities.DmnuQs4B.css",
+            "transferSize": 1715,
+            "encodedBodySize": 1415
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/diagrams/editorial/figures.css",
+            "transferSize": 1292,
+            "encodedBodySize": 992
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/Site.BbiQOotV.css",
+            "transferSize": 102450,
+            "encodedBodySize": 102150
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/MarkdownBody.D8FYkRbV.css",
+            "transferSize": 9034,
+            "encodedBodySize": 8734
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/icons/staging/favicon.svg",
+            "transferSize": 1467,
+            "encodedBodySize": 1167
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/GlobalSearch.astro_astro_type_script_index_0_lang.C9jcItiF.js",
+            "transferSize": 21640,
+            "encodedBodySize": 21340
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/BookmarkPanel.astro_astro_type_script_index_0_lang.Dm3G1p3U.js",
+            "transferSize": 11564,
+            "encodedBodySize": 11264
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/reference-search.Blxn2agk.css",
+            "transferSize": 4109,
+            "encodedBodySize": 3809
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/ReferencePanel.astro_astro_type_script_index_0_lang.rvrcY0Fn.js",
+            "transferSize": 9734,
+            "encodedBodySize": 9434
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/ReferenceSearch.astro_astro_type_script_index_0_lang.DtZttqXE.js",
+            "transferSize": 11321,
+            "encodedBodySize": 11021
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/reference-panel.B9f96ONl.js",
+            "transferSize": 1525,
+            "encodedBodySize": 1225
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/KaTeX_Math-Italic.t53AETM-.woff2",
+            "transferSize": 16740,
+            "encodedBodySize": 16440
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/KaTeX_Main-Regular.B22Nviop.woff2",
+            "transferSize": 26572,
+            "encodedBodySize": 26272
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/KaTeX_Size2-Regular.Dy4dx90m.woff2",
+            "transferSize": 5508,
+            "encodedBodySize": 5208
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-final-20261206-r2/assets/it-investment-judgment-wide-dark.svg",
+            "transferSize": 2640,
+            "encodedBodySize": 2340
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/favicon.ico",
+            "transferSize": 0,
+            "encodedBodySize": 0
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/icons/staging/favicon.svg",
+            "transferSize": 1467,
+            "encodedBodySize": 1167
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-final-20261206-r2/assets/it-investment-lifetime-wide-dark.svg",
+            "transferSize": 3556,
+            "encodedBodySize": 3256
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-final-20261206-r2/assets/it-investment-handover-wide-dark.svg",
+            "transferSize": 2967,
+            "encodedBodySize": 2667
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-final-20261206-r2/assets/it-investment-internalization-wide-dark.svg",
+            "transferSize": 3025,
+            "encodedBodySize": 2725
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-final-20261206-r2/assets/it-investment-knowledge-boundaries-wide-dark.svg",
+            "transferSize": 3740,
+            "encodedBodySize": 3440
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-final-20261206-r2/assets/it-investment-analysis-wide-dark.svg",
+            "transferSize": 4339,
+            "encodedBodySize": 4039
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-final-20261206-r2/assets/it-investment-models-wide-dark.svg",
+            "transferSize": 5273,
+            "encodedBodySize": 4973
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-final-20261206-r2/assets/it-investment-capability-wide-dark.svg",
+            "transferSize": 2808,
+            "encodedBodySize": 2508
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-final-20261206-r2/assets/it-investment-local-optimum-wide-dark.svg",
+            "transferSize": 2804,
+            "encodedBodySize": 2504
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-final-20261206-r2/assets/it-investment-boundary-wide-dark.svg",
+            "transferSize": 3538,
+            "encodedBodySize": 3238
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-final-20261206-r2/assets/it-investment-cycle-wide-dark.svg",
+            "transferSize": 2685,
+            "encodedBodySize": 2385
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-final-20261206-r2/assets/it-investment-decision-wide-dark.svg",
+            "transferSize": 4371,
+            "encodedBodySize": 4071
+          }
+        ]
+      },
+      "panelMetrics": {
+        "documentWidth": 1440,
+        "width": 1440,
+        "visibleFigures": [
+          {
+            "width": 680,
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-judgment-wide-dark.svg"
+          },
+          {
+            "width": 680,
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-lifetime-wide-dark.svg"
+          },
+          {
+            "width": 680,
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-handover-wide-dark.svg"
+          },
+          {
+            "width": 680,
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-internalization-wide-dark.svg"
+          },
+          {
+            "width": 680,
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-knowledge-boundaries-wide-dark.svg"
+          },
+          {
+            "width": 680,
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-analysis-wide-dark.svg"
+          },
+          {
+            "width": 680,
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-models-wide-dark.svg"
+          },
+          {
+            "width": 680,
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-capability-wide-dark.svg"
+          },
+          {
+            "width": 680,
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-local-optimum-wide-dark.svg"
+          },
+          {
+            "width": 680,
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-boundary-wide-dark.svg"
+          },
+          {
+            "width": 680,
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-cycle-wide-dark.svg"
+          },
+          {
+            "width": 680,
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-decision-wide-dark.svg"
+          }
+        ]
+      },
+      "errors": [],
+      "bad": []
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "metrics": {
+        "width": 390,
+        "scrollWidth": 390,
+        "dom": 1109,
+        "h1": "AI時代のIT投資戦略 ― 企業が蓄積すべきは技術ではなく判断力である",
+        "headings": [
+          "AIの進化によって、投資すべき能力が変わる",
+          "AI技術の陳腐化と投資回収",
+          "要件定義書を得ることと、要件定義能力を得ることは違う",
+          "FDEへの投資によって企業に何が残るのか",
+          "社内FDEを設置すれば解決するのか",
+          "三つの組織モデルを、判断能力が残る場所から比較する",
+          "現業を理解する社員をストラテジストへ育成する",
+          "現業主体の改革にも、弱点がある",
+          "現業主体と横断的専門支援を両立する",
+          "人材育成を成立させる組織設計",
+          "システムへの投資と組織能力への投資",
+          "IT投資の判断チェック",
+          "まとめ",
+          "参考資料"
+        ],
+        "figures": [
+          {
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-judgment-narrow-light.svg",
+            "complete": true,
+            "width": 280,
+            "height": 460
+          },
+          {
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-lifetime-narrow-light.svg",
+            "complete": true,
+            "width": 280,
+            "height": 740
+          },
+          {
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-handover-narrow-light.svg",
+            "complete": true,
+            "width": 280,
+            "height": 460
+          },
+          {
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-internalization-narrow-light.svg",
+            "complete": true,
+            "width": 280,
+            "height": 450
+          },
+          {
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-knowledge-boundaries-narrow-light.svg",
+            "complete": true,
+            "width": 280,
+            "height": 595
+          },
+          {
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-analysis-narrow-light.svg",
+            "complete": true,
+            "width": 280,
+            "height": 815
+          },
+          {
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-models-narrow-light.svg",
+            "complete": true,
+            "width": 280,
+            "height": 735
+          },
+          {
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-capability-narrow-light.svg",
+            "complete": true,
+            "width": 280,
+            "height": 430
+          },
+          {
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-local-optimum-narrow-light.svg",
+            "complete": true,
+            "width": 280,
+            "height": 375
+          },
+          {
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-boundary-narrow-light.svg",
+            "complete": true,
+            "width": 280,
+            "height": 565
+          },
+          {
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-cycle-narrow-light.svg",
+            "complete": true,
+            "width": 280,
+            "height": 450
+          },
+          {
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-decision-narrow-light.svg",
+            "complete": true,
+            "width": 280,
+            "height": 725
+          }
+        ],
+        "math": 8,
+        "theme": "light",
+        "load": [
+          {
+            "responseEnd": 12.100000001490116,
+            "domContentLoaded": 338.20000000298023,
+            "duration": 365.20000000298023
+          }
+        ],
+        "resources": [
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/navigation-utilities.DmnuQs4B.css",
+            "transferSize": 1715,
+            "encodedBodySize": 1415
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/Site.BbiQOotV.css",
+            "transferSize": 102450,
+            "encodedBodySize": 102150
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/diagrams/editorial/figures.css",
+            "transferSize": 1292,
+            "encodedBodySize": 992
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/MarkdownBody.D8FYkRbV.css",
+            "transferSize": 9034,
+            "encodedBodySize": 8734
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/icons/staging/favicon.svg",
+            "transferSize": 1467,
+            "encodedBodySize": 1167
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/reference-search.Blxn2agk.css",
+            "transferSize": 4109,
+            "encodedBodySize": 3809
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/BookmarkPanel.astro_astro_type_script_index_0_lang.Dm3G1p3U.js",
+            "transferSize": 11564,
+            "encodedBodySize": 11264
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/GlobalSearch.astro_astro_type_script_index_0_lang.C9jcItiF.js",
+            "transferSize": 21640,
+            "encodedBodySize": 21340
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/ReferenceSearch.astro_astro_type_script_index_0_lang.DtZttqXE.js",
+            "transferSize": 11321,
+            "encodedBodySize": 11021
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/ReferencePanel.astro_astro_type_script_index_0_lang.rvrcY0Fn.js",
+            "transferSize": 9734,
+            "encodedBodySize": 9434
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/reference-panel.B9f96ONl.js",
+            "transferSize": 1525,
+            "encodedBodySize": 1225
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/KaTeX_Math-Italic.t53AETM-.woff2",
+            "transferSize": 16740,
+            "encodedBodySize": 16440
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/KaTeX_Main-Regular.B22Nviop.woff2",
+            "transferSize": 26572,
+            "encodedBodySize": 26272
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/KaTeX_Size2-Regular.Dy4dx90m.woff2",
+            "transferSize": 5508,
+            "encodedBodySize": 5208
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-final-20261206-r2/assets/it-investment-judgment-narrow-light.svg",
+            "transferSize": 2738,
+            "encodedBodySize": 2438
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/favicon.ico",
+            "transferSize": 0,
+            "encodedBodySize": 0
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/icons/staging/favicon.svg",
+            "transferSize": 1467,
+            "encodedBodySize": 1167
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-final-20261206-r2/assets/it-investment-lifetime-narrow-light.svg",
+            "transferSize": 3477,
+            "encodedBodySize": 3177
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-final-20261206-r2/assets/it-investment-handover-narrow-light.svg",
+            "transferSize": 2859,
+            "encodedBodySize": 2559
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-final-20261206-r2/assets/it-investment-internalization-narrow-light.svg",
+            "transferSize": 2819,
+            "encodedBodySize": 2519
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-final-20261206-r2/assets/it-investment-knowledge-boundaries-narrow-light.svg",
+            "transferSize": 3461,
+            "encodedBodySize": 3161
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-final-20261206-r2/assets/it-investment-analysis-narrow-light.svg",
+            "transferSize": 4083,
+            "encodedBodySize": 3783
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-final-20261206-r2/assets/it-investment-models-narrow-light.svg",
+            "transferSize": 4436,
+            "encodedBodySize": 4136
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-final-20261206-r2/assets/it-investment-capability-narrow-light.svg",
+            "transferSize": 2606,
+            "encodedBodySize": 2306
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-final-20261206-r2/assets/it-investment-local-optimum-narrow-light.svg",
+            "transferSize": 2455,
+            "encodedBodySize": 2155
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-final-20261206-r2/assets/it-investment-boundary-narrow-light.svg",
+            "transferSize": 3627,
+            "encodedBodySize": 3327
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-final-20261206-r2/assets/it-investment-cycle-narrow-light.svg",
+            "transferSize": 2867,
+            "encodedBodySize": 2567
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-final-20261206-r2/assets/it-investment-decision-narrow-light.svg",
+            "transferSize": 3274,
+            "encodedBodySize": 2974
+          }
+        ]
+      },
+      "panelMetrics": {
+        "documentWidth": 390,
+        "width": 390,
+        "visibleFigures": [
+          {
+            "width": 280,
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-judgment-narrow-light.svg"
+          },
+          {
+            "width": 280,
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-lifetime-narrow-light.svg"
+          },
+          {
+            "width": 280,
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-handover-narrow-light.svg"
+          },
+          {
+            "width": 280,
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-internalization-narrow-light.svg"
+          },
+          {
+            "width": 280,
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-knowledge-boundaries-narrow-light.svg"
+          },
+          {
+            "width": 280,
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-analysis-narrow-light.svg"
+          },
+          {
+            "width": 280,
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-models-narrow-light.svg"
+          },
+          {
+            "width": 280,
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-capability-narrow-light.svg"
+          },
+          {
+            "width": 280,
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-local-optimum-narrow-light.svg"
+          },
+          {
+            "width": 280,
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-boundary-narrow-light.svg"
+          },
+          {
+            "width": 280,
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-cycle-narrow-light.svg"
+          },
+          {
+            "width": 280,
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-decision-narrow-light.svg"
+          }
+        ]
+      },
+      "errors": [],
+      "bad": []
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "metrics": {
+        "width": 390,
+        "scrollWidth": 390,
+        "dom": 1109,
+        "h1": "AI時代のIT投資戦略 ― 企業が蓄積すべきは技術ではなく判断力である",
+        "headings": [
+          "AIの進化によって、投資すべき能力が変わる",
+          "AI技術の陳腐化と投資回収",
+          "要件定義書を得ることと、要件定義能力を得ることは違う",
+          "FDEへの投資によって企業に何が残るのか",
+          "社内FDEを設置すれば解決するのか",
+          "三つの組織モデルを、判断能力が残る場所から比較する",
+          "現業を理解する社員をストラテジストへ育成する",
+          "現業主体の改革にも、弱点がある",
+          "現業主体と横断的専門支援を両立する",
+          "人材育成を成立させる組織設計",
+          "システムへの投資と組織能力への投資",
+          "IT投資の判断チェック",
+          "まとめ",
+          "参考資料"
+        ],
+        "figures": [
+          {
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-judgment-narrow-dark.svg",
+            "complete": true,
+            "width": 280,
+            "height": 460
+          },
+          {
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-lifetime-narrow-dark.svg",
+            "complete": true,
+            "width": 280,
+            "height": 740
+          },
+          {
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-handover-narrow-dark.svg",
+            "complete": true,
+            "width": 280,
+            "height": 460
+          },
+          {
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-internalization-narrow-dark.svg",
+            "complete": true,
+            "width": 280,
+            "height": 450
+          },
+          {
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-knowledge-boundaries-narrow-dark.svg",
+            "complete": true,
+            "width": 280,
+            "height": 595
+          },
+          {
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-analysis-narrow-dark.svg",
+            "complete": true,
+            "width": 280,
+            "height": 815
+          },
+          {
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-models-narrow-dark.svg",
+            "complete": true,
+            "width": 280,
+            "height": 735
+          },
+          {
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-capability-narrow-dark.svg",
+            "complete": true,
+            "width": 280,
+            "height": 430
+          },
+          {
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-local-optimum-narrow-dark.svg",
+            "complete": true,
+            "width": 280,
+            "height": 375
+          },
+          {
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-boundary-narrow-dark.svg",
+            "complete": true,
+            "width": 280,
+            "height": 565
+          },
+          {
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-cycle-narrow-dark.svg",
+            "complete": true,
+            "width": 280,
+            "height": 450
+          },
+          {
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-decision-narrow-dark.svg",
+            "complete": true,
+            "width": 280,
+            "height": 725
+          }
+        ],
+        "math": 8,
+        "theme": "dark",
+        "load": [
+          {
+            "responseEnd": 10.5,
+            "domContentLoaded": 313.29999999701977,
+            "duration": 336.29999999701977
+          }
+        ],
+        "resources": [
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/navigation-utilities.DmnuQs4B.css",
+            "transferSize": 1715,
+            "encodedBodySize": 1415
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/diagrams/editorial/figures.css",
+            "transferSize": 1292,
+            "encodedBodySize": 992
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/Site.BbiQOotV.css",
+            "transferSize": 102450,
+            "encodedBodySize": 102150
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/MarkdownBody.D8FYkRbV.css",
+            "transferSize": 9034,
+            "encodedBodySize": 8734
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/icons/staging/favicon.svg",
+            "transferSize": 1467,
+            "encodedBodySize": 1167
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/reference-search.Blxn2agk.css",
+            "transferSize": 4109,
+            "encodedBodySize": 3809
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/BookmarkPanel.astro_astro_type_script_index_0_lang.Dm3G1p3U.js",
+            "transferSize": 11564,
+            "encodedBodySize": 11264
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/ReferenceSearch.astro_astro_type_script_index_0_lang.DtZttqXE.js",
+            "transferSize": 11321,
+            "encodedBodySize": 11021
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/GlobalSearch.astro_astro_type_script_index_0_lang.C9jcItiF.js",
+            "transferSize": 21640,
+            "encodedBodySize": 21340
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/ReferencePanel.astro_astro_type_script_index_0_lang.rvrcY0Fn.js",
+            "transferSize": 9734,
+            "encodedBodySize": 9434
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/reference-panel.B9f96ONl.js",
+            "transferSize": 1525,
+            "encodedBodySize": 1225
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/KaTeX_Math-Italic.t53AETM-.woff2",
+            "transferSize": 16740,
+            "encodedBodySize": 16440
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/KaTeX_Main-Regular.B22Nviop.woff2",
+            "transferSize": 26572,
+            "encodedBodySize": 26272
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/KaTeX_Size2-Regular.Dy4dx90m.woff2",
+            "transferSize": 5508,
+            "encodedBodySize": 5208
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-final-20261206-r2/assets/it-investment-judgment-narrow-dark.svg",
+            "transferSize": 2738,
+            "encodedBodySize": 2438
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/favicon.ico",
+            "transferSize": 0,
+            "encodedBodySize": 0
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/icons/staging/favicon.svg",
+            "transferSize": 1467,
+            "encodedBodySize": 1167
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-final-20261206-r2/assets/it-investment-lifetime-narrow-dark.svg",
+            "transferSize": 3477,
+            "encodedBodySize": 3177
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-final-20261206-r2/assets/it-investment-handover-narrow-dark.svg",
+            "transferSize": 2859,
+            "encodedBodySize": 2559
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-final-20261206-r2/assets/it-investment-internalization-narrow-dark.svg",
+            "transferSize": 2819,
+            "encodedBodySize": 2519
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-final-20261206-r2/assets/it-investment-knowledge-boundaries-narrow-dark.svg",
+            "transferSize": 3461,
+            "encodedBodySize": 3161
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-final-20261206-r2/assets/it-investment-analysis-narrow-dark.svg",
+            "transferSize": 4083,
+            "encodedBodySize": 3783
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-final-20261206-r2/assets/it-investment-models-narrow-dark.svg",
+            "transferSize": 4436,
+            "encodedBodySize": 4136
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-final-20261206-r2/assets/it-investment-capability-narrow-dark.svg",
+            "transferSize": 2606,
+            "encodedBodySize": 2306
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-final-20261206-r2/assets/it-investment-local-optimum-narrow-dark.svg",
+            "transferSize": 2455,
+            "encodedBodySize": 2155
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-final-20261206-r2/assets/it-investment-boundary-narrow-dark.svg",
+            "transferSize": 3627,
+            "encodedBodySize": 3327
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-final-20261206-r2/assets/it-investment-cycle-narrow-dark.svg",
+            "transferSize": 2867,
+            "encodedBodySize": 2567
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-final-20261206-r2/assets/it-investment-decision-narrow-dark.svg",
+            "transferSize": 3274,
+            "encodedBodySize": 2974
+          }
+        ]
+      },
+      "panelMetrics": {
+        "documentWidth": 390,
+        "width": 390,
+        "visibleFigures": [
+          {
+            "width": 280,
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-judgment-narrow-dark.svg"
+          },
+          {
+            "width": 280,
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-lifetime-narrow-dark.svg"
+          },
+          {
+            "width": 280,
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-handover-narrow-dark.svg"
+          },
+          {
+            "width": 280,
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-internalization-narrow-dark.svg"
+          },
+          {
+            "width": 280,
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-knowledge-boundaries-narrow-dark.svg"
+          },
+          {
+            "width": 280,
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-analysis-narrow-dark.svg"
+          },
+          {
+            "width": 280,
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-models-narrow-dark.svg"
+          },
+          {
+            "width": 280,
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-capability-narrow-dark.svg"
+          },
+          {
+            "width": 280,
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-local-optimum-narrow-dark.svg"
+          },
+          {
+            "width": 280,
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-boundary-narrow-dark.svg"
+          },
+          {
+            "width": 280,
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-cycle-narrow-dark.svg"
+          },
+          {
+            "width": 280,
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-decision-narrow-dark.svg"
+          }
+        ]
+      },
+      "errors": [],
+      "bad": []
+    },
+    {
+      "width": 320,
+      "theme": "light",
+      "metrics": {
+        "width": 320,
+        "scrollWidth": 320,
+        "dom": 1109,
+        "h1": "AI時代のIT投資戦略 ― 企業が蓄積すべきは技術ではなく判断力である",
+        "headings": [
+          "AIの進化によって、投資すべき能力が変わる",
+          "AI技術の陳腐化と投資回収",
+          "要件定義書を得ることと、要件定義能力を得ることは違う",
+          "FDEへの投資によって企業に何が残るのか",
+          "社内FDEを設置すれば解決するのか",
+          "三つの組織モデルを、判断能力が残る場所から比較する",
+          "現業を理解する社員をストラテジストへ育成する",
+          "現業主体の改革にも、弱点がある",
+          "現業主体と横断的専門支援を両立する",
+          "人材育成を成立させる組織設計",
+          "システムへの投資と組織能力への投資",
+          "IT投資の判断チェック",
+          "まとめ",
+          "参考資料"
+        ],
+        "figures": [
+          {
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-judgment-narrow-light.svg",
+            "complete": true,
+            "width": 280,
+            "height": 460
+          },
+          {
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-lifetime-narrow-light.svg",
+            "complete": true,
+            "width": 280,
+            "height": 740
+          },
+          {
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-handover-narrow-light.svg",
+            "complete": true,
+            "width": 280,
+            "height": 460
+          },
+          {
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-internalization-narrow-light.svg",
+            "complete": true,
+            "width": 280,
+            "height": 450
+          },
+          {
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-knowledge-boundaries-narrow-light.svg",
+            "complete": true,
+            "width": 280,
+            "height": 595
+          },
+          {
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-analysis-narrow-light.svg",
+            "complete": true,
+            "width": 280,
+            "height": 815
+          },
+          {
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-models-narrow-light.svg",
+            "complete": true,
+            "width": 280,
+            "height": 735
+          },
+          {
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-capability-narrow-light.svg",
+            "complete": true,
+            "width": 280,
+            "height": 430
+          },
+          {
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-local-optimum-narrow-light.svg",
+            "complete": true,
+            "width": 280,
+            "height": 375
+          },
+          {
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-boundary-narrow-light.svg",
+            "complete": true,
+            "width": 280,
+            "height": 565
+          },
+          {
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-cycle-narrow-light.svg",
+            "complete": true,
+            "width": 280,
+            "height": 450
+          },
+          {
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-decision-narrow-light.svg",
+            "complete": true,
+            "width": 280,
+            "height": 725
+          }
+        ],
+        "math": 8,
+        "theme": "light",
+        "load": [
+          {
+            "responseEnd": 9.600000001490116,
+            "domContentLoaded": 307,
+            "duration": 329.70000000298023
+          }
+        ],
+        "resources": [
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/navigation-utilities.DmnuQs4B.css",
+            "transferSize": 1715,
+            "encodedBodySize": 1415
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/diagrams/editorial/figures.css",
+            "transferSize": 1292,
+            "encodedBodySize": 992
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/MarkdownBody.D8FYkRbV.css",
+            "transferSize": 9034,
+            "encodedBodySize": 8734
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/Site.BbiQOotV.css",
+            "transferSize": 102450,
+            "encodedBodySize": 102150
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/icons/staging/favicon.svg",
+            "transferSize": 1467,
+            "encodedBodySize": 1167
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/GlobalSearch.astro_astro_type_script_index_0_lang.C9jcItiF.js",
+            "transferSize": 21640,
+            "encodedBodySize": 21340
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/reference-search.Blxn2agk.css",
+            "transferSize": 4109,
+            "encodedBodySize": 3809
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/BookmarkPanel.astro_astro_type_script_index_0_lang.Dm3G1p3U.js",
+            "transferSize": 11564,
+            "encodedBodySize": 11264
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/ReferenceSearch.astro_astro_type_script_index_0_lang.DtZttqXE.js",
+            "transferSize": 11321,
+            "encodedBodySize": 11021
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/ReferencePanel.astro_astro_type_script_index_0_lang.rvrcY0Fn.js",
+            "transferSize": 9734,
+            "encodedBodySize": 9434
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/reference-panel.B9f96ONl.js",
+            "transferSize": 1525,
+            "encodedBodySize": 1225
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/KaTeX_Math-Italic.t53AETM-.woff2",
+            "transferSize": 16740,
+            "encodedBodySize": 16440
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/KaTeX_Main-Regular.B22Nviop.woff2",
+            "transferSize": 26572,
+            "encodedBodySize": 26272
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/KaTeX_Size2-Regular.Dy4dx90m.woff2",
+            "transferSize": 5508,
+            "encodedBodySize": 5208
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-final-20261206-r2/assets/it-investment-judgment-narrow-light.svg",
+            "transferSize": 2738,
+            "encodedBodySize": 2438
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/favicon.ico",
+            "transferSize": 0,
+            "encodedBodySize": 0
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/icons/staging/favicon.svg",
+            "transferSize": 1467,
+            "encodedBodySize": 1167
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-final-20261206-r2/assets/it-investment-lifetime-narrow-light.svg",
+            "transferSize": 3477,
+            "encodedBodySize": 3177
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-final-20261206-r2/assets/it-investment-handover-narrow-light.svg",
+            "transferSize": 2859,
+            "encodedBodySize": 2559
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-final-20261206-r2/assets/it-investment-internalization-narrow-light.svg",
+            "transferSize": 2819,
+            "encodedBodySize": 2519
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-final-20261206-r2/assets/it-investment-knowledge-boundaries-narrow-light.svg",
+            "transferSize": 3461,
+            "encodedBodySize": 3161
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-final-20261206-r2/assets/it-investment-analysis-narrow-light.svg",
+            "transferSize": 4083,
+            "encodedBodySize": 3783
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-final-20261206-r2/assets/it-investment-models-narrow-light.svg",
+            "transferSize": 4436,
+            "encodedBodySize": 4136
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-final-20261206-r2/assets/it-investment-local-optimum-narrow-light.svg",
+            "transferSize": 2455,
+            "encodedBodySize": 2155
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-final-20261206-r2/assets/it-investment-capability-narrow-light.svg",
+            "transferSize": 2606,
+            "encodedBodySize": 2306
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-final-20261206-r2/assets/it-investment-boundary-narrow-light.svg",
+            "transferSize": 3627,
+            "encodedBodySize": 3327
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-final-20261206-r2/assets/it-investment-cycle-narrow-light.svg",
+            "transferSize": 2867,
+            "encodedBodySize": 2567
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-final-20261206-r2/assets/it-investment-decision-narrow-light.svg",
+            "transferSize": 3274,
+            "encodedBodySize": 2974
+          }
+        ]
+      },
+      "panelMetrics": {
+        "documentWidth": 320,
+        "width": 320,
+        "visibleFigures": [
+          {
+            "width": 280,
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-judgment-narrow-light.svg"
+          },
+          {
+            "width": 280,
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-lifetime-narrow-light.svg"
+          },
+          {
+            "width": 280,
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-handover-narrow-light.svg"
+          },
+          {
+            "width": 280,
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-internalization-narrow-light.svg"
+          },
+          {
+            "width": 280,
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-knowledge-boundaries-narrow-light.svg"
+          },
+          {
+            "width": 280,
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-analysis-narrow-light.svg"
+          },
+          {
+            "width": 280,
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-models-narrow-light.svg"
+          },
+          {
+            "width": 280,
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-capability-narrow-light.svg"
+          },
+          {
+            "width": 280,
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-local-optimum-narrow-light.svg"
+          },
+          {
+            "width": 280,
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-boundary-narrow-light.svg"
+          },
+          {
+            "width": 280,
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-cycle-narrow-light.svg"
+          },
+          {
+            "width": 280,
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-decision-narrow-light.svg"
+          }
+        ]
+      },
+      "errors": [],
+      "bad": []
+    },
+    {
+      "width": 320,
+      "theme": "dark",
+      "metrics": {
+        "width": 320,
+        "scrollWidth": 320,
+        "dom": 1109,
+        "h1": "AI時代のIT投資戦略 ― 企業が蓄積すべきは技術ではなく判断力である",
+        "headings": [
+          "AIの進化によって、投資すべき能力が変わる",
+          "AI技術の陳腐化と投資回収",
+          "要件定義書を得ることと、要件定義能力を得ることは違う",
+          "FDEへの投資によって企業に何が残るのか",
+          "社内FDEを設置すれば解決するのか",
+          "三つの組織モデルを、判断能力が残る場所から比較する",
+          "現業を理解する社員をストラテジストへ育成する",
+          "現業主体の改革にも、弱点がある",
+          "現業主体と横断的専門支援を両立する",
+          "人材育成を成立させる組織設計",
+          "システムへの投資と組織能力への投資",
+          "IT投資の判断チェック",
+          "まとめ",
+          "参考資料"
+        ],
+        "figures": [
+          {
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-judgment-narrow-dark.svg",
+            "complete": true,
+            "width": 280,
+            "height": 460
+          },
+          {
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-lifetime-narrow-dark.svg",
+            "complete": true,
+            "width": 280,
+            "height": 740
+          },
+          {
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-handover-narrow-dark.svg",
+            "complete": true,
+            "width": 280,
+            "height": 460
+          },
+          {
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-internalization-narrow-dark.svg",
+            "complete": true,
+            "width": 280,
+            "height": 450
+          },
+          {
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-knowledge-boundaries-narrow-dark.svg",
+            "complete": true,
+            "width": 280,
+            "height": 595
+          },
+          {
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-analysis-narrow-dark.svg",
+            "complete": true,
+            "width": 280,
+            "height": 815
+          },
+          {
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-models-narrow-dark.svg",
+            "complete": true,
+            "width": 280,
+            "height": 735
+          },
+          {
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-capability-narrow-dark.svg",
+            "complete": true,
+            "width": 280,
+            "height": 430
+          },
+          {
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-local-optimum-narrow-dark.svg",
+            "complete": true,
+            "width": 280,
+            "height": 375
+          },
+          {
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-boundary-narrow-dark.svg",
+            "complete": true,
+            "width": 280,
+            "height": 565
+          },
+          {
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-cycle-narrow-dark.svg",
+            "complete": true,
+            "width": 280,
+            "height": 450
+          },
+          {
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-decision-narrow-dark.svg",
+            "complete": true,
+            "width": 280,
+            "height": 725
+          }
+        ],
+        "math": 8,
+        "theme": "dark",
+        "load": [
+          {
+            "responseEnd": 10.100000001490116,
+            "domContentLoaded": 347,
+            "duration": 349.5
+          }
+        ],
+        "resources": [
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/navigation-utilities.DmnuQs4B.css",
+            "transferSize": 1715,
+            "encodedBodySize": 1415
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/diagrams/editorial/figures.css",
+            "transferSize": 1292,
+            "encodedBodySize": 992
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/Site.BbiQOotV.css",
+            "transferSize": 102450,
+            "encodedBodySize": 102150
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/MarkdownBody.D8FYkRbV.css",
+            "transferSize": 9034,
+            "encodedBodySize": 8734
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/icons/staging/favicon.svg",
+            "transferSize": 1467,
+            "encodedBodySize": 1167
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/GlobalSearch.astro_astro_type_script_index_0_lang.C9jcItiF.js",
+            "transferSize": 21640,
+            "encodedBodySize": 21340
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/BookmarkPanel.astro_astro_type_script_index_0_lang.Dm3G1p3U.js",
+            "transferSize": 11564,
+            "encodedBodySize": 11264
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/reference-search.Blxn2agk.css",
+            "transferSize": 4109,
+            "encodedBodySize": 3809
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/ReferenceSearch.astro_astro_type_script_index_0_lang.DtZttqXE.js",
+            "transferSize": 11321,
+            "encodedBodySize": 11021
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/ReferencePanel.astro_astro_type_script_index_0_lang.rvrcY0Fn.js",
+            "transferSize": 9734,
+            "encodedBodySize": 9434
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/reference-panel.B9f96ONl.js",
+            "transferSize": 1525,
+            "encodedBodySize": 1225
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/KaTeX_Math-Italic.t53AETM-.woff2",
+            "transferSize": 16740,
+            "encodedBodySize": 16440
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/KaTeX_Main-Regular.B22Nviop.woff2",
+            "transferSize": 26572,
+            "encodedBodySize": 26272
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/_astro/KaTeX_Size2-Regular.Dy4dx90m.woff2",
+            "transferSize": 5508,
+            "encodedBodySize": 5208
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-final-20261206-r2/assets/it-investment-judgment-narrow-dark.svg",
+            "transferSize": 2738,
+            "encodedBodySize": 2438
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/favicon.ico",
+            "transferSize": 0,
+            "encodedBodySize": 0
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/icons/staging/favicon.svg",
+            "transferSize": 1467,
+            "encodedBodySize": 1167
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-final-20261206-r2/assets/it-investment-lifetime-narrow-dark.svg",
+            "transferSize": 3477,
+            "encodedBodySize": 3177
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-final-20261206-r2/assets/it-investment-handover-narrow-dark.svg",
+            "transferSize": 2859,
+            "encodedBodySize": 2559
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-final-20261206-r2/assets/it-investment-internalization-narrow-dark.svg",
+            "transferSize": 2819,
+            "encodedBodySize": 2519
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-final-20261206-r2/assets/it-investment-knowledge-boundaries-narrow-dark.svg",
+            "transferSize": 3461,
+            "encodedBodySize": 3161
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-final-20261206-r2/assets/it-investment-analysis-narrow-dark.svg",
+            "transferSize": 4083,
+            "encodedBodySize": 3783
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-final-20261206-r2/assets/it-investment-models-narrow-dark.svg",
+            "transferSize": 4436,
+            "encodedBodySize": 4136
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-final-20261206-r2/assets/it-investment-capability-narrow-dark.svg",
+            "transferSize": 2606,
+            "encodedBodySize": 2306
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-final-20261206-r2/assets/it-investment-local-optimum-narrow-dark.svg",
+            "transferSize": 2455,
+            "encodedBodySize": 2155
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-final-20261206-r2/assets/it-investment-boundary-narrow-dark.svg",
+            "transferSize": 3627,
+            "encodedBodySize": 3327
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-final-20261206-r2/assets/it-investment-cycle-narrow-dark.svg",
+            "transferSize": 2867,
+            "encodedBodySize": 2567
+          },
+          {
+            "name": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-final-20261206-r2/assets/it-investment-decision-narrow-dark.svg",
+            "transferSize": 3274,
+            "encodedBodySize": 2974
+          }
+        ]
+      },
+      "panelMetrics": {
+        "documentWidth": 320,
+        "width": 320,
+        "visibleFigures": [
+          {
+            "width": 280,
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-judgment-narrow-dark.svg"
+          },
+          {
+            "width": 280,
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-lifetime-narrow-dark.svg"
+          },
+          {
+            "width": 280,
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-handover-narrow-dark.svg"
+          },
+          {
+            "width": 280,
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-internalization-narrow-dark.svg"
+          },
+          {
+            "width": 280,
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-knowledge-boundaries-narrow-dark.svg"
+          },
+          {
+            "width": 280,
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-analysis-narrow-dark.svg"
+          },
+          {
+            "width": 280,
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-models-narrow-dark.svg"
+          },
+          {
+            "width": 280,
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-capability-narrow-dark.svg"
+          },
+          {
+            "width": 280,
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-local-optimum-narrow-dark.svg"
+          },
+          {
+            "width": 280,
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-boundary-narrow-dark.svg"
+          },
+          {
+            "width": 280,
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-cycle-narrow-dark.svg"
+          },
+          {
+            "width": 280,
+            "src": "/reviews/it-investment-final-20261206-r2/assets/it-investment-decision-narrow-dark.svg"
+          }
+        ]
+      },
+      "errors": [],
+      "bad": []
+    }
+  ],
+  "javascriptDisabled": "all twelve diagrams and rendered math remain visible"
+}

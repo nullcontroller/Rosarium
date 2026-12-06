@@ -1,0 +1,42 @@
+[
+  {
+    "url": "https://openai.com/careers/forward-deployed-engineer-%28fde%29-nyc-new-york-city/",
+    "title": "Forward Deployed Engineer (FDE) - NYC",
+    "checked": "2026-12-06",
+    "verified": "顧客の技術・業務チームとの協働、discovery/technical scoping/system design/build/production rolloutを担う公式職務説明。",
+    "limitation": "一企業の採用情報であり、全FDEの契約・権限・人材育成効果を示す資料ではない。",
+    "use": "第4節。職務を単純な外注コーディングと同一視しない。"
+  },
+  {
+    "url": "https://manabi-dx.ipa.go.jp/roles/261",
+    "title": "IPA マナビDX ビジネスアーキテクト",
+    "checked": "2026-12-06",
+    "verified": "事業戦略、事業構造、施策ポートフォリオ、関係者の調整・合意形成に関わる役割。",
+    "limitation": "本稿のストラテジストという役割名・資格と同一視しない。育成投資の回収を保証しない。",
+    "use": "第5節。現業知識から目的と実現の判断へつなぐ考察の参照。"
+  },
+  {
+    "url": "https://www.gov.uk/government/publications/the-green-book--2/the-green-book-2026",
+    "title": "HM Treasury The Green Book (2026)",
+    "checked": "2026-12-06",
+    "verified": "時点の異なる便益・費用を現在価値で比較する割引の考え方。",
+    "limitation": "公共部門の社会的割引率を企業投資へ転用せず、具体的な率や回収年数は記載しない。",
+    "use": "第2節。独自の簡略NPV式の考え方を接続。"
+  },
+  {
+    "url": "https://www.open.edu/openlearn/money-business/business-strategy-studies/introduction-operations-management/content-section-2",
+    "title": "Open University: The input–process–output model",
+    "checked": "2026-12-06",
+    "verified": "業務管理を入力資源・プロセス・出力の関係で整理する大学の公式教材。",
+    "use": "IPOの定義と抽象図の意味を確認。図・本文の転載なし。",
+    "limitation": "業務理解の一つの観点。すべての業務に必須、これだけで改革案が決まるとは扱わない。"
+  },
+  {
+    "url": "https://digital.ahrq.gov/health-it-tools-and-resources/evaluation-resources/workflow-assessment-health-it-toolkit/all-workflow-tools/hierarchical-task-analysis",
+    "title": "AHRQ: Hierarchical Task Analysis",
+    "checked": "2026-12-06",
+    "verified": "目標・下位目標・操作・計画から活動を記述し、順序や条件を含む実行計画を加える公的機関の手法説明。",
+    "use": "HTAの定義と目標分解・実行計画の区別を確認。図は独自の抽象例。",
+    "limitation": "説明対象を詳細化する手法であり、改革や設計解・投資効果の保証ではない。"
+  }
+]
