@@ -1,0 +1,131 @@
+{
+  "conditions": "Same Node gzip and Cheerio DOM counting; review HTML including common navigation. Not network or field CWV.",
+  "before": {
+    "htmlBytes": 142711,
+    "gzipBytes": 36174,
+    "dom": 1327
+  },
+  "after": [
+    {
+      "id": "essays/ai-investment-strategy",
+      "htmlBytes": 44082,
+      "gzipBytes": 11929,
+      "dom": 449,
+      "characters": 2349,
+      "figures": 1
+    },
+    {
+      "id": "essays/ai-investment-strategy/investment-lifetime",
+      "htmlBytes": 52574,
+      "gzipBytes": 13545,
+      "dom": 668,
+      "characters": 2480,
+      "figures": 1
+    },
+    {
+      "id": "essays/ai-investment-strategy/fde-and-capabilities",
+      "htmlBytes": 45515,
+      "gzipBytes": 12307,
+      "dom": 426,
+      "characters": 2265,
+      "figures": 2
+    },
+    {
+      "id": "essays/ai-investment-strategy/business-analysis",
+      "htmlBytes": 42066,
+      "gzipBytes": 11962,
+      "dom": 412,
+      "characters": 1940,
+      "figures": 1
+    },
+    {
+      "id": "essays/ai-investment-strategy/to-be-and-requirements",
+      "htmlBytes": 40184,
+      "gzipBytes": 11491,
+      "dom": 382,
+      "characters": 1738,
+      "figures": 1
+    },
+    {
+      "id": "essays/ai-investment-strategy/delegation-and-responsibility",
+      "htmlBytes": 41447,
+      "gzipBytes": 12122,
+      "dom": 408,
+      "characters": 2097,
+      "figures": 1
+    },
+    {
+      "id": "essays/ai-investment-strategy/knowledge-and-context",
+      "htmlBytes": 39549,
+      "gzipBytes": 11216,
+      "dom": 374,
+      "characters": 1497,
+      "figures": 1
+    },
+    {
+      "id": "essays/ai-investment-strategy/validation-and-outcomes",
+      "htmlBytes": 40801,
+      "gzipBytes": 11832,
+      "dom": 395,
+      "characters": 1934,
+      "figures": 1
+    },
+    {
+      "id": "essays/ai-investment-strategy/organization-models",
+      "htmlBytes": 42685,
+      "gzipBytes": 11647,
+      "dom": 453,
+      "characters": 2018,
+      "figures": 1
+    },
+    {
+      "id": "essays/ai-investment-strategy/governance-and-risks",
+      "htmlBytes": 44074,
+      "gzipBytes": 12630,
+      "dom": 408,
+      "characters": 2538,
+      "figures": 1
+    },
+    {
+      "id": "essays/ai-investment-strategy/learning-and-inheritance",
+      "htmlBytes": 39105,
+      "gzipBytes": 11051,
+      "dom": 372,
+      "characters": 1419,
+      "figures": 1
+    },
+    {
+      "id": "essays/ai-investment-strategy/resource-allocation",
+      "htmlBytes": 40356,
+      "gzipBytes": 11734,
+      "dom": 444,
+      "characters": 2353,
+      "figures": 0
+    },
+    {
+      "id": "essays/ai-investment-strategy/checklist",
+      "htmlBytes": 36118,
+      "gzipBytes": 10467,
+      "dom": 366,
+      "characters": 1302,
+      "figures": 0
+    },
+    {
+      "id": "essays/ai-investment-strategy/conclusion",
+      "htmlBytes": 36352,
+      "gzipBytes": 10279,
+      "dom": 371,
+      "characters": 1258,
+      "figures": 0
+    },
+    {
+      "id": "essays/ai-investment-strategy/references",
+      "htmlBytes": 36230,
+      "gzipBytes": 10894,
+      "dom": 361,
+      "characters": 1393,
+      "figures": 0
+    }
+  ],
+  "anchorsVerified": 45
+}

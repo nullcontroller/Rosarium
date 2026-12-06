@@ -64,7 +64,11 @@ for (const entry of entries.filter(
   (e) => e.data.public === false || e.data.status === "draft",
 )) {
   assert(!JSON.stringify(actual).includes(entry.id));
-  assert(!JSON.stringify(actual).includes(entry.data.title));
+  // Compare complete title fields: a public title may legitimately contain a shorter draft title.
+  for (const record of actual.records) {
+    assert.notEqual(record.title, entry.data.title, entry.id);
+    assert.notEqual(record.successor?.title, entry.data.title, entry.id);
+  }
 }
 console.log(
   `Bookmark build audit: ${eligible} dynamic eligible article buttons; ${excluded} historical/compatibility exclusions; ${actual.records.length} public resolution records; catalogue matches Collections, private IDs/titles absent, header/panel and Career boundaries verified.`,

@@ -1,0 +1,7 @@
+{
+  "url": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-book-20261206-r1/",
+  "loopback": "http://127.0.0.1:5273/reviews/it-investment-book-20261206-r1/",
+  "pages": 15,
+  "production": false,
+  "scope": "Book pages and navigation only. Public-only search and shared PWA are not replaced."
+}

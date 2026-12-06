@@ -1,0 +1,320 @@
+{
+  "scope": "QA-only endpoints; production source URLs and compatibility records unchanged. HTTP 200 is not 301.",
+  "rows": [
+    {
+      "sourceId": "essays/ai-investment-and-organizational-judgment",
+      "oldAnchor": "aiの進化によって投資すべき能力が変わる",
+      "to": "/reviews/it-investment-book-20261206-r1/#第ⅰ部なぜ業務改革の習慣を変えるのか",
+      "httpStatus": 200,
+      "arrived": true
+    },
+    {
+      "sourceId": "essays/ai-investment-and-organizational-judgment",
+      "oldAnchor": "依頼先ではなく業務改革の習慣を変える",
+      "to": "/reviews/it-investment-book-20261206-r1/#第ⅰ部なぜ業務改革の習慣を変えるのか",
+      "httpStatus": 200,
+      "arrived": true
+    },
+    {
+      "sourceId": "essays/ai-investment-and-organizational-judgment",
+      "oldAnchor": "ai技術の陳腐化と投資回収",
+      "to": "/reviews/it-investment-book-20261206-r1/investment-lifetime/#技術の寿命と総コストから投資回収を考える",
+      "httpStatus": 200,
+      "arrived": true
+    },
+    {
+      "sourceId": "essays/ai-investment-and-organizational-judgment",
+      "oldAnchor": "動く期間と維持する合理性がある期間を分ける",
+      "to": "/reviews/it-investment-book-20261206-r1/investment-lifetime/#動く期間と維持する合理性がある期間を分ける",
+      "httpStatus": 200,
+      "arrived": true
+    },
+    {
+      "sourceId": "essays/ai-investment-and-organizational-judgment",
+      "oldAnchor": "tcoは作った後まで含める",
+      "to": "/reviews/it-investment-book-20261206-r1/investment-lifetime/#総コストは作った後まで含める",
+      "httpStatus": 200,
+      "arrived": true
+    },
+    {
+      "sourceId": "essays/ai-investment-and-organizational-judgment",
+      "oldAnchor": "総コストは作った後まで含める",
+      "to": "/reviews/it-investment-book-20261206-r1/investment-lifetime/#総コストは作った後まで含める",
+      "httpStatus": 200,
+      "arrived": true
+    },
+    {
+      "sourceId": "essays/ai-investment-and-organizational-judgment",
+      "oldAnchor": "要件定義書を得ることと要件定義能力を得ることは違う",
+      "to": "/reviews/it-investment-book-20261206-r1/to-be-and-requirements/#不要な仕事を見直しto-beと要件を具体化する",
+      "httpStatus": 200,
+      "arrived": true
+    },
+    {
+      "sourceId": "essays/ai-investment-and-organizational-judgment",
+      "oldAnchor": "fdeへの投資によって企業に何が残るのか",
+      "to": "/reviews/it-investment-book-20261206-r1/fde-and-capabilities/#fdeへの投資と三つの内製化",
+      "httpStatus": 200,
+      "arrived": true
+    },
+    {
+      "sourceId": "essays/ai-investment-and-organizational-judgment",
+      "oldAnchor": "内製化するものを三つに分ける",
+      "to": "/reviews/it-investment-book-20261206-r1/fde-and-capabilities/#内製化するものを三つに分ける",
+      "httpStatus": 200,
+      "arrived": true
+    },
+    {
+      "sourceId": "essays/ai-investment-and-organizational-judgment",
+      "oldAnchor": "社内fdeを設置すれば解決するのか",
+      "to": "/reviews/it-investment-book-20261206-r1/fde-and-capabilities/#社内fdeでも越える必要がある業務知識の境界",
+      "httpStatus": 200,
+      "arrived": true
+    },
+    {
+      "sourceId": "essays/ai-investment-and-organizational-judgment",
+      "oldAnchor": "企業固有の知識を再利用できる利点",
+      "to": "/reviews/it-investment-book-20261206-r1/fde-and-capabilities/#企業固有の知識を再利用できる利点",
+      "httpStatus": 200,
+      "arrived": true
+    },
+    {
+      "sourceId": "essays/ai-investment-and-organizational-judgment",
+      "oldAnchor": "同じ会社でも業務分析は省略できない",
+      "to": "/reviews/it-investment-book-20261206-r1/business-analysis/#目的境界タスクから現状を理解する",
+      "httpStatus": 200,
+      "arrived": true
+    },
+    {
+      "sourceId": "essays/ai-investment-and-organizational-judgment",
+      "oldAnchor": "三つの組織モデルを判断能力が残る場所から比較する",
+      "to": "/reviews/it-investment-book-20261206-r1/organization-models/#三つの組織モデルを判断能力が残る場所から比較する",
+      "httpStatus": 200,
+      "arrived": true
+    },
+    {
+      "sourceId": "essays/ai-investment-and-organizational-judgment",
+      "oldAnchor": "現業を理解する社員をストラテジストへ育成する",
+      "to": "/reviews/it-investment-book-20261206-r1/business-analysis/#第ⅱ部現業担当者はどう改革を構想するか",
+      "httpStatus": 200,
+      "arrived": true
+    },
+    {
+      "sourceId": "essays/ai-investment-and-organizational-judgment",
+      "oldAnchor": "現業主体の改革にも弱点がある",
+      "to": "/reviews/it-investment-book-20261206-r1/governance-and-risks/#現業主体にもあるリスクを組織で抑える",
+      "httpStatus": 200,
+      "arrived": true
+    },
+    {
+      "sourceId": "essays/ai-investment-and-organizational-judgment",
+      "oldAnchor": "既存業務への固執",
+      "to": "/reviews/it-investment-book-20261206-r1/governance-and-risks/#現業主体にもあるリスクを組織で抑える",
+      "httpStatus": 200,
+      "arrived": true
+    },
+    {
+      "sourceId": "essays/ai-investment-and-organizational-judgment",
+      "oldAnchor": "部門単位の局所最適",
+      "to": "/reviews/it-investment-book-20261206-r1/governance-and-risks/#現業主体にもあるリスクを組織で抑える",
+      "httpStatus": 200,
+      "arrived": true
+    },
+    {
+      "sourceId": "essays/ai-investment-and-organizational-judgment",
+      "oldAnchor": "技術的専門性の不足",
+      "to": "/reviews/it-investment-book-20261206-r1/governance-and-risks/#現業主体にもあるリスクを組織で抑える",
+      "httpStatus": 200,
+      "arrived": true
+    },
+    {
+      "sourceId": "essays/ai-investment-and-organizational-judgment",
+      "oldAnchor": "判断能力の属人化",
+      "to": "/reviews/it-investment-book-20261206-r1/learning-and-inheritance/#育成評価知識継承を日常の改革へ結び付ける",
+      "httpStatus": 200,
+      "arrived": true
+    },
+    {
+      "sourceId": "essays/ai-investment-and-organizational-judgment",
+      "oldAnchor": "現業主体と横断的専門支援を両立する",
+      "to": "/reviews/it-investment-book-20261206-r1/governance-and-risks/#現業の自律性と横断的専門支援統制を両立する",
+      "httpStatus": 200,
+      "arrived": true
+    },
+    {
+      "sourceId": "essays/ai-investment-and-organizational-judgment",
+      "oldAnchor": "fdeを活用することとfdeに依存することは違う",
+      "to": "/reviews/it-investment-book-20261206-r1/governance-and-risks/#現業の自律性と横断的専門支援統制を両立する",
+      "httpStatus": 200,
+      "arrived": true
+    },
+    {
+      "sourceId": "essays/ai-investment-and-organizational-judgment",
+      "oldAnchor": "人材育成を成立させる組織設計",
+      "to": "/reviews/it-investment-book-20261206-r1/learning-and-inheritance/#育成評価知識継承を日常の改革へ結び付ける",
+      "httpStatus": 200,
+      "arrived": true
+    },
+    {
+      "sourceId": "essays/ai-investment-and-organizational-judgment",
+      "oldAnchor": "システムへの投資と組織能力への投資",
+      "to": "/reviews/it-investment-book-20261206-r1/resource-allocation/#システムと組織能力へ経営資源を配分する",
+      "httpStatus": 200,
+      "arrived": true
+    },
+    {
+      "sourceId": "essays/ai-investment-and-organizational-judgment",
+      "oldAnchor": "支援者の配置も費用と残る能力で評価する",
+      "to": "/reviews/it-investment-book-20261206-r1/resource-allocation/#支援者の配置も費用と残る能力で評価する",
+      "httpStatus": 200,
+      "arrived": true
+    },
+    {
+      "sourceId": "essays/ai-investment-and-organizational-judgment",
+      "oldAnchor": "it投資の判断チェック",
+      "to": "/reviews/it-investment-book-20261206-r1/checklist/#it投資と業務改革の判断チェック",
+      "httpStatus": 200,
+      "arrived": true
+    },
+    {
+      "sourceId": "essays/ai-investment-and-organizational-judgment",
+      "oldAnchor": "まとめ",
+      "to": "/reviews/it-investment-book-20261206-r1/conclusion/#まとめ",
+      "httpStatus": 200,
+      "arrived": true
+    },
+    {
+      "sourceId": "essays/ai-investment-and-organizational-judgment",
+      "oldAnchor": "ai時代に変えるべきは業務改革の習慣である",
+      "to": "/reviews/it-investment-book-20261206-r1/conclusion/#ai時代に変えるべきは業務改革の習慣である",
+      "httpStatus": 200,
+      "arrived": true
+    },
+    {
+      "sourceId": "essays/ai-investment-and-organizational-judgment",
+      "oldAnchor": "参考資料",
+      "to": "/reviews/it-investment-book-20261206-r1/references/#参考資料",
+      "httpStatus": 200,
+      "arrived": true
+    },
+    {
+      "sourceId": "essays/ai-operational-reform-and-strategist",
+      "oldAnchor": "依頼先ではなく改革の主体を変える",
+      "to": "/reviews/it-investment-book-20261206-r1/#第ⅰ部なぜ業務改革の習慣を変えるのか",
+      "httpStatus": 200,
+      "arrived": true
+    },
+    {
+      "sourceId": "essays/ai-operational-reform-and-strategist",
+      "oldAnchor": "現業担当者から改革を構想するストラテジストへ",
+      "to": "/reviews/it-investment-book-20261206-r1/business-analysis/#第ⅱ部現業担当者はどう改革を構想するか",
+      "httpStatus": 200,
+      "arrived": true
+    },
+    {
+      "sourceId": "essays/ai-operational-reform-and-strategist",
+      "oldAnchor": "現状を目的に応じた見方で分析する",
+      "to": "/reviews/it-investment-book-20261206-r1/business-analysis/#目的境界タスクから現状を理解する",
+      "httpStatus": 200,
+      "arrived": true
+    },
+    {
+      "sourceId": "essays/ai-operational-reform-and-strategist",
+      "oldAnchor": "自動化の前に残す仕事を選ぶ",
+      "to": "/reviews/it-investment-book-20261206-r1/to-be-and-requirements/#不要な仕事を見直しto-beと要件を具体化する",
+      "httpStatus": 200,
+      "arrived": true
+    },
+    {
+      "sourceId": "essays/ai-operational-reform-and-strategist",
+      "oldAnchor": "to-be業務を要求と実現条件に分ける",
+      "to": "/reviews/it-investment-book-20261206-r1/to-be-and-requirements/#不要な仕事を見直しto-beと要件を具体化する",
+      "httpStatus": 200,
+      "arrived": true
+    },
+    {
+      "sourceId": "essays/ai-operational-reform-and-strategist",
+      "oldAnchor": "人間aiシステムの役割を選び直す",
+      "to": "/reviews/it-investment-book-20261206-r1/delegation-and-responsibility/#人間aiシステムへ何を任せるか",
+      "httpStatus": 200,
+      "arrived": true
+    },
+    {
+      "sourceId": "essays/ai-operational-reform-and-strategist",
+      "oldAnchor": "委任する作業と残る責任を設計する",
+      "to": "/reviews/it-investment-book-20261206-r1/delegation-and-responsibility/#人間aiシステムへ何を任せるか",
+      "httpStatus": 200,
+      "arrived": true
+    },
+    {
+      "sourceId": "essays/ai-operational-reform-and-strategist",
+      "oldAnchor": "業務知識をaiと組織の両方で使える形にする",
+      "to": "/reviews/it-investment-book-20261206-r1/knowledge-and-context/#業務知識とコンテキストを更新継承できる形にする",
+      "httpStatus": 200,
+      "arrived": true
+    },
+    {
+      "sourceId": "essays/ai-operational-reform-and-strategist",
+      "oldAnchor": "小さく試し結果から設計へ戻る",
+      "to": "/reviews/it-investment-book-20261206-r1/validation-and-outcomes/#小さく検証し出力ではなく業務成果まで評価する",
+      "httpStatus": 200,
+      "arrived": true
+    },
+    {
+      "sourceId": "essays/ai-operational-reform-and-strategist",
+      "oldAnchor": "精度利用業務成果を分けて評価する",
+      "to": "/reviews/it-investment-book-20261206-r1/validation-and-outcomes/#小さく検証し出力ではなく業務成果まで評価する",
+      "httpStatus": 200,
+      "arrived": true
+    },
+    {
+      "sourceId": "essays/ai-operational-reform-and-strategist",
+      "oldAnchor": "現業と横断的専門支援を組み合わせる",
+      "to": "/reviews/it-investment-book-20261206-r1/governance-and-risks/#現業の自律性と横断的専門支援統制を両立する",
+      "httpStatus": 200,
+      "arrived": true
+    },
+    {
+      "sourceId": "essays/ai-operational-reform-and-strategist",
+      "oldAnchor": "現業主体にもあるリスクを抑える",
+      "to": "/reviews/it-investment-book-20261206-r1/governance-and-risks/#現業主体にもあるリスクを組織で抑える",
+      "httpStatus": 200,
+      "arrived": true
+    },
+    {
+      "sourceId": "essays/ai-operational-reform-and-strategist",
+      "oldAnchor": "人材育成と評価制度を改革の実践へ結び付ける",
+      "to": "/reviews/it-investment-book-20261206-r1/learning-and-inheritance/#育成評価知識継承を日常の改革へ結び付ける",
+      "httpStatus": 200,
+      "arrived": true
+    },
+    {
+      "sourceId": "essays/ai-operational-reform-and-strategist",
+      "oldAnchor": "it投資戦略との接続",
+      "to": "/reviews/it-investment-book-20261206-r1/resource-allocation/#システムと組織能力へ経営資源を配分する",
+      "httpStatus": 200,
+      "arrived": true
+    },
+    {
+      "sourceId": "essays/ai-operational-reform-and-strategist",
+      "oldAnchor": "現業担当者の業務改革チェック",
+      "to": "/reviews/it-investment-book-20261206-r1/checklist/#it投資と業務改革の判断チェック",
+      "httpStatus": 200,
+      "arrived": true
+    },
+    {
+      "sourceId": "essays/ai-operational-reform-and-strategist",
+      "oldAnchor": "まとめ",
+      "to": "/reviews/it-investment-book-20261206-r1/conclusion/#まとめ",
+      "httpStatus": 200,
+      "arrived": true
+    },
+    {
+      "sourceId": "essays/ai-operational-reform-and-strategist",
+      "oldAnchor": "参考資料と本稿の位置づけ",
+      "to": "/reviews/it-investment-book-20261206-r1/references/#参考資料",
+      "httpStatus": 200,
+      "arrived": true
+    }
+  ]
+}

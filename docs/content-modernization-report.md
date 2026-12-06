@@ -423,3 +423,21 @@ status:draft・public:false・初回公開日なしでレビューする。通�
 ## 2026-12-06：業務改革方法論の非公開原稿
 
 - `src/content/essays/ai-operational-reform-and-strategist.md`：新規・レビュー用draft/public:false。DXとして現業主体の分析・再設計・委任・成果評価を仮想申請業務で扱う。投資戦略記事は投資の理由、既存技術記事は個別方式・品質、事例は確認済み経験を担い、本稿では全体を進める判断を接続する。独立レビュー・本番承認前に公開しない。
+
+## IT投資戦略Book（未公開制作候補）
+
+- `src/content/essays/ai-investment-strategy.md`：統合原稿を保全し既存Book形式へ分配。draft/public false。
+- `src/content/essays/ai-investment-strategy/investment-lifetime.md`：統合原稿を保全し既存Book形式へ分配。draft/public false。
+- `src/content/essays/ai-investment-strategy/fde-and-capabilities.md`：統合原稿を保全し既存Book形式へ分配。draft/public false。
+- `src/content/essays/ai-investment-strategy/business-analysis.md`：統合原稿を保全し既存Book形式へ分配。draft/public false。
+- `src/content/essays/ai-investment-strategy/to-be-and-requirements.md`：統合原稿を保全し既存Book形式へ分配。draft/public false。
+- `src/content/essays/ai-investment-strategy/delegation-and-responsibility.md`：統合原稿を保全し既存Book形式へ分配。draft/public false。
+- `src/content/essays/ai-investment-strategy/knowledge-and-context.md`：統合原稿を保全し既存Book形式へ分配。draft/public false。
+- `src/content/essays/ai-investment-strategy/validation-and-outcomes.md`：統合原稿を保全し既存Book形式へ分配。draft/public false。
+- `src/content/essays/ai-investment-strategy/organization-models.md`：統合原稿を保全し既存Book形式へ分配。draft/public false。
+- `src/content/essays/ai-investment-strategy/governance-and-risks.md`：統合原稿を保全し既存Book形式へ分配。draft/public false。
+- `src/content/essays/ai-investment-strategy/learning-and-inheritance.md`：統合原稿を保全し既存Book形式へ分配。draft/public false。
+- `src/content/essays/ai-investment-strategy/resource-allocation.md`：統合原稿を保全し既存Book形式へ分配。draft/public false。
+- `src/content/essays/ai-investment-strategy/checklist.md`：統合原稿を保全し既存Book形式へ分配。draft/public false。
+- `src/content/essays/ai-investment-strategy/conclusion.md`：統合原稿を保全し既存Book形式へ分配。draft/public false。
+- `src/content/essays/ai-investment-strategy/references.md`：統合原稿を保全し既存Book形式へ分配。draft/public false。

@@ -1,0 +1,179 @@
+{
+  "sourceCharacters": 21626,
+  "method": "Markdown body excluding figure elements, HTML tags and whitespace; retains heading/table/Markdown syntax. Comparable to previous 21626 count.",
+  "chapters": [
+    {
+      "id": "essays/ai-investment-strategy",
+      "title": "AI時代のIT投資戦略",
+      "sourceChunks": [
+        0,
+        2
+      ],
+      "characters": 2643,
+      "figures": [
+        "it-investment-cycle"
+      ]
+    },
+    {
+      "id": "essays/ai-investment-strategy/investment-lifetime",
+      "title": "01. 技術の寿命とIT投資の評価",
+      "sourceChunks": [
+        2,
+        3
+      ],
+      "characters": 1853,
+      "figures": [
+        "it-investment-lifetime"
+      ]
+    },
+    {
+      "id": "essays/ai-investment-strategy/fde-and-capabilities",
+      "title": "02. FDEへの投資と判断能力の所在",
+      "sourceChunks": [
+        3,
+        5
+      ],
+      "characters": 1659,
+      "figures": [
+        "it-investment-internalization",
+        "it-investment-knowledge-boundaries"
+      ]
+    },
+    {
+      "id": "essays/ai-investment-strategy/business-analysis",
+      "title": "03. 現業から業務を構造的に理解する",
+      "sourceChunks": [
+        5,
+        7
+      ],
+      "characters": 1716,
+      "figures": [
+        "operational-reform-analysis"
+      ]
+    },
+    {
+      "id": "essays/ai-investment-strategy/to-be-and-requirements",
+      "title": "04. 業務を見直し、要求と要件へつなぐ",
+      "sourceChunks": [
+        7,
+        8
+      ],
+      "characters": 1201,
+      "figures": [
+        "operational-reform-redesign"
+      ]
+    },
+    {
+      "id": "essays/ai-investment-strategy/delegation-and-responsibility",
+      "title": "05. 人間・AI・システムの役割と責任",
+      "sourceChunks": [
+        8,
+        9
+      ],
+      "characters": 1658,
+      "figures": [
+        "operational-reform-delegation"
+      ]
+    },
+    {
+      "id": "essays/ai-investment-strategy/knowledge-and-context",
+      "title": "06. 業務知識とコンテキストを継承する",
+      "sourceChunks": [
+        9,
+        10
+      ],
+      "characters": 1154,
+      "figures": [
+        "operational-reform-knowledge"
+      ]
+    },
+    {
+      "id": "essays/ai-investment-strategy/validation-and-outcomes",
+      "title": "07. 小さく検証し、業務成果を評価する",
+      "sourceChunks": [
+        10,
+        11
+      ],
+      "characters": 1456,
+      "figures": [
+        "operational-reform-evaluation"
+      ]
+    },
+    {
+      "id": "essays/ai-investment-strategy/organization-models",
+      "title": "08. 判断能力が残る組織モデル",
+      "sourceChunks": [
+        11,
+        13
+      ],
+      "characters": 1517,
+      "figures": [
+        "it-investment-models"
+      ]
+    },
+    {
+      "id": "essays/ai-investment-strategy/governance-and-risks",
+      "title": "09. 現業の自律性と専門支援・統制",
+      "sourceChunks": [
+        13,
+        15
+      ],
+      "characters": 1986,
+      "figures": [
+        "it-investment-boundary"
+      ]
+    },
+    {
+      "id": "essays/ai-investment-strategy/learning-and-inheritance",
+      "title": "10. 人材育成・評価・知識継承",
+      "sourceChunks": [
+        15,
+        16
+      ],
+      "characters": 881,
+      "figures": [
+        "it-investment-capability"
+      ]
+    },
+    {
+      "id": "essays/ai-investment-strategy/resource-allocation",
+      "title": "11. システムと組織能力への資源配分",
+      "sourceChunks": [
+        16,
+        17
+      ],
+      "characters": 1880,
+      "figures": []
+    },
+    {
+      "id": "essays/ai-investment-strategy/checklist",
+      "title": "12. 付録：IT投資と業務改革の判断チェック",
+      "sourceChunks": [
+        17,
+        18
+      ],
+      "characters": 677,
+      "figures": []
+    },
+    {
+      "id": "essays/ai-investment-strategy/conclusion",
+      "title": "13. 終章：企業自身が改革を続けるために",
+      "sourceChunks": [
+        18,
+        20
+      ],
+      "characters": 600,
+      "figures": []
+    },
+    {
+      "id": "essays/ai-investment-strategy/references",
+      "title": "14. 付録：参考資料と参照先",
+      "sourceChunks": [
+        20,
+        21
+      ],
+      "characters": 1982,
+      "figures": []
+    }
+  ]
+}
