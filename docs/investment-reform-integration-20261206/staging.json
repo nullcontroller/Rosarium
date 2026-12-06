@@ -1,0 +1,553 @@
+{
+  "base": "https://nullcontroller.tail8bbb3b.ts.net:8451",
+  "route": "/reviews/investment-reform-integration-20261206-r3/",
+  "phase": "staging",
+  "method": "Windows Edge viewport emulation, isolated storage and analytics blocked before navigation; not physical device",
+  "rows": [
+    {
+      "width": 1440,
+      "theme": "light",
+      "documentWidth": 1440,
+      "dom": 1347,
+      "tables": [
+        {
+          "client": 694,
+          "scroll": 694
+        },
+        {
+          "client": 694,
+          "scroll": 694
+        },
+        {
+          "client": 694,
+          "scroll": 694
+        },
+        {
+          "client": 694,
+          "scroll": 694
+        },
+        {
+          "client": 694,
+          "scroll": 694
+        },
+        {
+          "client": 694,
+          "scroll": 694
+        },
+        {
+          "client": 694,
+          "scroll": 694
+        },
+        {
+          "client": 694,
+          "scroll": 694
+        }
+      ],
+      "images": [
+        {
+          "src": "/reviews/investment-reform-integration-20261206-r3/assets/it-investment-cycle-wide-light.svg",
+          "decoded": true
+        },
+        {
+          "src": "/reviews/investment-reform-integration-20261206-r3/assets/it-investment-lifetime-wide-light.svg",
+          "decoded": true
+        },
+        {
+          "src": "/reviews/investment-reform-integration-20261206-r3/assets/it-investment-internalization-wide-light.svg",
+          "decoded": true
+        },
+        {
+          "src": "/reviews/investment-reform-integration-20261206-r3/assets/it-investment-knowledge-boundaries-wide-light.svg",
+          "decoded": true
+        },
+        {
+          "src": "/reviews/investment-reform-integration-20261206-r3/assets/operational-reform-analysis-wide-light.svg",
+          "decoded": true
+        },
+        {
+          "src": "/reviews/investment-reform-integration-20261206-r3/assets/operational-reform-redesign-wide-light.svg",
+          "decoded": true
+        },
+        {
+          "src": "/reviews/investment-reform-integration-20261206-r3/assets/operational-reform-delegation-wide-light.svg",
+          "decoded": true
+        },
+        {
+          "src": "/reviews/investment-reform-integration-20261206-r3/assets/operational-reform-knowledge-wide-light.svg",
+          "decoded": true
+        },
+        {
+          "src": "/reviews/investment-reform-integration-20261206-r3/assets/operational-reform-evaluation-wide-light.svg",
+          "decoded": true
+        },
+        {
+          "src": "/reviews/investment-reform-integration-20261206-r3/assets/it-investment-models-wide-light.svg",
+          "decoded": true
+        },
+        {
+          "src": "/reviews/investment-reform-integration-20261206-r3/assets/it-investment-boundary-wide-light.svg",
+          "decoded": true
+        },
+        {
+          "src": "/reviews/investment-reform-integration-20261206-r3/assets/it-investment-capability-wide-light.svg",
+          "decoded": true
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "documentWidth": 1440,
+      "dom": 1347,
+      "tables": [
+        {
+          "client": 694,
+          "scroll": 694
+        },
+        {
+          "client": 694,
+          "scroll": 694
+        },
+        {
+          "client": 694,
+          "scroll": 694
+        },
+        {
+          "client": 694,
+          "scroll": 694
+        },
+        {
+          "client": 694,
+          "scroll": 694
+        },
+        {
+          "client": 694,
+          "scroll": 694
+        },
+        {
+          "client": 694,
+          "scroll": 694
+        },
+        {
+          "client": 694,
+          "scroll": 694
+        }
+      ],
+      "images": [
+        {
+          "src": "/reviews/investment-reform-integration-20261206-r3/assets/it-investment-cycle-wide-dark.svg",
+          "decoded": true
+        },
+        {
+          "src": "/reviews/investment-reform-integration-20261206-r3/assets/it-investment-lifetime-wide-dark.svg",
+          "decoded": true
+        },
+        {
+          "src": "/reviews/investment-reform-integration-20261206-r3/assets/it-investment-internalization-wide-dark.svg",
+          "decoded": true
+        },
+        {
+          "src": "/reviews/investment-reform-integration-20261206-r3/assets/it-investment-knowledge-boundaries-wide-dark.svg",
+          "decoded": true
+        },
+        {
+          "src": "/reviews/investment-reform-integration-20261206-r3/assets/operational-reform-analysis-wide-dark.svg",
+          "decoded": true
+        },
+        {
+          "src": "/reviews/investment-reform-integration-20261206-r3/assets/operational-reform-redesign-wide-dark.svg",
+          "decoded": true
+        },
+        {
+          "src": "/reviews/investment-reform-integration-20261206-r3/assets/operational-reform-delegation-wide-dark.svg",
+          "decoded": true
+        },
+        {
+          "src": "/reviews/investment-reform-integration-20261206-r3/assets/operational-reform-knowledge-wide-dark.svg",
+          "decoded": true
+        },
+        {
+          "src": "/reviews/investment-reform-integration-20261206-r3/assets/operational-reform-evaluation-wide-dark.svg",
+          "decoded": true
+        },
+        {
+          "src": "/reviews/investment-reform-integration-20261206-r3/assets/it-investment-models-wide-dark.svg",
+          "decoded": true
+        },
+        {
+          "src": "/reviews/investment-reform-integration-20261206-r3/assets/it-investment-boundary-wide-dark.svg",
+          "decoded": true
+        },
+        {
+          "src": "/reviews/investment-reform-integration-20261206-r3/assets/it-investment-capability-wide-dark.svg",
+          "decoded": true
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "documentWidth": 390,
+      "dom": 1347,
+      "tables": [
+        {
+          "client": 353,
+          "scroll": 353
+        },
+        {
+          "client": 353,
+          "scroll": 353
+        },
+        {
+          "client": 353,
+          "scroll": 353
+        },
+        {
+          "client": 353,
+          "scroll": 353
+        },
+        {
+          "client": 353,
+          "scroll": 353
+        },
+        {
+          "client": 353,
+          "scroll": 353
+        },
+        {
+          "client": 353,
+          "scroll": 353
+        },
+        {
+          "client": 353,
+          "scroll": 353
+        }
+      ],
+      "images": [
+        {
+          "src": "/reviews/investment-reform-integration-20261206-r3/assets/it-investment-cycle-narrow-light.svg",
+          "decoded": true
+        },
+        {
+          "src": "/reviews/investment-reform-integration-20261206-r3/assets/it-investment-lifetime-narrow-light.svg",
+          "decoded": true
+        },
+        {
+          "src": "/reviews/investment-reform-integration-20261206-r3/assets/it-investment-internalization-narrow-light.svg",
+          "decoded": true
+        },
+        {
+          "src": "/reviews/investment-reform-integration-20261206-r3/assets/it-investment-knowledge-boundaries-narrow-light.svg",
+          "decoded": true
+        },
+        {
+          "src": "/reviews/investment-reform-integration-20261206-r3/assets/operational-reform-analysis-narrow-light.svg",
+          "decoded": true
+        },
+        {
+          "src": "/reviews/investment-reform-integration-20261206-r3/assets/operational-reform-redesign-narrow-light.svg",
+          "decoded": true
+        },
+        {
+          "src": "/reviews/investment-reform-integration-20261206-r3/assets/operational-reform-delegation-narrow-light.svg",
+          "decoded": true
+        },
+        {
+          "src": "/reviews/investment-reform-integration-20261206-r3/assets/operational-reform-knowledge-narrow-light.svg",
+          "decoded": true
+        },
+        {
+          "src": "/reviews/investment-reform-integration-20261206-r3/assets/operational-reform-evaluation-narrow-light.svg",
+          "decoded": true
+        },
+        {
+          "src": "/reviews/investment-reform-integration-20261206-r3/assets/it-investment-models-narrow-light.svg",
+          "decoded": true
+        },
+        {
+          "src": "/reviews/investment-reform-integration-20261206-r3/assets/it-investment-boundary-narrow-light.svg",
+          "decoded": true
+        },
+        {
+          "src": "/reviews/investment-reform-integration-20261206-r3/assets/it-investment-capability-narrow-light.svg",
+          "decoded": true
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "documentWidth": 390,
+      "dom": 1347,
+      "tables": [
+        {
+          "client": 353,
+          "scroll": 353
+        },
+        {
+          "client": 353,
+          "scroll": 353
+        },
+        {
+          "client": 353,
+          "scroll": 353
+        },
+        {
+          "client": 353,
+          "scroll": 353
+        },
+        {
+          "client": 353,
+          "scroll": 353
+        },
+        {
+          "client": 353,
+          "scroll": 353
+        },
+        {
+          "client": 353,
+          "scroll": 353
+        },
+        {
+          "client": 353,
+          "scroll": 353
+        }
+      ],
+      "images": [
+        {
+          "src": "/reviews/investment-reform-integration-20261206-r3/assets/it-investment-cycle-narrow-dark.svg",
+          "decoded": true
+        },
+        {
+          "src": "/reviews/investment-reform-integration-20261206-r3/assets/it-investment-lifetime-narrow-dark.svg",
+          "decoded": true
+        },
+        {
+          "src": "/reviews/investment-reform-integration-20261206-r3/assets/it-investment-internalization-narrow-dark.svg",
+          "decoded": true
+        },
+        {
+          "src": "/reviews/investment-reform-integration-20261206-r3/assets/it-investment-knowledge-boundaries-narrow-dark.svg",
+          "decoded": true
+        },
+        {
+          "src": "/reviews/investment-reform-integration-20261206-r3/assets/operational-reform-analysis-narrow-dark.svg",
+          "decoded": true
+        },
+        {
+          "src": "/reviews/investment-reform-integration-20261206-r3/assets/operational-reform-redesign-narrow-dark.svg",
+          "decoded": true
+        },
+        {
+          "src": "/reviews/investment-reform-integration-20261206-r3/assets/operational-reform-delegation-narrow-dark.svg",
+          "decoded": true
+        },
+        {
+          "src": "/reviews/investment-reform-integration-20261206-r3/assets/operational-reform-knowledge-narrow-dark.svg",
+          "decoded": true
+        },
+        {
+          "src": "/reviews/investment-reform-integration-20261206-r3/assets/operational-reform-evaluation-narrow-dark.svg",
+          "decoded": true
+        },
+        {
+          "src": "/reviews/investment-reform-integration-20261206-r3/assets/it-investment-models-narrow-dark.svg",
+          "decoded": true
+        },
+        {
+          "src": "/reviews/investment-reform-integration-20261206-r3/assets/it-investment-boundary-narrow-dark.svg",
+          "decoded": true
+        },
+        {
+          "src": "/reviews/investment-reform-integration-20261206-r3/assets/it-investment-capability-narrow-dark.svg",
+          "decoded": true
+        }
+      ]
+    },
+    {
+      "width": 320,
+      "theme": "light",
+      "documentWidth": 320,
+      "dom": 1347,
+      "tables": [
+        {
+          "client": 283,
+          "scroll": 283
+        },
+        {
+          "client": 283,
+          "scroll": 283
+        },
+        {
+          "client": 283,
+          "scroll": 283
+        },
+        {
+          "client": 283,
+          "scroll": 283
+        },
+        {
+          "client": 283,
+          "scroll": 283
+        },
+        {
+          "client": 283,
+          "scroll": 283
+        },
+        {
+          "client": 283,
+          "scroll": 283
+        },
+        {
+          "client": 283,
+          "scroll": 283
+        }
+      ],
+      "images": [
+        {
+          "src": "/reviews/investment-reform-integration-20261206-r3/assets/it-investment-cycle-narrow-light.svg",
+          "decoded": true
+        },
+        {
+          "src": "/reviews/investment-reform-integration-20261206-r3/assets/it-investment-lifetime-narrow-light.svg",
+          "decoded": true
+        },
+        {
+          "src": "/reviews/investment-reform-integration-20261206-r3/assets/it-investment-internalization-narrow-light.svg",
+          "decoded": true
+        },
+        {
+          "src": "/reviews/investment-reform-integration-20261206-r3/assets/it-investment-knowledge-boundaries-narrow-light.svg",
+          "decoded": true
+        },
+        {
+          "src": "/reviews/investment-reform-integration-20261206-r3/assets/operational-reform-analysis-narrow-light.svg",
+          "decoded": true
+        },
+        {
+          "src": "/reviews/investment-reform-integration-20261206-r3/assets/operational-reform-redesign-narrow-light.svg",
+          "decoded": true
+        },
+        {
+          "src": "/reviews/investment-reform-integration-20261206-r3/assets/operational-reform-delegation-narrow-light.svg",
+          "decoded": true
+        },
+        {
+          "src": "/reviews/investment-reform-integration-20261206-r3/assets/operational-reform-knowledge-narrow-light.svg",
+          "decoded": true
+        },
+        {
+          "src": "/reviews/investment-reform-integration-20261206-r3/assets/operational-reform-evaluation-narrow-light.svg",
+          "decoded": true
+        },
+        {
+          "src": "/reviews/investment-reform-integration-20261206-r3/assets/it-investment-models-narrow-light.svg",
+          "decoded": true
+        },
+        {
+          "src": "/reviews/investment-reform-integration-20261206-r3/assets/it-investment-boundary-narrow-light.svg",
+          "decoded": true
+        },
+        {
+          "src": "/reviews/investment-reform-integration-20261206-r3/assets/it-investment-capability-narrow-light.svg",
+          "decoded": true
+        }
+      ]
+    },
+    {
+      "width": 320,
+      "theme": "dark",
+      "documentWidth": 320,
+      "dom": 1347,
+      "tables": [
+        {
+          "client": 283,
+          "scroll": 283
+        },
+        {
+          "client": 283,
+          "scroll": 283
+        },
+        {
+          "client": 283,
+          "scroll": 283
+        },
+        {
+          "client": 283,
+          "scroll": 283
+        },
+        {
+          "client": 283,
+          "scroll": 283
+        },
+        {
+          "client": 283,
+          "scroll": 283
+        },
+        {
+          "client": 283,
+          "scroll": 283
+        },
+        {
+          "client": 283,
+          "scroll": 283
+        }
+      ],
+      "images": [
+        {
+          "src": "/reviews/investment-reform-integration-20261206-r3/assets/it-investment-cycle-narrow-dark.svg",
+          "decoded": true
+        },
+        {
+          "src": "/reviews/investment-reform-integration-20261206-r3/assets/it-investment-lifetime-narrow-dark.svg",
+          "decoded": true
+        },
+        {
+          "src": "/reviews/investment-reform-integration-20261206-r3/assets/it-investment-internalization-narrow-dark.svg",
+          "decoded": true
+        },
+        {
+          "src": "/reviews/investment-reform-integration-20261206-r3/assets/it-investment-knowledge-boundaries-narrow-dark.svg",
+          "decoded": true
+        },
+        {
+          "src": "/reviews/investment-reform-integration-20261206-r3/assets/operational-reform-analysis-narrow-dark.svg",
+          "decoded": true
+        },
+        {
+          "src": "/reviews/investment-reform-integration-20261206-r3/assets/operational-reform-redesign-narrow-dark.svg",
+          "decoded": true
+        },
+        {
+          "src": "/reviews/investment-reform-integration-20261206-r3/assets/operational-reform-delegation-narrow-dark.svg",
+          "decoded": true
+        },
+        {
+          "src": "/reviews/investment-reform-integration-20261206-r3/assets/operational-reform-knowledge-narrow-dark.svg",
+          "decoded": true
+        },
+        {
+          "src": "/reviews/investment-reform-integration-20261206-r3/assets/operational-reform-evaluation-narrow-dark.svg",
+          "decoded": true
+        },
+        {
+          "src": "/reviews/investment-reform-integration-20261206-r3/assets/it-investment-models-narrow-dark.svg",
+          "decoded": true
+        },
+        {
+          "src": "/reviews/investment-reform-integration-20261206-r3/assets/it-investment-boundary-narrow-dark.svg",
+          "decoded": true
+        },
+        {
+          "src": "/reviews/investment-reform-integration-20261206-r3/assets/it-investment-capability-narrow-dark.svg",
+          "decoded": true
+        }
+      ]
+    }
+  ],
+  "noJavaScript": {
+    "figures": 12,
+    "textPresent": true
+  },
+  "status": "passed"
+}

@@ -1,0 +1,16 @@
+✔ all approved compatibility URLs are unique and resolve without chains (4.0723ms)
+✔ compatibility preserves query and hash, giving explicit mappings precedence (7.0127ms)
+✔ five AI domains cover all 17 current articles exactly once and preserve prerequisite order (0.367ms)
+✔ virtual study IDs are independent of the listing location (0.1969ms)
+✔ investment/reform candidate preserves source body and publication identities (64.2985ms)
+✔ investment/reform every legacy heading maps directly to preserved explanation (1.5981ms)
+✔ investment/reform old bookmark resolves without modifying saved user object (6.3645ms)
+✔ investment/reform retains the NPV formula and all stated applicability conditions (3.3963ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 317.2598

@@ -6,6 +6,8 @@ publication_format: essay
 kind: essay
 section: essays
 status: published
+lifecycle: retired
+lifecycle_reason: "IT投資戦略の論考へ業務分析・役割設計・成果評価を統合。旧原稿・記事IDを保全。"
 public: true
 primaryCategory: business-transformation
 secondaryCategories: [continuous-value]

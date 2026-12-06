@@ -2,7 +2,7 @@
 
 `npm run build`で本文レイアウトを持つ全ページを検査。noindexのアーカイブも含め、検索エンジン向け公開と区別する。互換HTML54件は別のIA監査で検証する。
 
-対象 145ページ。目次あり 133、なし 12。Referenceあり 135、なし 10。
+対象 144ページ。目次あり 132、なし 12。Referenceあり 134、なし 10。
 
 共通ルール：描画済み本文のh2/h3から生成し、h2が2件以上で表示。一覧の移動単位が複数ある場合、本文1000文字以上でh3が複数ある構造、Book章構造も対象。Home、Reference本体、検索、404、互換リダイレクトは明示除外。既存IDとmetadata由来の一覧アンカーを保持。
 
@@ -85,9 +85,8 @@
 | /essays/ai-case-sharing-and-judgment/ | AI活用事例は、なぜノウハウにならないのか | あり | あり | あり | 14 | 主要見出しが複数 |
 | /essays/ai-essence/ | AI活用の本質を問う | あり | あり | あり | 7 | Book章構造 |
 | /essays/ai-intellectual-collaboration/ | AIを効率化ツールとして捉えることの限界 | あり | あり | あり | 14 | 主要見出しが複数 |
-| /essays/ai-investment-and-organizational-judgment/ | AI時代のIT投資戦略 ― 企業が蓄積すべきは技術ではなく判断力である | あり | あり | あり | 26 | 主要見出しが複数 |
+| /essays/ai-investment-and-organizational-judgment/ | AI時代のIT投資戦略 ― 企業が蓄積すべきは技術ではなく判断力である | あり | あり | あり | 20 | 主要見出しが複数 |
 | /essays/ai-operation-management-improvement/ | AIを使うことと、成果を生むことはなぜ違うのか | あり | あり | あり | 15 | 主要見出しが複数 |
-| /essays/ai-operational-reform-and-strategist/ | AI時代の業務改革 ― 現業担当者からストラテジストへ | あり | あり | あり | 17 | 主要見出しが複数 |
 | /essays/ai-roles-beyond-fde/ | AI人材はFDEだけではない――これから進む専門職の細分化 | あり | あり | あり | 12 | 主要見出しが複数 |
 | /essays/ai-verification-cost-and-learning/ | AIを使えば、本当に工数は削減されるのか | あり | あり | あり | 14 | 主要見出しが複数 |
 | /essays/dx-and-value/ | DXを学んで、「価値」という言葉が気になるようになった | なし | あり | あり | 6 | 長文の複数h3セクション |

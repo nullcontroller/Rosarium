@@ -1,0 +1,13 @@
+{
+  "production": false,
+  "reviewUrl": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/investment-reform-integration-20261206-r3/",
+  "loopback": "http://127.0.0.1:5273/reviews/investment-reform-integration-20261206-r3/",
+  "legacyPreview": "/reviews/investment-reform-integration-20261206-r3/legacy/",
+  "htmlSha256": "be798669aab09cf118be63cbf047f4807fa61d98c855099186d97ff001682311",
+  "assets": 48,
+  "source": "dist-review",
+  "analyticsInitializer": false,
+  "robots": "noindex,nofollow",
+  "sharedRoutesPreserved": true,
+  "limitations": "Isolated article preview. Full-site search/feed/PWA transition verified on isolated complete candidate at loopback, not shared preview catalogue."
+}

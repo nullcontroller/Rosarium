@@ -1,0 +1,98 @@
+{
+  "addedOrReworded": [
+    {
+      "text": "AI化する前に、業務そのものを疑う",
+      "url": "/essays/rethink-work-before-ai/",
+      "section": "不要な仕事を見直し、To-Beと要件を具体化する"
+    },
+    {
+      "text": "複数AIの役割分担と工程設計",
+      "url": "/software-engineering/multi-ai-orchestration/",
+      "section": "人間・AI・システムへ、何を任せるか"
+    },
+    {
+      "text": "AI出力の責任境界とHITL",
+      "url": "/evaluation-hitl/responsibility-and-hitl/",
+      "section": "人間・AI・システムへ、何を任せるか"
+    },
+    {
+      "text": "コンテキストに基づくAIと調査経路の選択",
+      "url": "/knowledge-context/context-before-model-performance/",
+      "section": "業務知識とコンテキストを、更新・継承できる形にする"
+    },
+    {
+      "text": "業務プロンプトの設計",
+      "url": "/knowledge-context/prompt-structure/",
+      "section": "業務知識とコンテキストを、更新・継承できる形にする"
+    },
+    {
+      "text": "生成AIセキュリティと脅威モデリング",
+      "url": "/architecture/security-threat-modeling/",
+      "section": "現業主体にもあるリスクを、組織で抑える"
+    }
+  ],
+  "removedOrReworded": [
+    {
+      "text": "AI化する前に業務を見直す",
+      "url": "/essays/rethink-work-before-ai/",
+      "section": "現業を理解する社員をストラテジストへ育成する"
+    }
+  ],
+  "final": [
+    {
+      "text": "作る・使う・作らないの判断",
+      "url": "/essays/it-strategy-and-not-building/",
+      "section": "総コストは、作った後まで含める"
+    },
+    {
+      "text": "AI化する前に、業務そのものを疑う",
+      "url": "/essays/rethink-work-before-ai/",
+      "section": "不要な仕事を見直し、To-Beと要件を具体化する"
+    },
+    {
+      "text": "要求とシステム方式の設計",
+      "url": "/architecture/requirements-to-system-method/",
+      "section": "不要な仕事を見直し、To-Beと要件を具体化する"
+    },
+    {
+      "text": "複数AIの役割分担と工程設計",
+      "url": "/software-engineering/multi-ai-orchestration/",
+      "section": "人間・AI・システムへ、何を任せるか"
+    },
+    {
+      "text": "AI出力の責任境界とHITL",
+      "url": "/evaluation-hitl/responsibility-and-hitl/",
+      "section": "人間・AI・システムへ、何を任せるか"
+    },
+    {
+      "text": "コンテキストに基づくAIと調査経路の選択",
+      "url": "/knowledge-context/context-before-model-performance/",
+      "section": "業務知識とコンテキストを、更新・継承できる形にする"
+    },
+    {
+      "text": "業務プロンプトの設計",
+      "url": "/knowledge-context/prompt-structure/",
+      "section": "業務知識とコンテキストを、更新・継承できる形にする"
+    },
+    {
+      "text": "生成AIセキュリティと脅威モデリング",
+      "url": "/architecture/security-threat-modeling/",
+      "section": "現業主体にもあるリスクを、組織で抑える"
+    },
+    {
+      "text": "役割・教育・評価を一つの運用にする",
+      "url": "/practices/adoption-governance/",
+      "section": "育成・評価・知識継承を、日常の改革へ結び付ける"
+    },
+    {
+      "text": "AIの能力と人間のAI活用能力",
+      "url": "/essays/ai-capability-and-organization/",
+      "section": "育成・評価・知識継承を、日常の改革へ結び付ける"
+    }
+  ],
+  "historicalTopicLink": {
+    "before": "essays/ai-operational-reform-and-strategist",
+    "after": "essays/ai-investment-and-organizational-judgment",
+    "historyTextRetained": true
+  }
+}

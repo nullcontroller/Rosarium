@@ -1,0 +1,710 @@
+{
+  "base": "http://127.0.0.1:5287",
+  "route": "/essays/ai-investment-and-organizational-judgment/",
+  "phase": "candidate",
+  "method": "Windows Edge viewport emulation, isolated storage and analytics blocked before navigation; not physical device",
+  "rows": [
+    {
+      "width": 1440,
+      "theme": "light",
+      "documentWidth": 1440,
+      "dom": 1347,
+      "tables": [
+        {
+          "client": 694,
+          "scroll": 694
+        },
+        {
+          "client": 694,
+          "scroll": 694
+        },
+        {
+          "client": 694,
+          "scroll": 694
+        },
+        {
+          "client": 694,
+          "scroll": 694
+        },
+        {
+          "client": 694,
+          "scroll": 694
+        },
+        {
+          "client": 694,
+          "scroll": 694
+        },
+        {
+          "client": 694,
+          "scroll": 694
+        },
+        {
+          "client": 694,
+          "scroll": 694
+        }
+      ],
+      "images": [
+        {
+          "src": "/diagrams/editorial/it-investment-cycle-wide-light.svg",
+          "decoded": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-lifetime-wide-light.svg",
+          "decoded": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-internalization-wide-light.svg",
+          "decoded": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-knowledge-boundaries-wide-light.svg",
+          "decoded": true
+        },
+        {
+          "src": "/diagrams/editorial/operational-reform-analysis-wide-light.svg",
+          "decoded": true
+        },
+        {
+          "src": "/diagrams/editorial/operational-reform-redesign-wide-light.svg",
+          "decoded": true
+        },
+        {
+          "src": "/diagrams/editorial/operational-reform-delegation-wide-light.svg",
+          "decoded": true
+        },
+        {
+          "src": "/diagrams/editorial/operational-reform-knowledge-wide-light.svg",
+          "decoded": true
+        },
+        {
+          "src": "/diagrams/editorial/operational-reform-evaluation-wide-light.svg",
+          "decoded": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-models-wide-light.svg",
+          "decoded": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-boundary-wide-light.svg",
+          "decoded": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-capability-wide-light.svg",
+          "decoded": true
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "documentWidth": 1440,
+      "dom": 1347,
+      "tables": [
+        {
+          "client": 694,
+          "scroll": 694
+        },
+        {
+          "client": 694,
+          "scroll": 694
+        },
+        {
+          "client": 694,
+          "scroll": 694
+        },
+        {
+          "client": 694,
+          "scroll": 694
+        },
+        {
+          "client": 694,
+          "scroll": 694
+        },
+        {
+          "client": 694,
+          "scroll": 694
+        },
+        {
+          "client": 694,
+          "scroll": 694
+        },
+        {
+          "client": 694,
+          "scroll": 694
+        }
+      ],
+      "images": [
+        {
+          "src": "/diagrams/editorial/it-investment-cycle-wide-dark.svg",
+          "decoded": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-lifetime-wide-dark.svg",
+          "decoded": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-internalization-wide-dark.svg",
+          "decoded": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-knowledge-boundaries-wide-dark.svg",
+          "decoded": true
+        },
+        {
+          "src": "/diagrams/editorial/operational-reform-analysis-wide-dark.svg",
+          "decoded": true
+        },
+        {
+          "src": "/diagrams/editorial/operational-reform-redesign-wide-dark.svg",
+          "decoded": true
+        },
+        {
+          "src": "/diagrams/editorial/operational-reform-delegation-wide-dark.svg",
+          "decoded": true
+        },
+        {
+          "src": "/diagrams/editorial/operational-reform-knowledge-wide-dark.svg",
+          "decoded": true
+        },
+        {
+          "src": "/diagrams/editorial/operational-reform-evaluation-wide-dark.svg",
+          "decoded": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-models-wide-dark.svg",
+          "decoded": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-boundary-wide-dark.svg",
+          "decoded": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-capability-wide-dark.svg",
+          "decoded": true
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "documentWidth": 390,
+      "dom": 1347,
+      "tables": [
+        {
+          "client": 353,
+          "scroll": 353
+        },
+        {
+          "client": 353,
+          "scroll": 353
+        },
+        {
+          "client": 353,
+          "scroll": 353
+        },
+        {
+          "client": 353,
+          "scroll": 353
+        },
+        {
+          "client": 353,
+          "scroll": 353
+        },
+        {
+          "client": 353,
+          "scroll": 353
+        },
+        {
+          "client": 353,
+          "scroll": 353
+        },
+        {
+          "client": 353,
+          "scroll": 353
+        }
+      ],
+      "images": [
+        {
+          "src": "/diagrams/editorial/it-investment-cycle-narrow-light.svg",
+          "decoded": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-lifetime-narrow-light.svg",
+          "decoded": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-internalization-narrow-light.svg",
+          "decoded": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-knowledge-boundaries-narrow-light.svg",
+          "decoded": true
+        },
+        {
+          "src": "/diagrams/editorial/operational-reform-analysis-narrow-light.svg",
+          "decoded": true
+        },
+        {
+          "src": "/diagrams/editorial/operational-reform-redesign-narrow-light.svg",
+          "decoded": true
+        },
+        {
+          "src": "/diagrams/editorial/operational-reform-delegation-narrow-light.svg",
+          "decoded": true
+        },
+        {
+          "src": "/diagrams/editorial/operational-reform-knowledge-narrow-light.svg",
+          "decoded": true
+        },
+        {
+          "src": "/diagrams/editorial/operational-reform-evaluation-narrow-light.svg",
+          "decoded": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-models-narrow-light.svg",
+          "decoded": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-boundary-narrow-light.svg",
+          "decoded": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-capability-narrow-light.svg",
+          "decoded": true
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "documentWidth": 390,
+      "dom": 1347,
+      "tables": [
+        {
+          "client": 353,
+          "scroll": 353
+        },
+        {
+          "client": 353,
+          "scroll": 353
+        },
+        {
+          "client": 353,
+          "scroll": 353
+        },
+        {
+          "client": 353,
+          "scroll": 353
+        },
+        {
+          "client": 353,
+          "scroll": 353
+        },
+        {
+          "client": 353,
+          "scroll": 353
+        },
+        {
+          "client": 353,
+          "scroll": 353
+        },
+        {
+          "client": 353,
+          "scroll": 353
+        }
+      ],
+      "images": [
+        {
+          "src": "/diagrams/editorial/it-investment-cycle-narrow-dark.svg",
+          "decoded": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-lifetime-narrow-dark.svg",
+          "decoded": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-internalization-narrow-dark.svg",
+          "decoded": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-knowledge-boundaries-narrow-dark.svg",
+          "decoded": true
+        },
+        {
+          "src": "/diagrams/editorial/operational-reform-analysis-narrow-dark.svg",
+          "decoded": true
+        },
+        {
+          "src": "/diagrams/editorial/operational-reform-redesign-narrow-dark.svg",
+          "decoded": true
+        },
+        {
+          "src": "/diagrams/editorial/operational-reform-delegation-narrow-dark.svg",
+          "decoded": true
+        },
+        {
+          "src": "/diagrams/editorial/operational-reform-knowledge-narrow-dark.svg",
+          "decoded": true
+        },
+        {
+          "src": "/diagrams/editorial/operational-reform-evaluation-narrow-dark.svg",
+          "decoded": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-models-narrow-dark.svg",
+          "decoded": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-boundary-narrow-dark.svg",
+          "decoded": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-capability-narrow-dark.svg",
+          "decoded": true
+        }
+      ]
+    },
+    {
+      "width": 320,
+      "theme": "light",
+      "documentWidth": 320,
+      "dom": 1347,
+      "tables": [
+        {
+          "client": 283,
+          "scroll": 283
+        },
+        {
+          "client": 283,
+          "scroll": 283
+        },
+        {
+          "client": 283,
+          "scroll": 283
+        },
+        {
+          "client": 283,
+          "scroll": 283
+        },
+        {
+          "client": 283,
+          "scroll": 283
+        },
+        {
+          "client": 283,
+          "scroll": 283
+        },
+        {
+          "client": 283,
+          "scroll": 283
+        },
+        {
+          "client": 283,
+          "scroll": 283
+        }
+      ],
+      "images": [
+        {
+          "src": "/diagrams/editorial/it-investment-cycle-narrow-light.svg",
+          "decoded": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-lifetime-narrow-light.svg",
+          "decoded": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-internalization-narrow-light.svg",
+          "decoded": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-knowledge-boundaries-narrow-light.svg",
+          "decoded": true
+        },
+        {
+          "src": "/diagrams/editorial/operational-reform-analysis-narrow-light.svg",
+          "decoded": true
+        },
+        {
+          "src": "/diagrams/editorial/operational-reform-redesign-narrow-light.svg",
+          "decoded": true
+        },
+        {
+          "src": "/diagrams/editorial/operational-reform-delegation-narrow-light.svg",
+          "decoded": true
+        },
+        {
+          "src": "/diagrams/editorial/operational-reform-knowledge-narrow-light.svg",
+          "decoded": true
+        },
+        {
+          "src": "/diagrams/editorial/operational-reform-evaluation-narrow-light.svg",
+          "decoded": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-models-narrow-light.svg",
+          "decoded": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-boundary-narrow-light.svg",
+          "decoded": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-capability-narrow-light.svg",
+          "decoded": true
+        }
+      ]
+    },
+    {
+      "width": 320,
+      "theme": "dark",
+      "documentWidth": 320,
+      "dom": 1347,
+      "tables": [
+        {
+          "client": 283,
+          "scroll": 283
+        },
+        {
+          "client": 283,
+          "scroll": 283
+        },
+        {
+          "client": 283,
+          "scroll": 283
+        },
+        {
+          "client": 283,
+          "scroll": 283
+        },
+        {
+          "client": 283,
+          "scroll": 283
+        },
+        {
+          "client": 283,
+          "scroll": 283
+        },
+        {
+          "client": 283,
+          "scroll": 283
+        },
+        {
+          "client": 283,
+          "scroll": 283
+        }
+      ],
+      "images": [
+        {
+          "src": "/diagrams/editorial/it-investment-cycle-narrow-dark.svg",
+          "decoded": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-lifetime-narrow-dark.svg",
+          "decoded": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-internalization-narrow-dark.svg",
+          "decoded": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-knowledge-boundaries-narrow-dark.svg",
+          "decoded": true
+        },
+        {
+          "src": "/diagrams/editorial/operational-reform-analysis-narrow-dark.svg",
+          "decoded": true
+        },
+        {
+          "src": "/diagrams/editorial/operational-reform-redesign-narrow-dark.svg",
+          "decoded": true
+        },
+        {
+          "src": "/diagrams/editorial/operational-reform-delegation-narrow-dark.svg",
+          "decoded": true
+        },
+        {
+          "src": "/diagrams/editorial/operational-reform-knowledge-narrow-dark.svg",
+          "decoded": true
+        },
+        {
+          "src": "/diagrams/editorial/operational-reform-evaluation-narrow-dark.svg",
+          "decoded": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-models-narrow-dark.svg",
+          "decoded": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-boundary-narrow-dark.svg",
+          "decoded": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-capability-narrow-dark.svg",
+          "decoded": true
+        }
+      ]
+    }
+  ],
+  "search": {
+    "ストラテジスト": {
+      "urls": [
+        "/career/",
+        "/essays/ai-investment-and-organizational-judgment/"
+      ],
+      "milliseconds": [
+        181.1000000089407,
+        6.0999999940395355,
+        6.100000008940697,
+        10.5,
+        6.199999988079071
+      ]
+    },
+    "SIPOC": {
+      "urls": [
+        "/essays/ai-investment-and-organizational-judgment/",
+        "/reference/glossary/"
+      ],
+      "milliseconds": [
+        64.6000000089407,
+        12.5,
+        13.399999991059303,
+        17,
+        17.200000002980232
+      ]
+    },
+    "NPV": {
+      "urls": [
+        "/essays/ai-investment-and-organizational-judgment/",
+        "/reference/glossary/"
+      ],
+      "milliseconds": [
+        28.69999998807907,
+        10.5,
+        14.5,
+        11.400000005960464,
+        13.099999994039536
+      ]
+    },
+    "デリゲーション": {
+      "urls": [
+        "/essays/ai-investment-and-organizational-judgment/"
+      ],
+      "milliseconds": [
+        3.4000000059604645,
+        3.9000000059604645,
+        2.8999999910593033,
+        4.200000002980232,
+        3.5
+      ]
+    }
+  },
+  "legacy": [
+    {
+      "fragment": "依頼先ではなく改革の主体を変える",
+      "destination": "/essays/ai-investment-and-organizational-judgment/#第ⅰ部なぜ業務改革の習慣を変えるのか",
+      "status": 200,
+      "arrived": true
+    },
+    {
+      "fragment": "現業担当者から改革を構想するストラテジストへ",
+      "destination": "/essays/ai-investment-and-organizational-judgment/#第ⅱ部現業担当者はどう改革を構想するか",
+      "status": 200,
+      "arrived": true
+    },
+    {
+      "fragment": "現状を目的に応じた見方で分析する",
+      "destination": "/essays/ai-investment-and-organizational-judgment/#目的境界タスクから現状を理解する",
+      "status": 200,
+      "arrived": true
+    },
+    {
+      "fragment": "自動化の前に残す仕事を選ぶ",
+      "destination": "/essays/ai-investment-and-organizational-judgment/#不要な仕事を見直しto-beと要件を具体化する",
+      "status": 200,
+      "arrived": true
+    },
+    {
+      "fragment": "to-be業務を要求と実現条件に分ける",
+      "destination": "/essays/ai-investment-and-organizational-judgment/#不要な仕事を見直しto-beと要件を具体化する",
+      "status": 200,
+      "arrived": true
+    },
+    {
+      "fragment": "人間aiシステムの役割を選び直す",
+      "destination": "/essays/ai-investment-and-organizational-judgment/#人間aiシステムへ何を任せるか",
+      "status": 200,
+      "arrived": true
+    },
+    {
+      "fragment": "委任する作業と残る責任を設計する",
+      "destination": "/essays/ai-investment-and-organizational-judgment/#人間aiシステムへ何を任せるか",
+      "status": 200,
+      "arrived": true
+    },
+    {
+      "fragment": "業務知識をaiと組織の両方で使える形にする",
+      "destination": "/essays/ai-investment-and-organizational-judgment/#業務知識とコンテキストを更新継承できる形にする",
+      "status": 200,
+      "arrived": true
+    },
+    {
+      "fragment": "小さく試し結果から設計へ戻る",
+      "destination": "/essays/ai-investment-and-organizational-judgment/#小さく検証し出力ではなく業務成果まで評価する",
+      "status": 200,
+      "arrived": true
+    },
+    {
+      "fragment": "精度利用業務成果を分けて評価する",
+      "destination": "/essays/ai-investment-and-organizational-judgment/#小さく検証し出力ではなく業務成果まで評価する",
+      "status": 200,
+      "arrived": true
+    },
+    {
+      "fragment": "現業と横断的専門支援を組み合わせる",
+      "destination": "/essays/ai-investment-and-organizational-judgment/#現業の自律性と横断的専門支援統制を両立する",
+      "status": 200,
+      "arrived": true
+    },
+    {
+      "fragment": "現業主体にもあるリスクを抑える",
+      "destination": "/essays/ai-investment-and-organizational-judgment/#現業主体にもあるリスクを組織で抑える",
+      "status": 200,
+      "arrived": true
+    },
+    {
+      "fragment": "人材育成と評価制度を改革の実践へ結び付ける",
+      "destination": "/essays/ai-investment-and-organizational-judgment/#育成評価知識継承を日常の改革へ結び付ける",
+      "status": 200,
+      "arrived": true
+    },
+    {
+      "fragment": "it投資戦略との接続",
+      "destination": "/essays/ai-investment-and-organizational-judgment/#システムと組織能力へ経営資源を配分する",
+      "status": 200,
+      "arrived": true
+    },
+    {
+      "fragment": "現業担当者の業務改革チェック",
+      "destination": "/essays/ai-investment-and-organizational-judgment/#it投資と業務改革の判断チェック",
+      "status": 200,
+      "arrived": true
+    },
+    {
+      "fragment": "まとめ",
+      "destination": "/essays/ai-investment-and-organizational-judgment/#まとめ",
+      "status": 200,
+      "arrived": true
+    },
+    {
+      "fragment": "参考資料と本稿の位置づけ",
+      "destination": "/essays/ai-investment-and-organizational-judgment/#参考資料",
+      "status": 200,
+      "arrived": true
+    }
+  ],
+  "noJavaScript": {
+    "figures": 12,
+    "textPresent": true
+  },
+  "status": "passed"
+}

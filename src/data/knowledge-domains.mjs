@@ -351,7 +351,7 @@ export const primaryDomain = entry => {
   return assignment.primary;
 };
 export const planningGroups = [
-  { id: "reading", title: "業務課題から投資と対象範囲を判断する", summary: "仕事の必要性と価値を問い、作る・使う・作らないを総コストと維持責任から選ぶ。", ids: ["essays/it-strategy-and-not-building", "essays/ai-investment-and-organizational-judgment", "essays/ai-operational-reform-and-strategist"] }
+  { id: "reading", title: "業務課題から投資と対象範囲を判断する", summary: "仕事の必要性と価値を問い、作る・使う・作らないを総コストと維持責任から選ぶ。", ids: ["essays/it-strategy-and-not-building", "essays/ai-investment-and-organizational-judgment"] }
 ];
 export const systemDesignGroups = [
   {

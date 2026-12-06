@@ -1,6 +1,6 @@
 ---
 title: "AI時代のIT投資戦略 ― 企業が蓄積すべきは技術ではなく判断力である"
-summary: "AI時代に変えるべきは、業務改革を専門家へ委ね続ける習慣である。現業担当者が改善を構想し、専門家とAIを活用して改革を継続できる組織へ変わるための投資を、経済的寿命・総コストと能力形成から考える。"
+summary: "AI時代に変えるべき業務改革の習慣を、IT投資、仮想の申請業務、組織設計から考える。現業が改革を構想し、専門家とAIで実現・評価を続けるために、企業が何へ投資するべきかを論じる。"
 layer: publication
 publication_format: essay
 kind: essay
@@ -13,36 +13,25 @@ entry_points: [ai, dx]
 tags: [IT投資戦略, AI投資, TCO, FDE, 要求定義, 要件定義, 人材育成, 組織能力]
 published_at: "2026-12-06"
 last_updated: "2026-12-06"
-update_type: new
+update_type: revised
+update_note: "業務改革の分析・役割設計・成果評価をIT投資と組織能力の論考へ統合"
 ---
 
-AI時代に企業が変えるべきものは、利用する技術だけではなく、これまでの業務改革の習慣です。従来のSIerへの依頼の延長線上で、依頼先をFDEやAIへ置き換えるだけでは、企業の改革能力が向上するとは限りません。
+AI時代に企業が変えるべきものは、利用する技術だけではなく、これまでの業務改革の習慣です。従来のSIerへの依頼の延長線上で、依頼先をFDEやAIへ置き換えるだけでは、課題設定や改善構想を外部へ委ねる構造は変わりません。
 
-業務を理解している担当者自身が、何が課題で、どのように改善するべきかを検討する。そのうえで、不足する専門性と技術を社内外の専門家とAIによって補完する。私は、こうした改革を日常的に続けられる人材と組織文化の形成へ、企業がより多くの経営資源を配分するべきだと考えています。
+業務を理解する現業担当者自身が、何が課題で、どの仕事を残し、どう改善するかを構想する。不足する専門性と実装能力は、社内外の専門家とAIで補完する。私は、この改革を続けられる人材と組織能力の形成へ、企業がより多くの経営資源を配分するべきだと考えています。
 
-本稿では、個別システムの投資回収と、現業が主体的に改革を構想・評価・選び直せる組織へ変わるための投資を、一つの戦略として考察します。判断能力の蓄積や社員のストラテジスト化は、それ自体が最終目的ではなく、企業自身が業務を改革し続けるための手段です。
+本稿は、なぜ改革の習慣を変えるのか、現業はどう改革を進めるのか、企業は何へ投資するのか、という三つの問いをつなぎます。個別システムの費用と経済的寿命から、業務分析、責任分担、人材育成までを扱い、個別手法の実装詳細は専門記事へ委ねます。技術や専門家を不要とする主張ではありません。
 
-## AIの進化によって、投資すべき能力が変わる
-AIによるコード生成、技術調査、設計案の比較、テストの作成、既存システムの分析は、実装や調査を補完する手段になります。従来なら人手や専門性の不足で見送っていた案も、検討の対象へ入れられるようになってきました。
+<span id="aiの進化によって投資すべき能力が変わる" aria-hidden="true"></span>
+<span id="依頼先ではなく業務改革の習慣を変える" aria-hidden="true"></span>
+<span id="依頼先ではなく改革の主体を変える" aria-hidden="true"></span>
 
-ただし、候補を用意することと、業務で採用できることは異なります。生成されたコードの妥当性、データの扱い、既存システムへの影響を確認する技術的専門性は引き続き必要です。AIに支援できる仕事が増えても、何を実現するべきか、何を許容しないかという企業の判断は残ります。
+## 第Ⅰ部：なぜ、業務改革の習慣を変えるのか
 
-<figure class="diagram diagram-static editorial-figure">
-  <div class="editorial-wide">
-    <a class="diagram-light" href="/diagrams/editorial/it-investment-judgment-wide-light.svg" aria-label="実装支援と企業の判断を拡大表示"><img class="diagram-light" src="/diagrams/editorial/it-investment-judgment-wide-light.svg" alt="AIや外部専門家が選択肢と根拠の用意を支援し、企業が業務目的・制約と照合して採否を判断する。技術的な検証と専門家のレビューも必要。" width="680" height="300" loading="lazy" decoding="async" /></a>
-    <a class="diagram-dark" href="/diagrams/editorial/it-investment-judgment-wide-dark.svg" aria-label="実装支援と企業の判断を拡大表示"><img class="diagram-dark" src="/diagrams/editorial/it-investment-judgment-wide-dark.svg" alt="AIや外部専門家が選択肢と根拠の用意を支援し、企業が業務目的・制約と照合して採否を判断する。技術的な検証と専門家のレビューも必要。" width="680" height="300" loading="lazy" decoding="async" /></a>
-  </div>
-  <div class="editorial-narrow">
-    <a class="diagram-light" href="/diagrams/editorial/it-investment-judgment-narrow-light.svg" aria-label="実装支援と企業の判断を拡大表示"><img class="diagram-light" src="/diagrams/editorial/it-investment-judgment-narrow-light.svg" alt="AIや外部専門家が選択肢と根拠の用意を支援し、企業が業務目的・制約と照合して採否を判断する。技術的な検証と専門家のレビューも必要。" width="280" height="460" loading="lazy" decoding="async" /></a>
-    <a class="diagram-dark" href="/diagrams/editorial/it-investment-judgment-narrow-dark.svg" aria-label="実装支援と企業の判断を拡大表示"><img class="diagram-dark" src="/diagrams/editorial/it-investment-judgment-narrow-dark.svg" alt="AIや外部専門家が選択肢と根拠の用意を支援し、企業が業務目的・制約と照合して採否を判断する。技術的な検証と専門家のレビューも必要。" width="280" height="460" loading="lazy" decoding="async" /></a>
-  </div>
-</figure>
+AIによるコード生成、調査、方式比較、テスト作成は、実現候補を広げます。しかし、案を生成できることと、業務へ採用して維持できることは異なります。生成された案の妥当性、情報管理、既存システムへの影響を確認する専門性は残ります。
 
-ここでいう判断力は、技術を知らずに採否を決める能力ではありません。業務上の必要性と技術の特性を結び付け、根拠と制約を説明し、専門家へ確認すべきことを識別できる能力です。特定の実装方式を覚えることだけに投資すると、その方式が変わった際に、選び直すための根拠が不足します。
-
-「技術ではなく判断力」という主張は、技術資産や技術者を不要とする意味ではありません。現業が業務の改善目的を定め、技術を理解・評価し、必要なら別の手段へ移れるようにする能力を、企業が優先的に蓄積するべきだという意味です。
-
-## 依頼先ではなく、業務改革の習慣を変える
+判断力とは、技術を知らずに採否を決める能力ではありません。目的と技術の特性を結び付け、根拠と制約を説明し、自ら判断できない点を専門家へ確認する能力です。製品や実装方式が変わっても、必要な仕組みを選び直すために蓄積します。
 
 批判の対象は、SIerやFDEという職種・企業ではありません。課題設定や改善構想まで専門家へ委ね続け、自社は導入する仕組みを受け取るという行動様式です。従来のSIerにも顧客主体の改革を支援する形態があり、FDEにも現業の判断能力を育て、知識移転を促進する役割があります。名称や所属先ではなく、誰が改革を構想し、次の改善を判断できるかで評価します。
 
@@ -71,8 +60,11 @@ AIによるコード生成、技術調査、設計案の比較、テストの作
 
 専門家への相談がなくなるわけではありません。変えるのは、相談に持ち込む課題や改善案を誰が考え、その根拠を誰が持ち続けるかです。実装や専門的な評価を任せても、現業が業務成果を確認し、次の見直しを構想できる状態を目指します。
 
-## AI技術の陳腐化と投資回収
-### 動く期間と、維持する合理性がある期間を分ける
+<span id="ai技術の陳腐化と投資回収" aria-hidden="true"></span>
+
+### 技術の寿命と総コストから、投資回収を考える
+
+#### 動く期間と、維持する合理性がある期間を分ける
 
 システムの**技術的寿命**と**経済的寿命**は一致するとは限りません。前者は必要な動作や品質を技術的に維持できる期間、後者は代替手段と比較して、そのシステムを使い続ける経済的合理性がある期間として区別します。
 
@@ -82,7 +74,7 @@ AI技術の変化は、独自システムの経済的寿命を短くする可能
 
 <span id="tcoは作った後まで含める" aria-hidden="true"></span>
 
-### 総コストは、作った後まで含める
+#### 総コストは、作った後まで含める
 
 TCO（Total Cost of Ownership：総保有コスト）には、初期企画・設計・開発だけでなく、外部専門人材への委託、運用・保守、モデル更新、回帰評価、障害対応、技術移行、廃止までを含めます。内製でも社員の時間や検証環境は必要であり、外注しなかった費用だけを便益と数えることはできません。
 
@@ -101,6 +93,8 @@ TCO（Total Cost of Ownership：総保有コスト）には、初期企画・設
 
 比較する業務範囲、期間、品質条件をそろえ、現状維持や既製品の利用を基準に、追加の便益と追加の費用を評価します。時間が空くことと、支出が減ることや売上が増えることを区別し、同じ効果を二重に計上しません。利用終了時の移行・廃止費用も、回収時点より後だからといって落とさないようにします。
 
+ROI（Return on Investment：投資利益率）は、定めた評価範囲の投資額に対する利益の割合を見る指標です。便益からどの費用を控除するか、期間と分母を明示し、単なる売上や削減時間と混同しません。比率だけでは便益の時期やリスクを十分に表せないため、回収時点と併せて確認します。
+
 複数年の金額を比べる場合は、発生時期をそろえるため、割引現在価値を用いる考え方があります。同じ評価範囲の金額換算可能な増分便益を $B_t$、増分費用を $C_t$ とすると、正味現在価値（NPV）を表す、一定の割引率を置く簡略モデルは次のとおりです。
 
 $$
@@ -115,36 +109,10 @@ $H$ は評価する最終期で0以上の整数、$t$ は各期、$r$ は1期当
 
 短期間で回収できる案や、独自要件に継続的な価値がある案は、技術変化が速くても合理的な投資になり得ます。反対に、実装できるという理由だけでは、回収可能性を説明できません。維持できる実装範囲の選び方は、[作る・使う・作らないの判断](/essays/it-strategy-and-not-building/)で詳しく扱っています。
 
-## 要件定義書を得ることと、要件定義能力を得ることは違う
-外部専門家やAIが作成した要件定義書は、有用な成果物になり得ます。しかし、文書の所有と、その文書に含まれる判断を理解して変更できることは別です。要件定義を文書作成の作業だけとして捉えると、企業側に残すべき意思決定を見失います。
+<span id="fdeへの投資によって企業に何が残るのか" aria-hidden="true"></span>
 
-本稿では、**要求定義**を経営・業務の目的、課題、望ましい業務の姿と必要性を明らかにすること、**要件定義**をその要求からシステムが満たすべき機能・品質・制約・受入条件を具体化することとして区別します。工程名や職務範囲は組織によって異なり、実際には両者を行き来して整合させます。
+### FDEへの投資と、三つの内製化
 
-| 判断の対象 | 自社で説明できるようにすること |
-| --- | --- |
-| 課題と業務の必要性 | 誰のどの問題を解き、その仕事を残す理由があるか |
-| To-Be業務 | 何が変われば目的を達成したと言えるか |
-| 要求の優先順位と対象範囲 | 何を先に行い、何をシステム化しないか |
-| 機能・非機能要件 | 必要な動作と品質、運用条件をどう具体化したか |
-| 制約と許容リスク | 守る条件と、誰がどのリスクを引き受けるか |
-| 受入条件 | 何を根拠に採用・保留・不採用を決めるか |
-
-AIや専門家は調査や文書化を支援できます。企業はその根拠、代替案、未確定事項を理解し、必要な決裁者と業務責任者が採否を決められる状態を作ります。専門的な内容まで全社員が一人で判断する必要はなく、どこから誰のレビューを求めるかを決めることも能力の一部です。
-
-<figure class="diagram diagram-static editorial-figure">
-  <div class="editorial-wide">
-    <a class="diagram-light" href="/diagrams/editorial/it-investment-handover-wide-light.svg" aria-label="成果物の受領と能力の蓄積を拡大表示"><img class="diagram-light" src="/diagrams/editorial/it-investment-handover-wide-light.svg" alt="文書を受け取っただけでは次の変更を判断できるか未確認。共同で比較・評価し、社員が理由を説明して記録することが、次の判断を担う条件になる。能力形成や外部依存は契約と実践次第であり、必然ではない。" width="680" height="310" loading="lazy" decoding="async" /></a>
-    <a class="diagram-dark" href="/diagrams/editorial/it-investment-handover-wide-dark.svg" aria-label="成果物の受領と能力の蓄積を拡大表示"><img class="diagram-dark" src="/diagrams/editorial/it-investment-handover-wide-dark.svg" alt="文書を受け取っただけでは次の変更を判断できるか未確認。共同で比較・評価し、社員が理由を説明して記録することが、次の判断を担う条件になる。能力形成や外部依存は契約と実践次第であり、必然ではない。" width="680" height="310" loading="lazy" decoding="async" /></a>
-  </div>
-  <div class="editorial-narrow">
-    <a class="diagram-light" href="/diagrams/editorial/it-investment-handover-narrow-light.svg" aria-label="成果物の受領と能力の蓄積を拡大表示"><img class="diagram-light" src="/diagrams/editorial/it-investment-handover-narrow-light.svg" alt="文書を受け取っただけでは次の変更を判断できるか未確認。共同で比較・評価し、社員が理由を説明して記録することが、次の判断を担う条件になる。能力形成や外部依存は契約と実践次第であり、必然ではない。" width="280" height="460" loading="lazy" decoding="async" /></a>
-    <a class="diagram-dark" href="/diagrams/editorial/it-investment-handover-narrow-dark.svg" aria-label="成果物の受領と能力の蓄積を拡大表示"><img class="diagram-dark" src="/diagrams/editorial/it-investment-handover-narrow-dark.svg" alt="文書を受け取っただけでは次の変更を判断できるか未確認。共同で比較・評価し、社員が理由を説明して記録することが、次の判断を担う条件になる。能力形成や外部依存は契約と実践次第であり、必然ではない。" width="280" height="460" loading="lazy" decoding="async" /></a>
-  </div>
-</figure>
-
-成果物を受け取るだけの契約が必ず失敗するわけではありません。必要な範囲を外部へ任せる選択もあります。ただし、自社の継続改善能力を求める投資なら、説明会への参加だけでなく、社員が代替案を比較し、変更理由を説明する機会まで設ける必要があります。要求から方式へ具体化する方法は、[要求とシステム方式の設計](/architecture/requirements-to-system-method/)へ接続します。
-
-## FDEへの投資によって企業に何が残るのか
 FDE（Forward Deployed Engineer）は、顧客の現場へ深く関わり、課題の理解からシステムの構築・導入へつなぐ役割です。職務範囲や契約条件は企業によって異なり、単なる実装担当者と一律に捉えることはできません。
 
 例えば[OpenAIのFDE公式採用情報](https://openai.com/careers/forward-deployed-engineer-%28fde%29-nyc-new-york-city/)では、顧客の技術・業務チームと協働し、課題探索、技術的な対象範囲の設定、設計、構築、本番展開に関わる職務が示されています。これは一企業の公開職務情報で、すべてのFDEの権限や契約を定めるものではありません。
@@ -153,7 +121,7 @@ FDE（Forward Deployed Engineer）は、顧客の現場へ深く関わり、課�
 
 課題設定から設計の採否まで任せ、企業が成果物を受け取るだけでは、選択の理由が自社に残らない可能性があります。一方、共同で分析・評価し、判断根拠や変更手順を共有する支援には、次の改革を担う力を育てる価値があります。知識移転を肩書きから推測せず、契約と実践で確認します。
 
-### 内製化するものを三つに分ける
+#### 内製化するものを三つに分ける
 
 この問題を「専門家を自社で雇えばよい」と捉える前に、投資の目的を分ける必要があります。
 
@@ -174,10 +142,13 @@ FDE（Forward Deployed Engineer）は、顧客の現場へ深く関わり、課�
 
 三つは異なる目的であり、必然的に進む成熟段階ではありません。社内の専門部門に実装や設計の能力が蓄積されても、それだけで現業部門の判断能力まで向上するとは限りません。必要な組合せを決め、実装や専門人材の確保を、現業の判断能力を育てることへどう接続するかを問います。
 
-## 社内FDEを設置すれば解決するのか
+<span id="社内fdeを設置すれば解決するのか" aria-hidden="true"></span>
+
+### 社内FDEでも越える必要がある、業務知識の境界
+
 ここでは、企業内部で各部門の課題分析や設計・実装を支援する専門人材を、便宜上「社内FDE」と呼びます。標準化された職種名や、すべての企業で同じ職務範囲を持つ役職を意味しません。
 
-### 企業固有の知識を再利用できる利点
+#### 企業固有の知識を再利用できる利点
 
 社外FDEと比べ、社内FDEには次の利点が考えられます。実際に得られるかは、経験、情報へのアクセス、組織運営によって異なります。
 
@@ -203,30 +174,214 @@ FDE（Forward Deployed Engineer）は、顧客の現場へ深く関わり、課�
 
 企業の組織上の境界と、業務知識の境界は必ずしも一致しません。社内FDEへの置換によって企業共通の知識を習得する負担を軽減できても、部門固有の業務理解に必要な負担までなくなるとは限りません。
 
-### 同じ会社でも、業務分析は省略できない
+企業共通の知識があっても、目的、入出力、判断基準、例外、既存システムと部門間の依存関係は分析し直す必要があります。具体的な分析の進め方は第Ⅱ部で扱います。
 
-必要に応じて、業務目的と成果物、入力・処理・出力、目標とタスクの構造、業務フロー、判断基準と例外処理、暗黙知、関係部門との依存関係、既存システムと業務上の制約を確認します。必要な深さは、変更の影響と既知・未知の範囲によって決めます。
+現業が課題設定と要求・要件定義を専門部門へ委ね続ければ、依存先が社外から社内へ移っただけになる可能性があります。これは委託先の選定だけでなく、判断能力をどこへ配置するかという組織設計の問題です。社内FDEが現場へ入り、共同で判断能力を育てる進め方も、その実態で評価します。
 
-分析の観点の一つが、**IPO（Input・Process・Output）**です。業務の入力、処理、出力を整理し、どの情報がどの成果物へ変わるのかを確認します。[Open Universityの業務管理教材](https://www.open.edu/openlearn/money-business/business-strategy-studies/introduction-operations-management/content-section-2)も、業務を入力・変換・出力の関係で捉えています。
+<span id="現業を理解する社員をストラテジストへ育成する" aria-hidden="true"></span>
+<span id="現業担当者から改革を構想するストラテジストへ" aria-hidden="true"></span>
 
-もう一つの例が、**HTA（Hierarchical Task Analysis：階層的タスク分析）**です。業務の目標、下位目標、タスクと、それらをどの順序・条件で実行するかという計画を階層的に整理します。[AHRQの手法説明](https://digital.ahrq.gov/health-it-tools-and-resources/evaluation-resources/workflow-assessment-health-it-toolkit/all-workflow-tools/hierarchical-task-analysis)では、目標の分解に加え、実行の順序や選択を表す計画を明示しています。単に作業名を上下へ並べることとは区別します。
+## 第Ⅱ部：現業担当者は、どう改革を構想するか
+
+ここからは、架空の「申請の受付・確認・承認」を一貫した例にします。**説明用の仮想事例であり、実在企業や著者の勤務先の業務、実装済みのシステム、実測した成果ではありません。**
+
+「確認が大変なのでAIで自動化してほしい」から、「誰が何を判断する必要があり、なぜ照会と手戻りが生じるのか」へ問いを変えます。担当者が申請項目、受付記録、承認条件、後続部門の成果物を確認し、改善仮説を持ち寄れば、専門家は不足する分析と技術を補えます。
+
+ここでのストラテジストは、業務、技術、組織、投資を横断して改革を構想する役割です。特定の資格や標準職種の定義ではありません。長い現業経験だけで備わる能力でもなく、AIエージェントを採用しない案を含めて比較し、根拠を説明する実践を要します。全社員がすべての専門性や決裁権を持つ必要はありません。
+
+<span id="同じ会社でも業務分析は省略できない" aria-hidden="true"></span>
+<span id="現状を目的に応じた見方で分析する" aria-hidden="true"></span>
+
+### 目的・境界・タスクから現状を理解する
+
+まず、現状の事実である**As-Is**と、望ましい状態である**To-Be**を分けます。「AIなら即時に確認できるはず」は現状の事実ではありません。申請書、受付記録、担当者への確認、処理時間と待ち時間を使い、何が起きているかを確かめます。
+
+以下の手法は競合する正解ではなく、違う問いを見るための道具です。
+
+| 見方 | 明らかにすることと、仮想例への適用 |
+| --- | --- |
+| IPO（Input・Process・Output） | 入力・処理・出力。申請内容と規程を入力、確認と判断を処理、決定と記録を出力として、目的との関係を確かめる。 |
+| SIPOC（Suppliers・Inputs・Process・Outputs・Customers） | 供給者と顧客を含む業務境界。申請者が何を渡し、誰が決定と記録を利用するかを確かめる。ここでの顧客は成果物の利用者を含む。 |
+| HTA（Hierarchical Task Analysis：階層的タスク分析） | 目標、下位目標、タスク、実行計画。判断を完了する目標を分解し、不足時の照会や再確認の順序・条件も整理する。 |
+| 業務フロー図 | 担当者、処理順序、分岐、部門間の引継ぎ。受付、補正、承認のどこで戻りや待ちが発生するかを確認する。 |
 
 <figure class="diagram diagram-static editorial-figure">
   <div class="editorial-wide">
-    <a class="diagram-light" href="/diagrams/editorial/it-investment-analysis-wide-light.svg" aria-label="IPOとHTAによる業務理解を拡大表示"><img class="diagram-light" src="/diagrams/editorial/it-investment-analysis-wide-light.svg" alt="IPOは依頼・条件を入力、確認・対応を処理、回答・記録を出力として整理する。HTAは依頼を処理する目標を内容確認・対応・結果記録の下位タスクに分け、1から2から3、不足時は1へ戻る実行計画を明示する。抽象的な説明用モデルで、両手法が常に必須という意味ではない。" width="680" height="495" loading="lazy" decoding="async" /></a>
-    <a class="diagram-dark" href="/diagrams/editorial/it-investment-analysis-wide-dark.svg" aria-label="IPOとHTAによる業務理解を拡大表示"><img class="diagram-dark" src="/diagrams/editorial/it-investment-analysis-wide-dark.svg" alt="IPOは依頼・条件を入力、確認・対応を処理、回答・記録を出力として整理する。HTAは依頼を処理する目標を内容確認・対応・結果記録の下位タスクに分け、1から2から3、不足時は1へ戻る実行計画を明示する。抽象的な説明用モデルで、両手法が常に必須という意味ではない。" width="680" height="495" loading="lazy" decoding="async" /></a>
+    <a class="diagram-light" href="/diagrams/editorial/operational-reform-analysis-wide-light.svg" aria-label="申請業務の境界とタスクの構造を拡大表示"><img class="diagram-light" src="/diagrams/editorial/operational-reform-analysis-wide-light.svg" alt="仮想の申請業務を、申請者、申請内容、受付・確認、決定・記録、結果利用者のSIPOCで捉え、入力・処理・出力と業務目標から分解したタスクを対応させる。実行計画では不備時に確認へ戻る。" width="680" height="390" loading="lazy" decoding="async" /></a>
+    <a class="diagram-dark" href="/diagrams/editorial/operational-reform-analysis-wide-dark.svg" aria-label="申請業務の境界とタスクの構造を拡大表示"><img class="diagram-dark" src="/diagrams/editorial/operational-reform-analysis-wide-dark.svg" alt="仮想の申請業務を、申請者、申請内容、受付・確認、決定・記録、結果利用者のSIPOCで捉え、入力・処理・出力と業務目標から分解したタスクを対応させる。実行計画では不備時に確認へ戻る。" width="680" height="390" loading="lazy" decoding="async" /></a>
   </div>
   <div class="editorial-narrow">
-    <a class="diagram-light" href="/diagrams/editorial/it-investment-analysis-narrow-light.svg" aria-label="IPOとHTAによる業務理解を拡大表示"><img class="diagram-light" src="/diagrams/editorial/it-investment-analysis-narrow-light.svg" alt="IPOは依頼・条件を入力、確認・対応を処理、回答・記録を出力として整理する。HTAは依頼を処理する目標を内容確認・対応・結果記録の下位タスクに分け、1から2から3、不足時は1へ戻る実行計画を明示する。抽象的な説明用モデルで、両手法が常に必須という意味ではない。" width="280" height="815" loading="lazy" decoding="async" /></a>
-    <a class="diagram-dark" href="/diagrams/editorial/it-investment-analysis-narrow-dark.svg" aria-label="IPOとHTAによる業務理解を拡大表示"><img class="diagram-dark" src="/diagrams/editorial/it-investment-analysis-narrow-dark.svg" alt="IPOは依頼・条件を入力、確認・対応を処理、回答・記録を出力として整理する。HTAは依頼を処理する目標を内容確認・対応・結果記録の下位タスクに分け、1から2から3、不足時は1へ戻る実行計画を明示する。抽象的な説明用モデルで、両手法が常に必須という意味ではない。" width="280" height="815" loading="lazy" decoding="async" /></a>
+    <a class="diagram-light" href="/diagrams/editorial/operational-reform-analysis-narrow-light.svg" aria-label="申請業務の境界とタスクの構造を拡大表示"><img class="diagram-light" src="/diagrams/editorial/operational-reform-analysis-narrow-light.svg" alt="仮想の申請業務を、申請者、申請内容、受付・確認、決定・記録、結果利用者のSIPOCで捉え、入力・処理・出力と業務目標から分解したタスクを対応させる。実行計画では不備時に確認へ戻る。" width="280" height="880" loading="lazy" decoding="async" /></a>
+    <a class="diagram-dark" href="/diagrams/editorial/operational-reform-analysis-narrow-dark.svg" aria-label="申請業務の境界とタスクの構造を拡大表示"><img class="diagram-dark" src="/diagrams/editorial/operational-reform-analysis-narrow-dark.svg" alt="仮想の申請業務を、申請者、申請内容、受付・確認、決定・記録、結果利用者のSIPOCで捉え、入力・処理・出力と業務目標から分解したタスクを対応させる。実行計画では不備時に確認へ戻る。" width="280" height="880" loading="lazy" decoding="async" /></a>
   </div>
 </figure>
 
-図は特定企業の業務ではなく、抽象化した説明用モデルです。IPOで情報と成果物の関係を、HTAで目標を達成するタスクと実行計画を確認するなど、補完的に使える場合があります。ただし、すべての業務に両方の手法が必須という意味ではなく、これらだけで暗黙知や部門間の調整を把握し尽くせるわけでもありません。
+IPOの入力・変換・出力という見方は[Open Universityの教材](https://www.open.edu/openlearn/money-business/business-strategy-studies/introduction-operations-management/content-section-2)、SIPOCとHTAはAHRQの[業務境界](https://digital.ahrq.gov/health-it-tools-and-resources/evaluation-resources/workflow-assessment-health-it-toolkit/all-workflow-tools/sipoc)・[タスク分析](https://digital.ahrq.gov/health-it-tools-and-resources/evaluation-resources/workflow-assessment-health-it-toolkit/all-workflow-tools/hierarchical-task-analysis)の説明を参照しています。図はそれらの転載ではなく、今回の仮想例から制作したものです。
 
-現業部門が課題設定や要求・要件定義を専門部門へ委ね続けるなら、依存先が社外から社内へ移っただけになる可能性があります。これは外部委託の是非だけではなく、**判断能力をどこへ配置するかという組織設計の問題**です。社内FDEが現場へ深く入り込み、現業とともに根拠を整理し、判断能力を育てる進め方もできます。その実態で評価します。
+境界が曖昧ならSIPOC、判断に必要な作業の抜けを疑うならHTA、引継ぎや待ちを見たいなら業務フローを選びます。すべてを作ることを完了条件にせず、不確実な点を減らせたかで評価します。
 
-## 三つの組織モデルを、判断能力が残る場所から比較する
+また、照会が多いことは症状であって原因とは限りません。記入項目の曖昧さ、規程の不一致、承認者の不足などの仮説を、記録と当事者への確認で絞ります。ボトルネック分析は全体の処理を制約する工程を探す見方、根本原因分析は症状を生む条件を調べる見方です。最も時間がかかる作業と、最終的な待ちを支配する工程が同じとは限りません。
+
+<span id="要件定義書を得ることと要件定義能力を得ることは違う" aria-hidden="true"></span>
+<span id="自動化の前に残す仕事を選ぶ" aria-hidden="true"></span>
+<span id="to-be業務を要求と実現条件に分ける" aria-hidden="true"></span>
+
+### 不要な仕事を見直し、To-Beと要件を具体化する
+
+BPR（Business Process Re-engineering）は、業務目的に立ち戻ってプロセスを根本から再設計する考え方です。現在の手順を少し速くすることだけに対象を限りません。一方、ECRSは仕事を見直す四つの問いとして使えます。
+
+- **Eliminate：排除**。誰も使っていない重複台帳を残す必要があるか。ただし、保存義務や内部統制の確認を先に行う。
+- **Combine：結合**。受付と後続部門が同じ申請内容を転記していないか。共通の記録へ集約できるか。
+- **Rearrange：順序変更**。判断に必須の入力を提出時に確認し、後からの照会を減らせないか。責任の移動も確認する。
+- **Simplify：簡素化**。自由記述でなく選択式で目的を満たせる項目はないか。必要な例外まで消さない。
+
+不要な確認をAIで高速化しても、その確認を残す必要性は説明できません。反対に、確認を減らして承認者へ負担を移すだけでも改革とは言えません。廃止可能な仕事は廃止し、残る仕事の方式を選びます。AIエージェントを作らないことも正当な判断です。詳細な問いは[AI化する前に、業務そのものを疑う](/essays/rethink-work-before-ai/)で扱っています。
+
+仮想例では、目的を「必要な申請が、説明可能な根拠に基づいて判断され、結果を追跡できること」と置きます。単に「AIで審査する」とはしません。成果物、関係者、判断基準、入出力、例外、保存条件、成功条件を含めて、将来の業務を描きます。
+
+<figure class="diagram diagram-static editorial-figure">
+  <div class="editorial-wide">
+    <a class="diagram-light" href="/diagrams/editorial/operational-reform-redesign-wide-light.svg" aria-label="申請業務の現状と改善案を拡大表示"><img class="diagram-light" src="/diagrams/editorial/operational-reform-redesign-wide-light.svg" alt="説明用の仮想例。現状の受付・繰り返し照会・承認に対し、改善案では提出時のルール確認、AIの整理、人間の承認、記録を分ける。重複台帳は必要性を確認して統合する。実装済みや効果測定済みの構成ではない。" width="680" height="350" loading="lazy" decoding="async" /></a>
+    <a class="diagram-dark" href="/diagrams/editorial/operational-reform-redesign-wide-dark.svg" aria-label="申請業務の現状と改善案を拡大表示"><img class="diagram-dark" src="/diagrams/editorial/operational-reform-redesign-wide-dark.svg" alt="説明用の仮想例。現状の受付・繰り返し照会・承認に対し、改善案では提出時のルール確認、AIの整理、人間の承認、記録を分ける。重複台帳は必要性を確認して統合する。実装済みや効果測定済みの構成ではない。" width="680" height="350" loading="lazy" decoding="async" /></a>
+  </div>
+  <div class="editorial-narrow">
+    <a class="diagram-light" href="/diagrams/editorial/operational-reform-redesign-narrow-light.svg" aria-label="申請業務の現状と改善案を拡大表示"><img class="diagram-light" src="/diagrams/editorial/operational-reform-redesign-narrow-light.svg" alt="説明用の仮想例。現状の受付・繰り返し照会・承認に対し、改善案では提出時のルール確認、AIの整理、人間の承認、記録を分ける。重複台帳は必要性を確認して統合する。実装済みや効果測定済みの構成ではない。" width="280" height="820" loading="lazy" decoding="async" /></a>
+    <a class="diagram-dark" href="/diagrams/editorial/operational-reform-redesign-narrow-dark.svg" aria-label="申請業務の現状と改善案を拡大表示"><img class="diagram-dark" src="/diagrams/editorial/operational-reform-redesign-narrow-dark.svg" alt="説明用の仮想例。現状の受付・繰り返し照会・承認に対し、改善案では提出時のルール確認、AIの整理、人間の承認、記録を分ける。重複台帳は必要性を確認して統合する。実装済みや効果測定済みの構成ではない。" width="280" height="820" loading="lazy" decoding="async" /></a>
+  </div>
+</figure>
+
+図は採用候補の設計であり、実装や効果を確認した構成ではありません。現状との**ギャップ分析**では、何をなくし、誰の仕事や情報を変え、どの能力・仕組みを追加するかを明らかにします。新しいシステムだけでなく、規程の整理や役割変更も候補です。
+
+本稿では、**要求定義**を目的、課題、望ましい業務と必要性の明確化、**要件定義**を実現に必要な機能・品質・制約・受入条件への具体化として区別します。例えば「理由を説明できる判断が必要」が要求で、「参照した規程の版と承認理由を記録し、権限者が確認できる」が要件候補です。
+
+現業が要求を持ち、専門家と実現条件を具体化します。応答時間、可用性、権限、連携、復旧の条件は、現業だけで断定せず運用・技術の担当者と確認します。方式への具体化は[要求とシステム方式の設計](/architecture/requirements-to-system-method/)に分けています。
+
+要件定義書を受け取ることと、その理由を説明して変更できることは別です。現業は、課題、優先順位、対象範囲、許容リスク、受入条件の根拠を持ち、専門家と代替案を比較します。文書化を任せても、組織に必要な決裁と業務成果の確認まで委ねたことにはしません。
+
+<span id="人間aiシステムの役割を選び直す" aria-hidden="true"></span>
+<span id="委任する作業と残る責任を設計する" aria-hidden="true"></span>
+
+### 人間・AI・システムへ、何を任せるか
+
+「申請業務全体をAIへ任せる」では粗すぎます。仕事を、入力確認、規程照合、説明案の作成、承認、記録、例外対応へ分け、選択肢を比較します。
+
+| 選択肢 | 向く条件と、確認する制約 |
+| --- | --- |
+| 業務の廃止 | 成果物の必要性がなく、法令・契約・統制にも反しない。残るリスクを確認する。 |
+| 人間による実行 | 曖昧な利害調整や説明責任を伴う判断。処理能力、ばらつき、引継ぎも設計する。 |
+| ルールベース処理 | 必須項目、型、既知の明確な条件。条件変更と例外への対応を管理する。 |
+| RPA（Robotic Process Automation） | 既存画面を通じた定型操作。画面変更や実行権限の影響を調べ、API等の代替も比較する。 |
+| 生成AIによる支援 | 自由記述の整理や説明案。誤生成を前提に根拠と採否の確認を置く。 |
+| AIを組み込んだワークフロー | 決めた経路の一部でAIを使う。分岐、再試行、停止、承認を定義する。 |
+| 自律型AIエージェント | 状況に応じた手順やツール選択が必要。権限、探索範囲、上限、観測・評価可能性を確認する。 |
+
+Anthropicの[ワークフローとエージェントの区別](https://www.anthropic.com/research/building-effective-agents)は、事前に定めた経路と、モデルが動的に処理やツールを選ぶ構成の違いを説明しています。本稿でも両者を同一視せず、複雑性を増やす理由を問います。これは一つの設計上の整理であり、統一された製品分類ではありません。
+
+実行経路と権限の具体化は[複数AIの役割分担と工程設計](/software-engineering/multi-ai-orchestration/)で扱います。
+
+起動が定時かイベントか、手順が固定か動的か、実行できる権限はどこまでかは別の軸です。自動起動だから高い自律性があるとも、複数ツールを使うから承認権限まであるとも言えません。
+
+仮想例では、必須項目確認はルール、自由記述の要点整理と根拠候補の提示はAI、承認は権限者、と分担する候補を置きます。文脈依存性、例外頻度、誤りの影響、可逆性と検証負担を比較し、より簡単な方式で要求を満たせるならそれを選びます。
+
+**デリゲーション**は、目標と条件を定めて作業や一定範囲の判断・実行を委ねることです。AIへ作業を任せても、組織と人間の説明・是正責任がAIへ移るわけではありません。
+
+仮想例では、次の境界を置く設計候補を考えます。
+
+- 参照情報：その申請と、利用者の権限内にある有効な規程だけ。別申請の個人情報へアクセスさせない。
+- AIの範囲：要点整理、根拠候補、確認事項の案。承認・却下を確定しない。
+- 操作権限：候補欄へ保存できても、正式な承認記録は書き換えない。
+- 人間の承認：根拠と例外を確認できる権限者が確定する。承認前に外部送信を行わない。
+- 停止条件：規程が見つからない、資料同士が矛盾する、権限外の情報を要求する、試行上限に達する場合。
+- フォールバック：AIを停止して手動処理へ引き継ぎ、未確定の候補が正式データと混ざらないようにする。
+
+<figure class="diagram diagram-static editorial-figure">
+  <div class="editorial-wide">
+    <a class="diagram-light" href="/diagrams/editorial/operational-reform-delegation-wide-light.svg" aria-label="候補の生成と、承認・実行の境界を拡大表示"><img class="diagram-light" src="/diagrams/editorial/operational-reform-delegation-wide-light.svg" alt="権限内の申請と有効規程からAIが候補を作り、人間が根拠と例外を確認して承認し、正式記録へ反映する。根拠不足や例外なら止めて人間へ引き継ぐ。AIが承認を代行しない仮想設計。" width="680" height="360" loading="lazy" decoding="async" /></a>
+    <a class="diagram-dark" href="/diagrams/editorial/operational-reform-delegation-wide-dark.svg" aria-label="候補の生成と、承認・実行の境界を拡大表示"><img class="diagram-dark" src="/diagrams/editorial/operational-reform-delegation-wide-dark.svg" alt="権限内の申請と有効規程からAIが候補を作り、人間が根拠と例外を確認して承認し、正式記録へ反映する。根拠不足や例外なら止めて人間へ引き継ぐ。AIが承認を代行しない仮想設計。" width="680" height="360" loading="lazy" decoding="async" /></a>
+  </div>
+  <div class="editorial-narrow">
+    <a class="diagram-light" href="/diagrams/editorial/operational-reform-delegation-narrow-light.svg" aria-label="候補の生成と、承認・実行の境界を拡大表示"><img class="diagram-light" src="/diagrams/editorial/operational-reform-delegation-narrow-light.svg" alt="権限内の申請と有効規程からAIが候補を作り、人間が根拠と例外を確認して承認し、正式記録へ反映する。根拠不足や例外なら止めて人間へ引き継ぐ。AIが承認を代行しない仮想設計。" width="280" height="610" loading="lazy" decoding="async" /></a>
+    <a class="diagram-dark" href="/diagrams/editorial/operational-reform-delegation-narrow-dark.svg" aria-label="候補の生成と、承認・実行の境界を拡大表示"><img class="diagram-dark" src="/diagrams/editorial/operational-reform-delegation-narrow-dark.svg" alt="権限内の申請と有効規程からAIが候補を作り、人間が根拠と例外を確認して承認し、正式記録へ反映する。根拠不足や例外なら止めて人間へ引き継ぐ。AIが承認を代行しない仮想設計。" width="280" height="610" loading="lazy" decoding="async" /></a>
+  </div>
+</figure>
+
+**HITL**（Human-in-the-Loop）は、必要な時点で人間へ判断・制御を戻す構成です。人を最後に置くだけでは足りません。申請原文、参照規程と版、AIの提案、判断できない点を示し、確認に使える時間と権限を確保します。理由を確認せず押される承認ボタンは、想定した統制として機能しているか再評価が必要です。
+
+再試行による二重処理を防ぐ識別、承認した内容と実行対象の一致、失敗時の再開位置も技術者と詰めます。監査ログには、誰が何を参照・変更・承認したかを追える情報を残し、個人情報を必要以上に記録しない保存・アクセス方針を定めます。詳細な状態と権限の設計は[AI出力の責任境界とHITL](/evaluation-hitl/responsibility-and-hitl/)へ接続します。
+
+<span id="業務知識をaiと組織の両方で使える形にする" aria-hidden="true"></span>
+
+### 業務知識とコンテキストを、更新・継承できる形にする
+
+担当者の「この場合は一度確認する」という暗黙知を、理由、適用条件、反例とともに整理します。ただし、文書化しにくい経験もあり、形式知へ変換した時点で業務をすべて表現できたとはしません。実際の例外と突き合わせて更新することが、ナレッジマネジメントの一部です。
+
+仮想例なら、規程、申請書の記入例、例外の判断記録が候補です。文書には所有者、対象業務、有効期間、版、公開範囲を付け、古い規程が検索される条件を減らします。判断根拠は追跡できても、閲覧権限を越えて共有してはいけません。
+
+<figure class="diagram diagram-static editorial-figure">
+  <div class="editorial-wide">
+    <a class="diagram-light" href="/diagrams/editorial/operational-reform-knowledge-wide-light.svg" aria-label="業務知識の正本と二つの利用経路を拡大表示"><img class="diagram-light" src="/diagrams/editorial/operational-reform-knowledge-wide-light.svg" alt="版・有効期間・権限を管理する規程と判断記録を、検索を経てAIへ渡す一方、人間も正本と根拠を確認する。例外の評価を人間が記録へ反映する。検索やAIの出力だけを正本にしない。" width="680" height="365" loading="lazy" decoding="async" /></a>
+    <a class="diagram-dark" href="/diagrams/editorial/operational-reform-knowledge-wide-dark.svg" aria-label="業務知識の正本と二つの利用経路を拡大表示"><img class="diagram-dark" src="/diagrams/editorial/operational-reform-knowledge-wide-dark.svg" alt="版・有効期間・権限を管理する規程と判断記録を、検索を経てAIへ渡す一方、人間も正本と根拠を確認する。例外の評価を人間が記録へ反映する。検索やAIの出力だけを正本にしない。" width="680" height="365" loading="lazy" decoding="async" /></a>
+  </div>
+  <div class="editorial-narrow">
+    <a class="diagram-light" href="/diagrams/editorial/operational-reform-knowledge-narrow-light.svg" aria-label="業務知識の正本と二つの利用経路を拡大表示"><img class="diagram-light" src="/diagrams/editorial/operational-reform-knowledge-narrow-light.svg" alt="版・有効期間・権限を管理する規程と判断記録を、検索を経てAIへ渡す一方、人間も正本と根拠を確認する。例外の評価を人間が記録へ反映する。検索やAIの出力だけを正本にしない。" width="280" height="650" loading="lazy" decoding="async" /></a>
+    <a class="diagram-dark" href="/diagrams/editorial/operational-reform-knowledge-narrow-dark.svg" aria-label="業務知識の正本と二つの利用経路を拡大表示"><img class="diagram-dark" src="/diagrams/editorial/operational-reform-knowledge-narrow-dark.svg" alt="版・有効期間・権限を管理する規程と判断記録を、検索を経てAIへ渡す一方、人間も正本と根拠を確認する。例外の評価を人間が記録へ反映する。検索やAIの出力だけを正本にしない。" width="280" height="650" loading="lazy" decoding="async" /></a>
+  </div>
+</figure>
+
+**コンテキストエンジニアリング**は、AIの推論時に渡す指示、関連情報、履歴、ツール情報などを選び、組み立て、更新する設計です。Anthropicの[文脈設計の説明](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents)を参照しつつ、本稿では業務条件と情報管理に焦点を置きます。資料を大量に渡すことと、必要な根拠を過不足なく渡すことは異なります。
+
+**RAG**（Retrieval-Augmented Generation：検索拡張生成）は、検索した情報をモデル入力へ加えて生成する方式です。[Microsoftの公式説明](https://learn.microsoft.com/en-us/azure/foundry/concepts/retrieval-augmented-generation?view=foundry-classic)も検索、情報追加、生成の関係を示しています。RAGを使っても、情報の正しさや回答の根拠との一致が保証されるわけではありません。
+
+申請種別ごとの規程が検索されるか、失効した版が混じらないか、条項の分割で条件が欠けないか、権限外の文書が出ないかを確認します。検索品質と生成品質は分けて測定します。ここでいう**AI Ready**は、用途に対して品質、形式、更新、権限、追跡性を整え、実際に利用可能か検証した状態を指す説明上の表現です。
+
+AI向けの検索データだけに知識を閉じ込めず、人間が正本と判断記録へ到達できるようにします。担当者交代時に理由を説明できることと、AIが必要な情報を取り出せることを両立させます。情報環境を選ぶ実務上の判断は[コンテキストに基づくAIと調査経路の選択](/knowledge-context/context-before-model-performance/)、指示・知識・根拠の具体的な組み立ては[業務プロンプトの設計](/knowledge-context/prompt-structure/)で扱います。
+
+<span id="小さく試し結果から設計へ戻る" aria-hidden="true"></span>
+<span id="精度利用業務成果を分けて評価する" aria-hidden="true"></span>
+
+### 小さく検証し、出力ではなく業務成果まで評価する
+
+分析、業務の見直し、役割設計、要件化、投資判断、検証、成果評価を行き来して改善します。固定した直線的工程ではありません。例外が整理できなければ分析へ戻り、運用負担が大きければ自動化範囲を縮めます。
+
+**PoC**（Proof of Concept：概念実証）では、仮説の実現可能性を確かめます。仮想例なら、権限を限定した架空の申請と規程を使い、根拠候補を適切に出せるか試します。**MVP**（Minimum Viable Product）は、必要最小限の価値を提供して利用から学ぶ対象であり、技術の動作確認だけとは区別します。**パイロット**は、範囲を限定した実運用に近い試行で、役割、負荷、例外、利用者への影響を確かめます。
+
+これらは名称だけで安全性を決める段階表ではありません。実データを使うなら、試行でも権限・利用許諾・情報管理が必要です。安全性や監査の条件を「試験だから」と省略しません。技術的に動くことを確認したPoCを、本番で効果を確認した実績として扱わないことも重要です。
+
+仮想例では、AIが申請内容を正しく要約しても、確認画面が読みにくければ受付担当者の仕事は増えます。利用回数が増えても、承認の手戻りが増えれば目的を達成していません。
+
+<figure class="diagram diagram-static editorial-figure">
+  <div class="editorial-wide">
+    <a class="diagram-light" href="/diagrams/editorial/operational-reform-evaluation-wide-light.svg" aria-label="出力品質・利用・業務成果を分けるを拡大表示"><img class="diagram-light" src="/diagrams/editorial/operational-reform-evaluation-wide-light.svg" alt="AIの出力品質、現業による利用と確認、業務全体の成果を別々の対象として測定する。目的と導入前の基準に照らして合わせて評価し、次の改善を決める。精度から成果への自動的な因果関係は示さない。" width="680" height="330" loading="lazy" decoding="async" /></a>
+    <a class="diagram-dark" href="/diagrams/editorial/operational-reform-evaluation-wide-dark.svg" aria-label="出力品質・利用・業務成果を分けるを拡大表示"><img class="diagram-dark" src="/diagrams/editorial/operational-reform-evaluation-wide-dark.svg" alt="AIの出力品質、現業による利用と確認、業務全体の成果を別々の対象として測定する。目的と導入前の基準に照らして合わせて評価し、次の改善を決める。精度から成果への自動的な因果関係は示さない。" width="680" height="330" loading="lazy" decoding="async" /></a>
+  </div>
+  <div class="editorial-narrow">
+    <a class="diagram-light" href="/diagrams/editorial/operational-reform-evaluation-narrow-light.svg" aria-label="出力品質・利用・業務成果を分けるを拡大表示"><img class="diagram-light" src="/diagrams/editorial/operational-reform-evaluation-narrow-light.svg" alt="AIの出力品質、現業による利用と確認、業務全体の成果を別々の対象として測定する。目的と導入前の基準に照らして合わせて評価し、次の改善を決める。精度から成果への自動的な因果関係は示さない。" width="280" height="600" loading="lazy" decoding="async" /></a>
+    <a class="diagram-dark" href="/diagrams/editorial/operational-reform-evaluation-narrow-dark.svg" aria-label="出力品質・利用・業務成果を分けるを拡大表示"><img class="diagram-dark" src="/diagrams/editorial/operational-reform-evaluation-narrow-dark.svg" alt="AIの出力品質、現業による利用と確認、業務全体の成果を別々の対象として測定する。目的と導入前の基準に照らして合わせて評価し、次の改善を決める。精度から成果への自動的な因果関係は示さない。" width="280" height="600" loading="lazy" decoding="async" /></a>
+  </div>
+</figure>
+
+**アウトプット**は作成した機能や文書など、活動から直接得られる成果物です。**アウトカム**は、利用者や業務に生じる変化です。システム完成は前者であり、根拠に基づく判断が滞りなく行えるかは後者として確認します。
+
+**KGI**（Key Goal Indicator）を目的達成の指標、**KPI**（Key Performance Indicator）を進捗や状態を捉える指標として用いるなら、両者の関係は仮説として説明します。例えば、期限内に必要な判断が完了した割合を成果の指標候補とし、根拠候補の適合、再照会、修正、例外滞留を経路の確認に使います。KPIが良くなれば必ずKGIも改善するとは扱いません。
+
+| 評価対象 | 仮想例で確かめること |
+| --- | --- |
+| AIの出力品質 | 要点の欠落、根拠条項との不一致、誤った提案。例外を含む評価データで確認する。 |
+| 業務適合と定着 | 担当者が理由を理解し、必要な訂正や停止を行えるか。利用しない理由も確認する。 |
+| 時間と手戻り | 操作時間だけでなく確認・補正・照会・待ち時間を測る。作業の分母と測定範囲を固定する。 |
+| 関係者への影響 | 申請者の再提出、後続部門の補正、顧客の不利益など、部門外へ負担が移っていないか。 |
+| 経済性と継続性 | 便益、維持費、レビュー工数、次の改善を現業が構想できるか。 |
+
+導入前のベースライン、申請の種類と難易度、件数、対象期間、測定方法をそろえます。繁忙期や規程変更など、比較を歪める要因も記録します。[英国政府のサービス指標設計](https://www.gov.uk/service-manual/measuring-success/how-to-set-performance-metrics-for-your-service)も、目的から測定へつなげる考え方を示しています。公共サービス固有の必須指標をそのまま転用するものではありません。
+
+削減工数に単価を掛けた試算と、実際に支出が減ったことを区別します。空いた時間を何に再配分したか、品質が維持されたかまで確認します。モデル変更や規程改訂後も評価を続け、効果が見えなければ方式や対象範囲を戻せるようにします。
+
+## 第Ⅲ部：企業は、改革を継続する何へ投資するか
+
+現業の構想を一度実装するだけでは、継続する能力は残りません。経営が方向性と投資を支え、現業が業務成果を評価し、専門家が技術と部門横断の不足を補う関係を、責任と実践の仕組みとして設計します。
+
+### 三つの組織モデルを、判断能力が残る場所から比較する
+
 支援者の所属先と、改革を構想・評価する主体を分けて、三つの説明用モデルを比較します。
 
 - **A：社外FDE主体**。現業から業務知識を得ながら、社外の専門家が課題分析、設計、実装を支援する。
@@ -261,78 +416,11 @@ A・Bでも企業自身による投資・要求の承認は必要です。Cで�
 
 これは責任と知識の配置を比較する表であり、実測した優劣や投資効果を表すものではありません。A・Bでも現業の判断能力を育てられます。Cにも負担とリスクがあり、職種名の固定的な分類や成功の順位にはしません。
 
-## 現業を理解する社員をストラテジストへ育成する
-現場には、例外処理、顧客との約束、規則が作られた背景、データの欠け方など、外から短期間で把握しにくい知識があります。私は、その知識を持つ社員が、業務を守るだけでなく変える判断へ参加できるようにすることに、持続的な投資価値があると考えています。
+<span id="現業主体と横断的専門支援を両立する" aria-hidden="true"></span>
+<span id="現業と横断的専門支援を組み合わせる" aria-hidden="true"></span>
 
-ここでいうストラテジストは、特定の資格や職種の保有者に限りません。業務課題と経営目的を結び付け、改革の選択肢を構想し、価値とリスクから評価できる役割を意味します。現業の経験が長いだけで身に付く能力でもありません。
+### 現業の自律性と、横断的専門支援・統制を両立する
 
-育成の目的は肩書きを増やすことではなく、日々の行動を変えることです。現業担当者は、システム導入やAI活用の相談に先立ち、次を主体的に検討します。
-
-1. 自らの業務の目的と成果物は何か。
-2. 現在の業務にはどのような課題があるか。
-3. その業務は本当に必要なのか。
-4. 廃止・統合・再配置・簡素化できないか。
-5. 人間が担うべき判断は何か。
-6. AIやシステムへ委任できる処理は何か。
-7. 改善後の業務をどのように設計するか。
-8. 改善による成果をどのように評価するか。
-
-前述のIPOは目的に対する入力・処理・成果物のつながりを、HTAは目標を達成するタスクと実行計画を確認する手段になります。現状の手順をそのまま自動化するためではなく、残す仕事と変える仕事を考えるために使います。分析手法を使い切ること自体は目的にしません。
-
-担当者だけですべての技術設計や投資判断を行う必要はありません。不足する専門性はFDE、アーキテクト、技術専門家のレビューやAIの作業支援で補い、投資・許容リスクは組織の権限に従って承認します。専門家からの異なる見方も取り入れて、自らの改善案を見直します。
-
-<figure class="diagram diagram-static editorial-figure">
-  <div class="editorial-wide">
-    <a class="diagram-light" href="/diagrams/editorial/it-investment-capability-wide-light.svg" aria-label="現業知識から改革を判断する力へを拡大表示"><img class="diagram-light" src="/diagrams/editorial/it-investment-capability-wide-light.svg" alt="現業知識を基盤に、課題設定と業務設計、要求・要件、投資判断と成果評価を結び付ける。教育・実践・専門家レビューが全体を支える。自動的な成長や資格取得の段階を表すものではない。" width="680" height="330" loading="lazy" decoding="async" /></a>
-    <a class="diagram-dark" href="/diagrams/editorial/it-investment-capability-wide-dark.svg" aria-label="現業知識から改革を判断する力へを拡大表示"><img class="diagram-dark" src="/diagrams/editorial/it-investment-capability-wide-dark.svg" alt="現業知識を基盤に、課題設定と業務設計、要求・要件、投資判断と成果評価を結び付ける。教育・実践・専門家レビューが全体を支える。自動的な成長や資格取得の段階を表すものではない。" width="680" height="330" loading="lazy" decoding="async" /></a>
-  </div>
-  <div class="editorial-narrow">
-    <a class="diagram-light" href="/diagrams/editorial/it-investment-capability-narrow-light.svg" aria-label="現業知識から改革を判断する力へを拡大表示"><img class="diagram-light" src="/diagrams/editorial/it-investment-capability-narrow-light.svg" alt="現業知識を基盤に、課題設定と業務設計、要求・要件、投資判断と成果評価を結び付ける。教育・実践・専門家レビューが全体を支える。自動的な成長や資格取得の段階を表すものではない。" width="280" height="430" loading="lazy" decoding="async" /></a>
-    <a class="diagram-dark" href="/diagrams/editorial/it-investment-capability-narrow-dark.svg" aria-label="現業知識から改革を判断する力へを拡大表示"><img class="diagram-dark" src="/diagrams/editorial/it-investment-capability-narrow-dark.svg" alt="現業知識を基盤に、課題設定と業務設計、要求・要件、投資判断と成果評価を結び付ける。教育・実践・専門家レビューが全体を支える。自動的な成長や資格取得の段階を表すものではない。" width="280" height="430" loading="lazy" decoding="async" /></a>
-  </div>
-</figure>
-
-育成では、現業理解を土台に、業務分析と課題設定、ECRS・BPR、To-Be業務設計、要求定義・要件定義、投資判断・技術選定、成果評価・継続改善を関連付けます。ECRSは仕事をなくす・まとめる・入れ替える・単純化する観点、BPRは業務プロセスを根本から見直す考え方です。手順の詳細は、[AI化する前に業務を見直す](/essays/rethink-work-before-ai/)に委ねます。
-
-IPAの[ビジネスアーキテクトのロール説明](https://manabi-dx.ipa.go.jp/roles/261)も、事業戦略と事業構造、施策の組合せ、関係者の合意形成をつなぐ役割を示しています。この説明は本稿のストラテジストと完全に同一の職種定義ではありませんが、業務知識を目的と実現の判断へ結び付ける際の参照になります。
-
-教育では知識を学び、実践では小さな業務課題に当てはめ、専門家のレビューで根拠と抜けを確かめます。AIが用意した資料を読めることだけでなく、別の案を棄却した理由や、追加調査が必要な条件を説明できるかを確認します。判断できないと認識し、適切な専門家へ戻せることも評価します。
-
-すべての専門性を一人へ集約する必要はありません。業務、技術、セキュリティ、運用等の専門家と協働しながら、何を自社で決めるべきかをつなぐ人材を育てます。
-
-## 現業主体の改革にも、弱点がある
-現業に改革の主体を置くことは、現業の判断を無条件に正しいとすることではありません。私は育成への投資を重視していますが、その投資を成立させるには、次の弱点も設計に含める必要があると考えます。
-
-### 既存業務への固執
-
-現業社員は詳しいからこそ、長年の手順や組織上の制約を当然の前提として受け入れている場合があります。その仕事を廃止・統合・簡素化できないかという問いには、別部門や社外の専門家の視点が有効なこともあります。業務知識を尊重することと、現状を無条件に保存することは分けます。
-
-### 部門単位の局所最適
-
-説明用の仮想例として、入力部門が入力時の確認を省いた結果、後続部門で情報の照会や補正が必要になる場合を考えます。前の部門の作業は減っても、後続の仕事まで含めれば改善とは限りません。これは実際の勤務先の事例や、測定した効果ではありません。
-
-<figure class="diagram diagram-static editorial-figure">
-  <div class="editorial-wide">
-    <a class="diagram-light" href="/diagrams/editorial/it-investment-local-optimum-wide-light.svg" aria-label="部門の作業削減と工程全体の評価を拡大表示"><img class="diagram-light" src="/diagrams/editorial/it-investment-local-optimum-wide-light.svg" alt="入力部門が確認を省き、後続部門で照会・補正が必要になる可能性を示す仮想例。前段の削減だけで評価せず、部門横断で工程全体の品質・確認・修正・待ちを評価する。実績や測定値ではない。" width="680" height="290" loading="lazy" decoding="async" /></a>
-    <a class="diagram-dark" href="/diagrams/editorial/it-investment-local-optimum-wide-dark.svg" aria-label="部門の作業削減と工程全体の評価を拡大表示"><img class="diagram-dark" src="/diagrams/editorial/it-investment-local-optimum-wide-dark.svg" alt="入力部門が確認を省き、後続部門で照会・補正が必要になる可能性を示す仮想例。前段の削減だけで評価せず、部門横断で工程全体の品質・確認・修正・待ちを評価する。実績や測定値ではない。" width="680" height="290" loading="lazy" decoding="async" /></a>
-  </div>
-  <div class="editorial-narrow">
-    <a class="diagram-light" href="/diagrams/editorial/it-investment-local-optimum-narrow-light.svg" aria-label="部門の作業削減と工程全体の評価を拡大表示"><img class="diagram-light" src="/diagrams/editorial/it-investment-local-optimum-narrow-light.svg" alt="入力部門が確認を省き、後続部門で照会・補正が必要になる可能性を示す仮想例。前段の削減だけで評価せず、部門横断で工程全体の品質・確認・修正・待ちを評価する。実績や測定値ではない。" width="280" height="375" loading="lazy" decoding="async" /></a>
-    <a class="diagram-dark" href="/diagrams/editorial/it-investment-local-optimum-narrow-dark.svg" aria-label="部門の作業削減と工程全体の評価を拡大表示"><img class="diagram-dark" src="/diagrams/editorial/it-investment-local-optimum-narrow-dark.svg" alt="入力部門が確認を省き、後続部門で照会・補正が必要になる可能性を示す仮想例。前段の削減だけで評価せず、部門横断で工程全体の品質・確認・修正・待ちを評価する。実績や測定値ではない。" width="280" height="375" loading="lazy" decoding="async" /></a>
-  </div>
-</figure>
-
-部門別の削減時間だけで判断せず、最終成果物の品質と、工程全体の確認・修正・待ちを評価します。共通データや後続業務への影響を、関係部門と横断的な専門家が確認する場が必要です。
-
-### 技術的専門性の不足
-
-現業理解と技術的な設計能力は同じではありません。セキュリティ、非機能要件、システム間連携、データ設計、障害対応、品質保証には専門知識が必要です。AIが案を提示できても、専門家の確認やレビューが不要になるとは限りません。分からない条件を認識して適切な支援を求められることも、育てるべき判断能力です。
-
-### 判断能力の属人化
-
-現業側のストラテジストへ判断を集中させれば、その人材が依頼の集中先になる可能性があります。判断根拠の記録、複数人によるレビュー、知識共有、後任育成を組み合わせ、一人が不在でも説明と見直しを継続できるようにします。各部門に必要な能力を持つ人材を育てるのであって、全社員に同じ職種や専門性を求めるわけではありません。
-
-## 現業主体と横断的専門支援を両立する
 <span id="fdeを活用することとfdeに依存することは違う" aria-hidden="true"></span>
 
 現業部門がすべての技術的専門性を保有する必要はありません。判断の主体を現業へ近付けることと、専門性を各部門へ重複配置することは別です。横断的な専門組織や社内FDEは、現業の判断を代替するだけでなく、補完し育てる役割を持てます。
@@ -362,18 +450,62 @@ IPAの[ビジネスアーキテクトのロール説明](https://manabi-dx.ipa.g
 
 委託や支援の契約では、成果物だけでなく、判断記録、変更・評価手順、権利やアクセス範囲、引継ぎ、終了時の移行条件を確認します。自社で説明できない部分を見つけ、追加の専門性を調達できることも主体性です。
 
-## 人材育成を成立させる組織設計
-研修を受けても、通常業務だけで時間が埋まり、情報や決裁に近付けなければ、学んだ判断を実践できません。改革を検討する時間、必要な情報へのアクセス、意思決定への参加、経営層の支援、専門家のレビュー、実践機会を、投資計画の中で確保します。
+CoE（Center of Excellence）は、専門知識や実践を集約し、組織へ展開する拠点です。社内外のFDE、アーキテクト、技術専門家とともに、案件を代行するだけでなく、現業が判断できる状態を育てる役割を持てます。
 
-判断を組織に残すには、採用案だけでなく、目的、制約、比較した代替案、棄却理由、未確定事項、評価結果、再評価する条件を記録します。次の担当者が同じ結論を再現するためだけでなく、前提が変わったときに結論を変えられる記録にします。
+中央集権型は共通基準と専門性を集めやすい一方、依頼集中や現場との距離を管理する必要があります。分散型は現業への適合と判断の速さを得やすい一方、重複投資や基準の不一致が課題になります。ハイブリッド型は共通基盤・最低基準を横断側へ、業務構想と成果評価を現業へ置くなどの組合せですが、責任の曖昧さを防ぐ調整が必要です。これは構造上の特徴の整理で、実証済みの優劣ではありません。
 
-例えば小さな改革案件で、業務担当者が要求の優先順位を説明し、外部専門家と方式を比較し、導入後の評価を自社で行う進め方が考えられます。これは進め方の例であり、私が企業で実施して効果を確認した事例ではありません。
+**AIガバナンス**では、利用できるデータと権限、評価基準、承認・停止・是正の責任を組織として定め、現業の自律性を支える条件にします。企業規模、共通業務の多さ、情報の機密性、専門性、投資余力で適切な形は変わります。[NIST AI RMF](https://airc.nist.gov/airmf-resources/airmf/5-sec-core/)のガバナンス、状況把握、測定、管理という観点も参照し、特定の組織図を置くだけで統制できたとしないようにします。
 
-人材投資にもリスクがあります。教育には時間と費用がかかり、育成した人が離職することもあります。技術知識や業務知識も陳腐化します。記録を共有するだけで終わらせず、後任が実際に前提を見直す機会を作り、個人の知識を組織の継続能力へつなぎます。
+<span id="現業主体の改革にも弱点がある" aria-hidden="true"></span>
+<span id="既存業務への固執" aria-hidden="true"></span>
+<span id="部門単位の局所最適" aria-hidden="true"></span>
+<span id="技術的専門性の不足" aria-hidden="true"></span>
+<span id="現業主体にもあるリスクを抑える" aria-hidden="true"></span>
 
-人材育成が必ず回収できる投資だとは言えません。研修人数や受講時間だけではなく、自社で説明できる要求、妥当な差し戻し、次の案件で再利用できた判断根拠など、目的に対応する確認方法を設けます。実務への定着方法は[役割・教育・評価を一つの運用にする](/practices/adoption-governance/)、技術と組織の更新周期の違いは[AIの能力と人間のAI活用能力](/essays/ai-capability-and-organization/)で詳しく扱っています。
+### 現業主体にもあるリスクを、組織で抑える
 
-## システムへの投資と組織能力への投資
+業務に詳しい人ほど、現在の手順を当然と考える場合があります。別部門や専門家のレビューで、目的から問い直す余地を作ります。また、申請受付の負担を減らして承認者へ補正を移すような局所最適は、工程全体の評価で検出します。
+
+技術的専門性の不足を自覚しないまま連携・権限を設計することも危険です。AIの説明を理解したことと、実装の安全性を検証できたことは同じではありません。独立したレビューと検証環境を確保します。
+
+判断を一人へ集中させれば属人化と依頼集中が起き得ます。複数人のレビュー、根拠の共有、後任の実践を組み合わせます。さらに、許可なくデータや権限を外部AIへ渡すシャドーAI、契約・法務・セキュリティ上の問題も、現業主体を理由に許容しません。業務分析の権限と、データ提供・システム変更の承認は分けます。技術的な信頼境界や権限制御は[生成AIセキュリティと脅威モデリング](/architecture/security-threat-modeling/)で扱います。
+
+通常業務へ改革活動を単純に上乗せすれば、負担が特定の担当者へ偏ります。経営と管理者は実践時間、案件数、専門家の支援枠を確保し、中止や範囲縮小を申し出られる運用にします。現業の自律性と全社統制は、どちらかをなくす関係ではありません。
+
+<span id="判断能力の属人化" aria-hidden="true"></span>
+<span id="人材育成を成立させる組織設計" aria-hidden="true"></span>
+<span id="人材育成と評価制度を改革の実践へ結び付ける" aria-hidden="true"></span>
+
+### 育成・評価・知識継承を、日常の改革へ結び付ける
+
+新しい役割に必要な能力を学ぶ**リスキリング**と、現在の役割の能力を高める**アップスキリング**を、製品研修だけで終えないことが重要です。業務分析、改善構想、委任範囲、評価を、小さな改革案件で実践します。
+
+仮想例なら、担当者が申請の差し戻し理由を分類し、原因の仮説を立て、専門家と代替案を比較します。試行では誤りと例外を記録し、成果を説明して次の案を作ります。これを業務の時間内で行えるよう、管理者が優先順位と支援を調整します。
+
+**チェンジマネジメント**では、新しい画面の説明だけでなく、仕事や責任が変わる理由、影響を受ける人の懸念、移行時の支援、定着後の見直しを扱います。間違いや懸念を報告しても不利益を恐れず話せる心理的安全性と、品質上の説明責任を両立させます。失敗を隠させず、根拠を確かめて改善するためです。
+
+AI利用回数や構築したエージェント数だけで人材を評価しません。目的を説明できるか、不要な仕事を見直したか、リスクに気付いてレビューを求めたか、成果と次の課題を共有できるかを確認します。判断記録と後任育成を評価対象へ含め、個人の成功で終わらせないようにします。定着運用の詳細は[役割・教育・評価を一つの運用にする](/practices/adoption-governance/)へ分けています。
+
+判断を組織に残すには、目的、制約、比較案、棄却理由、未確定事項、評価結果、再評価の条件を記録します。後任が同じ結論を再現するだけでなく、前提が変われば結論を変えられる記録にします。
+
+教育には費用と時間がかかり、人材の離職や知識の陳腐化も起こり得ます。複数人のレビュー、後任による実践と記録の更新を組み合わせ、受講人数や研修時間だけで回収できたとは判断しません。自社で要求を説明し、必要な差し戻しを行い、次の案件に根拠を再利用できるかを確認します。技術と人間の更新周期の違いは[AIの能力と人間のAI活用能力](/essays/ai-capability-and-organization/)で扱います。
+
+<figure class="diagram diagram-static editorial-figure">
+  <div class="editorial-wide">
+    <a class="diagram-light" href="/diagrams/editorial/it-investment-capability-wide-light.svg" aria-label="現業知識から改革を判断する力へを拡大表示"><img class="diagram-light" src="/diagrams/editorial/it-investment-capability-wide-light.svg" alt="現業知識を基盤に、課題設定と業務設計、要求・要件、投資判断と成果評価を結び付ける。教育・実践・専門家レビューが全体を支える。自動的な成長や資格取得の段階を表すものではない。" width="680" height="330" loading="lazy" decoding="async" /></a>
+    <a class="diagram-dark" href="/diagrams/editorial/it-investment-capability-wide-dark.svg" aria-label="現業知識から改革を判断する力へを拡大表示"><img class="diagram-dark" src="/diagrams/editorial/it-investment-capability-wide-dark.svg" alt="現業知識を基盤に、課題設定と業務設計、要求・要件、投資判断と成果評価を結び付ける。教育・実践・専門家レビューが全体を支える。自動的な成長や資格取得の段階を表すものではない。" width="680" height="330" loading="lazy" decoding="async" /></a>
+  </div>
+  <div class="editorial-narrow">
+    <a class="diagram-light" href="/diagrams/editorial/it-investment-capability-narrow-light.svg" aria-label="現業知識から改革を判断する力へを拡大表示"><img class="diagram-light" src="/diagrams/editorial/it-investment-capability-narrow-light.svg" alt="現業知識を基盤に、課題設定と業務設計、要求・要件、投資判断と成果評価を結び付ける。教育・実践・専門家レビューが全体を支える。自動的な成長や資格取得の段階を表すものではない。" width="280" height="430" loading="lazy" decoding="async" /></a>
+    <a class="diagram-dark" href="/diagrams/editorial/it-investment-capability-narrow-dark.svg" aria-label="現業知識から改革を判断する力へを拡大表示"><img class="diagram-dark" src="/diagrams/editorial/it-investment-capability-narrow-dark.svg" alt="現業知識を基盤に、課題設定と業務設計、要求・要件、投資判断と成果評価を結び付ける。教育・実践・専門家レビューが全体を支える。自動的な成長や資格取得の段階を表すものではない。" width="280" height="430" loading="lazy" decoding="async" /></a>
+  </div>
+</figure>
+
+<span id="システムへの投資と組織能力への投資" aria-hidden="true"></span>
+<span id="it投資戦略との接続" aria-hidden="true"></span>
+
+### システムと組織能力へ、経営資源を配分する
+
 両者は排他的な選択ではありません。必要なシステムを実現する過程を、社員が判断に参加し、次の改革へ知識を持ち越す機会にできます。ただし、実装と育成の双方を目的にするなら、双方に必要な時間と評価条件を見積もります。
 
 | 観点 | システム投資と組織能力投資の違い |
@@ -402,7 +534,7 @@ IPAの[ビジネスアーキテクトのロール説明](https://manabi-dx.ipa.g
 
 これは一律の予算配分順位や投資額を示す表ではありません。私は、個別システムと専門人材を確保する費用だけでなく、現業が改善を構想し、支援を主体的に活用できる能力と組織文化の形成へ、より多くの経営資源を配分する必要があると考えています。実践時間、経営の支援、レビューと評価の機会まで投資に含め、研修の実施だけで改革能力が形成されたとは扱いません。
 
-### 支援者の配置も、費用と残る能力で評価する
+#### 支援者の配置も、費用と残る能力で評価する
 
 社外FDEへの委託、社内FDEの設置、現業社員の育成には、それぞれ異なる費用と期待便益があります。社内化すれば必ず安価になるわけでも、現業で担えば追加費用がなくなるわけでもありません。
 
@@ -416,44 +548,38 @@ IPAの[ビジネスアーキテクトのロール説明](https://manabi-dx.ipa.g
 
 投資の成果は、必要なシステムが動くことに加え、現業がその前提と成果を評価し、次の改革を構想できるかで確かめます。個別案件を繰り返し委ねるだけの習慣から、自ら改革を続ける仕組みへ変えるためです。固定した投資比率や、いずれかの方式の回収率を提示するものではありません。
 
-## IT投資の判断チェック
-<figure class="diagram diagram-static editorial-figure">
-  <div class="editorial-wide">
-    <a class="diagram-light" href="/diagrams/editorial/it-investment-decision-wide-light.svg" aria-label="IT投資の判断経路を拡大表示"><img class="diagram-light" src="/diagrams/editorial/it-investment-decision-wide-light.svg" alt="業務の必要性、既存手段やAI標準機能、独自開発の価値とTCO、保守能力と組織能力への寄与を順に確認し、既存利用、内製と外部支援の組合せ、見送りや条件整備を選ぶ。機械的な採点や一度きりの判定ではない。" width="680" height="560" loading="lazy" decoding="async" /></a>
-    <a class="diagram-dark" href="/diagrams/editorial/it-investment-decision-wide-dark.svg" aria-label="IT投資の判断経路を拡大表示"><img class="diagram-dark" src="/diagrams/editorial/it-investment-decision-wide-dark.svg" alt="業務の必要性、既存手段やAI標準機能、独自開発の価値とTCO、保守能力と組織能力への寄与を順に確認し、既存利用、内製と外部支援の組合せ、見送りや条件整備を選ぶ。機械的な採点や一度きりの判定ではない。" width="680" height="560" loading="lazy" decoding="async" /></a>
-  </div>
-  <div class="editorial-narrow">
-    <a class="diagram-light" href="/diagrams/editorial/it-investment-decision-narrow-light.svg" aria-label="IT投資の判断経路を拡大表示"><img class="diagram-light" src="/diagrams/editorial/it-investment-decision-narrow-light.svg" alt="業務の必要性、既存手段やAI標準機能、独自開発の価値とTCO、保守能力と組織能力への寄与を順に確認し、既存利用、内製と外部支援の組合せ、見送りや条件整備を選ぶ。機械的な採点や一度きりの判定ではない。" width="280" height="725" loading="lazy" decoding="async" /></a>
-    <a class="diagram-dark" href="/diagrams/editorial/it-investment-decision-narrow-dark.svg" aria-label="IT投資の判断経路を拡大表示"><img class="diagram-dark" src="/diagrams/editorial/it-investment-decision-narrow-dark.svg" alt="業務の必要性、既存手段やAI標準機能、独自開発の価値とTCO、保守能力と組織能力への寄与を順に確認し、既存利用、内製と外部支援の組合せ、見送りや条件整備を選ぶ。機械的な採点や一度きりの判定ではない。" width="280" height="725" loading="lazy" decoding="async" /></a>
-  </div>
-</figure>
+<span id="it投資の判断チェック" aria-hidden="true"></span>
+<span id="現業担当者の業務改革チェック" aria-hidden="true"></span>
 
-検討の出発点は、どのAI製品を導入するかではなく、解くべき業務課題です。次の項目を、未確定の前提や追加調査を見つけるために使います。
+### IT投資と業務改革の判断チェック
 
-- 本当に解決するべき業務課題か。システム導入そのものが目的になっていないか。
-- 現業担当者自身が業務を分析し、廃止・統合・再配置・簡素化を含む改善方法を検討したか。
-- AIを使用しない選択肢を検討したか。
-- 標準機能や既製品で要求を満たせないか。
-- 想定利用期間を明確にしたか。
-- TCOと便益を比較したか。
-- 技術が陳腐化した場合の代替手段があるか。
-- 専門家へ改革を委ね続ける習慣を残し、依頼先をSIerからFDEやAIへ変えるだけになっていないか。専門人材の社内配置が目的になっていないか。
-- 現業部門が課題設定と要求・要件定義に主体的に参加し、その根拠を説明できるか。
-- 部門固有の業務知識を誰が保持しているか。
-- 設計判断の根拠が自社に残り、必要な人が共有できるか。
-- 社内外の専門人材が離れた後も、現業側が判断・改善できるか。
-- 部門単位の改革が、後続部門や全社の負担増加につながっていないか。
-- 横断組織が現業の判断を代替するだけでなく、補完・育成しているか。
-- 専門性の不足を認識し、適切なレビューを求められるか。
-- 判断能力を個人だけに閉じず、複数人で継承できるか。
-- 専門家とAIを主体的に活用できる人材を育て、現業自身が次の改革を構想できるか。
-- 育成と実践に必要な時間、情報、意思決定への参加、権限が確保されているか。
+項目数によって採否を採点するものではありません。必須条件の未達と、不確実な仮説の追加検証を分け、止める条件を明確にします。
 
-項目数や「はい」の数によって採否を機械的に決めません。必須の品質条件を満たさない場合と、見積もりが不確かで追加調査が必要な場合では、次に行うことが異なります。実装を見送る場合も、残る手作業や機会損失を把握して判断します。
+#### 目的と業務の見直し
 
-また、内製・既製品・外部支援は組み合わせることができます。外部専門家のレビューを受けながら内製することも、既製品を使うための業務改革へ投資することもできます。採用後も、前提と成果を確認し、必要なら変更・縮小・終了を選びます。
+- システム導入や、SIerからFDE・AIへの依頼先変更が目的になっていないか。
+- 現業が目的、成果物、現状の事実と課題を説明し、廃止・統合・順序変更・簡素化を検討したか。
+- To-Be、要求・要件、受入条件を現業と専門家が具体化し、適切な権限者が承認できるか。
+
+#### 実現方式と責任
+
+- AI不採用、標準機能、既製品、人間、ルール、RPA、ワークフロー、エージェントを条件に照らして比較したか。
+- 情報、判断、実行の委任範囲、権限上限、人間の確認、例外・停止・フォールバック・復旧を定めたか。
+- 業務知識の品質、版、更新、アクセス権、根拠の追跡性を確認したか。
+- 技術的な不足を認識し、独立したレビューと継続評価を受けられるか。
+
+#### 費用・成果・継承
+
+- 想定利用期間、TCO、便益、投資回収と不確実性をそろえ、移行・廃止と陳腐化時の代替手段を含めたか。
+- 導入前の基準、測定範囲、期間を定め、出力品質、定着、業務成果、後続部門や全社の負担を分けて確かめるか。
+- 現業の実践時間、情報、決裁への参加、専門家の支援枠を確保しているか。
+- 支援者が離れた後も、複数人が判断根拠を説明・更新し、次の改革を構想できるか。
+- 専門組織が現業の判断を代替し続けず、能力の補完と育成へつながっているか。
+
+見送る場合も、残る手作業と機会損失を把握します。採用後も、前提と成果が変われば変更・縮小・終了を選び直します。
 
 ## まとめ
+
 ### AI時代に変えるべきは、業務改革の習慣である
 
 AI時代に企業が変えるべきものは、利用する技術だけではなく、これまでの業務改革の習慣です。
@@ -470,11 +596,21 @@ AI時代のIT投資戦略とは、単に新しい技術へ投資することで�
 
 **企業自身が業務を改革し続けられる組織へと変わるための投資です。**
 
+<span id="参考資料と本稿の位置づけ" aria-hidden="true"></span>
+
 ## 参考資料
+
 - [OpenAI：Forward Deployed Engineer（公式採用情報）](https://openai.com/careers/forward-deployed-engineer-%28fde%29-nyc-new-york-city/) — 顧客との協働、探索から本番展開までの職務範囲を確認。特定企業の職務情報として使用。
 - [IPA：ビジネスアーキテクトのロール説明](https://manabi-dx.ipa.go.jp/roles/261) — 事業戦略、施策、合意形成を接続する役割を参照。本稿の役割名と同一視しない。
 - [英国財務省：The Green Book（2026）](https://www.gov.uk/government/publications/the-green-book--2/the-green-book-2026) — 異なる時点の便益と費用を現在価値へそろえる考え方を参照。公共部門の割引率は転用しない。
 - [Open University：The input–process–output model](https://www.open.edu/openlearn/money-business/business-strategy-studies/introduction-operations-management/content-section-2) — 業務を入力・変換・出力の関係で整理する観点を確認。教材の図は転載しない。
 - [AHRQ：Hierarchical Task Analysis](https://digital.ahrq.gov/health-it-tools-and-resources/evaluation-resources/workflow-assessment-health-it-toolkit/all-workflow-tools/hierarchical-task-analysis) — 目標・下位目標・タスクと実行計画を確認。分析だけで設計解や改革効果が保証されるとは扱わない。
+- [AHRQ：SIPOC](https://digital.ahrq.gov/health-it-tools-and-resources/evaluation-resources/workflow-assessment-health-it-toolkit/all-workflow-tools/sipoc) — 供給者・入出力・顧客を含む業務境界の整理。
+- [Anthropic：Building effective agents](https://www.anthropic.com/research/building-effective-agents) — ワークフローと動的なエージェントの区別。特定企業の設計上の説明として参照。
+- [Anthropic：Effective context engineering for AI agents](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents) — 推論時に使う情報を選び、維持する考え方。
+- [Microsoft：RAG and indexes](https://learn.microsoft.com/en-us/azure/foundry/concepts/retrieval-augmented-generation?view=foundry-classic) — 検索とモデル入力・生成の関係。
+- [NIST：AI RMF Core](https://airc.nist.gov/airmf-resources/airmf/5-sec-core/) — ライフサイクルを通じたリスク管理と横断的なガバナンス。
+- [GOV.UK：How to set performance metrics for your service](https://www.gov.uk/service-manual/measuring-success/how-to-set-performance-metrics-for-your-service) — 目的・期待する変化と測定の対応。
+- [IPA：デジタルスキル標準ver.2.0の改訂説明](https://www.ipa.go.jp/pressrelease/2026/press20260416.html) — ビジネス変革に必要な役割とスキルの整理。
 
-外部資料の確認日：2026年12月6日。企業が判断能力への投資を優先すべきだという結論は、これらの資料が効果を保証したものではなく、著者の考察です。
+既存2記事で確認した公開資料を再利用しています。公開資料の確認記録は2026年12月6日。一般的手法を仮想業務へ接続した構成、責任配置と投資の提案は著者の考察であり、特定の組織モデルの成功や育成効果を実証するものではありません。

@@ -1,0 +1,218 @@
+{
+  "base": "9bce378ec282c117117f6a9e8c83e3c84561f9d3",
+  "mappings": 45,
+  "sourceFragments": 17,
+  "sourceBodyIdentical": true,
+  "sourceFileRetained": true,
+  "uniqueSvgVariants": 48,
+  "svgBytesUnchanged": false,
+  "layoutOnlySvgChanges": 2,
+  "unchangedSvgVariants": 46,
+  "allExternalSourcesRetained": true,
+  "concepts": [
+    {
+      "term": "技術的寿命",
+      "present": true
+    },
+    {
+      "term": "経済的寿命",
+      "present": true
+    },
+    {
+      "term": "TCO",
+      "present": true
+    },
+    {
+      "term": "ROI",
+      "present": true
+    },
+    {
+      "term": "NPV",
+      "present": true
+    },
+    {
+      "term": "投資回収",
+      "present": true
+    },
+    {
+      "term": "FDE",
+      "present": true
+    },
+    {
+      "term": "実装能力の内製化",
+      "present": true
+    },
+    {
+      "term": "専門人材の内製化",
+      "present": true
+    },
+    {
+      "term": "判断能力の現業への定着",
+      "present": true
+    },
+    {
+      "term": "IPO",
+      "present": true
+    },
+    {
+      "term": "SIPOC",
+      "present": true
+    },
+    {
+      "term": "HTA",
+      "present": true
+    },
+    {
+      "term": "As-Is",
+      "present": true
+    },
+    {
+      "term": "To-Be",
+      "present": true
+    },
+    {
+      "term": "ギャップ分析",
+      "present": true
+    },
+    {
+      "term": "ボトルネック分析",
+      "present": true
+    },
+    {
+      "term": "BPR",
+      "present": true
+    },
+    {
+      "term": "ECRS",
+      "present": true
+    },
+    {
+      "term": "要求定義",
+      "present": true
+    },
+    {
+      "term": "要件定義",
+      "present": true
+    },
+    {
+      "term": "デリゲーション",
+      "present": true
+    },
+    {
+      "term": "HITL",
+      "present": true
+    },
+    {
+      "term": "停止条件",
+      "present": true
+    },
+    {
+      "term": "フォールバック",
+      "present": true
+    },
+    {
+      "term": "コンテキストエンジニアリング",
+      "present": true
+    },
+    {
+      "term": "RAG",
+      "present": true
+    },
+    {
+      "term": "ナレッジマネジメント",
+      "present": true
+    },
+    {
+      "term": "MVP",
+      "present": true
+    },
+    {
+      "term": "PoC",
+      "present": true
+    },
+    {
+      "term": "KPI",
+      "present": true
+    },
+    {
+      "term": "KGI",
+      "present": true
+    },
+    {
+      "term": "アウトプット",
+      "present": true
+    },
+    {
+      "term": "アウトカム",
+      "present": true
+    },
+    {
+      "term": "CoE",
+      "present": true
+    },
+    {
+      "term": "中央集権型",
+      "present": true
+    },
+    {
+      "term": "分散型",
+      "present": true
+    },
+    {
+      "term": "ハイブリッド型",
+      "present": true
+    },
+    {
+      "term": "リスキリング",
+      "present": true
+    },
+    {
+      "term": "アップスキリング",
+      "present": true
+    },
+    {
+      "term": "チェンジマネジメント",
+      "present": true
+    },
+    {
+      "term": "心理的安全性",
+      "present": true
+    },
+    {
+      "term": "AIガバナンス",
+      "present": true
+    }
+  ],
+  "sitemapFeedSearchRetirement": true,
+  "oldHttpStatus": "200 compatibility HTML; NOT HTTP 301",
+  "pwaEligibleRoutes": 135,
+  "metrics": [
+    {
+      "phase": "before",
+      "id": "essays/ai-investment-and-organizational-judgment",
+      "htmlBytes": 129273,
+      "gzipBytes": 30836,
+      "dom": 1189,
+      "figures": 12,
+      "proseChars": 16031
+    },
+    {
+      "phase": "before",
+      "id": "essays/ai-operational-reform-and-strategist",
+      "htmlBytes": 93373,
+      "gzipBytes": 25643,
+      "dom": 674,
+      "figures": 8,
+      "proseChars": 12951
+    },
+    {
+      "phase": "after",
+      "id": "essays/ai-investment-and-organizational-judgment",
+      "htmlBytes": 145246,
+      "gzipBytes": 37224,
+      "dom": 1327,
+      "figures": 12,
+      "proseChars": 21626
+    }
+  ]
+}

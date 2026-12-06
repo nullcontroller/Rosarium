@@ -1,0 +1,39 @@
+{
+  "method": "Temporary loopback server, isolated Edge profile, actual old/new built workers. No production or user profile changes.",
+  "status": "passed",
+  "serverErrors": [],
+  "savedBefore": [
+    {
+      "collection": "pages",
+      "id": "essays/ai-operational-reform-and-strategist",
+      "addedAt": "2026-12-06T06:53:29.300Z",
+      "titleSnapshot": "AI時代の業務改革 ― 現業担当者からストラテジストへ",
+      "urlSnapshot": "https://rosarium-tech.com/essays/ai-operational-reform-and-strategist/"
+    }
+  ],
+  "cachesBefore": [
+    "rosarium-pwa-production-5537dd709d347b67"
+  ],
+  "nativeWaiting": true,
+  "controlledAfterReload": true,
+  "cachesAfter": [
+    "rosarium-pwa-production-5f4b84c80207ef36"
+  ],
+  "savedAfter": [
+    {
+      "collection": "pages",
+      "id": "essays/ai-operational-reform-and-strategist",
+      "addedAt": "2026-12-06T06:53:29.300Z",
+      "titleSnapshot": "AI時代の業務改革 ― 現業担当者からストラテジストへ",
+      "urlSnapshot": "https://rosarium-tech.com/essays/ai-operational-reform-and-strategist/"
+    }
+  ],
+  "oldBookmarkDestination": "/essays/ai-investment-and-organizational-judgment/#第ⅱ部現業担当者はどう改革を構想するか",
+  "currentUrl": "http://127.0.0.1:54071/essays/ai-investment-and-organizational-judgment/",
+  "searchModuleStatus": 200,
+  "onlineSearch": true,
+  "offline": {
+    "figures": 12,
+    "search": true
+  }
+}

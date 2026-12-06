@@ -1,0 +1,122 @@
+[
+  {
+    "article": "essays/ai-investment-and-organizational-judgment",
+    "name": "it-investment-judgment",
+    "decision": "本文・表へ統合し掲載しない",
+    "reason": "実装支援の導入、文書と能力の対比、汎用分析、局所最適、判断経路は本文・具体例・チェックで説明。資材は削除しない。"
+  },
+  {
+    "article": "essays/ai-investment-and-organizational-judgment",
+    "name": "it-investment-cycle",
+    "decision": "維持・説明位置へ移管",
+    "reason": "目的に対応する構造・過程・比較を示す"
+  },
+  {
+    "article": "essays/ai-investment-and-organizational-judgment",
+    "name": "it-investment-lifetime",
+    "decision": "維持・説明位置へ移管",
+    "reason": "目的に対応する構造・過程・比較を示す"
+  },
+  {
+    "article": "essays/ai-investment-and-organizational-judgment",
+    "name": "it-investment-handover",
+    "decision": "本文・表へ統合し掲載しない",
+    "reason": "実装支援の導入、文書と能力の対比、汎用分析、局所最適、判断経路は本文・具体例・チェックで説明。資材は削除しない。"
+  },
+  {
+    "article": "essays/ai-investment-and-organizational-judgment",
+    "name": "it-investment-internalization",
+    "decision": "維持・説明位置へ移管",
+    "reason": "目的に対応する構造・過程・比較を示す"
+  },
+  {
+    "article": "essays/ai-investment-and-organizational-judgment",
+    "name": "it-investment-knowledge-boundaries",
+    "decision": "維持・説明位置へ移管",
+    "reason": "目的に対応する構造・過程・比較を示す"
+  },
+  {
+    "article": "essays/ai-investment-and-organizational-judgment",
+    "name": "it-investment-analysis",
+    "decision": "本文・表へ統合し掲載しない",
+    "reason": "実装支援の導入、文書と能力の対比、汎用分析、局所最適、判断経路は本文・具体例・チェックで説明。資材は削除しない。"
+  },
+  {
+    "article": "essays/ai-investment-and-organizational-judgment",
+    "name": "it-investment-models",
+    "decision": "維持・説明位置へ移管",
+    "reason": "目的に対応する構造・過程・比較を示す"
+  },
+  {
+    "article": "essays/ai-investment-and-organizational-judgment",
+    "name": "it-investment-capability",
+    "decision": "維持・説明位置へ移管",
+    "reason": "目的に対応する構造・過程・比較を示す"
+  },
+  {
+    "article": "essays/ai-investment-and-organizational-judgment",
+    "name": "it-investment-local-optimum",
+    "decision": "本文・表へ統合し掲載しない",
+    "reason": "実装支援の導入、文書と能力の対比、汎用分析、局所最適、判断経路は本文・具体例・チェックで説明。資材は削除しない。"
+  },
+  {
+    "article": "essays/ai-investment-and-organizational-judgment",
+    "name": "it-investment-boundary",
+    "decision": "維持・説明位置へ移管",
+    "reason": "目的に対応する構造・過程・比較を示す"
+  },
+  {
+    "article": "essays/ai-investment-and-organizational-judgment",
+    "name": "it-investment-decision",
+    "decision": "本文・表へ統合し掲載しない",
+    "reason": "実装支援の導入、文書と能力の対比、汎用分析、局所最適、判断経路は本文・具体例・チェックで説明。資材は削除しない。"
+  },
+  {
+    "article": "essays/ai-operational-reform-and-strategist",
+    "name": "it-investment-cycle",
+    "decision": "重複掲載を統合し一度だけ採用",
+    "reason": "目的に対応する構造・過程・比較を示す"
+  },
+  {
+    "article": "essays/ai-operational-reform-and-strategist",
+    "name": "it-investment-capability",
+    "decision": "重複掲載を統合し一度だけ採用",
+    "reason": "目的に対応する構造・過程・比較を示す"
+  },
+  {
+    "article": "essays/ai-operational-reform-and-strategist",
+    "name": "operational-reform-analysis",
+    "decision": "維持・説明位置へ移管",
+    "reason": "狭幅の3行ラベルを枠内へ収める座標調整のみ。説明内容は維持。"
+  },
+  {
+    "article": "essays/ai-operational-reform-and-strategist",
+    "name": "operational-reform-redesign",
+    "decision": "維持・説明位置へ移管",
+    "reason": "目的に対応する構造・過程・比較を示す"
+  },
+  {
+    "article": "essays/ai-operational-reform-and-strategist",
+    "name": "operational-reform-delegation",
+    "decision": "維持・説明位置へ移管",
+    "reason": "目的に対応する構造・過程・比較を示す"
+  },
+  {
+    "article": "essays/ai-operational-reform-and-strategist",
+    "name": "operational-reform-knowledge",
+    "decision": "維持・説明位置へ移管",
+    "reason": "目的に対応する構造・過程・比較を示す"
+  },
+  {
+    "article": "essays/ai-operational-reform-and-strategist",
+    "name": "operational-reform-evaluation",
+    "decision": "維持・説明位置へ移管",
+    "reason": "目的に対応する構造・過程・比較を示す"
+  },
+  {
+    "article": "essays/ai-operational-reform-and-strategist",
+    "name": "it-investment-boundary",
+    "decision": "重複掲載を統合し一度だけ採用",
+    "reason": "目的に対応する構造・過程・比較を示す"
+  }
+]
