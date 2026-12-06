@@ -34,6 +34,8 @@ export const domainResponsibilities = {
 };
 /** @type {Record<string,{primary:string,reason:string}>} */
 export const domainAssignments = {
+  "essays/ai-operational-reform-and-strategist": { primary: "planning", reason: "著者指定によりIT戦略・企画へ配置。現業の改革能力を育成し、専門家・AI・投資をどう組み合わせるかを扱う。" },
+  "essays/ai-investment-and-organizational-judgment": { primary: "planning", reason: "技術の経済的寿命と、自社に残す要求・要件の判断能力から企業の投資対象を論じる。" },
   "foundations/in-context-learning": { primary: "ai", reason: "文脈への条件付けと、限定した適応機構の数理的説明を扱う。" },
   "foundations/mixture-of-experts": { primary: "ai", reason: "条件付き計算の構造、負荷分散と通信費用の数理的関係を扱う。" },
   "foundations/state-space-sequence-models": { primary: "ai", reason: "状態更新による系列処理と、畳み込み・離散化の数学的条件を扱う。" },
@@ -349,7 +351,7 @@ export const primaryDomain = entry => {
   return assignment.primary;
 };
 export const planningGroups = [
-  { id: "reading", title: "業務課題から投資と対象範囲を判断する", summary: "仕事の必要性と価値を問い、作る・使う・作らないを総コストと維持責任から選ぶ。", ids: ["essays/it-strategy-and-not-building"] }
+  { id: "reading", title: "業務課題から投資と対象範囲を判断する", summary: "仕事の必要性と価値を問い、作る・使う・作らないを総コストと維持責任から選ぶ。", ids: ["essays/it-strategy-and-not-building", "essays/ai-investment-and-organizational-judgment", "essays/ai-operational-reform-and-strategist"] }
 ];
 export const systemDesignGroups = [
   {

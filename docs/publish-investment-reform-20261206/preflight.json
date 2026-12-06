@@ -1,0 +1,860 @@
+{
+  "base": "http://127.0.0.1:5286",
+  "method": "Windows Edge viewport emulation; not physical device; Google measurement blocked before navigation",
+  "rows": [
+    {
+      "id": "essays/ai-investment-and-organizational-judgment",
+      "width": 1440,
+      "theme": "light",
+      "documentWidth": 1440,
+      "dom": 1210,
+      "math": 8,
+      "figures": [
+        {
+          "src": "/diagrams/editorial/it-investment-judgment-wide-light.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-cycle-wide-light.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-lifetime-wide-light.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-handover-wide-light.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-internalization-wide-light.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-knowledge-boundaries-wide-light.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-analysis-wide-light.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-models-wide-light.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-capability-wide-light.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-local-optimum-wide-light.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-boundary-wide-light.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-decision-wide-light.svg",
+          "complete": true
+        }
+      ],
+      "tables": [
+        {
+          "client": 694,
+          "scroll": 694
+        },
+        {
+          "client": 694,
+          "scroll": 694
+        },
+        {
+          "client": 694,
+          "scroll": 694
+        },
+        {
+          "client": 694,
+          "scroll": 694
+        },
+        {
+          "client": 694,
+          "scroll": 694
+        },
+        {
+          "client": 694,
+          "scroll": 694
+        }
+      ]
+    },
+    {
+      "id": "essays/ai-operational-reform-and-strategist",
+      "width": 1440,
+      "theme": "light",
+      "documentWidth": 1440,
+      "dom": 695,
+      "math": 0,
+      "figures": [
+        {
+          "src": "/diagrams/editorial/it-investment-cycle-wide-light.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-capability-wide-light.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/operational-reform-analysis-wide-light.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/operational-reform-redesign-wide-light.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/operational-reform-delegation-wide-light.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/operational-reform-knowledge-wide-light.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/operational-reform-evaluation-wide-light.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-boundary-wide-light.svg",
+          "complete": true
+        }
+      ],
+      "tables": [
+        {
+          "client": 694,
+          "scroll": 694
+        },
+        {
+          "client": 694,
+          "scroll": 694
+        },
+        {
+          "client": 694,
+          "scroll": 694
+        }
+      ]
+    },
+    {
+      "id": "essays/ai-investment-and-organizational-judgment",
+      "width": 1440,
+      "theme": "dark",
+      "documentWidth": 1440,
+      "dom": 1210,
+      "math": 8,
+      "figures": [
+        {
+          "src": "/diagrams/editorial/it-investment-judgment-wide-dark.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-cycle-wide-dark.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-lifetime-wide-dark.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-handover-wide-dark.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-internalization-wide-dark.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-knowledge-boundaries-wide-dark.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-analysis-wide-dark.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-models-wide-dark.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-capability-wide-dark.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-local-optimum-wide-dark.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-boundary-wide-dark.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-decision-wide-dark.svg",
+          "complete": true
+        }
+      ],
+      "tables": [
+        {
+          "client": 694,
+          "scroll": 694
+        },
+        {
+          "client": 694,
+          "scroll": 694
+        },
+        {
+          "client": 694,
+          "scroll": 694
+        },
+        {
+          "client": 694,
+          "scroll": 694
+        },
+        {
+          "client": 694,
+          "scroll": 694
+        },
+        {
+          "client": 694,
+          "scroll": 694
+        }
+      ]
+    },
+    {
+      "id": "essays/ai-operational-reform-and-strategist",
+      "width": 1440,
+      "theme": "dark",
+      "documentWidth": 1440,
+      "dom": 695,
+      "math": 0,
+      "figures": [
+        {
+          "src": "/diagrams/editorial/it-investment-cycle-wide-dark.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-capability-wide-dark.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/operational-reform-analysis-wide-dark.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/operational-reform-redesign-wide-dark.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/operational-reform-delegation-wide-dark.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/operational-reform-knowledge-wide-dark.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/operational-reform-evaluation-wide-dark.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-boundary-wide-dark.svg",
+          "complete": true
+        }
+      ],
+      "tables": [
+        {
+          "client": 694,
+          "scroll": 694
+        },
+        {
+          "client": 694,
+          "scroll": 694
+        },
+        {
+          "client": 694,
+          "scroll": 694
+        }
+      ]
+    },
+    {
+      "id": "essays/ai-investment-and-organizational-judgment",
+      "width": 390,
+      "theme": "light",
+      "documentWidth": 390,
+      "dom": 1210,
+      "math": 8,
+      "figures": [
+        {
+          "src": "/diagrams/editorial/it-investment-judgment-narrow-light.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-cycle-narrow-light.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-lifetime-narrow-light.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-handover-narrow-light.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-internalization-narrow-light.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-knowledge-boundaries-narrow-light.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-analysis-narrow-light.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-models-narrow-light.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-capability-narrow-light.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-local-optimum-narrow-light.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-boundary-narrow-light.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-decision-narrow-light.svg",
+          "complete": true
+        }
+      ],
+      "tables": [
+        {
+          "client": 353,
+          "scroll": 353
+        },
+        {
+          "client": 353,
+          "scroll": 353
+        },
+        {
+          "client": 353,
+          "scroll": 353
+        },
+        {
+          "client": 353,
+          "scroll": 353
+        },
+        {
+          "client": 353,
+          "scroll": 353
+        },
+        {
+          "client": 353,
+          "scroll": 353
+        }
+      ]
+    },
+    {
+      "id": "essays/ai-operational-reform-and-strategist",
+      "width": 390,
+      "theme": "light",
+      "documentWidth": 390,
+      "dom": 695,
+      "math": 0,
+      "figures": [
+        {
+          "src": "/diagrams/editorial/it-investment-cycle-narrow-light.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-capability-narrow-light.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/operational-reform-analysis-narrow-light.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/operational-reform-redesign-narrow-light.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/operational-reform-delegation-narrow-light.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/operational-reform-knowledge-narrow-light.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/operational-reform-evaluation-narrow-light.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-boundary-narrow-light.svg",
+          "complete": true
+        }
+      ],
+      "tables": [
+        {
+          "client": 353,
+          "scroll": 353
+        },
+        {
+          "client": 353,
+          "scroll": 353
+        },
+        {
+          "client": 353,
+          "scroll": 353
+        }
+      ]
+    },
+    {
+      "id": "essays/ai-investment-and-organizational-judgment",
+      "width": 390,
+      "theme": "dark",
+      "documentWidth": 390,
+      "dom": 1210,
+      "math": 8,
+      "figures": [
+        {
+          "src": "/diagrams/editorial/it-investment-judgment-narrow-dark.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-cycle-narrow-dark.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-lifetime-narrow-dark.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-handover-narrow-dark.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-internalization-narrow-dark.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-knowledge-boundaries-narrow-dark.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-analysis-narrow-dark.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-models-narrow-dark.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-capability-narrow-dark.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-local-optimum-narrow-dark.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-boundary-narrow-dark.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-decision-narrow-dark.svg",
+          "complete": true
+        }
+      ],
+      "tables": [
+        {
+          "client": 353,
+          "scroll": 353
+        },
+        {
+          "client": 353,
+          "scroll": 353
+        },
+        {
+          "client": 353,
+          "scroll": 353
+        },
+        {
+          "client": 353,
+          "scroll": 353
+        },
+        {
+          "client": 353,
+          "scroll": 353
+        },
+        {
+          "client": 353,
+          "scroll": 353
+        }
+      ]
+    },
+    {
+      "id": "essays/ai-operational-reform-and-strategist",
+      "width": 390,
+      "theme": "dark",
+      "documentWidth": 390,
+      "dom": 695,
+      "math": 0,
+      "figures": [
+        {
+          "src": "/diagrams/editorial/it-investment-cycle-narrow-dark.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-capability-narrow-dark.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/operational-reform-analysis-narrow-dark.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/operational-reform-redesign-narrow-dark.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/operational-reform-delegation-narrow-dark.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/operational-reform-knowledge-narrow-dark.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/operational-reform-evaluation-narrow-dark.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-boundary-narrow-dark.svg",
+          "complete": true
+        }
+      ],
+      "tables": [
+        {
+          "client": 353,
+          "scroll": 353
+        },
+        {
+          "client": 353,
+          "scroll": 353
+        },
+        {
+          "client": 353,
+          "scroll": 353
+        }
+      ]
+    },
+    {
+      "id": "essays/ai-investment-and-organizational-judgment",
+      "width": 320,
+      "theme": "light",
+      "documentWidth": 320,
+      "dom": 1210,
+      "math": 8,
+      "figures": [
+        {
+          "src": "/diagrams/editorial/it-investment-judgment-narrow-light.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-cycle-narrow-light.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-lifetime-narrow-light.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-handover-narrow-light.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-internalization-narrow-light.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-knowledge-boundaries-narrow-light.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-analysis-narrow-light.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-models-narrow-light.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-capability-narrow-light.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-local-optimum-narrow-light.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-boundary-narrow-light.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-decision-narrow-light.svg",
+          "complete": true
+        }
+      ],
+      "tables": [
+        {
+          "client": 283,
+          "scroll": 283
+        },
+        {
+          "client": 283,
+          "scroll": 283
+        },
+        {
+          "client": 283,
+          "scroll": 283
+        },
+        {
+          "client": 283,
+          "scroll": 283
+        },
+        {
+          "client": 283,
+          "scroll": 283
+        },
+        {
+          "client": 283,
+          "scroll": 283
+        }
+      ]
+    },
+    {
+      "id": "essays/ai-operational-reform-and-strategist",
+      "width": 320,
+      "theme": "light",
+      "documentWidth": 320,
+      "dom": 695,
+      "math": 0,
+      "figures": [
+        {
+          "src": "/diagrams/editorial/it-investment-cycle-narrow-light.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-capability-narrow-light.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/operational-reform-analysis-narrow-light.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/operational-reform-redesign-narrow-light.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/operational-reform-delegation-narrow-light.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/operational-reform-knowledge-narrow-light.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/operational-reform-evaluation-narrow-light.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-boundary-narrow-light.svg",
+          "complete": true
+        }
+      ],
+      "tables": [
+        {
+          "client": 283,
+          "scroll": 283
+        },
+        {
+          "client": 283,
+          "scroll": 283
+        },
+        {
+          "client": 283,
+          "scroll": 283
+        }
+      ]
+    },
+    {
+      "id": "essays/ai-investment-and-organizational-judgment",
+      "width": 320,
+      "theme": "dark",
+      "documentWidth": 320,
+      "dom": 1210,
+      "math": 8,
+      "figures": [
+        {
+          "src": "/diagrams/editorial/it-investment-judgment-narrow-dark.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-cycle-narrow-dark.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-lifetime-narrow-dark.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-handover-narrow-dark.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-internalization-narrow-dark.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-knowledge-boundaries-narrow-dark.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-analysis-narrow-dark.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-models-narrow-dark.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-capability-narrow-dark.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-local-optimum-narrow-dark.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-boundary-narrow-dark.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-decision-narrow-dark.svg",
+          "complete": true
+        }
+      ],
+      "tables": [
+        {
+          "client": 283,
+          "scroll": 283
+        },
+        {
+          "client": 283,
+          "scroll": 283
+        },
+        {
+          "client": 283,
+          "scroll": 283
+        },
+        {
+          "client": 283,
+          "scroll": 283
+        },
+        {
+          "client": 283,
+          "scroll": 283
+        },
+        {
+          "client": 283,
+          "scroll": 283
+        }
+      ]
+    },
+    {
+      "id": "essays/ai-operational-reform-and-strategist",
+      "width": 320,
+      "theme": "dark",
+      "documentWidth": 320,
+      "dom": 695,
+      "math": 0,
+      "figures": [
+        {
+          "src": "/diagrams/editorial/it-investment-cycle-narrow-dark.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-capability-narrow-dark.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/operational-reform-analysis-narrow-dark.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/operational-reform-redesign-narrow-dark.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/operational-reform-delegation-narrow-dark.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/operational-reform-knowledge-narrow-dark.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/operational-reform-evaluation-narrow-dark.svg",
+          "complete": true
+        },
+        {
+          "src": "/diagrams/editorial/it-investment-boundary-narrow-dark.svg",
+          "complete": true
+        }
+      ],
+      "tables": [
+        {
+          "client": 283,
+          "scroll": 283
+        },
+        {
+          "client": 283,
+          "scroll": 283
+        },
+        {
+          "client": 283,
+          "scroll": 283
+        }
+      ]
+    }
+  ],
+  "search": {
+    "経済的寿命": [
+      "/essays/ai-investment-and-organizational-judgment/",
+      "/essays/ai-operational-reform-and-strategist/"
+    ],
+    "ストラテジスト": [
+      "/essays/ai-operational-reform-and-strategist/",
+      "/essays/ai-investment-and-organizational-judgment/",
+      "/career/"
+    ]
+  },
+  "localLinks200": 78,
+  "gardenNotes": true,
+  "sitemap": true
+}

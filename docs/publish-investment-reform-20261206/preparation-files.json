@@ -1,0 +1,9 @@
+[
+  "docs/content-modernization-report.md",
+  "docs/toc-audit.md",
+  "scripts/review-targets.json",
+  "scripts/verify-content-health.mjs",
+  "src/data/knowledge-domains.mjs",
+  "src/data/recent-growth.ts",
+  "src/lib/site.ts"
+]

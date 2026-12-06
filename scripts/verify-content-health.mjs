@@ -144,8 +144,9 @@ assert.equal(
   1,
   "Legacy lifecycle essay has a DX entry point; AI case links remain discovery paths",
 );
-assert.equal(aiAndDx.length, 56, "AI + DX content retains both PoC chapters; the removed pre-production chapter is a redirect");
-assert.equal(files.length, 157, "Audited content includes the eight published final Book manuscripts; source publications and lifecycle decisions remain unchanged");
+assert.equal(aiAndDx.length, 58, "AI + DX content includes the two approved IT-strategy essays; existing PoC chapters and compatibility remain");
+assert.equal(files.length, 159, "Audited content includes the two approved published essays; existing publications and lifecycle decisions remain unchanged");
+for (const id of ["essays/ai-investment-and-organizational-judgment", "essays/ai-operational-reform-and-strategist"]) { const {data} = parse(`${root}/${id}.md`); assert.equal(data.status, "published"); assert.equal(data.public, true); assert.equal(data.published_at, "2026-12-06"); }
 for (const id of ["what-is-ai", "cognitive-surrender"]) {
   assert(!fs.existsSync(`${root}/essays/${id}.md`), `Rejected manuscript must stay removed: ${id}`);
 }

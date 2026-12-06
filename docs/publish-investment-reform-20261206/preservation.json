@@ -1,0 +1,33 @@
+{
+  "base": "fba44342e56742cf424fa130f619e5836880b52d",
+  "articles": [
+    {
+      "id": "essays/ai-investment-and-organizational-judgment",
+      "approvedSha": "045fd3dfd04decedf91b7e7c10c553930db4b797",
+      "bodyIdentical": true,
+      "metadataAllowedChangesOnly": true,
+      "anchors": 28,
+      "svgVariants": 48,
+      "published": true,
+      "planningListed": true,
+      "sitemap": true,
+      "bookmarkCatalog": true
+    },
+    {
+      "id": "essays/ai-operational-reform-and-strategist",
+      "approvedSha": "20824baf41ca8c477e1e1abef6acc7f7e40e43f3",
+      "bodyIdentical": true,
+      "metadataAllowedChangesOnly": true,
+      "anchors": 17,
+      "svgVariants": 32,
+      "published": true,
+      "planningListed": true,
+      "sitemap": true,
+      "bookmarkCatalog": true
+    }
+  ],
+  "uniqueSvgVariants": 68,
+  "otherManuscriptsUnchanged": true,
+  "gardenNotesSingleDateEntry": true,
+  "performanceLimitsUnchanged": true
+}

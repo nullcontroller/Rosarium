@@ -1,0 +1,23 @@
+{
+  "masterBase": "fba44342e56742cf424fa130f619e5836880b52d",
+  "userApprovedOperational": "20824ba + author-requested planning classification",
+  "userApprovedPredecessor": "User ゴー in direct reply to explicit approval question for 045fd3d",
+  "publicationDate": "2026-12-06",
+  "articles": [
+    {
+      "id": "essays/ai-investment-and-organizational-judgment",
+      "approvedSha": "045fd3dfd04decedf91b7e7c10c553930db4b797",
+      "bodySha256": "13782c3b3d7a51019d0aebbbd09f764f20c3157aae8b8bce432d219af7411875",
+      "publishedAt": "2026-12-06",
+      "lastUpdated": "2026-12-06"
+    },
+    {
+      "id": "essays/ai-operational-reform-and-strategist",
+      "approvedSha": "20824baf41ca8c477e1e1abef6acc7f7e40e43f3",
+      "bodySha256": "6dad682bd4136e9169aa521fced4804c299ec06b0ac0a5a05a722dcd2537eeba",
+      "publishedAt": "2026-12-06",
+      "lastUpdated": "2026-12-06"
+    }
+  ],
+  "productionDeployment": "not started"
+}

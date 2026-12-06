@@ -1,0 +1,10 @@
+{
+  "scope": "Fresh isolated Edge context on production origin; no existing user browser storage touched",
+  "startedAt": "2026-12-06T06:00:42.809Z",
+  "baselineVersion": "07aef7f677b1d017",
+  "baselineCaches": [
+    "rosarium-pwa-production-07aef7f677b1d017"
+  ],
+  "bookmarkBefore": true,
+  "status": "baseline ready; awaiting deployment"
+}

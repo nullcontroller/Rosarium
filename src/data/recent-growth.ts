@@ -61,6 +61,22 @@ const informationArchitectureChanges = [
 ];
 const curatedRecentGrowth = [
 {
+  date: "2026-12-06",
+  type: "new",
+  title: "AI時代のIT投資と業務改革に関する論考を追加",
+  category: "IT戦略・企画",
+  icon: "updates",
+  changes: [
+    { action: "published", text: "AI時代のIT投資戦略と、企業に蓄積する判断能力に関する論考を追加", contentIds: ["essays/ai-investment-and-organizational-judgment"] },
+    { action: "published", text: "AI時代の業務改革と、現業担当者に求められるストラテジストとしての判断能力に関する論考を追加", contentIds: ["essays/ai-operational-reform-and-strategist"] },
+  ],
+  topics: [
+    { title: "AI時代のIT投資戦略と、企業に蓄積する判断能力に関する論考を追加", summary: "技術の経済的寿命と総コスト、社内外の専門支援、現業に残る判断能力から投資対象を考えます。", links: [{ path: "essays/ai-investment-and-organizational-judgment", title: "AI時代のIT投資戦略 ― 企業が蓄積すべきは技術ではなく判断力である" }] },
+    { title: "AI時代の業務改革と、現業担当者に求められるストラテジストとしての判断能力に関する論考を追加", summary: "仮想の申請業務を通じ、現業が業務を分析・再設計し、専門家とAIを活用して成果を評価する方法を説明します。", links: [{ path: "essays/ai-operational-reform-and-strategist", title: "AI時代の業務改革 ― 現業担当者からストラテジストへ" }] },
+  ],
+},
+
+{
   date: "2026-12-05",
   type: "revised",
   title: "AI時代のシステム設計における保守能力と実装範囲の判断を拡充",
