@@ -1,6 +1,8 @@
 {
   "branch": "codex/investment-reform-integration-20261206",
   "baseCommit": "9bce378ec282c117117f6a9e8c83e3c84561f9d3",
+  "implementationCommit": "a19f020c15d30809c6c0ac0db6f5fcbcd05ecf7e",
+  "sourceHashNormalization": "UTF-8 with LF line endings for Markdown; raw bytes for SVG",
   "reviewState": "Awaiting independent Celine review and author approval",
   "productionApproved": false,
   "productionChanged": false,

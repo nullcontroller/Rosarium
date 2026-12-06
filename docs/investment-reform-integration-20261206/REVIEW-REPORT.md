@@ -4,7 +4,7 @@
 
 基準コミット：`9bce378ec282c117117f6a9e8c83e3c84561f9d3`。
 専用ブランチ：`codex/investment-reform-integration-20261206`。
-本報告を含む対象SHAは専用ブランチの確定HEADを参照。commit自身のSHAを本文へ自己埋め込みしない。
+実装コミット：`a19f020c15d30809c6c0ac0db6f5fcbcd05ecf7e`。以降はレビュー証跡の補足のみ。本報告を含む提出版は専用ブランチHEAD。REVIEW-MANIFEST.jsonの原稿SHA-256は改行をLFへ正規化し、SVGは生バイトを使用する。
 
 ## レビュー入口
 
