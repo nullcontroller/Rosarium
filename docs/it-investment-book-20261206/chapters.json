@@ -142,20 +142,9 @@
     "figures": []
   },
   {
-    "id": "essays/ai-investment-strategy/checklist",
-    "title": "12. 付録：IT投資と業務改革の判断チェック",
-    "order": 12,
-    "sourceChunks": [
-      17,
-      18
-    ],
-    "characters": 677,
-    "figures": []
-  },
-  {
     "id": "essays/ai-investment-strategy/conclusion",
-    "title": "13. 終章：企業自身が改革を続けるために",
-    "order": 13,
+    "title": "12. 終章：企業自身が改革を続けるために",
+    "order": 12,
     "sourceChunks": [
       18,
       20
@@ -165,8 +154,8 @@
   },
   {
     "id": "essays/ai-investment-strategy/references",
-    "title": "14. 付録：参考資料と参照先",
-    "order": 14,
+    "title": "13. 付録：参考資料と参照先",
+    "order": 13,
     "sourceChunks": [
       20,
       21

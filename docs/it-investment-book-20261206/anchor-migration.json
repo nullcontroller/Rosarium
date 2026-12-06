@@ -146,8 +146,8 @@
   {
     "sourceId": "essays/ai-investment-and-organizational-judgment",
     "oldAnchor": "it投資の判断チェック",
-    "destination": "/essays/ai-investment-strategy/checklist/#it投資と業務改革の判断チェック",
-    "reason": "Bookの対応章・同名節へ直接移行する案。本番未適用。"
+    "destination": "/essays/ai-investment-strategy/resource-allocation/#システムと組織能力へ経営資源を配分する",
+    "reason": "判断チェック章は著者指示で除外。関連する投資・資源配分の説明へ案内する。同一内容の移管ではない。"
   },
   {
     "sourceId": "essays/ai-investment-and-organizational-judgment",
@@ -254,8 +254,8 @@
   {
     "sourceId": "essays/ai-operational-reform-and-strategist",
     "oldAnchor": "現業担当者の業務改革チェック",
-    "destination": "/essays/ai-investment-strategy/checklist/#it投資と業務改革の判断チェック",
-    "reason": "Bookの対応章・同名節へ直接移行する案。本番未適用。"
+    "destination": "/essays/ai-investment-strategy/to-be-and-requirements/#不要な仕事を見直しto-beと要件を具体化する",
+    "reason": "判断チェック章は著者指示で除外。関連する業務見直し・要求要件の説明へ案内する。同一内容の移管ではない。"
   },
   {
     "sourceId": "essays/ai-operational-reform-and-strategist",

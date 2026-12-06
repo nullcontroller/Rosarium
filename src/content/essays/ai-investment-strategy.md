@@ -16,8 +16,6 @@ last_updated: "2026-12-06"
 series: ai-investment-strategy
 series_title: "AI時代のIT投資戦略 ― 企業が蓄積すべきは技術ではなく判断力である"
 order: 0
-cover: /assets/ai-investment-strategy-cover.svg
-cover_alt: "AI時代のIT投資戦略。投資・業務改革・組織能力を判断の循環で結ぶ表紙。"
 ---
 
 **企業が蓄積すべきは技術ではなく判断力である**
@@ -71,7 +69,7 @@ AIによるコード生成、調査、方式比較、テスト作成は、実現
 
 ## 本書の読み方
 
-経営・企画、現業部門、技術支援に関わる読者を対象とします。この全体構成ページで中心命題を確認し、第Ⅰ部（第1・2章）、第Ⅱ部（第3〜7章）、第Ⅲ部（第8〜11章）の順に進めます。第12章は判断チェック、第13章は結論、第14章は参考資料です。
+経営・企画、現業部門、技術支援に関わる読者を対象とします。この全体構成ページで中心命題を確認し、第Ⅰ部（第1・2章）、第Ⅱ部（第3〜7章）、第Ⅲ部（第8〜11章）の順に進めます。第12章は結論、第13章は参考資料です。
 
 - [01. 技術の寿命とIT投資の評価](/essays/ai-investment-strategy/investment-lifetime/)
 - [02. FDEへの投資と判断能力の所在](/essays/ai-investment-strategy/fde-and-capabilities/)
@@ -84,6 +82,5 @@ AIによるコード生成、調査、方式比較、テスト作成は、実現
 - [09. 現業の自律性と専門支援・統制](/essays/ai-investment-strategy/governance-and-risks/)
 - [10. 人材育成・評価・知識継承](/essays/ai-investment-strategy/learning-and-inheritance/)
 - [11. システムと組織能力への資源配分](/essays/ai-investment-strategy/resource-allocation/)
-- [12. 付録：IT投資と業務改革の判断チェック](/essays/ai-investment-strategy/checklist/)
-- [13. 終章：企業自身が改革を続けるために](/essays/ai-investment-strategy/conclusion/)
-- [14. 付録：参考資料と参照先](/essays/ai-investment-strategy/references/)
+- [12. 終章：企業自身が改革を続けるために](/essays/ai-investment-strategy/conclusion/)
+- [13. 付録：参考資料と参照先](/essays/ai-investment-strategy/references/)

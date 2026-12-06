@@ -1,5 +1,5 @@
 ---
-title: "13. 終章：企業自身が改革を続けるために"
+title: "12. 終章：企業自身が改革を続けるために"
 summary: "全体を振り返り、業務改革の習慣を変える投資へ結び付けます。"
 layer: publication
 publication_format: book
@@ -15,10 +15,10 @@ tags: [IT投資戦略, 業務改革, 組織能力]
 last_updated: "2026-12-06"
 series: ai-investment-strategy
 series_title: "AI時代のIT投資戦略 ― 企業が蓄積すべきは技術ではなく判断力である"
-order: 13
+order: 12
 ---
 
-## まとめ
+<span id="まとめ" aria-hidden="true"></span>
 
 ## AI時代に変えるべきは、業務改革の習慣である
 

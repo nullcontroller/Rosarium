@@ -438,6 +438,5 @@ status:draft・public:false・初回公開日なしでレビューする。通�
 - `src/content/essays/ai-investment-strategy/governance-and-risks.md`：統合原稿を保全し既存Book形式へ分配。draft/public false。
 - `src/content/essays/ai-investment-strategy/learning-and-inheritance.md`：統合原稿を保全し既存Book形式へ分配。draft/public false。
 - `src/content/essays/ai-investment-strategy/resource-allocation.md`：統合原稿を保全し既存Book形式へ分配。draft/public false。
-- `src/content/essays/ai-investment-strategy/checklist.md`：統合原稿を保全し既存Book形式へ分配。draft/public false。
 - `src/content/essays/ai-investment-strategy/conclusion.md`：統合原稿を保全し既存Book形式へ分配。draft/public false。
 - `src/content/essays/ai-investment-strategy/references.md`：統合原稿を保全し既存Book形式へ分配。draft/public false。

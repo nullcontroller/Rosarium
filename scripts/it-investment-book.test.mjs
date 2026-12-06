@@ -7,11 +7,11 @@ const ids=JSON.parse(fs.readFileSync(dir+'/review-ids.json','utf8'));
 const parse=s=>{const m=s.replace(/\r\n/g,'\n').match(/^---\n([\s\S]*?)\n---\n([\s\S]*)/);return {data:YAML.parse(m[1]),body:m[2]};};
 const source=parse(fs.readFileSync(dir+'/source-integrated.md','utf8'));
 const entries=ids.map(id=>({id,...parse(fs.readFileSync('src/content/'+id+'.md','utf8'))}));
-const normalize=s=>s.replace(/^#{2,4} /gm,'# ').replaceAll('本書','本稿').replace(/\s+/g,' ').trim();
-test('Book preserves every source block, including formulas and references',()=>{
+const normalize=s=>s.replace(/^## まとめ\n/gm,'').replace(/<span id="まとめ" aria-hidden="true"><\/span>/g,'').replace(/^#{2,4} /gm,'# ').replaceAll('本書','本稿').replace(/\s+/g,' ').trim();
+test('Book preserves source blocks except the author-withdrawn checklist',()=>{
  const joined=normalize(entries.map(e=>e.body).join('\n\n'));
- for(const block of source.body.split(/\n\s*\n/).filter(s=>s.trim())) assert(joined.includes(normalize(block)),block.slice(0,120));
- assert.deepEqual(entries.slice(1).map(e=>e.data.order),Array.from({length:14},(_,i)=>i+1));
+ for(const block of source.body.replace(/### IT投資と業務改革の判断チェック[\s\S]*?(?=## まとめ)/, "").split(/\n\s*\n/).filter(s=>s.trim() && s.trim()!=="## まとめ")) assert(joined.includes(normalize(block)),block.slice(0,120));
+ assert.deepEqual(entries.slice(1).map(e=>e.data.order),Array.from({length:13},(_,i)=>i+1));
 });
 test('Book is nonpublic and all twelve illustrations occur once',()=>{
  for(const e of entries){assert.equal(e.data.status,'draft');assert.equal(e.data.public,false);assert.equal(e.data.publication_format,'book');assert.equal(e.data.series,'ai-investment-strategy');}
@@ -22,3 +22,5 @@ test('all 45 migration proposals have direct Book destinations',()=>{
  const rows=JSON.parse(fs.readFileSync(dir+'/anchor-migration.json','utf8'));assert.equal(rows.length,45);
  for(const r of rows){assert(r.destination.startsWith('/essays/ai-investment-strategy/'));assert(r.destination.includes('#'));assert(ids.includes(r.destination.split('#')[0].replace(/^\/|\/$/g,'')));}
 });
+
+test("author-withdrawn chapter and cover stay outside Book publication",()=>{ assert(!ids.includes("essays/ai-investment-strategy/checklist")); assert(!fs.existsSync("src/content/essays/ai-investment-strategy/checklist.md")); assert(!fs.existsSync("public/assets/ai-investment-strategy-cover.svg")); assert.equal(entries[0].data.cover,undefined); });

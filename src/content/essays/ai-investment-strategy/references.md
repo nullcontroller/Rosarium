@@ -1,5 +1,5 @@
 ---
-title: "14. 付録：参考資料と参照先"
+title: "13. 付録：参考資料と参照先"
 summary: "本書の一次資料と、個別手法を詳しく扱う参照先です。"
 layer: publication
 publication_format: book
@@ -15,7 +15,7 @@ tags: [IT投資戦略, 業務改革, 組織能力]
 last_updated: "2026-12-06"
 series: ai-investment-strategy
 series_title: "AI時代のIT投資戦略 ― 企業が蓄積すべきは技術ではなく判断力である"
-order: 14
+order: 13
 ---
 
 ## 参考資料

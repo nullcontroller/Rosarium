@@ -46,7 +46,6 @@ export const domainAssignments = {
   "essays/ai-investment-strategy/governance-and-risks": { primary: "planning", reason: "IT投資・現業改革・組織能力を扱う未公開Book。" },
   "essays/ai-investment-strategy/learning-and-inheritance": { primary: "planning", reason: "IT投資・現業改革・組織能力を扱う未公開Book。" },
   "essays/ai-investment-strategy/resource-allocation": { primary: "planning", reason: "IT投資・現業改革・組織能力を扱う未公開Book。" },
-  "essays/ai-investment-strategy/checklist": { primary: "planning", reason: "IT投資・現業改革・組織能力を扱う未公開Book。" },
   "essays/ai-investment-strategy/conclusion": { primary: "planning", reason: "IT投資・現業改革・組織能力を扱う未公開Book。" },
   "essays/ai-investment-strategy/references": { primary: "planning", reason: "IT投資・現業改革・組織能力を扱う未公開Book。" },
   "essays/ai-operational-reform-and-strategist": { primary: "planning", reason: "著者指定によりIT戦略・企画へ配置。現業の改革能力を育成し、専門家・AI・投資をどう組み合わせるかを扱う。" },
