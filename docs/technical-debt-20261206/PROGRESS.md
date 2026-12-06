@@ -13,7 +13,7 @@
 - [x] 同一条件の前後ラボ各5回・容量測定
 - [x] 新規ステージング配置と実HTTPS確認
 - [x] 最終資料とコミット準備
-- [ ] 専用branch pushとremote SHA確認（完了時は最終報告のSHAと照合）
+- [x] 専用branch push成功（レビュー資料コミット5452decb1ff96fb3eea6a220c6d84e3485a20264）。最新の資料追記SHAは最終報告とremote HEADで照合する。
 - [ ] セリーヌ独立レビュー・著者本番承認（本タスクでは保留）
 
 再開: REVIEW-REPORT.mdとREVISION.jsonを読み、master SHAを再確認。既存stage URLは上書きしない。生成比較出力はdist-design-review/baseline、隔離依存はinstall-check/node_modules。master merge・本番・履歴改変・旧データ削除は行わない。
