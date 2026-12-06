@@ -1,0 +1,29 @@
+{
+  "approvedReview": "160db155436f116b1a8eb09b26c4b19fc4666941",
+  "bookBodiesIdentical": 14,
+  "legacyBodiesIdenticalToReview": 2,
+  "unrelatedArticleChanges": 0,
+  "sourceFiles": [
+    "src/content/essays/ai-investment-and-organizational-judgment.md",
+    "src/content/essays/ai-investment-strategy.md",
+    "src/content/essays/ai-investment-strategy/business-analysis.md",
+    "src/content/essays/ai-investment-strategy/conclusion.md",
+    "src/content/essays/ai-investment-strategy/delegation-and-responsibility.md",
+    "src/content/essays/ai-investment-strategy/fde-and-capabilities.md",
+    "src/content/essays/ai-investment-strategy/governance-and-risks.md",
+    "src/content/essays/ai-investment-strategy/investment-lifetime.md",
+    "src/content/essays/ai-investment-strategy/knowledge-and-context.md",
+    "src/content/essays/ai-investment-strategy/learning-and-inheritance.md",
+    "src/content/essays/ai-investment-strategy/organization-models.md",
+    "src/content/essays/ai-investment-strategy/references.md",
+    "src/content/essays/ai-investment-strategy/resource-allocation.md",
+    "src/content/essays/ai-investment-strategy/to-be-and-requirements.md",
+    "src/content/essays/ai-investment-strategy/validation-and-outcomes.md",
+    "src/content/essays/ai-operational-reform-and-strategist.md"
+  ],
+  "publicationDate": "2026-12-06",
+  "authorApprovedPublication": true,
+  "authorApprovedHttp200Compatibility": true,
+  "http301Implemented": false,
+  "baselineMaster": "9bce378ec282c117117f6a9e8c83e3c84561f9d3"
+}

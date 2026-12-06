@@ -1,0 +1,385 @@
+diff --git a/scripts/information-architecture.test.mjs b/scripts/information-architecture.test.mjs
+index 690ba62..29d0443 100644
+--- a/scripts/information-architecture.test.mjs
++++ b/scripts/information-architecture.test.mjs
+@@ -9 +9 @@ test('all approved compatibility URLs are unique and resolve without chains',()=
+- assert.equal(compatibilityUrls.length,62);const urls=new Set(compatibilityUrls.map(r=>r.from));assert.equal(urls.size,62);
++ assert.equal(compatibilityUrls.length,63);const urls=new Set(compatibilityUrls.map(r=>r.from));assert.equal(urls.size,63);
+diff --git a/scripts/investment-reform-integration.test.mjs b/scripts/investment-reform-integration.test.mjs
+index 7a2d580..7f658ec 100644
+--- a/scripts/investment-reform-integration.test.mjs
++++ b/scripts/investment-reform-integration.test.mjs
+@@ -4 +4 @@ test('investment/reform candidate preserves source body and publication identiti
+-test('investment/reform every legacy heading maps directly to preserved explanation',()=>{assert.equal(Object.keys(plan.compatibility.fragments).length,17);for(const[fragment,path]of Object.entries(plan.compatibility.fragments)){const u=compatibilityDestination(plan.compatibility,new URL('https://rosarium-tech.com/'+plan.sourceId+'/#'+encodeURIComponent(fragment)));assert.equal(u.pathname,'/'+plan.targetId+'/');assert.equal(u.hash,new URL(path,'https://rosarium-tech.com').hash);}});
++test('investment/reform every legacy heading maps directly to preserved explanation',()=>{assert.equal(Object.keys(plan.compatibility.fragments).length,17);for(const[fragment,path]of Object.entries(plan.compatibility.fragments)){const u=compatibilityDestination(plan.compatibility,new URL('https://rosarium-tech.com/'+plan.sourceId+'/#'+encodeURIComponent(fragment)));assert.equal(u.pathname,new URL(path,'https://rosarium-tech.com').pathname);assert.equal(u.hash,new URL(path,'https://rosarium-tech.com').hash);}});
+@@ -6 +6 @@ test('investment/reform old bookmark resolves without modifying saved user objec
+-test('investment/reform retains the NPV formula and all stated applicability conditions',()=>{const body=split(read(plan.targetId)).body;for(const text of ['\\mathrm{NPV}=\\sum_{t=0}^{H}\\frac{B_t-C_t}{(1+r)^t}','r>-1','名目額か実質額か','初期費用は $C_0$','終了時費用','一定率は説明上の仮定'])assert(body.includes(text),text);assert(!body.includes('AICX'));assert(!body.includes('](/'+plan.sourceId+'/'));});
++test('investment/reform retains the NPV formula and all stated applicability conditions',()=>{const body=split(read(plan.targetId+"/investment-lifetime")).body;for(const text of ['\\mathrm{NPV}=\\sum_{t=0}^{H}\\frac{B_t-C_t}{(1+r)^t}','r>-1','名目額か実質額か','初期費用は $C_0$','終了時費用','一定率は説明上の仮定'])assert(body.includes(text),text);assert(!body.includes('AICX'));assert(!body.includes('](/'+plan.sourceId+'/'));});
+diff --git a/scripts/it-investment-book.test.mjs b/scripts/it-investment-book.test.mjs
+index d9aae20..80231be 100644
+--- a/scripts/it-investment-book.test.mjs
++++ b/scripts/it-investment-book.test.mjs
+@@ -4,0 +5 @@ import YAML from 'yaml';
++import { compatibilityFor, compatibilityDestination } from '../src/data/compatibility-urls.mjs';
+@@ -16,2 +17,2 @@ test('Book preserves source blocks except the author-withdrawn checklist',()=>{
+-test('Book is nonpublic and all twelve illustrations occur once',()=>{
+- for(const e of entries){assert.equal(e.data.status,'draft');assert.equal(e.data.public,false);assert.equal(e.data.publication_format,'book');assert.equal(e.data.series,'ai-investment-strategy');}
++test('Approved Book is public and all twelve illustrations occur once',()=>{
++ for(const e of entries){assert.equal(e.data.status,'published');assert.equal(e.data.public,true);assert.equal(e.data.publication_format,'book');assert.equal(e.data.series,'ai-investment-strategy');}
+@@ -26,0 +28,2 @@ test("author-withdrawn chapter and cover stay outside Book publication",()=>{ as
++
++test("all 45 approved legacy anchors use the registered direct Book migration",()=>{ const rows=JSON.parse(fs.readFileSync(dir+"/anchor-migration.json","utf8")); for(const r of rows){const record=compatibilityFor(r.sourceId); assert(record,r.sourceId); assert.equal(record.fragments[r.oldAnchor],r.destination); const url=compatibilityDestination(record,new URL("https://rosarium-tech.com/"+r.sourceId+"/?kept=1#"+encodeURIComponent(r.oldAnchor))); const expected=new URL(r.destination,"https://rosarium-tech.com"); assert.equal(url.pathname,expected.pathname); assert.equal(url.hash,expected.hash); assert.equal(url.searchParams.get("kept"),"1"); }});
+diff --git a/scripts/verify-content-health.mjs b/scripts/verify-content-health.mjs
+index 1bd5aac..45cae09 100644
+--- a/scripts/verify-content-health.mjs
++++ b/scripts/verify-content-health.mjs
+@@ -147,5 +147,5 @@ assert.equal(
+-assert.equal(aiAndDx.length, 58, "AI + DX content includes the two approved IT-strategy essays; existing PoC chapters and compatibility remain");
+-assert.equal(files.length, 173, "159 existing manuscripts plus 14 explicitly nonpublic Book candidates; existing publications remain unchanged");
+-const bookDrafts = files.filter(file => file.includes("essays/ai-investment-strategy"));
+-assert.equal(bookDrafts.length, 14);
+-for (const file of bookDrafts) { const {data} = parse(file); assert.equal(data.status, "draft"); assert.equal(data.public, false); assert.equal(data.publication_format, "book"); assert.equal(data.series, "ai-investment-strategy"); }
++assert.equal(aiAndDx.length, 72, "58 existing AI/DX manuscripts plus 14 approved Book pages; old Essay identities remain archived");
++assert.equal(files.length, 173, "159 existing manuscripts plus 14 approved published Book pages; original identities remain preserved");
++const bookPages = files.filter(file => file.includes("essays/ai-investment-strategy"));
++assert.equal(bookPages.length, 14);
++for (const file of bookPages) { const {data} = parse(file); assert.equal(data.status, "published"); assert.equal(data.public, true); assert.equal(data.publication_format, "book"); assert.equal(data.series, "ai-investment-strategy"); }
+@@ -153 +153 @@ for (const id of ["essays/ai-investment-and-organizational-judgment", "essays/ai
+-{ const {data} = parse(`${root}/essays/ai-operational-reform-and-strategist.md`); assert.equal(data.lifecycle, "retired", "Integrated operational essay must not remain a second active article"); }
++for (const id of ["essays/ai-operational-reform-and-strategist", "essays/ai-investment-and-organizational-judgment"]) { const {data} = parse(`${root}/${id}.md`); assert.equal(data.lifecycle, "retired", "Integrated operational essay must not remain a second active article"); }
+diff --git a/src/content/essays/ai-investment-and-organizational-judgment.md b/src/content/essays/ai-investment-and-organizational-judgment.md
+index 460110b..1208eb1 100644
+--- a/src/content/essays/ai-investment-and-organizational-judgment.md
++++ b/src/content/essays/ai-investment-and-organizational-judgment.md
+@@ -9,0 +10,2 @@ public: true
++lifecycle: retired
++lifecycle_reason: "IT投資戦略Bookへ統合。原稿と公開履歴を保全し、対応章へ案内する。"
+diff --git a/src/content/essays/ai-investment-strategy.md b/src/content/essays/ai-investment-strategy.md
+index b6a3205..6fa634e 100644
+--- a/src/content/essays/ai-investment-strategy.md
++++ b/src/content/essays/ai-investment-strategy.md
+@@ -8,2 +8,2 @@ section: essays
+-status: draft
+-public: false
++status: published
++public: true
+@@ -14,0 +15 @@ tags: [IT投資戦略, 業務改革, 組織能力]
++published_at: "2026-12-06"
+diff --git a/src/content/essays/ai-investment-strategy/business-analysis.md b/src/content/essays/ai-investment-strategy/business-analysis.md
+index 6fa4648..5a14eb6 100644
+--- a/src/content/essays/ai-investment-strategy/business-analysis.md
++++ b/src/content/essays/ai-investment-strategy/business-analysis.md
+@@ -8,2 +8,2 @@ section: essays
+-status: draft
+-public: false
++status: published
++public: true
+@@ -14,0 +15 @@ tags: [IT投資戦略, 業務改革, 組織能力]
++published_at: "2026-12-06"
+diff --git a/src/content/essays/ai-investment-strategy/conclusion.md b/src/content/essays/ai-investment-strategy/conclusion.md
+index 8a2d977..f9cdc80 100644
+--- a/src/content/essays/ai-investment-strategy/conclusion.md
++++ b/src/content/essays/ai-investment-strategy/conclusion.md
+@@ -8,2 +8,2 @@ section: essays
+-status: draft
+-public: false
++status: published
++public: true
+@@ -14,0 +15 @@ tags: [IT投資戦略, 業務改革, 組織能力]
++published_at: "2026-12-06"
+diff --git a/src/content/essays/ai-investment-strategy/delegation-and-responsibility.md b/src/content/essays/ai-investment-strategy/delegation-and-responsibility.md
+index 88e790e..05f23d0 100644
+--- a/src/content/essays/ai-investment-strategy/delegation-and-responsibility.md
++++ b/src/content/essays/ai-investment-strategy/delegation-and-responsibility.md
+@@ -8,2 +8,2 @@ section: essays
+-status: draft
+-public: false
++status: published
++public: true
+@@ -14,0 +15 @@ tags: [IT投資戦略, 業務改革, 組織能力]
++published_at: "2026-12-06"
+diff --git a/src/content/essays/ai-investment-strategy/fde-and-capabilities.md b/src/content/essays/ai-investment-strategy/fde-and-capabilities.md
+index a7d82c4..7567f95 100644
+--- a/src/content/essays/ai-investment-strategy/fde-and-capabilities.md
++++ b/src/content/essays/ai-investment-strategy/fde-and-capabilities.md
+@@ -8,2 +8,2 @@ section: essays
+-status: draft
+-public: false
++status: published
++public: true
+@@ -14,0 +15 @@ tags: [IT投資戦略, 業務改革, 組織能力]
++published_at: "2026-12-06"
+diff --git a/src/content/essays/ai-investment-strategy/governance-and-risks.md b/src/content/essays/ai-investment-strategy/governance-and-risks.md
+index 8e51911..7fb90b9 100644
+--- a/src/content/essays/ai-investment-strategy/governance-and-risks.md
++++ b/src/content/essays/ai-investment-strategy/governance-and-risks.md
+@@ -8,2 +8,2 @@ section: essays
+-status: draft
+-public: false
++status: published
++public: true
+@@ -14,0 +15 @@ tags: [IT投資戦略, 業務改革, 組織能力]
++published_at: "2026-12-06"
+diff --git a/src/content/essays/ai-investment-strategy/investment-lifetime.md b/src/content/essays/ai-investment-strategy/investment-lifetime.md
+index 91e2637..08ac80b 100644
+--- a/src/content/essays/ai-investment-strategy/investment-lifetime.md
++++ b/src/content/essays/ai-investment-strategy/investment-lifetime.md
+@@ -8,2 +8,2 @@ section: essays
+-status: draft
+-public: false
++status: published
++public: true
+@@ -14,0 +15 @@ tags: [IT投資戦略, 業務改革, 組織能力]
++published_at: "2026-12-06"
+diff --git a/src/content/essays/ai-investment-strategy/knowledge-and-context.md b/src/content/essays/ai-investment-strategy/knowledge-and-context.md
+index 4138278..b5bcd63 100644
+--- a/src/content/essays/ai-investment-strategy/knowledge-and-context.md
++++ b/src/content/essays/ai-investment-strategy/knowledge-and-context.md
+@@ -8,2 +8,2 @@ section: essays
+-status: draft
+-public: false
++status: published
++public: true
+@@ -14,0 +15 @@ tags: [IT投資戦略, 業務改革, 組織能力]
++published_at: "2026-12-06"
+diff --git a/src/content/essays/ai-investment-strategy/learning-and-inheritance.md b/src/content/essays/ai-investment-strategy/learning-and-inheritance.md
+index 0928faf..972be0e 100644
+--- a/src/content/essays/ai-investment-strategy/learning-and-inheritance.md
++++ b/src/content/essays/ai-investment-strategy/learning-and-inheritance.md
+@@ -8,2 +8,2 @@ section: essays
+-status: draft
+-public: false
++status: published
++public: true
+@@ -14,0 +15 @@ tags: [IT投資戦略, 業務改革, 組織能力]
++published_at: "2026-12-06"
+diff --git a/src/content/essays/ai-investment-strategy/organization-models.md b/src/content/essays/ai-investment-strategy/organization-models.md
+index 1a5e4b6..e13f2bc 100644
+--- a/src/content/essays/ai-investment-strategy/organization-models.md
++++ b/src/content/essays/ai-investment-strategy/organization-models.md
+@@ -8,2 +8,2 @@ section: essays
+-status: draft
+-public: false
++status: published
++public: true
+@@ -14,0 +15 @@ tags: [IT投資戦略, 業務改革, 組織能力]
++published_at: "2026-12-06"
+diff --git a/src/content/essays/ai-investment-strategy/references.md b/src/content/essays/ai-investment-strategy/references.md
+index 79fd778..67fe80e 100644
+--- a/src/content/essays/ai-investment-strategy/references.md
++++ b/src/content/essays/ai-investment-strategy/references.md
+@@ -8,2 +8,2 @@ section: essays
+-status: draft
+-public: false
++status: published
++public: true
+@@ -14,0 +15 @@ tags: [IT投資戦略, 業務改革, 組織能力]
++published_at: "2026-12-06"
+diff --git a/src/content/essays/ai-investment-strategy/resource-allocation.md b/src/content/essays/ai-investment-strategy/resource-allocation.md
+index 18b33d5..f417c48 100644
+--- a/src/content/essays/ai-investment-strategy/resource-allocation.md
++++ b/src/content/essays/ai-investment-strategy/resource-allocation.md
+@@ -8,2 +8,2 @@ section: essays
+-status: draft
+-public: false
++status: published
++public: true
+@@ -14,0 +15 @@ tags: [IT投資戦略, 業務改革, 組織能力]
++published_at: "2026-12-06"
+diff --git a/src/content/essays/ai-investment-strategy/to-be-and-requirements.md b/src/content/essays/ai-investment-strategy/to-be-and-requirements.md
+index cc9c718..8646135 100644
+--- a/src/content/essays/ai-investment-strategy/to-be-and-requirements.md
++++ b/src/content/essays/ai-investment-strategy/to-be-and-requirements.md
+@@ -8,2 +8,2 @@ section: essays
+-status: draft
+-public: false
++status: published
++public: true
+@@ -14,0 +15 @@ tags: [IT投資戦略, 業務改革, 組織能力]
++published_at: "2026-12-06"
+diff --git a/src/content/essays/ai-investment-strategy/validation-and-outcomes.md b/src/content/essays/ai-investment-strategy/validation-and-outcomes.md
+index f24c326..0b91d5c 100644
+--- a/src/content/essays/ai-investment-strategy/validation-and-outcomes.md
++++ b/src/content/essays/ai-investment-strategy/validation-and-outcomes.md
+@@ -8,2 +8,2 @@ section: essays
+-status: draft
+-public: false
++status: published
++public: true
+@@ -14,0 +15 @@ tags: [IT投資戦略, 業務改革, 組織能力]
++published_at: "2026-12-06"
+diff --git a/src/content/essays/ai-operational-reform-and-strategist.md b/src/content/essays/ai-operational-reform-and-strategist.md
+index df2cd5a..7d99642 100644
+--- a/src/content/essays/ai-operational-reform-and-strategist.md
++++ b/src/content/essays/ai-operational-reform-and-strategist.md
+@@ -10 +10 @@ lifecycle: retired
+-lifecycle_reason: "IT投資戦略の論考へ業務分析・役割設計・成果評価を統合。旧原稿・記事IDを保全。"
++lifecycle_reason: "IT投資戦略Bookへ統合。原稿と公開履歴を保全し、対応章へ案内する。"
+diff --git a/src/data/compatibility-urls.mjs b/src/data/compatibility-urls.mjs
+index fdcc140..7cc4e87 100644
+--- a/src/data/compatibility-urls.mjs
++++ b/src/data/compatibility-urls.mjs
+@@ -1 +1 @@
+-import { investmentReformIntegration } from "./investment-reform-integration.mjs";
++import { investmentBookIntegrations } from "./investment-reform-integration.mjs";
+@@ -6 +6 @@ export const compatibilityUrls = [
+-  investmentReformIntegration.compatibility,
++  ...investmentBookIntegrations.map(plan => plan.compatibility),
+diff --git a/src/data/investment-reform-integration.mjs b/src/data/investment-reform-integration.mjs
+index d22e58b..b49abeb 100644
+--- a/src/data/investment-reform-integration.mjs
++++ b/src/data/investment-reform-integration.mjs
+@@ -1,28 +1,70 @@
+-/** Review candidate; not deployed. Reuses the existing compatibility/bookmark mechanism. */
+-export const investmentReformIntegration = {
+-  "sourceId": "essays/ai-operational-reform-and-strategist",
+-  "targetId": "essays/ai-investment-and-organizational-judgment",
+-  "compatibility": {
+-    "from": "/essays/ai-operational-reform-and-strategist/",
+-    "to": "/essays/ai-investment-and-organizational-judgment/#第ⅱ部現業担当者はどう改革を構想するか",
+-    "disposition": "簡素化",
+-    "fragments": {
+-      "依頼先ではなく改革の主体を変える": "/essays/ai-investment-and-organizational-judgment/#第ⅰ部なぜ業務改革の習慣を変えるのか",
+-      "現業担当者から改革を構想するストラテジストへ": "/essays/ai-investment-and-organizational-judgment/#第ⅱ部現業担当者はどう改革を構想するか",
+-      "現状を目的に応じた見方で分析する": "/essays/ai-investment-and-organizational-judgment/#目的境界タスクから現状を理解する",
+-      "自動化の前に残す仕事を選ぶ": "/essays/ai-investment-and-organizational-judgment/#不要な仕事を見直しto-beと要件を具体化する",
+-      "to-be業務を要求と実現条件に分ける": "/essays/ai-investment-and-organizational-judgment/#不要な仕事を見直しto-beと要件を具体化する",
+-      "人間aiシステムの役割を選び直す": "/essays/ai-investment-and-organizational-judgment/#人間aiシステムへ何を任せるか",
+-      "委任する作業と残る責任を設計する": "/essays/ai-investment-and-organizational-judgment/#人間aiシステムへ何を任せるか",
+-      "業務知識をaiと組織の両方で使える形にする": "/essays/ai-investment-and-organizational-judgment/#業務知識とコンテキストを更新継承できる形にする",
+-      "小さく試し結果から設計へ戻る": "/essays/ai-investment-and-organizational-judgment/#小さく検証し出力ではなく業務成果まで評価する",
+-      "精度利用業務成果を分けて評価する": "/essays/ai-investment-and-organizational-judgment/#小さく検証し出力ではなく業務成果まで評価する",
+-      "現業と横断的専門支援を組み合わせる": "/essays/ai-investment-and-organizational-judgment/#現業の自律性と横断的専門支援統制を両立する",
+-      "現業主体にもあるリスクを抑える": "/essays/ai-investment-and-organizational-judgment/#現業主体にもあるリスクを組織で抑える",
+-      "人材育成と評価制度を改革の実践へ結び付ける": "/essays/ai-investment-and-organizational-judgment/#育成評価知識継承を日常の改革へ結び付ける",
+-      "it投資戦略との接続": "/essays/ai-investment-and-organizational-judgment/#システムと組織能力へ経営資源を配分する",
+-      "現業担当者の業務改革チェック": "/essays/ai-investment-and-organizational-judgment/#it投資と業務改革の判断チェック",
+-      "まとめ": "/essays/ai-investment-and-organizational-judgment/#まとめ",
+-      "参考資料と本稿の位置づけ": "/essays/ai-investment-and-organizational-judgment/#参考資料"
+-    },
+-    "bookmarkTo": "/essays/ai-investment-and-organizational-judgment/#第ⅱ部現業担当者はどう改革を構想するか"
++/** Author-approved Book migration. HTTP 200 compatibility HTML, not HTTP 301. */
++export const investmentBookIntegrations = [
++  {
++    "sourceId": "essays/ai-investment-and-organizational-judgment",
++    "targetId": "essays/ai-investment-strategy",
++    "compatibility": {
++      "from": "/essays/ai-investment-and-organizational-judgment/",
++      "to": "/essays/ai-investment-strategy/",
++      "disposition": "簡素化",
++      "bookmarkTo": "/essays/ai-investment-strategy/",
++      "fragments": {
++        "aiの進化によって投資すべき能力が変わる": "/essays/ai-investment-strategy/#第ⅰ部なぜ業務改革の習慣を変えるのか",
++        "依頼先ではなく業務改革の習慣を変える": "/essays/ai-investment-strategy/#第ⅰ部なぜ業務改革の習慣を変えるのか",
++        "ai技術の陳腐化と投資回収": "/essays/ai-investment-strategy/investment-lifetime/#技術の寿命と総コストから投資回収を考える",
++        "動く期間と維持する合理性がある期間を分ける": "/essays/ai-investment-strategy/investment-lifetime/#動く期間と維持する合理性がある期間を分ける",
++        "tcoは作った後まで含める": "/essays/ai-investment-strategy/investment-lifetime/#総コストは作った後まで含める",
++        "総コストは作った後まで含める": "/essays/ai-investment-strategy/investment-lifetime/#総コストは作った後まで含める",
++        "要件定義書を得ることと要件定義能力を得ることは違う": "/essays/ai-investment-strategy/to-be-and-requirements/#不要な仕事を見直しto-beと要件を具体化する",
++        "fdeへの投資によって企業に何が残るのか": "/essays/ai-investment-strategy/fde-and-capabilities/#fdeへの投資と三つの内製化",
++        "内製化するものを三つに分ける": "/essays/ai-investment-strategy/fde-and-capabilities/#内製化するものを三つに分ける",
++        "社内fdeを設置すれば解決するのか": "/essays/ai-investment-strategy/fde-and-capabilities/#社内fdeでも越える必要がある業務知識の境界",
++        "企業固有の知識を再利用できる利点": "/essays/ai-investment-strategy/fde-and-capabilities/#企業固有の知識を再利用できる利点",
++        "同じ会社でも業務分析は省略できない": "/essays/ai-investment-strategy/business-analysis/#目的境界タスクから現状を理解する",
++        "三つの組織モデルを判断能力が残る場所から比較する": "/essays/ai-investment-strategy/organization-models/#三つの組織モデルを判断能力が残る場所から比較する",
++        "現業を理解する社員をストラテジストへ育成する": "/essays/ai-investment-strategy/business-analysis/#第ⅱ部現業担当者はどう改革を構想するか",
++        "現業主体の改革にも弱点がある": "/essays/ai-investment-strategy/governance-and-risks/#現業主体にもあるリスクを組織で抑える",
++        "既存業務への固執": "/essays/ai-investment-strategy/governance-and-risks/#現業主体にもあるリスクを組織で抑える",
++        "部門単位の局所最適": "/essays/ai-investment-strategy/governance-and-risks/#現業主体にもあるリスクを組織で抑える",
++        "技術的専門性の不足": "/essays/ai-investment-strategy/governance-and-risks/#現業主体にもあるリスクを組織で抑える",
++        "判断能力の属人化": "/essays/ai-investment-strategy/learning-and-inheritance/#育成評価知識継承を日常の改革へ結び付ける",
++        "現業主体と横断的専門支援を両立する": "/essays/ai-investment-strategy/governance-and-risks/#現業の自律性と横断的専門支援統制を両立する",
++        "fdeを活用することとfdeに依存することは違う": "/essays/ai-investment-strategy/governance-and-risks/#現業の自律性と横断的専門支援統制を両立する",
++        "人材育成を成立させる組織設計": "/essays/ai-investment-strategy/learning-and-inheritance/#育成評価知識継承を日常の改革へ結び付ける",
++        "システムへの投資と組織能力への投資": "/essays/ai-investment-strategy/resource-allocation/#システムと組織能力へ経営資源を配分する",
++        "支援者の配置も費用と残る能力で評価する": "/essays/ai-investment-strategy/resource-allocation/#支援者の配置も費用と残る能力で評価する",
++        "it投資の判断チェック": "/essays/ai-investment-strategy/resource-allocation/#システムと組織能力へ経営資源を配分する",
++        "まとめ": "/essays/ai-investment-strategy/conclusion/#まとめ",
++        "ai時代に変えるべきは業務改革の習慣である": "/essays/ai-investment-strategy/conclusion/#ai時代に変えるべきは業務改革の習慣である",
++        "参考資料": "/essays/ai-investment-strategy/references/#参考資料"
++      }
++    }
++  },
++  {
++    "sourceId": "essays/ai-operational-reform-and-strategist",
++    "targetId": "essays/ai-investment-strategy",
++    "compatibility": {
++      "from": "/essays/ai-operational-reform-and-strategist/",
++      "to": "/essays/ai-investment-strategy/",
++      "disposition": "簡素化",
++      "bookmarkTo": "/essays/ai-investment-strategy/",
++      "fragments": {
++        "依頼先ではなく改革の主体を変える": "/essays/ai-investment-strategy/#第ⅰ部なぜ業務改革の習慣を変えるのか",
++        "現業担当者から改革を構想するストラテジストへ": "/essays/ai-investment-strategy/business-analysis/#第ⅱ部現業担当者はどう改革を構想するか",
++        "現状を目的に応じた見方で分析する": "/essays/ai-investment-strategy/business-analysis/#目的境界タスクから現状を理解する",
++        "自動化の前に残す仕事を選ぶ": "/essays/ai-investment-strategy/to-be-and-requirements/#不要な仕事を見直しto-beと要件を具体化する",
++        "to-be業務を要求と実現条件に分ける": "/essays/ai-investment-strategy/to-be-and-requirements/#不要な仕事を見直しto-beと要件を具体化する",
++        "人間aiシステムの役割を選び直す": "/essays/ai-investment-strategy/delegation-and-responsibility/#人間aiシステムへ何を任せるか",
++        "委任する作業と残る責任を設計する": "/essays/ai-investment-strategy/delegation-and-responsibility/#人間aiシステムへ何を任せるか",
++        "業務知識をaiと組織の両方で使える形にする": "/essays/ai-investment-strategy/knowledge-and-context/#業務知識とコンテキストを更新継承できる形にする",
++        "小さく試し結果から設計へ戻る": "/essays/ai-investment-strategy/validation-and-outcomes/#小さく検証し出力ではなく業務成果まで評価する",
++        "精度利用業務成果を分けて評価する": "/essays/ai-investment-strategy/validation-and-outcomes/#小さく検証し出力ではなく業務成果まで評価する",
++        "現業と横断的専門支援を組み合わせる": "/essays/ai-investment-strategy/governance-and-risks/#現業の自律性と横断的専門支援統制を両立する",
++        "現業主体にもあるリスクを抑える": "/essays/ai-investment-strategy/governance-and-risks/#現業主体にもあるリスクを組織で抑える",
++        "人材育成と評価制度を改革の実践へ結び付ける": "/essays/ai-investment-strategy/learning-and-inheritance/#育成評価知識継承を日常の改革へ結び付ける",
++        "it投資戦略との接続": "/essays/ai-investment-strategy/resource-allocation/#システムと組織能力へ経営資源を配分する",
++        "現業担当者の業務改革チェック": "/essays/ai-investment-strategy/to-be-and-requirements/#不要な仕事を見直しto-beと要件を具体化する",
++        "まとめ": "/essays/ai-investment-strategy/conclusion/#まとめ",
++        "参考資料と本稿の位置づけ": "/essays/ai-investment-strategy/references/#参考資料"
++      }
++    }
+@@ -30 +72,2 @@ export const investmentReformIntegration = {
+-};
++];
++export const investmentReformIntegration = investmentBookIntegrations.find(plan => plan.sourceId === "essays/ai-operational-reform-and-strategist");
+diff --git a/src/data/knowledge-domains.mjs b/src/data/knowledge-domains.mjs
+index d88b7e3..1b595d7 100644
+--- a/src/data/knowledge-domains.mjs
++++ b/src/data/knowledge-domains.mjs
+@@ -37,14 +37,14 @@ export const domainAssignments = {
+-  "essays/ai-investment-strategy": { primary: "planning", reason: "IT投資・現業改革・組織能力を扱う未公開Book。" },
+-  "essays/ai-investment-strategy/investment-lifetime": { primary: "planning", reason: "IT投資・現業改革・組織能力を扱う未公開Book。" },
+-  "essays/ai-investment-strategy/fde-and-capabilities": { primary: "planning", reason: "IT投資・現業改革・組織能力を扱う未公開Book。" },
+-  "essays/ai-investment-strategy/business-analysis": { primary: "planning", reason: "IT投資・現業改革・組織能力を扱う未公開Book。" },
+-  "essays/ai-investment-strategy/to-be-and-requirements": { primary: "planning", reason: "IT投資・現業改革・組織能力を扱う未公開Book。" },
+-  "essays/ai-investment-strategy/delegation-and-responsibility": { primary: "planning", reason: "IT投資・現業改革・組織能力を扱う未公開Book。" },
+-  "essays/ai-investment-strategy/knowledge-and-context": { primary: "planning", reason: "IT投資・現業改革・組織能力を扱う未公開Book。" },
+-  "essays/ai-investment-strategy/validation-and-outcomes": { primary: "planning", reason: "IT投資・現業改革・組織能力を扱う未公開Book。" },
+-  "essays/ai-investment-strategy/organization-models": { primary: "planning", reason: "IT投資・現業改革・組織能力を扱う未公開Book。" },
+-  "essays/ai-investment-strategy/governance-and-risks": { primary: "planning", reason: "IT投資・現業改革・組織能力を扱う未公開Book。" },
+-  "essays/ai-investment-strategy/learning-and-inheritance": { primary: "planning", reason: "IT投資・現業改革・組織能力を扱う未公開Book。" },
+-  "essays/ai-investment-strategy/resource-allocation": { primary: "planning", reason: "IT投資・現業改革・組織能力を扱う未公開Book。" },
+-  "essays/ai-investment-strategy/conclusion": { primary: "planning", reason: "IT投資・現業改革・組織能力を扱う未公開Book。" },
+-  "essays/ai-investment-strategy/references": { primary: "planning", reason: "IT投資・現業改革・組織能力を扱う未公開Book。" },
++  "essays/ai-investment-strategy": { primary: "planning", reason: "IT投資・現業改革・組織能力を扱う三部構成のBook。" },
++  "essays/ai-investment-strategy/investment-lifetime": { primary: "planning", reason: "IT投資・現業改革・組織能力を扱う三部構成のBook。" },
++  "essays/ai-investment-strategy/fde-and-capabilities": { primary: "planning", reason: "IT投資・現業改革・組織能力を扱う三部構成のBook。" },
++  "essays/ai-investment-strategy/business-analysis": { primary: "planning", reason: "IT投資・現業改革・組織能力を扱う三部構成のBook。" },
++  "essays/ai-investment-strategy/to-be-and-requirements": { primary: "planning", reason: "IT投資・現業改革・組織能力を扱う三部構成のBook。" },
++  "essays/ai-investment-strategy/delegation-and-responsibility": { primary: "planning", reason: "IT投資・現業改革・組織能力を扱う三部構成のBook。" },
++  "essays/ai-investment-strategy/knowledge-and-context": { primary: "planning", reason: "IT投資・現業改革・組織能力を扱う三部構成のBook。" },
++  "essays/ai-investment-strategy/validation-and-outcomes": { primary: "planning", reason: "IT投資・現業改革・組織能力を扱う三部構成のBook。" },
++  "essays/ai-investment-strategy/organization-models": { primary: "planning", reason: "IT投資・現業改革・組織能力を扱う三部構成のBook。" },
++  "essays/ai-investment-strategy/governance-and-risks": { primary: "planning", reason: "IT投資・現業改革・組織能力を扱う三部構成のBook。" },
++  "essays/ai-investment-strategy/learning-and-inheritance": { primary: "planning", reason: "IT投資・現業改革・組織能力を扱う三部構成のBook。" },
++  "essays/ai-investment-strategy/resource-allocation": { primary: "planning", reason: "IT投資・現業改革・組織能力を扱う三部構成のBook。" },
++  "essays/ai-investment-strategy/conclusion": { primary: "planning", reason: "IT投資・現業改革・組織能力を扱う三部構成のBook。" },
++  "essays/ai-investment-strategy/references": { primary: "planning", reason: "IT投資・現業改革・組織能力を扱う三部構成のBook。" },
+@@ -368 +368 @@ export const planningGroups = [
+-  { id: "reading", title: "業務課題から投資と対象範囲を判断する", summary: "仕事の必要性と価値を問い、作る・使う・作らないを総コストと維持責任から選ぶ。", ids: ["essays/it-strategy-and-not-building", "essays/ai-investment-and-organizational-judgment"] }
++  { id: "reading", title: "業務課題から投資と対象範囲を判断する", summary: "仕事の必要性と価値を問い、作る・使う・作らないを総コストと維持責任から選ぶ。", ids: ["essays/it-strategy-and-not-building", "essays/ai-investment-strategy"] }
+diff --git a/src/data/recent-growth.ts b/src/data/recent-growth.ts
+index 1d6ee47..f63b916 100644
+--- a/src/data/recent-growth.ts
++++ b/src/data/recent-growth.ts
+@@ -70,2 +70,2 @@ const curatedRecentGrowth = [
+-    { action: "revised", text: "IT投資戦略と業務改革を一つの論考へ統合", contentIds: ["essays/ai-investment-and-organizational-judgment"] },
+-    { action: "integrated", text: "業務改革の分析・役割設計・成果評価をIT投資戦略へ移管", contentIds: ["essays/ai-operational-reform-and-strategist"] },
++    { action: "published", text: "IT投資戦略と業務改革の論考をBookとして統合・体系化", contentIds: ["essays/ai-investment-strategy"] },
++    { action: "integrated", text: "IT投資戦略と業務改革の旧EssayをBookへ統合", contentIds: ["essays/ai-investment-and-organizational-judgment", "essays/ai-operational-reform-and-strategist"] },
+@@ -75,0 +76 @@ const curatedRecentGrowth = [
++    { title: "IT投資戦略と業務改革の論考をBookとして統合・体系化", summary: "IT投資、現業による改革、組織能力を三部11章と序章・終章・参考資料に整理しました。旧記事は対応章へ案内します。", links: [{ path: "essays/ai-investment-strategy", title: "AI時代のIT投資戦略" }] },
+@@ -77 +78 @@ const curatedRecentGrowth = [
+-    { title: "AI時代の業務改革と、現業担当者に求められるストラテジストとしての判断能力に関する論考を追加", summary: "仮想の申請業務を通じ、現業が業務を分析・再設計し、専門家とAIを活用して成果を評価する方法を説明します。", links: [{ path: "essays/ai-investment-and-organizational-judgment", title: "AI時代の業務改革 ― 現業担当者からストラテジストへ" }] },
++    { title: "AI時代の業務改革と、現業担当者に求められるストラテジストとしての判断能力に関する論考を追加", summary: "仮想の申請業務を通じ、現業が業務を分析・再設計し、専門家とAIを活用して成果を評価する方法を説明します。", links: [{ path: "essays/ai-operational-reform-and-strategist", title: "AI時代の業務改革 ― 現業担当者からストラテジストへ" }] },
+

@@ -1,9 +1,9 @@
-import { investmentReformIntegration } from "./investment-reform-integration.mjs";
+import { investmentBookIntegrations } from "./investment-reform-integration.mjs";
 import { standaloneIntegrationPlans } from "./standalone-integrations.mjs";
 import { caseIntegrationPlans } from "./case-integrations.mjs";
 /** Approved compatibility URLs. Identity, publication state and article sources are unchanged. */
 export const compatibilityUrls = [
-  investmentReformIntegration.compatibility,
+  ...investmentBookIntegrations.map(plan => plan.compatibility),
   ...standaloneIntegrationPlans.map(plan => plan.compatibility),
   caseIntegrationPlans[0].compatibility,
   {

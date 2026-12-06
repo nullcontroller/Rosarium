@@ -144,13 +144,13 @@ assert.equal(
   1,
   "Legacy lifecycle essay has a DX entry point; AI case links remain discovery paths",
 );
-assert.equal(aiAndDx.length, 58, "AI + DX content includes the two approved IT-strategy essays; existing PoC chapters and compatibility remain");
-assert.equal(files.length, 173, "159 existing manuscripts plus 14 explicitly nonpublic Book candidates; existing publications remain unchanged");
-const bookDrafts = files.filter(file => file.includes("essays/ai-investment-strategy"));
-assert.equal(bookDrafts.length, 14);
-for (const file of bookDrafts) { const {data} = parse(file); assert.equal(data.status, "draft"); assert.equal(data.public, false); assert.equal(data.publication_format, "book"); assert.equal(data.series, "ai-investment-strategy"); }
+assert.equal(aiAndDx.length, 72, "58 existing AI/DX manuscripts plus 14 approved Book pages; old Essay identities remain archived");
+assert.equal(files.length, 173, "159 existing manuscripts plus 14 approved published Book pages; original identities remain preserved");
+const bookPages = files.filter(file => file.includes("essays/ai-investment-strategy"));
+assert.equal(bookPages.length, 14);
+for (const file of bookPages) { const {data} = parse(file); assert.equal(data.status, "published"); assert.equal(data.public, true); assert.equal(data.publication_format, "book"); assert.equal(data.series, "ai-investment-strategy"); }
 for (const id of ["essays/ai-investment-and-organizational-judgment", "essays/ai-operational-reform-and-strategist"]) { const {data} = parse(`${root}/${id}.md`); assert.equal(data.status, "published"); assert.equal(data.public, true); assert.equal(data.published_at, "2026-12-06"); }
-{ const {data} = parse(`${root}/essays/ai-operational-reform-and-strategist.md`); assert.equal(data.lifecycle, "retired", "Integrated operational essay must not remain a second active article"); }
+for (const id of ["essays/ai-operational-reform-and-strategist", "essays/ai-investment-and-organizational-judgment"]) { const {data} = parse(`${root}/${id}.md`); assert.equal(data.lifecycle, "retired", "Integrated operational essay must not remain a second active article"); }
 for (const id of ["what-is-ai", "cognitive-surrender"]) {
   assert(!fs.existsSync(`${root}/essays/${id}.md`), `Rejected manuscript must stay removed: ${id}`);
 }

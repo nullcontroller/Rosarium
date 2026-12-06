@@ -7,6 +7,8 @@ kind: essay
 section: essays
 status: published
 public: true
+lifecycle: retired
+lifecycle_reason: "IT投資戦略Bookへ統合。原稿と公開履歴を保全し、対応章へ案内する。"
 primaryCategory: value-design
 secondaryCategories: [selection-retirement]
 entry_points: [ai, dx]

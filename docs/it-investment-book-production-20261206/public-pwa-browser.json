@@ -1,0 +1,125 @@
+{
+  "method": "Temporary loopback server, isolated Edge profile, actual old/new built workers. No production or user profile changes.",
+  "status": "passed",
+  "serverErrors": [],
+  "savedBefore": [
+    {
+      "collection": "pages",
+      "id": "essays/ai-investment-and-organizational-judgment",
+      "addedAt": "2026-12-06T07:53:17.685Z",
+      "titleSnapshot": "AI時代のIT投資戦略 ― 企業が蓄積すべきは技術ではなく判断力である",
+      "urlSnapshot": "https://rosarium-tech.com/essays/ai-investment-and-organizational-judgment/"
+    },
+    {
+      "collection": "pages",
+      "id": "essays/ai-operational-reform-and-strategist",
+      "addedAt": "2026-12-06T07:53:16.869Z",
+      "titleSnapshot": "AI時代の業務改革 ― 現業担当者からストラテジストへ",
+      "urlSnapshot": "https://rosarium-tech.com/essays/ai-operational-reform-and-strategist/"
+    }
+  ],
+  "cachesBefore": [
+    "rosarium-pwa-production-5537dd709d347b67"
+  ],
+  "nativeWaiting": true,
+  "controlledAfterReload": true,
+  "cachesAfter": [
+    "rosarium-pwa-production-f57fb9a868ecfc05"
+  ],
+  "savedAfter": [
+    {
+      "collection": "pages",
+      "id": "essays/ai-investment-and-organizational-judgment",
+      "addedAt": "2026-12-06T07:53:17.685Z",
+      "titleSnapshot": "AI時代のIT投資戦略 ― 企業が蓄積すべきは技術ではなく判断力である",
+      "urlSnapshot": "https://rosarium-tech.com/essays/ai-investment-and-organizational-judgment/"
+    },
+    {
+      "collection": "pages",
+      "id": "essays/ai-operational-reform-and-strategist",
+      "addedAt": "2026-12-06T07:53:16.869Z",
+      "titleSnapshot": "AI時代の業務改革 ― 現業担当者からストラテジストへ",
+      "urlSnapshot": "https://rosarium-tech.com/essays/ai-operational-reform-and-strategist/"
+    }
+  ],
+  "oldBookmarkDestination": "/essays/ai-investment-strategy/",
+  "currentUrl": "http://127.0.0.1:63159/essays/ai-investment-strategy/",
+  "searchModuleStatus": 200,
+  "onlineSearch": true,
+  "offline": {
+    "figures": 1,
+    "search": true
+  },
+  "offlineBook": [
+    {
+      "id": "essays/ai-investment-strategy",
+      "figures": 1,
+      "status": 200
+    },
+    {
+      "id": "essays/ai-investment-strategy/investment-lifetime",
+      "figures": 1,
+      "status": 200
+    },
+    {
+      "id": "essays/ai-investment-strategy/fde-and-capabilities",
+      "figures": 2,
+      "status": 200
+    },
+    {
+      "id": "essays/ai-investment-strategy/business-analysis",
+      "figures": 1,
+      "status": 200
+    },
+    {
+      "id": "essays/ai-investment-strategy/to-be-and-requirements",
+      "figures": 1,
+      "status": 200
+    },
+    {
+      "id": "essays/ai-investment-strategy/delegation-and-responsibility",
+      "figures": 1,
+      "status": 200
+    },
+    {
+      "id": "essays/ai-investment-strategy/knowledge-and-context",
+      "figures": 1,
+      "status": 200
+    },
+    {
+      "id": "essays/ai-investment-strategy/validation-and-outcomes",
+      "figures": 1,
+      "status": 200
+    },
+    {
+      "id": "essays/ai-investment-strategy/organization-models",
+      "figures": 1,
+      "status": 200
+    },
+    {
+      "id": "essays/ai-investment-strategy/governance-and-risks",
+      "figures": 1,
+      "status": 200
+    },
+    {
+      "id": "essays/ai-investment-strategy/learning-and-inheritance",
+      "figures": 1,
+      "status": 200
+    },
+    {
+      "id": "essays/ai-investment-strategy/resource-allocation",
+      "figures": 0,
+      "status": 200
+    },
+    {
+      "id": "essays/ai-investment-strategy/conclusion",
+      "figures": 0,
+      "status": 200
+    },
+    {
+      "id": "essays/ai-investment-strategy/references",
+      "figures": 0,
+      "status": 200
+    }
+  ]
+}
