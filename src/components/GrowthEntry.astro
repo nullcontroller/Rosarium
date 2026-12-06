@@ -27,6 +27,8 @@ for (const id of new Set(entry.changes.flatMap(growthChangeTargets))) {
 
 const allSummaries = growthSummary(entry, id => cases.has(id));
 const summaries = compact ? allSummaries.slice(0, 3) : allSummaries;
+// Preserve raw events for history; show only the curated reader-facing details.
+const readerDetails = entry.readerDetails ?? entry.changes.map(growthChangeText);
 ---
 
 <article id={`growth-${entry.date}`} class="growth-entry icon-entry" data-growth-entry data-growth-date={entry.date} data-growth-compact={compact ? "true" : undefined}>
@@ -55,9 +57,9 @@ const summaries = compact ? allSummaries.slice(0, 3) : allSummaries;
       <summary>新規公開</summary>
       <ul class="growth-publications" data-growth-publications>{articleLinks.map(({href,title}) => <li><a href={href}>{title}</a></li>)}</ul>
     </details>}
-    {!compact && <details class="growth-details" data-pagefind-ignore>
+    {!compact && readerDetails.length > 0 && <details class="growth-details" data-pagefind-ignore>
       <summary>記録の詳細と訂正</summary>
-      <ul data-growth-record>{entry.changes.map(change => <li>{growthChangeText(change)}</li>)}</ul>
+      <ul data-growth-record>{readerDetails.map(text => <li>{text}</li>)}</ul>
     </details>}
   </div>
 </article>

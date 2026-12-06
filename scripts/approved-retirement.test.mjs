@@ -27,6 +27,6 @@ test("unique knowledge is integrated into the existing argument rather than appe
 });
 test("old URLs use the existing noindex canonical redirect pattern and same-day history is additive",()=>{
  for(const id of ids.slice(1)) assert(compatibilityFor(id)?.to);
- const day=recentGrowth.find(e=>e.date==="2026-11-26");assert.equal(day.topics.length,10);assert(day.topics.some(t=>t.title==="既存論考の退役・統合による知識体系の整理"));
+ const day=recentGrowth.find(e=>e.date==="2026-11-26");assert.equal(day.topics.length,5);assert(day.topics.some(t=>t.title==="企画判断の解説と既存論考を統合・整理"&&t.summary.includes("退役")));
  for(const id of ids)assert(day.changes.some(c=>typeof c!=="string"&&c.contentIds.includes(id)));
 });

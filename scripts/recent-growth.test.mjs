@@ -79,7 +79,7 @@ test("October 18 highlights the design revision and reported investigation", () 
   const rows = recentGrowth.filter(item => item.date === "2026-10-18");
   assert.equal(rows.length, 1);
   const item = rows[0];
-  assert.equal(item.title, "顧客サポートDXを代表設計事例として整理");
+  assert.equal(item.title, "顧客サポートDXの設計説明を改訂");
   assert.equal(item.type, "revised");
   assert.deepEqual(growthSummary(item, id => id.startsWith("cases/")), item.summaryChanges);
   assert.equal(item.summaryChanges.length, 3);
@@ -132,7 +132,7 @@ test("public histories focus on PoC failures and improvements", () => {
 
 test("multiple topics preserve the single daily record and reject invalid topic links", () => {
   const day = recentGrowth.find(item => item.date === "2026-11-25");
-  assert.equal(day.topics.length, 8);
+  assert.equal(day.topics.length, 4);
   assert.equal(growthPublishedTargets(day).length, 14);
   for (const topics of [[{title:"",summary:"summary"}], [{title:"title",summary:"summary",links:[{path:"https://example.com",title:"external"}]}], [day.topics[0], day.topics[0]]]) assert.throws(() => validateRecentGrowth([{...entry([]), topics}]));
 });
@@ -140,13 +140,13 @@ test("multiple topics preserve the single daily record and reject invalid topic 
 test("topic destinations are optional and category updates can link both affected categories", () => {
   validateRecentGrowth([{...entry([]),topics:[{title:"Shared UI",summary:"Display improved"}]}]);
   const topics=recentGrowth.find(item=>item.date==="2026-11-25").topics;
-  assert.equal(topics.find(topic=>topic.title==="サイト全体の読みやすさを改善").links,undefined);
-  assert.deepEqual(topics.flatMap(topic=>(topic.links??[]).map(link=>link.path)),["essays/ai-essence","cases/design-studies","planning","system-design","career","sitemap"]);
+  assert.equal(recentGrowth.find(item=>item.date==="2026-11-27").topics.find(topic=>topic.title==="オフライン閲覧と記事のブックマークに対応").links,undefined);
+  assert.deepEqual(topics.flatMap(topic=>(topic.links??[]).map(link=>link.path)),["essays/ai-essence","cases/customer-support-ai-dx","planning","system-design","sitemap","career"]);
   assert.throws(()=>validateRecentGrowth([{...entry([]),topics:[{title:"title",summary:"summary",links:[{path:"ai",title:"AI"},{path:"ai",title:"AI"}]}]}]));
 });
 
 test('the 26 November revised Book topic links only to its overview and preserves the previous daily record',()=>{
- const day=recentGrowth.find(e=>e.date==='2026-11-26');assert.equal(day.type,'revised');const book=day.topics.find(t=>t.title.includes('障害調査'));assert.equal(book.details.length,4);assert.deepEqual(book.links.map(e=>e.path),['cases/ai-technical-investigation']);assert.equal(day.showPublicationLinks,false);assert.equal(growthPublishedTargets(day).length,20);
+ const day=recentGrowth.find(e=>e.date==='2026-11-26');assert.equal(day.type,'revised');const book=day.topics.find(t=>t.title.includes('障害調査'));assert.equal(book.details,undefined);assert.equal(book.summary,"複数ソフトウェアにまたがる障害調査を全9章で説明し、仮説・判断・実施事項・結果と責務分担を整理しました。");assert.deepEqual(book.links.map(e=>e.path),['cases/ai-technical-investigation']);assert.equal(day.showPublicationLinks,false);assert.equal(growthPublishedTargets(day).length,20);
  assert(!recentGrowth.find(e=>e.date==='2026-11-25').topics.some(t=>t.title.includes('障害調査')));
 });
 

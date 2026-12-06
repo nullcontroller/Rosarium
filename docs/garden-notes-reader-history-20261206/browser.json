@@ -1,0 +1,303 @@
+{
+  "method": "Edge viewport emulation, analytics blocked before navigation; not physical devices.",
+  "rows": [
+    {
+      "phase": "before",
+      "route": "",
+      "width": 1440,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "phase": "before",
+      "route": "garden-notes/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "phase": "after",
+      "route": "",
+      "width": 1440,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "phase": "after",
+      "route": "garden-notes/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "phase": "before",
+      "route": "",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "phase": "before",
+      "route": "garden-notes/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "phase": "after",
+      "route": "",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "phase": "after",
+      "route": "garden-notes/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "phase": "before",
+      "route": "",
+      "width": 390,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "phase": "before",
+      "route": "garden-notes/",
+      "width": 390,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "phase": "after",
+      "route": "",
+      "width": 390,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "phase": "after",
+      "route": "garden-notes/",
+      "width": 390,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "phase": "before",
+      "route": "",
+      "width": 390,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "phase": "before",
+      "route": "garden-notes/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "phase": "after",
+      "route": "",
+      "width": 390,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "phase": "after",
+      "route": "garden-notes/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "phase": "before",
+      "route": "",
+      "width": 320,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "phase": "before",
+      "route": "garden-notes/",
+      "width": 320,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "phase": "after",
+      "route": "",
+      "width": 320,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "phase": "after",
+      "route": "garden-notes/",
+      "width": 320,
+      "theme": "light",
+      "overflow": false
+    },
+    {
+      "phase": "before",
+      "route": "",
+      "width": 320,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "phase": "before",
+      "route": "garden-notes/",
+      "width": 320,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "phase": "after",
+      "route": "",
+      "width": 320,
+      "theme": "dark",
+      "overflow": false
+    },
+    {
+      "phase": "after",
+      "route": "garden-notes/",
+      "width": 320,
+      "theme": "dark",
+      "overflow": false
+    }
+  ],
+  "dates": [
+    {
+      "date": "2026-12-06",
+      "visible": true,
+      "topics": 1
+    },
+    {
+      "date": "2026-12-05",
+      "visible": true,
+      "topics": 1
+    },
+    {
+      "date": "2026-12-04",
+      "visible": true,
+      "topics": 3
+    },
+    {
+      "date": "2026-11-29",
+      "visible": true,
+      "topics": 2
+    },
+    {
+      "date": "2026-11-28",
+      "visible": true,
+      "topics": 1
+    },
+    {
+      "date": "2026-11-27",
+      "visible": true,
+      "topics": 3
+    },
+    {
+      "date": "2026-11-26",
+      "visible": true,
+      "topics": 5
+    },
+    {
+      "date": "2026-11-25",
+      "visible": true,
+      "topics": 4
+    },
+    {
+      "date": "2026-11-24",
+      "visible": true,
+      "topics": 3
+    },
+    {
+      "date": "2026-10-30",
+      "visible": true,
+      "topics": 1
+    },
+    {
+      "date": "2026-10-29",
+      "visible": true,
+      "topics": 1
+    },
+    {
+      "date": "2026-10-19",
+      "visible": true,
+      "topics": 2
+    },
+    {
+      "date": "2026-10-18",
+      "visible": true,
+      "topics": 3
+    },
+    {
+      "date": "2026-10-16",
+      "visible": true,
+      "topics": 2
+    },
+    {
+      "date": "2026-10-12",
+      "visible": true,
+      "topics": 3
+    },
+    {
+      "date": "2026-10-11",
+      "visible": true,
+      "topics": 1
+    },
+    {
+      "date": "2026-10-10",
+      "visible": true,
+      "topics": 3
+    },
+    {
+      "date": "2026-10-09",
+      "visible": true,
+      "topics": 1
+    },
+    {
+      "date": "2026-10-08",
+      "visible": true,
+      "topics": 3
+    },
+    {
+      "date": "2026-10-07",
+      "visible": true,
+      "topics": 2
+    },
+    {
+      "date": "2026-10-06",
+      "visible": true,
+      "topics": 2
+    },
+    {
+      "date": "2026-10-05",
+      "visible": true,
+      "topics": 1
+    },
+    {
+      "date": "2026-10-04",
+      "visible": true,
+      "topics": 2
+    },
+    {
+      "date": "2026-10-03",
+      "visible": true,
+      "topics": 2
+    },
+    {
+      "date": "2026-09",
+      "visible": true,
+      "topics": 1
+    }
+  ],
+  "keyboardCorrection": true,
+  "stagingNavigation": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/garden-notes-reader-history-20261206-r1/garden-notes/#growth-2026-12-06",
+  "status": "passed"
+}

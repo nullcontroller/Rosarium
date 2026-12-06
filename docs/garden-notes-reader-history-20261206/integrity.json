@@ -1,0 +1,40 @@
+{
+  "rawEvents": 147,
+  "preservedRawEvents": 147,
+  "dates": 25,
+  "readerTopics": 53,
+  "readerCorrections": 1,
+  "htmlPathsUnchanged": 221,
+  "canonicalAndRobotsUnchanged": true,
+  "sitemapUrlSetUnchanged": true,
+  "measurements": [
+    {
+      "phase": "before",
+      "route": "index.html",
+      "htmlBytes": 40304,
+      "gzipBytes": 11317,
+      "dom": 330
+    },
+    {
+      "phase": "after",
+      "route": "index.html",
+      "htmlBytes": 39705,
+      "gzipBytes": 11217,
+      "dom": 324
+    },
+    {
+      "phase": "before",
+      "route": "garden-notes/index.html",
+      "htmlBytes": 121307,
+      "gzipBytes": 25946,
+      "dom": 1180
+    },
+    {
+      "phase": "after",
+      "route": "garden-notes/index.html",
+      "htmlBytes": 97747,
+      "gzipBytes": 19509,
+      "dom": 1023
+    }
+  ]
+}

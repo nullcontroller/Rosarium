@@ -1,0 +1,151 @@
+{
+  "productionMutation": false,
+  "links": [
+    {
+      "path": "essays/ai-investment-strategy",
+      "status": 200
+    },
+    {
+      "path": "essays/it-strategy-and-not-building",
+      "status": 200
+    },
+    {
+      "path": "career",
+      "status": 200
+    },
+    {
+      "path": "practices/adoption-governance",
+      "status": 200
+    },
+    {
+      "path": "knowledge-context/prompt-structure",
+      "status": 200
+    },
+    {
+      "path": "evaluation-hitl/qa-evaluation",
+      "status": 200
+    },
+    {
+      "path": "architecture/change-and-reevaluation",
+      "status": 200
+    },
+    {
+      "path": "foundations/attention-information-flow",
+      "status": 200
+    },
+    {
+      "path": "foundations/conditional-probability",
+      "status": 200
+    },
+    {
+      "path": "reference",
+      "status": 200
+    },
+    {
+      "path": "cases/asset-management-app-a-architecture",
+      "status": 200
+    },
+    {
+      "path": "sitemap",
+      "status": 200
+    },
+    {
+      "path": "ai",
+      "status": 200
+    },
+    {
+      "path": "cases/ai-technical-investigation",
+      "status": 200
+    },
+    {
+      "path": "reference/glossary",
+      "status": 200
+    },
+    {
+      "path": "planning",
+      "status": 200
+    },
+    {
+      "path": "essays/ai-essence",
+      "status": 200
+    },
+    {
+      "path": "retired",
+      "status": 200
+    },
+    {
+      "path": "cases/specification-debt-review",
+      "status": 200
+    },
+    {
+      "path": "about",
+      "status": 200
+    },
+    {
+      "path": "cases/customer-support-ai-dx",
+      "status": 200
+    },
+    {
+      "path": "system-design",
+      "status": 200
+    },
+    {
+      "path": "cases/customer-support-ai-dx/poc-metadata-improvement",
+      "status": 200
+    },
+    {
+      "path": "essays/from-ai-efficiency-to-value",
+      "status": 200
+    },
+    {
+      "path": "dx",
+      "status": 200
+    },
+    {
+      "path": "architecture/requirements-to-system-method",
+      "status": 200
+    },
+    {
+      "path": "architecture/reference-architecture",
+      "status": 200
+    },
+    {
+      "path": "knowledge-context/context-before-model-performance",
+      "status": 200
+    },
+    {
+      "path": "evaluation-hitl/responsibility-and-hitl",
+      "status": 200
+    },
+    {
+      "path": "knowledge-context/qa-operations",
+      "status": 200
+    },
+    {
+      "path": "software-engineering/development-workflow",
+      "status": 200
+    },
+    {
+      "path": "essays/ai-capability-and-organization",
+      "status": 200
+    },
+    {
+      "path": "essays/ai-roles-beyond-fde",
+      "status": 200
+    },
+    {
+      "path": "foundations/ai-business-design",
+      "status": 200
+    },
+    {
+      "path": "cases/system-understanding",
+      "status": 200
+    },
+    {
+      "path": "cases/three-ai-maintenance",
+      "status": 200
+    }
+  ],
+  "rawRecords": 147,
+  "status": "passed"
+}

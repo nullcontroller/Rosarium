@@ -1,0 +1,35 @@
+✔ the November 26 transitions remain preserved alongside the separately approved November 27 retirement (6136.5762ms)
+✔ unique knowledge is integrated into the existing argument rather than appended (85.4133ms)
+✔ old URLs use the existing noindex canonical redirect pattern and same-day history is additive (0.3882ms)
+✔ all 25 dates and 147 raw publication/revision events remain exact (2.2786ms)
+✔ Book release is a single final-state topic without erasing the two earlier publication events (0.3644ms)
+✔ reader summaries are explicit and correction evidence remains visible (0.448ms)
+✔ reader detail schema rejects empty and duplicate records (0.5619ms)
+✔ reader topic links use direct destinations instead of compatibility hops (1.2461ms)
+✔ only the approved investigation article is retired and its original manuscript remains intact (6640.2964ms)
+✔ the Book preserves historical bodies outside the explicitly recorded editorial revisions and all first-publication dates (775.7949ms)
+✔ November 27 retirement is additive and prior publication and revision events remain (0.3683ms)
+✔ recorded revisions reject stale dates and unpublished targets (1.6258ms)
+✔ article history uses canonical last_updated before legacy updated_at (0.6279ms)
+✔ plain history stays compatible and today's seven substantive revisions are linked once (1.1532ms)
+✔ history rejects duplicate dates or content links across change items (0.28ms)
+✔ November renovation records public changes without announcing review-only drafts (1.2449ms)
+✔ content links cannot become external URLs or parent traversal paths (0.289ms)
+✔ Garden Notes links newly published content without a per-date flag (0.4168ms)
+✔ October 18 highlights the design revision and reported investigation (1.5787ms)
+✔ the article revision appears once, independently of the daily title (12.529ms)
+✔ PoC publication history is preserved when its body is kept in the two Book PoC chapters (5.4265ms)
+✔ public histories focus on PoC failures and improvements (0.4469ms)
+✔ multiple topics preserve the single daily record and reject invalid topic links (0.3354ms)
+✔ topic destinations are optional and category updates can link both affected categories (0.3189ms)
+✔ the 26 November revised Book topic links only to its overview and preserves the previous daily record (0.2614ms)
+✔ same-day publication and integration preserve both events without duplicate event records (0.3898ms)
+✔ same-day asset application topics represent the final Book while retaining original events (0.2134ms)
+ℹ tests 27
+ℹ suites 0
+ℹ pass 27
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 7705.2251

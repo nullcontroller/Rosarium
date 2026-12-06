@@ -1,0 +1,68 @@
+[
+  {
+    "from": "retired/retired",
+    "to": "retired",
+    "lifecycle": "active",
+    "reason": "既存の互換台帳で確定した後継ページへ直接接続。"
+  },
+  {
+    "from": "cases/design-studies",
+    "to": "cases/customer-support-ai-dx",
+    "lifecycle": "active",
+    "reason": "既存の互換台帳で確定した後継ページへ直接接続。"
+  },
+  {
+    "from": "essays/ai-investment-value-cost-evolution",
+    "to": "essays/it-strategy-and-not-building",
+    "lifecycle": "active",
+    "reason": "既存の互換台帳で確定した後継ページへ直接接続。"
+  },
+  {
+    "from": "evaluation-hitl/customer-support-qa-poc",
+    "to": "cases/customer-support-ai-dx/poc-metadata-improvement",
+    "lifecycle": "active",
+    "reason": "既存の互換台帳で確定した後継ページへ直接接続。"
+  },
+  {
+    "from": "software-engineering/engineering-judgment-in-ai-code-review",
+    "to": "cases/ai-technical-investigation",
+    "lifecycle": "active",
+    "reason": "保存記事の公開本文冒頭が当該Bookを正本として明示しているため。互換URL設定自体は変更しない。"
+  },
+  {
+    "from": "software-engineering/engineering-judgment-in-ai-code-review",
+    "to": "cases/ai-technical-investigation",
+    "lifecycle": "active",
+    "reason": "保存記事の公開本文冒頭が当該Bookを正本として明示しているため。互換URL設定自体は変更しない。"
+  },
+  {
+    "from": "practices/ai-adoption-and-effective-use",
+    "to": "dx",
+    "lifecycle": "active",
+    "reason": "既存の互換台帳で確定した後継ページへ直接接続。"
+  },
+  {
+    "from": "essays/ai-use-and-operation",
+    "to": "essays/ai-capability-and-organization",
+    "lifecycle": "active",
+    "reason": "原稿のlifecycle_reasonに明示された統合先。旧記事の公開イベント自体は保全。"
+  },
+  {
+    "from": "practices/ai-adoption-and-effective-use",
+    "to": "dx",
+    "lifecycle": "active",
+    "reason": "既存の互換台帳で確定した後継ページへ直接接続。"
+  },
+  {
+    "from": "essays/ai-roles-beyond-fde",
+    "to": "essays/ai-roles-beyond-fde",
+    "lifecycle": "obsolete",
+    "reason": "後継未指定の旧記事は過去の記事として明示し、公開URLを維持。"
+  },
+  {
+    "from": "cases/system-understanding",
+    "to": "cases/system-understanding",
+    "lifecycle": "obsolete",
+    "reason": "後継未指定の旧記事は過去の記事として明示し、公開URLを維持。"
+  }
+]

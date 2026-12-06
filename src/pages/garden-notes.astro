@@ -17,7 +17,7 @@ const description = "Rosariumで行った主な公開・改訂・統合・剪定
   <PageHeader title="Garden Notes" />
   <div class="garden-notes-page">
     <p>Rosariumで行った主な公開・改訂・統合・剪定を記録しています。</p>
-    <p>月ごとの要約から更新を探せます。記録の詳細と訂正内容は各日の折りたたみ欄に残し、技術的な説明は記事本文で扱います。手入れの方針は<a href={url("about")}>Rosariumとは？</a>にまとめています。</p>
+    <p>月ごとの更新から、公開・改訂した内容と関連ページを確認できます。必要な訂正は各日の記録に残し、技術的な説明は記事本文で扱います。手入れの方針は<a href={url("about")}>Rosariumとは？</a>にまとめています。</p>
     <div class="garden-notes-history" role="region" tabindex="0" aria-label="Garden Notes 更新履歴">
     {months.map(({ month, entries }) => (
       <section aria-labelledby={`notes-${month}`}>

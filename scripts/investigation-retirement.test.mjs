@@ -34,8 +34,8 @@ test('the Book preserves historical bodies outside the explicitly recorded edito
 
 test('November 27 retirement is additive and prior publication and revision events remain',()=>{
  const day=recentGrowth.filter(e=>e.date==='2026-11-27');assert.equal(day.length,1);
- assert.equal(day[0].title,'障害調査に関する既存実務事例をBookへ集約');
+ assert.equal(day[0].topics.find(t=>t.title.includes('障害調査')).title,'障害調査に関する旧記事をBookへ集約');
  const retirement=day[0].changes.find(c=>typeof c!=='string'&&c.action==='retired'&&c.contentIds.includes(id));assert.deepEqual(retirement.contentIds,[id]);
  for(const date of ['2026-10-16','2026-10-18'])assert(recentGrowth.find(e=>e.date===date).changes.some(c=>typeof c!=='string'&&c.contentIds.includes(id)));
- assert.equal(recentGrowth.find(e=>e.date==='2026-11-26').topics.length,10);
+ assert.equal(recentGrowth.find(e=>e.date==='2026-11-26').topics.length,5);
 });
