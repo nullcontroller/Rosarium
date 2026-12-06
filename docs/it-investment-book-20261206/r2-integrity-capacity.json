@@ -1,0 +1,151 @@
+{
+  "ids": [
+    "essays/ai-investment-strategy",
+    "essays/ai-investment-strategy/investment-lifetime",
+    "essays/ai-investment-strategy/fde-and-capabilities",
+    "essays/ai-investment-strategy/business-analysis",
+    "essays/ai-investment-strategy/to-be-and-requirements",
+    "essays/ai-investment-strategy/delegation-and-responsibility",
+    "essays/ai-investment-strategy/knowledge-and-context",
+    "essays/ai-investment-strategy/validation-and-outcomes",
+    "essays/ai-investment-strategy/organization-models",
+    "essays/ai-investment-strategy/governance-and-risks",
+    "essays/ai-investment-strategy/learning-and-inheritance",
+    "essays/ai-investment-strategy/resource-allocation",
+    "essays/ai-investment-strategy/conclusion",
+    "essays/ai-investment-strategy/references"
+  ],
+  "metrics": [
+    {
+      "id": "essays/ai-investment-strategy",
+      "title": "AI時代のIT投資戦略",
+      "characters": 2563,
+      "htmlBytes": 43425,
+      "gzipBytes": 11763,
+      "dom": 442,
+      "figures": 1
+    },
+    {
+      "id": "essays/ai-investment-strategy/investment-lifetime",
+      "title": "01. 技術の寿命とIT投資の評価",
+      "characters": 1853,
+      "htmlBytes": 52321,
+      "gzipBytes": 13511,
+      "dom": 664,
+      "figures": 1
+    },
+    {
+      "id": "essays/ai-investment-strategy/fde-and-capabilities",
+      "title": "02. FDEへの投資と判断能力の所在",
+      "characters": 1659,
+      "htmlBytes": 45262,
+      "gzipBytes": 12262,
+      "dom": 422,
+      "figures": 2
+    },
+    {
+      "id": "essays/ai-investment-strategy/business-analysis",
+      "title": "03. 現業から業務を構造的に理解する",
+      "characters": 1716,
+      "htmlBytes": 41813,
+      "gzipBytes": 11931,
+      "dom": 408,
+      "figures": 1
+    },
+    {
+      "id": "essays/ai-investment-strategy/to-be-and-requirements",
+      "title": "04. 業務を見直し、要求と要件へつなぐ",
+      "characters": 1201,
+      "htmlBytes": 39931,
+      "gzipBytes": 11458,
+      "dom": 378,
+      "figures": 1
+    },
+    {
+      "id": "essays/ai-investment-strategy/delegation-and-responsibility",
+      "title": "05. 人間・AI・システムの役割と責任",
+      "characters": 1658,
+      "htmlBytes": 41194,
+      "gzipBytes": 12091,
+      "dom": 404,
+      "figures": 1
+    },
+    {
+      "id": "essays/ai-investment-strategy/knowledge-and-context",
+      "title": "06. 業務知識とコンテキストを継承する",
+      "characters": 1154,
+      "htmlBytes": 39296,
+      "gzipBytes": 11182,
+      "dom": 370,
+      "figures": 1
+    },
+    {
+      "id": "essays/ai-investment-strategy/validation-and-outcomes",
+      "title": "07. 小さく検証し、業務成果を評価する",
+      "characters": 1456,
+      "htmlBytes": 40548,
+      "gzipBytes": 11797,
+      "dom": 391,
+      "figures": 1
+    },
+    {
+      "id": "essays/ai-investment-strategy/organization-models",
+      "title": "08. 判断能力が残る組織モデル",
+      "characters": 1517,
+      "htmlBytes": 42432,
+      "gzipBytes": 11612,
+      "dom": 449,
+      "figures": 1
+    },
+    {
+      "id": "essays/ai-investment-strategy/governance-and-risks",
+      "title": "09. 現業の自律性と専門支援・統制",
+      "characters": 1986,
+      "htmlBytes": 43821,
+      "gzipBytes": 12553,
+      "dom": 404,
+      "figures": 1
+    },
+    {
+      "id": "essays/ai-investment-strategy/learning-and-inheritance",
+      "title": "10. 人材育成・評価・知識継承",
+      "characters": 881,
+      "htmlBytes": 38852,
+      "gzipBytes": 11020,
+      "dom": 368,
+      "figures": 1
+    },
+    {
+      "id": "essays/ai-investment-strategy/resource-allocation",
+      "title": "11. システムと組織能力への資源配分",
+      "characters": 1880,
+      "htmlBytes": 40100,
+      "gzipBytes": 11707,
+      "dom": 440,
+      "figures": 0
+    },
+    {
+      "id": "essays/ai-investment-strategy/conclusion",
+      "title": "12. 終章：企業自身が改革を続けるために",
+      "characters": 595,
+      "htmlBytes": 35507,
+      "gzipBytes": 10151,
+      "dom": 354,
+      "figures": 0
+    },
+    {
+      "id": "essays/ai-investment-strategy/references",
+      "title": "13. 付録：参考資料と参照先",
+      "characters": 1982,
+      "htmlBytes": 35977,
+      "gzipBytes": 10862,
+      "dom": 357,
+      "figures": 0
+    }
+  ],
+  "unchangedSvgVariants": 48,
+  "formulas": 8,
+  "validAnchorDestinations": 45,
+  "checklistAndCoverAbsent": true,
+  "conclusionAliasRetained": true
+}

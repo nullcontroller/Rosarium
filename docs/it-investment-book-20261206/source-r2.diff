@@ -1,0 +1,138 @@
+diff --git a/public/assets/ai-investment-strategy-cover.svg b/public/assets/ai-investment-strategy-cover.svg
+deleted file mode 100644
+index 24c5810..0000000
+--- a/public/assets/ai-investment-strategy-cover.svg
++++ /dev/null
+@@ -1 +0,0 @@
+-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 960" role="img" aria-labelledby="title desc"><title id="title">AI時代のIT投資戦略</title><desc id="desc">投資、業務改革、組織能力を判断の循環で結ぶ専門書の表紙。</desc><rect width="720" height="960" fill="#123c35"/><g fill="#f3f5ed" font-family="sans-serif"><text x="64" y="100" font-size="24" letter-spacing="4">ROSARIUM</text><text x="64" y="230" font-size="45" font-weight="700">AI時代の</text><text x="64" y="295" font-size="56" font-weight="700">IT投資戦略</text><text x="64" y="360" font-size="23">企業が蓄積すべきは技術ではなく</text><text x="64" y="397" font-size="23">判断力である</text></g><g fill="none" stroke="#b9cebf" stroke-width="3"><path d="M360 505 L540 660 L360 815 L180 660 Z"/><path d="M360 505V815M180 660H540"/><circle cx="360" cy="660" r="61" fill="#123c35"/></g><g font-family="sans-serif" text-anchor="middle" fill="#f3f5ed" font-size="25"><text x="360" y="480">投資</text><text x="170" y="710">業務改革</text><text x="550" y="710">組織能力</text><text x="360" y="670" font-size="29">判断</text><text x="360" y="890" font-size="21">技術が変わっても、改革を続ける</text></g></svg>
+\ No newline at end of file
+diff --git a/scripts/it-investment-book.test.mjs b/scripts/it-investment-book.test.mjs
+index 616e411..d9aae20 100644
+--- a/scripts/it-investment-book.test.mjs
++++ b/scripts/it-investment-book.test.mjs
+@@ -10,2 +10,2 @@ const entries=ids.map(id=>({id,...parse(fs.readFileSync('src/content/'+id+'.md',
+-const normalize=s=>s.replace(/^#{2,4} /gm,'# ').replaceAll('本書','本稿').replace(/\s+/g,' ').trim();
+-test('Book preserves every source block, including formulas and references',()=>{
++const normalize=s=>s.replace(/^## まとめ\n/gm,'').replace(/<span id="まとめ" aria-hidden="true"><\/span>/g,'').replace(/^#{2,4} /gm,'# ').replaceAll('本書','本稿').replace(/\s+/g,' ').trim();
++test('Book preserves source blocks except the author-withdrawn checklist',()=>{
+@@ -13,2 +13,2 @@ test('Book preserves every source block, including formulas and references',()=>
+- for(const block of source.body.split(/\n\s*\n/).filter(s=>s.trim())) assert(joined.includes(normalize(block)),block.slice(0,120));
+- assert.deepEqual(entries.slice(1).map(e=>e.data.order),Array.from({length:14},(_,i)=>i+1));
++ for(const block of source.body.replace(/### IT投資と業務改革の判断チェック[\s\S]*?(?=## まとめ)/, "").split(/\n\s*\n/).filter(s=>s.trim() && s.trim()!=="## まとめ")) assert(joined.includes(normalize(block)),block.slice(0,120));
++ assert.deepEqual(entries.slice(1).map(e=>e.data.order),Array.from({length:13},(_,i)=>i+1));
+@@ -24,0 +25,2 @@ test('all 45 migration proposals have direct Book destinations',()=>{
++
++test("author-withdrawn chapter and cover stay outside Book publication",()=>{ assert(!ids.includes("essays/ai-investment-strategy/checklist")); assert(!fs.existsSync("src/content/essays/ai-investment-strategy/checklist.md")); assert(!fs.existsSync("public/assets/ai-investment-strategy-cover.svg")); assert.equal(entries[0].data.cover,undefined); });
+diff --git a/scripts/review-targets.json b/scripts/review-targets.json
+index 2ab2f49..0137304 100644
+--- a/scripts/review-targets.json
++++ b/scripts/review-targets.json
+@@ -60 +59,0 @@
+-  "essays/ai-investment-strategy/checklist",
+diff --git a/scripts/verify-content-health.mjs b/scripts/verify-content-health.mjs
+index 19cea51..1bd5aac 100644
+--- a/scripts/verify-content-health.mjs
++++ b/scripts/verify-content-health.mjs
+@@ -148 +148 @@ assert.equal(aiAndDx.length, 58, "AI + DX content includes the two approved IT-s
+-assert.equal(files.length, 174, "159 existing manuscripts plus 15 explicitly nonpublic Book candidates; existing publications remain unchanged");
++assert.equal(files.length, 173, "159 existing manuscripts plus 14 explicitly nonpublic Book candidates; existing publications remain unchanged");
+@@ -150 +150 @@ const bookDrafts = files.filter(file => file.includes("essays/ai-investment-stra
+-assert.equal(bookDrafts.length, 15);
++assert.equal(bookDrafts.length, 14);
+diff --git a/src/content/essays/ai-investment-strategy.md b/src/content/essays/ai-investment-strategy.md
+index fdf7fa9..b6a3205 100644
+--- a/src/content/essays/ai-investment-strategy.md
++++ b/src/content/essays/ai-investment-strategy.md
+@@ -19,2 +18,0 @@ order: 0
+-cover: /assets/ai-investment-strategy-cover.svg
+-cover_alt: "AI時代のIT投資戦略。投資・業務改革・組織能力を判断の循環で結ぶ表紙。"
+@@ -74 +72 @@ AIによるコード生成、調査、方式比較、テスト作成は、実現
+-経営・企画、現業部門、技術支援に関わる読者を対象とします。この全体構成ページで中心命題を確認し、第Ⅰ部（第1・2章）、第Ⅱ部（第3〜7章）、第Ⅲ部（第8〜11章）の順に進めます。第12章は判断チェック、第13章は結論、第14章は参考資料です。
++経営・企画、現業部門、技術支援に関わる読者を対象とします。この全体構成ページで中心命題を確認し、第Ⅰ部（第1・2章）、第Ⅱ部（第3〜7章）、第Ⅲ部（第8〜11章）の順に進めます。第12章は結論、第13章は参考資料です。
+@@ -87,3 +85,2 @@ AIによるコード生成、調査、方式比較、テスト作成は、実現
+-- [12. 付録：IT投資と業務改革の判断チェック](/essays/ai-investment-strategy/checklist/)
+-- [13. 終章：企業自身が改革を続けるために](/essays/ai-investment-strategy/conclusion/)
+-- [14. 付録：参考資料と参照先](/essays/ai-investment-strategy/references/)
++- [12. 終章：企業自身が改革を続けるために](/essays/ai-investment-strategy/conclusion/)
++- [13. 付録：参考資料と参照先](/essays/ai-investment-strategy/references/)
+diff --git a/src/content/essays/ai-investment-strategy/checklist.md b/src/content/essays/ai-investment-strategy/checklist.md
+deleted file mode 100644
+index 69e6f96..0000000
+--- a/src/content/essays/ai-investment-strategy/checklist.md
++++ /dev/null
+@@ -1,46 +0,0 @@
+----
+-title: "12. 付録：IT投資と業務改革の判断チェック"
+-summary: "目的、実現方式、費用・成果・継承を見直すための確認項目です。"
+-layer: publication
+-publication_format: book
+-kind: guide
+-section: essays
+-status: draft
+-public: false
+-lifecycle: active
+-primaryCategory: value-design
+-secondaryCategories: [selection-retirement]
+-entry_points: [ai, dx]
+-tags: [IT投資戦略, 業務改革, 組織能力]
+-last_updated: "2026-12-06"
+-series: ai-investment-strategy
+-series_title: "AI時代のIT投資戦略 ― 企業が蓄積すべきは技術ではなく判断力である"
+-order: 12
+----
+-
+-## IT投資と業務改革の判断チェック
+-
+-項目数によって採否を採点するものではありません。必須条件の未達と、不確実な仮説の追加検証を分け、止める条件を明確にします。
+-
+-### 目的と業務の見直し
+-
+-- システム導入や、SIerからFDE・AIへの依頼先変更が目的になっていないか。
+-- 現業が目的、成果物、現状の事実と課題を説明し、廃止・統合・順序変更・簡素化を検討したか。
+-- To-Be、要求・要件、受入条件を現業と専門家が具体化し、適切な権限者が承認できるか。
+-
+-### 実現方式と責任
+-
+-- AI不採用、標準機能、既製品、人間、ルール、RPA、ワークフロー、エージェントを条件に照らして比較したか。
+-- 情報、判断、実行の委任範囲、権限上限、人間の確認、例外・停止・フォールバック・復旧を定めたか。
+-- 業務知識の品質、版、更新、アクセス権、根拠の追跡性を確認したか。
+-- 技術的な不足を認識し、独立したレビューと継続評価を受けられるか。
+-
+-### 費用・成果・継承
+-
+-- 想定利用期間、TCO、便益、投資回収と不確実性をそろえ、移行・廃止と陳腐化時の代替手段を含めたか。
+-- 導入前の基準、測定範囲、期間を定め、出力品質、定着、業務成果、後続部門や全社の負担を分けて確かめるか。
+-- 現業の実践時間、情報、決裁への参加、専門家の支援枠を確保しているか。
+-- 支援者が離れた後も、複数人が判断根拠を説明・更新し、次の改革を構想できるか。
+-- 専門組織が現業の判断を代替し続けず、能力の補完と育成へつながっているか。
+-
+-見送る場合も、残る手作業と機会損失を把握します。採用後も、前提と成果が変われば変更・縮小・終了を選び直します。
+diff --git a/src/content/essays/ai-investment-strategy/conclusion.md b/src/content/essays/ai-investment-strategy/conclusion.md
+index bf52665..8a2d977 100644
+--- a/src/content/essays/ai-investment-strategy/conclusion.md
++++ b/src/content/essays/ai-investment-strategy/conclusion.md
+@@ -2 +2 @@
+-title: "13. 終章：企業自身が改革を続けるために"
++title: "12. 終章：企業自身が改革を続けるために"
+@@ -18 +18 @@ series_title: "AI時代のIT投資戦略 ― 企業が蓄積すべきは技術
+-order: 13
++order: 12
+@@ -21 +21 @@ order: 13
+-## まとめ
++<span id="まとめ" aria-hidden="true"></span>
+diff --git a/src/content/essays/ai-investment-strategy/references.md b/src/content/essays/ai-investment-strategy/references.md
+index ad8149b..79fd778 100644
+--- a/src/content/essays/ai-investment-strategy/references.md
++++ b/src/content/essays/ai-investment-strategy/references.md
+@@ -2 +2 @@
+-title: "14. 付録：参考資料と参照先"
++title: "13. 付録：参考資料と参照先"
+@@ -18 +18 @@ series_title: "AI時代のIT投資戦略 ― 企業が蓄積すべきは技術
+-order: 14
++order: 13
+diff --git a/src/data/knowledge-domains.mjs b/src/data/knowledge-domains.mjs
+index daee9dc..d88b7e3 100644
+--- a/src/data/knowledge-domains.mjs
++++ b/src/data/knowledge-domains.mjs
+@@ -49 +48,0 @@ export const domainAssignments = {
+-  "essays/ai-investment-strategy/checklist": { primary: "planning", reason: "IT投資・現業改革・組織能力を扱う未公開Book。" },

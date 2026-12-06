@@ -1,0 +1,24 @@
+{
+  "reviewBase": "340a7de343aa1db761e6074d9d26eb2e5bf5d7cd",
+  "implementationCommit": "dc0d85b4630235018d44bb9377ba6071db49f30f",
+  "branch": "codex/it-investment-book-20261206",
+  "production": false,
+  "staging": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-book-20261206-r2/",
+  "changedSourceFiles": [
+    "public/assets/ai-investment-strategy-cover.svg",
+    "scripts/it-investment-book.test.mjs",
+    "scripts/review-targets.json",
+    "scripts/verify-content-health.mjs",
+    "src/content/essays/ai-investment-strategy.md",
+    "src/content/essays/ai-investment-strategy/checklist.md",
+    "src/content/essays/ai-investment-strategy/conclusion.md",
+    "src/content/essays/ai-investment-strategy/references.md",
+    "src/data/knowledge-domains.mjs"
+  ],
+  "publicCandidateFixture": "Detached worktree; release simulation only, not committed or deployed.",
+  "pending": [
+    "Independent re-review",
+    "Author final approval",
+    "Legacy URL migration method approval"
+  ]
+}
