@@ -1,0 +1,13 @@
+{
+  "article": "essays/ai-operational-reform-and-strategist",
+  "approvedContent": "20824baf41ca8c477e1e1abef6acc7f7e40e43f3",
+  "contentReview": "independent review and author approval reported complete by author",
+  "authorRequestedDomain": "planning",
+  "prerequisiteArticle": "essays/ai-investment-and-organizational-judgment",
+  "prerequisiteRevision": "045fd3dfd04decedf91b7e7c10c553930db4b797",
+  "gate": "prerequisite publication approval not found; do not publish either article without it",
+  "pendingGardenNote": "AI時代の業務改革と、現業担当者に求められるストラテジストとしての判断能力に関する論考を追加",
+  "dates": "Set first publication and update date to actual publication date only when gate is met.",
+  "masterAtCheck": "fba44342e56742cf424fa130f619e5836880b52d",
+  "productionDeployment": "not performed"
+}

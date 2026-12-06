@@ -1,0 +1,9 @@
+{
+  "approvedContentIdentical": true,
+  "figureVariants": 32,
+  "mainDomain": "planning",
+  "desktopAndMobileNavigation": true,
+  "production": false,
+  "publicationCondition": "predecessor approval required",
+  "publishedDiscoveryUnchanged": true
+}

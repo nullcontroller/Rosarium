@@ -1,0 +1,180 @@
+{
+  "approvedSource": "20824baf41ca8c477e1e1abef6acc7f7e40e43f3",
+  "authorApproval": "完成原稿と8図を正式採用。今回の末尾指示でIT戦略・企画へ配置。",
+  "predecessor": {
+    "id": "essays/ai-investment-and-organizational-judgment",
+    "revision": "045fd3dfd04decedf91b7e7c10c553930db4b797",
+    "httpStatus": 404,
+    "inRemoteMaster": false,
+    "publicationApprovalInAvailableHistory": false
+  },
+  "decision": "分類変更・検証・ステージングを実施。本番公開は先行記事の公開承認が確認できるまで保留。",
+  "production": false,
+  "approvedFiles": [
+    {
+      "path": "src/content/essays/ai-operational-reform-and-strategist.md",
+      "gitBlobSha256": "e5401421c6815962145ab37e385002a68b15bd01d00af51b2b32c13cf777039e",
+      "unchangedIgnoringWindowsLineEndings": true
+    },
+    {
+      "path": "public/diagrams/editorial/it-investment-cycle-wide-light.svg",
+      "gitBlobSha256": "cdf8e2b25051576d8ad7f55857d724118898ec100cbbb9f1b39e7723fb7de2e5",
+      "unchangedIgnoringWindowsLineEndings": true
+    },
+    {
+      "path": "public/diagrams/editorial/it-investment-cycle-wide-dark.svg",
+      "gitBlobSha256": "806f19028b4f8e69a9a869e6132abe6e2bba95d5ca1396468454ae83a4356354",
+      "unchangedIgnoringWindowsLineEndings": true
+    },
+    {
+      "path": "public/diagrams/editorial/it-investment-cycle-narrow-light.svg",
+      "gitBlobSha256": "9bd95773fd090d3e855c183b1144d3561d3a26426c11a786f1d98b6620c60cba",
+      "unchangedIgnoringWindowsLineEndings": true
+    },
+    {
+      "path": "public/diagrams/editorial/it-investment-cycle-narrow-dark.svg",
+      "gitBlobSha256": "c895c2a9448ad16cb2207cbd33bbd244313d25738a24143812e0ed5be2e76f55",
+      "unchangedIgnoringWindowsLineEndings": true
+    },
+    {
+      "path": "public/diagrams/editorial/it-investment-capability-wide-light.svg",
+      "gitBlobSha256": "94c18a46c33427d44cbd2aff27a1aa8f631e93e2b75f47acd17667c3a32514aa",
+      "unchangedIgnoringWindowsLineEndings": true
+    },
+    {
+      "path": "public/diagrams/editorial/it-investment-capability-wide-dark.svg",
+      "gitBlobSha256": "bf84f099182ea188dcdc26e6fd7c08b8ec1fcfcefaf6891de1da1aa9fe225d72",
+      "unchangedIgnoringWindowsLineEndings": true
+    },
+    {
+      "path": "public/diagrams/editorial/it-investment-capability-narrow-light.svg",
+      "gitBlobSha256": "41e9503c3cb1a834ed9b07b779248e1879997392b18f53159be248d4f3fe5ab8",
+      "unchangedIgnoringWindowsLineEndings": true
+    },
+    {
+      "path": "public/diagrams/editorial/it-investment-capability-narrow-dark.svg",
+      "gitBlobSha256": "0d2740a88a188ac5e47554c3c7217d60c6463f0bb5f76c50ff999c47d55fd3c7",
+      "unchangedIgnoringWindowsLineEndings": true
+    },
+    {
+      "path": "public/diagrams/editorial/operational-reform-analysis-wide-light.svg",
+      "gitBlobSha256": "b6559569bdcfbde3167035b52ccb8834829361fac6de79f69c0d0888ceaf62ab",
+      "unchangedIgnoringWindowsLineEndings": true
+    },
+    {
+      "path": "public/diagrams/editorial/operational-reform-analysis-wide-dark.svg",
+      "gitBlobSha256": "21efa038802076b2193cb243027f5cdd9557118bcd8b9af004dd48fc1922e1a5",
+      "unchangedIgnoringWindowsLineEndings": true
+    },
+    {
+      "path": "public/diagrams/editorial/operational-reform-analysis-narrow-light.svg",
+      "gitBlobSha256": "bd1be8c2268aa9fd8ee59c5140b3d85271f561711bff881d04683217c67242d8",
+      "unchangedIgnoringWindowsLineEndings": true
+    },
+    {
+      "path": "public/diagrams/editorial/operational-reform-analysis-narrow-dark.svg",
+      "gitBlobSha256": "2ae0da295102835003936b4c32e2ec19fd21690902f6a3d279ca35ce4f3a73c2",
+      "unchangedIgnoringWindowsLineEndings": true
+    },
+    {
+      "path": "public/diagrams/editorial/operational-reform-redesign-wide-light.svg",
+      "gitBlobSha256": "37b53b52ce6e5ff903774ee9a206e8b28a123fcb2281fdf72f84ea1b52dd1a10",
+      "unchangedIgnoringWindowsLineEndings": true
+    },
+    {
+      "path": "public/diagrams/editorial/operational-reform-redesign-wide-dark.svg",
+      "gitBlobSha256": "52d50896c00acabc86e96e266cd8494a6cd68a46874b2bfd9641832a51d2212f",
+      "unchangedIgnoringWindowsLineEndings": true
+    },
+    {
+      "path": "public/diagrams/editorial/operational-reform-redesign-narrow-light.svg",
+      "gitBlobSha256": "5946c9cdaae05cd4d3dc32e36f4bec1dfc2ed32ed1ef68e78abc8dae039ed100",
+      "unchangedIgnoringWindowsLineEndings": true
+    },
+    {
+      "path": "public/diagrams/editorial/operational-reform-redesign-narrow-dark.svg",
+      "gitBlobSha256": "549fbd249eaec206d247ac2574eaa7c97e7e5fc4800e541275e996216eea8720",
+      "unchangedIgnoringWindowsLineEndings": true
+    },
+    {
+      "path": "public/diagrams/editorial/operational-reform-delegation-wide-light.svg",
+      "gitBlobSha256": "8485764f6131612b0807af155a35094c444b111be3b6b1534155e0588de3d1bf",
+      "unchangedIgnoringWindowsLineEndings": true
+    },
+    {
+      "path": "public/diagrams/editorial/operational-reform-delegation-wide-dark.svg",
+      "gitBlobSha256": "1a35ff5395e8b96c778a5c36ebb32388d91a0f3354f198a73ea64eeea8cb1c4a",
+      "unchangedIgnoringWindowsLineEndings": true
+    },
+    {
+      "path": "public/diagrams/editorial/operational-reform-delegation-narrow-light.svg",
+      "gitBlobSha256": "605db0e2c1d9ccaa38eec7c4639990b892453aba2bb76f219ff6fbdef0d57c96",
+      "unchangedIgnoringWindowsLineEndings": true
+    },
+    {
+      "path": "public/diagrams/editorial/operational-reform-delegation-narrow-dark.svg",
+      "gitBlobSha256": "332925f359c6fb41c5eb56241c62457fad87f5aa5b8ed9541fb196790f304b9b",
+      "unchangedIgnoringWindowsLineEndings": true
+    },
+    {
+      "path": "public/diagrams/editorial/operational-reform-knowledge-wide-light.svg",
+      "gitBlobSha256": "71575c987e40e12ff4ad7ec21cb0019a9777b3ba1417de145a6661a3e01b2e75",
+      "unchangedIgnoringWindowsLineEndings": true
+    },
+    {
+      "path": "public/diagrams/editorial/operational-reform-knowledge-wide-dark.svg",
+      "gitBlobSha256": "74592246e17a90dad0de3715ceffb91dc19f2115d3e7e769d2a4b637b41ed462",
+      "unchangedIgnoringWindowsLineEndings": true
+    },
+    {
+      "path": "public/diagrams/editorial/operational-reform-knowledge-narrow-light.svg",
+      "gitBlobSha256": "d314cd649750370733a111b9dfe0593b2f994a1ba02faa3e89ba1ad218773257",
+      "unchangedIgnoringWindowsLineEndings": true
+    },
+    {
+      "path": "public/diagrams/editorial/operational-reform-knowledge-narrow-dark.svg",
+      "gitBlobSha256": "47d9f615328cb7385afb5d8af9472b92c601a6a8a60fc198090d1df8a68029c1",
+      "unchangedIgnoringWindowsLineEndings": true
+    },
+    {
+      "path": "public/diagrams/editorial/operational-reform-evaluation-wide-light.svg",
+      "gitBlobSha256": "38b4e5d0203aa5a6943fe09c0485b3bd6f3dadb3ee1f762f46eff22db08f3e07",
+      "unchangedIgnoringWindowsLineEndings": true
+    },
+    {
+      "path": "public/diagrams/editorial/operational-reform-evaluation-wide-dark.svg",
+      "gitBlobSha256": "d2354266dc60a255f062ca541f125e482310073d17db66b81d68be4798ce80f8",
+      "unchangedIgnoringWindowsLineEndings": true
+    },
+    {
+      "path": "public/diagrams/editorial/operational-reform-evaluation-narrow-light.svg",
+      "gitBlobSha256": "d815e32d59aef555655412ba606e5abf3392969fdb7fa1a1d8984a9e54bd864d",
+      "unchangedIgnoringWindowsLineEndings": true
+    },
+    {
+      "path": "public/diagrams/editorial/operational-reform-evaluation-narrow-dark.svg",
+      "gitBlobSha256": "ceab0c5fd684fce37424162c08aeadd393e688e2c2de0b3b1e0a8344b52fe9d0",
+      "unchangedIgnoringWindowsLineEndings": true
+    },
+    {
+      "path": "public/diagrams/editorial/it-investment-boundary-wide-light.svg",
+      "gitBlobSha256": "f2d9483b7b342ed5b6ea17974de3b7e35d72477d3f5d79184cfa236318945f9e",
+      "unchangedIgnoringWindowsLineEndings": true
+    },
+    {
+      "path": "public/diagrams/editorial/it-investment-boundary-wide-dark.svg",
+      "gitBlobSha256": "5cd2fbb3266fa1142df4c29fed93b0606f049e0a29171c3222070679860ee679",
+      "unchangedIgnoringWindowsLineEndings": true
+    },
+    {
+      "path": "public/diagrams/editorial/it-investment-boundary-narrow-light.svg",
+      "gitBlobSha256": "fc36cb31118633a38155507909e6d8ad7fed47c151d10ec87cc837918b6bf54e",
+      "unchangedIgnoringWindowsLineEndings": true
+    },
+    {
+      "path": "public/diagrams/editorial/it-investment-boundary-narrow-dark.svg",
+      "gitBlobSha256": "8a02222f03316825d214d8e9429e19f71c6aa36cf0620ccaba067eff31930db4",
+      "unchangedIgnoringWindowsLineEndings": true
+    }
+  ]
+}
