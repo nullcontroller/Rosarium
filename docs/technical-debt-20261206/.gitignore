@@ -1,0 +1,5 @@
+baseline-dist/
+npm-tree.json
+install-check/
+after-check-with-generated-copy.log
+screenshots/recheck-*

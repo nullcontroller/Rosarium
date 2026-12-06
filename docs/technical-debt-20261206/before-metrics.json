@@ -1,0 +1,276 @@
+{
+  "base": "fca1a072566dc5e1cc30713486d92832b323edf3",
+  "tracked": 1860,
+  "trackedBytes": 141323463,
+  "groups": {
+    ".gitattributes": {
+      "files": 1,
+      "bytes": 110,
+      "lines": 0
+    },
+    ".github": {
+      "files": 4,
+      "bytes": 9614,
+      "lines": 229
+    },
+    ".gitignore": {
+      "files": 1,
+      "bytes": 81,
+      "lines": 0
+    },
+    "AGENTS.md": {
+      "files": 1,
+      "bytes": 4106,
+      "lines": 39
+    },
+    "README.md": {
+      "files": 1,
+      "bytes": 3756,
+      "lines": 59
+    },
+    "astro.config.mjs": {
+      "files": 1,
+      "bytes": 969,
+      "lines": 27
+    },
+    "brand": {
+      "files": 10,
+      "bytes": 1336851,
+      "lines": 60
+    },
+    "docs": {
+      "files": 874,
+      "bytes": 130211450,
+      "lines": 152105
+    },
+    "migration": {
+      "files": 28,
+      "bytes": 266179,
+      "lines": 6223
+    },
+    "package-lock.json": {
+      "files": 1,
+      "bytes": 287681,
+      "lines": 7752
+    },
+    "package.json": {
+      "files": 1,
+      "bytes": 2154,
+      "lines": 39
+    },
+    "public": {
+      "files": 444,
+      "bytes": 5352635,
+      "lines": 51
+    },
+    "scripts": {
+      "files": 182,
+      "bytes": 903841,
+      "lines": 12953
+    },
+    "src": {
+      "files": 310,
+      "bytes": 2943834,
+      "lines": 60345
+    },
+    "tsconfig.json": {
+      "files": 1,
+      "bytes": 202,
+      "lines": 9
+    }
+  },
+  "largeFiles": [
+    {
+      "path": "brand/site-icon-source.png",
+      "bytes": 1007338,
+      "lines": null,
+      "sha256": "29978fd2e38bb36a960b8817f5e602fabfe0691fb358512378d31f6025a7e210"
+    },
+    {
+      "path": "docs/career-visual-20261204/screenshots/desktop-light.png",
+      "bytes": 648237,
+      "lines": null,
+      "sha256": "a46a5ba6b6a7da2b8ca8697f6b2b53780eae6ccde9c18b810175268e0341173f"
+    },
+    {
+      "path": "docs/career-visual-20261204/screenshots/mobile-dark.png",
+      "bytes": 519222,
+      "lines": null,
+      "sha256": "a8f0b5a186ac3b13127d7468b2a853011ca31589dac280788a0f658a436d7977"
+    },
+    {
+      "path": "docs/entry-diagram-correction-20261205/supplement-after-browser.json",
+      "bytes": 886127,
+      "lines": 11762,
+      "sha256": "eafe84a0d7089693bdfb6440249cdfbb3c949189cdc88dba95b017ed2d2f68ad"
+    },
+    {
+      "path": "docs/entry-diagram-correction-20261205/supplement-before-browser.json",
+      "bytes": 796132,
+      "lines": 9752,
+      "sha256": "7f14b4ba2cf9e38be141ec11469a1c42c84120a554b3da2479299d728b441a64"
+    },
+    {
+      "path": "docs/investment-reform-integration-20261206/staging/page-1440-dark.jpg",
+      "bytes": 3172160,
+      "lines": null,
+      "sha256": "a93c11f45c2f5d333d51408c13e083fa514cb6b1d4da1f084a5fce46a227c640"
+    },
+    {
+      "path": "docs/investment-reform-integration-20261206/staging/page-1440-light.jpg",
+      "bytes": 3110719,
+      "lines": null,
+      "sha256": "e29ced147a316c32be46c65bd09449610969e841fe2ff47ec9ba16a2dd3c1174"
+    },
+    {
+      "path": "docs/investment-reform-integration-20261206/staging/page-320-dark.jpg",
+      "bytes": 2619185,
+      "lines": null,
+      "sha256": "e3b3ee39d89f3260835c0e7b28f2e662c694cee0e370e39ccc40dbc0f23882fd"
+    },
+    {
+      "path": "docs/investment-reform-integration-20261206/staging/page-320-light.jpg",
+      "bytes": 2541842,
+      "lines": null,
+      "sha256": "abae63bb0f3436877f6b984923de6abb36a8c01607cc2fde3ccfacf0e666669f"
+    },
+    {
+      "path": "docs/investment-reform-integration-20261206/staging/page-390-dark.jpg",
+      "bytes": 2537918,
+      "lines": null,
+      "sha256": "2202c2038049109958a8492a50473a9c4d5970d2a3391516b758a12db27d688a"
+    },
+    {
+      "path": "docs/investment-reform-integration-20261206/staging/page-390-light.jpg",
+      "bytes": 2464256,
+      "lines": null,
+      "sha256": "d7c847025df73f5c2120cdc763c5500e8fbf8796c55a1640a44290635545a81e"
+    },
+    {
+      "path": "docs/maintainable-scope-20261205/screenshots/stage-1440-dark.jpg",
+      "bytes": 1360691,
+      "lines": null,
+      "sha256": "1143ff2c537ddad6259ca1a48f63b147af9953bf94210213f8cf937c826bd894"
+    },
+    {
+      "path": "docs/maintainable-scope-20261205/screenshots/stage-1440-light.jpg",
+      "bytes": 1331932,
+      "lines": null,
+      "sha256": "c0851550536007332c8a28dd6c0b89dfa511431b2406a208e3fcc1e8ef3a087e"
+    },
+    {
+      "path": "docs/maintainable-scope-20261205/screenshots/stage-320-dark.jpg",
+      "bytes": 1071712,
+      "lines": null,
+      "sha256": "4750f7b89831e0e7e9a75ba5c9be73995073eb8255174e14b9e3d48b49018219"
+    },
+    {
+      "path": "docs/maintainable-scope-20261205/screenshots/stage-320-light.jpg",
+      "bytes": 1029659,
+      "lines": null,
+      "sha256": "0f504ee4dae0152c6c6e7fa4dd4d218707509b9745248e893a434c45f3aed03e"
+    },
+    {
+      "path": "docs/maintainable-scope-20261205/screenshots/stage-390-dark.jpg",
+      "bytes": 1097599,
+      "lines": null,
+      "sha256": "2cec2b030487ce24bb5718542977242f1c3c613c8f30d70636337630ac270ffc"
+    },
+    {
+      "path": "docs/maintainable-scope-20261205/screenshots/stage-390-light.jpg",
+      "bytes": 1055570,
+      "lines": null,
+      "sha256": "f2f5b22a67e5f07d5e1637dea8492eff3f21a85c6dc1085ae0f0700e96e13f44"
+    },
+    {
+      "path": "docs/publish-investment-reform-20261206/preflight/ai-investment-and-organizational-judgment-1440-dark.jpg",
+      "bytes": 2714339,
+      "lines": null,
+      "sha256": "d1104010ddaad32139c44c43e2d2ba55180291174a7380b58bcc26ddafb2c28d"
+    },
+    {
+      "path": "docs/publish-investment-reform-20261206/preflight/ai-investment-and-organizational-judgment-1440-light.jpg",
+      "bytes": 2651116,
+      "lines": null,
+      "sha256": "ec79883177a7b00b78e0c614aa5b5ea053e5c241b79be98206fb62a2d21bae01"
+    },
+    {
+      "path": "docs/publish-investment-reform-20261206/preflight/ai-investment-and-organizational-judgment-320-dark.jpg",
+      "bytes": 2371420,
+      "lines": null,
+      "sha256": "16ad1a6dc4739f031f46d68222f9f161ac072fe57856b0b42b359009a4f33c43"
+    },
+    {
+      "path": "docs/publish-investment-reform-20261206/preflight/ai-investment-and-organizational-judgment-320-light.jpg",
+      "bytes": 2311075,
+      "lines": null,
+      "sha256": "d79d5e89a2776ab2cac3c09b6c81b17c06824bbf906ae95dd50346d7e9e09e8a"
+    },
+    {
+      "path": "docs/publish-investment-reform-20261206/preflight/ai-investment-and-organizational-judgment-390-dark.jpg",
+      "bytes": 2302473,
+      "lines": null,
+      "sha256": "6ac80bb7310670117d86e4b4538bd1e3414cfe8a0d06f02db2ea76f5d5046210"
+    },
+    {
+      "path": "docs/publish-investment-reform-20261206/preflight/ai-investment-and-organizational-judgment-390-light.jpg",
+      "bytes": 2244031,
+      "lines": null,
+      "sha256": "55392abdbc1e8777d09a9f7994f4c60f523946aa3c2fbc31c9bbe3b1023a6cf2"
+    },
+    {
+      "path": "docs/publish-investment-reform-20261206/preflight/ai-operational-reform-and-strategist-1440-dark.jpg",
+      "bytes": 1933040,
+      "lines": null,
+      "sha256": "ad4118bb15452d7810fb489801ca389c16abc9c2486009531bc8e2490ce362bd"
+    },
+    {
+      "path": "docs/publish-investment-reform-20261206/preflight/ai-operational-reform-and-strategist-1440-light.jpg",
+      "bytes": 1885318,
+      "lines": null,
+      "sha256": "bfc561f180986bc7fd6b54a9ffbcc71d0e0f7b5d0eb0a81c61f0edd92efcb281"
+    },
+    {
+      "path": "docs/publish-investment-reform-20261206/preflight/ai-operational-reform-and-strategist-320-dark.jpg",
+      "bytes": 1618555,
+      "lines": null,
+      "sha256": "4086e82c40ccca9af0d0c3fa10bb827ece4baaafb452283d71f5d90e35ff074c"
+    },
+    {
+      "path": "docs/publish-investment-reform-20261206/preflight/ai-operational-reform-and-strategist-320-light.jpg",
+      "bytes": 1577984,
+      "lines": null,
+      "sha256": "d8558cfebd8d57cbb7d57e5e98ab8af5473b332b305e822b7537e99e770eb7a3"
+    },
+    {
+      "path": "docs/publish-investment-reform-20261206/preflight/ai-operational-reform-and-strategist-390-dark.jpg",
+      "bytes": 1593990,
+      "lines": null,
+      "sha256": "5fc1ec21cdc49a012beb0b2a15fcb7d0c69b8307462879d6412077d5d632d02f"
+    },
+    {
+      "path": "docs/publish-investment-reform-20261206/preflight/ai-operational-reform-and-strategist-390-light.jpg",
+      "bytes": 1553884,
+      "lines": null,
+      "sha256": "bc83106b9a51f844238c1b84fc707bf2e748fb7e4c15fcb3999997ac420ca79e"
+    },
+    {
+      "path": "docs/visual-quality/individual-ledger.json",
+      "bytes": 546019,
+      "lines": 9793,
+      "sha256": "5cce8e22a21e51847d8dcdc29bdedd63914742b4a08cecd747d22b1bc0522df7"
+    },
+    {
+      "path": "docs/visual-quality/inventory.json",
+      "bytes": 1011064,
+      "lines": 7140,
+      "sha256": "2def98310cfefe37a6777c429aa4fc08fbfe332d2ccb7edef913eab6dc2e67e7"
+    },
+    {
+      "path": "public/assets/imported/zenn/30150315b05f79f0.png",
+      "bytes": 1025132,
+      "lines": null,
+      "sha256": "1a7f4f04448d984010d46a8032c501c00bb5b469df9cb439bb9069b06a5d63a2"
+    }
+  ]
+}

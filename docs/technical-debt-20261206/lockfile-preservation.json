@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "removed": [
+    "node_modules/@pagefind/default-ui"
+  ],
+  "otherPackageVersionsAndIntegrityUnchanged": true,
+  "beforePackages": 531,
+  "afterPackages": 530
+}

@@ -1,0 +1,397 @@
+{
+  "method": "5 fresh-context samples per route per revision, alternating revisions, Edge 390x1000 Light, localhost HTTP, no network/CPU throttling, no compression, SW blocked. Lab measurements only; not field CWV or physical devices. Small timings are host noise, not proven improvement.",
+  "rows": [
+    {
+      "phase": "before",
+      "route": "/",
+      "sample": 0,
+      "durationMs": 357.80000001192093,
+      "domContentLoadedMs": 353.6000000089407,
+      "transferBytes": 214497,
+      "dom": 344,
+      "lcp": 552,
+      "cls": 0
+    },
+    {
+      "phase": "after",
+      "route": "/",
+      "sample": 0,
+      "durationMs": 300.79999999701977,
+      "domContentLoadedMs": 295.29999999701977,
+      "transferBytes": 213974,
+      "dom": 344,
+      "lcp": 332,
+      "cls": 0
+    },
+    {
+      "phase": "before",
+      "route": "/",
+      "sample": 1,
+      "durationMs": 283,
+      "domContentLoadedMs": 278.70000000298023,
+      "transferBytes": 214497,
+      "dom": 344,
+      "lcp": 300,
+      "cls": 0
+    },
+    {
+      "phase": "after",
+      "route": "/",
+      "sample": 1,
+      "durationMs": 340.8999999910593,
+      "domContentLoadedMs": 329.5,
+      "transferBytes": 213974,
+      "dom": 344,
+      "lcp": 348,
+      "cls": 0
+    },
+    {
+      "phase": "before",
+      "route": "/",
+      "sample": 2,
+      "durationMs": 300.29999999701977,
+      "domContentLoadedMs": 295.59999999403954,
+      "transferBytes": 214497,
+      "dom": 344,
+      "lcp": 304,
+      "cls": 0
+    },
+    {
+      "phase": "after",
+      "route": "/",
+      "sample": 2,
+      "durationMs": 347.79999999701977,
+      "domContentLoadedMs": 338.20000000298023,
+      "transferBytes": 213974,
+      "dom": 344,
+      "lcp": 348,
+      "cls": 0
+    },
+    {
+      "phase": "before",
+      "route": "/",
+      "sample": 3,
+      "durationMs": 282.90000000596046,
+      "domContentLoadedMs": 273.90000000596046,
+      "transferBytes": 214497,
+      "dom": 344,
+      "lcp": 304,
+      "cls": 0
+    },
+    {
+      "phase": "after",
+      "route": "/",
+      "sample": 3,
+      "durationMs": 336.80000001192093,
+      "domContentLoadedMs": 331.90000000596046,
+      "transferBytes": 213974,
+      "dom": 344,
+      "lcp": 336,
+      "cls": 0
+    },
+    {
+      "phase": "before",
+      "route": "/",
+      "sample": 4,
+      "durationMs": 327.5,
+      "domContentLoadedMs": 318.69999998807907,
+      "transferBytes": 214497,
+      "dom": 344,
+      "lcp": 328,
+      "cls": 0
+    },
+    {
+      "phase": "after",
+      "route": "/",
+      "sample": 4,
+      "durationMs": 295.70000000298023,
+      "domContentLoadedMs": 290.79999999701977,
+      "transferBytes": 213974,
+      "dom": 344,
+      "lcp": 308,
+      "cls": 0
+    },
+    {
+      "phase": "before",
+      "route": "/cases/",
+      "sample": 0,
+      "durationMs": 370.59999999403954,
+      "domContentLoadedMs": 367.5,
+      "transferBytes": 218544,
+      "dom": 377,
+      "lcp": 376,
+      "cls": 0
+    },
+    {
+      "phase": "after",
+      "route": "/cases/",
+      "sample": 0,
+      "durationMs": 388.5,
+      "domContentLoadedMs": 384.6000000089407,
+      "transferBytes": 218021,
+      "dom": 377,
+      "lcp": 392,
+      "cls": 0
+    },
+    {
+      "phase": "before",
+      "route": "/cases/",
+      "sample": 1,
+      "durationMs": 339.70000000298023,
+      "domContentLoadedMs": 336.70000000298023,
+      "transferBytes": 218544,
+      "dom": 377,
+      "lcp": 360,
+      "cls": 0
+    },
+    {
+      "phase": "after",
+      "route": "/cases/",
+      "sample": 1,
+      "durationMs": 385.40000000596046,
+      "domContentLoadedMs": 354.40000000596046,
+      "transferBytes": 218021,
+      "dom": 377,
+      "lcp": 400,
+      "cls": 0
+    },
+    {
+      "phase": "before",
+      "route": "/cases/",
+      "sample": 2,
+      "durationMs": 384.70000000298023,
+      "domContentLoadedMs": 381.3999999910593,
+      "transferBytes": 218544,
+      "dom": 377,
+      "lcp": 388,
+      "cls": 0
+    },
+    {
+      "phase": "after",
+      "route": "/cases/",
+      "sample": 2,
+      "durationMs": 384.5,
+      "domContentLoadedMs": 375.09999999403954,
+      "transferBytes": 218021,
+      "dom": 377,
+      "lcp": 408,
+      "cls": 0
+    },
+    {
+      "phase": "before",
+      "route": "/cases/",
+      "sample": 3,
+      "durationMs": 333.29999999701977,
+      "domContentLoadedMs": 306,
+      "transferBytes": 218544,
+      "dom": 377,
+      "lcp": 348,
+      "cls": 0
+    },
+    {
+      "phase": "after",
+      "route": "/cases/",
+      "sample": 3,
+      "durationMs": 390.20000000298023,
+      "domContentLoadedMs": 379.5,
+      "transferBytes": 218021,
+      "dom": 377,
+      "lcp": 392,
+      "cls": 0
+    },
+    {
+      "phase": "before",
+      "route": "/cases/",
+      "sample": 4,
+      "durationMs": 378.29999999701977,
+      "domContentLoadedMs": 347.3999999910593,
+      "transferBytes": 218544,
+      "dom": 377,
+      "lcp": 392,
+      "cls": 0
+    },
+    {
+      "phase": "after",
+      "route": "/cases/",
+      "sample": 4,
+      "durationMs": 363,
+      "domContentLoadedMs": 359.09999999403954,
+      "transferBytes": 218021,
+      "dom": 377,
+      "lcp": 380,
+      "cls": 0
+    },
+    {
+      "phase": "before",
+      "route": "/reference/glossary/",
+      "sample": 0,
+      "durationMs": 1012.7000000029802,
+      "domContentLoadedMs": 967.1000000089407,
+      "transferBytes": 961454,
+      "dom": 8386,
+      "lcp": 604,
+      "cls": 0
+    },
+    {
+      "phase": "after",
+      "route": "/reference/glossary/",
+      "sample": 0,
+      "durationMs": 1019.7999999970198,
+      "domContentLoadedMs": 989.5,
+      "transferBytes": 962398,
+      "dom": 8386,
+      "lcp": 836,
+      "cls": 0
+    },
+    {
+      "phase": "before",
+      "route": "/reference/glossary/",
+      "sample": 1,
+      "durationMs": 877.6999999880791,
+      "domContentLoadedMs": 861,
+      "transferBytes": 962921,
+      "dom": 8386,
+      "lcp": 788,
+      "cls": 0
+    },
+    {
+      "phase": "after",
+      "route": "/reference/glossary/",
+      "sample": 1,
+      "durationMs": 822.7000000029802,
+      "domContentLoadedMs": 816.2000000029802,
+      "transferBytes": 962398,
+      "dom": 8386,
+      "lcp": 872,
+      "cls": 0
+    },
+    {
+      "phase": "before",
+      "route": "/reference/glossary/",
+      "sample": 2,
+      "durationMs": 830,
+      "domContentLoadedMs": 811.2000000029802,
+      "transferBytes": 962921,
+      "dom": 8386,
+      "lcp": 792,
+      "cls": 0
+    },
+    {
+      "phase": "after",
+      "route": "/reference/glossary/",
+      "sample": 2,
+      "durationMs": 797.1000000089407,
+      "domContentLoadedMs": 776.5,
+      "transferBytes": 962398,
+      "dom": 8386,
+      "lcp": 720,
+      "cls": 0
+    },
+    {
+      "phase": "before",
+      "route": "/reference/glossary/",
+      "sample": 3,
+      "durationMs": 837.7999999970198,
+      "domContentLoadedMs": 824,
+      "transferBytes": 962921,
+      "dom": 8386,
+      "lcp": 888,
+      "cls": 0
+    },
+    {
+      "phase": "after",
+      "route": "/reference/glossary/",
+      "sample": 3,
+      "durationMs": 804.2999999970198,
+      "domContentLoadedMs": 790,
+      "transferBytes": 962398,
+      "dom": 8386,
+      "lcp": 752,
+      "cls": 0
+    },
+    {
+      "phase": "before",
+      "route": "/reference/glossary/",
+      "sample": 4,
+      "durationMs": 892.7999999970198,
+      "domContentLoadedMs": 853.7999999970198,
+      "transferBytes": 962921,
+      "dom": 8386,
+      "lcp": 524,
+      "cls": 0
+    },
+    {
+      "phase": "after",
+      "route": "/reference/glossary/",
+      "sample": 4,
+      "durationMs": 836.7000000029802,
+      "domContentLoadedMs": 828,
+      "transferBytes": 962398,
+      "dom": 8386,
+      "lcp": 880,
+      "cls": 0
+    }
+  ],
+  "summary": [
+    {
+      "route": "/",
+      "phase": "before",
+      "samples": 5,
+      "medianNavigationMs": 300.29999999701977,
+      "maxNavigationMs": 357.80000001192093,
+      "medianLcpMs": 304,
+      "maxCls": 0,
+      "medianTransferBytes": 214497
+    },
+    {
+      "route": "/",
+      "phase": "after",
+      "samples": 5,
+      "medianNavigationMs": 336.80000001192093,
+      "maxNavigationMs": 347.79999999701977,
+      "medianLcpMs": 336,
+      "maxCls": 0,
+      "medianTransferBytes": 213974
+    },
+    {
+      "route": "/cases/",
+      "phase": "before",
+      "samples": 5,
+      "medianNavigationMs": 370.59999999403954,
+      "maxNavigationMs": 384.70000000298023,
+      "medianLcpMs": 376,
+      "maxCls": 0,
+      "medianTransferBytes": 218544
+    },
+    {
+      "route": "/cases/",
+      "phase": "after",
+      "samples": 5,
+      "medianNavigationMs": 385.40000000596046,
+      "maxNavigationMs": 390.20000000298023,
+      "medianLcpMs": 392,
+      "maxCls": 0,
+      "medianTransferBytes": 218021
+    },
+    {
+      "route": "/reference/glossary/",
+      "phase": "before",
+      "samples": 5,
+      "medianNavigationMs": 877.6999999880791,
+      "maxNavigationMs": 1012.7000000029802,
+      "medianLcpMs": 788,
+      "maxCls": 0,
+      "medianTransferBytes": 962921
+    },
+    {
+      "route": "/reference/glossary/",
+      "phase": "after",
+      "samples": 5,
+      "medianNavigationMs": 822.7000000029802,
+      "maxNavigationMs": 1019.7999999970198,
+      "medianLcpMs": 836,
+      "maxCls": 0,
+      "medianTransferBytes": 962398
+    }
+  ]
+}

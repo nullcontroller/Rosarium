@@ -1,0 +1,8 @@
+{
+  "base": "fca1a072566dc5e1cc30713486d92832b323edf3",
+  "implementation": "230d4c2761097401ee16756a6882bf9b7e566500",
+  "branch": "codex/technical-debt-cleanup-20261206",
+  "production": false,
+  "review": "awaiting independent review and author publication approval",
+  "staging": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/technical-debt-cleanup-20261206-r1/"
+}

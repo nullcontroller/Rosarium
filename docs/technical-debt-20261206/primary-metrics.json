@@ -1,0 +1,165 @@
+{
+  "before": {
+    "files": 1860,
+    "bytes": 141323463,
+    "groups": {
+      ".gitattributes": {
+        "files": 1,
+        "bytes": 110,
+        "lines": 0
+      },
+      ".github": {
+        "files": 4,
+        "bytes": 9614,
+        "lines": 229
+      },
+      ".gitignore": {
+        "files": 1,
+        "bytes": 81,
+        "lines": 0
+      },
+      "AGENTS.md": {
+        "files": 1,
+        "bytes": 4106,
+        "lines": 39
+      },
+      "README.md": {
+        "files": 1,
+        "bytes": 3756,
+        "lines": 59
+      },
+      "astro.config.mjs": {
+        "files": 1,
+        "bytes": 969,
+        "lines": 27
+      },
+      "brand": {
+        "files": 10,
+        "bytes": 1336851,
+        "lines": 60
+      },
+      "docs": {
+        "files": 874,
+        "bytes": 130211450,
+        "lines": 152105
+      },
+      "migration": {
+        "files": 28,
+        "bytes": 266179,
+        "lines": 6223
+      },
+      "package-lock.json": {
+        "files": 1,
+        "bytes": 287681,
+        "lines": 7752
+      },
+      "package.json": {
+        "files": 1,
+        "bytes": 2154,
+        "lines": 39
+      },
+      "public": {
+        "files": 444,
+        "bytes": 5352635,
+        "lines": 51
+      },
+      "scripts": {
+        "files": 182,
+        "bytes": 903841,
+        "lines": 12953
+      },
+      "src": {
+        "files": 310,
+        "bytes": 2943834,
+        "lines": 60345
+      },
+      "tsconfig.json": {
+        "files": 1,
+        "bytes": 202,
+        "lines": 9
+      }
+    }
+  },
+  "after": {
+    "files": 1862,
+    "bytes": 141316620,
+    "groups": {
+      ".gitattributes": {
+        "files": 1,
+        "bytes": 110,
+        "lines": 0
+      },
+      ".github": {
+        "files": 4,
+        "bytes": 9614,
+        "lines": 229
+      },
+      ".gitignore": {
+        "files": 1,
+        "bytes": 81,
+        "lines": 0
+      },
+      "AGENTS.md": {
+        "files": 1,
+        "bytes": 4106,
+        "lines": 39
+      },
+      "README.md": {
+        "files": 1,
+        "bytes": 3162,
+        "lines": 54
+      },
+      "astro.config.mjs": {
+        "files": 1,
+        "bytes": 969,
+        "lines": 27
+      },
+      "brand": {
+        "files": 10,
+        "bytes": 1336851,
+        "lines": 60
+      },
+      "docs": {
+        "files": 875,
+        "bytes": 130213761,
+        "lines": 152129
+      },
+      "migration": {
+        "files": 28,
+        "bytes": 266179,
+        "lines": 6223
+      },
+      "package-lock.json": {
+        "files": 1,
+        "bytes": 279579,
+        "lines": 7745
+      },
+      "package.json": {
+        "files": 1,
+        "bytes": 2078,
+        "lines": 38
+      },
+      "public": {
+        "files": 444,
+        "bytes": 5352635,
+        "lines": 51
+      },
+      "scripts": {
+        "files": 184,
+        "bytes": 904451,
+        "lines": 12965
+      },
+      "src": {
+        "files": 309,
+        "bytes": 2942842,
+        "lines": 60302
+      },
+      "tsconfig.json": {
+        "files": 1,
+        "bytes": 202,
+        "lines": 9
+      }
+    }
+  },
+  "scope": "Tracked product, maintained docs and historical evidence excluding this new review package. New review package size is intentionally reported separately; no historical evidence deleted."
+}

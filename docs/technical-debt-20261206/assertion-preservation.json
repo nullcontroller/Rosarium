@@ -1,0 +1,82 @@
+[
+  {
+    "file": "scripts/verify-accessibility.mjs",
+    "assertions": 12,
+    "preserved": true
+  },
+  {
+    "file": "scripts/verify-analytics.mjs",
+    "assertions": 27,
+    "preserved": true
+  },
+  {
+    "file": "scripts/verify-breadcrumbs.mjs",
+    "assertions": 23,
+    "preserved": true
+  },
+  {
+    "file": "scripts/verify-client-id.mjs",
+    "assertions": 13,
+    "preserved": true
+  },
+  {
+    "file": "scripts/verify-design-studies-build.mjs",
+    "assertions": 46,
+    "preserved": true
+  },
+  {
+    "file": "scripts/verify-domain-classification.mjs",
+    "assertions": 8,
+    "preserved": true
+  },
+  {
+    "file": "scripts/verify-index.mjs",
+    "assertions": 38,
+    "preserved": true
+  },
+  {
+    "file": "scripts/verify-last-updated.mjs",
+    "assertions": 20,
+    "preserved": true
+  },
+  {
+    "file": "scripts/verify-links.mjs",
+    "assertions": 7,
+    "preserved": true
+  },
+  {
+    "file": "scripts/verify-performance-budget.mjs",
+    "assertions": 7,
+    "preserved": true
+  },
+  {
+    "file": "scripts/verify-prose-layout.mjs",
+    "assertions": 2,
+    "preserved": true
+  },
+  {
+    "file": "scripts/verify-public-site.mjs",
+    "assertions": 35,
+    "preserved": true
+  },
+  {
+    "file": "scripts/verify-reader-sitemap.mjs",
+    "assertions": 27,
+    "preserved": true
+  },
+  {
+    "file": "scripts/verify-review-targets.mjs",
+    "assertions": 14,
+    "preserved": true
+  },
+  {
+    "file": "scripts/verify-seo.mjs",
+    "assertions": 66,
+    "preserved": true
+  },
+  {
+    "file": "scripts/verify-toc.mjs",
+    "assertions": 15,
+    "preserved": true
+  }
+]

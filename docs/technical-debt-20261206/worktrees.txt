@@ -1,0 +1,195 @@
+worktree D:/50.GitHub/50.Rosarium/Rosarium
+HEAD 4439b78ce36da0d00b5446a221dedfb2070a4eff
+branch refs/heads/codex/site-quality-maintenance-review
+
+worktree D:/50.GitHub/50.Rosarium/analytics-audit-20261126
+HEAD e63632633ba01897afe4d137ddd37c0f829e53ac
+branch refs/heads/codex/analytics-contamination-20261126
+
+worktree D:/50.GitHub/50.Rosarium/approved-release-candidate-20261204
+HEAD c86afe9d7e76447e7e379b2fb85241571dbb68d8
+branch refs/heads/codex/approved-release-candidate-20261204
+
+worktree D:/50.GitHub/50.Rosarium/backlog-ui-review-20261202
+HEAD fee37ff1142140f82816cd207e35bf9ab24049c7
+detached
+
+worktree D:/50.GitHub/50.Rosarium/case-card-links-20261204
+HEAD 8bbaeca3d914d53b9e3db9201a228365c68d6fe7
+branch refs/heads/codex/search-strategy-phase2-20261205
+
+worktree D:/50.GitHub/50.Rosarium/content-integration-design-20261204
+HEAD 64f711c2e9e1f402f71c0cf78436900f61185887
+branch refs/heads/codex/content-integration-design-20261204
+
+worktree D:/50.GitHub/50.Rosarium/date-audit-20261125
+HEAD 170c734a939c7f9736cdc517c92b45fab4479f45
+branch refs/heads/codex/multi-software-investigation-book
+
+worktree D:/50.GitHub/50.Rosarium/date-baseline-82868f2
+HEAD 82868f20fe504c19d7ba5bf0df1a4fafb9bd5f38
+detached
+
+worktree D:/50.GitHub/50.Rosarium/domain-classification-audit-20261204
+HEAD c86afe9d7e76447e7e379b2fb85241571dbb68d8
+branch refs/heads/codex/domain-classification-audit-20261204
+
+worktree D:/50.GitHub/50.Rosarium/editorial-integration-all-20261203
+HEAD 4387eae701921f41cc55e3e293960ae4ab637ceb
+branch refs/heads/codex/editorial-integration-all-20261203
+
+worktree D:/50.GitHub/50.Rosarium/home-production-20261126
+HEAD 647b89f2f020168e37dbd99179bcae2bb676f4e0
+branch refs/heads/codex/specification-release-20261126
+
+worktree D:/50.GitHub/50.Rosarium/math-phase-four-20261126
+HEAD 8144956e6889fd8569fd193fc60ff1b8674d9516
+branch refs/heads/codex/reference-final-20261202
+
+worktree D:/50.GitHub/50.Rosarium/math-phase-three-20261126
+HEAD e8e1c1111e6b6c8d82a749c26eec36c3b2ddee47
+branch refs/heads/codex/ai-math-phase-three-r2-20261126
+
+worktree D:/50.GitHub/50.Rosarium/math-two-three-release-20261126
+HEAD 838b5a321481d3638f3c2cc3f3fff9cd0e0ac240
+branch refs/heads/codex/math-two-three-release-review-20261126
+
+worktree D:/50.GitHub/50.Rosarium/nfr-baseline-20261202
+HEAD fee37ff1142140f82816cd207e35bf9ab24049c7
+detached
+
+worktree D:/50.GitHub/50.Rosarium/overnight-audits-20261202
+HEAD 828985cbbc1a44bdfa6eae5d6d16144f8989484c
+branch refs/heads/codex/overnight-audits-20261202
+
+worktree D:/50.GitHub/50.Rosarium/pending-requests-20261202
+HEAD df56e8edd961463e9f78859217f928e7263e4a5d
+branch refs/heads/codex/pending-requests-20261202
+
+worktree D:/50.GitHub/50.Rosarium/publication-book-20261126
+HEAD dbcf4909ccc6509e5e7aac8ea128281d9a229fec
+branch refs/heads/codex/career-cognitive-load-20261126
+
+worktree D:/50.GitHub/50.Rosarium/publication-spec-20261125
+HEAD 9a515a2dc406c96338cd1e5a40c036f0438e59a4
+branch refs/heads/codex/publication-spec-20261125
+
+worktree D:/50.GitHub/50.Rosarium/quality-audit-20261125
+HEAD 1ce120427079f2b33a228216f2c2a45cf1c09696
+branch refs/heads/codex/content-quality-audit-20261125
+
+worktree D:/50.GitHub/50.Rosarium/quality-publication
+HEAD d5b6626179c5e4147d00d460c8e579561ba54663
+branch refs/heads/codex/site-quality-publication
+
+worktree D:/50.GitHub/50.Rosarium/reference-before-20261202
+HEAD e77188cc9aa6cf1eb3f7f4d6b52772559fe03cd6
+detached
+
+worktree D:/50.GitHub/50.Rosarium/reference-dependencies-20261202
+HEAD a4c6dff86358a15c91f168b5e85c783a925295e2
+branch refs/heads/codex/reference-dependencies-20261202
+
+worktree D:/50.GitHub/50.Rosarium/reference-integrated-check-20261202
+HEAD 821ee5c5ef915ce9319c6fd6d20faee4357cbb61
+branch refs/heads/codex/reference-integrated-check-20261202
+
+worktree D:/50.GitHub/50.Rosarium/reference-katex-20261202
+HEAD bc5acaef809e79ded4a97b2e6ab383b6cc7dfeab
+branch refs/heads/codex/reference-katex-trial-20261202
+
+worktree D:/50.GitHub/50.Rosarium/release-reservation
+HEAD fdc63ce00f0ef58553dc107069611994db38a2ec
+branch refs/heads/codex/ai-essence-release-scheduler
+
+worktree D:/50.GitHub/50.Rosarium/release-scheduler
+HEAD b179ee4fec218f43e7261fd179f65ad78d62d515
+branch refs/heads/codex/publish-ai-essence-20261125
+
+worktree D:/50.GitHub/50.Rosarium/retirement-integration-20261126
+HEAD ae60dd2448f5b3c04e4c92a0729512daeca16e0e
+branch refs/heads/codex/ai-math-explanation-redesign-20261126
+
+worktree D:/50.GitHub/50.Rosarium/review-artifacts/editorial-integration-all-20261203/reproduction-4387eae
+HEAD 4387eae701921f41cc55e3e293960ae4ab637ceb
+detached
+
+worktree D:/50.GitHub/50.Rosarium/sitemap-navigation-20261129
+HEAD 0e38e2e12ab1253e1e220c333ee08c263340dcd2
+branch refs/heads/codex/sitemap-navigation-20261129
+
+worktree D:/50.GitHub/50.Rosarium/spec-reference-review
+HEAD 170c734a939c7f9736cdc517c92b45fab4479f45
+branch refs/heads/codex/specification-reference-review
+
+worktree D:/50.GitHub/50.Rosarium/specification-reference-review-20261125
+HEAD eb6fe4f3e6e234fb9a0240452576c961956c4171
+branch refs/heads/codex/specification-reference-review-20261125
+
+worktree D:/50.GitHub/50.Rosarium/standalone-integration-review-20261204
+HEAD 66073b7037c42df37c8d4ce6eb3c91444066661d
+branch refs/heads/codex/standalone-integration-review-20261204
+
+worktree D:/50.GitHub/50.Rosarium/visual-editorial-revision-20261203
+HEAD 8dbd326c980ae4c703aa294d0c5f056ce702f3c9
+branch refs/heads/codex/visual-editorial-revision-20261203
+
+worktree D:/50.GitHub/50.Rosarium/visual-enrichment-20261203
+HEAD 4991ed328cd40da20d6b34dda0e2e98c6f113fb1
+branch refs/heads/codex/visual-enrichment-20261203
+
+worktree D:/50.GitHub/50.Rosarium/visual-enrichment-implementation-20261203
+HEAD a553f4d4c2f763e04f33d4c805ec50d4880dd524
+branch refs/heads/codex/visual-enrichment-implementation-20261203
+
+worktree D:/50.GitHub/50.Rosarium/visual-enrichment-production-20261203
+HEAD b5a4f9cd19f91c499cd917ca88fd589c2f5e1043
+branch refs/heads/codex/visual-enrichment-production-20261203
+
+worktree D:/50.GitHub/50.Rosarium/visual-quality-20261203
+HEAD 64f711c2e9e1f402f71c0cf78436900f61185887
+branch refs/heads/codex/visual-quality-20261203
+
+worktree D:/99.Codexdata/.codex/worktrees/rosarium-garden-notes-reader-history-20261206/Rosarium
+HEAD 89ae872706bb02d94d16f89cb042ce4a547bc27f
+branch refs/heads/codex/garden-notes-reader-history-20261206
+
+worktree D:/99.Codexdata/.codex/worktrees/rosarium-investment-reform-integration-20261206/Rosarium
+HEAD be7b5f2dea0dfe6c7ad3b1e5b0f56f4ebac61cd2
+branch refs/heads/codex/investment-reform-integration-20261206
+
+worktree D:/99.Codexdata/.codex/worktrees/rosarium-it-investment-20261206/Rosarium
+HEAD 045fd3dfd04decedf91b7e7c10c553930db4b797
+branch refs/heads/codex/it-investment-judgment-20261206
+
+worktree D:/99.Codexdata/.codex/worktrees/rosarium-it-investment-book-20261206/Rosarium
+HEAD 160db155436f116b1a8eb09b26c4b19fc4666941
+branch refs/heads/codex/it-investment-book-20261206
+
+worktree D:/99.Codexdata/.codex/worktrees/rosarium-it-investment-book-public-qa-20261206/Rosarium
+HEAD dc0d85b4630235018d44bb9377ba6071db49f30f
+detached
+
+worktree D:/99.Codexdata/.codex/worktrees/rosarium-operational-reform-20261206/Rosarium
+HEAD e3dfdddc745478a5d7c744b449aea73f966991e7
+branch refs/heads/codex/operational-reform-strategist-20261206
+
+worktree D:/99.Codexdata/.codex/worktrees/rosarium-publish-investment-reform-20261206/Rosarium
+HEAD 5a7bc9be870cb5ef1c9ee1587fa55a38c0e6d976
+branch refs/heads/codex/publish-investment-and-reform-20261206
+
+worktree D:/99.Codexdata/.codex/worktrees/rosarium-publish-it-investment-book-20261206/Rosarium
+HEAD fa5a2005f0b0ec42dc3dc3bb70c4bdbd722c1b53
+branch refs/heads/codex/publish-it-investment-book-20261206
+
+worktree D:/99.Codexdata/.codex/worktrees/rosarium-search-phase3-20261205/Rosarium
+HEAD b06e6185bcbdde7e32c2000ff8fe7830b04b6101
+branch refs/heads/codex/search-strategy-phase3-20261205
+
+worktree D:/99.Codexdata/.codex/worktrees/rosarium-search-phase3-production-20261205/Rosarium
+HEAD fba44342e56742cf424fa130f619e5836880b52d
+branch refs/heads/codex/search-strategy-phase3-production-20261205
+
+worktree D:/99.Codexdata/.codex/worktrees/rosarium-technical-debt-20261206/Rosarium
+HEAD fca1a072566dc5e1cc30713486d92832b323edf3
+branch refs/heads/codex/technical-debt-cleanup-20261206

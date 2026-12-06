@@ -1,0 +1,310 @@
+[
+  {
+    "file": "src/components/ActionLink.astro",
+    "refs": []
+  },
+  {
+    "file": "src/components/ArchiveList.astro",
+    "refs": [
+      "scripts/verify-math-phase-three-build.mjs",
+      "src/pages/retired.astro"
+    ]
+  },
+  {
+    "file": "src/components/BookmarkOpen.astro",
+    "refs": [
+      "src/layouts/Site.astro"
+    ]
+  },
+  {
+    "file": "src/components/BookmarkPanel.astro",
+    "refs": [
+      "src/layouts/Site.astro"
+    ]
+  },
+  {
+    "file": "src/components/BookmarkToggle.astro",
+    "refs": [
+      "src/pages/[...id].astro"
+    ]
+  },
+  {
+    "file": "src/components/Breadcrumbs.astro",
+    "refs": [
+      "src/layouts/Site.astro"
+    ]
+  },
+  {
+    "file": "src/components/CareerPage.astro",
+    "refs": [
+      "src/pages/career.astro"
+    ]
+  },
+  {
+    "file": "src/components/Case.astro",
+    "refs": [
+      "src/components/MarkdownBody.astro"
+    ]
+  },
+  {
+    "file": "src/components/ContentHistory.astro",
+    "refs": [
+      "src/pages/[...id].astro"
+    ]
+  },
+  {
+    "file": "src/components/ContentIndex.astro",
+    "refs": [
+      "src/pages/reference.astro"
+    ]
+  },
+  {
+    "file": "src/components/ContentLink.astro",
+    "refs": [
+      "src/components/ContentIndex.astro",
+      "src/pages/[...id].astro",
+      "src/pages/dx.astro",
+      "src/pages/planning.astro",
+      "src/pages/system-design.astro"
+    ]
+  },
+  {
+    "file": "src/components/Decision.astro",
+    "refs": [
+      "src/components/MarkdownBody.astro"
+    ]
+  },
+  {
+    "file": "src/components/DesignArea.astro",
+    "refs": [
+      "src/components/ContentLink.astro",
+      "src/pages/[...id].astro"
+    ]
+  },
+  {
+    "file": "src/components/DesignStudiesGateway.astro",
+    "refs": [
+      "src/pages/cases.astro"
+    ]
+  },
+  {
+    "file": "src/components/DesignStudiesList.astro",
+    "refs": [
+      "src/pages/[...id].astro"
+    ]
+  },
+  {
+    "file": "src/components/DiagramOperationGuide.astro",
+    "refs": [
+      "src/components/InteractiveCaseDiagram.astro"
+    ]
+  },
+  {
+    "file": "src/components/Evidence.astro",
+    "refs": [
+      "src/components/MarkdownBody.astro"
+    ]
+  },
+  {
+    "file": "src/components/GlobalSearch.astro",
+    "refs": [
+      "src/layouts/Site.astro"
+    ]
+  },
+  {
+    "file": "src/components/GoogleAnalytics.astro",
+    "refs": [
+      "scripts/analytics.test.mjs",
+      "scripts/browser-analytics.mjs",
+      "scripts/editorial-preservation.mjs",
+      "scripts/verify-analytics.mjs",
+      "scripts/verify-client-id.mjs",
+      "scripts/verify-math-two-three-release.mjs",
+      "scripts/visual-quality-preservation-r17.mjs",
+      "scripts/visual-quality-preservation-r23.mjs",
+      "scripts/visual-quality-preservation-r24.mjs",
+      "scripts/visual-quality-preservation-r25.mjs",
+      "scripts/visual-quality-preservation-r26.mjs",
+      "scripts/visual-quality-preservation.mjs",
+      "src/layouts/Site.astro",
+      "src/pages/tools/client-id.astro"
+    ]
+  },
+  {
+    "file": "src/components/GrowthEntry.astro",
+    "refs": [
+      "scripts/new-publications.test.mjs",
+      "src/pages/garden-notes.astro",
+      "src/pages/index.astro"
+    ]
+  },
+  {
+    "file": "src/components/Icon.astro",
+    "refs": [
+      "src/components/ActionLink.astro",
+      "src/components/ArchiveList.astro",
+      "src/components/CareerPage.astro",
+      "src/components/ContentLink.astro",
+      "src/components/GlobalSearch.astro",
+      "src/components/GrowthEntry.astro",
+      "src/components/LifecycleNote.astro",
+      "src/components/NavIcon.astro",
+      "src/components/PageHeader.astro",
+      "src/components/PublicationLink.astro",
+      "src/components/SectionHeading.astro",
+      "src/layouts/Site.astro",
+      "src/pages/[...id].astro",
+      "src/pages/index.astro",
+      "src/pages/retired.astro",
+      "src/pages/sitemap.astro"
+    ]
+  },
+  {
+    "file": "src/components/InteractiveCaseDiagram.astro",
+    "refs": [
+      "src/components/MarkdownBody.astro"
+    ]
+  },
+  {
+    "file": "src/components/InteractiveSupportDxDiagram.astro",
+    "refs": [
+      "src/components/MarkdownBody.astro"
+    ]
+  },
+  {
+    "file": "src/components/LifecycleNote.astro",
+    "refs": [
+      "src/pages/[...id].astro"
+    ]
+  },
+  {
+    "file": "src/components/MarkdownBody.astro",
+    "refs": [
+      "src/components/CareerPage.astro",
+      "src/pages/[...id].astro"
+    ]
+  },
+  {
+    "file": "src/components/NavIcon.astro",
+    "refs": [
+      "src/layouts/Site.astro",
+      "src/pages/index.astro",
+      "src/pages/sitemap.astro"
+    ]
+  },
+  {
+    "file": "src/components/Note.astro",
+    "refs": [
+      "src/components/MarkdownBody.astro",
+      "src/pages/[...id].astro"
+    ]
+  },
+  {
+    "file": "src/components/PageHeader.astro",
+    "refs": [
+      "src/pages/404.astro",
+      "src/pages/about.astro",
+      "src/pages/ai.astro",
+      "src/pages/cases.astro",
+      "src/pages/dx.astro",
+      "src/pages/garden-notes.astro",
+      "src/pages/index.astro",
+      "src/pages/planning.astro",
+      "src/pages/reference.astro",
+      "src/pages/retired.astro",
+      "src/pages/sitemap.astro",
+      "src/pages/system-design.astro",
+      "src/pages/tools/client-id.astro"
+    ]
+  },
+  {
+    "file": "src/components/Principle.astro",
+    "refs": [
+      "src/components/MarkdownBody.astro"
+    ]
+  },
+  {
+    "file": "src/components/PublicationLink.astro",
+    "refs": [
+      "src/components/SeriesIndex.astro"
+    ]
+  },
+  {
+    "file": "src/components/PwaStatus.astro",
+    "refs": [
+      "scripts/pwa-environment.test.mjs",
+      "scripts/pwa.test.mjs",
+      "src/layouts/Site.astro"
+    ]
+  },
+  {
+    "file": "src/components/ReferencePanel.astro",
+    "refs": [
+      "src/layouts/Site.astro"
+    ]
+  },
+  {
+    "file": "src/components/ReferenceSearch.astro",
+    "refs": [
+      "src/components/ReferencePanel.astro",
+      "src/pages/[...id].astro",
+      "src/pages/reference.astro"
+    ]
+  },
+  {
+    "file": "src/components/Responsibility.astro",
+    "refs": [
+      "src/components/MarkdownBody.astro"
+    ]
+  },
+  {
+    "file": "src/components/RightSidebarControls.astro",
+    "refs": [
+      "src/layouts/Site.astro"
+    ]
+  },
+  {
+    "file": "src/components/Risk.astro",
+    "refs": [
+      "src/components/MarkdownBody.astro"
+    ]
+  },
+  {
+    "file": "src/components/SectionHeading.astro",
+    "refs": [
+      "src/pages/index.astro"
+    ]
+  },
+  {
+    "file": "src/components/SectionVisual.astro",
+    "refs": [
+      "scripts/archive-editorial-unreferenced-bitmaps.mjs"
+    ]
+  },
+  {
+    "file": "src/components/SemanticBlock.astro",
+    "refs": [
+      "src/components/Case.astro",
+      "src/components/Decision.astro",
+      "src/components/Evidence.astro",
+      "src/components/Note.astro",
+      "src/components/Principle.astro",
+      "src/components/Responsibility.astro",
+      "src/components/Risk.astro"
+    ]
+  },
+  {
+    "file": "src/components/SeriesIndex.astro",
+    "refs": [
+      "src/pages/cases.astro",
+      "src/pages/dx.astro"
+    ]
+  },
+  {
+    "file": "src/components/SpecificationReviewFlow.astro",
+    "refs": [
+      "scripts/specification-reference.test.mjs",
+      "src/components/MarkdownBody.astro"
+    ]
+  }
+]

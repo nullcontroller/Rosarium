@@ -1,0 +1,9 @@
+{
+  "url": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/technical-debt-cleanup-20261206-r1/",
+  "homeLocal": "http://127.0.0.1:5273/reviews/technical-debt-cleanup-20261206-r1/",
+  "htmlPages": 221,
+  "source": "dist-review",
+  "production": false,
+  "existingReviewPathsPreserved": true,
+  "limitations": "Search/bookmark code retains shared-root public-only index/catalogue URLs; internal page links and assets are isolated. PWA staging origin is 8450 so no automatic SW registration at 8451."
+}

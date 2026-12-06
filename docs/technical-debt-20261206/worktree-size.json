@@ -1,0 +1,8 @@
+{
+  "after": {
+    "files": 21329,
+    "bytes": 515249688,
+    "symlinksExcluded": 1
+  },
+  "scope": "Physical checkout files excluding shared .git and root node_modules junction; includes baseline/build/review outputs and isolated dependency install. Before clean-checkout tracked bytes are in before-metrics.json; no equivalent pre-install physical snapshot was measured, so no physical disk savings claim."
+}

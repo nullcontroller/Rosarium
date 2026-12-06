@@ -1,0 +1,247 @@
+[
+  {
+    "worktree": "D:/50.GitHub/50.Rosarium/Rosarium",
+    "trackedStatus": "M docs/authoring-guide.md\n M docs/content-history-policy.md\n M docs/content-lifecycle.md\n M docs/content-maintenance.md\n M docs/content-modernization-report.md\n M docs/toc-audit.md\n M package.json\n M scripts/build-review.mjs\n M scripts/content-history.test.mjs\n M scripts/page-contents.test.mjs\n M scripts/recent-growth.test.mjs\n M scripts/verify-content-health.mjs\n M scripts/verify-design-studies-build.mjs\n M scripts/verify-index.mjs\n M scripts/verify-review-build.mjs\n M scripts/verify-seo.mjs\n M src/components/CareerPage.astro\n M src/components/ContentLink.astro\n M src/components/GoogleAnalytics.astro\n M src/components/GrowthEntry.astro\n M src/components/MarkdownBody.astro\n M src/components/PublicationLink.astro\n M src/content/career/overview.md\n M src/content/cases/specification-debt-review.md\n M src/data/recent-growth.ts\n M src/layouts/Site.astro\n M src/lib/page-contents.mjs\n M src/lib/site.ts\n M src/pages/[...id].astro\n M src/pages/about.astro\n M src/pages/ai-design/[topic].astro\n M src/pages/dx/[category].astro\n M src/pages/garden-notes.astro\n M src/pages/index.astro\n M src/pages/retired.astro\n M src/pages/retired/[lifecycle].astro",
+    "note": "snapshot only; no changes made"
+  },
+  {
+    "worktree": "D:/50.GitHub/50.Rosarium/analytics-audit-20261126",
+    "trackedStatus": "clean",
+    "note": "snapshot only; no changes made"
+  },
+  {
+    "worktree": "D:/50.GitHub/50.Rosarium/approved-release-candidate-20261204",
+    "trackedStatus": "clean",
+    "note": "snapshot only; no changes made"
+  },
+  {
+    "worktree": "D:/50.GitHub/50.Rosarium/backlog-ui-review-20261202",
+    "trackedStatus": "M docs/toc-audit.md\n M scripts/review-targets.json\n M src/components/SeriesIndex.astro\n M src/pages/about.astro\n M src/pages/cases.astro",
+    "note": "snapshot only; no changes made"
+  },
+  {
+    "worktree": "D:/50.GitHub/50.Rosarium/case-card-links-20261204",
+    "trackedStatus": "clean",
+    "note": "snapshot only; no changes made"
+  },
+  {
+    "worktree": "D:/50.GitHub/50.Rosarium/content-integration-design-20261204",
+    "trackedStatus": "clean",
+    "note": "snapshot only; no changes made"
+  },
+  {
+    "worktree": "D:/50.GitHub/50.Rosarium/date-audit-20261125",
+    "trackedStatus": "M docs/content-modernization-report.md\n M docs/toc-audit.md\n M scripts/planning.test.mjs\n M scripts/recent-growth.test.mjs\n M scripts/review-targets.json\n M scripts/site-quality.test.mjs\n M scripts/technical-investigation.test.mjs\n M scripts/verify-content-health.mjs\n M scripts/verify-index.mjs\n M src/components/GrowthEntry.astro\n M src/content/career/overview.md\n M src/content/cases/ai-technical-investigation.md\n M src/content/cases/ai-technical-investigation/background.md\n M src/content/cases/ai-technical-investigation/crash-resolution.md\n M src/content/cases/ai-technical-investigation/initial-investigation.md\n M src/content/cases/ai-technical-investigation/investigation-principles.md\n M src/content/cases/ai-technical-investigation/memory-leak-investigation.md\n M src/content/cases/ai-technical-investigation/shared-library-investigation.md\n M src/data/knowledge-domains.mjs\n M src/data/recent-growth.ts\n M src/lib/navigation.ts\n M src/lib/site.ts",
+    "note": "snapshot only; no changes made"
+  },
+  {
+    "worktree": "D:/50.GitHub/50.Rosarium/date-baseline-82868f2",
+    "trackedStatus": "clean",
+    "note": "snapshot only; no changes made"
+  },
+  {
+    "worktree": "D:/50.GitHub/50.Rosarium/domain-classification-audit-20261204",
+    "trackedStatus": "M docs/knowledge-domains.md\n M scripts/ai-design.test.mjs\n M scripts/knowledge-domains.test.mjs\n M src/components/CareerPage.astro\n M src/content/career/overview.md\n M src/data/knowledge-domains.mjs\n M src/data/recent-growth.ts\n M src/lib/dx.ts",
+    "note": "snapshot only; no changes made"
+  },
+  {
+    "worktree": "D:/50.GitHub/50.Rosarium/editorial-integration-all-20261203",
+    "trackedStatus": "clean",
+    "note": "snapshot only; no changes made"
+  },
+  {
+    "worktree": "D:/50.GitHub/50.Rosarium/home-production-20261126",
+    "trackedStatus": "clean",
+    "note": "snapshot only; no changes made"
+  },
+  {
+    "worktree": "D:/50.GitHub/50.Rosarium/math-phase-four-20261126",
+    "trackedStatus": "clean",
+    "note": "snapshot only; no changes made"
+  },
+  {
+    "worktree": "D:/50.GitHub/50.Rosarium/math-phase-three-20261126",
+    "trackedStatus": "clean",
+    "note": "snapshot only; no changes made"
+  },
+  {
+    "worktree": "D:/50.GitHub/50.Rosarium/math-two-three-release-20261126",
+    "trackedStatus": "clean",
+    "note": "snapshot only; no changes made"
+  },
+  {
+    "worktree": "D:/50.GitHub/50.Rosarium/nfr-baseline-20261202",
+    "trackedStatus": "M docs/toc-audit.md",
+    "note": "snapshot only; no changes made"
+  },
+  {
+    "worktree": "D:/50.GitHub/50.Rosarium/overnight-audits-20261202",
+    "trackedStatus": "clean",
+    "note": "snapshot only; no changes made"
+  },
+  {
+    "worktree": "D:/50.GitHub/50.Rosarium/pending-requests-20261202",
+    "trackedStatus": "clean",
+    "note": "snapshot only; no changes made"
+  },
+  {
+    "worktree": "D:/50.GitHub/50.Rosarium/publication-book-20261126",
+    "trackedStatus": "clean",
+    "note": "snapshot only; no changes made"
+  },
+  {
+    "worktree": "D:/50.GitHub/50.Rosarium/publication-spec-20261125",
+    "trackedStatus": "clean",
+    "note": "snapshot only; no changes made"
+  },
+  {
+    "worktree": "D:/50.GitHub/50.Rosarium/quality-audit-20261125",
+    "trackedStatus": "clean",
+    "note": "snapshot only; no changes made"
+  },
+  {
+    "worktree": "D:/50.GitHub/50.Rosarium/quality-publication",
+    "trackedStatus": "clean",
+    "note": "snapshot only; no changes made"
+  },
+  {
+    "worktree": "D:/50.GitHub/50.Rosarium/reference-before-20261202",
+    "trackedStatus": "clean",
+    "note": "snapshot only; no changes made"
+  },
+  {
+    "worktree": "D:/50.GitHub/50.Rosarium/reference-dependencies-20261202",
+    "trackedStatus": "clean",
+    "note": "snapshot only; no changes made"
+  },
+  {
+    "worktree": "D:/50.GitHub/50.Rosarium/reference-integrated-check-20261202",
+    "trackedStatus": "clean",
+    "note": "snapshot only; no changes made"
+  },
+  {
+    "worktree": "D:/50.GitHub/50.Rosarium/reference-katex-20261202",
+    "trackedStatus": "clean",
+    "note": "snapshot only; no changes made"
+  },
+  {
+    "worktree": "D:/50.GitHub/50.Rosarium/release-reservation",
+    "trackedStatus": "clean",
+    "note": "snapshot only; no changes made"
+  },
+  {
+    "worktree": "D:/50.GitHub/50.Rosarium/release-scheduler",
+    "trackedStatus": "clean",
+    "note": "snapshot only; no changes made"
+  },
+  {
+    "worktree": "D:/50.GitHub/50.Rosarium/retirement-integration-20261126",
+    "trackedStatus": "clean",
+    "note": "snapshot only; no changes made"
+  },
+  {
+    "worktree": "D:/50.GitHub/50.Rosarium/review-artifacts/editorial-integration-all-20261203/reproduction-4387eae",
+    "trackedStatus": "clean",
+    "note": "snapshot only; no changes made"
+  },
+  {
+    "worktree": "D:/50.GitHub/50.Rosarium/sitemap-navigation-20261129",
+    "trackedStatus": "clean",
+    "note": "snapshot only; no changes made"
+  },
+  {
+    "worktree": "D:/50.GitHub/50.Rosarium/spec-reference-review",
+    "trackedStatus": "M docs/toc-audit.md\n M scripts/recent-growth.test.mjs\n M scripts/review-targets.json\n M src/content/career/overview.md\n M src/content/cases/specification-debt-review.md\n M src/data/case-diagrams.ts\n M src/data/recent-growth.ts",
+    "note": "snapshot only; no changes made"
+  },
+  {
+    "worktree": "D:/50.GitHub/50.Rosarium/specification-reference-review-20261125",
+    "trackedStatus": "clean",
+    "note": "snapshot only; no changes made"
+  },
+  {
+    "worktree": "D:/50.GitHub/50.Rosarium/standalone-integration-review-20261204",
+    "trackedStatus": "clean",
+    "note": "snapshot only; no changes made"
+  },
+  {
+    "worktree": "D:/50.GitHub/50.Rosarium/visual-editorial-revision-20261203",
+    "trackedStatus": "M docs/toc-audit.md\n M scripts/review-targets.json\n M src/components/MarkdownBody.astro",
+    "note": "snapshot only; no changes made"
+  },
+  {
+    "worktree": "D:/50.GitHub/50.Rosarium/visual-enrichment-20261203",
+    "trackedStatus": "M scripts/review-targets.json",
+    "note": "snapshot only; no changes made"
+  },
+  {
+    "worktree": "D:/50.GitHub/50.Rosarium/visual-enrichment-implementation-20261203",
+    "trackedStatus": "M docs/toc-audit.md\n M docs/work-tracking/2026-12-03-visual-implementation.md\n M scripts/review-targets.json",
+    "note": "snapshot only; no changes made"
+  },
+  {
+    "worktree": "D:/50.GitHub/50.Rosarium/visual-enrichment-production-20261203",
+    "trackedStatus": "M docs/toc-audit.md\n M scripts/review-targets.json",
+    "note": "snapshot only; no changes made"
+  },
+  {
+    "worktree": "D:/50.GitHub/50.Rosarium/visual-quality-20261203",
+    "trackedStatus": "clean",
+    "note": "snapshot only; no changes made"
+  },
+  {
+    "worktree": "D:/99.Codexdata/.codex/worktrees/rosarium-garden-notes-reader-history-20261206/Rosarium",
+    "trackedStatus": "clean",
+    "note": "snapshot only; no changes made"
+  },
+  {
+    "worktree": "D:/99.Codexdata/.codex/worktrees/rosarium-investment-reform-integration-20261206/Rosarium",
+    "trackedStatus": "clean",
+    "note": "snapshot only; no changes made"
+  },
+  {
+    "worktree": "D:/99.Codexdata/.codex/worktrees/rosarium-it-investment-20261206/Rosarium",
+    "trackedStatus": "clean",
+    "note": "snapshot only; no changes made"
+  },
+  {
+    "worktree": "D:/99.Codexdata/.codex/worktrees/rosarium-it-investment-book-20261206/Rosarium",
+    "trackedStatus": "clean",
+    "note": "snapshot only; no changes made"
+  },
+  {
+    "worktree": "D:/99.Codexdata/.codex/worktrees/rosarium-it-investment-book-public-qa-20261206/Rosarium",
+    "trackedStatus": "M docs/toc-audit.md\n M src/content/essays/ai-investment-and-organizational-judgment.md\n M src/content/essays/ai-investment-strategy.md\n M src/content/essays/ai-investment-strategy/business-analysis.md\n M src/content/essays/ai-investment-strategy/conclusion.md\n M src/content/essays/ai-investment-strategy/delegation-and-responsibility.md\n M src/content/essays/ai-investment-strategy/fde-and-capabilities.md\n M src/content/essays/ai-investment-strategy/governance-and-risks.md\n M src/content/essays/ai-investment-strategy/investment-lifetime.md\n M src/content/essays/ai-investment-strategy/knowledge-and-context.md\n M src/content/essays/ai-investment-strategy/learning-and-inheritance.md\n M src/content/essays/ai-investment-strategy/organization-models.md\n M src/content/essays/ai-investment-strategy/references.md\n M src/content/essays/ai-investment-strategy/resource-allocation.md\n M src/content/essays/ai-investment-strategy/to-be-and-requirements.md\n M src/content/essays/ai-investment-strategy/validation-and-outcomes.md\n M src/data/compatibility-urls.mjs\n M src/data/knowledge-domains.mjs",
+    "note": "snapshot only; no changes made"
+  },
+  {
+    "worktree": "D:/99.Codexdata/.codex/worktrees/rosarium-operational-reform-20261206/Rosarium",
+    "trackedStatus": "clean",
+    "note": "snapshot only; no changes made"
+  },
+  {
+    "worktree": "D:/99.Codexdata/.codex/worktrees/rosarium-publish-investment-reform-20261206/Rosarium",
+    "trackedStatus": "clean",
+    "note": "snapshot only; no changes made"
+  },
+  {
+    "worktree": "D:/99.Codexdata/.codex/worktrees/rosarium-publish-it-investment-book-20261206/Rosarium",
+    "trackedStatus": "clean",
+    "note": "snapshot only; no changes made"
+  },
+  {
+    "worktree": "D:/99.Codexdata/.codex/worktrees/rosarium-search-phase3-20261205/Rosarium",
+    "trackedStatus": "M scripts/review-targets.json",
+    "note": "snapshot only; no changes made"
+  },
+  {
+    "worktree": "D:/99.Codexdata/.codex/worktrees/rosarium-search-phase3-production-20261205/Rosarium",
+    "trackedStatus": "M scripts/review-targets.json",
+    "note": "snapshot only; no changes made"
+  },
+  {
+    "worktree": "D:/99.Codexdata/.codex/worktrees/rosarium-technical-debt-20261206/Rosarium",
+    "trackedStatus": "M README.md\n M package-lock.json\n M package.json\n M scripts/review-targets.json\n M scripts/verify-accessibility.mjs\n M scripts/verify-analytics.mjs\n M scripts/verify-breadcrumbs.mjs\n M scripts/verify-client-id.mjs\n M scripts/verify-design-studies-build.mjs\n M scripts/verify-domain-classification.mjs\n M scripts/verify-index.mjs\n M scripts/verify-last-updated.mjs\n M scripts/verify-links.mjs\n M scripts/verify-performance-budget.mjs\n M scripts/verify-prose-layout.mjs\n M scripts/verify-public-site.mjs\n M scripts/verify-reader-sitemap.mjs\n M scripts/verify-review-targets.mjs\n M scripts/verify-seo.mjs\n M scripts/verify-toc.mjs\n D src/components/ActionLink.astro\n M src/env.d.ts\n M src/styles/global.css",
+    "note": "snapshot only; no changes made"
+  }
+]

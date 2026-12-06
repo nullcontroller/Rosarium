@@ -1,0 +1,14 @@
+{
+  "implementation": "230d4c2761097401ee16756a6882bf9b7e566500",
+  "sourceChangedAfterValidation": false,
+  "check": {
+    "scope": "Final sources and QA after moving generated baseline output; unchanged tsconfig",
+    "log": "after-check.log",
+    "ms": 232628,
+    "status": 0
+  },
+  "tests": 286,
+  "build": "passed",
+  "reviewBuild": "passed",
+  "production": false
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "name": "check",
+    "command": "npm run check",
+    "status": 0,
+    "ms": 72185,
+    "environment": "isolated npm ci --ignore-scripts; unchanged locked versions except removed unused default-ui"
+  },
+  {
+    "name": "tests",
+    "command": "npm test",
+    "status": 0,
+    "ms": 14228,
+    "environment": "isolated npm ci --ignore-scripts; unchanged locked versions except removed unused default-ui"
+  },
+  {
+    "name": "build",
+    "command": "npm run build",
+    "status": 0,
+    "ms": 96910,
+    "environment": "isolated npm ci --ignore-scripts; unchanged locked versions except removed unused default-ui"
+  },
+  {
+    "name": "review-build",
+    "command": "node scripts/build-review.mjs",
+    "status": 0,
+    "ms": 30557,
+    "environment": "isolated npm ci --ignore-scripts; unchanged locked versions except removed unused default-ui"
+  }
+]

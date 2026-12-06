@@ -1,0 +1,62 @@
+[
+  {
+    route: '/',
+    phase: 'before',
+    samples: 5,
+    medianNavigationMs: 300.29999999701977,
+    maxNavigationMs: 357.80000001192093,
+    medianLcpMs: 304,
+    maxCls: 0,
+    medianTransferBytes: 214497
+  },
+  {
+    route: '/',
+    phase: 'after',
+    samples: 5,
+    medianNavigationMs: 336.80000001192093,
+    maxNavigationMs: 347.79999999701977,
+    medianLcpMs: 336,
+    maxCls: 0,
+    medianTransferBytes: 213974
+  },
+  {
+    route: '/cases/',
+    phase: 'before',
+    samples: 5,
+    medianNavigationMs: 370.59999999403954,
+    maxNavigationMs: 384.70000000298023,
+    medianLcpMs: 376,
+    maxCls: 0,
+    medianTransferBytes: 218544
+  },
+  {
+    route: '/cases/',
+    phase: 'after',
+    samples: 5,
+    medianNavigationMs: 385.40000000596046,
+    maxNavigationMs: 390.20000000298023,
+    medianLcpMs: 392,
+    maxCls: 0,
+    medianTransferBytes: 218021
+  },
+  {
+    route: '/reference/glossary/',
+    phase: 'before',
+    samples: 5,
+    medianNavigationMs: 877.6999999880791,
+    maxNavigationMs: 1012.7000000029802,
+    medianLcpMs: 788,
+    maxCls: 0,
+    medianTransferBytes: 962921
+  },
+  {
+    route: '/reference/glossary/',
+    phase: 'after',
+    samples: 5,
+    medianNavigationMs: 822.7000000029802,
+    maxNavigationMs: 1019.7999999970198,
+    medianLcpMs: 836,
+    maxCls: 0,
+    medianTransferBytes: 962398
+  }
+]

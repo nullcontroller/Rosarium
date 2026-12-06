@@ -1,0 +1,1400 @@
+{
+  "method": "Edge viewport emulation; localhost, no CPU/network throttling, fresh contexts, serviceWorkers blocked for visual comparisons; analytics blocked before navigation. Not physical devices.",
+  "rows": [
+    {
+      "phase": "before",
+      "route": "/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "d6cd1c1d56e921aa5a4a81f4b3f240c45045c7066c461679e7003c132f7a65c8",
+      "navigation": {
+        "durationMs": 1079.2000000029802,
+        "domContentLoadedMs": 1070,
+        "transferBytes": 40005
+      }
+    },
+    {
+      "phase": "after",
+      "route": "/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "d6cd1c1d56e921aa5a4a81f4b3f240c45045c7066c461679e7003c132f7a65c8",
+      "navigation": {
+        "durationMs": 279.19999998807907,
+        "domContentLoadedMs": 273.59999999403954,
+        "transferBytes": 40005
+      },
+      "identicalPixels": true
+    },
+    {
+      "phase": "before",
+      "route": "/planning/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "36cf3c6bca606c2ab733553d08c54504bf761f1b523dfde687594e467f2940ad",
+      "navigation": {
+        "durationMs": 259.70000000298023,
+        "domContentLoadedMs": 252.6000000089407,
+        "transferBytes": 31339
+      }
+    },
+    {
+      "phase": "after",
+      "route": "/planning/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "36cf3c6bca606c2ab733553d08c54504bf761f1b523dfde687594e467f2940ad",
+      "navigation": {
+        "durationMs": 230.40000000596046,
+        "domContentLoadedMs": 220.6000000089407,
+        "transferBytes": 31339
+      },
+      "identicalPixels": true
+    },
+    {
+      "phase": "before",
+      "route": "/system-design/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "c42bc2bb537461141bf8e6d3c335cfc927cdb5bcd7c3197b8a63baf7fe52cfe1",
+      "navigation": {
+        "durationMs": 358.29999999701977,
+        "domContentLoadedMs": 344.79999999701977,
+        "transferBytes": 51579
+      }
+    },
+    {
+      "phase": "after",
+      "route": "/system-design/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "c42bc2bb537461141bf8e6d3c335cfc927cdb5bcd7c3197b8a63baf7fe52cfe1",
+      "navigation": {
+        "durationMs": 354.40000000596046,
+        "domContentLoadedMs": 349.70000000298023,
+        "transferBytes": 51579
+      },
+      "identicalPixels": true
+    },
+    {
+      "phase": "before",
+      "route": "/cases/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "0775862a426eca81f1b7556c157c6e269e68518e7791d0fcb7caef1e433be243",
+      "navigation": {
+        "durationMs": 970,
+        "domContentLoadedMs": 951.5,
+        "transferBytes": 40369
+      }
+    },
+    {
+      "phase": "after",
+      "route": "/cases/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "0775862a426eca81f1b7556c157c6e269e68518e7791d0fcb7caef1e433be243",
+      "navigation": {
+        "durationMs": 332.79999999701977,
+        "domContentLoadedMs": 314.29999999701977,
+        "transferBytes": 40369
+      },
+      "identicalPixels": true
+    },
+    {
+      "phase": "before",
+      "route": "/career/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "62348b9b1caeb1a2b8a14f839766c7810620123d54831c85cf09a36ba8afa7bf",
+      "navigation": {
+        "durationMs": 381.90000000596046,
+        "domContentLoadedMs": 378,
+        "transferBytes": 42396
+      }
+    },
+    {
+      "phase": "after",
+      "route": "/career/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "62348b9b1caeb1a2b8a14f839766c7810620123d54831c85cf09a36ba8afa7bf",
+      "navigation": {
+        "durationMs": 332.5,
+        "domContentLoadedMs": 328.29999999701977,
+        "transferBytes": 42396
+      },
+      "identicalPixels": true
+    },
+    {
+      "phase": "before",
+      "route": "/essays/ai-investment-strategy/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "2356661b60e08f3611fd5fb78f8e2089b124bcd020637f345f0e93ef08de1fe8",
+      "navigation": {
+        "durationMs": 420.20000000298023,
+        "domContentLoadedMs": 413.29999999701977,
+        "transferBytes": 46717
+      }
+    },
+    {
+      "phase": "after",
+      "route": "/essays/ai-investment-strategy/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "2356661b60e08f3611fd5fb78f8e2089b124bcd020637f345f0e93ef08de1fe8",
+      "navigation": {
+        "durationMs": 359.20000000298023,
+        "domContentLoadedMs": 346.20000000298023,
+        "transferBytes": 46717
+      },
+      "identicalPixels": true
+    },
+    {
+      "phase": "before",
+      "route": "/essays/it-strategy-and-not-building/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "1181c9e5a8eeae22512d354e1fbd3611a7df1832e0139a4fa5a724dd2636fc0e",
+      "navigation": {
+        "durationMs": 417.29999999701977,
+        "domContentLoadedMs": 406.20000000298023,
+        "transferBytes": 60302
+      }
+    },
+    {
+      "phase": "after",
+      "route": "/essays/it-strategy-and-not-building/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "1181c9e5a8eeae22512d354e1fbd3611a7df1832e0139a4fa5a724dd2636fc0e",
+      "navigation": {
+        "durationMs": 450.20000000298023,
+        "domContentLoadedMs": 437.79999999701977,
+        "transferBytes": 60302
+      },
+      "identicalPixels": true
+    },
+    {
+      "phase": "before",
+      "route": "/reference/glossary/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "9a0d945d51c1f4fb193a6b0518bf1bc2a85e9baa2f57dea2fb9b941c3235b879",
+      "navigation": {
+        "durationMs": 694.0999999940395,
+        "domContentLoadedMs": 671.6999999880791,
+        "transferBytes": 687765
+      }
+    },
+    {
+      "phase": "after",
+      "route": "/reference/glossary/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "9a0d945d51c1f4fb193a6b0518bf1bc2a85e9baa2f57dea2fb9b941c3235b879",
+      "navigation": {
+        "durationMs": 671.1000000089407,
+        "domContentLoadedMs": 651.7999999970198,
+        "transferBytes": 687765
+      },
+      "identicalPixels": true
+    },
+    {
+      "phase": "before",
+      "route": "/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "66937a499f36a86816a5a42fd7fa5f0c32efd9ef3582e720fd251a78569c3614",
+      "navigation": {
+        "durationMs": 284.09999999403954,
+        "domContentLoadedMs": 273.79999999701977,
+        "transferBytes": 40005
+      }
+    },
+    {
+      "phase": "after",
+      "route": "/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "66937a499f36a86816a5a42fd7fa5f0c32efd9ef3582e720fd251a78569c3614",
+      "navigation": {
+        "durationMs": 262.6000000089407,
+        "domContentLoadedMs": 253.6000000089407,
+        "transferBytes": 40005
+      },
+      "identicalPixels": true
+    },
+    {
+      "phase": "before",
+      "route": "/planning/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "c96cf6abe4dff98736784c2d1eb9c760a7bea25cdd92a6e229e60ae287fe257d",
+      "navigation": {
+        "durationMs": 248.20000000298023,
+        "domContentLoadedMs": 236.70000000298023,
+        "transferBytes": 31339
+      }
+    },
+    {
+      "phase": "after",
+      "route": "/planning/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "c96cf6abe4dff98736784c2d1eb9c760a7bea25cdd92a6e229e60ae287fe257d",
+      "navigation": {
+        "durationMs": 314.5,
+        "domContentLoadedMs": 296.59999999403954,
+        "transferBytes": 31339
+      },
+      "identicalPixels": true
+    },
+    {
+      "phase": "before",
+      "route": "/system-design/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "f682acc30b71d6b246b18af7640cdd4fe820e4936bdd085161b15fede946e545",
+      "navigation": {
+        "durationMs": 415.5,
+        "domContentLoadedMs": 410.1000000089407,
+        "transferBytes": 51579
+      }
+    },
+    {
+      "phase": "after",
+      "route": "/system-design/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "2547e26acb59b8171cc625dcde7ab1980548f7e3f64f7fa70ed804deac3ab578",
+      "navigation": {
+        "durationMs": 381.90000000596046,
+        "domContentLoadedMs": 376.79999999701977,
+        "transferBytes": 51579
+      },
+      "identicalPixels": false
+    },
+    {
+      "phase": "before",
+      "route": "/cases/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "cb20cbc4796ce78dfb0c58bc3e9c25e05942cca52f7f22d5e2597ecd6788ee0b",
+      "navigation": {
+        "durationMs": 540.5,
+        "domContentLoadedMs": 527.2999999970198,
+        "transferBytes": 40369
+      }
+    },
+    {
+      "phase": "after",
+      "route": "/cases/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "cb20cbc4796ce78dfb0c58bc3e9c25e05942cca52f7f22d5e2597ecd6788ee0b",
+      "navigation": {
+        "durationMs": 384.29999999701977,
+        "domContentLoadedMs": 363.20000000298023,
+        "transferBytes": 40369
+      },
+      "identicalPixels": true
+    },
+    {
+      "phase": "before",
+      "route": "/career/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "5c418a7693ea94fb0587557f41b1dd73e3cb30b8fd2cc3abe0804490509e257f",
+      "navigation": {
+        "durationMs": 496.6000000089407,
+        "domContentLoadedMs": 479.90000000596046,
+        "transferBytes": 42396
+      }
+    },
+    {
+      "phase": "after",
+      "route": "/career/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "5c418a7693ea94fb0587557f41b1dd73e3cb30b8fd2cc3abe0804490509e257f",
+      "navigation": {
+        "durationMs": 369.59999999403954,
+        "domContentLoadedMs": 365.5,
+        "transferBytes": 42396
+      },
+      "identicalPixels": true
+    },
+    {
+      "phase": "before",
+      "route": "/essays/ai-investment-strategy/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "1a0cae99855f439cf22739d0088b7a5e3478909b0e2ab099047ba85fa3676eb9",
+      "navigation": {
+        "durationMs": 377.5,
+        "domContentLoadedMs": 363.3999999910593,
+        "transferBytes": 46717
+      }
+    },
+    {
+      "phase": "after",
+      "route": "/essays/ai-investment-strategy/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "1a0cae99855f439cf22739d0088b7a5e3478909b0e2ab099047ba85fa3676eb9",
+      "navigation": {
+        "durationMs": 357.09999999403954,
+        "domContentLoadedMs": 317.3999999910593,
+        "transferBytes": 46717
+      },
+      "identicalPixels": true
+    },
+    {
+      "phase": "before",
+      "route": "/essays/it-strategy-and-not-building/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "3040c09c31e7039d10d361625f8392d28d95afa0e3f497320124c468f44cd43f",
+      "navigation": {
+        "durationMs": 426.5,
+        "domContentLoadedMs": 406.1000000089407,
+        "transferBytes": 60302
+      }
+    },
+    {
+      "phase": "after",
+      "route": "/essays/it-strategy-and-not-building/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "3040c09c31e7039d10d361625f8392d28d95afa0e3f497320124c468f44cd43f",
+      "navigation": {
+        "durationMs": 408.19999998807907,
+        "domContentLoadedMs": 387.5,
+        "transferBytes": 60302
+      },
+      "identicalPixels": true
+    },
+    {
+      "phase": "before",
+      "route": "/reference/glossary/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "debf18bc187a6339efa43868bd418512b113e5e7547f8baa6932b1d375749e2b",
+      "navigation": {
+        "durationMs": 783.5,
+        "domContentLoadedMs": 771.5,
+        "transferBytes": 687765
+      }
+    },
+    {
+      "phase": "after",
+      "route": "/reference/glossary/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "debf18bc187a6339efa43868bd418512b113e5e7547f8baa6932b1d375749e2b",
+      "navigation": {
+        "durationMs": 834.2000000029802,
+        "domContentLoadedMs": 809.8000000119209,
+        "transferBytes": 687765
+      },
+      "identicalPixels": true
+    },
+    {
+      "phase": "before",
+      "route": "/",
+      "width": 390,
+      "theme": "light",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "3b49d9f667aa8101f0edcdfacda8bbbb9ade6662ad6235ee4a52cefd6e360a7c",
+      "navigation": {
+        "durationMs": 297.6000000089407,
+        "domContentLoadedMs": 289.70000000298023,
+        "transferBytes": 40005
+      }
+    },
+    {
+      "phase": "after",
+      "route": "/",
+      "width": 390,
+      "theme": "light",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "3b49d9f667aa8101f0edcdfacda8bbbb9ade6662ad6235ee4a52cefd6e360a7c",
+      "navigation": {
+        "durationMs": 265.6000000089407,
+        "domContentLoadedMs": 260.6000000089407,
+        "transferBytes": 40005
+      },
+      "identicalPixels": true
+    },
+    {
+      "phase": "before",
+      "route": "/planning/",
+      "width": 390,
+      "theme": "light",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "5d0ce25f1f6202cd2f260252f098ac04e6fbd257d3e8ac91db0acb45805c10cc",
+      "navigation": {
+        "durationMs": 213.29999999701977,
+        "domContentLoadedMs": 211.79999999701977,
+        "transferBytes": 31339
+      }
+    },
+    {
+      "phase": "after",
+      "route": "/planning/",
+      "width": 390,
+      "theme": "light",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "5d0ce25f1f6202cd2f260252f098ac04e6fbd257d3e8ac91db0acb45805c10cc",
+      "navigation": {
+        "durationMs": 220.09999999403954,
+        "domContentLoadedMs": 215.70000000298023,
+        "transferBytes": 31339
+      },
+      "identicalPixels": true
+    },
+    {
+      "phase": "before",
+      "route": "/system-design/",
+      "width": 390,
+      "theme": "light",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "baf074a05062481d0e99af7f6c5fe2c062557f080d4a424f6fa4857db60b8e7a",
+      "navigation": {
+        "durationMs": 338.6000000089407,
+        "domContentLoadedMs": 336.20000000298023,
+        "transferBytes": 51579
+      }
+    },
+    {
+      "phase": "after",
+      "route": "/system-design/",
+      "width": 390,
+      "theme": "light",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "baf074a05062481d0e99af7f6c5fe2c062557f080d4a424f6fa4857db60b8e7a",
+      "navigation": {
+        "durationMs": 421.19999998807907,
+        "domContentLoadedMs": 418.09999999403954,
+        "transferBytes": 51579
+      },
+      "identicalPixels": true
+    },
+    {
+      "phase": "before",
+      "route": "/cases/",
+      "width": 390,
+      "theme": "light",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "bb73af8918b23e83e060455499f1c239ad96c2b70aabe27bcee3c582bf3d5c14",
+      "navigation": {
+        "durationMs": 343.30000001192093,
+        "domContentLoadedMs": 334.80000001192093,
+        "transferBytes": 40369
+      }
+    },
+    {
+      "phase": "after",
+      "route": "/cases/",
+      "width": 390,
+      "theme": "light",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "bb73af8918b23e83e060455499f1c239ad96c2b70aabe27bcee3c582bf3d5c14",
+      "navigation": {
+        "durationMs": 282.5,
+        "domContentLoadedMs": 256.90000000596046,
+        "transferBytes": 40369
+      },
+      "identicalPixels": true
+    },
+    {
+      "phase": "before",
+      "route": "/career/",
+      "width": 390,
+      "theme": "light",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "6ed06740a37e61b4f86ff289089eddf789f1a09d8ee849ea50bb9b0a88c378a0",
+      "navigation": {
+        "durationMs": 314.20000000298023,
+        "domContentLoadedMs": 311.90000000596046,
+        "transferBytes": 42396
+      }
+    },
+    {
+      "phase": "after",
+      "route": "/career/",
+      "width": 390,
+      "theme": "light",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "6ed06740a37e61b4f86ff289089eddf789f1a09d8ee849ea50bb9b0a88c378a0",
+      "navigation": {
+        "durationMs": 462.5,
+        "domContentLoadedMs": 407.79999999701977,
+        "transferBytes": 42396
+      },
+      "identicalPixels": true
+    },
+    {
+      "phase": "before",
+      "route": "/essays/ai-investment-strategy/",
+      "width": 390,
+      "theme": "light",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "97089cf191335aa92b551ef5af75bb2c4117d7a0e1b75e27802e16d572a6c96c",
+      "navigation": {
+        "durationMs": 306.79999999701977,
+        "domContentLoadedMs": 300.90000000596046,
+        "transferBytes": 46717
+      }
+    },
+    {
+      "phase": "after",
+      "route": "/essays/ai-investment-strategy/",
+      "width": 390,
+      "theme": "light",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "97089cf191335aa92b551ef5af75bb2c4117d7a0e1b75e27802e16d572a6c96c",
+      "navigation": {
+        "durationMs": 249.29999999701977,
+        "domContentLoadedMs": 243.09999999403954,
+        "transferBytes": 46717
+      },
+      "identicalPixels": true
+    },
+    {
+      "phase": "before",
+      "route": "/essays/it-strategy-and-not-building/",
+      "width": 390,
+      "theme": "light",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "d356fc1949b270414cb0746fd6d4045029e7181d38bcef0dd6c0a98f631d114c",
+      "navigation": {
+        "durationMs": 368.29999999701977,
+        "domContentLoadedMs": 359.3999999910593,
+        "transferBytes": 60302
+      }
+    },
+    {
+      "phase": "after",
+      "route": "/essays/it-strategy-and-not-building/",
+      "width": 390,
+      "theme": "light",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "d356fc1949b270414cb0746fd6d4045029e7181d38bcef0dd6c0a98f631d114c",
+      "navigation": {
+        "durationMs": 393.69999998807907,
+        "domContentLoadedMs": 392,
+        "transferBytes": 60302
+      },
+      "identicalPixels": true
+    },
+    {
+      "phase": "before",
+      "route": "/reference/glossary/",
+      "width": 390,
+      "theme": "light",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "03aeaa1678026c4d0b75df38c00056058f24b0efaa2d9a9dee1460e8529717a7",
+      "navigation": {
+        "durationMs": 777.8000000119209,
+        "domContentLoadedMs": 751.4000000059605,
+        "transferBytes": 687765
+      }
+    },
+    {
+      "phase": "after",
+      "route": "/reference/glossary/",
+      "width": 390,
+      "theme": "light",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "03aeaa1678026c4d0b75df38c00056058f24b0efaa2d9a9dee1460e8529717a7",
+      "navigation": {
+        "durationMs": 843,
+        "domContentLoadedMs": 834.5,
+        "transferBytes": 687765
+      },
+      "identicalPixels": true
+    },
+    {
+      "phase": "before",
+      "route": "/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "36ef0d7c440aa733729fbedfebfdc8f098470a5ba3b5b8439387cf3b01a7b983",
+      "navigation": {
+        "durationMs": 245.30000001192093,
+        "domContentLoadedMs": 240.6000000089407,
+        "transferBytes": 40005
+      }
+    },
+    {
+      "phase": "after",
+      "route": "/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "36ef0d7c440aa733729fbedfebfdc8f098470a5ba3b5b8439387cf3b01a7b983",
+      "navigation": {
+        "durationMs": 255.79999999701977,
+        "domContentLoadedMs": 252.1000000089407,
+        "transferBytes": 40005
+      },
+      "identicalPixels": true
+    },
+    {
+      "phase": "before",
+      "route": "/planning/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "84e25e9e612855b2e539173d2be70c14e278d54bba7cff6af8beedeaf4519f58",
+      "navigation": {
+        "durationMs": 249.5,
+        "domContentLoadedMs": 244,
+        "transferBytes": 31339
+      }
+    },
+    {
+      "phase": "after",
+      "route": "/planning/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "84e25e9e612855b2e539173d2be70c14e278d54bba7cff6af8beedeaf4519f58",
+      "navigation": {
+        "durationMs": 229,
+        "domContentLoadedMs": 223.09999999403954,
+        "transferBytes": 31339
+      },
+      "identicalPixels": true
+    },
+    {
+      "phase": "before",
+      "route": "/system-design/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "8c34820f07fd6b77e9f06bdf0d2826a37f6280e785e9b1385bdc67220e6890d5",
+      "navigation": {
+        "durationMs": 385.20000000298023,
+        "domContentLoadedMs": 381.20000000298023,
+        "transferBytes": 51579
+      }
+    },
+    {
+      "phase": "after",
+      "route": "/system-design/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "8c34820f07fd6b77e9f06bdf0d2826a37f6280e785e9b1385bdc67220e6890d5",
+      "navigation": {
+        "durationMs": 328.59999999403954,
+        "domContentLoadedMs": 318.3999999910593,
+        "transferBytes": 51579
+      },
+      "identicalPixels": true
+    },
+    {
+      "phase": "before",
+      "route": "/cases/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "e7d60b6e8d3dca59e34d8757f6cd0a7ccc614e7920fb3db42c4149e4fa1fae86",
+      "navigation": {
+        "durationMs": 315.29999999701977,
+        "domContentLoadedMs": 312.20000000298023,
+        "transferBytes": 40369
+      }
+    },
+    {
+      "phase": "after",
+      "route": "/cases/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "e7d60b6e8d3dca59e34d8757f6cd0a7ccc614e7920fb3db42c4149e4fa1fae86",
+      "navigation": {
+        "durationMs": 350.59999999403954,
+        "domContentLoadedMs": 321,
+        "transferBytes": 40369
+      },
+      "identicalPixels": true
+    },
+    {
+      "phase": "before",
+      "route": "/career/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "cd1fbaab0f3da84aac5e8b4c1bf4fb4cd7ca4ccf0cf78c624ea564d11c70f0dd",
+      "navigation": {
+        "durationMs": 362.59999999403954,
+        "domContentLoadedMs": 361.09999999403954,
+        "transferBytes": 42396
+      }
+    },
+    {
+      "phase": "after",
+      "route": "/career/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "cd1fbaab0f3da84aac5e8b4c1bf4fb4cd7ca4ccf0cf78c624ea564d11c70f0dd",
+      "navigation": {
+        "durationMs": 311.29999999701977,
+        "domContentLoadedMs": 303.5,
+        "transferBytes": 42396
+      },
+      "identicalPixels": true
+    },
+    {
+      "phase": "before",
+      "route": "/essays/ai-investment-strategy/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "e20322722b148a4bc3853ef36dec5df5c1a103bc76e0b4cb7a9cdada3e7fdb35",
+      "navigation": {
+        "durationMs": 320.40000000596046,
+        "domContentLoadedMs": 318.1000000089407,
+        "transferBytes": 46717
+      }
+    },
+    {
+      "phase": "after",
+      "route": "/essays/ai-investment-strategy/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "e20322722b148a4bc3853ef36dec5df5c1a103bc76e0b4cb7a9cdada3e7fdb35",
+      "navigation": {
+        "durationMs": 306.6000000089407,
+        "domContentLoadedMs": 297,
+        "transferBytes": 46717
+      },
+      "identicalPixels": true
+    },
+    {
+      "phase": "before",
+      "route": "/essays/it-strategy-and-not-building/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "16cd279e5d12befc3ea736121cae1525ae554e45a883f0e20e9eba4666e9d4da",
+      "navigation": {
+        "durationMs": 367.20000000298023,
+        "domContentLoadedMs": 364.20000000298023,
+        "transferBytes": 60302
+      }
+    },
+    {
+      "phase": "after",
+      "route": "/essays/it-strategy-and-not-building/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "16cd279e5d12befc3ea736121cae1525ae554e45a883f0e20e9eba4666e9d4da",
+      "navigation": {
+        "durationMs": 349.5,
+        "domContentLoadedMs": 347.3999999910593,
+        "transferBytes": 60302
+      },
+      "identicalPixels": true
+    },
+    {
+      "phase": "before",
+      "route": "/reference/glossary/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "b2ceb3272148ece652adda073cf066fc30fa7f742bc637a9d7485b05cd18d318",
+      "navigation": {
+        "durationMs": 655.7000000029802,
+        "domContentLoadedMs": 634.5999999940395,
+        "transferBytes": 687765
+      }
+    },
+    {
+      "phase": "after",
+      "route": "/reference/glossary/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "b2ceb3272148ece652adda073cf066fc30fa7f742bc637a9d7485b05cd18d318",
+      "navigation": {
+        "durationMs": 777.6999999880791,
+        "domContentLoadedMs": 765.5,
+        "transferBytes": 687765
+      },
+      "identicalPixels": true
+    },
+    {
+      "phase": "before",
+      "route": "/",
+      "width": 320,
+      "theme": "light",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "99f25aea0fda36062c7e361e5d73beeb613709defaf216dc29dd152cdc91b8b9",
+      "navigation": {
+        "durationMs": 335.20000000298023,
+        "domContentLoadedMs": 328.1000000089407,
+        "transferBytes": 40005
+      }
+    },
+    {
+      "phase": "after",
+      "route": "/",
+      "width": 320,
+      "theme": "light",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "99f25aea0fda36062c7e361e5d73beeb613709defaf216dc29dd152cdc91b8b9",
+      "navigation": {
+        "durationMs": 316.59999999403954,
+        "domContentLoadedMs": 312,
+        "transferBytes": 40005
+      },
+      "identicalPixels": true
+    },
+    {
+      "phase": "before",
+      "route": "/planning/",
+      "width": 320,
+      "theme": "light",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "0a7be454f7ba54561ecee76c341e56214497581d4757f877363ba8e4e6a459c6",
+      "navigation": {
+        "durationMs": 220.5,
+        "domContentLoadedMs": 218,
+        "transferBytes": 31339
+      }
+    },
+    {
+      "phase": "after",
+      "route": "/planning/",
+      "width": 320,
+      "theme": "light",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "0a7be454f7ba54561ecee76c341e56214497581d4757f877363ba8e4e6a459c6",
+      "navigation": {
+        "durationMs": 204.20000000298023,
+        "domContentLoadedMs": 198.1000000089407,
+        "transferBytes": 31339
+      },
+      "identicalPixels": true
+    },
+    {
+      "phase": "before",
+      "route": "/system-design/",
+      "width": 320,
+      "theme": "light",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "2285082747e8e576f8bc1cbaa67df3652a4556141c3815271224a70bd17b0669",
+      "navigation": {
+        "durationMs": 322.8999999910593,
+        "domContentLoadedMs": 320.79999999701977,
+        "transferBytes": 51579
+      }
+    },
+    {
+      "phase": "after",
+      "route": "/system-design/",
+      "width": 320,
+      "theme": "light",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "2285082747e8e576f8bc1cbaa67df3652a4556141c3815271224a70bd17b0669",
+      "navigation": {
+        "durationMs": 289.20000000298023,
+        "domContentLoadedMs": 281.09999999403954,
+        "transferBytes": 51579
+      },
+      "identicalPixels": true
+    },
+    {
+      "phase": "before",
+      "route": "/cases/",
+      "width": 320,
+      "theme": "light",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "ff79e0f0779c5378eb1494d633f72fcb06b777b74c54d6935c410fa58458d49b",
+      "navigation": {
+        "durationMs": 245.40000000596046,
+        "domContentLoadedMs": 242.79999999701977,
+        "transferBytes": 40369
+      }
+    },
+    {
+      "phase": "after",
+      "route": "/cases/",
+      "width": 320,
+      "theme": "light",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "5eff062d54130453a76ceabf10fb26b0358bdaa24d2d166b22b91f00fb699a4e",
+      "navigation": {
+        "durationMs": 309.79999999701977,
+        "domContentLoadedMs": 301.79999999701977,
+        "transferBytes": 40369
+      },
+      "identicalPixels": false
+    },
+    {
+      "phase": "before",
+      "route": "/career/",
+      "width": 320,
+      "theme": "light",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "320fe589c06b71eeabfb036d01e1bdf3d31c6f46afb02c93abb09912ea2a83a2",
+      "navigation": {
+        "durationMs": 304.20000000298023,
+        "domContentLoadedMs": 301.79999999701977,
+        "transferBytes": 42396
+      }
+    },
+    {
+      "phase": "after",
+      "route": "/career/",
+      "width": 320,
+      "theme": "light",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "320fe589c06b71eeabfb036d01e1bdf3d31c6f46afb02c93abb09912ea2a83a2",
+      "navigation": {
+        "durationMs": 375.6000000089407,
+        "domContentLoadedMs": 324,
+        "transferBytes": 42396
+      },
+      "identicalPixels": true
+    },
+    {
+      "phase": "before",
+      "route": "/essays/ai-investment-strategy/",
+      "width": 320,
+      "theme": "light",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "704d4d7eb5263ecb66bd04db45094d336f5e97a1d26d6269f33c4dee8716ed2d",
+      "navigation": {
+        "durationMs": 262.09999999403954,
+        "domContentLoadedMs": 255.8999999910593,
+        "transferBytes": 46717
+      }
+    },
+    {
+      "phase": "after",
+      "route": "/essays/ai-investment-strategy/",
+      "width": 320,
+      "theme": "light",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "ff3c4b42ebf0d86e765be7e22fd96ba03f59d947b1d2a941983a3db7e03d1d20",
+      "navigation": {
+        "durationMs": 242.70000000298023,
+        "domContentLoadedMs": 236.30000001192093,
+        "transferBytes": 46717
+      },
+      "identicalPixels": false
+    },
+    {
+      "phase": "before",
+      "route": "/essays/it-strategy-and-not-building/",
+      "width": 320,
+      "theme": "light",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "d95b2f0eb364553f593581a3249e82f114d1923284576fce3a656258b72bef35",
+      "navigation": {
+        "durationMs": 345.8999999910593,
+        "domContentLoadedMs": 338.59999999403954,
+        "transferBytes": 60302
+      }
+    },
+    {
+      "phase": "after",
+      "route": "/essays/it-strategy-and-not-building/",
+      "width": 320,
+      "theme": "light",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "d95b2f0eb364553f593581a3249e82f114d1923284576fce3a656258b72bef35",
+      "navigation": {
+        "durationMs": 335.20000000298023,
+        "domContentLoadedMs": 333.3999999910593,
+        "transferBytes": 60302
+      },
+      "identicalPixels": true
+    },
+    {
+      "phase": "before",
+      "route": "/reference/glossary/",
+      "width": 320,
+      "theme": "light",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "a8497672d4cf0f3e72c04302e27e8ca873c29b90c4e790ab230910c1152e0c88",
+      "navigation": {
+        "durationMs": 781.6000000089407,
+        "domContentLoadedMs": 750.7000000029802,
+        "transferBytes": 687765
+      }
+    },
+    {
+      "phase": "after",
+      "route": "/reference/glossary/",
+      "width": 320,
+      "theme": "light",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "a8497672d4cf0f3e72c04302e27e8ca873c29b90c4e790ab230910c1152e0c88",
+      "navigation": {
+        "durationMs": 765.8999999910593,
+        "domContentLoadedMs": 758,
+        "transferBytes": 687765
+      },
+      "identicalPixels": true
+    },
+    {
+      "phase": "before",
+      "route": "/",
+      "width": 320,
+      "theme": "dark",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "4ed88a612a59aaeff3364b1189b6270e1d607fcc58d254abf9eb27d8a6b74827",
+      "navigation": {
+        "durationMs": 253,
+        "domContentLoadedMs": 245.6000000089407,
+        "transferBytes": 40005
+      }
+    },
+    {
+      "phase": "after",
+      "route": "/",
+      "width": 320,
+      "theme": "dark",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "4ed88a612a59aaeff3364b1189b6270e1d607fcc58d254abf9eb27d8a6b74827",
+      "navigation": {
+        "durationMs": 232.09999999403954,
+        "domContentLoadedMs": 225,
+        "transferBytes": 40005
+      },
+      "identicalPixels": true
+    },
+    {
+      "phase": "before",
+      "route": "/planning/",
+      "width": 320,
+      "theme": "dark",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "eeb0d7015dc7bf5774ef2e511a977e26ed0aff376b451461193193b7146b073f",
+      "navigation": {
+        "durationMs": 185.40000000596046,
+        "domContentLoadedMs": 180.29999999701977,
+        "transferBytes": 31339
+      }
+    },
+    {
+      "phase": "after",
+      "route": "/planning/",
+      "width": 320,
+      "theme": "dark",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "eeb0d7015dc7bf5774ef2e511a977e26ed0aff376b451461193193b7146b073f",
+      "navigation": {
+        "durationMs": 184.5,
+        "domContentLoadedMs": 180.59999999403954,
+        "transferBytes": 31339
+      },
+      "identicalPixels": true
+    },
+    {
+      "phase": "before",
+      "route": "/system-design/",
+      "width": 320,
+      "theme": "dark",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "410d4ca45c47f7399f8145f4cdcb3da837253db5c4d7fc2d38b2bc6f10e5efd7",
+      "navigation": {
+        "durationMs": 280.5,
+        "domContentLoadedMs": 277.79999999701977,
+        "transferBytes": 51579
+      }
+    },
+    {
+      "phase": "after",
+      "route": "/system-design/",
+      "width": 320,
+      "theme": "dark",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "410d4ca45c47f7399f8145f4cdcb3da837253db5c4d7fc2d38b2bc6f10e5efd7",
+      "navigation": {
+        "durationMs": 269.70000000298023,
+        "domContentLoadedMs": 267.79999999701977,
+        "transferBytes": 51579
+      },
+      "identicalPixels": true
+    },
+    {
+      "phase": "before",
+      "route": "/cases/",
+      "width": 320,
+      "theme": "dark",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "4473fcd2eb99a72a3ab09da86b24b4b4282098a64119f4bb9840401495b703f7",
+      "navigation": {
+        "durationMs": 305.5,
+        "domContentLoadedMs": 276.8999999910593,
+        "transferBytes": 40369
+      }
+    },
+    {
+      "phase": "after",
+      "route": "/cases/",
+      "width": 320,
+      "theme": "dark",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "4473fcd2eb99a72a3ab09da86b24b4b4282098a64119f4bb9840401495b703f7",
+      "navigation": {
+        "durationMs": 304.59999999403954,
+        "domContentLoadedMs": 275.09999999403954,
+        "transferBytes": 40369
+      },
+      "identicalPixels": true
+    },
+    {
+      "phase": "before",
+      "route": "/career/",
+      "width": 320,
+      "theme": "dark",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "b6067b10c6448b38153c08efee9bff028d14b22cbbb2b3351acbb49586683441",
+      "navigation": {
+        "durationMs": 369.5,
+        "domContentLoadedMs": 320.59999999403954,
+        "transferBytes": 42396
+      }
+    },
+    {
+      "phase": "after",
+      "route": "/career/",
+      "width": 320,
+      "theme": "dark",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "b6067b10c6448b38153c08efee9bff028d14b22cbbb2b3351acbb49586683441",
+      "navigation": {
+        "durationMs": 301.3999999910593,
+        "domContentLoadedMs": 259.19999998807907,
+        "transferBytes": 42396
+      },
+      "identicalPixels": true
+    },
+    {
+      "phase": "before",
+      "route": "/essays/ai-investment-strategy/",
+      "width": 320,
+      "theme": "dark",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "59ef8456f12f732abf3f58860800844e10ed25d8b525c9eafdc11c7c6b98b549",
+      "navigation": {
+        "durationMs": 230.59999999403954,
+        "domContentLoadedMs": 224.90000000596046,
+        "transferBytes": 46717
+      }
+    },
+    {
+      "phase": "after",
+      "route": "/essays/ai-investment-strategy/",
+      "width": 320,
+      "theme": "dark",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "59ef8456f12f732abf3f58860800844e10ed25d8b525c9eafdc11c7c6b98b549",
+      "navigation": {
+        "durationMs": 278.70000000298023,
+        "domContentLoadedMs": 277,
+        "transferBytes": 46717
+      },
+      "identicalPixels": true
+    },
+    {
+      "phase": "before",
+      "route": "/essays/it-strategy-and-not-building/",
+      "width": 320,
+      "theme": "dark",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "1fadb13f7e5cf1156e2292ca1593db042a5cacbb3084530b8bfb8d06135e09f2",
+      "navigation": {
+        "durationMs": 351,
+        "domContentLoadedMs": 344.20000000298023,
+        "transferBytes": 60302
+      }
+    },
+    {
+      "phase": "after",
+      "route": "/essays/it-strategy-and-not-building/",
+      "width": 320,
+      "theme": "dark",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "1fadb13f7e5cf1156e2292ca1593db042a5cacbb3084530b8bfb8d06135e09f2",
+      "navigation": {
+        "durationMs": 436.40000000596046,
+        "domContentLoadedMs": 426.90000000596046,
+        "transferBytes": 60302
+      },
+      "identicalPixels": true
+    },
+    {
+      "phase": "before",
+      "route": "/reference/glossary/",
+      "width": 320,
+      "theme": "dark",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "886086baaa68e02a31f8c23aa27dae2f14750ba516846b6329ac5acbfb8ee9e7",
+      "navigation": {
+        "durationMs": 745.2999999970198,
+        "domContentLoadedMs": 737.4000000059605,
+        "transferBytes": 687765
+      }
+    },
+    {
+      "phase": "after",
+      "route": "/reference/glossary/",
+      "width": 320,
+      "theme": "dark",
+      "overflow": false,
+      "pageErrors": [],
+      "sha256": "886086baaa68e02a31f8c23aa27dae2f14750ba516846b6329ac5acbfb8ee9e7",
+      "navigation": {
+        "durationMs": 630.2000000029802,
+        "domContentLoadedMs": 609.5999999940395,
+        "transferBytes": 687765
+      },
+      "identicalPixels": true
+    }
+  ],
+  "functions": {},
+  "status": "failed",
+  "error": "TimeoutError: locator.waitFor: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#reference-main-results details').first() to be visible\u001b[22m\n"
+}

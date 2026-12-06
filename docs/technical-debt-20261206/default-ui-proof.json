@@ -1,0 +1,8 @@
+{
+  "package": "@pagefind/default-ui",
+  "dependents": [],
+  "reason": "GlobalSearch uses pagefind.js API, not default-ui. No import or dynamic UI loader in source. Only unused ambient declaration and dedicated CSS remain.",
+  "removedLockEntries": [
+    "node_modules/@pagefind/default-ui"
+  ]
+}

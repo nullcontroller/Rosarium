@@ -1,0 +1,3 @@
+# 比較生成物の配置
+
+型検査中にdocs配下の比較用生成JSも検査され、追加hintが出ていたため、比較出力を既存の生成物領域dist-design-review/baselineへ移した。tsconfigや検証基準は変更していない。歴史的証跡・原稿・テストは除外していない。baseline-distの再生成コピーは非追跡の一時資材。修正前53hintのログをafter-check-with-generated-copy.logへ保全し、移設後の検証結果を最終結果とする。

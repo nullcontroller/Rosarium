@@ -1,0 +1,30 @@
+{
+  "productionReadOnly": true,
+  "expectedCommit": "fca1a072566dc5e1cc30713486d92832b323edf3",
+  "rows": [
+    {
+      "route": "/",
+      "httpStatus": 200,
+      "bodyMatchesBaseline": true
+    },
+    {
+      "route": "/cases/",
+      "httpStatus": 200,
+      "bodyMatchesBaseline": true
+    },
+    {
+      "route": "/garden-notes/",
+      "httpStatus": 200,
+      "bodyMatchesBaseline": true
+    }
+  ],
+  "deployments": [
+    {
+      "id": 47630249591,
+      "head_sha": "fca1a072566dc5e1cc30713486d92832b323edf3",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/nullcontroller/Rosarium/actions/runs/47630249591"
+    }
+  ]
+}

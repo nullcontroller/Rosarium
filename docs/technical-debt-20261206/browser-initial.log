@@ -1,0 +1,64 @@
+home-1440-light identical
+planning-1440-light identical
+system-design-1440-light identical
+cases-1440-light identical
+career-1440-light identical
+essays-ai-investment-strategy-1440-light identical
+essays-it-strategy-and-not-building-1440-light identical
+reference-glossary-1440-light identical
+home-1440-dark identical
+planning-1440-dark identical
+system-design-1440-dark difference
+cases-1440-dark identical
+career-1440-dark identical
+essays-ai-investment-strategy-1440-dark identical
+essays-it-strategy-and-not-building-1440-dark identical
+reference-glossary-1440-dark identical
+home-390-light identical
+planning-390-light identical
+system-design-390-light identical
+cases-390-light identical
+career-390-light identical
+essays-ai-investment-strategy-390-light identical
+essays-it-strategy-and-not-building-390-light identical
+reference-glossary-390-light identical
+home-390-dark identical
+planning-390-dark identical
+system-design-390-dark identical
+cases-390-dark identical
+career-390-dark identical
+essays-ai-investment-strategy-390-dark identical
+essays-it-strategy-and-not-building-390-dark identical
+reference-glossary-390-dark identical
+home-320-light identical
+planning-320-light identical
+system-design-320-light identical
+cases-320-light difference
+career-320-light identical
+essays-ai-investment-strategy-320-light difference
+essays-it-strategy-and-not-building-320-light identical
+reference-glossary-320-light identical
+home-320-dark identical
+planning-320-dark identical
+system-design-320-dark identical
+cases-320-dark identical
+career-320-dark identical
+essays-ai-investment-strategy-320-dark identical
+essays-it-strategy-and-not-building-320-dark identical
+reference-glossary-320-dark identical
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+locator.waitFor: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('#reference-main-results details').first() to be visible
+
+    at D:\99.Codexdata\.codex\worktrees\rosarium-technical-debt-20261206\Rosarium\docs\technical-debt-20261206\browser.mjs:5:547 {
+  log: [
+    "  - waiting for locator('#reference-main-results details').first() to be visible"
+  ],
+  name: 'TimeoutError'
+}
+
+Node.js v24.15.0

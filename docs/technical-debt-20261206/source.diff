@@ -1,0 +1,398 @@
+diff --git a/README.md b/README.md
+index 17e8815..a4e2790 100644
+--- a/README.md
++++ b/README.md
+@@ -3 +3 @@
+-Rosariumは、AIを主軸に、設計・実務・思想を考察するPersonal Technical Siteです。AIだけでなく、文脈に応じてDXなど周辺の技術・設計領域も扱います。
++Rosariumは、IT戦略・企画、DX、システム設計、AI・数理の専門知識と事例を整理・公開する技術ポートフォリオです。Markdownを正本として、レビューと品質検証を経てAstroから静的HTMLを生成します。
+@@ -5 +5 @@ Rosariumは、AIを主軸に、設計・実務・思想を考察するPersonal T
+-MarkdownをGitで管理し、レビュー・検証を経てAstroから静的HTMLを生成します。
++**[公開サイト](https://rosarium-tech.com/)**
+@@ -7 +7 @@ MarkdownをGitで管理し、レビュー・検証を経てAstroから静的HTML
+-**[サイトを見る](https://rosarium-tech.com/)**
++[IT戦略・企画](https://rosarium-tech.com/planning/) / [DX](https://rosarium-tech.com/dx/) / [システム設計](https://rosarium-tech.com/system-design/) / [AI・数理](https://rosarium-tech.com/ai/) / [事例](https://rosarium-tech.com/cases/) / [キャリア](https://rosarium-tech.com/career/) / [用語・数式集](https://rosarium-tech.com/reference/)
+@@ -9 +9 @@ MarkdownをGitで管理し、レビュー・検証を経てAstroから静的HTML
+-[キャリア](https://rosarium-tech.com/career/) / [AI](https://rosarium-tech.com/ai/) / [DX](https://rosarium-tech.com/dx/) / [企画](https://rosarium-tech.com/planning/)
++## 分類と制作ルールの正本
+@@ -11,2 +11,6 @@ MarkdownをGitで管理し、レビュー・検証を経てAstroから静的HTML
+-中心テーマ：Applied AI / System Architecture / Knowledge・Context / Evaluation・HITL / AI-Assisted Software Engineering / AI System Lifecycle。
+-既存システムの改善・モダナイゼーションは、設計原則を適用した実務事例として扱います。
++- 専門領域の問いと責務: [専門領域と主分類](docs/knowledge-domains.md)。実装定義はsrc/data/knowledge-domains.mjs。
++- 原稿・日付・記事ID: [Authoring Guide](docs/authoring-guide.md)。
++- 公開・統合・退役と旧URL: [コンテンツライフサイクル](docs/content-lifecycle.md)。
++- 読者向け更新履歴と原記録: [更新履歴方針](docs/content-history-policy.md)。
++- 図解と本文の統合: [共通図解規約](docs/visual-editorial/design-standard.md)。
++- レビュー証跡・一時資材・スクリプト: [リポジトリ保守](docs/repository-maintenance.md)。
+@@ -14,10 +18 @@ MarkdownをGitで管理し、レビュー・検証を経てAstroから静的HTML
+-価値発見と業務要件の定義を、今後深めたい専門領域として[企画](https://rosarium-tech.com/planning/#purpose)に整理しています。現在の実務実績とは区別して扱います。
+-
+-## 領域の境界
+-
+-- **企画**：何を、なぜ、どこまでシステム化するか。業務課題、業務要件・業務目標、価値・KPI、対象と対象外、投資・優先順位を決め、業務要件を要件定義へ渡します。
+-- **要件定義・システムアーキテクチャ**：与えられた業務要件を、実現可能な機能・非機能要件、役割分担、方式、検証・移行・運用へ具体化します。
+-- **DX**：デジタル技術による業務・価値・組織の変化を扱います。企画と同義ではありません。
+-- **AI**：AIの性質と、AI・人間・既存システムを組み合わせる設計・実践を扱います。**実践事例**は実際の担当範囲と確認できた結果を示します。
+-
+-企画 → 業務要件・業務目標 → システム要件 → 実現方式を区別します。PoCや利用者評価から前段へ戻る反復も含めます。企画入口は既存の知識記事を横断参照し、現時点では企画担当の実務Caseを掲載していません。分類の詳細は[執筆ガイド](docs/authoring-guide.md#企画要件定義dxの判断基準)を参照してください。
++分類はキーワードや物理ディレクトリではなく本文の中心的な問いで決定します。現在の実務経験、個人開発、仮想設計、将来の志向は区別します。上記文書を正本とし、このREADMEに分類規則の全文を複製しません。
+diff --git a/docs/repository-maintenance.md b/docs/repository-maintenance.md
+new file mode 100644
+index 0000000..3e6f3d6
+--- /dev/null
++++ b/docs/repository-maintenance.md
+@@ -0,0 +1,23 @@
++# リポジトリ保守
++
++## 役割と正本
++
++公開原稿はsrc/content、分類はsrc/data/knowledge-domains.mjs、旧URL互換はsrc/data/compatibility-urls.mjs、GARDEN NOTESはsrc/data/recent-growth.tsを正本とする。公開イベントを表示都合で消さない。詳細はauthoring-guide.md、content-lifecycle.md、content-history-policy.mdに従う。
++
++scripts/verify-*.mjsは現在の受入契約、scripts/*.test.mjsは回帰テスト、scripts/libは小さな共通処理。巨大な検証フレームワークは作らない。ファイル走査とPagefind fragment読取はlib/build-files.mjsを再利用し、欠落・破損を黙認しない。
++
++## 証跡と一時資材
++
++日付付きdocs配下の承認・レビュー報告書、原稿差分、検証結果、代表画像は歴史的証跡。現行仕様書とは区別し、古いという理由で削除・書換しない。再生成可能なbuild出力とnode_modulesは既存.gitignore対象。比較出力コピーは作業ディレクトリの.gitignoreへ明示し、Gitへ追加しない。
++
++新しい証跡は必要な代表画像、機械可読な結果、コマンドと対象SHAを揃える。同一出力を複数の日付へ無条件に複製しない。過去証跡の外部アーカイブ化はアクセス継続性・参照・承認を確認する別案件とする。
++
++## 不要資産の判定
++
++import、Markdown、メタデータ、動的登録、CSS、生成HTML、検索、PWA、互換URLを確認する。検索に出ないことだけで未使用と判定しない。外部直リンクの要否が未確定の公開画像は保全する。記事の削除・統合、公開URL、ユーザーデータは著者承認事項。
++
++変更前の基準出力、コンテンツhash、テスト結果を取得し、小さな変更単位で検証する。品質基準・テストの目的を維持する。依存更新はlockfileの経路と適用範囲を確認し、共有node_modulesへ変更しない。
++
++## レビューと公開
++
++専用ブランチ、隔離出力、新しいステージングURLを使う。既存worktree、未コミット変更、レビューURLを上書きしない。独立レビューと著者の承認までmasterと本番を変更しない。内部整理はGARDEN NOTESへ自動追記しない。
+diff --git a/package-lock.json b/package-lock.json
+index 841e9fb..1c85e6f 100644
+--- a/package-lock.json
++++ b/package-lock.json
+@@ -11 +10,0 @@
+-        "@pagefind/default-ui": "^1.5.2",
+@@ -1807,6 +1805,0 @@
+-    "node_modules/@pagefind/default-ui": {
+-      "version": "1.5.2",
+-      "resolved": "https://registry.npmjs.org/@pagefind/default-ui/-/default-ui-1.5.2.tgz",
+-      "integrity": "sha512-pm1LMnQg8N2B3n2TnjKlhaFihpz6zTiA4HiGQ6/slKO/+8K9CAU5kcjdSSPgpuk1PMuuN4hxLipUIifnrkl3Sg==",
+-      "license": "MIT"
+-    },
+diff --git a/package.json b/package.json
+index 26b9e9c..2b07048 100644
+--- a/package.json
++++ b/package.json
+@@ -21 +20,0 @@
+-    "@pagefind/default-ui": "^1.5.2",
+diff --git a/scripts/build-files.test.mjs b/scripts/build-files.test.mjs
+new file mode 100644
+index 0000000..c24c174
+--- /dev/null
++++ b/scripts/build-files.test.mjs
+@@ -0,0 +1,26 @@
++import test from "node:test";
++import assert from "node:assert/strict";
++import fs from "node:fs";
++import os from "node:os";
++import path from "node:path";
++import { gzipSync } from "node:zlib";
++import { walkFiles, readSearchFragments } from "./lib/build-files.mjs";
++function fixture(t) {const root=fs.mkdtempSync(path.join(os.tmpdir(),"rosarium-build-files-"));t.after(()=>fs.rmSync(root,{recursive:true,force:true}));return root;}
++test("traversal retains nested, hidden and non-HTML files; missing roots stay fatal",t=>{
++ const root=fixture(t);fs.mkdirSync(path.join(root,"empty"));fs.mkdirSync(path.join(root,"nested","deep"),{recursive:true});
++ const names=[".hidden","index.html","nested/data.json","nested/deep/image.svg"];
++ for(const f of names)fs.writeFileSync(path.join(root,f),f);
++ assert.deepEqual(walkFiles(root).map(p=>path.relative(root,p).split(path.sep).join("/")).sort(),names.sort());
++ assert.throws(()=>walkFiles(path.join(root,"missing")),{code:"ENOENT"});
++});
++test("Pagefind prefix and complete Japanese metadata decode without loss",t=>{
++ const root=fixture(t),dir=path.join(root,"pagefind","fragment");fs.mkdirSync(dir,{recursive:true});
++ const data={url:"/example/",meta:{title:"日本語",last_updated:"2026-12-06"},content:"本文と数式"};
++ fs.writeFileSync(path.join(dir,"one.pf_fragment"),gzipSync("pagefind_dcd"+JSON.stringify(data)));
++ assert.deepEqual(readSearchFragments(root),[data]);
++});
++test("missing or corrupt search input cannot silently pass a quality check",t=>{
++ const root=fixture(t),dir=path.join(root,"pagefind","fragment");assert.throws(()=>readSearchFragments(root),{code:"ENOENT"});
++ fs.mkdirSync(dir,{recursive:true});const file=path.join(dir,"bad.pf_fragment");fs.writeFileSync(file,"not gzip");assert.throws(()=>readSearchFragments(root));
++ fs.writeFileSync(file,gzipSync('pagefind_{broken'));assert.throws(()=>readSearchFragments(root),SyntaxError);
++});
+diff --git a/scripts/lib/build-files.mjs b/scripts/lib/build-files.mjs
+new file mode 100644
+index 0000000..a53bc6e
+--- /dev/null
++++ b/scripts/lib/build-files.mjs
+@@ -0,0 +1,28 @@
++import fs from "node:fs";
++import path from "node:path";
++import { gunzipSync } from "node:zlib";
++
++/** Enumerate build/source files in native readdir order. Do not follow directory symlinks.
++ * Keep missing/unreadable roots fatal: quality checks must not silently inspect zero files.
++ * @param {string} directory
++ * @returns {string[]}
++ */
++export function walkFiles(directory) {
++  return fs.readdirSync(directory, { withFileTypes: true }).flatMap(entry => {
++    const file = path.join(directory, entry.name);
++    return entry.isDirectory() ? walkFiles(file) : [file];
++  });
++}
++
++/** Read Pagefind's gzip fragments, retaining its prefix before the JSON payload.
++ * Corrupt/missing input remains fatal, as in the original validators.
++ * @param {string} root Built site root, not the fragment directory.
++ * @returns {any[]}
++ */
++export function readSearchFragments(root) {
++  const directory = path.join(root, "pagefind", "fragment");
++  return fs.readdirSync(directory).map(file => {
++    const text = gunzipSync(fs.readFileSync(path.join(directory, file))).toString("utf8");
++    return JSON.parse(text.slice(text.indexOf("{")));
++  });
++}
+diff --git a/scripts/verify-accessibility.mjs b/scripts/verify-accessibility.mjs
+index 17c8aac..44aa045 100644
+--- a/scripts/verify-accessibility.mjs
++++ b/scripts/verify-accessibility.mjs
+@@ -0,0 +1 @@
++import { walkFiles as walk } from "./lib/build-files.mjs";
+@@ -3 +3,0 @@ import fs from "node:fs";
+-import path from "node:path";
+@@ -6,5 +5,0 @@ import { load } from "cheerio";
+-const walk = (directory) =>
+-  fs.readdirSync(directory, { withFileTypes: true }).flatMap((entry) => {
+-    const target = path.join(directory, entry.name);
+-    return entry.isDirectory() ? walk(target) : [target];
+-  });
+diff --git a/scripts/verify-analytics.mjs b/scripts/verify-analytics.mjs
+index 04f644e..f0442ad 100644
+--- a/scripts/verify-analytics.mjs
++++ b/scripts/verify-analytics.mjs
+@@ -0,0 +1 @@
++import { walkFiles as walk } from "./lib/build-files.mjs";
+@@ -3 +3,0 @@ import fs from "node:fs";
+-import path from "node:path";
+@@ -10,4 +9,0 @@ assert(measurementId, "GA4 Measurement ID must have a single source");
+-const walk = (dir) => fs.readdirSync(dir, { withFileTypes: true }).flatMap((entry) => {
+-  const file = path.join(dir, entry.name);
+-  return entry.isDirectory() ? walk(file) : [file];
+-});
+diff --git a/scripts/verify-breadcrumbs.mjs b/scripts/verify-breadcrumbs.mjs
+index eb6037e..861eb21 100644
+--- a/scripts/verify-breadcrumbs.mjs
++++ b/scripts/verify-breadcrumbs.mjs
+@@ -0,0 +1 @@
++import { walkFiles as walk } from "./lib/build-files.mjs";
+@@ -7 +7,0 @@ const root = process.argv[2] || "dist";
+-const walk = dir => fs.readdirSync(dir,{withFileTypes:true}).flatMap(e=>e.isDirectory()?walk(path.join(dir,e.name)):[path.join(dir,e.name)]);
+diff --git a/scripts/verify-client-id.mjs b/scripts/verify-client-id.mjs
+index cda8a1f..8b73ba9 100644
+--- a/scripts/verify-client-id.mjs
++++ b/scripts/verify-client-id.mjs
+@@ -0,0 +1 @@
++import { walkFiles as walk, readSearchFragments } from "./lib/build-files.mjs";
+@@ -4 +4,0 @@ import assert from 'node:assert/strict';
+-import { gunzipSync } from 'node:zlib';
+@@ -30 +29,0 @@ assert(!config.paths.includes(route), 'Do not cache the diagnostic document for
+-const walk = dir => fs.readdirSync(dir, { withFileTypes: true }).flatMap(e => e.isDirectory() ? walk(path.join(dir, e.name)) : [path.join(dir, e.name)]);
+@@ -35,3 +34 @@ for (const file of walk(root).filter(f => f.endsWith('.html'))) {
+-for (const file of fs.readdirSync(root + '/pagefind/fragment')) {
+-  const text = gunzipSync(fs.readFileSync(root + '/pagefind/fragment/' + file)).toString('utf8');
+-  const fragment = JSON.parse(text.slice(text.indexOf('{')));
++for (const fragment of readSearchFragments(root)) {
+diff --git a/scripts/verify-design-studies-build.mjs b/scripts/verify-design-studies-build.mjs
+index d649a54..2f57166 100644
+--- a/scripts/verify-design-studies-build.mjs
++++ b/scripts/verify-design-studies-build.mjs
+@@ -0,0 +1 @@
++import { readSearchFragments } from "./lib/build-files.mjs";
+@@ -4 +4,0 @@ import path from "node:path";
+-import { gunzipSync } from "node:zlib";
+@@ -148,4 +148 @@ console.log("Verified six published virtual studies, public hub/context links, i
+-const fragments = fs.readdirSync("dist/pagefind/fragment").map(file => {
+-  const text = gunzipSync(fs.readFileSync(`dist/pagefind/fragment/${file}`)).toString("utf8");
+-  return JSON.parse(text.slice(text.indexOf("{")));
+-});
++const fragments = readSearchFragments("dist");
+diff --git a/scripts/verify-domain-classification.mjs b/scripts/verify-domain-classification.mjs
+index bf30d28..b11f6d9 100644
+--- a/scripts/verify-domain-classification.mjs
++++ b/scripts/verify-domain-classification.mjs
+@@ -0,0 +1 @@
++import { walkFiles as walk } from "./lib/build-files.mjs";
+@@ -11 +11,0 @@ const root = process.argv[2] || "dist";
+-const walk = dir => fs.readdirSync(dir, {withFileTypes:true}).flatMap(item => item.isDirectory() ? walk(path.join(dir,item.name)) : [path.join(dir,item.name)]);
+diff --git a/scripts/verify-index.mjs b/scripts/verify-index.mjs
+index f40dd99..5145333 100644
+--- a/scripts/verify-index.mjs
++++ b/scripts/verify-index.mjs
+@@ -0,0 +1 @@
++import { walkFiles as walk } from "./lib/build-files.mjs";
+@@ -11 +11,0 @@ const root=process.argv[2]||'dist';
+-const walk=d=>fs.readdirSync(d,{withFileTypes:true}).flatMap(e=>e.isDirectory()?walk(path.join(d,e.name)):[path.join(d,e.name)]);
+diff --git a/scripts/verify-last-updated.mjs b/scripts/verify-last-updated.mjs
+index b92df58..86e6aa5 100644
+--- a/scripts/verify-last-updated.mjs
++++ b/scripts/verify-last-updated.mjs
+@@ -0,0 +1 @@
++import { walkFiles as walk, readSearchFragments } from "./lib/build-files.mjs";
+@@ -7 +7,0 @@ import { readReviewTargets } from "./review-targets.mjs";
+-import { gunzipSync } from "node:zlib";
+@@ -13,4 +12,0 @@ const previewIds = new Set(buildRoot === "dist-review" ? readReviewTargets() : [
+-const walk = (dir) => fs.readdirSync(dir, { withFileTypes: true }).flatMap((entry) => {
+-  const file = path.join(dir, entry.name);
+-  return entry.isDirectory() ? walk(file) : [file];
+-});
+@@ -73,3 +69 @@ const feed = JSON.parse(fs.readFileSync(`${buildRoot}/feed.json`, "utf8"));
+-for (const file of fs.readdirSync(`${buildRoot}/pagefind/fragment`)) {
+-  const text = gunzipSync(fs.readFileSync(`${buildRoot}/pagefind/fragment/${file}`)).toString("utf8");
+-  const fragment = JSON.parse(text.slice(text.indexOf("{")));
++for (const fragment of readSearchFragments(buildRoot)) {
+diff --git a/scripts/verify-links.mjs b/scripts/verify-links.mjs
+index 5dc2a02..7822e87 100644
+--- a/scripts/verify-links.mjs
++++ b/scripts/verify-links.mjs
+@@ -0,0 +1 @@
++import { walkFiles as walk } from "./lib/build-files.mjs";
+@@ -8,6 +8,0 @@ const root = path.resolve("dist"),
+-const walk = (d) =>
+-  fs
+-    .readdirSync(d, { withFileTypes: true })
+-    .flatMap((e) =>
+-      e.isDirectory() ? walk(path.join(d, e.name)) : [path.join(d, e.name)],
+-    );
+diff --git a/scripts/verify-performance-budget.mjs b/scripts/verify-performance-budget.mjs
+index 1a46910..6857b81 100644
+--- a/scripts/verify-performance-budget.mjs
++++ b/scripts/verify-performance-budget.mjs
+@@ -0,0 +1 @@
++import { walkFiles as walk } from "./lib/build-files.mjs";
+@@ -3 +3,0 @@ import fs from "node:fs";
+-import path from "node:path";
+@@ -16,5 +15,0 @@ const additionalHtmlPageBudget = 48 * 1024;
+-const walk = (directory) =>
+-  fs.readdirSync(directory, { withFileTypes: true }).flatMap((entry) => {
+-    const target = path.join(directory, entry.name);
+-    return entry.isDirectory() ? walk(target) : [target];
+-  });
+diff --git a/scripts/verify-prose-layout.mjs b/scripts/verify-prose-layout.mjs
+index b009ce0..1a0647b 100644
+--- a/scripts/verify-prose-layout.mjs
++++ b/scripts/verify-prose-layout.mjs
+@@ -0,0 +1 @@
++import { walkFiles as walk } from "./lib/build-files.mjs";
+@@ -2 +2,0 @@ import fs from 'node:fs';
+-import path from 'node:path';
+@@ -6 +5,0 @@ import { proseLineBreaks } from './prose-line-breaks.mjs';
+-const walk = d => fs.readdirSync(d,{withFileTypes:true}).flatMap(e=>e.isDirectory()?walk(path.join(d,e.name)):[path.join(d,e.name)]);
+diff --git a/scripts/verify-public-site.mjs b/scripts/verify-public-site.mjs
+index 189d261..18e4bca 100644
+--- a/scripts/verify-public-site.mjs
++++ b/scripts/verify-public-site.mjs
+@@ -0,0 +1 @@
++import { walkFiles as walk } from "./lib/build-files.mjs";
+@@ -5,6 +5,0 @@ import { load } from "cheerio";
+-const walk = (d) =>
+-  fs
+-    .readdirSync(d, { withFileTypes: true })
+-    .flatMap((e) =>
+-      e.isDirectory() ? walk(path.join(d, e.name)) : [path.join(d, e.name)],
+-    );
+diff --git a/scripts/verify-reader-sitemap.mjs b/scripts/verify-reader-sitemap.mjs
+index cf9afdc..b938d88 100644
+--- a/scripts/verify-reader-sitemap.mjs
++++ b/scripts/verify-reader-sitemap.mjs
+@@ -0,0 +1 @@
++import { walkFiles as walk } from "./lib/build-files.mjs";
+@@ -7 +7,0 @@ const root=process.argv[2]||"dist";
+-const walk=d=>fs.readdirSync(d,{withFileTypes:true}).flatMap(e=>e.isDirectory()?walk(path.join(d,e.name)):[path.join(d,e.name)]);
+diff --git a/scripts/verify-review-targets.mjs b/scripts/verify-review-targets.mjs
+index 143ddc6..f7b9e31 100644
+--- a/scripts/verify-review-targets.mjs
++++ b/scripts/verify-review-targets.mjs
+@@ -0,0 +1 @@
++import { walkFiles as files } from "./lib/build-files.mjs";
+@@ -46 +46,0 @@ for(const id of ids.filter(id=>id.startsWith("cases/design-studies/"))) assert(h
+-const files = dir => fs.readdirSync(dir,{withFileTypes:true}).flatMap(e=>e.isDirectory()?files(path.join(dir,e.name)):[path.join(dir,e.name)]);
+diff --git a/scripts/verify-seo.mjs b/scripts/verify-seo.mjs
+index 3ee675b..c1946a5 100644
+--- a/scripts/verify-seo.mjs
++++ b/scripts/verify-seo.mjs
+@@ -0,0 +1 @@
++import { walkFiles as walk } from "./lib/build-files.mjs";
+@@ -6,5 +6,0 @@ import { load } from "cheerio";
+-const walk = (directory) =>
+-  fs.readdirSync(directory, { withFileTypes: true }).flatMap((entry) => {
+-    const target = path.join(directory, entry.name);
+-    return entry.isDirectory() ? walk(target) : [target];
+-  });
+diff --git a/scripts/verify-toc.mjs b/scripts/verify-toc.mjs
+index a974319..1c1b119 100644
+--- a/scripts/verify-toc.mjs
++++ b/scripts/verify-toc.mjs
+@@ -0,0 +1 @@
++import { walkFiles as walk } from "./lib/build-files.mjs";
+@@ -6,4 +6,0 @@ import { load } from "cheerio";
+-const walk = (directory) => fs.readdirSync(directory, { withFileTypes: true }).flatMap((entry) => {
+-  const file = path.join(directory, entry.name);
+-  return entry.isDirectory() ? walk(file) : [file];
+-});
+diff --git a/src/components/ActionLink.astro b/src/components/ActionLink.astro
+deleted file mode 100644
+index 1c60ef5..0000000
+--- a/src/components/ActionLink.astro
++++ /dev/null
+@@ -1,15 +0,0 @@
+----
+-import Icon from "./Icon.astro";
+-import type { IconName } from "../lib/icons";
+-interface Props {
+-  href: string;
+-  icon?: IconName;
+-  label: string;
+-}
+-const { href, icon = "arrow", label } = Astro.props;
+----
+-
+-<a class="action-link" href={href}>
+-  <span>{label}</span>
+-  <Icon name={icon} size="meta" />
+-</a>
+diff --git a/src/env.d.ts b/src/env.d.ts
+index f00894e..f964fe0 100644
+--- a/src/env.d.ts
++++ b/src/env.d.ts
+@@ -2 +1,0 @@
+-declare module "@pagefind/default-ui";
+diff --git a/src/styles/global.css b/src/styles/global.css
+index f973fd8..53af836 100644
+--- a/src/styles/global.css
++++ b/src/styles/global.css
+@@ -1241,7 +1240,0 @@ blockquote {
+-.pagefind-ui {
+-  --pagefind-ui-primary: var(--accent);
+-  --pagefind-ui-text: var(--ink);
+-  --pagefind-ui-background: var(--surface);
+-  --pagefind-ui-border: var(--line);
+-  --pagefind-ui-font: inherit;
+-}
+@@ -1541,3 +1533,0 @@ blockquote {
+-.library-links .action-link {
+-  text-decoration-line: underline;
+-}
+@@ -1750,16 +1739,0 @@ blockquote {
+-.action-link {
+-  display: inline-flex;
+-  min-height: 44px;
+-  align-items: center;
+-  gap: 0.35rem;
+-  font-weight: 650;
+-  text-decoration-line: underline;
+-  text-underline-offset: 0.25em;
+-}
+-.action-link .icon {
+-  transition: transform 0.15s ease;
+-}
+-.action-link:hover .icon,
+-.action-link:focus-visible .icon {
+-  transform: translateX(0.15rem);
+-}

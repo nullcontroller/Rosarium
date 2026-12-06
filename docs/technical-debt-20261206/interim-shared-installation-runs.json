@@ -1,0 +1,26 @@
+[
+  {
+    "name": "check",
+    "command": "npm run check",
+    "status": 0,
+    "ms": 163446
+  },
+  {
+    "name": "tests",
+    "command": "npm test",
+    "status": 0,
+    "ms": 14376
+  },
+  {
+    "name": "build",
+    "command": "npm run build",
+    "status": 0,
+    "ms": 113169
+  },
+  {
+    "name": "review-build",
+    "command": "node scripts/build-review.mjs",
+    "status": 0,
+    "ms": 21639
+  }
+]

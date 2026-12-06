@@ -1,0 +1,8 @@
+{
+  "component": "src/components/ActionLink.astro",
+  "sourceReferences": [],
+  "generatedPages": 221,
+  "generatedMatches": 0,
+  "dynamicRegistration": "markdown.mjs uses semantic adf-directive names only; no component glob registry",
+  "decision": "A: unused component and dedicated selectors removable"
+}

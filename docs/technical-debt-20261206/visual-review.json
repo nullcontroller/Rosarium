@@ -1,0 +1,44 @@
+{
+  "method": "Three byte-different JPEG pairs decoded to raw RGB with sharp; no pixel has a max channel difference greater than 3/255. Representative before/after visual inspection showed no layout or content difference. This is recorded as raster noise, not exact equality.",
+  "rows": [
+    {
+      "stem": "system-design-1440-dark",
+      "pixelsChangedAbove3": 0,
+      "bounds": {
+        "x0": 99999,
+        "y0": 99999,
+        "x1": 0,
+        "y1": 0
+      },
+      "meanMaxChannelDifference": 0.00015
+    },
+    {
+      "stem": "cases-320-light",
+      "pixelsChangedAbove3": 0,
+      "bounds": {
+        "x0": 99999,
+        "y0": 99999,
+        "x1": 0,
+        "y1": 0
+      },
+      "meanMaxChannelDifference": 0.000425
+    },
+    {
+      "stem": "essays-ai-investment-strategy-320-light",
+      "pixelsChangedAbove3": 0,
+      "bounds": {
+        "x0": 99999,
+        "y0": 99999,
+        "x1": 0,
+        "y1": 0
+      },
+      "meanMaxChannelDifference": 0.000425
+    }
+  ],
+  "reviewedPairs": [
+    "cases-320-light",
+    "system-design-1440-dark",
+    "essays-ai-investment-strategy-320-light"
+  ],
+  "notAQualityThresholdChange": true
+}

@@ -1,0 +1,52 @@
+{
+  "status": "passed",
+  "htmlPages": 221,
+  "protectedFiles": 648,
+  "unchangedDocuments": [
+    "sitemap.xml",
+    "rss.xml",
+    "feed.xml",
+    "feed.json",
+    "bookmarks.json"
+  ],
+  "pwaPaths": 148,
+  "pwaAssets": 360,
+  "workerVersions": {
+    "before": "a80f80f8e7b5f36c",
+    "after": "b21fb09d63a21954"
+  },
+  "before": {
+    "totalBytes": 21654601,
+    "htmlBytes": 12090022,
+    "cssBytes": 183596,
+    "jsBytes": 539407,
+    "files": 925
+  },
+  "after": {
+    "totalBytes": 21654079,
+    "htmlBytes": 12090022,
+    "cssBytes": 183073,
+    "jsBytes": 539407,
+    "files": 925
+  },
+  "representatives": [
+    {
+      "path": "index.html",
+      "beforeBytes": 39705,
+      "afterBytes": 39705,
+      "dom": 324
+    },
+    {
+      "path": "cases/index.html",
+      "beforeBytes": 40069,
+      "afterBytes": 40069,
+      "dom": 357
+    },
+    {
+      "path": "reference/glossary/index.html",
+      "beforeBytes": 687465,
+      "afterBytes": 687465,
+      "dom": 8367
+    }
+  ]
+}

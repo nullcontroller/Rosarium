@@ -1,0 +1,20 @@
+{
+  "offline": {
+    "cacheNames": [
+      "rosarium-pwa-production-b21fb09d63a21954"
+    ],
+    "documentReload": true,
+    "referenceSearch": true,
+    "warmedSiteSearch": true,
+    "note": "Only visited resources and the warmed query are expected offline, per existing policy."
+  },
+  "staging": {
+    "url": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/technical-debt-cleanup-20261206-r1/",
+    "navigation": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/technical-debt-cleanup-20261206-r1/cases/",
+    "errors": [],
+    "robots": "noindex",
+    "analyticsInitializer": false
+  },
+  "method": "Edge isolated browser contexts; no user data; analytics blocked",
+  "status": "passed"
+}
