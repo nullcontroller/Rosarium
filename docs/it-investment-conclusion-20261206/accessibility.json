@@ -1,0 +1,52 @@
+{
+  "scope": "New article headings, alt text, image-link labels, MathML and authored SVG colours only; not a full WCAG conformance declaration",
+  "singleH1": true,
+  "headingLevels": [
+    1,
+    2,
+    2,
+    2,
+    3,
+    3,
+    2,
+    2,
+    3,
+    2,
+    3,
+    3,
+    2,
+    2,
+    2,
+    3,
+    3,
+    3,
+    3,
+    2,
+    2,
+    2,
+    3,
+    2,
+    2,
+    3,
+    2
+  ],
+  "mathML": 8,
+  "diagrams": 12,
+  "responsiveAssets": 48,
+  "contrast": [
+    {
+      "theme": "light",
+      "textOnBackground": 11.971374462023576,
+      "accentOnBackground": 7.372632232150668,
+      "accentOnNode": 7.277010456560551,
+      "lineOnBackground": 3.4156250766381584
+    },
+    {
+      "theme": "dark",
+      "textOnBackground": 12.331646497452041,
+      "accentOnBackground": 8.73387122167801,
+      "accentOnNode": 7.714483503978904,
+      "lineOnBackground": 6.093749166236655
+    }
+  ]
+}

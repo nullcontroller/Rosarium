@@ -1,0 +1,230 @@
+diff --git a/public/diagrams/editorial/it-investment-cycle-narrow-dark.svg b/public/diagrams/editorial/it-investment-cycle-narrow-dark.svg
+index 83615ca..ce1eff3 100644
+--- a/public/diagrams/editorial/it-investment-cycle-narrow-dark.svg
++++ b/public/diagrams/editorial/it-investment-cycle-narrow-dark.svg
+@@ -1 +1 @@
+-<svg xmlns="http://www.w3.org/2000/svg" width="280" height="450" viewBox="0 0 280 450" style="background:#1c282c" role="img" aria-labelledby="title desc"><title id="title">判断根拠を次の改革へ戻す</title><desc id="desc">課題設定、改革構想、実現、成果評価、判断根拠の記録を循環させ、記録と評価を次の課題設定へ戻す。実務では必要に応じて工程を往復する。</desc><defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L6 3.5L0 7" fill="none" stroke="#92aa9e" stroke-width="1.4"/></marker></defs><g font-family="Yu Gothic UI,Yu Gothic,system-ui,sans-serif"><rect x="10" y="20" width="120" height="64" rx="7" fill="#20332d" stroke="#92aa9e" stroke-width="1.5"/><text x="70.0" y="58.0" text-anchor="middle" font-size="16" fill="#9bd0bb" font-weight="600">課題設定</text><rect x="150" y="20" width="120" height="64" rx="7" fill="#20332d" stroke="#92aa9e" stroke-width="1.5"/><text x="210.0" y="58.0" text-anchor="middle" font-size="16" fill="#9bd0bb" font-weight="600">改革構想</text><rect x="150" y="192" width="120" height="64" rx="7" fill="#20332d" stroke="#92aa9e" stroke-width="1.5"/><text x="210.0" y="230.0" text-anchor="middle" font-size="16" fill="#9bd0bb" font-weight="600">実現</text><rect x="150" y="365" width="120" height="64" rx="7" fill="#20332d" stroke="#92aa9e" stroke-width="1.5"/><text x="210.0" y="403.0" text-anchor="middle" font-size="16" fill="#9bd0bb" font-weight="600">成果評価</text><rect x="10" y="365" width="120" height="64" rx="7" fill="#20332d" stroke="#92aa9e" stroke-width="1.5"/><text x="70.0" y="403.0" text-anchor="middle" font-size="16" fill="#9bd0bb" font-weight="600">根拠を記録</text><path d="M130 52H143" fill="none" stroke="#92aa9e" stroke-width="1.6" marker-end="url(#arrow)"/><path d="M210 84V185" fill="none" stroke="#92aa9e" stroke-width="1.6" marker-end="url(#arrow)"/><path d="M210 256V358" fill="none" stroke="#92aa9e" stroke-width="1.6" marker-end="url(#arrow)"/><path d="M150 397H137" fill="none" stroke="#92aa9e" stroke-width="1.6" marker-end="url(#arrow)"/><path d="M70 365V91" fill="none" stroke="#92aa9e" stroke-width="1.6" marker-end="url(#arrow)"/><text x="108" y="209" text-anchor="middle" font-size="15" fill="#deebe6" font-weight="600">次の</text><text x="108" y="232" text-anchor="middle" font-size="15" fill="#deebe6" font-weight="600">判断へ</text><text x="108" y="255" text-anchor="middle" font-size="15" fill="#deebe6" font-weight="600">戻す</text></g></svg>
+\ No newline at end of file
++<svg xmlns="http://www.w3.org/2000/svg" width="280" height="1110" viewBox="0 0 280 1110" style="background:#1c282c" role="img" aria-labelledby="title desc"><title id="title">業務改革の習慣の転換</title><desc id="desc">依存型では現業が専門家へ改善を依頼し、専門家の分析・構想・設計と導入の後も次の改善を依頼する。目指す現業主体型では現業自身が業務を分析し改善を構想、専門家とAIで補完して実装・成果評価を行い、知識と判断根拠を次の改革へ戻す。すべてのSIerや企業の実態ではなく責任分担と行動様式を比較する概念モデル。</desc><defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L6 3.5L0 7" fill="none" stroke="#92aa9e" stroke-width="1.4"/></marker></defs><g font-family="Yu Gothic UI,Yu Gothic,system-ui,sans-serif"><text x="140" y="24" text-anchor="middle" font-size="16" font-weight="600" fill="#9bd0bb">従来の依存型</text><rect x="20" y="42" width="240" height="64" rx="7" fill="#20332d" stroke="#92aa9e" stroke-width="1.5"/><text x="140" y="68" text-anchor="middle" font-size="16" font-weight="600" fill="#9bd0bb">現業担当者</text><text x="140" y="90" text-anchor="middle" font-size="16" font-weight="600" fill="#9bd0bb">専門家へ改善を依頼</text><path d="M140 106V117" fill="none" stroke="#92aa9e" stroke-width="1.6" marker-end="url(#arrow)"/><rect x="20" y="123" width="240" height="64" rx="7" fill="#20332d" stroke="#92aa9e" stroke-width="1.5"/><text x="140" y="149" text-anchor="middle" font-size="16" font-weight="600" fill="#9bd0bb">専門家が分析・構想</text><text x="140" y="171" text-anchor="middle" font-size="16" font-weight="600" fill="#9bd0bb">設計を支援</text><path d="M140 187V198" fill="none" stroke="#92aa9e" stroke-width="1.6" marker-end="url(#arrow)"/><rect x="20" y="204" width="240" height="64" rx="7" fill="#20332d" stroke="#92aa9e" stroke-width="1.5"/><text x="140" y="241" text-anchor="middle" font-size="16" font-weight="600" fill="#9bd0bb">システムを導入</text><path d="M140 268V279" fill="none" stroke="#92aa9e" stroke-width="1.6" marker-end="url(#arrow)"/><rect x="20" y="285" width="240" height="64" rx="7" fill="#20332d" stroke="#92aa9e" stroke-width="1.5" stroke-dasharray="5 4"/><text x="140" y="311" text-anchor="middle" font-size="16" font-weight="600" fill="#9bd0bb">次の改善も</text><text x="140" y="333" text-anchor="middle" font-size="16" font-weight="600" fill="#9bd0bb">専門家へ依頼</text><path d="M20 317H5V74H13" fill="none" stroke="#92aa9e" stroke-width="1.6" marker-end="url(#arrow)"/><text x="140" y="391" text-anchor="middle" font-size="16" font-weight="600" fill="#9bd0bb">目指す現業主体型</text><rect x="20" y="411" width="240" height="64" rx="7" fill="#20332d" stroke="#92aa9e" stroke-width="1.5"/><text x="140" y="437" text-anchor="middle" font-size="16" font-weight="600" fill="#9bd0bb">現業担当者</text><text x="140" y="459" text-anchor="middle" font-size="16" font-weight="600" fill="#9bd0bb">自ら業務を分析</text><path d="M140 475V503" fill="none" stroke="#92aa9e" stroke-width="1.6" marker-end="url(#arrow)"/><rect x="20" y="510" width="240" height="64" rx="7" fill="#20332d" stroke="#92aa9e" stroke-width="1.5"/><text x="140" y="547" text-anchor="middle" font-size="16" font-weight="600" fill="#9bd0bb">改善方法を構想</text><path d="M140 574V602" fill="none" stroke="#92aa9e" stroke-width="1.6" marker-end="url(#arrow)"/><rect x="20" y="609" width="240" height="64" rx="7" fill="#20332d" stroke="#92aa9e" stroke-width="1.5"/><text x="140" y="646" text-anchor="middle" font-size="16" font-weight="600" fill="#9bd0bb">専門家・AIが補完</text><path d="M140 673V701" fill="none" stroke="#92aa9e" stroke-width="1.6" marker-end="url(#arrow)"/><rect x="20" y="708" width="240" height="64" rx="7" fill="#20332d" stroke="#92aa9e" stroke-width="1.5"/><text x="140" y="745" text-anchor="middle" font-size="16" font-weight="600" fill="#9bd0bb">実装・成果評価</text><path d="M140 772V800" fill="none" stroke="#92aa9e" stroke-width="1.6" marker-end="url(#arrow)"/><rect x="20" y="807" width="240" height="64" rx="7" fill="#20332d" stroke="#92aa9e" stroke-width="1.5"/><text x="140" y="833" text-anchor="middle" font-size="16" font-weight="600" fill="#9bd0bb">業務知識と</text><text x="140" y="855" text-anchor="middle" font-size="16" font-weight="600" fill="#9bd0bb">判断根拠を蓄積</text><path d="M140 871V899" fill="none" stroke="#92aa9e" stroke-width="1.6" marker-end="url(#arrow)"/><rect x="20" y="906" width="240" height="64" rx="7" fill="#20332d" stroke="#92aa9e" stroke-width="1.5" stroke-dasharray="5 4"/><text x="140" y="943" text-anchor="middle" font-size="16" font-weight="600" fill="#9bd0bb">現業が次の改善を構想</text><path d="M260 938H275V443H267" fill="none" stroke="#92aa9e" stroke-width="1.6" marker-end="url(#arrow)"/><text x="140" y="1020" text-anchor="middle" font-size="14" font-weight="600" fill="#9bd0bb">依頼先の変更ではなく</text><text x="140" y="1042" text-anchor="middle" font-size="14" font-weight="600" fill="#9bd0bb">改革の主体と継続の構造を変える</text><text x="140" y="1084" text-anchor="middle" font-size="14" font-weight="600" fill="#9bd0bb">説明用の概念モデル</text></g></svg>
+\ No newline at end of file
+diff --git a/public/diagrams/editorial/it-investment-cycle-narrow-light.svg b/public/diagrams/editorial/it-investment-cycle-narrow-light.svg
+index daf50ae..f9f0258 100644
+--- a/public/diagrams/editorial/it-investment-cycle-narrow-light.svg
++++ b/public/diagrams/editorial/it-investment-cycle-narrow-light.svg
+@@ -1 +1 @@
+-<svg xmlns="http://www.w3.org/2000/svg" width="280" height="450" viewBox="0 0 280 450" style="background:#f5f7f1" role="img" aria-labelledby="title desc"><title id="title">判断根拠を次の改革へ戻す</title><desc id="desc">課題設定、改革構想、実現、成果評価、判断根拠の記録を循環させ、記録と評価を次の課題設定へ戻す。実務では必要に応じて工程を往復する。</desc><defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L6 3.5L0 7" fill="none" stroke="#718b7e" stroke-width="1.4"/></marker></defs><g font-family="Yu Gothic UI,Yu Gothic,system-ui,sans-serif"><rect x="10" y="20" width="120" height="64" rx="7" fill="#f1f6f2" stroke="#718b7e" stroke-width="1.5"/><text x="70.0" y="58.0" text-anchor="middle" font-size="16" fill="#145b4f" font-weight="600">課題設定</text><rect x="150" y="20" width="120" height="64" rx="7" fill="#f1f6f2" stroke="#718b7e" stroke-width="1.5"/><text x="210.0" y="58.0" text-anchor="middle" font-size="16" fill="#145b4f" font-weight="600">改革構想</text><rect x="150" y="192" width="120" height="64" rx="7" fill="#f1f6f2" stroke="#718b7e" stroke-width="1.5"/><text x="210.0" y="230.0" text-anchor="middle" font-size="16" fill="#145b4f" font-weight="600">実現</text><rect x="150" y="365" width="120" height="64" rx="7" fill="#f1f6f2" stroke="#718b7e" stroke-width="1.5"/><text x="210.0" y="403.0" text-anchor="middle" font-size="16" fill="#145b4f" font-weight="600">成果評価</text><rect x="10" y="365" width="120" height="64" rx="7" fill="#f1f6f2" stroke="#718b7e" stroke-width="1.5"/><text x="70.0" y="403.0" text-anchor="middle" font-size="16" fill="#145b4f" font-weight="600">根拠を記録</text><path d="M130 52H143" fill="none" stroke="#718b7e" stroke-width="1.6" marker-end="url(#arrow)"/><path d="M210 84V185" fill="none" stroke="#718b7e" stroke-width="1.6" marker-end="url(#arrow)"/><path d="M210 256V358" fill="none" stroke="#718b7e" stroke-width="1.6" marker-end="url(#arrow)"/><path d="M150 397H137" fill="none" stroke="#718b7e" stroke-width="1.6" marker-end="url(#arrow)"/><path d="M70 365V91" fill="none" stroke="#718b7e" stroke-width="1.6" marker-end="url(#arrow)"/><text x="108" y="209" text-anchor="middle" font-size="15" fill="#243439" font-weight="600">次の</text><text x="108" y="232" text-anchor="middle" font-size="15" fill="#243439" font-weight="600">判断へ</text><text x="108" y="255" text-anchor="middle" font-size="15" fill="#243439" font-weight="600">戻す</text></g></svg>
+\ No newline at end of file
++<svg xmlns="http://www.w3.org/2000/svg" width="280" height="1110" viewBox="0 0 280 1110" style="background:#f5f7f1" role="img" aria-labelledby="title desc"><title id="title">業務改革の習慣の転換</title><desc id="desc">依存型では現業が専門家へ改善を依頼し、専門家の分析・構想・設計と導入の後も次の改善を依頼する。目指す現業主体型では現業自身が業務を分析し改善を構想、専門家とAIで補完して実装・成果評価を行い、知識と判断根拠を次の改革へ戻す。すべてのSIerや企業の実態ではなく責任分担と行動様式を比較する概念モデル。</desc><defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L6 3.5L0 7" fill="none" stroke="#718b7e" stroke-width="1.4"/></marker></defs><g font-family="Yu Gothic UI,Yu Gothic,system-ui,sans-serif"><text x="140" y="24" text-anchor="middle" font-size="16" font-weight="600" fill="#145b4f">従来の依存型</text><rect x="20" y="42" width="240" height="64" rx="7" fill="#f1f6f2" stroke="#718b7e" stroke-width="1.5"/><text x="140" y="68" text-anchor="middle" font-size="16" font-weight="600" fill="#145b4f">現業担当者</text><text x="140" y="90" text-anchor="middle" font-size="16" font-weight="600" fill="#145b4f">専門家へ改善を依頼</text><path d="M140 106V117" fill="none" stroke="#718b7e" stroke-width="1.6" marker-end="url(#arrow)"/><rect x="20" y="123" width="240" height="64" rx="7" fill="#f1f6f2" stroke="#718b7e" stroke-width="1.5"/><text x="140" y="149" text-anchor="middle" font-size="16" font-weight="600" fill="#145b4f">専門家が分析・構想</text><text x="140" y="171" text-anchor="middle" font-size="16" font-weight="600" fill="#145b4f">設計を支援</text><path d="M140 187V198" fill="none" stroke="#718b7e" stroke-width="1.6" marker-end="url(#arrow)"/><rect x="20" y="204" width="240" height="64" rx="7" fill="#f1f6f2" stroke="#718b7e" stroke-width="1.5"/><text x="140" y="241" text-anchor="middle" font-size="16" font-weight="600" fill="#145b4f">システムを導入</text><path d="M140 268V279" fill="none" stroke="#718b7e" stroke-width="1.6" marker-end="url(#arrow)"/><rect x="20" y="285" width="240" height="64" rx="7" fill="#f1f6f2" stroke="#718b7e" stroke-width="1.5" stroke-dasharray="5 4"/><text x="140" y="311" text-anchor="middle" font-size="16" font-weight="600" fill="#145b4f">次の改善も</text><text x="140" y="333" text-anchor="middle" font-size="16" font-weight="600" fill="#145b4f">専門家へ依頼</text><path d="M20 317H5V74H13" fill="none" stroke="#718b7e" stroke-width="1.6" marker-end="url(#arrow)"/><text x="140" y="391" text-anchor="middle" font-size="16" font-weight="600" fill="#145b4f">目指す現業主体型</text><rect x="20" y="411" width="240" height="64" rx="7" fill="#f1f6f2" stroke="#718b7e" stroke-width="1.5"/><text x="140" y="437" text-anchor="middle" font-size="16" font-weight="600" fill="#145b4f">現業担当者</text><text x="140" y="459" text-anchor="middle" font-size="16" font-weight="600" fill="#145b4f">自ら業務を分析</text><path d="M140 475V503" fill="none" stroke="#718b7e" stroke-width="1.6" marker-end="url(#arrow)"/><rect x="20" y="510" width="240" height="64" rx="7" fill="#f1f6f2" stroke="#718b7e" stroke-width="1.5"/><text x="140" y="547" text-anchor="middle" font-size="16" font-weight="600" fill="#145b4f">改善方法を構想</text><path d="M140 574V602" fill="none" stroke="#718b7e" stroke-width="1.6" marker-end="url(#arrow)"/><rect x="20" y="609" width="240" height="64" rx="7" fill="#f1f6f2" stroke="#718b7e" stroke-width="1.5"/><text x="140" y="646" text-anchor="middle" font-size="16" font-weight="600" fill="#145b4f">専門家・AIが補完</text><path d="M140 673V701" fill="none" stroke="#718b7e" stroke-width="1.6" marker-end="url(#arrow)"/><rect x="20" y="708" width="240" height="64" rx="7" fill="#f1f6f2" stroke="#718b7e" stroke-width="1.5"/><text x="140" y="745" text-anchor="middle" font-size="16" font-weight="600" fill="#145b4f">実装・成果評価</text><path d="M140 772V800" fill="none" stroke="#718b7e" stroke-width="1.6" marker-end="url(#arrow)"/><rect x="20" y="807" width="240" height="64" rx="7" fill="#f1f6f2" stroke="#718b7e" stroke-width="1.5"/><text x="140" y="833" text-anchor="middle" font-size="16" font-weight="600" fill="#145b4f">業務知識と</text><text x="140" y="855" text-anchor="middle" font-size="16" font-weight="600" fill="#145b4f">判断根拠を蓄積</text><path d="M140 871V899" fill="none" stroke="#718b7e" stroke-width="1.6" marker-end="url(#arrow)"/><rect x="20" y="906" width="240" height="64" rx="7" fill="#f1f6f2" stroke="#718b7e" stroke-width="1.5" stroke-dasharray="5 4"/><text x="140" y="943" text-anchor="middle" font-size="16" font-weight="600" fill="#145b4f">現業が次の改善を構想</text><path d="M260 938H275V443H267" fill="none" stroke="#718b7e" stroke-width="1.6" marker-end="url(#arrow)"/><text x="140" y="1020" text-anchor="middle" font-size="14" font-weight="600" fill="#145b4f">依頼先の変更ではなく</text><text x="140" y="1042" text-anchor="middle" font-size="14" font-weight="600" fill="#145b4f">改革の主体と継続の構造を変える</text><text x="140" y="1084" text-anchor="middle" font-size="14" font-weight="600" fill="#145b4f">説明用の概念モデル</text></g></svg>
+\ No newline at end of file
+diff --git a/public/diagrams/editorial/it-investment-cycle-wide-dark.svg b/public/diagrams/editorial/it-investment-cycle-wide-dark.svg
+index e34dedd..1bb3ade 100644
+--- a/public/diagrams/editorial/it-investment-cycle-wide-dark.svg
++++ b/public/diagrams/editorial/it-investment-cycle-wide-dark.svg
+@@ -1 +1 @@
+-<svg xmlns="http://www.w3.org/2000/svg" width="680" height="290" viewBox="0 0 680 290" style="background:#1c282c" role="img" aria-labelledby="title desc"><title id="title">判断根拠を次の改革へ戻す</title><desc id="desc">課題設定、改革構想、実現、成果評価、判断根拠の記録を循環させ、記録と評価を次の課題設定へ戻す。実務では必要に応じて工程を往復する。</desc><defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L6 3.5L0 7" fill="none" stroke="#92aa9e" stroke-width="1.4"/></marker></defs><g font-family="Yu Gothic UI,Yu Gothic,system-ui,sans-serif"><rect x="10" y="35" width="210" height="64" rx="7" fill="#20332d" stroke="#92aa9e" stroke-width="1.5"/><text x="115.0" y="73.0" text-anchor="middle" font-size="17" fill="#9bd0bb" font-weight="600">課題設定</text><rect x="235" y="35" width="210" height="64" rx="7" fill="#20332d" stroke="#92aa9e" stroke-width="1.5"/><text x="340.0" y="73.0" text-anchor="middle" font-size="17" fill="#9bd0bb" font-weight="600">改革構想</text><rect x="460" y="35" width="210" height="64" rx="7" fill="#20332d" stroke="#92aa9e" stroke-width="1.5"/><text x="565.0" y="73.0" text-anchor="middle" font-size="17" fill="#9bd0bb" font-weight="600">実現</text><rect x="460" y="205" width="210" height="64" rx="7" fill="#20332d" stroke="#92aa9e" stroke-width="1.5"/><text x="565.0" y="243.0" text-anchor="middle" font-size="17" fill="#9bd0bb" font-weight="600">成果評価</text><rect x="120" y="205" width="265" height="64" rx="7" fill="#20332d" stroke="#92aa9e" stroke-width="1.5"/><text x="252.5" y="243.0" text-anchor="middle" font-size="17" fill="#9bd0bb" font-weight="600">根拠を記録</text><path d="M220 67H228" fill="none" stroke="#92aa9e" stroke-width="1.6" marker-end="url(#arrow)"/><path d="M445 67H453" fill="none" stroke="#92aa9e" stroke-width="1.6" marker-end="url(#arrow)"/><path d="M565 99V198" fill="none" stroke="#92aa9e" stroke-width="1.6" marker-end="url(#arrow)"/><path d="M460 237H392" fill="none" stroke="#92aa9e" stroke-width="1.6" marker-end="url(#arrow)"/><path d="M120 237H60V105" fill="none" stroke="#92aa9e" stroke-width="1.6" marker-end="url(#arrow)"/><text x="273" y="155" text-anchor="middle" font-size="17" fill="#deebe6" font-weight="600">根拠を次の判断へ戻す</text></g></svg>
+\ No newline at end of file
++<svg xmlns="http://www.w3.org/2000/svg" width="680" height="660" viewBox="0 0 680 660" style="background:#1c282c" role="img" aria-labelledby="title desc"><title id="title">業務改革の習慣の転換</title><desc id="desc">依存型では現業が専門家へ改善を依頼し、専門家の分析・構想・設計と導入の後も次の改善を依頼する。目指す現業主体型では現業自身が業務を分析し改善を構想、専門家とAIで補完して実装・成果評価を行い、知識と判断根拠を次の改革へ戻す。すべてのSIerや企業の実態ではなく責任分担と行動様式を比較する概念モデル。</desc><defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L6 3.5L0 7" fill="none" stroke="#92aa9e" stroke-width="1.4"/></marker></defs><g font-family="Yu Gothic UI,Yu Gothic,system-ui,sans-serif"><text x="160" y="27" text-anchor="middle" font-size="16" font-weight="600" fill="#9bd0bb">従来の依存型</text><text x="510" y="27" text-anchor="middle" font-size="16" font-weight="600" fill="#9bd0bb">目指す現業主体型</text><rect x="40" y="55" width="240" height="64" rx="7" fill="#20332d" stroke="#92aa9e" stroke-width="1.5"/><text x="160" y="81" text-anchor="middle" font-size="16" font-weight="600" fill="#9bd0bb">現業担当者</text><text x="160" y="103" text-anchor="middle" font-size="16" font-weight="600" fill="#9bd0bb">専門家へ改善を依頼</text><path d="M160 119V144" fill="none" stroke="#92aa9e" stroke-width="1.6" marker-end="url(#arrow)"/><rect x="40" y="151" width="240" height="64" rx="7" fill="#20332d" stroke="#92aa9e" stroke-width="1.5"/><text x="160" y="177" text-anchor="middle" font-size="16" font-weight="600" fill="#9bd0bb">専門家が分析・構想</text><text x="160" y="199" text-anchor="middle" font-size="16" font-weight="600" fill="#9bd0bb">設計を支援</text><path d="M160 215V240" fill="none" stroke="#92aa9e" stroke-width="1.6" marker-end="url(#arrow)"/><rect x="40" y="247" width="240" height="64" rx="7" fill="#20332d" stroke="#92aa9e" stroke-width="1.5"/><text x="160" y="284" text-anchor="middle" font-size="16" font-weight="600" fill="#9bd0bb">システムを導入</text><path d="M160 311V336" fill="none" stroke="#92aa9e" stroke-width="1.6" marker-end="url(#arrow)"/><rect x="40" y="343" width="240" height="64" rx="7" fill="#20332d" stroke="#92aa9e" stroke-width="1.5" stroke-dasharray="5 4"/><text x="160" y="369" text-anchor="middle" font-size="16" font-weight="600" fill="#9bd0bb">次の改善も</text><text x="160" y="391" text-anchor="middle" font-size="16" font-weight="600" fill="#9bd0bb">専門家へ依頼</text><rect x="390" y="55" width="240" height="64" rx="7" fill="#20332d" stroke="#92aa9e" stroke-width="1.5"/><text x="510" y="81" text-anchor="middle" font-size="16" font-weight="600" fill="#9bd0bb">現業担当者</text><text x="510" y="103" text-anchor="middle" font-size="16" font-weight="600" fill="#9bd0bb">自ら業務を分析</text><path d="M510 119V144" fill="none" stroke="#92aa9e" stroke-width="1.6" marker-end="url(#arrow)"/><rect x="390" y="151" width="240" height="64" rx="7" fill="#20332d" stroke="#92aa9e" stroke-width="1.5"/><text x="510" y="188" text-anchor="middle" font-size="16" font-weight="600" fill="#9bd0bb">改善方法を構想</text><path d="M510 215V240" fill="none" stroke="#92aa9e" stroke-width="1.6" marker-end="url(#arrow)"/><rect x="390" y="247" width="240" height="64" rx="7" fill="#20332d" stroke="#92aa9e" stroke-width="1.5"/><text x="510" y="284" text-anchor="middle" font-size="16" font-weight="600" fill="#9bd0bb">専門家・AIが補完</text><path d="M510 311V336" fill="none" stroke="#92aa9e" stroke-width="1.6" marker-end="url(#arrow)"/><rect x="390" y="343" width="240" height="64" rx="7" fill="#20332d" stroke="#92aa9e" stroke-width="1.5"/><text x="510" y="380" text-anchor="middle" font-size="16" font-weight="600" fill="#9bd0bb">実装・成果評価</text><path d="M510 407V432" fill="none" stroke="#92aa9e" stroke-width="1.6" marker-end="url(#arrow)"/><rect x="390" y="439" width="240" height="64" rx="7" fill="#20332d" stroke="#92aa9e" stroke-width="1.5"/><text x="510" y="465" text-anchor="middle" font-size="16" font-weight="600" fill="#9bd0bb">業務知識と</text><text x="510" y="487" text-anchor="middle" font-size="16" font-weight="600" fill="#9bd0bb">判断根拠を蓄積</text><path d="M510 503V528" fill="none" stroke="#92aa9e" stroke-width="1.6" marker-end="url(#arrow)"/><rect x="390" y="535" width="240" height="64" rx="7" fill="#20332d" stroke="#92aa9e" stroke-width="1.5" stroke-dasharray="5 4"/><text x="510" y="572" text-anchor="middle" font-size="16" font-weight="600" fill="#9bd0bb">現業が次の改善を構想</text><path d="M40 375H18V87H33" fill="none" stroke="#92aa9e" stroke-width="1.6" marker-end="url(#arrow)"/><path d="M630 567H654V87H637" fill="none" stroke="#92aa9e" stroke-width="1.6" marker-end="url(#arrow)"/><text x="160" y="503" text-anchor="middle" font-size="15" font-weight="600" fill="#9bd0bb">依頼先だけを変えても</text><text x="160" y="525" text-anchor="middle" font-size="15" font-weight="600" fill="#9bd0bb">改革の主体は変わらない</text><text x="340" y="643" text-anchor="middle" font-size="15" font-weight="600" fill="#9bd0bb">責任分担と行動様式を比較する概念モデル</text></g></svg>
+\ No newline at end of file
+diff --git a/public/diagrams/editorial/it-investment-cycle-wide-light.svg b/public/diagrams/editorial/it-investment-cycle-wide-light.svg
+index dc1c468..fda0759 100644
+--- a/public/diagrams/editorial/it-investment-cycle-wide-light.svg
++++ b/public/diagrams/editorial/it-investment-cycle-wide-light.svg
+@@ -1 +1 @@
+-<svg xmlns="http://www.w3.org/2000/svg" width="680" height="290" viewBox="0 0 680 290" style="background:#f5f7f1" role="img" aria-labelledby="title desc"><title id="title">判断根拠を次の改革へ戻す</title><desc id="desc">課題設定、改革構想、実現、成果評価、判断根拠の記録を循環させ、記録と評価を次の課題設定へ戻す。実務では必要に応じて工程を往復する。</desc><defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L6 3.5L0 7" fill="none" stroke="#718b7e" stroke-width="1.4"/></marker></defs><g font-family="Yu Gothic UI,Yu Gothic,system-ui,sans-serif"><rect x="10" y="35" width="210" height="64" rx="7" fill="#f1f6f2" stroke="#718b7e" stroke-width="1.5"/><text x="115.0" y="73.0" text-anchor="middle" font-size="17" fill="#145b4f" font-weight="600">課題設定</text><rect x="235" y="35" width="210" height="64" rx="7" fill="#f1f6f2" stroke="#718b7e" stroke-width="1.5"/><text x="340.0" y="73.0" text-anchor="middle" font-size="17" fill="#145b4f" font-weight="600">改革構想</text><rect x="460" y="35" width="210" height="64" rx="7" fill="#f1f6f2" stroke="#718b7e" stroke-width="1.5"/><text x="565.0" y="73.0" text-anchor="middle" font-size="17" fill="#145b4f" font-weight="600">実現</text><rect x="460" y="205" width="210" height="64" rx="7" fill="#f1f6f2" stroke="#718b7e" stroke-width="1.5"/><text x="565.0" y="243.0" text-anchor="middle" font-size="17" fill="#145b4f" font-weight="600">成果評価</text><rect x="120" y="205" width="265" height="64" rx="7" fill="#f1f6f2" stroke="#718b7e" stroke-width="1.5"/><text x="252.5" y="243.0" text-anchor="middle" font-size="17" fill="#145b4f" font-weight="600">根拠を記録</text><path d="M220 67H228" fill="none" stroke="#718b7e" stroke-width="1.6" marker-end="url(#arrow)"/><path d="M445 67H453" fill="none" stroke="#718b7e" stroke-width="1.6" marker-end="url(#arrow)"/><path d="M565 99V198" fill="none" stroke="#718b7e" stroke-width="1.6" marker-end="url(#arrow)"/><path d="M460 237H392" fill="none" stroke="#718b7e" stroke-width="1.6" marker-end="url(#arrow)"/><path d="M120 237H60V105" fill="none" stroke="#718b7e" stroke-width="1.6" marker-end="url(#arrow)"/><text x="273" y="155" text-anchor="middle" font-size="17" fill="#243439" font-weight="600">根拠を次の判断へ戻す</text></g></svg>
+\ No newline at end of file
++<svg xmlns="http://www.w3.org/2000/svg" width="680" height="660" viewBox="0 0 680 660" style="background:#f5f7f1" role="img" aria-labelledby="title desc"><title id="title">業務改革の習慣の転換</title><desc id="desc">依存型では現業が専門家へ改善を依頼し、専門家の分析・構想・設計と導入の後も次の改善を依頼する。目指す現業主体型では現業自身が業務を分析し改善を構想、専門家とAIで補完して実装・成果評価を行い、知識と判断根拠を次の改革へ戻す。すべてのSIerや企業の実態ではなく責任分担と行動様式を比較する概念モデル。</desc><defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L6 3.5L0 7" fill="none" stroke="#718b7e" stroke-width="1.4"/></marker></defs><g font-family="Yu Gothic UI,Yu Gothic,system-ui,sans-serif"><text x="160" y="27" text-anchor="middle" font-size="16" font-weight="600" fill="#145b4f">従来の依存型</text><text x="510" y="27" text-anchor="middle" font-size="16" font-weight="600" fill="#145b4f">目指す現業主体型</text><rect x="40" y="55" width="240" height="64" rx="7" fill="#f1f6f2" stroke="#718b7e" stroke-width="1.5"/><text x="160" y="81" text-anchor="middle" font-size="16" font-weight="600" fill="#145b4f">現業担当者</text><text x="160" y="103" text-anchor="middle" font-size="16" font-weight="600" fill="#145b4f">専門家へ改善を依頼</text><path d="M160 119V144" fill="none" stroke="#718b7e" stroke-width="1.6" marker-end="url(#arrow)"/><rect x="40" y="151" width="240" height="64" rx="7" fill="#f1f6f2" stroke="#718b7e" stroke-width="1.5"/><text x="160" y="177" text-anchor="middle" font-size="16" font-weight="600" fill="#145b4f">専門家が分析・構想</text><text x="160" y="199" text-anchor="middle" font-size="16" font-weight="600" fill="#145b4f">設計を支援</text><path d="M160 215V240" fill="none" stroke="#718b7e" stroke-width="1.6" marker-end="url(#arrow)"/><rect x="40" y="247" width="240" height="64" rx="7" fill="#f1f6f2" stroke="#718b7e" stroke-width="1.5"/><text x="160" y="284" text-anchor="middle" font-size="16" font-weight="600" fill="#145b4f">システムを導入</text><path d="M160 311V336" fill="none" stroke="#718b7e" stroke-width="1.6" marker-end="url(#arrow)"/><rect x="40" y="343" width="240" height="64" rx="7" fill="#f1f6f2" stroke="#718b7e" stroke-width="1.5" stroke-dasharray="5 4"/><text x="160" y="369" text-anchor="middle" font-size="16" font-weight="600" fill="#145b4f">次の改善も</text><text x="160" y="391" text-anchor="middle" font-size="16" font-weight="600" fill="#145b4f">専門家へ依頼</text><rect x="390" y="55" width="240" height="64" rx="7" fill="#f1f6f2" stroke="#718b7e" stroke-width="1.5"/><text x="510" y="81" text-anchor="middle" font-size="16" font-weight="600" fill="#145b4f">現業担当者</text><text x="510" y="103" text-anchor="middle" font-size="16" font-weight="600" fill="#145b4f">自ら業務を分析</text><path d="M510 119V144" fill="none" stroke="#718b7e" stroke-width="1.6" marker-end="url(#arrow)"/><rect x="390" y="151" width="240" height="64" rx="7" fill="#f1f6f2" stroke="#718b7e" stroke-width="1.5"/><text x="510" y="188" text-anchor="middle" font-size="16" font-weight="600" fill="#145b4f">改善方法を構想</text><path d="M510 215V240" fill="none" stroke="#718b7e" stroke-width="1.6" marker-end="url(#arrow)"/><rect x="390" y="247" width="240" height="64" rx="7" fill="#f1f6f2" stroke="#718b7e" stroke-width="1.5"/><text x="510" y="284" text-anchor="middle" font-size="16" font-weight="600" fill="#145b4f">専門家・AIが補完</text><path d="M510 311V336" fill="none" stroke="#718b7e" stroke-width="1.6" marker-end="url(#arrow)"/><rect x="390" y="343" width="240" height="64" rx="7" fill="#f1f6f2" stroke="#718b7e" stroke-width="1.5"/><text x="510" y="380" text-anchor="middle" font-size="16" font-weight="600" fill="#145b4f">実装・成果評価</text><path d="M510 407V432" fill="none" stroke="#718b7e" stroke-width="1.6" marker-end="url(#arrow)"/><rect x="390" y="439" width="240" height="64" rx="7" fill="#f1f6f2" stroke="#718b7e" stroke-width="1.5"/><text x="510" y="465" text-anchor="middle" font-size="16" font-weight="600" fill="#145b4f">業務知識と</text><text x="510" y="487" text-anchor="middle" font-size="16" font-weight="600" fill="#145b4f">判断根拠を蓄積</text><path d="M510 503V528" fill="none" stroke="#718b7e" stroke-width="1.6" marker-end="url(#arrow)"/><rect x="390" y="535" width="240" height="64" rx="7" fill="#f1f6f2" stroke="#718b7e" stroke-width="1.5" stroke-dasharray="5 4"/><text x="510" y="572" text-anchor="middle" font-size="16" font-weight="600" fill="#145b4f">現業が次の改善を構想</text><path d="M40 375H18V87H33" fill="none" stroke="#718b7e" stroke-width="1.6" marker-end="url(#arrow)"/><path d="M630 567H654V87H637" fill="none" stroke="#718b7e" stroke-width="1.6" marker-end="url(#arrow)"/><text x="160" y="503" text-anchor="middle" font-size="15" font-weight="600" fill="#145b4f">依頼先だけを変えても</text><text x="160" y="525" text-anchor="middle" font-size="15" font-weight="600" fill="#145b4f">改革の主体は変わらない</text><text x="340" y="643" text-anchor="middle" font-size="15" font-weight="600" fill="#145b4f">責任分担と行動様式を比較する概念モデル</text></g></svg>
+\ No newline at end of file
+diff --git a/src/content/essays/ai-investment-and-organizational-judgment.md b/src/content/essays/ai-investment-and-organizational-judgment.md
+index ee678d0..fb389b5 100644
+--- a/src/content/essays/ai-investment-and-organizational-judgment.md
++++ b/src/content/essays/ai-investment-and-organizational-judgment.md
+@@ -1,6 +1,6 @@
+ ---
+ title: "AI時代のIT投資戦略 ― 企業が蓄積すべきは技術ではなく判断力である"
+-summary: "AI時代のIT投資を、経済的寿命・総コストと現業に残る判断能力から考える。社外FDE、社内FDE、現業主体の改革を比較し、部門固有の業務理解、横断的な専門支援、人材育成へ投資する条件を整理する。"
++summary: "AI時代に変えるべきは、業務改革を専門家へ委ね続ける習慣である。現業担当者が改善を構想し、専門家とAIを活用して改革を継続できる組織へ変わるための投資を、経済的寿命・総コストと能力形成から考える。"
+ layer: publication
+ publication_format: essay
+ kind: essay
+@@ -15,11 +15,11 @@ last_updated: "2026-12-06"
+ update_type: new
+ ---
+ 
+-AIを使ってシステムを作ってもらうことに投資するのか。それとも、自社に必要なシステムを構想し、選び直せる能力に投資するのか。私は、AI時代には、現業を理解する社員が改革を判断できるようにするための人材育成へ、より多くの経営資源を配分するべきだと考えています。
++AI時代に企業が変えるべきものは、利用する技術だけではなく、これまでの業務改革の習慣です。従来のSIerへの依頼の延長線上で、依頼先をFDEやAIへ置き換えるだけでは、企業の改革能力が向上するとは限りません。
+ 
+-専門人材を社外から社内へ移すことにも価値はあります。しかし、同じ企業の社員であることと、対象部門の仕事を理解していることは同じではありません。現業が課題設定や要求・要件の判断を専門部門へ委ね続けるなら、依存先の所属だけが変わる可能性があります。
++業務を理解している担当者自身が、何が課題で、どのように改善するべきかを検討する。そのうえで、不足する専門性と技術を社内外の専門家とAIによって補完する。私は、こうした改革を日常的に続けられる人材と組織文化の形成へ、企業がより多くの経営資源を配分するべきだと考えています。
+ 
+-本稿では、実装能力の内製化、専門人材の内製化、判断能力の現業への定着を区別し、システムの投資回収と組織能力の蓄積を一つの投資計画として考えます。技術や専門家への投資を否定するのではなく、その専門性を適切に活用して選び直せる人材を、企業のどこに育てるかという戦略上の考察です。
++本稿では、個別システムの投資回収と、現業が主体的に改革を構想・評価・選び直せる組織へ変わるための投資を、一つの戦略として考察します。判断能力の蓄積や社員のストラテジスト化は、それ自体が最終目的ではなく、企業自身が業務を改革し続けるための手段です。
+ 
+ ## AIの進化によって、投資すべき能力が変わる
+ AIによるコード生成、技術調査、設計案の比較、テストの作成、既存システムの分析は、実装や調査を補完する手段になります。従来なら人手や専門性の不足で見送っていた案も、検討の対象へ入れられるようになってきました。
+@@ -39,7 +39,36 @@ AIによるコード生成、技術調査、設計案の比較、テストの作
+ 
+ ここでいう判断力は、技術を知らずに採否を決める能力ではありません。業務上の必要性と技術の特性を結び付け、根拠と制約を説明し、専門家へ確認すべきことを識別できる能力です。特定の実装方式を覚えることだけに投資すると、その方式が変わった際に、選び直すための根拠が不足します。
+ 
+-「技術ではなく判断力」という主張は、技術資産や技術者を不要とする意味ではありません。技術を理解し、評価し、必要なら別の技術へ移る力を、企業が優先的に蓄積するべきだという意味です。
++「技術ではなく判断力」という主張は、技術資産や技術者を不要とする意味ではありません。現業が業務の改善目的を定め、技術を理解・評価し、必要なら別の手段へ移れるようにする能力を、企業が優先的に蓄積するべきだという意味です。
++
++## 依頼先ではなく、業務改革の習慣を変える
++
++批判の対象は、SIerやFDEという職種・企業ではありません。課題設定や改善構想まで専門家へ委ね続け、自社は導入する仕組みを受け取るという行動様式です。従来のSIerにも顧客主体の改革を支援する形態があり、FDEにも現業の判断能力を育て、知識移転を促進する役割があります。名称や所属先ではなく、誰が改革を構想し、次の改善を判断できるかで評価します。
++
++次の対比は、すべての企業やSIerの実態を示すものではありません。責任分担と行動様式の違いを取り出した概念モデルです。
++
++| 評価観点 | 依存型から、現業主体へ変えること |
++| --- | --- |
++| 改善の起点 | **従来の依存型：** システム導入を相談する。 **目指す姿：** 担当者自身が業務を分析する。 |
++| 課題設定 | **従来の依存型：** 専門家に依存する。 **目指す姿：** 現業担当者が主体的に行う。 |
++| 改善方法 | **従来の依存型：** 専門家から提案を受ける。 **目指す姿：** 担当者自身が検討し、専門家の視点も取り入れる。 |
++| 要求・要件定義 | **従来の依存型：** 専門家主導で進める。 **目指す姿：** 現業が主体的に参加し、専門家が補完する。 |
++| 技術選定 | **従来の依存型：** 提案された技術を採用する。 **目指す姿：** 改善目的に照らして選択する。 |
++| IT投資 | **従来の依存型：** システム構築を中心に考える。 **目指す姿：** 改革能力の育成も重視する。 |
++| 継続改善 | **従来の依存型：** 次の改善も専門家へ依頼する。 **目指す姿：** 現業自身が次の改革を構想する。 |
++
++<figure class="diagram diagram-static editorial-figure">
++  <div class="editorial-wide">
++    <a class="diagram-light" href="/diagrams/editorial/it-investment-cycle-wide-light.svg" aria-label="業務改革の習慣の転換を拡大表示"><img class="diagram-light" src="/diagrams/editorial/it-investment-cycle-wide-light.svg" alt="依存型では現業が専門家へ改善を依頼し、専門家の分析・構想・設計と導入の後も次の改善を依頼する。目指す現業主体型では現業自身が業務を分析し改善を構想、専門家とAIで補完して実装・成果評価を行い、知識と判断根拠を次の改革へ戻す。すべてのSIerや企業の実態ではなく責任分担と行動様式を比較する概念モデル。" width="680" height="660" loading="lazy" decoding="async" /></a>
++    <a class="diagram-dark" href="/diagrams/editorial/it-investment-cycle-wide-dark.svg" aria-label="業務改革の習慣の転換を拡大表示"><img class="diagram-dark" src="/diagrams/editorial/it-investment-cycle-wide-dark.svg" alt="依存型では現業が専門家へ改善を依頼し、専門家の分析・構想・設計と導入の後も次の改善を依頼する。目指す現業主体型では現業自身が業務を分析し改善を構想、専門家とAIで補完して実装・成果評価を行い、知識と判断根拠を次の改革へ戻す。すべてのSIerや企業の実態ではなく責任分担と行動様式を比較する概念モデル。" width="680" height="660" loading="lazy" decoding="async" /></a>
++  </div>
++  <div class="editorial-narrow">
++    <a class="diagram-light" href="/diagrams/editorial/it-investment-cycle-narrow-light.svg" aria-label="業務改革の習慣の転換を拡大表示"><img class="diagram-light" src="/diagrams/editorial/it-investment-cycle-narrow-light.svg" alt="依存型では現業が専門家へ改善を依頼し、専門家の分析・構想・設計と導入の後も次の改善を依頼する。目指す現業主体型では現業自身が業務を分析し改善を構想、専門家とAIで補完して実装・成果評価を行い、知識と判断根拠を次の改革へ戻す。すべてのSIerや企業の実態ではなく責任分担と行動様式を比較する概念モデル。" width="280" height="1110" loading="lazy" decoding="async" /></a>
++    <a class="diagram-dark" href="/diagrams/editorial/it-investment-cycle-narrow-dark.svg" aria-label="業務改革の習慣の転換を拡大表示"><img class="diagram-dark" src="/diagrams/editorial/it-investment-cycle-narrow-dark.svg" alt="依存型では現業が専門家へ改善を依頼し、専門家の分析・構想・設計と導入の後も次の改善を依頼する。目指す現業主体型では現業自身が業務を分析し改善を構想、専門家とAIで補完して実装・成果評価を行い、知識と判断根拠を次の改革へ戻す。すべてのSIerや企業の実態ではなく責任分担と行動様式を比較する概念モデル。" width="280" height="1110" loading="lazy" decoding="async" /></a>
++  </div>
++</figure>
++
++専門家への相談がなくなるわけではありません。変えるのは、相談に持ち込む課題や改善案を誰が考え、その根拠を誰が持ち続けるかです。実装や専門的な評価を任せても、現業が業務成果を確認し、次の見直しを構想できる状態を目指します。
+ 
+ ## AI技術の陳腐化と投資回収
+ ### 動く期間と、維持する合理性がある期間を分ける
+@@ -81,7 +110,7 @@ $H$ は評価する最終期で0以上の整数、$t$ は各期、$r$ は1期当
+ 
+ 英国財務省の[Green Bookにおける割引の説明](https://www.gov.uk/government/publications/the-green-book--2/the-green-book-2026)も、時点の異なる便益と費用を現在価値へそろえる考え方を示しています。これは公共事業等の評価指針であり、そこで用いる社会的割引率を企業の投資へそのまま適用するものではありません。
+ 
+-NPVや回収時点だけで採否を決めるわけでもありません。金額換算しにくい品質や知識の再利用性、情報管理上の必須条件、便益の不確実性を併記します。将来の継続判断では、すでに支出した費用を回収したいという理由だけに引かれず、これから生じる便益と費用で比較し直します。
++こうした評価は個別システムだけでなく、育成・実践・レビューを含む改革計画にも必要です。ただし、判断能力の将来の効果を根拠なく金額換算せず、確認できる便益と費用、不確実性を分けます。NPVや回収時点だけで採否を決めるわけでもありません。金額換算しにくい品質や知識の再利用性、情報管理上の必須条件、便益の不確実性を併記します。将来の継続判断では、すでに支出した費用を回収したいという理由だけに引かれず、これから生じる便益と費用で比較し直します。
+ 
+ 短期間で回収できる案や、独自要件に継続的な価値がある案は、技術変化が速くても合理的な投資になり得ます。反対に、実装できるという理由だけでは、回収可能性を説明できません。維持できる実装範囲の選び方は、[作る・使う・作らないの判断](/essays/it-strategy-and-not-building/)で詳しく扱っています。
+ 
+@@ -236,6 +265,21 @@ A・Bでも企業自身による投資・要求の承認は必要です。Cで
+ 
+ ここでいうストラテジストは、特定の資格や職種の保有者に限りません。業務課題と経営目的を結び付け、改革の選択肢を構想し、価値とリスクから評価できる役割を意味します。現業の経験が長いだけで身に付く能力でもありません。
+ 
++育成の目的は肩書きを増やすことではなく、日々の行動を変えることです。現業担当者は、システム導入やAI活用の相談に先立ち、次を主体的に検討します。
++
++1. 自らの業務の目的と成果物は何か。
++2. 現在の業務にはどのような課題があるか。
++3. その業務は本当に必要なのか。
++4. 廃止・統合・再配置・簡素化できないか。
++5. 人間が担うべき判断は何か。
++6. AIやシステムへ委任できる処理は何か。
++7. 改善後の業務をどのように設計するか。
++8. 改善による成果をどのように評価するか。
++
++前述のIPOは目的に対する入力・処理・成果物のつながりを、HTAは目標を達成するタスクと実行計画を確認する手段になります。現状の手順をそのまま自動化するためではなく、残す仕事と変える仕事を考えるために使います。分析手法を使い切ること自体は目的にしません。
++
++担当者だけですべての技術設計や投資判断を行う必要はありません。不足する専門性はFDE、アーキテクト、技術専門家のレビューやAIの作業支援で補い、投資・許容リスクは組織の権限に従って承認します。専門家からの異なる見方も取り入れて、自らの改善案を見直します。
++
+ <figure class="diagram diagram-static editorial-figure">
+   <div class="editorial-wide">
+     <a class="diagram-light" href="/diagrams/editorial/it-investment-capability-wide-light.svg" aria-label="現業知識から改革を判断する力へを拡大表示"><img class="diagram-light" src="/diagrams/editorial/it-investment-capability-wide-light.svg" alt="現業知識を基盤に、課題設定と業務設計、要求・要件、投資判断と成果評価を結び付ける。教育・実践・専門家レビューが全体を支える。自動的な成長や資格取得の段階を表すものではない。" width="680" height="330" loading="lazy" decoding="async" /></a>
+@@ -320,17 +364,6 @@ IPAの[ビジネスアーキテクトのロール説明](https://manabi-dx.ipa.g
+ ## 人材育成を成立させる組織設計
+ 研修を受けても、通常業務だけで時間が埋まり、情報や決裁に近付けなければ、学んだ判断を実践できません。改革を検討する時間、必要な情報へのアクセス、意思決定への参加、経営層の支援、専門家のレビュー、実践機会を、投資計画の中で確保します。
+ 
+-<figure class="diagram diagram-static editorial-figure">
+-  <div class="editorial-wide">
+-    <a class="diagram-light" href="/diagrams/editorial/it-investment-cycle-wide-light.svg" aria-label="判断根拠を次の改革へ戻すを拡大表示"><img class="diagram-light" src="/diagrams/editorial/it-investment-cycle-wide-light.svg" alt="課題設定、改革構想、実現、成果評価、判断根拠の記録を循環させ、記録と評価を次の課題設定へ戻す。実務では必要に応じて工程を往復する。" width="680" height="290" loading="lazy" decoding="async" /></a>
+-    <a class="diagram-dark" href="/diagrams/editorial/it-investment-cycle-wide-dark.svg" aria-label="判断根拠を次の改革へ戻すを拡大表示"><img class="diagram-dark" src="/diagrams/editorial/it-investment-cycle-wide-dark.svg" alt="課題設定、改革構想、実現、成果評価、判断根拠の記録を循環させ、記録と評価を次の課題設定へ戻す。実務では必要に応じて工程を往復する。" width="680" height="290" loading="lazy" decoding="async" /></a>
+-  </div>
+-  <div class="editorial-narrow">
+-    <a class="diagram-light" href="/diagrams/editorial/it-investment-cycle-narrow-light.svg" aria-label="判断根拠を次の改革へ戻すを拡大表示"><img class="diagram-light" src="/diagrams/editorial/it-investment-cycle-narrow-light.svg" alt="課題設定、改革構想、実現、成果評価、判断根拠の記録を循環させ、記録と評価を次の課題設定へ戻す。実務では必要に応じて工程を往復する。" width="280" height="450" loading="lazy" decoding="async" /></a>
+-    <a class="diagram-dark" href="/diagrams/editorial/it-investment-cycle-narrow-dark.svg" aria-label="判断根拠を次の改革へ戻すを拡大表示"><img class="diagram-dark" src="/diagrams/editorial/it-investment-cycle-narrow-dark.svg" alt="課題設定、改革構想、実現、成果評価、判断根拠の記録を循環させ、記録と評価を次の課題設定へ戻す。実務では必要に応じて工程を往復する。" width="280" height="450" loading="lazy" decoding="async" /></a>
+-  </div>
+-</figure>
+-
+ 判断を組織に残すには、採用案だけでなく、目的、制約、比較した代替案、棄却理由、未確定事項、評価結果、再評価する条件を記録します。次の担当者が同じ結論を再現するためだけでなく、前提が変わったときに結論を変えられる記録にします。
+ 
+ 例えば小さな改革案件で、業務担当者が要求の優先順位を説明し、外部専門家と方式を比較し、導入後の評価を自社で行う進め方が考えられます。これは進め方の例であり、私が企業で実施して効果を確認した事例ではありません。
+@@ -356,6 +389,18 @@ IPAの[ビジネスアーキテクトのロール説明](https://manabi-dx.ipa.g
+ 
+ 例えば、導入案件の方式比較を社員と専門家が共同で行い、社員が根拠を説明し、導入後に自社の評価結果で見直す設計が考えられます。システムの便益と人材育成の効果は分けて確認し、同じ便益を両方へ重複計上しません。組織能力への寄与を期待できても、必要な品質や情報管理の条件を満たさないシステムを採用する理由にはなりません。
+ 
++企業が何を得るために費用を負担するのかを、次のように区別します。
++
++| 投資対象 | 戦略的位置づけ |
++| --- | --- |
++| 現業社員のストラテジスト化 | 業務改革能力を形成する。 |
++| 業務知識・判断根拠の蓄積 | 改革能力を組織として継承する。 |
++| FDE・アーキテクト・専門家 | 不足する専門性を補完する。 |
++| AI・共通技術基盤 | 現業と専門家が改革を進める能力を増幅する。 |
++| 個別システムの構築 | 具体的な業務成果を実現する。 |
++
++これは一律の予算配分順位や投資額を示す表ではありません。私は、個別システムと専門人材を確保する費用だけでなく、現業が改善を構想し、支援を主体的に活用できる能力と組織文化の形成へ、より多くの経営資源を配分する必要があると考えています。実践時間、経営の支援、レビューと評価の機会まで投資に含め、研修の実施だけで改革能力が形成されたとは扱いません。
++
+ ### 支援者の配置も、費用と残る能力で評価する
+ 
+ 社外FDEへの委託、社内FDEの設置、現業社員の育成には、それぞれ異なる費用と期待便益があります。社内化すれば必ず安価になるわけでも、現業で担えば追加費用がなくなるわけでもありません。
+@@ -368,7 +413,7 @@ IPAの[ビジネスアーキテクトのロール説明](https://manabi-dx.ipa.g
+ 
+ システム構築の便益と経済的寿命、TCOと投資回収に加え、業務分析を繰り返す負担、専門人材への依存、次の改革へ再利用できる知識、現業に残る判断能力、技術の陳腐化に対応する能力を確認します。知識が社内にあるという理由だけで、部門間の共有や再利用が実現したと判断しません。
+ 
+-私は、必要なシステムを実現する費用を確保したうえで、現業社員が構想・評価・選び直しを担えるようにする育成と、その実践時間やレビューに、より厚く資源を配分することを重視します。技術が変わるたびに作り直す仕事だけを増やさず、次の判断へ持ち越せる能力を残すためです。固定した投資比率や、いずれかの方式の回収率を提示するものではありません。
++投資の成果は、必要なシステムが動くことに加え、現業がその前提と成果を評価し、次の改革を構想できるかで確かめます。個別案件を繰り返し委ねるだけの習慣から、自ら改革を続ける仕組みへ変えるためです。固定した投資比率や、いずれかの方式の回収率を提示するものではありません。
+ 
+ ## IT投資の判断チェック
+ <figure class="diagram diagram-static editorial-figure">
+@@ -384,14 +429,14 @@ IPAの[ビジネスアーキテクトのロール説明](https://manabi-dx.ipa.g
+ 
+ 検討の出発点は、どのAI製品を導入するかではなく、解くべき業務課題です。次の項目を、未確定の前提や追加調査を見つけるために使います。
+ 
+-- 本当に解決するべき業務課題か。
+-- 既存の業務自体を見直したか。
++- 本当に解決するべき業務課題か。システム導入そのものが目的になっていないか。
++- 現業担当者自身が業務を分析し、廃止・統合・再配置・簡素化を含む改善方法を検討したか。
+ - AIを使用しない選択肢を検討したか。
+ - 標準機能や既製品で要求を満たせないか。
+ - 想定利用期間を明確にしたか。
+ - TCOと便益を比較したか。
+ - 技術が陳腐化した場合の代替手段があるか。
+-- 専門人材を社内へ配置すること自体が目的になっていないか。
++- 専門家へ改革を委ね続ける習慣を残し、依頼先をSIerからFDEやAIへ変えるだけになっていないか。専門人材の社内配置が目的になっていないか。
+ - 現業部門が課題設定と要求・要件定義に主体的に参加し、その根拠を説明できるか。
+ - 部門固有の業務知識を誰が保持しているか。
+ - 設計判断の根拠が自社に残り、必要な人が共有できるか。
+@@ -400,7 +445,7 @@ IPAの[ビジネスアーキテクトのロール説明](https://manabi-dx.ipa.g
+ - 横断組織が現業の判断を代替するだけでなく、補完・育成しているか。
+ - 専門性の不足を認識し、適切なレビューを求められるか。
+ - 判断能力を個人だけに閉じず、複数人で継承できるか。
+-- 次の改革に再利用できる知識と能力が蓄積されるか。
++- 専門家とAIを主体的に活用できる人材を育て、現業自身が次の改革を構想できるか。
+ - 育成と実践に必要な時間、情報、意思決定への参加、権限が確保されているか。
+ 
+ 項目数や「はい」の数によって採否を機械的に決めません。必須の品質条件を満たさない場合と、見積もりが不確かで追加調査が必要な場合では、次に行うことが異なります。実装を見送る場合も、残る手作業や機会損失を把握して判断します。
+@@ -408,11 +453,21 @@ IPAの[ビジネスアーキテクトのロール説明](https://manabi-dx.ipa.g
+ また、内製・既製品・外部支援は組み合わせることができます。外部専門家のレビューを受けながら内製することも、既製品を使うための業務改革へ投資することもできます。採用後も、前提と成果を確認し、必要なら変更・縮小・終了を選びます。
+ 
+ ## まとめ
+-AIによって実装能力を補完しやすくなる時代だからこそ、私は、何を実現するべきかを自ら判断できる人材の育成へ、企業がより多くの経営資源を配分するべきだと考えています。必要な技術投資をやめるのではなく、それを選び、評価し、選び直す能力を残すための優先順位です。
++### AI時代に変えるべきは、業務改革の習慣である
++
++AI時代に企業が変えるべきものは、利用する技術だけではなく、これまでの業務改革の習慣です。
++
++従来のSIerを中心としたシステム導入の延長線上で、依頼先をFDEやAIへ置き換えるだけでは、業務改革における依存構造は解消されません。問題は専門家の存在ではなく、課題設定や改善構想まで委ね続けることです。
++
++業務を理解している担当者自身が、何が課題であり、どのように業務を改善するべきかを主体的に検討する必要があります。そのうえで、不足する専門性や技術を社内外の専門家とAIによって補完します。経営と横断的な専門家は、全社最適、投資・リスクの承認、技術品質を支えます。
++
++企業は、このような業務改革を日常的に行える人材の育成と組織文化の形成に、より多くの経営資源を配分するべきです。判断能力の蓄積やストラテジスト化は、企業が主体的に改革を継続するための手段です。
++
++技術は変化し、個別のシステムはいずれ更新や置き換えが必要になります。しかし、自ら業務を分析し、改革を構想し、適切な技術を選択できる能力は、次の改革にも活用できます。その能力も育成・更新・継承が必要であり、現業主体なら必ず成功するという意味ではありません。
+ 
+-社外FDEを社内FDEへ置き換えることだけでは、現業の改革能力が形成されるとは限りません。目指したいのは、専門人材を社内に抱えることだけではなく、現業自身が専門家とAIを適切に活用できる組織です。現業側が改革を構想し、経営が全社的な方向性と投資判断を担い、横断的な専門性が局所最適や技術的な不足を補完します。
++AI時代のIT投資戦略とは、単に新しい技術へ投資することではありません。
+ 
+-現業主体なら必ず成功するという意味ではありません。知識の偏り、技術的な不足、依頼の集中、離職などにも備え、判断を継承できる条件を作ります。企業が蓄積するべきものは、特定の技術への依存ではなく、技術が変化しても必要な仕組みを構想し、評価し、選択し直せる判断力です。
++**企業自身が業務を改革し続けられる組織へと変わるための投資です。**
+ 
+ ## 参考資料
+ - [OpenAI：Forward Deployed Engineer（公式採用情報）](https://openai.com/careers/forward-deployed-engineer-%28fde%29-nyc-new-york-city/) — 顧客との協働、探索から本番展開までの職務範囲を確認。特定企業の職務情報として使用。

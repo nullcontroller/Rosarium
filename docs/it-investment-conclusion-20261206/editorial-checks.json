@@ -1,0 +1,47 @@
+[
+  {
+    "item": "冒頭の結論",
+    "selfReview": "業務改革の習慣を変えることを第1段落で提示。判断能力とストラテジスト化は継続改革の手段と明記。",
+    "independentReview": "pending"
+  },
+  {
+    "item": "依存構造への批判",
+    "selfReview": "SIer・FDEそのものを否定せず、顧客主体の支援と知識移転も明記。比較表は全企業の実態ではない概念モデル。",
+    "independentReview": "pending"
+  },
+  {
+    "item": "現業の行動",
+    "selfReview": "目的・成果物、課題、必要性、廃止等、人間判断、委任、改善設計、成果評価の8項目。IPO・HTAをその実践に接続。",
+    "independentReview": "pending"
+  },
+  {
+    "item": "投資対象",
+    "selfReview": "5対象の戦略的位置づけを追加。能力形成、継承、専門性補完、増幅、個別成果を区別。予算の固定順位ではない。",
+    "independentReview": "pending"
+  },
+  {
+    "item": "既存論点",
+    "selfReview": "TCO・NPV・両寿命・FDE三モデル・社内業務知識・反論4点・専門支援・継承・費用比較・参考文献5件を維持。",
+    "independentReview": "pending"
+  },
+  {
+    "item": "結論",
+    "selfReview": "ユーザー指定原稿の趣旨を採用。企業自身が改革し続ける組織への投資で締める。",
+    "independentReview": "pending"
+  },
+  {
+    "item": "図解",
+    "selfReview": "既存循環図を主体・継続構造の比較へ拡張し前半へ再配置。他11図はバイト同一。計12図を維持。",
+    "independentReview": "pending"
+  },
+  {
+    "item": "チェック",
+    "selfReview": "18項目のまま既存4項目を具体化。導入目的化、担当者の改善構想、依頼先の置換だけ、専門家AI活用と次の改革を確認。",
+    "independentReview": "pending"
+  },
+  {
+    "item": "公開境界",
+    "selfReview": "draft/public:falseと予定URLを維持。前版レビュー承認を新原稿へ流用しない。独立再レビュー・本番承認待ち。",
+    "independentReview": "pending"
+  }
+]

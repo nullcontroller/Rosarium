@@ -1,0 +1,350 @@
+[
+  {
+    "id": "judgment",
+    "title": "実装支援と企業の判断",
+    "alt": "AIや外部専門家が選択肢と根拠の用意を支援し、企業が業務目的・制約と照合して採否を判断する。技術的な検証と専門家のレビューも必要。",
+    "reason": "候補1。支援と承認の関係を示し、AIの能力が企業の意思決定を代行するとの誤読を防ぐ。",
+    "change": "retained",
+    "assets": [
+      {
+        "path": "/diagrams/editorial/it-investment-judgment-wide-light.svg",
+        "width": 680,
+        "height": 300
+      },
+      {
+        "path": "/diagrams/editorial/it-investment-judgment-wide-dark.svg",
+        "width": 680,
+        "height": 300
+      },
+      {
+        "path": "/diagrams/editorial/it-investment-judgment-narrow-light.svg",
+        "width": 280,
+        "height": 460
+      },
+      {
+        "path": "/diagrams/editorial/it-investment-judgment-narrow-dark.svg",
+        "width": 280,
+        "height": 460
+      }
+    ]
+  },
+  {
+    "id": "cycle",
+    "title": "業務改革の習慣の転換",
+    "alt": "依存型では現業が専門家へ改善を依頼し、専門家の分析・構想・設計と導入の後も次の改善を依頼する。目指す現業主体型では現業自身が業務を分析し改善を構想、専門家とAIで補完して実装・成果評価を行い、知識と判断根拠を次の改革へ戻す。すべてのSIerや企業の実態ではなく責任分担と行動様式を比較する概念モデル。",
+    "reason": "既存の循環図を拡張し、単に根拠を保存する話から改革主体と次の改善の構造の違いへ焦点を合わせる。新規図は増やさない。",
+    "change": "modified",
+    "assets": [
+      {
+        "path": "/diagrams/editorial/it-investment-cycle-wide-light.svg",
+        "width": 680,
+        "height": 660
+      },
+      {
+        "path": "/diagrams/editorial/it-investment-cycle-wide-dark.svg",
+        "width": 680,
+        "height": 660
+      },
+      {
+        "path": "/diagrams/editorial/it-investment-cycle-narrow-light.svg",
+        "width": 280,
+        "height": 1110
+      },
+      {
+        "path": "/diagrams/editorial/it-investment-cycle-narrow-dark.svg",
+        "width": 280,
+        "height": 1110
+      }
+    ]
+  },
+  {
+    "id": "lifetime",
+    "title": "寿命と投資回収",
+    "alt": "技術的に動く期間と経済的に維持する期間は異なり得る。累積便益が累積総コストを上回る時点が経済的寿命より前か後かを比較する。実測値や予測値ではない概念図。",
+    "reason": "候補2・3を統合。寿命と便益・費用の交差を一続きに読む。数値尺度は置かない。",
+    "change": "retained",
+    "assets": [
+      {
+        "path": "/diagrams/editorial/it-investment-lifetime-wide-light.svg",
+        "width": 680,
+        "height": 490
+      },
+      {
+        "path": "/diagrams/editorial/it-investment-lifetime-wide-dark.svg",
+        "width": 680,
+        "height": 490
+      },
+      {
+        "path": "/diagrams/editorial/it-investment-lifetime-narrow-light.svg",
+        "width": 280,
+        "height": 740
+      },
+      {
+        "path": "/diagrams/editorial/it-investment-lifetime-narrow-dark.svg",
+        "width": 280,
+        "height": 740
+      }
+    ]
+  },
+  {
+    "id": "handover",
+    "title": "成果物の受領と能力の蓄積",
+    "alt": "文書を受け取っただけでは次の変更を判断できるか未確認。共同で比較・評価し、社員が理由を説明して記録することが、次の判断を担う条件になる。能力形成や外部依存は契約と実践次第であり、必然ではない。",
+    "reason": "候補4・5を統合。納品経路と判断根拠を持ち越す経路の差を比較し、外注が必ず依存を生むとは描かない。",
+    "change": "retained",
+    "assets": [
+      {
+        "path": "/diagrams/editorial/it-investment-handover-wide-light.svg",
+        "width": 680,
+        "height": 310
+      },
+      {
+        "path": "/diagrams/editorial/it-investment-handover-wide-dark.svg",
+        "width": 680,
+        "height": 310
+      },
+      {
+        "path": "/diagrams/editorial/it-investment-handover-narrow-light.svg",
+        "width": 280,
+        "height": 460
+      },
+      {
+        "path": "/diagrams/editorial/it-investment-handover-narrow-dark.svg",
+        "width": 280,
+        "height": 460
+      }
+    ]
+  },
+  {
+    "id": "internalization",
+    "title": "三つの内製化は異なる投資目的",
+    "alt": "実装能力を自社に持つこと、専門人材を社内に配置すること、判断能力を現業に定着させることを並列の目的として示す。成熟度の順位や必然的な発展段階ではない。",
+    "reason": "追加F。実装・専門家の配置と判断主体の配置が異なることを、並列の枝で示す。",
+    "change": "retained",
+    "assets": [
+      {
+        "path": "/diagrams/editorial/it-investment-internalization-wide-light.svg",
+        "width": 680,
+        "height": 295
+      },
+      {
+        "path": "/diagrams/editorial/it-investment-internalization-wide-dark.svg",
+        "width": 680,
+        "height": 295
+      },
+      {
+        "path": "/diagrams/editorial/it-investment-internalization-narrow-light.svg",
+        "width": 280,
+        "height": 450
+      },
+      {
+        "path": "/diagrams/editorial/it-investment-internalization-narrow-dark.svg",
+        "width": 280,
+        "height": 450
+      }
+    ]
+  },
+  {
+    "id": "knowledge-boundaries",
+    "title": "企業の境界と業務知識の境界",
+    "alt": "一つの企業の中にも部門Aと部門Bの固有の目的・成果物・判断基準・制約がある。社内FDEは企業共通の知識を活用できる場合があるが、部門ごとの業務分析が必要になる。説明用モデル。",
+    "reason": "追加A。企業の包含境界と部門ごとの知識境界を分離し、専門家から各部門へ個別に分析する経路を示す。",
+    "change": "retained",
+    "assets": [
+      {
+        "path": "/diagrams/editorial/it-investment-knowledge-boundaries-wide-light.svg",
+        "width": 680,
+        "height": 360
+      },
+      {
+        "path": "/diagrams/editorial/it-investment-knowledge-boundaries-wide-dark.svg",
+        "width": 680,
+        "height": 360
+      },
+      {
+        "path": "/diagrams/editorial/it-investment-knowledge-boundaries-narrow-light.svg",
+        "width": 280,
+        "height": 595
+      },
+      {
+        "path": "/diagrams/editorial/it-investment-knowledge-boundaries-narrow-dark.svg",
+        "width": 280,
+        "height": 595
+      }
+    ]
+  },
+  {
+    "id": "analysis",
+    "title": "IPOとHTAによる業務理解",
+    "alt": "IPOは依頼・条件を入力、確認・対応を処理、回答・記録を出力として整理する。HTAは依頼を処理する目標を内容確認・対応・結果記録の下位タスクに分け、1から2から3、不足時は1へ戻る実行計画を明示する。抽象的な説明用モデルで、両手法が常に必須という意味ではない。",
+    "reason": "追加C。情報の変換と目標・タスク・実行計画を異なる構造で描き、単なる作業一覧との区別を保つ。",
+    "change": "retained",
+    "assets": [
+      {
+        "path": "/diagrams/editorial/it-investment-analysis-wide-light.svg",
+        "width": 680,
+        "height": 495
+      },
+      {
+        "path": "/diagrams/editorial/it-investment-analysis-wide-dark.svg",
+        "width": 680,
+        "height": 495
+      },
+      {
+        "path": "/diagrams/editorial/it-investment-analysis-narrow-light.svg",
+        "width": 280,
+        "height": 815
+      },
+      {
+        "path": "/diagrams/editorial/it-investment-analysis-narrow-dark.svg",
+        "width": 280,
+        "height": 815
+      }
+    ]
+  },
+  {
+    "id": "models",
+    "title": "三つの組織モデルと判断能力の蓄積先",
+    "alt": "社外FDE主体・社内FDE主体・現業主体と専門家補完の三つを比較する。分析・構想・要求へ誰が主体的に参加し、判断根拠が現業にも残るかを示す。全モデルで企業の権限に沿った承認が必要で、優劣や固定職種の分類ではない。",
+    "reason": "追加B。10観点の表を再掲せず、主体と判断根拠の残る場所に絞って比較する。",
+    "change": "retained",
+    "assets": [
+      {
+        "path": "/diagrams/editorial/it-investment-models-wide-light.svg",
+        "width": 680,
+        "height": 430
+      },
+      {
+        "path": "/diagrams/editorial/it-investment-models-wide-dark.svg",
+        "width": 680,
+        "height": 430
+      },
+      {
+        "path": "/diagrams/editorial/it-investment-models-narrow-light.svg",
+        "width": 280,
+        "height": 735
+      },
+      {
+        "path": "/diagrams/editorial/it-investment-models-narrow-dark.svg",
+        "width": 280,
+        "height": 735
+      }
+    ]
+  },
+  {
+    "id": "capability",
+    "title": "現業知識から改革を判断する力へ",
+    "alt": "現業知識を基盤に、課題設定と業務設計、要求・要件、投資判断と成果評価を結び付ける。教育・実践・専門家レビューが全体を支える。自動的な成長や資格取得の段階を表すものではない。",
+    "reason": "候補6。現業知識と構想・評価能力の包含関係、学習を支える条件を示す。",
+    "change": "retained",
+    "assets": [
+      {
+        "path": "/diagrams/editorial/it-investment-capability-wide-light.svg",
+        "width": 680,
+        "height": 330
+      },
+      {
+        "path": "/diagrams/editorial/it-investment-capability-wide-dark.svg",
+        "width": 680,
+        "height": 330
+      },
+      {
+        "path": "/diagrams/editorial/it-investment-capability-narrow-light.svg",
+        "width": 280,
+        "height": 430
+      },
+      {
+        "path": "/diagrams/editorial/it-investment-capability-narrow-dark.svg",
+        "width": 280,
+        "height": 430
+      }
+    ]
+  },
+  {
+    "id": "local-optimum",
+    "title": "部門の作業削減と工程全体の評価",
+    "alt": "入力部門が確認を省き、後続部門で照会・補正が必要になる可能性を示す仮想例。前段の削減だけで評価せず、部門横断で工程全体の品質・確認・修正・待ちを評価する。実績や測定値ではない。",
+    "reason": "追加E。前工程の変更が後工程へ負担を移す可能性と、横断レビューの必要性を示す。",
+    "change": "retained",
+    "assets": [
+      {
+        "path": "/diagrams/editorial/it-investment-local-optimum-wide-light.svg",
+        "width": 680,
+        "height": 290
+      },
+      {
+        "path": "/diagrams/editorial/it-investment-local-optimum-wide-dark.svg",
+        "width": 680,
+        "height": 290
+      },
+      {
+        "path": "/diagrams/editorial/it-investment-local-optimum-narrow-light.svg",
+        "width": 280,
+        "height": 375
+      },
+      {
+        "path": "/diagrams/editorial/it-investment-local-optimum-narrow-dark.svg",
+        "width": 280,
+        "height": 375
+      }
+    ]
+  },
+  {
+    "id": "boundary",
+    "title": "現業主体と横断的専門支援",
+    "alt": "経営・IT戦略が投資方針・全社最適・承認を担い、各現業部門が課題・改革構想・要求・成果評価を担う。社内外のFDE、アーキテクト、専門家が補完し、AIは作業を支援する。現業社員だけに全決裁を集中させない説明用組織モデル。",
+    "reason": "追加Dを既存の責任境界図へ統合。旧図の専門家との協働と企業の承認を維持し、経営・現業・社内外専門支援の配置へ拡張する。",
+    "change": "retained",
+    "assets": [
+      {
+        "path": "/diagrams/editorial/it-investment-boundary-wide-light.svg",
+        "width": 680,
+        "height": 425
+      },
+      {
+        "path": "/diagrams/editorial/it-investment-boundary-wide-dark.svg",
+        "width": 680,
+        "height": 425
+      },
+      {
+        "path": "/diagrams/editorial/it-investment-boundary-narrow-light.svg",
+        "width": 280,
+        "height": 565
+      },
+      {
+        "path": "/diagrams/editorial/it-investment-boundary-narrow-dark.svg",
+        "width": 280,
+        "height": 565
+      }
+    ]
+  },
+  {
+    "id": "decision",
+    "title": "IT投資の判断経路",
+    "alt": "業務の必要性、既存手段やAI標準機能、独自開発の価値とTCO、保守能力と組織能力への寄与を順に確認し、既存利用、内製と外部支援の組合せ、見送りや条件整備を選ぶ。機械的な採点や一度きりの判定ではない。",
+    "reason": "候補9。検討を止める・戻す条件と選択肢を可視化する。",
+    "change": "retained",
+    "assets": [
+      {
+        "path": "/diagrams/editorial/it-investment-decision-wide-light.svg",
+        "width": 680,
+        "height": 560
+      },
+      {
+        "path": "/diagrams/editorial/it-investment-decision-wide-dark.svg",
+        "width": 680,
+        "height": 560
+      },
+      {
+        "path": "/diagrams/editorial/it-investment-decision-narrow-light.svg",
+        "width": 280,
+        "height": 725
+      },
+      {
+        "path": "/diagrams/editorial/it-investment-decision-narrow-dark.svg",
+        "width": 280,
+        "height": 725
+      }
+    ]
+  }
+]

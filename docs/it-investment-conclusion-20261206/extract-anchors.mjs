@@ -1,0 +1,2 @@
+import fs from 'node:fs';import {load} from 'cheerio';
+const d='docs/it-investment-conclusion-20261206';const old=load(fs.readFileSync('D:/50.GitHub/50.Rosarium/review-artifacts/it-investment-20261206/site/reviews/it-investment-final-20261206-r2/index.html','utf8'));const a=old('main h2[id],main h3[id],main span[id]').map((i,e)=>({id:old(e).attr('id'),text:old(e).text()})).get();fs.writeFileSync(d+'/before-anchors.json',JSON.stringify(a,null,2));console.log(a.length,'old heading/alias anchors preserved for verification');
