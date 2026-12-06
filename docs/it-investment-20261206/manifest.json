@@ -1,0 +1,181 @@
+{
+  "baseCommit": "fba44342e56742cf424fa130f619e5836880b52d",
+  "branch": "codex/it-investment-judgment-20261206",
+  "staging": {
+    "production": false,
+    "route": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-20261206-r4/",
+    "canonicalSource": "/essays/ai-investment-and-organizational-judgment/",
+    "sha256": "bb7032bb838852827bd0ccd033709ffa12c1dd231fafe0fbb160516fca8cf34b",
+    "assets": 28,
+    "robots": "noindex,nofollow",
+    "analytics": "no initializer or loader",
+    "existingReviewSnapshotPreserved": true
+  },
+  "files": [
+    {
+      "path": "src/content/essays/ai-investment-and-organizational-judgment.md",
+      "bytes": 41019,
+      "sha256": "0cc5b3e2ae35f43b1cbb6ee522de4649f174a050f54e7fc9ec9c9e13fbd70a09"
+    },
+    {
+      "path": "src/data/knowledge-domains.mjs",
+      "bytes": 25669,
+      "sha256": "30e96e5b1918ae3d439dc9234e014d0a7f07e2dab0283fd079e0e57d2ca74f86"
+    },
+    {
+      "path": "scripts/review-targets.json",
+      "bytes": 2019,
+      "sha256": "2b8acacbfb3e32d62af05fafb0b8f936b511803f30b8ef41f4353ed7b13f1edd"
+    },
+    {
+      "path": "scripts/verify-content-health.mjs",
+      "bytes": 7859,
+      "sha256": "518b8589fc31fdf47d7c38e34a812e7f4cbd26ed745bc5de055f68504cc32988"
+    },
+    {
+      "path": "docs/content-modernization-report.md",
+      "bytes": 50617,
+      "sha256": "d274c8841ebc52296c5da4364bf524a584ebf17944780d4186c0c192a17b6fa5"
+    },
+    {
+      "path": "public/diagrams/editorial/it-investment-judgment-wide-light.svg",
+      "bytes": 2340,
+      "sha256": "7347e05d48aa0c0f3dd296037dab848820e99d890f5741d7e366de9ec4ad24e6"
+    },
+    {
+      "path": "public/diagrams/editorial/it-investment-judgment-wide-dark.svg",
+      "bytes": 2340,
+      "sha256": "cae2b6dda3ad53542b4e0ccef6fdf176c9b2093406fb26c2ed7d5d12e406302f"
+    },
+    {
+      "path": "public/diagrams/editorial/it-investment-judgment-narrow-light.svg",
+      "bytes": 2438,
+      "sha256": "3ea8cb0b1eed0c648bd6add985467fa8a598a35d36f964452d29113cbe96f133"
+    },
+    {
+      "path": "public/diagrams/editorial/it-investment-judgment-narrow-dark.svg",
+      "bytes": 2438,
+      "sha256": "02061ec82ef46230bda60b8f7865eb97bbbe35128fd8eec8e718a145a49a5cf4"
+    },
+    {
+      "path": "public/diagrams/editorial/it-investment-lifetime-wide-light.svg",
+      "bytes": 3256,
+      "sha256": "cdd96724c50599f46bf007ec3903b248639f1eee6319a8bac4830b413112592e"
+    },
+    {
+      "path": "public/diagrams/editorial/it-investment-lifetime-wide-dark.svg",
+      "bytes": 3256,
+      "sha256": "5f5bfac78c5cf3267b2ae5686c199db4ee699798c424f318b1035e64523ca88a"
+    },
+    {
+      "path": "public/diagrams/editorial/it-investment-lifetime-narrow-light.svg",
+      "bytes": 3177,
+      "sha256": "1d7da2785fd22c6d4aeea6655c25442ebc6915f26d98f7ce139b57791aa2d453"
+    },
+    {
+      "path": "public/diagrams/editorial/it-investment-lifetime-narrow-dark.svg",
+      "bytes": 3177,
+      "sha256": "989e0d66b187d0d2835a26c28c909b35121386199de289401b0cd93e32158f21"
+    },
+    {
+      "path": "public/diagrams/editorial/it-investment-handover-wide-light.svg",
+      "bytes": 2667,
+      "sha256": "611ba9458ba543c3fdbf33fe247b4e8d89f9b63021b53db98b545f0f5dd73688"
+    },
+    {
+      "path": "public/diagrams/editorial/it-investment-handover-wide-dark.svg",
+      "bytes": 2667,
+      "sha256": "01792745378e6a73bb1716b78a51a346c0ee7f5976bbf6146ca2561d12873b02"
+    },
+    {
+      "path": "public/diagrams/editorial/it-investment-handover-narrow-light.svg",
+      "bytes": 2559,
+      "sha256": "77d16e5527df332545ba7a0bfda08cac33757574f9b6dcfae2eb3b9e29ee0bb8"
+    },
+    {
+      "path": "public/diagrams/editorial/it-investment-handover-narrow-dark.svg",
+      "bytes": 2559,
+      "sha256": "207a34a93b5d3579308cf03a39f63989e8033e9ce0fe404417c8c6732a519e8e"
+    },
+    {
+      "path": "public/diagrams/editorial/it-investment-capability-wide-light.svg",
+      "bytes": 2508,
+      "sha256": "94c18a46c33427d44cbd2aff27a1aa8f631e93e2b75f47acd17667c3a32514aa"
+    },
+    {
+      "path": "public/diagrams/editorial/it-investment-capability-wide-dark.svg",
+      "bytes": 2508,
+      "sha256": "bf84f099182ea188dcdc26e6fd7c08b8ec1fcfcefaf6891de1da1aa9fe225d72"
+    },
+    {
+      "path": "public/diagrams/editorial/it-investment-capability-narrow-light.svg",
+      "bytes": 2306,
+      "sha256": "41e9503c3cb1a834ed9b07b779248e1879997392b18f53159be248d4f3fe5ab8"
+    },
+    {
+      "path": "public/diagrams/editorial/it-investment-capability-narrow-dark.svg",
+      "bytes": 2306,
+      "sha256": "0d2740a88a188ac5e47554c3c7217d60c6463f0bb5f76c50ff999c47d55fd3c7"
+    },
+    {
+      "path": "public/diagrams/editorial/it-investment-cycle-wide-light.svg",
+      "bytes": 2385,
+      "sha256": "ef203bedfa898b94d2e00ccf560cd614b77f57b6b62a4b55b783b5cbd206473c"
+    },
+    {
+      "path": "public/diagrams/editorial/it-investment-cycle-wide-dark.svg",
+      "bytes": 2385,
+      "sha256": "899cedcfdb14f0bb5b87afae2bd7ce8b8de25973d87ab75e4d9fc069bfcadaa2"
+    },
+    {
+      "path": "public/diagrams/editorial/it-investment-cycle-narrow-light.svg",
+      "bytes": 2567,
+      "sha256": "d23e7032707de07ae6f7bb7324f71ce8c380dd5311c7add68a0dc72ef4afc96b"
+    },
+    {
+      "path": "public/diagrams/editorial/it-investment-cycle-narrow-dark.svg",
+      "bytes": 2567,
+      "sha256": "e7dc740b80f71786de97efcce8ac4003a87687e522c3355440e6159433e51318"
+    },
+    {
+      "path": "public/diagrams/editorial/it-investment-boundary-wide-light.svg",
+      "bytes": 2794,
+      "sha256": "b7427b717e479a44e9550ed9efb4df25a8a491be87ff0187288ba7ed3d08ea27"
+    },
+    {
+      "path": "public/diagrams/editorial/it-investment-boundary-wide-dark.svg",
+      "bytes": 2794,
+      "sha256": "60e821bb5f83a22d8d0e9c3bb013b0e0e7ed2aa5b45d2352431b228f40fbe495"
+    },
+    {
+      "path": "public/diagrams/editorial/it-investment-boundary-narrow-light.svg",
+      "bytes": 2885,
+      "sha256": "00a14b87429abc2bd2ab799ab43adb2731f3dcb1dc73cf17b6756e522d0726d2"
+    },
+    {
+      "path": "public/diagrams/editorial/it-investment-boundary-narrow-dark.svg",
+      "bytes": 2885,
+      "sha256": "f7439bfc8c208803f31263de4f35b6ee089a2507a2cff9e338f8f540009e9944"
+    },
+    {
+      "path": "public/diagrams/editorial/it-investment-decision-wide-light.svg",
+      "bytes": 4071,
+      "sha256": "e2b1107ebce431ac58a25f4002136e5f0bcb9ce27a60bb4fb925bbab22a51315"
+    },
+    {
+      "path": "public/diagrams/editorial/it-investment-decision-wide-dark.svg",
+      "bytes": 4071,
+      "sha256": "cad269bc5fc05839203abb74758f18bf872b18279cbb6dd2e75dccac2a71e9e5"
+    },
+    {
+      "path": "public/diagrams/editorial/it-investment-decision-narrow-light.svg",
+      "bytes": 2974,
+      "sha256": "6292a2069124b39d7f1032cdb40a41c09625cd7aeb9b5c9079ad029bf6e6d174"
+    },
+    {
+      "path": "public/diagrams/editorial/it-investment-decision-narrow-dark.svg",
+      "bytes": 2974,
+      "sha256": "1ce3f1582e1f272cdf9485db4f0612731303e5b8d2245ca7481cc817b6bb29d5"
+    }
+  ]
+}

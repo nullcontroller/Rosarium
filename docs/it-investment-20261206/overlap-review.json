@@ -1,0 +1,42 @@
+[
+  {
+    "id": "essays/it-strategy-and-not-building",
+    "role": "実装範囲と保守能力",
+    "boundary": "新記事は投資対象となる判断能力を論じ、機能単位の内製・既製品判断の詳細は既存記事へ委ねる。",
+    "sha256": "4be4a155ef58184f7ca0b15fe34029059a1067baa9652a3d47b9f215b86801a7",
+    "longestExactBodyMatchCharacters": 18,
+    "note": "完全一致長は補助指標。役割と再掲の有無は本文の編集上の確認で判断。"
+  },
+  {
+    "id": "essays/rethink-work-before-ai",
+    "role": "ECRSによる業務の必要性・委任先",
+    "boundary": "新記事は育成する能力としてECRS/BPRに触れ、手順と具体例は既存記事へ委ねる。",
+    "sha256": "f18f906a080bef9f4b235cda13799f5399beb4a571b753a7ec813ecc4476fc29",
+    "longestExactBodyMatchCharacters": 12,
+    "note": "完全一致長は補助指標。役割と再掲の有無は本文の編集上の確認で判断。"
+  },
+  {
+    "id": "essays/ai-capability-and-organization",
+    "role": "AIと組織の更新周期・活用能力",
+    "boundary": "新記事は内部に残すべき能力への投資と回収を中心とし、組織能力差の詳細は既存連載へ委ねる。",
+    "sha256": "e9286f1324337c562b67738eca3e339242d33bd4549e09c0d300b6aab4b716c2",
+    "longestExactBodyMatchCharacters": 33,
+    "note": "完全一致長は補助指標。役割と再掲の有無は本文の編集上の確認で判断。"
+  },
+  {
+    "id": "practices/adoption-governance",
+    "role": "役割・教育・評価の業務定着",
+    "boundary": "新記事は育成を投資計画へ組み込む条件を扱い、具体的な定着運用の手順は既存記事へ委ねる。",
+    "sha256": "e8ef85e0b9f73e40df11d4895f345fd46ff5e14f4e1e6ba7a00a29f348a7c2ba",
+    "longestExactBodyMatchCharacters": 12,
+    "note": "完全一致長は補助指標。役割と再掲の有無は本文の編集上の確認で判断。"
+  },
+  {
+    "id": "essays/ai-roles-beyond-fde",
+    "role": "専門職の分化・旧資料",
+    "boundary": "職務範囲と外部支援の考察を調査用に確認。旧資料はobsoleteのまま保全し、現行一覧に復帰させず、新記事から公開導線も追加しない。",
+    "sha256": "01fadf2ed6f2e427e35870327685f49b2798084d5b6248a3cecaa0ed30e33a28",
+    "longestExactBodyMatchCharacters": 55,
+    "note": "完全一致長は補助指標。役割と再掲の有無は本文の編集上の確認で判断。"
+  }
+]

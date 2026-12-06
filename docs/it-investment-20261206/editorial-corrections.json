@@ -1,0 +1,44 @@
+[
+  {
+    "figure": "lifetime/narrow",
+    "found_by": "SVG text bounding boxes + rendered image",
+    "issue": "凡例と最初のグラフ見出しの重なり",
+    "fix": "最初のグラフを下へ再配置。再描画検査0件。"
+  },
+  {
+    "figure": "judgment/narrow",
+    "found_by": "rendered article figure",
+    "issue": "接続線が「企業に残る判断」ラベルを通過",
+    "fix": "ラベル手前で線を止め、見出しと企業ノードを一つの判断領域として読む。"
+  },
+  {
+    "figure": "cycle/narrow",
+    "found_by": "rendered article figure",
+    "issue": "戻り線が「次の判断へ戻す」のラベルを通過",
+    "fix": "戻り線の右側へラベルを移動。"
+  },
+  {
+    "figure": "decision/wide",
+    "found_by": "rendered article figure",
+    "issue": "接続線が条件整理ラベルを通過",
+    "fix": "ラベル領域で線を分割。"
+  },
+  {
+    "figure": "judgment/handover/cycle/decision",
+    "found_by": "rendered article figures",
+    "issue": "図の末尾に情報量に見合わない余白",
+    "fix": "構造・文字サイズを維持しviewBox高さを詰める。"
+  },
+  {
+    "figure": "本文・比較表",
+    "found_by": "320px browser scrollWidth inspection",
+    "issue": "既存の6rem最小セル幅により3列表が6px横スクロール",
+    "fix": "共通CSSを変えず、全9観点と両案の内容を保った2列表へ再構成。判定基準は変更しない。"
+  },
+  {
+    "figure": "全Dark SVGの単独拡大",
+    "found_by": "Actual standalone SVG rendering in dark browser context",
+    "issue": "透明背景がネイティブSVGビューアーの白い背景に重なり、図外の淡色ラベルが読みにくい",
+    "fix": "Light/DarkともSVGルートに本文と同じ既存surface色を設定。外枠・新CSS・新ライブラリは追加しない。"
+  }
+]

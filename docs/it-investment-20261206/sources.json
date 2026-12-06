@@ -1,0 +1,26 @@
+[
+  {
+    "url": "https://openai.com/careers/forward-deployed-engineer-%28fde%29-nyc-new-york-city/",
+    "title": "Forward Deployed Engineer (FDE) - NYC",
+    "checked": "2026-12-06",
+    "verified": "顧客の技術・業務チームとの協働、discovery/technical scoping/system design/build/production rolloutを担う公式職務説明。",
+    "limitation": "一企業の採用情報であり、全FDEの契約・権限・人材育成効果を示す資料ではない。",
+    "use": "第4節。職務を単純な外注コーディングと同一視しない。"
+  },
+  {
+    "url": "https://manabi-dx.ipa.go.jp/roles/261",
+    "title": "IPA マナビDX ビジネスアーキテクト",
+    "checked": "2026-12-06",
+    "verified": "事業戦略、事業構造、施策ポートフォリオ、関係者の調整・合意形成に関わる役割。",
+    "limitation": "本稿のストラテジストという役割名・資格と同一視しない。育成投資の回収を保証しない。",
+    "use": "第5節。現業知識から目的と実現の判断へつなぐ考察の参照。"
+  },
+  {
+    "url": "https://www.gov.uk/government/publications/the-green-book--2/the-green-book-2026",
+    "title": "HM Treasury The Green Book (2026)",
+    "checked": "2026-12-06",
+    "verified": "時点の異なる便益・費用を現在価値で比較する割引の考え方。",
+    "limitation": "公共部門の社会的割引率を企業投資へ転用せず、具体的な率や回収年数は記載しない。",
+    "use": "第2節。独自の簡略NPV式の考え方を接続。"
+  }
+]

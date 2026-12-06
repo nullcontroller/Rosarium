@@ -1,0 +1,238 @@
+{
+  "reviewer": "Codexの編集・画面確認。セリーヌの独立レビューではない。",
+  "stage": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/it-investment-20261206-r4/",
+  "figures": [
+    {
+      "id": "judgment",
+      "decision": "採用",
+      "reason": "候補1。支援と承認の関係を示し、AIの能力が企業の意思決定を代行するとの誤読を防ぐ。",
+      "manualInspection": "実記事内の1440/390/320px Light/Darkの42画面で配置・文字・線・意味・背景との関係を確認。r4は背景指定のみ変更し、r3との形状・線・文字一致を照合して全条件を再描画。単独拡大も追加確認。",
+      "screenshots": [
+        "screenshots/article-figure-1-1440-light.png",
+        "screenshots/article-figure-1-1440-dark.png",
+        "screenshots/article-figure-1-390-light.png",
+        "screenshots/article-figure-1-390-dark.png",
+        "screenshots/article-figure-1-320-light.png",
+        "screenshots/article-figure-1-320-dark.png"
+      ],
+      "finalAssetComparison": [
+        {
+          "file": "public/diagrams/editorial/it-investment-judgment-wide-light.svg",
+          "geometryAndTextUnchangedFromR3": true
+        },
+        {
+          "file": "public/diagrams/editorial/it-investment-judgment-wide-dark.svg",
+          "geometryAndTextUnchangedFromR3": true
+        },
+        {
+          "file": "public/diagrams/editorial/it-investment-judgment-narrow-light.svg",
+          "geometryAndTextUnchangedFromR3": true
+        },
+        {
+          "file": "public/diagrams/editorial/it-investment-judgment-narrow-dark.svg",
+          "geometryAndTextUnchangedFromR3": true
+        }
+      ]
+    },
+    {
+      "id": "lifetime",
+      "decision": "採用",
+      "reason": "候補2・3を統合。寿命と便益・費用の交差を一続きに読む。数値尺度は置かない。",
+      "manualInspection": "実記事内の1440/390/320px Light/Darkの42画面で配置・文字・線・意味・背景との関係を確認。r4は背景指定のみ変更し、r3との形状・線・文字一致を照合して全条件を再描画。単独拡大も追加確認。",
+      "screenshots": [
+        "screenshots/article-figure-2-1440-light.png",
+        "screenshots/article-figure-2-1440-dark.png",
+        "screenshots/article-figure-2-390-light.png",
+        "screenshots/article-figure-2-390-dark.png",
+        "screenshots/article-figure-2-320-light.png",
+        "screenshots/article-figure-2-320-dark.png"
+      ],
+      "finalAssetComparison": [
+        {
+          "file": "public/diagrams/editorial/it-investment-lifetime-wide-light.svg",
+          "geometryAndTextUnchangedFromR3": true
+        },
+        {
+          "file": "public/diagrams/editorial/it-investment-lifetime-wide-dark.svg",
+          "geometryAndTextUnchangedFromR3": true
+        },
+        {
+          "file": "public/diagrams/editorial/it-investment-lifetime-narrow-light.svg",
+          "geometryAndTextUnchangedFromR3": true
+        },
+        {
+          "file": "public/diagrams/editorial/it-investment-lifetime-narrow-dark.svg",
+          "geometryAndTextUnchangedFromR3": true
+        }
+      ]
+    },
+    {
+      "id": "handover",
+      "decision": "採用",
+      "reason": "候補4・5を統合。納品経路と判断根拠を持ち越す経路の差を比較し、外注が必ず依存を生むとは描かない。",
+      "manualInspection": "実記事内の1440/390/320px Light/Darkの42画面で配置・文字・線・意味・背景との関係を確認。r4は背景指定のみ変更し、r3との形状・線・文字一致を照合して全条件を再描画。単独拡大も追加確認。",
+      "screenshots": [
+        "screenshots/article-figure-3-1440-light.png",
+        "screenshots/article-figure-3-1440-dark.png",
+        "screenshots/article-figure-3-390-light.png",
+        "screenshots/article-figure-3-390-dark.png",
+        "screenshots/article-figure-3-320-light.png",
+        "screenshots/article-figure-3-320-dark.png"
+      ],
+      "finalAssetComparison": [
+        {
+          "file": "public/diagrams/editorial/it-investment-handover-wide-light.svg",
+          "geometryAndTextUnchangedFromR3": true
+        },
+        {
+          "file": "public/diagrams/editorial/it-investment-handover-wide-dark.svg",
+          "geometryAndTextUnchangedFromR3": true
+        },
+        {
+          "file": "public/diagrams/editorial/it-investment-handover-narrow-light.svg",
+          "geometryAndTextUnchangedFromR3": true
+        },
+        {
+          "file": "public/diagrams/editorial/it-investment-handover-narrow-dark.svg",
+          "geometryAndTextUnchangedFromR3": true
+        }
+      ]
+    },
+    {
+      "id": "capability",
+      "decision": "採用",
+      "reason": "候補6。現業知識と構想・評価能力の包含関係、学習を支える条件を示す。",
+      "manualInspection": "実記事内の1440/390/320px Light/Darkの42画面で配置・文字・線・意味・背景との関係を確認。r4は背景指定のみ変更し、r3との形状・線・文字一致を照合して全条件を再描画。単独拡大も追加確認。",
+      "screenshots": [
+        "screenshots/article-figure-4-1440-light.png",
+        "screenshots/article-figure-4-1440-dark.png",
+        "screenshots/article-figure-4-390-light.png",
+        "screenshots/article-figure-4-390-dark.png",
+        "screenshots/article-figure-4-320-light.png",
+        "screenshots/article-figure-4-320-dark.png"
+      ],
+      "finalAssetComparison": [
+        {
+          "file": "public/diagrams/editorial/it-investment-capability-wide-light.svg",
+          "geometryAndTextUnchangedFromR3": true
+        },
+        {
+          "file": "public/diagrams/editorial/it-investment-capability-wide-dark.svg",
+          "geometryAndTextUnchangedFromR3": true
+        },
+        {
+          "file": "public/diagrams/editorial/it-investment-capability-narrow-light.svg",
+          "geometryAndTextUnchangedFromR3": true
+        },
+        {
+          "file": "public/diagrams/editorial/it-investment-capability-narrow-dark.svg",
+          "geometryAndTextUnchangedFromR3": true
+        }
+      ]
+    },
+    {
+      "id": "cycle",
+      "decision": "採用",
+      "reason": "候補7。納品で終わらず、根拠の蓄積が次の改革に戻る関係を示す。",
+      "manualInspection": "実記事内の1440/390/320px Light/Darkの42画面で配置・文字・線・意味・背景との関係を確認。r4は背景指定のみ変更し、r3との形状・線・文字一致を照合して全条件を再描画。単独拡大も追加確認。",
+      "screenshots": [
+        "screenshots/article-figure-5-1440-light.png",
+        "screenshots/article-figure-5-1440-dark.png",
+        "screenshots/article-figure-5-390-light.png",
+        "screenshots/article-figure-5-390-dark.png",
+        "screenshots/article-figure-5-320-light.png",
+        "screenshots/article-figure-5-320-dark.png"
+      ],
+      "finalAssetComparison": [
+        {
+          "file": "public/diagrams/editorial/it-investment-cycle-wide-light.svg",
+          "geometryAndTextUnchangedFromR3": true
+        },
+        {
+          "file": "public/diagrams/editorial/it-investment-cycle-wide-dark.svg",
+          "geometryAndTextUnchangedFromR3": true
+        },
+        {
+          "file": "public/diagrams/editorial/it-investment-cycle-narrow-light.svg",
+          "geometryAndTextUnchangedFromR3": true
+        },
+        {
+          "file": "public/diagrams/editorial/it-investment-cycle-narrow-dark.svg",
+          "geometryAndTextUnchangedFromR3": true
+        }
+      ]
+    },
+    {
+      "id": "boundary",
+      "decision": "採用",
+      "reason": "候補8。参加と最終承認を区別し、知識移転先を示す。",
+      "manualInspection": "実記事内の1440/390/320px Light/Darkの42画面で配置・文字・線・意味・背景との関係を確認。r4は背景指定のみ変更し、r3との形状・線・文字一致を照合して全条件を再描画。単独拡大も追加確認。",
+      "screenshots": [
+        "screenshots/article-figure-6-1440-light.png",
+        "screenshots/article-figure-6-1440-dark.png",
+        "screenshots/article-figure-6-390-light.png",
+        "screenshots/article-figure-6-390-dark.png",
+        "screenshots/article-figure-6-320-light.png",
+        "screenshots/article-figure-6-320-dark.png"
+      ],
+      "finalAssetComparison": [
+        {
+          "file": "public/diagrams/editorial/it-investment-boundary-wide-light.svg",
+          "geometryAndTextUnchangedFromR3": true
+        },
+        {
+          "file": "public/diagrams/editorial/it-investment-boundary-wide-dark.svg",
+          "geometryAndTextUnchangedFromR3": true
+        },
+        {
+          "file": "public/diagrams/editorial/it-investment-boundary-narrow-light.svg",
+          "geometryAndTextUnchangedFromR3": true
+        },
+        {
+          "file": "public/diagrams/editorial/it-investment-boundary-narrow-dark.svg",
+          "geometryAndTextUnchangedFromR3": true
+        }
+      ]
+    },
+    {
+      "id": "decision",
+      "decision": "採用",
+      "reason": "候補9。検討を止める・戻す条件と選択肢を可視化する。",
+      "manualInspection": "実記事内の1440/390/320px Light/Darkの42画面で配置・文字・線・意味・背景との関係を確認。r4は背景指定のみ変更し、r3との形状・線・文字一致を照合して全条件を再描画。単独拡大も追加確認。",
+      "screenshots": [
+        "screenshots/article-figure-7-1440-light.png",
+        "screenshots/article-figure-7-1440-dark.png",
+        "screenshots/article-figure-7-390-light.png",
+        "screenshots/article-figure-7-390-dark.png",
+        "screenshots/article-figure-7-320-light.png",
+        "screenshots/article-figure-7-320-dark.png"
+      ],
+      "finalAssetComparison": [
+        {
+          "file": "public/diagrams/editorial/it-investment-decision-wide-light.svg",
+          "geometryAndTextUnchangedFromR3": true
+        },
+        {
+          "file": "public/diagrams/editorial/it-investment-decision-wide-dark.svg",
+          "geometryAndTextUnchangedFromR3": true
+        },
+        {
+          "file": "public/diagrams/editorial/it-investment-decision-narrow-light.svg",
+          "geometryAndTextUnchangedFromR3": true
+        },
+        {
+          "file": "public/diagrams/editorial/it-investment-decision-narrow-dark.svg",
+          "geometryAndTextUnchangedFromR3": true
+        }
+      ]
+    }
+  ],
+  "pageReview": "本文全体の構造、説明対象直近の配置、冒頭・比較表・数式・まとめ、補助パネル時の再配置を確認。",
+  "unverified": [
+    "実際の採用担当者の理解",
+    "著者による最終表示確認",
+    "Android/iOS実機",
+    "Safari/Firefox",
+    "スクリーンリーダー"
+  ]
+}

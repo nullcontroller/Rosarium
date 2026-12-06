@@ -1,0 +1,14 @@
+{
+  "existingManuscriptsUnchanged": true,
+  "publicSitemapAndBookmarksIdentical": true,
+  "noDraftInPublicHtmlDiscoveryOrWorker": true,
+  "draftNotInPublicGardenNotes": true,
+  "stats": {
+    "rawHtmlBytes": 84777,
+    "gzipHtmlBytes": 20964,
+    "dom": 830,
+    "svgBytes": 77854,
+    "svgFiles": 28,
+    "articleCharacters": 8850
+  }
+}

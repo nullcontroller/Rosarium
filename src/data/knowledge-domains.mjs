@@ -34,6 +34,7 @@ export const domainResponsibilities = {
 };
 /** @type {Record<string,{primary:string,reason:string}>} */
 export const domainAssignments = {
+  "essays/ai-investment-and-organizational-judgment": { primary: "planning", reason: "技術の経済的寿命と、自社に残す要求・要件の判断能力から企業の投資対象を論じる。" },
   "foundations/in-context-learning": { primary: "ai", reason: "文脈への条件付けと、限定した適応機構の数理的説明を扱う。" },
   "foundations/mixture-of-experts": { primary: "ai", reason: "条件付き計算の構造、負荷分散と通信費用の数理的関係を扱う。" },
   "foundations/state-space-sequence-models": { primary: "ai", reason: "状態更新による系列処理と、畳み込み・離散化の数学的条件を扱う。" },

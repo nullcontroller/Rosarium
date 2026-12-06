@@ -414,3 +414,8 @@ status:draft・public:false・初回公開日なしでレビューする。通�
 ## 資産管理アプリA 最終著者編集（2026-11-28、未公開）
 
 著者提供情報の回収を軸に全7章へ整理。operations-and-tradeoffsは非公開制作履歴へ保全し、総括のみreview-and-quality末尾へ統合。全8原稿（目次含む）はdraft/public false、元の公開記事は変更しない。
+
+
+## 2026-12-06 新規制作レビュー
+
+- `src/content/essays/ai-investment-and-organizational-judgment.md`：新規・draft。企業が蓄積すべき要求・要件の判断能力をIT投資戦略として論じる。既存の保守範囲設計、ECRS、AI活用能力、定着運用とは中心的な問いを分け、詳細は文脈リンクへ委ねる。旧FDE資料は調査用として確認し、現行へ復帰しない。初回公開日・公開GARDEN NOTESは本番承認後に確定する。

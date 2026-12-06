@@ -1,0 +1,195 @@
+{
+  "environment": "Windows Edge Chromium headless; new browser context each trial; unthrottled Tailscale staging; OS/network caches not controlled; not field CWV or physical phone performance",
+  "samples": [
+    {
+      "width": 1440,
+      "trial": 0,
+      "lcp": 784,
+      "cls": 0,
+      "dom": 850,
+      "nav": [
+        {
+          "responseEnd": 18.600000001490116,
+          "domContentLoaded": 627.3000000044703
+        }
+      ],
+      "requests": 18,
+      "transferBytes": 232334
+    },
+    {
+      "width": 1440,
+      "trial": 1,
+      "lcp": 412,
+      "cls": 0,
+      "dom": 850,
+      "nav": [
+        {
+          "responseEnd": 11.799999997019768,
+          "domContentLoaded": 360.8999999985099
+        }
+      ],
+      "requests": 18,
+      "transferBytes": 232334
+    },
+    {
+      "width": 1440,
+      "trial": 2,
+      "lcp": 444,
+      "cls": 0,
+      "dom": 850,
+      "nav": [
+        {
+          "responseEnd": 11.399999998509884,
+          "domContentLoaded": 412.20000000298023
+        }
+      ],
+      "requests": 18,
+      "transferBytes": 232334
+    },
+    {
+      "width": 390,
+      "trial": 0,
+      "lcp": 360,
+      "cls": 0,
+      "dom": 850,
+      "nav": [
+        {
+          "responseEnd": 11.799999997019768,
+          "domContentLoaded": 321.3999999985099
+        }
+      ],
+      "requests": 17,
+      "transferBytes": 228876
+    },
+    {
+      "width": 390,
+      "trial": 1,
+      "lcp": 408,
+      "cls": 0,
+      "dom": 850,
+      "nav": [
+        {
+          "responseEnd": 10.600000001490116,
+          "domContentLoaded": 382.69999999552965
+        }
+      ],
+      "requests": 17,
+      "transferBytes": 228876
+    },
+    {
+      "width": 390,
+      "trial": 2,
+      "lcp": 368,
+      "cls": 0,
+      "dom": 850,
+      "nav": [
+        {
+          "responseEnd": 11.400000005960464,
+          "domContentLoaded": 340.20000000298023
+        }
+      ],
+      "requests": 17,
+      "transferBytes": 228876
+    },
+    {
+      "width": 320,
+      "trial": 0,
+      "lcp": 352,
+      "cls": 0,
+      "dom": 850,
+      "nav": [
+        {
+          "responseEnd": 13.699999995529652,
+          "domContentLoaded": 328.79999999701977
+        }
+      ],
+      "requests": 17,
+      "transferBytes": 228876
+    },
+    {
+      "width": 320,
+      "trial": 1,
+      "lcp": 344,
+      "cls": 0,
+      "dom": 850,
+      "nav": [
+        {
+          "responseEnd": 10.300000004470348,
+          "domContentLoaded": 302.20000000298023
+        }
+      ],
+      "requests": 17,
+      "transferBytes": 228876
+    },
+    {
+      "width": 320,
+      "trial": 2,
+      "lcp": 372,
+      "cls": 0,
+      "dom": 850,
+      "nav": [
+        {
+          "responseEnd": 12.299999997019768,
+          "domContentLoaded": 356
+        }
+      ],
+      "requests": 17,
+      "transferBytes": 228876
+    }
+  ],
+  "summary": [
+    {
+      "width": 1440,
+      "lcpMedianMs": 444,
+      "clsMax": 0,
+      "dom": 850
+    },
+    {
+      "width": 390,
+      "lcpMedianMs": 368,
+      "clsMax": 0,
+      "dom": 850
+    },
+    {
+      "width": 320,
+      "lcpMedianMs": 352,
+      "clsMax": 0,
+      "dom": 850
+    }
+  ],
+  "checks": [
+    {
+      "width": 1440,
+      "svgKeyboardExpansion": "pass",
+      "math": {
+        "client": 694,
+        "scroll": 694
+      }
+    },
+    {
+      "width": 390,
+      "svgKeyboardExpansion": "pass",
+      "math": {
+        "client": 353,
+        "scroll": 353
+      }
+    },
+    {
+      "width": 320,
+      "svgKeyboardExpansion": "pass",
+      "math": {
+        "client": 283,
+        "scroll": 283
+      }
+    }
+  ],
+  "internalLinks200": 35,
+  "publicSearch": {
+    "count": 2,
+    "titles": [
+      "言語モデルは、人間の選好をどのように学習するのか ― RLHF・DPOの数理",
+      "基本用語集"
+    ]
+  },
+  "bookmark": "isolated context add/reload/remove passed; existing user data untouched"
+}

@@ -1,0 +1,24 @@
+{
+  "concept_chart": {
+    "formula": "cost(u)=0.38+0.24u; benefit(u)=1.05u or 0.54u; 0<=u<=0.82",
+    "scope": "Internal normalized drawing coordinates only; no numerical values or measurements are published",
+    "case_recovered": {
+      "crossing": 0.4691358024691358,
+      "economic_end": 0.82,
+      "pass": true
+    },
+    "case_not_recovered": {
+      "crossing": 1.2666666666666666,
+      "economic_end": 0.82,
+      "pass": true
+    }
+  },
+  "npv": {
+    "example_is_public": false,
+    "test": "B0=0,C0=100,B1=121,C1=0,r=0.1,H=1",
+    "expected": 10,
+    "actual": 10.0,
+    "conditions": "H integer >=0, r>-1, consistent periods/currency/nominal-real treatment; monetizable incremental benefits and all scoped costs, including exit",
+    "scope": "Formula arithmetic check, not an investment estimate"
+  }
+}
