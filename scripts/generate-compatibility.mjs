@@ -5,9 +5,9 @@ import { resolve } from "node:path";
 export { compatibilityDestination } from "../src/data/compatibility-urls.mjs";
 
 const escape = value => value.replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-export async function generateCompatibility(directory) {
-  const sources = new Set(compatibilityUrls.map(record => record.from));
-  for (const record of compatibilityUrls) {
+export async function generateCompatibility(directory, records = compatibilityUrls) {
+  const sources = new Set(records.map(record => record.from));
+  for (const record of records) {
     const targets = [record.to, ...Object.values(record.fragments)];
     for (const value of targets) {
       const target = new URL(value, 'https://rosarium-tech.com');

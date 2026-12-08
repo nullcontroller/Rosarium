@@ -1,0 +1,19 @@
+{
+  "sourceId": "essays/retire-work-before-ai",
+  "targetId": "essays/rethink-work-before-ai",
+  "scope": "レビュー専用。未公開初稿URLの案内。本番登録・301は未実装。",
+  "compatibility": {
+    "from": "/essays/retire-work-before-ai/",
+    "to": "/essays/rethink-work-before-ai/",
+    "bookmarkTo": "/essays/rethink-work-before-ai/",
+    "disposition": "未公開初稿を既存記事へ統合するレビュー候補",
+    "fragments": {
+      "成果物から業務の存在理由をたどる": "/essays/rethink-work-before-ai/#成果物から業務の存在理由をたどる",
+      "月次報告をなくす前に何を調べるか": "/essays/rethink-work-before-ai/#月次報告をなくす前に何を調べるか",
+      "eliminateを先に問うが先に実行はしない": "/essays/rethink-work-before-ai/#eliminateを先に問うが先に実行はしない",
+      "同じ成果条件で四つの案を比べる": "/essays/rethink-work-before-ai/#同じ成果条件で四つの案を比べる",
+      "廃止が後工程への押し付けになっていないか": "/essays/rethink-work-before-ai/#廃止が後工程への押し付けになっていないか",
+      "解放した資源の使い道まで決める": "/essays/rethink-work-before-ai/#解放した資源の使い道まで決める"
+    }
+  }
+}

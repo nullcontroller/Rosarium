@@ -1,0 +1,30 @@
+[
+  {
+    "path": "/",
+    "status": 200,
+    "manifestLink": false,
+    "updateButton": false,
+    "swRegistration": false
+  },
+  {
+    "path": "/sw.js",
+    "status": 404,
+    "manifestLink": false,
+    "updateButton": false,
+    "swRegistration": false
+  },
+  {
+    "path": "/sw-staging.js",
+    "status": 404,
+    "manifestLink": false,
+    "updateButton": false,
+    "swRegistration": false
+  },
+  {
+    "path": "/site.webmanifest",
+    "status": 404,
+    "manifestLink": false,
+    "updateButton": false,
+    "swRegistration": false
+  }
+]

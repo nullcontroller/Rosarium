@@ -98,7 +98,7 @@ export const staticPageLastUpdated: Record<string, string> = {
   books: "2026-11-29",
   cases: "2026-12-04",
   "cases/design-studies": "2026-11-25",
-  dx: "2026-12-04",
+  dx: "2026-12-08",
   planning: "2026-12-06",
   "system-design": "2026-12-04",
   "dx/value-design": "2026-11-27",

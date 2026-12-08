@@ -447,3 +447,8 @@ status:draft・public:false・初回公開日なしでレビューする。通�
 - `src/content/essays/software-feature-retirement.md`：draft/public:false。システム設計。機能の非表示と実装撤去、互換性と保存データを分ける。RosariumのPWA廃止実装と旧登録残存を事実に限定して記載。
 - `src/content/essays/ai-technical-debt-and-maintenance.md`：draft/public:false。IT戦略・企画。採用範囲の原則を既存記事へ委ね、負債の元本・利息・返済優先順位と資源配分を主題とする。
 - `src/content/essays/human-ai-collaborative-review.md`：draft/public:false。システム設計。既存HITL技術記事へ接続し、根拠・判定基準・評価経路・承認の独立性と協働レビューの運用を扱う。今回の独立レビューは未実施。
+
+## 2026-12-08：四論考r2の統合候補
+
+`src/content/essays/rethink-work-before-ai.md` を存続ID/URLとし、新規の業務廃止原稿の根拠・影響・権限の説明を統合するレビュー候補。旧ECRSの固有知識、役割組替え図、全旧アンカー、初回公開日を維持。公開中の本番本文とGARDEN NOTESは未変更。
+`src/content/essays/retire-work-before-ai.md` は未公開初稿として保全し、レビュー選択から外す。公開済みRETIREDへ変更しない。他の三稿は独立draftのまま、負債返済モデルとPWA事実確認等を修正。判定の全件台帳はdocs/ai-design-essays-r2-20261209/decision-ledger.json。正式な退役・削除の実行は今回ゼロ。

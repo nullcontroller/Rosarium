@@ -1,0 +1,86 @@
+[
+  {
+    "article": "essays/rethink-work-before-ai",
+    "index": 1,
+    "description": "目的・利用・義務を確かめ、不要という根拠がある場合だけ影響確認を経て廃止を検討する。必要又は不明なら調査・簡素化・実行方式の比較へ進む。",
+    "assets": [
+      "/diagrams/ai-design-essays/business-existence-wide-light.svg",
+      "/diagrams/ai-design-essays/business-existence-wide-dark.svg",
+      "/diagrams/ai-design-essays/business-existence-narrow-light.svg",
+      "/diagrams/ai-design-essays/business-existence-narrow-dark.svg"
+    ],
+    "decision": "初回図を維持。重複のために追加せず、本文近傍で役割を分担"
+  },
+  {
+    "article": "essays/rethink-work-before-ai",
+    "index": 2,
+    "description": "説明用の手順比較。現行例は人間の入力、AIの確認、人間の再確認、システム登録。変更例はシステムによる取得、AIによる整理、人間による例外確認。",
+    "assets": [
+      "/diagrams/editorial/ecrs-handoff-wide-light.svg",
+      "/diagrams/editorial/ecrs-handoff-wide-dark.svg",
+      "/diagrams/editorial/ecrs-handoff-narrow-light.svg",
+      "/diagrams/editorial/ecrs-handoff-narrow-dark.svg"
+    ],
+    "decision": "既存ECRSの固有な役割比較を継承"
+  },
+  {
+    "article": "essays/software-feature-retirement",
+    "index": 1,
+    "description": "非表示では入口を隠してもバックグラウンド処理と保存領域は残る。廃止では対象処理を止め、残す保存データへの経路を別に維持する。",
+    "assets": [
+      "/diagrams/ai-design-essays/retirement-boundary-wide-light.svg",
+      "/diagrams/ai-design-essays/retirement-boundary-wide-dark.svg",
+      "/diagrams/ai-design-essays/retirement-boundary-narrow-light.svg",
+      "/diagrams/ai-design-essays/retirement-boundary-narrow-dark.svg"
+    ],
+    "decision": "初回図を維持。重複のために追加せず、本文近傍で役割を分担"
+  },
+  {
+    "article": "essays/ai-technical-debt-and-maintenance",
+    "index": 1,
+    "description": "負債を残す経路は変更ごとに追加の調査や修正を要し得る。返済する経路は先に整理と検証の費用を払い、その後の追加負担を減らすことを狙う。費用の尺度を示さない。",
+    "assets": [
+      "/diagrams/ai-design-essays/debt-principal-wide-light.svg",
+      "/diagrams/ai-design-essays/debt-principal-wide-dark.svg",
+      "/diagrams/ai-design-essays/debt-principal-narrow-light.svg",
+      "/diagrams/ai-design-essays/debt-principal-narrow-dark.svg"
+    ],
+    "decision": "初回図を維持。重複のために追加せず、本文近傍で役割を分担"
+  },
+  {
+    "article": "essays/ai-technical-debt-and-maintenance",
+    "index": 2,
+    "description": "変更候補は理解と検証を経て採用する。未確認の候補は保留する。採用後も運用と負債の観測を行い、次の変更と資源配分へ戻す。流入が確認能力を超えると保留が増え得る。",
+    "assets": [
+      "/diagrams/ai-design-essays/debt-capacity-wide-light.svg",
+      "/diagrams/ai-design-essays/debt-capacity-wide-dark.svg",
+      "/diagrams/ai-design-essays/debt-capacity-narrow-light.svg",
+      "/diagrams/ai-design-essays/debt-capacity-narrow-dark.svg"
+    ],
+    "decision": "初回図を維持。重複のために追加せず、本文近傍で役割を分担"
+  },
+  {
+    "article": "essays/human-ai-collaborative-review",
+    "index": 1,
+    "description": "架空の10パーセント加算要求では100の期待値は110。誤実装の結果108を期待値へ転記すると一致してしまう。要求からの独立計算110と比較すれば不一致を検出できる。",
+    "assets": [
+      "/diagrams/ai-design-essays/review-oracle-wide-light.svg",
+      "/diagrams/ai-design-essays/review-oracle-wide-dark.svg",
+      "/diagrams/ai-design-essays/review-oracle-narrow-light.svg",
+      "/diagrams/ai-design-essays/review-oracle-narrow-dark.svg"
+    ],
+    "decision": "初回図を維持。重複のために追加せず、本文近傍で役割を分担"
+  },
+  {
+    "article": "essays/human-ai-collaborative-review",
+    "index": 2,
+    "description": "要求と対象版を共有し、Codexの実装・テスト、セリーヌの根拠・論理の評価、著者の実物・目的の評価を照合する。不一致は根拠と対象版へ戻って確認し、人間が最終判断する。",
+    "assets": [
+      "/diagrams/ai-design-essays/review-paths-wide-light.svg",
+      "/diagrams/ai-design-essays/review-paths-wide-dark.svg",
+      "/diagrams/ai-design-essays/review-paths-narrow-light.svg",
+      "/diagrams/ai-design-essays/review-paths-narrow-dark.svg"
+    ],
+    "decision": "初回図を維持。重複のために追加せず、本文近傍で役割を分担"
+  }
+]
