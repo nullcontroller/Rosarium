@@ -1,0 +1,1 @@
+import fs from'node:fs';const p='docs/ai-design-essays-r3-20261209/supplemental.mjs';fs.writeFileSync(p,fs.readFileSync(p,'utf8').replace('await p.setContent(',"await p.goto('about:blank');await p.setContent("));

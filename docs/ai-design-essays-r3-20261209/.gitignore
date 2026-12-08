@@ -8,3 +8,6 @@ screenshots/
 figure-screenshots/
 bookmark-preservation.json
 analytics-state.txt
+
+supplemental/
+supplemental.json
