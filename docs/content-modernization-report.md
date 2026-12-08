@@ -440,3 +440,10 @@ status:draft・public:false・初回公開日なしでレビューする。通�
 - `src/content/essays/ai-investment-strategy/resource-allocation.md`：統合原稿を保全し既存Book形式へ分配。draft/public false。
 - `src/content/essays/ai-investment-strategy/conclusion.md`：統合原稿を保全し既存Book形式へ分配。draft/public false。
 - `src/content/essays/ai-investment-strategy/references.md`：統合原稿を保全し既存Book形式へ分配。draft/public false。
+
+## 2026-12-08：AI時代の設計判断に関する四本の非公開論考
+
+- `src/content/essays/retire-work-before-ai.md`：draft/public:false。IT戦略・企画。既存ECRS解説を改稿せず、業務廃止の証拠・統制・工程間影響と選択肢比較へ限定して差別化。独立性の最終判断はレビュー対象。
+- `src/content/essays/software-feature-retirement.md`：draft/public:false。システム設計。機能の非表示と実装撤去、互換性と保存データを分ける。RosariumのPWA廃止実装と旧登録残存を事実に限定して記載。
+- `src/content/essays/ai-technical-debt-and-maintenance.md`：draft/public:false。IT戦略・企画。採用範囲の原則を既存記事へ委ね、負債の元本・利息・返済優先順位と資源配分を主題とする。
+- `src/content/essays/human-ai-collaborative-review.md`：draft/public:false。システム設計。既存HITL技術記事へ接続し、根拠・判定基準・評価経路・承認の独立性と協働レビューの運用を扱う。今回の独立レビューは未実施。

@@ -1,0 +1,12 @@
+# Regenerable evidence belongs in the review ZIP, not in the source-of-truth tree.
+*.log
+articles.json
+browser.json
+validation.json
+external-links.json
+svg-preflight.json
+zip-validation.json
+package-manifest.json
+screenshots/
+figure-screenshots/
+svg-preflight/

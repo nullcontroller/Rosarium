@@ -1,0 +1,182 @@
+[
+  {
+    "id": "business-existence",
+    "article": "essays/retire-work-before-ai",
+    "section": "Eliminateを先に問うが、先に実行はしない",
+    "title": "廃止の前に、必要性と影響を確認する",
+    "purpose": "目的・利用・義務を確かめ、不要という根拠がある場合だけ影響確認を経て廃止を検討する。必要又は不明なら調査・簡素化・実行方式の比較へ進む。",
+    "decision": "新規採用。条件分岐、境界又は独立経路の関係を可視化。単なる本文要約はしない。",
+    "assets": [
+      {
+        "path": "/diagrams/ai-design-essays/business-existence-wide-light.svg",
+        "width": 680,
+        "height": 320
+      },
+      {
+        "path": "/diagrams/ai-design-essays/business-existence-wide-dark.svg",
+        "width": 680,
+        "height": 320
+      },
+      {
+        "path": "/diagrams/ai-design-essays/business-existence-narrow-light.svg",
+        "width": 280,
+        "height": 514
+      },
+      {
+        "path": "/diagrams/ai-design-essays/business-existence-narrow-dark.svg",
+        "width": 280,
+        "height": 514
+      }
+    ]
+  },
+  {
+    "id": "retirement-boundary",
+    "article": "essays/software-feature-retirement",
+    "section": "非表示は、廃止の完了条件にならない",
+    "title": "画面と実行経路は別の境界",
+    "purpose": "非表示では入口を隠してもバックグラウンド処理と保存領域は残る。廃止では対象処理を止め、残す保存データへの経路を別に維持する。",
+    "decision": "新規採用。条件分岐、境界又は独立経路の関係を可視化。単なる本文要約はしない。",
+    "assets": [
+      {
+        "path": "/diagrams/ai-design-essays/retirement-boundary-wide-light.svg",
+        "width": 680,
+        "height": 280
+      },
+      {
+        "path": "/diagrams/ai-design-essays/retirement-boundary-wide-dark.svg",
+        "width": 680,
+        "height": 280
+      },
+      {
+        "path": "/diagrams/ai-design-essays/retirement-boundary-narrow-light.svg",
+        "width": 280,
+        "height": 480
+      },
+      {
+        "path": "/diagrams/ai-design-essays/retirement-boundary-narrow-dark.svg",
+        "width": 280,
+        "height": 480
+      }
+    ]
+  },
+  {
+    "id": "debt-principal",
+    "article": "essays/ai-technical-debt-and-maintenance",
+    "section": "元本と利息は、異なる費用である",
+    "title": "同じ変更を、異なる構造で考える",
+    "purpose": "負債を残す経路は変更ごとに追加の調査や修正を要し得る。返済する経路は先に整理と検証の費用を払い、その後の追加負担を減らすことを狙う。費用の尺度を示さない。",
+    "decision": "新規採用。条件分岐、境界又は独立経路の関係を可視化。単なる本文要約はしない。",
+    "assets": [
+      {
+        "path": "/diagrams/ai-design-essays/debt-principal-wide-light.svg",
+        "width": 680,
+        "height": 290
+      },
+      {
+        "path": "/diagrams/ai-design-essays/debt-principal-wide-dark.svg",
+        "width": 680,
+        "height": 290
+      },
+      {
+        "path": "/diagrams/ai-design-essays/debt-principal-narrow-light.svg",
+        "width": 280,
+        "height": 468
+      },
+      {
+        "path": "/diagrams/ai-design-essays/debt-principal-narrow-dark.svg",
+        "width": 280,
+        "height": 468
+      }
+    ]
+  },
+  {
+    "id": "debt-capacity",
+    "article": "essays/ai-technical-debt-and-maintenance",
+    "section": "発見から返済までを、通常の変更管理へ入れる",
+    "title": "取り込む速さと、維持する仕事を分ける",
+    "purpose": "変更候補は理解と検証を経て採用する。未確認の候補は保留する。採用後も運用と負債の観測を行い、次の変更と資源配分へ戻す。流入が確認能力を超えると保留が増え得る。",
+    "decision": "新規採用。条件分岐、境界又は独立経路の関係を可視化。単なる本文要約はしない。",
+    "assets": [
+      {
+        "path": "/diagrams/ai-design-essays/debt-capacity-wide-light.svg",
+        "width": 680,
+        "height": 320
+      },
+      {
+        "path": "/diagrams/ai-design-essays/debt-capacity-wide-dark.svg",
+        "width": 680,
+        "height": 320
+      },
+      {
+        "path": "/diagrams/ai-design-essays/debt-capacity-narrow-light.svg",
+        "width": 280,
+        "height": 538
+      },
+      {
+        "path": "/diagrams/ai-design-essays/debt-capacity-narrow-dark.svg",
+        "width": 280,
+        "height": 538
+      }
+    ]
+  },
+  {
+    "id": "review-oracle",
+    "article": "essays/human-ai-collaborative-review",
+    "section": "100を108にする実装は、なぜテストに通るのか",
+    "title": "正しい期待値は、要求から作る",
+    "purpose": "架空の10パーセント加算要求では100の期待値は110。誤実装の結果108を期待値へ転記すると一致してしまう。要求からの独立計算110と比較すれば不一致を検出できる。",
+    "decision": "新規採用。条件分岐、境界又は独立経路の関係を可視化。単なる本文要約はしない。",
+    "assets": [
+      {
+        "path": "/diagrams/ai-design-essays/review-oracle-wide-light.svg",
+        "width": 680,
+        "height": 352
+      },
+      {
+        "path": "/diagrams/ai-design-essays/review-oracle-wide-dark.svg",
+        "width": 680,
+        "height": 352
+      },
+      {
+        "path": "/diagrams/ai-design-essays/review-oracle-narrow-light.svg",
+        "width": 280,
+        "height": 528
+      },
+      {
+        "path": "/diagrams/ai-design-essays/review-oracle-narrow-dark.svg",
+        "width": 280,
+        "height": 528
+      }
+    ]
+  },
+  {
+    "id": "review-paths",
+    "article": "essays/human-ai-collaborative-review",
+    "section": "人間とAIに、同じ実物を見る経路を用意する",
+    "title": "結論を引き継がず、根拠へ戻る",
+    "purpose": "要求と対象版を共有し、Codexの実装・テスト、セリーヌの根拠・論理の評価、著者の実物・目的の評価を照合する。不一致は根拠と対象版へ戻って確認し、人間が最終判断する。",
+    "decision": "新規採用。条件分岐、境界又は独立経路の関係を可視化。単なる本文要約はしない。",
+    "assets": [
+      {
+        "path": "/diagrams/ai-design-essays/review-paths-wide-light.svg",
+        "width": 680,
+        "height": 354
+      },
+      {
+        "path": "/diagrams/ai-design-essays/review-paths-wide-dark.svg",
+        "width": 680,
+        "height": 354
+      },
+      {
+        "path": "/diagrams/ai-design-essays/review-paths-narrow-light.svg",
+        "width": 280,
+        "height": 650
+      },
+      {
+        "path": "/diagrams/ai-design-essays/review-paths-narrow-dark.svg",
+        "width": 280,
+        "height": 650
+      }
+    ]
+  }
+]

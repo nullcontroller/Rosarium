@@ -145,7 +145,8 @@ assert.equal(
   "Legacy lifecycle essay has a DX entry point; AI case links remain discovery paths",
 );
 assert.equal(aiAndDx.length, 72, "58 existing AI/DX manuscripts plus 14 approved Book pages; old Essay identities remain archived");
-assert.equal(files.length, 173, "159 existing manuscripts plus 14 approved published Book pages; original identities remain preserved");
+assert.equal(files.length, 177, "173 existing manuscripts plus four author-requested unpublished design essays; original identities remain preserved");
+for (const slug of ["retire-work-before-ai", "software-feature-retirement", "ai-technical-debt-and-maintenance", "human-ai-collaborative-review"]) { const { data } = parse(`${root}/essays/${slug}.md`); assert.equal(data.status, "draft"); assert.equal(data.public, false); assert.equal(data.published_at, undefined); }
 const bookPages = files.filter(file => file.includes("essays/ai-investment-strategy"));
 assert.equal(bookPages.length, 14);
 for (const file of bookPages) { const {data} = parse(file); assert.equal(data.status, "published"); assert.equal(data.public, true); assert.equal(data.publication_format, "book"); assert.equal(data.series, "ai-investment-strategy"); }
