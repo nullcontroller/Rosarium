@@ -145,8 +145,8 @@ assert.equal(
   "Legacy lifecycle essay has a DX entry point; AI case links remain discovery paths",
 );
 assert.equal(aiAndDx.length, 72, "58 existing AI/DX manuscripts plus 14 approved Book pages; old Essay identities remain archived");
-assert.equal(files.length, 177, "173 existing manuscripts plus four author-requested unpublished design essays; original identities remain preserved");
-for (const slug of ["retire-work-before-ai", "software-feature-retirement", "ai-technical-debt-and-maintenance", "human-ai-collaborative-review"]) { const { data } = parse(`${root}/essays/${slug}.md`); assert.equal(data.status, "draft"); assert.equal(data.public, false); assert.equal(data.published_at, undefined); }
+assert.equal(files.length, 176, "173 existing manuscripts plus three unpublished design essays; superseded unpublished first draft preserved in Git");
+for (const slug of ["software-feature-retirement", "ai-technical-debt-and-maintenance", "human-ai-collaborative-review"]) { const { data } = parse(`${root}/essays/${slug}.md`); assert.equal(data.status, "draft"); assert.equal(data.public, false); assert.equal(data.published_at, undefined); }
 const bookPages = files.filter(file => file.includes("essays/ai-investment-strategy"));
 assert.equal(bookPages.length, 14);
 for (const file of bookPages) { const {data} = parse(file); assert.equal(data.status, "published"); assert.equal(data.public, true); assert.equal(data.publication_format, "book"); assert.equal(data.series, "ai-investment-strategy"); }
@@ -169,3 +169,5 @@ for(const file of files){
  if(data.public!==false && data.status!=="draft" && (data.lifecycle??"active")==="active" && owner==="ai")assert(["foundations/conditional-probability","foundations/temperature-design","foundations/hallucination-mechanisms","foundations/language-model-loss","foundations/attention-information-flow","foundations/test-time-compute-allocation","foundations/attention-efficiency","foundations/policy-gradient-learning","foundations/preference-learning-dpo","foundations/verifiable-reward-reasoning","foundations/compute-optimal-scaling","foundations/speculative-decoding","foundations/in-context-learning","foundations/mixture-of-experts","foundations/state-space-sequence-models","foundations/diffusion-language-models","foundations/mechanistic-interpretability","foundations/transformer-computational-limits","foundations/neural-symbolic-proof"].includes(id),id+": core AI scope requires body review");
 }
 console.log("Verified explicit primary domains for all manuscripts; legacy metadata does not determine ownership.");
+
+assert(!fs.existsSync(`${root}/essays/retire-work-before-ai.md`), "Superseded unpublished first draft stays in Git history, not the active corpus");

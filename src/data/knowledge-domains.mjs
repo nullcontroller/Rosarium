@@ -34,9 +34,8 @@ export const domainResponsibilities = {
 };
 /** @type {Record<string,{primary:string,reason:string}>} */
 export const domainAssignments = {
-  "essays/retire-work-before-ai": {"primary":"planning","reason":"業務の存在理由と廃止・投資の採否を問う。"},
   "essays/software-feature-retirement": {"primary":"system-design","reason":"機能廃止の依存分析・移行・互換性・回帰検証を設計する。"},
-  "essays/ai-technical-debt-and-maintenance": {"primary":"planning","reason":"技術的負債と保守能力に対する長期的な資源配分を問う。"},
+  "essays/ai-technical-debt-and-maintenance": {"primary":"planning","reason":"作った後の維持責任とAIによる理解・整理の必要性を問う。"},
   "essays/human-ai-collaborative-review": {"primary":"system-design","reason":"品質保証の根拠・判定基準・検証経路・承認を設計する。"},
   "essays/ai-investment-strategy": { primary: "planning", reason: "IT投資・現業改革・組織能力を扱う三部構成のBook。" },
   "essays/ai-investment-strategy/investment-lifetime": { primary: "planning", reason: "IT投資・現業改革・組織能力を扱う三部構成のBook。" },

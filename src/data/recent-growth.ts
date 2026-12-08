@@ -62,7 +62,7 @@ const informationArchitectureChanges = [
   "記事の見出し階層を整え、図解リンクと補助パネルをキーボードで操作した際の移動・フォーカス復帰を改善した",
 ];
 const curatedRecentGrowth = [
-{ date: "2026-12-08", type: "retired", title: "通常ブラウザでの閲覧に統一", category: "Rosarium", icon: "updates", changes: ["通常ブラウザでの閲覧に統一し、PWA、専用オフライン閲覧機能及び独自更新ボタンを廃止"], topics: [{ title: "通常ブラウザでの閲覧に統一", summary: "PWAと独自更新ボタンを廃止しました。ページの更新にはブラウザ標準の再読み込みを使用できます。ブックマークは引き続き利用できます。" }], readerDetails: [] },
+{ date: "2026-12-08", type: "retired", title: "PWA（アプリ化）機能の廃止", category: "Rosarium", icon: "updates", changes: ["通常ブラウザでの閲覧に統一し、PWA、専用オフライン閲覧機能及び独自更新ボタンを廃止"], topics: [{ title: "PWA（アプリ化）機能の廃止", summary: "PWAによるアプリ化、専用オフライン閲覧、独自更新ボタンを廃止しました。今後は通常ブラウザでの閲覧を基本とします。" }], readerDetails: [] },
 {
   date: "2026-12-06",
   type: "new",

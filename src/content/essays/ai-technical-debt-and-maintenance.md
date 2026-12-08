@@ -1,6 +1,6 @@
 ---
-title: "AI時代の技術的負債 ― 作る能力と維持する能力の非対称性"
-summary: "AIで機能を作れた後、その変更を半年後も理解して直せるだろうか。重複した処理の架空例から、技術的負債の元本・利息と、返済するかを考える。"
+title: "AIで作ったものを、誰が維持するのか"
+summary: "作った機能には、仕様変更や不具合修正、動作確認の仕事が残る。Rosariumと架空の重複処理を例に、AIを機能追加だけでなく理解・整理・修正・廃止にも使う意味を考える。"
 layer: publication
 publication_format: essay
 kind: essay
@@ -13,83 +13,74 @@ entry_points: [ai, dx]
 tags: [技術的負債, 保守, ソフトウェア設計, IT投資]
 ---
 
-AIを使えば、昨日まで存在しなかった機能が、今日には動いているかもしれません。では、半年後に仕様が変わったときも、安心して直せるでしょうか。
+AIに頼んだ機能が動くと、次に作りたいものが見えてきます。個人でも、以前なら手を出しにくかった開発に取り組める。これは大きな恩恵です。
 
-作れることが増えるのは、うれしい変化です。ただ、作る速さと、作ったものを理解して維持する力が、同じだけ増えるとは限りません。
+でも、その機能を半年後に直すのは誰でしょうか。AIが作ったからといって、作った後の仕事までなくなるわけではありません。
 
-私は、動いたところで一度立ち止まりたいと思います。この機能を、次に誰が、何を手掛かりに直すのか。今回は、作る前の採否よりも、作った後に残る負担をどう扱うかを考えます。
+私は、AIに何を作らせるかと同じように、すでに作ったものをどう維持するかも考えたいと思います。
 
+<span id="開発能力の拡大を取り込み量の目標にしない" aria-hidden="true"></span>
 
+## 作ることが簡単になった、その後で
+
+AIは、コードの候補を書き、エラーの原因を探し、テストの案を出してくれます。分からないところを調べながら、個人でもソフトウェアを形にしやすくなりました。
+
+ただ、最初に動いたことは、その後も安心して使えることと同じではありません。利用するライブラリが変わることもあれば、自分が必要とする機能が変わることもあります。開発中には気づかなかった不具合が見つかるかもしれません。
+
+実装をAIに任せても、誰が変更を確認し、問題が起きたら何を手掛かりに直すのかは残ります。AIを使う人だけでなく、運用や判断を担う人も含めて、維持する責任を決める必要があります。
 
 <span id="規模保守負債を分ける" aria-hidden="true"></span>
+
+## 動き続けるものには、世話が必要になる
+
+Rosariumも、ページが表示されたら終わりではありません。記事や機能を変えれば、内部リンクや検索、図解の表示を確かめます。ブックマークのように保存データを扱う機能なら、変更後もそのデータを使えるかの確認が必要です。
+
+新しい機能を一つ作ると、その機能について知っておくことも増えます。どの処理が動くのか。ほかの機能と何を共有しているのか。依存先が変わったら、どこを確かめるのか。こうした仕事は、画面には見えにくくても残ります。
+
+これはすべて技術的負債、という話ではありません。必要な仕様変更や不具合修正は、普通の保守にもあります。機能が多い、コードが古い、AIが書いた、という理由だけで負債とは決められません。
+
+一方、作り方によって、毎回の変更を余分に難しくしてしまうことはあります。
+
 <span id="ai生成コードが負債になる条件" aria-hidden="true"></span>
+<span id="次の変更で同じ場所を何度も直す" aria-hidden="true"></span>
 
-## 次の変更で、同じ場所を何度も直す
+## 同じ計算を、三か所で直すとしたら
 
-架空のシステムを考えます。AIの支援で機能を追加した際、既存の共通処理に気づかず、同じ料金計算を別の画面にも作ったとします。どちらも今の計算は正しく、テストも通っています。
+架空のシステムを考えます。同じ料金計算が、三つの画面に別々に書かれているとします。今はどの画面も正しい答えを出していても、計算規則が変わるたびに、三か所を探して直さなければなりません。一つ直し忘れると、画面ごとに答えが変わります。
 
-ところが、計算規則が変わるたびに、担当者は複数の実装を探して直し、結果がそろうか確かめることになります。一か所を直し忘れれば、画面によって答えが変わるかもしれません。
-
-こうした、将来の変更を余分に難しくする構造を考えるのが、技術的負債という見方です。[SEIの整理](https://www.sei.cmu.edu/blog/the-future-of-managing-technical-debt/)も、短期的に都合のよい構造と、後の変更費用の関係を扱っています。
-
-大きなソフトウェアや古いコードが、そのまま負債なのではありません。料金の変更に対応すること自体は普通の保守です。同じ規則が散らばっているために、毎回余分な探索と確認が必要になるなら、その構造が負債の候補です。二つの画面で本当に異なる規則が必要なら、分ける方が正しい場合もあります。
-
-AIが書いたことも、負債の条件ではありません。人が同じ重複を作ることもあれば、AIを使って重複を見つけ、整理することもできます。
-
-
-
-<span id="元本と利息は異なる費用である" aria-hidden="true"></span>
-<span id="架空の二つの負債を単純回収期間で比較する" aria-hidden="true"></span>
-
-## 今直す費用と、残したまま払う費用
-
-負債の比喩では、構造を直すための費用を「元本」、残すことで余分にかかる負担を「利息」と呼びます。[Ward Cunninghamの原典](https://c2.com/doc/oopsla92.html)も、未整理な実装を残す費用を説明しています。AIについての研究ではありません。
+同じ規則を使うのであれば、共通の計算処理を呼ぶ形に整理する案があります。計算の定義を直す場所が一つになれば、同じ修正を繰り返す負担を減らせます。
 
 <figure class="diagram diagram-static editorial-figure">
 <div class="editorial-wide">
-<a class="diagram-light" href="/diagrams/ai-design-essays/debt-principal-wide-light.svg" aria-label="同じ変更を、異なる構造で考えるを拡大表示"><img class="diagram-light" src="/diagrams/ai-design-essays/debt-principal-wide-light.svg" width="680" height="290" alt="負債を残す経路は変更ごとに追加の調査や修正を要し得る。返済する経路は先に整理と検証の費用を払い、その後の追加負担を減らすことを狙う。費用の尺度を示さない。" loading="lazy" decoding="async" /></a>
-<a class="diagram-dark" href="/diagrams/ai-design-essays/debt-principal-wide-dark.svg" aria-label="同じ変更を、異なる構造で考えるを拡大表示"><img class="diagram-dark" src="/diagrams/ai-design-essays/debt-principal-wide-dark.svg" width="680" height="290" alt="負債を残す経路は変更ごとに追加の調査や修正を要し得る。返済する経路は先に整理と検証の費用を払い、その後の追加負担を減らすことを狙う。費用の尺度を示さない。" loading="lazy" decoding="async" /></a>
+<a class="diagram-light" href="/diagrams/ai-design-essays/maintenance-duplication-wide-light.svg" aria-label="同じ規則をどこで直すかを拡大表示"><img class="diagram-light" src="/diagrams/ai-design-essays/maintenance-duplication-wide-light.svg" width="680" height="338" alt="同じ料金規則を三画面へ複製すると規則変更で各所の修正が必要になる。適切に共通化すれば計算定義の修正箇所は一つになるが、各画面の動作確認は必要。架空の構造比較。" loading="lazy" decoding="async" /></a>
+<a class="diagram-dark" href="/diagrams/ai-design-essays/maintenance-duplication-wide-dark.svg" aria-label="同じ規則をどこで直すかを拡大表示"><img class="diagram-dark" src="/diagrams/ai-design-essays/maintenance-duplication-wide-dark.svg" width="680" height="338" alt="同じ料金規則を三画面へ複製すると規則変更で各所の修正が必要になる。適切に共通化すれば計算定義の修正箇所は一つになるが、各画面の動作確認は必要。架空の構造比較。" loading="lazy" decoding="async" /></a>
 </div>
 <div class="editorial-narrow">
-<a class="diagram-light" href="/diagrams/ai-design-essays/debt-principal-narrow-light.svg" aria-label="同じ変更を、異なる構造で考えるを拡大表示"><img class="diagram-light" src="/diagrams/ai-design-essays/debt-principal-narrow-light.svg" width="280" height="468" alt="負債を残す経路は変更ごとに追加の調査や修正を要し得る。返済する経路は先に整理と検証の費用を払い、その後の追加負担を減らすことを狙う。費用の尺度を示さない。" loading="lazy" decoding="async" /></a>
-<a class="diagram-dark" href="/diagrams/ai-design-essays/debt-principal-narrow-dark.svg" aria-label="同じ変更を、異なる構造で考えるを拡大表示"><img class="diagram-dark" src="/diagrams/ai-design-essays/debt-principal-narrow-dark.svg" width="280" height="468" alt="負債を残す経路は変更ごとに追加の調査や修正を要し得る。返済する経路は先に整理と検証の費用を払い、その後の追加負担を減らすことを狙う。費用の尺度を示さない。" loading="lazy" decoding="async" /></a>
+<a class="diagram-light" href="/diagrams/ai-design-essays/maintenance-duplication-narrow-light.svg" aria-label="同じ規則をどこで直すかを拡大表示"><img class="diagram-light" src="/diagrams/ai-design-essays/maintenance-duplication-narrow-light.svg" width="280" height="562" alt="同じ料金規則を三画面へ複製すると規則変更で各所の修正が必要になる。適切に共通化すれば計算定義の修正箇所は一つになるが、各画面の動作確認は必要。架空の構造比較。" loading="lazy" decoding="async" /></a>
+<a class="diagram-dark" href="/diagrams/ai-design-essays/maintenance-duplication-narrow-dark.svg" aria-label="同じ規則をどこで直すかを拡大表示"><img class="diagram-dark" src="/diagrams/ai-design-essays/maintenance-duplication-narrow-dark.svg" width="280" height="562" alt="同じ料金規則を三画面へ複製すると規則変更で各所の修正が必要になる。適切に共通化すれば計算定義の修正箇所は一つになるが、各画面の動作確認は必要。架空の構造比較。" loading="lazy" decoding="async" /></a>
 </div>
 </figure>
 
-例えば、重複をまとめ、動作を確かめるのに20時間かかるとします。それによって毎年40時間の追加保守がなくなるなら、単純計算では20÷40＝0.5年、6か月で同じ工数になります。別の負債で、返済に40時間、年間の削減が10時間なら、4年です。
+こうした、短期的には都合のよい構造が、後の変更で余分な負担になることを、技術的負債という考え方で捉えます。[SEIの説明](https://www.sei.cmu.edu/blog/the-future-of-managing-technical-debt/)も、設計・実装の構造と将来の変更費用の関係を扱っています。
 
-これは実測ではなく、計算を説明する架空の値です。年間の余分な作業が返済で全量なくなり、その量が一定で、返済後に追加作業がないと仮定しています。式にすれば「返済工数÷年間削減工数＝回収年数」で、削減工数が正のときに使えます。金額や時点、割引、失敗確率は含めていません。人の時間が空くことと、支出が減ることも別です。
+ただし、似て見える処理でも、画面ごとに異なる要件があるなら、無理に一つへまとめる必要はありません。共通化した後も、それぞれの画面から正しく使えるかの確認は必要です。修正する場所が一つになったことと、テストが一つで済むことは違います。
 
-もちろん、6か月だから先に返す、4年だから放置する、と決められるわけではありません。来月で使わなくなる機能なら返済を回収できないかもしれませんし、重大な障害やセキュリティの問題があるなら、回収の遅さだけで待つことはできません。
-
-将来どれだけ変更するか、いつまで使うか、整理の際に壊す危険はないか。その時間に別の改善を進める価値はどうか。数値は、こうした判断の材料を見えるようにするために使います。[投資評価の詳しい考え方](/essays/ai-investment-strategy/investment-lifetime/)はBookへ分けています。
-
-
-
+<span id="元本と利息は異なる費用である" aria-hidden="true"></span>
+<span id="架空の二つの負債を単純回収期間で比較する" aria-hidden="true"></span>
 <span id="負債はコード以外にも現れる" aria-hidden="true"></span>
 <span id="発見から返済までを通常の変更管理へ入れる" aria-hidden="true"></span>
-
-## すべて返すことが、正解とは限らない
-
-重複した計算なら、変更の多い部分から共通化し、今の振る舞いが保たれるかを確かめる方法があります。一度に全面刷新するより、小さく直す方が影響を追いやすい場合があります。内部の構造を、外から見た動作を変えずに改善するのがリファクタリングです。
-
-一方、ほとんど変更しない箇所なら、問題を記録して今は返さない選択もあります。不要になった機能なら、整理する前に[安全に廃止する](/essays/software-feature-retirement/)方がよいかもしれません。使い続けるか、直すか、終えるかを、同じ目的に照らして選びます。
-
-期限のある試作では、後で捨てる前提で簡単な構造を選ぶこともあります。そのときも、何を省いたか、どこまで使うか、いつ見直すかを残します。今守るべき安全条件まで、後で返すという理由で先送りはできません。
-
-負債はコード以外にもあり得ます。同じ現行仕様を複数の文書で管理し、毎回食い違いを調べるなら、そこにも余分な変更費用があります。ただし、古い文書でも承認の証跡なら保存が必要です。「古いから削除」ではなく、現在の役割を確かめます。
-
-
-
 <span id="aiによる保守支援を負債返済へも使う" aria-hidden="true"></span>
-<span id="開発能力の拡大を取り込み量の目標にしない" aria-hidden="true"></span>
+<span id="bookmark-panel-title" aria-hidden="true"></span>
+<span id="今直す費用と残したまま払う費用" aria-hidden="true"></span>
+<span id="すべて返すことが正解とは限らない" aria-hidden="true"></span>
+<span id="aiを返す仕事にも使う" aria-hidden="true"></span>
 
-## AIを、返す仕事にも使う
+## AIを、整理する仕事にも使う
 
-AIには、似た処理の探索、変更箇所の説明、テスト案の作成を頼めます。機能追加だけでなく、理解し、確かめ、整理する仕事へも使いたいところです。ただし、AIが「未使用」と答えただけで、コードや資材を削除してよいわけではありません。実際の参照や利用を確認します。
+AIには、新しい機能を作るだけでなく、似た処理の探索、使われなくなった機能の調査、依存関係の整理も頼めます。内部の構造を動作を保ちながら改善するリファクタリングや、その前後のテスト、説明が食い違った文書の整理にも使えます。
 
-AIが必ず技術的負債を増やす、と私は考えていません。保守を助ける可能性もあります。ここで心配しているのは、機能を取り込む速さだけを優先して、確認と整理の時間が残らなくなることです。
+もちろん、AIが「重複」「未使用」と答えたら、そのまま直してよいわけではありません。動的に呼ばれる処理や、まれに使う復旧機能かもしれません。実際の参照と利用を調べ、小さく変更し、人間とAIで結果を確かめます。具体的な確認の考え方は[協働レビューの論考](/essays/human-ai-collaborative-review/)で扱っています。
 
-[保守できる範囲を設計する論考](/essays/it-strategy-and-not-building/)では、作る前に範囲を選びます。作った後も、どこに余分な負担が生まれ、どこを返すかを見直し続ける必要があります。
+必要性を失った機能なら、磨き直すより、[安全に廃止する](/essays/software-feature-retirement/)選択もあります。残す保存データや他の機能への影響を調べることまで含めて、整理する仕事です。
 
-今日動いた機能を、半年後にも理解して変えられる。その状態を維持することまで含めて、AIで開発する力を考えたいと思います。
+[作る・使う・作らないの判断](/essays/it-strategy-and-not-building/)は、作る前に範囲を選ぶ話です。その後も、AIを機能追加だけに使わず、作ったものを理解し、維持し、必要なら整理して終えるために使う。その力まで含めて、AI時代の開発能力を考えたいと思います。

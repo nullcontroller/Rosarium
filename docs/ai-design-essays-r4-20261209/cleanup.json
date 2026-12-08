@@ -1,0 +1,6 @@
+{
+  "removed": "src/content/essays/retire-work-before-ai.md",
+  "base": "354faeaafe9b6376cfe5357b912564b35241178c",
+  "gitBlob": "91be711e2e2be0d0bb093672bc02b8048958553a",
+  "reason": "非公開かつ統合済みの初稿。正本は既存rethink-work-before-ai。Gitから完全復元可能。通常公開URLを持たず公開履歴・ブックマーク台帳は不変。"
+}
