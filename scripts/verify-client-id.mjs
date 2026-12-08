@@ -24,9 +24,6 @@ if (root === 'dist') {
 }
 assert.equal($('script[src*="googletagmanager"]').length, 0);
 assert(!fs.readFileSync(root + '/sitemap.xml', 'utf8').includes('https://rosarium-tech.com' + route));
-const worker = fs.readFileSync(root + (fs.existsSync(root + '/sw.js') ? '/sw.js' : '/sw-staging.js'), 'utf8');
-const config = JSON.parse(worker.match(/const CONFIG = (.+);/)[1]);
-assert(!config.paths.includes(route), 'Do not cache the diagnostic document for offline reuse');
 const walk = dir => fs.readdirSync(dir, { withFileTypes: true }).flatMap(e => e.isDirectory() ? walk(path.join(dir, e.name)) : [path.join(dir, e.name)]);
 for (const file of walk(root).filter(f => f.endsWith('.html'))) {
   const page = load(fs.readFileSync(file, 'utf8'));
@@ -37,4 +34,4 @@ for (const file of fs.readdirSync(root + '/pagefind/fragment')) {
   const fragment = JSON.parse(text.slice(text.indexOf('{')));
   assert.notEqual(new URL(fragment.url, 'https://rosarium-tech.com').pathname, route, 'No diagnostic search result');
 }
-console.log('Client ID diagnostic: noindex, no sitemap/search/navigation/PWA document, existing measurement ID, no tag loader or measurement events.');
+console.log('Client ID diagnostic: noindex, no sitemap/search/navigation document, existing measurement ID, no tag loader or measurement events.');

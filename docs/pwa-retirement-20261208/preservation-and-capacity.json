@@ -1,0 +1,49 @@
+{
+  "status": "passed",
+  "protectedFiles": 184,
+  "htmlPages": 221,
+  "mainTextAndAnchorsUnchangedPages": 219,
+  "intendedExceptions": [
+    "Home and Garden Notes: one reader-facing retirement event and 2026-12-08 site dates"
+  ],
+  "sitemapUrlSetUnchanged": true,
+  "feedsAndBookmarksIdentical": true,
+  "allPreviousGardenEventsPreserved": true,
+  "before": {
+    "files": 925,
+    "bytes": 21742859,
+    "jsBytes": 539407,
+    "cssBytes": 183596
+  },
+  "after": {
+    "files": 919,
+    "bytes": 20933862,
+    "jsBytes": 503055,
+    "cssBytes": 183309
+  },
+  "deletedFiles": [
+    "src/components/PwaStatus.astro",
+    "src/components/PageReload.astro",
+    "src/pwa/worker.js",
+    "src/lib/pwa-environment.mjs",
+    "src/pages/site.webmanifest.ts",
+    "scripts/pwa-build.mjs",
+    "scripts/verify-pwa.mjs",
+    "scripts/pwa.test.mjs",
+    "scripts/pwa-environment.test.mjs",
+    "scripts/generate-staging-icons.ps1",
+    "brand/staging-palette.json",
+    "brand/staging/apple-touch-icon.png",
+    "brand/staging/favicon-32x32.png",
+    "brand/staging/favicon.svg",
+    "brand/staging/icon-192.png",
+    "brand/staging/icon-512.png",
+    "brand/staging/icon-maskable-192.png",
+    "brand/staging/icon-maskable-512.png",
+    "public/icons/icon-192.png",
+    "public/icons/icon-512.png",
+    "public/icons/icon-maskable-192.png",
+    "public/icons/icon-maskable-512.png"
+  ],
+  "dependenciesRemoved": []
+}

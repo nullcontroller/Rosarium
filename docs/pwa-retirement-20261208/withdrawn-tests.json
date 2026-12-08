@@ -1,0 +1,98 @@
+[
+  {
+    "file": "scripts/pwa.test.mjs",
+    "test": "HTML uses latest network response, falls back only on failure and marks cached document",
+    "reason": "PWA feature explicitly withdrawn by author; replacement checks verify absence and preservation.",
+    "baseline": "390b654801b16205e54675cb296e717a5b281dcc"
+  },
+  {
+    "file": "scripts/pwa.test.mjs",
+    "test": "online 404 removes cached article rather than resurrecting it",
+    "reason": "PWA feature explicitly withdrawn by author; replacement checks verify absence and preservation.",
+    "baseline": "390b654801b16205e54675cb296e717a5b281dcc"
+  },
+  {
+    "file": "scripts/pwa.test.mjs",
+    "test": "external requests, review assets and nonpublic routes are never stored",
+    "reason": "PWA feature explicitly withdrawn by author; replacement checks verify absence and preservation.",
+    "baseline": "390b654801b16205e54675cb296e717a5b281dcc"
+  },
+  {
+    "file": "scripts/pwa.test.mjs",
+    "test": "cache entries expire after thirty days",
+    "reason": "PWA feature explicitly withdrawn by author; replacement checks verify absence and preservation.",
+    "baseline": "390b654801b16205e54675cb296e717a5b281dcc"
+  },
+  {
+    "file": "scripts/pwa.test.mjs",
+    "test": "storage refusal preserves online browsing",
+    "reason": "PWA feature explicitly withdrawn by author; replacement checks verify absence and preservation.",
+    "baseline": "390b654801b16205e54675cb296e717a5b281dcc"
+  },
+  {
+    "file": "scripts/pwa.test.mjs",
+    "test": "hashed static images use cache first; ordinary diagrams check the network",
+    "reason": "PWA feature explicitly withdrawn by author; replacement checks verify absence and preservation.",
+    "baseline": "390b654801b16205e54675cb296e717a5b281dcc"
+  },
+  {
+    "file": "scripts/pwa.test.mjs",
+    "test": "search query navigation falls back to canonical HTML without persisting search terms",
+    "reason": "PWA feature explicitly withdrawn by author; replacement checks verify absence and preservation.",
+    "baseline": "390b654801b16205e54675cb296e717a5b281dcc"
+  },
+  {
+    "file": "scripts/pwa.test.mjs",
+    "test": "Pagefind timestamped entry uses network first and a canonical offline key",
+    "reason": "PWA feature explicitly withdrawn by author; replacement checks verify absence and preservation.",
+    "baseline": "390b654801b16205e54675cb296e717a5b281dcc"
+  },
+  {
+    "file": "scripts/pwa.test.mjs",
+    "test": "update notice requires an existing active worker and is absent on first installation",
+    "reason": "PWA feature explicitly withdrawn by author; replacement checks verify absence and preservation.",
+    "baseline": "390b654801b16205e54675cb296e717a5b281dcc"
+  },
+  {
+    "file": "scripts/pwa.test.mjs",
+    "test": "staging activation removes only legacy Review caches and preserves production and unrelated caches",
+    "reason": "PWA feature explicitly withdrawn by author; replacement checks verify absence and preservation.",
+    "baseline": "390b654801b16205e54675cb296e717a5b281dcc"
+  },
+  {
+    "file": "scripts/pwa-environment.test.mjs",
+    "test": "production identity resolves to the existing installed app, with unchanged green branding",
+    "reason": "PWA feature explicitly withdrawn by author; replacement checks verify absence and preservation.",
+    "baseline": "390b654801b16205e54675cb296e717a5b281dcc"
+  },
+  {
+    "file": "scripts/pwa-environment.test.mjs",
+    "test": "staging name, colour, identity, start URL, scope, assets and worker all resolve independently",
+    "reason": "PWA feature explicitly withdrawn by author; replacement checks verify absence and preservation.",
+    "baseline": "390b654801b16205e54675cb296e717a5b281dcc"
+  },
+  {
+    "file": "scripts/pwa-environment.test.mjs",
+    "test": "unknown, empty and conflicting explicit build environments fail closed",
+    "reason": "PWA feature explicitly withdrawn by author; replacement checks verify absence and preservation.",
+    "baseline": "390b654801b16205e54675cb296e717a5b281dcc"
+  },
+  {
+    "file": "scripts/pwa-environment.test.mjs",
+    "test": "unrecognised and wrong-environment origins never register a service worker",
+    "reason": "PWA feature explicitly withdrawn by author; replacement checks verify absence and preservation.",
+    "baseline": "390b654801b16205e54675cb296e717a5b281dcc"
+  },
+  {
+    "file": "scripts/pwa-environment.test.mjs",
+    "test": "staging SVG is exactly the production geometry with only the documented palette substitutions",
+    "reason": "PWA feature explicitly withdrawn by author; replacement checks verify absence and preservation.",
+    "baseline": "390b654801b16205e54675cb296e717a5b281dcc"
+  },
+  {
+    "file": "scripts/icon-assets.test.mjs",
+    "test": "manifest endpoint uses the shared, origin-bound environment metadata",
+    "reason": "Manifest feature explicitly removed. Browser favicon/OGP validation remains, and compiled absence is enforced by verify-browser-site.mjs.",
+    "baseline": "390b654801b16205e54675cb296e717a5b281dcc"
+  }
+]

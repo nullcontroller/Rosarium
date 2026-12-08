@@ -151,12 +151,8 @@ function Save-Ogp([string]$path, [string]$eyebrow, [string]$title, [string]$subt
   $bitmap.Dispose()
 }
 
-Save-SmallIcon (Join-Path $iconDir "favicon-32x32.png")
-Save-SquareIcon (Join-Path $iconDir "icon-192.png") 192 1.0
-Save-SquareIcon (Join-Path $iconDir "icon-512.png") 512 1.0
 Save-SquareIcon (Join-Path $iconDir "apple-touch-icon.png") 180 0.9
-Save-SquareIcon (Join-Path $iconDir "icon-maskable-192.png") 192 0.78
-Save-SquareIcon (Join-Path $iconDir "icon-maskable-512.png") 512 0.78
+Save-SmallIcon (Join-Path $iconDir "favicon-32x32.png")
 
 Save-Ogp (Join-Path $ogDir "site.png") "PERSONAL SITE" "Rosarium" "立林 裕太朗・応用AI / 要件定義 / システム企画" "AI Design / AI数学論 / Practices / Case Studies"
 Save-Ogp (Join-Path $ogDir "career.png") "立林 裕太朗" "Own Career" "応用AI・要件定義を軸に、システム企画へ専門性を広げる" "OWN CAREER"

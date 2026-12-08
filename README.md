@@ -56,3 +56,7 @@ npm run build
 [Career](https://rosarium-tech.com/career/) — 設計思想と実践事例へのPortfolio Gateway。詳細な職務プロフィールはCareerからLinkedInへ案内します。
 
 開発記録はdocs/historyへ保存し、Project・Tools・Journalは公開しません。
+
+## ローカルレビュー
+
+通常のChrome／Edgeで http://localhost:4325/ を使用します。npm run build → node scripts/build-review.mjs → node scripts/preview-review.mjs。停止は node scripts/preview-review.mjs stop。PWAや独自更新ボタンを使わず、ブラウザ標準の再読み込みで確認します。保存データと公開承認の詳細は[執筆ガイド](docs/authoring-guide.md#通常ブラウザでのレビューと保存データ)を参照してください。

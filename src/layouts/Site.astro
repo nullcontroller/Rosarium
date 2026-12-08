@@ -1,9 +1,6 @@
 ---
 import BookmarkOpen from "../components/BookmarkOpen.astro";
 import BookmarkPanel from "../components/BookmarkPanel.astro";
-import PwaStatus from "../components/PwaStatus.astro";
-import { pwaEnvironment } from "../lib/pwa-environment.mjs";
-const pwa = pwaEnvironment();
 import "../styles/global.css";
 import navigationStyles from "../styles/navigation-utilities.css?url";
 import "../styles/archive-colors.css";
@@ -36,7 +33,6 @@ import RightSidebarControls from "../components/RightSidebarControls.astro";
 import { pageEntityType, rightSidebarPolicy } from "../lib/layout-policy.mjs";
 import { pageContents, pageOpening } from "../lib/page-contents.mjs";
 import GlobalSearch from "../components/GlobalSearch.astro";
-import PageReload from "../components/PageReload.astro";
 import GoogleAnalytics from "../components/GoogleAnalytics.astro";
 import { getCollection } from "astro:content";
 import { analyticsMetadata } from "../lib/analytics";
@@ -213,9 +209,7 @@ const bingVerification = import.meta.env.PUBLIC_BING_SITE_VERIFICATION;
       content={noindex || process.env.ROSARIUM_DRAFT_PREVIEW ? "noindex, follow" : "index, follow"}
     />
     <meta name="color-scheme" content="light dark" />
-    <meta name="theme-color" content={pwa.color} />
-    <meta name="application-name" content={pwa.name} />
-    <meta name="apple-mobile-web-app-title" content={pwa.shortName} />
+    <meta name="theme-color" content="#17383b" />
     <meta property="og:title" content={documentTitle} />
     <meta property="og:description" content={summary} />
     <meta property="og:type" content={ogType} />
@@ -242,20 +236,18 @@ const bingVerification = import.meta.env.PUBLIC_BING_SITE_VERIFICATION;
     )}
     <title>{htmlTitle}</title>
     <link rel="canonical" href={canonicalUrl} />
-    <link rel="icon" type="image/svg+xml" href={pwa.favicon} />
-    {pwa.staging && <link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" />}
+    <link rel="icon" type="image/svg+xml" href={assetUrl("favicon.svg")} />
     <link
       rel="icon"
       type="image/png"
       sizes="32x32"
-      href={pwa.icons + "favicon-32x32.png"}
+      href={assetUrl("icons/favicon-32x32.png")}
     />
     <link
       rel="apple-touch-icon"
       sizes="180x180"
-      href={pwa.icons + "apple-touch-icon.png"}
+      href={assetUrl("icons/apple-touch-icon.png")}
     />
-    <link rel="manifest" href={assetUrl("site.webmanifest")} />
     <link
       rel="alternate"
       type="application/rss+xml"
@@ -289,7 +281,7 @@ const bingVerification = import.meta.env.PUBLIC_BING_SITE_VERIFICATION;
       <a class="brand" href={url()}>
         <img
           class="brand-mark"
-          src={pwa.favicon}
+          src={assetUrl("favicon.svg")}
           width="40"
           height="40"
           alt=""
@@ -317,7 +309,6 @@ const bingVerification = import.meta.env.PUBLIC_BING_SITE_VERIFICATION;
           <a class="reference-header-tool" href={url("reference")} data-reference-toggle={showRightSidebar && showReference ? true : undefined} aria-controls={showRightSidebar && showReference ? "reference-panel" : undefined} aria-expanded={showRightSidebar && showReference ? "false" : undefined}>{referenceTitle}</a>
           <BookmarkOpen />
           <GlobalSearch />
-          <PageReload />
         </div>
       </div>
       <details class="mobile-navigation" data-mobile-navigation>
@@ -336,7 +327,6 @@ const bingVerification = import.meta.env.PUBLIC_BING_SITE_VERIFICATION;
 
     </header>
     <BookmarkPanel />
-    <PwaStatus />
     <div
       class:list={[
         "shell",

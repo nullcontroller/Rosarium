@@ -1,0 +1,223 @@
+{
+  "method": "Installed Edge, headless:false, isolated browser contexts, analytics blocked. Viewport emulation is not physical Android.",
+  "pages": [
+    {
+      "route": "/",
+      "width": 1440,
+      "theme": "light",
+      "noPwa": true,
+      "overflow": false
+    },
+    {
+      "route": "/cases/",
+      "width": 1440,
+      "theme": "light",
+      "noPwa": true,
+      "overflow": false
+    },
+    {
+      "route": "/essays/it-strategy-and-not-building/",
+      "width": 1440,
+      "theme": "light",
+      "noPwa": true,
+      "overflow": false
+    },
+    {
+      "route": "/essays/ai-investment-strategy/",
+      "width": 1440,
+      "theme": "light",
+      "noPwa": true,
+      "overflow": false
+    },
+    {
+      "route": "/reference/glossary/",
+      "width": 1440,
+      "theme": "light",
+      "noPwa": true,
+      "overflow": false
+    },
+    {
+      "route": "/",
+      "width": 1440,
+      "theme": "dark",
+      "noPwa": true,
+      "overflow": false
+    },
+    {
+      "route": "/cases/",
+      "width": 1440,
+      "theme": "dark",
+      "noPwa": true,
+      "overflow": false
+    },
+    {
+      "route": "/essays/it-strategy-and-not-building/",
+      "width": 1440,
+      "theme": "dark",
+      "noPwa": true,
+      "overflow": false
+    },
+    {
+      "route": "/essays/ai-investment-strategy/",
+      "width": 1440,
+      "theme": "dark",
+      "noPwa": true,
+      "overflow": false
+    },
+    {
+      "route": "/reference/glossary/",
+      "width": 1440,
+      "theme": "dark",
+      "noPwa": true,
+      "overflow": false
+    },
+    {
+      "route": "/",
+      "width": 390,
+      "theme": "light",
+      "noPwa": true,
+      "overflow": false
+    },
+    {
+      "route": "/cases/",
+      "width": 390,
+      "theme": "light",
+      "noPwa": true,
+      "overflow": false
+    },
+    {
+      "route": "/essays/it-strategy-and-not-building/",
+      "width": 390,
+      "theme": "light",
+      "noPwa": true,
+      "overflow": false
+    },
+    {
+      "route": "/essays/ai-investment-strategy/",
+      "width": 390,
+      "theme": "light",
+      "noPwa": true,
+      "overflow": false
+    },
+    {
+      "route": "/reference/glossary/",
+      "width": 390,
+      "theme": "light",
+      "noPwa": true,
+      "overflow": false
+    },
+    {
+      "route": "/",
+      "width": 390,
+      "theme": "dark",
+      "noPwa": true,
+      "overflow": false
+    },
+    {
+      "route": "/cases/",
+      "width": 390,
+      "theme": "dark",
+      "noPwa": true,
+      "overflow": false
+    },
+    {
+      "route": "/essays/it-strategy-and-not-building/",
+      "width": 390,
+      "theme": "dark",
+      "noPwa": true,
+      "overflow": false
+    },
+    {
+      "route": "/essays/ai-investment-strategy/",
+      "width": 390,
+      "theme": "dark",
+      "noPwa": true,
+      "overflow": false
+    },
+    {
+      "route": "/reference/glossary/",
+      "width": 390,
+      "theme": "dark",
+      "noPwa": true,
+      "overflow": false
+    },
+    {
+      "route": "/",
+      "width": 320,
+      "theme": "light",
+      "noPwa": true,
+      "overflow": false
+    },
+    {
+      "route": "/cases/",
+      "width": 320,
+      "theme": "light",
+      "noPwa": true,
+      "overflow": false
+    },
+    {
+      "route": "/essays/it-strategy-and-not-building/",
+      "width": 320,
+      "theme": "light",
+      "noPwa": true,
+      "overflow": false
+    },
+    {
+      "route": "/essays/ai-investment-strategy/",
+      "width": 320,
+      "theme": "light",
+      "noPwa": true,
+      "overflow": false
+    },
+    {
+      "route": "/reference/glossary/",
+      "width": 320,
+      "theme": "light",
+      "noPwa": true,
+      "overflow": false
+    },
+    {
+      "route": "/",
+      "width": 320,
+      "theme": "dark",
+      "noPwa": true,
+      "overflow": false
+    },
+    {
+      "route": "/cases/",
+      "width": 320,
+      "theme": "dark",
+      "noPwa": true,
+      "overflow": false
+    },
+    {
+      "route": "/essays/it-strategy-and-not-building/",
+      "width": 320,
+      "theme": "dark",
+      "noPwa": true,
+      "overflow": false
+    },
+    {
+      "route": "/essays/ai-investment-strategy/",
+      "width": 320,
+      "theme": "dark",
+      "noPwa": true,
+      "overflow": false
+    },
+    {
+      "route": "/reference/glossary/",
+      "width": 320,
+      "theme": "dark",
+      "noPwa": true,
+      "overflow": false
+    }
+  ],
+  "functions": {
+    "bookChapters": true,
+    "bookmarkAndOpaqueStoragePreserved": true,
+    "siteSearch": true,
+    "crossCategorySearchAndRestore": true,
+    "formulas": true
+  },
+  "status": "passed"
+}

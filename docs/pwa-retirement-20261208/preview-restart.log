@@ -1,0 +1,11 @@
+Local review: http://localhost:4325/ (127.0.0.1 only)
+Stop: node scripts/preview-review.mjs stop ; status: node scripts/preview-review.mjs status
+{
+  "branch": "codex/retire-pwa-20261208",
+  "sha": "390b654801b16205e54675cb296e717a5b281dcc",
+  "dirty": true,
+  "builtAt": "2026-12-08T13:30:40.019Z",
+  "review": true
+}
+
+{"message":"Preview server running at http://127.0.0.1:4325 (pid 4864)\n  Stop:   astro preview stop\n  Status: astro preview status\n  Logs:   astro preview logs","label":"SKIP_FORMAT","level":"info"}

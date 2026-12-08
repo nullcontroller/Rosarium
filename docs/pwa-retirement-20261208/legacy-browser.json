@@ -1,0 +1,42 @@
+{
+  "method": "Disposable same-origin localhost fixture with exact old published worker and assets, then new normal build. No existing user profile accessed.",
+  "authorDecision": "No users; complete removal with no retirement worker or runtime cleanup.",
+  "before": {
+    "bookmarks": [
+      {
+        "collection": "pages",
+        "id": "essays/it-strategy-and-not-building",
+        "addedAt": "2026-12-08T13:35:44.722Z",
+        "titleSnapshot": "AIで作れる時代に、保守できる範囲を設計する ― 作る・使う・作らないの判断",
+        "urlSnapshot": "https://rosarium-tech.com/essays/it-strategy-and-not-building/"
+      }
+    ],
+    "registrations": [
+      "http://localhost:4360/sw.js"
+    ],
+    "caches": [
+      "rosarium-pwa-production-b52e9dcf90240689",
+      "unrelated-app-probe"
+    ]
+  },
+  "workerHttpStatus": 404,
+  "update": "TypeError: Failed to update a ServiceWorker for scope ('http://localhost:4360/') with script ('http://localhost:4360/sw.js'): A bad HTTP response code (404) was received when fetching the script.",
+  "after": {
+    "bookmarksPreserved": true,
+    "opaqueStoragePreserved": true,
+    "unrelatedCachePreserved": true,
+    "registrations": [
+      "http://localhost:4360/sw.js"
+    ],
+    "caches": [
+      "rosarium-pwa-production-b52e9dcf90240689",
+      "unrelated-app-probe"
+    ]
+  },
+  "afterNewTabRegistrations": [
+    "http://localhost:4360/sw.js"
+  ],
+  "status": "functional_pass_with_author_accepted_legacy_residual",
+  "legacyRegistrationRemoval": "not implemented, per complete-removal instruction; registrations remained in the legacy-profile test",
+  "legacyCacheRemoval": "not implemented; existing caches were not deleted"
+}

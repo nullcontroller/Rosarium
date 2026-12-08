@@ -2600,7 +2600,7 @@ main [data-toc-target] { scroll-margin-top:var(--toc-scroll-offset,6rem); }
   .breadcrumb { overflow-wrap:anywhere; }
   .sidebar { top:61px; height:calc(100vh - 61px); }
 }
-@media(max-width:375px) { .masthead .brand-name { font-size:1.2rem; } }
+@media(max-width:340px) { .masthead .brand-name { font-size:1.6rem; } }
 
 /* Seven primary destinations share the available rail; labels stay intact. */
 .related-case-list { list-style:none; padding:0; }

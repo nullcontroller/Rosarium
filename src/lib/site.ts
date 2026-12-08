@@ -82,7 +82,7 @@ export const staticPageLastUpdated: Record<string, string> = {
   // Retired Details compatibility redirect; excluded from the sitemap.
   "career/details": "2026-10-04",
   // Site-wide last public change; independent of Garden Notes and individual page histories.
-  "": "2026-12-06",
+  "": "2026-12-08",
   sitemap: "2026-12-06",
   ai: "2026-12-04",
   "ai-design": "2026-11-27",
@@ -125,7 +125,7 @@ export const staticPageLastUpdated: Record<string, string> = {
   "retired/obsolete": "2026-10-05",
   "retired/obsolete-cases": "2026-10-05",
   "retired/retired": "2026-12-06",
-  "garden-notes": "2026-12-06",
+  "garden-notes": "2026-12-08",
   articles: "2026-11-27",
   overview: "2026-09-28",
   updates: "2026-09-28",

@@ -1,0 +1,12 @@
+✔ draft previews require an explicit matching ID and nonpublic draft (1.4839ms)
+✔ site icon assets have valid SVG and expected PNG dimensions (8.1599ms)
+✔ adding a review retains previous targets and removes duplicates (2.1335ms)
+✔ shared staging profile retains all requested review groups (1.3494ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 141.1734
