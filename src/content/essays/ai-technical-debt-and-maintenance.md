@@ -70,7 +70,6 @@ Rosariumも、ページが表示されたら終わりではありません。記
 <span id="負債はコード以外にも現れる" aria-hidden="true"></span>
 <span id="発見から返済までを通常の変更管理へ入れる" aria-hidden="true"></span>
 <span id="aiによる保守支援を負債返済へも使う" aria-hidden="true"></span>
-<span id="bookmark-panel-title" aria-hidden="true"></span>
 <span id="今直す費用と残したまま払う費用" aria-hidden="true"></span>
 <span id="すべて返すことが正解とは限らない" aria-hidden="true"></span>
 <span id="aiを返す仕事にも使う" aria-hidden="true"></span>
