@@ -1,0 +1,6 @@
+*.log
+articles.json
+validation.json
+browser.json
+screenshots/
+figure-screenshots/
