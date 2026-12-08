@@ -145,8 +145,8 @@ assert.equal(
   "Legacy lifecycle essay has a DX entry point; AI case links remain discovery paths",
 );
 assert.equal(aiAndDx.length, 72, "58 existing AI/DX manuscripts plus 14 approved Book pages; old Essay identities remain archived");
-assert.equal(files.length, 176, "173 existing manuscripts plus three unpublished design essays; superseded unpublished first draft preserved in Git");
-for (const slug of ["software-feature-retirement", "ai-technical-debt-and-maintenance", "human-ai-collaborative-review"]) { const { data } = parse(`${root}/essays/${slug}.md`); assert.equal(data.status, "draft"); assert.equal(data.public, false); assert.equal(data.published_at, undefined); }
+assert.equal(files.length, 175, "173 existing manuscripts plus two unpublished design essays; superseded first draft and withdrawn fourth essay preserved in Git");
+for (const slug of ["software-feature-retirement", "ai-technical-debt-and-maintenance"]) { const { data } = parse(`${root}/essays/${slug}.md`); assert.equal(data.status, "draft"); assert.equal(data.public, false); assert.equal(data.published_at, undefined); }
 const bookPages = files.filter(file => file.includes("essays/ai-investment-strategy"));
 assert.equal(bookPages.length, 14);
 for (const file of bookPages) { const {data} = parse(file); assert.equal(data.status, "published"); assert.equal(data.public, true); assert.equal(data.publication_format, "book"); assert.equal(data.series, "ai-investment-strategy"); }
@@ -171,3 +171,5 @@ for(const file of files){
 console.log("Verified explicit primary domains for all manuscripts; legacy metadata does not determine ownership.");
 
 assert(!fs.existsSync(`${root}/essays/retire-work-before-ai.md`), "Superseded unpublished first draft stays in Git history, not the active corpus");
+
+assert(!fs.existsSync(`${root}/essays/human-ai-collaborative-review.md`), "Author-withdrawn unpublished fourth essay must not return to the active corpus");

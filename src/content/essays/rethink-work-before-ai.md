@@ -1,6 +1,6 @@
 ---
 title: "AI導入の前に、廃止できる業務を探せ"
-summary: "毎月の報告書を作る前に、誰が何に使っているかを確かめる。架空の月次報告を例に、ECRSと、業務を安全にやめるための判断を考える。"
+summary: "自動連携ができた後も、以前の転記・照合は必要だろうか。架空の企業を例に、ECRSで不要な作業と必要な統制を分け、AI導入の前に業務の存在理由を考える。"
 layer: publication
 publication_format: essay
 kind: essay
@@ -20,92 +20,89 @@ source:
   url: https://github.com/nullcontroller/Rosarium/blob/master/src/content/essays/rethink-work-before-ai.md
 ---
 
-毎月作っている報告書を、誰が読んでいるのだろうか。
+システムが新しくなっても、仕事の進め方まで変わるとは限りません。以前は連携できず、人がデータを転記し、照合していた。その後、自動連携が実現しても、昔の手順が残っていることがあります。
 
-AIを使えば、転記も文章作成も速くできそうです。でも、誰も必要としていない報告書なら、そもそも作らなくてもよいのではないでしょうか。
+この仕事をAIで速くするべきでしょうか。それとも、仕事そのものを見直すべきでしょうか。
 
-私は、AIの導入を考える前に、その仕事を残す理由を確かめたいと思います。速く作る方法を探すことと、作る必要があるかを考えることは、別の問いだからです。
+以下は、企業の業務を考えるための架空の事例です。著者の勤務先や実務経験を示すものではありません。
 
 
+
+## システムが変わっても、仕事は残る
+
+ある企業では、二つのシステムの間で情報を連携できず、担当者がデータを取り出し、もう一方へ転記していました。入力を間違えないよう、元の内容との照合も必要でした。
+
+システムの刷新後、必要な情報は自動連携されるようになりました。それでも、従来の手作業の一部は業務手順に残っています。そこで、残った転記や照合をAIに任せる案が出たとします。
+
+開発当時の制約がなくなったのに、仕事だけが残る。こうした場面では、速くする方法を探す前に、その手順が今も何を担っているかを確かめたいと思います。
+
+<figure class="diagram diagram-static editorial-figure">
+<div class="editorial-wide">
+<a class="diagram-light" href="/diagrams/ai-design-essays/integration-and-residual-work-wide-light.svg" aria-label="連携が変わっても、手順が残るを拡大表示"><img class="diagram-light" src="/diagrams/ai-design-essays/integration-and-residual-work-wide-light.svg" width="680" height="310" alt="架空の企業の説明用モデル。自動連携の実現後も残った転記・照合の必要性を再確認し、不要な作業と必要な統制・例外処理を分ける。" loading="lazy" decoding="async" /></a>
+<a class="diagram-dark" href="/diagrams/ai-design-essays/integration-and-residual-work-wide-dark.svg" aria-label="連携が変わっても、手順が残るを拡大表示"><img class="diagram-dark" src="/diagrams/ai-design-essays/integration-and-residual-work-wide-dark.svg" width="680" height="310" alt="架空の企業の説明用モデル。自動連携の実現後も残った転記・照合の必要性を再確認し、不要な作業と必要な統制・例外処理を分ける。" loading="lazy" decoding="async" /></a>
+</div>
+<div class="editorial-narrow">
+<a class="diagram-light" href="/diagrams/ai-design-essays/integration-and-residual-work-narrow-light.svg" aria-label="連携が変わっても、手順が残るを拡大表示"><img class="diagram-light" src="/diagrams/ai-design-essays/integration-and-residual-work-narrow-light.svg" width="280" height="620" alt="架空の企業の説明用モデル。自動連携の実現後も残った転記・照合の必要性を再確認し、不要な作業と必要な統制・例外処理を分ける。" loading="lazy" decoding="async" /></a>
+<a class="diagram-dark" href="/diagrams/ai-design-essays/integration-and-residual-work-narrow-dark.svg" aria-label="連携が変わっても、手順が残るを拡大表示"><img class="diagram-dark" src="/diagrams/ai-design-essays/integration-and-residual-work-narrow-dark.svg" width="280" height="620" alt="架空の企業の説明用モデル。自動連携の実現後も残った転記・照合の必要性を再確認し、不要な作業と必要な統制・例外処理を分ける。" loading="lazy" decoding="async" /></a>
+</div>
+</figure>
+
+ただ、自動連携が動いているから、すべての照合をやめられるわけではありません。欠損や重複を見つける確認、例外の処理、障害の検知には、今も役割があるかもしれません。連携が成功したことと、業務上必要な正しさが確保されたことは、別に確かめます。
 
 <span id="成果物から業務の存在理由をたどる" aria-hidden="true"></span>
 <span id="月次報告をなくす前に何を調べるか" aria-hidden="true"></span>
 <span id="ai化する前に業務そのものを疑う" aria-hidden="true"></span>
 <span id="同じ成果条件で四つの案を比べる" aria-hidden="true"></span>
+<span id="残す業務は結合再配置簡素化する" aria-hidden="true"></span>
+<span id="その後で何を自動化するかを考える" aria-hidden="true"></span>
+<span id="aiが向いている仕事既存ソフトウェアが向いている仕事" aria-hidden="true"></span>
+<span id="廃止が後工程への押し付けになっていないか" aria-hidden="true"></span>
+<span id="その報告書は何のためにあるのか" aria-hidden="true"></span>
 
-## その報告書は、何のためにあるのか
+## AIで効率化する前に、存在理由を問う
 
-架空の会社で、月次報告を作る仕事を考えます。担当者がシステムから数値を取り出し、表計算へ転記し、文章を添えて配布しています。最初に出た案は、AIに転記と文章作成を任せることでした。ここでは説明のための例を使い、実在企業の業務や成果を示すものではありません。
+まず、残った手順を一つずつたどります。何を入力し、何と照合し、その結果を誰が使っているのか。自動連携された情報を、別の場所へ同じ形で写し直しているだけなのか。それとも、システムでは分からない例外を判断しているのか。
 
-その前に、受け取る側へ尋ねてみます。どの数字を見て、何を決めているのか。報告書が届かなければ、何に困るのか。
+例えば、既に連携された値の再入力に目的がないなら、廃止候補になります。一方、後続処理へ渡す前に異常を検知する確認なら、残す方法を考えます。担当者の印象だけでなく、実際のデータ経路、手順、確認記録、関係者の使い道を突き合わせます。
 
-仮に、会議で使うのは例外案件の一覧だけだったとします。毎月の長い説明文は読まれていない。一方、一部の記録は監査で判断の経緯を確認するために使われている。この場合、報告書を丸ごとなくすのも、今の形のまま自動化するのも、早すぎます。
+残す統制まで「直接価値を生まない仕事」と一括りにしないことも大切です。法令、顧客との約束、社内の統制として必要な活動もあります。普段使わない手順でも、障害時の代替かもしれません。
 
-必要なのは「例外を判断すること」と「判断の記録を残すこと」で、今の帳票そのものではないかもしれません。作業の手順から少し離れ、成果物の使い道へ戻ると、違う改善案が見えてきます。
-
-ただ、普段読まれないことだけでは不要と決められません。年に一度の監査や、まれな事故のために必要な記録もあります。利用履歴が見つからないときは、利用がないと断定せず、分からないこととして確認を続けます。
-
-
+AIで置き換える案だけを比べていると、今の仕事を続けることが前提になります。私は、「なくす」「まとめる」「進め方を変える」も、最初から選択肢に入れたいと考えます。
 
 <span id="ecrsで残す仕事を見極める" aria-hidden="true"></span>
 <span id="eliminate--まず消せないか" aria-hidden="true"></span>
 <span id="eliminateを先に問うが先に実行はしない" aria-hidden="true"></span>
-<span id="残す業務は結合再配置簡素化する" aria-hidden="true"></span>
 <span id="combine--まとめられないか" aria-hidden="true"></span>
 <span id="rearrange--業務の順序や責任を変えられないか" aria-hidden="true"></span>
 <span id="simplify--aiを使う前に単純化できないか" aria-hidden="true"></span>
-<span id="その後で何を自動化するかを考える" aria-hidden="true"></span>
-<span id="aiが向いている仕事既存ソフトウェアが向いている仕事" aria-hidden="true"></span>
-
-## AIより先に、ECRSで考える
-
-業務改善には、ECRSという考え方があります。排除する、結合する、入れ替える、簡素化する、という四つの観点です。最初のEはEliminate、つまり排除を意味します。
-
-私はこの順番を、改善案を考えるときの出発点にしたいと思います。まず、なくせないか。残すなら、ほかの仕事とまとめられないか。順番や担当を変えられないか。もっと単純にできないか。その後で、残った処理を誰に、何に任せるかを考えます。すべての業務で同じ順に決裁するという規則ではありません。
-
-月次報告なら、読まれない説明文はやめ、必要な例外一覧と記録は残す案があります。別の会議資料と情報をまとめれば、二重の転記をなくせるかもしれません。最後に管理者が全件を見直すより、入力時に条件を確認し、例外だけを人へ回す方が適する場合もあります。
-
-<figure class="diagram diagram-static editorial-figure">
-<div class="editorial-wide">
-<a class="diagram-light" href="/diagrams/ai-design-essays/business-existence-wide-light.svg" aria-label="廃止の前に、必要性と影響を確認するを拡大表示"><img class="diagram-light" src="/diagrams/ai-design-essays/business-existence-wide-light.svg" width="680" height="320" alt="目的・利用・義務を確かめ、不要という根拠がある場合だけ影響確認を経て廃止を検討する。必要又は不明なら調査・簡素化・実行方式の比較へ進む。" loading="lazy" decoding="async" /></a>
-<a class="diagram-dark" href="/diagrams/ai-design-essays/business-existence-wide-dark.svg" aria-label="廃止の前に、必要性と影響を確認するを拡大表示"><img class="diagram-dark" src="/diagrams/ai-design-essays/business-existence-wide-dark.svg" width="680" height="320" alt="目的・利用・義務を確かめ、不要という根拠がある場合だけ影響確認を経て廃止を検討する。必要又は不明なら調査・簡素化・実行方式の比較へ進む。" loading="lazy" decoding="async" /></a>
-</div>
-<div class="editorial-narrow">
-<a class="diagram-light" href="/diagrams/ai-design-essays/business-existence-narrow-light.svg" aria-label="廃止の前に、必要性と影響を確認するを拡大表示"><img class="diagram-light" src="/diagrams/ai-design-essays/business-existence-narrow-light.svg" width="280" height="514" alt="目的・利用・義務を確かめ、不要という根拠がある場合だけ影響確認を経て廃止を検討する。必要又は不明なら調査・簡素化・実行方式の比較へ進む。" loading="lazy" decoding="async" /></a>
-<a class="diagram-dark" href="/diagrams/ai-design-essays/business-existence-narrow-dark.svg" aria-label="廃止の前に、必要性と影響を確認するを拡大表示"><img class="diagram-dark" src="/diagrams/ai-design-essays/business-existence-narrow-dark.svg" width="280" height="514" alt="目的・利用・義務を確かめ、不要という根拠がある場合だけ影響確認を経て廃止を検討する。必要又は不明なら調査・簡素化・実行方式の比較へ進む。" loading="lazy" decoding="async" /></a>
-</div>
-</figure>
-
-残す仕事にも、向き不向きがあります。決まった値の転記や厳密な形式の確認は、既存システムで処理できるかもしれません。文章の整理や候補の提示にはAIが役立つことがあります。人が判断すべき例外まで、まとめてAIへ渡す必要はありません。
-
-結合は情報の受け渡しを減らすこと、入替えは順番や責任の置き方を見直すこと、簡素化は入力や確認ルールを減らすことにもつながります。単に一人の操作を速くするだけでなく、仕事全体の流れを変える視点です。詳しい業務分析と役割設計は、[IT投資戦略Book](/essays/ai-investment-strategy/)で扱っています。
-
-
-
-<span id="廃止が後工程への押し付けになっていないか" aria-hidden="true"></span>
 <span id="改善の主体と廃止を決める権限を分ける" aria-hidden="true"></span>
+<span id="aiより先にecrsで考える" aria-hidden="true"></span>
+<span id="やめる前に困る人と残す責任を確かめる" aria-hidden="true"></span>
 
-## やめる前に、困る人と残す責任を確かめる
+## ECRSで、不要な業務を見直す
 
-報告書をやめて担当者の仕事が減っても、受取側が同じ情報を集め直すなら、負担を移しただけです。関係者、後工程、保存する記録、顧客との約束を確認します。法令や内部統制のために必要な確認を、面倒だからという理由で省くことはできません。
+ECRSは、排除、結合、入替え、簡素化という四つの観点です。最初のEはEliminate、排除を意味します。まず、何の目的を支える仕事かを確かめ、不要ならやめられないかを問います。最初に問うことと、確認せず最初に消すことは違います。
 
-業務を知る担当者は、必要性を調べ、廃止案や簡素化案を提案できます。ただし、改善の主体であることと、廃止を決める権限があることは別です。業務責任者やシステム責任者と影響を確かめ、社内の権限に沿って決定します。小さな部門内の変更と、契約や全社の人員配分を変える判断では、必要な決裁も異なります。すべてを経営会議へ上げる必要はありません。
+残す仕事も、そのままでよいとは限りません。別々の確認をまとめる。入力の後で全件を見直すのではなく、異常を検知した時点で担当者へ知らせる。例外の受付を一つにする。そうした変更から、結合、入替え、簡素化を検討できます。
 
-影響が読みにくければ、許される範囲で対象を限定して試し、どんな問題が起きたら戻すかを決めます。短期間うまくいっただけで、年次の確認まで不要と判断しないことも大切です。こうした目的・影響・評価を結ぶ考え方は、[GAOの業務改革ガイド](https://www.gao.gov/assets/aimd-10.1.15.pdf)も参考になります。ただし、米国の連邦機関向けの手順を、そのまま自社の決裁規則にするものではありません。
+残った処理について、既存システム、AI、人の役割を選びます。決まった条件の照合なら、既存の仕組みで対応できるかもしれません。曖昧な情報の整理にはAIが役立つ場合もあります。重要な例外の採否や業務上の責任まで、自動的にAIへ移るわけではありません。
 
-
+現業担当者は改善案をつくる主体ですが、他部門の作業や統制を単独で廃止できるとは限りません。後工程への影響を確認し、業務責任者やシステム責任者と、組織の権限に沿って決めます。小さな部門内の変更と、全社の統制を変える判断では、必要な決裁の深さも違います。
 
 <span id="aiはdxの一部でしかない" aria-hidden="true"></span>
 <span id="it戦略とは技術を増やすことではなく選択すること" aria-hidden="true"></span>
 <span id="解放した資源の使い道まで決める" aria-hidden="true"></span>
 <span id="何でもai化しない" aria-hidden="true"></span>
+<span id="効率化できる仕事と残すべき仕事は違う" aria-hidden="true"></span>
 
-## 効率化できる仕事と、残すべき仕事は違う
+## 必要な仕事に、経営資源を振り向ける
 
-仕事をなくせば、調査や移行にも費用がかかります。今すぐ廃止するより、まず簡素化する方が合理的な場合もあります。比べたいのはAI導入の費用だけでなく、その後の運用や変更まで含めた負担です。
+転記が減っても、後工程で情報の不足を補う仕事が増えたら、負担を移しただけです。処理全体の正確さ、例外への対応、待ち時間や手戻りを含めて、改善を確かめます。
 
-そして、時間が空いたら何に使うのか。顧客への対応、品質の改善、次の業務の見直しなど、本当に必要な仕事へ振り向けられるかを考えます。廃止した件数だけでは、改善の価値は分かりません。
+[GAOの業務改革ガイド](https://www.gao.gov/assets/aimd-10.1.15.pdf)も、目的からプロセスを見直し、リスクと結果を評価する考え方を扱っています。米国の連邦機関向けの手順を、そのまま自社へ当てはめる規則ではなく、仕事全体を見るための参考です。
 
-AIも、既存ソフトウェアも、人の仕事の進め方も、目的を満たすための選択肢です。[作る・使う・作らないの判断](/essays/it-strategy-and-not-building/)ともつながりますが、最初に問いたいのは、何を使うかより、何を残すかです。
+廃止によって生まれる余力は、必要な例外対応や品質改善へ振り向けられます。AIの導入件数や、なくした作業の数だけを成果にしません。移行や教育の負担も含め、必要な価値を届ける仕事全体がよくなったかを見ます。
 
-毎月の報告書を速く作れるようになった。その先で、「この報告書は、今も必要だろうか」と聞けること。それも、AI時代に大切にしたい業務改革の力だと考えます。
+ここで問うのは、業務そのものの必要性です。必要な業務を残し、不要なソフトウェアを終える判断は、[機能廃止の論考](/essays/software-feature-retirement/)で扱います。業務分析の体系は[IT投資戦略Book](/essays/ai-investment-strategy/)へつなげています。
+
+システムが変わった今も、この仕事を続ける理由はあるか。AIで効率化する前に、その問いを置くことから業務改革を始めたいと思います。

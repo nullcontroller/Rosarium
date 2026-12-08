@@ -1,0 +1,46 @@
+{
+  "article": "src/content/essays/human-ai-collaborative-review.md",
+  "preservedRevision": "e35135ff4811fa7417eb9eab0794ef2b1080dc75",
+  "baseline": "ca4bbebb793a7ef5a85921f9382cc15d849360c7",
+  "articleBlob": "0bae0350f3dbe55bebf4bbf852da4cfdd0040f20",
+  "removedDedicatedAssets": [
+    {
+      "file": "public/diagrams/ai-design-essays/review-oracle-narrow-dark.svg",
+      "gitBlob": "f831fc8f3dacf19c8a58d625b4c3cbe8c8714c93"
+    },
+    {
+      "file": "public/diagrams/ai-design-essays/review-oracle-narrow-light.svg",
+      "gitBlob": "2af90f9196672d3b1126be083a746be7f946263c"
+    },
+    {
+      "file": "public/diagrams/ai-design-essays/review-oracle-wide-dark.svg",
+      "gitBlob": "765f0e359ec10d69ed57bcea14df35da2e600581"
+    },
+    {
+      "file": "public/diagrams/ai-design-essays/review-oracle-wide-light.svg",
+      "gitBlob": "917687af423a54750b5b2fb0c1bc5a89a9637dc1"
+    },
+    {
+      "file": "public/diagrams/ai-design-essays/review-paths-narrow-dark.svg",
+      "gitBlob": "e33ce7d0f8330dc8cc1d825f9cdc51432bc5e8b3"
+    },
+    {
+      "file": "public/diagrams/ai-design-essays/review-paths-narrow-light.svg",
+      "gitBlob": "cf4f032ede19446aa5c603b008b7e6b5cafe4e5c"
+    },
+    {
+      "file": "public/diagrams/ai-design-essays/review-paths-wide-dark.svg",
+      "gitBlob": "f4519adcfc41fea372990665f5e984e594549841"
+    },
+    {
+      "file": "public/diagrams/ai-design-essays/review-paths-wide-light.svg",
+      "gitBlob": "e2b2e8344a49fefe8e8b635404a83b91f981295b"
+    }
+  ],
+  "ordinaryPublishedUrl": false,
+  "retiredPageCreated": false,
+  "compatibilityPageCreated": false,
+  "gardenNotesChanged": false,
+  "linkRetarget": "/evaluation-hitl/code-evaluation-acceptance/",
+  "reason": "著者による第四論考の採用取りやめ。文章を他記事へ移管しない。"
+}
