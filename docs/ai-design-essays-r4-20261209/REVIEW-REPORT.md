@@ -51,3 +51,26 @@ node node_modules/astro/bin/astro.mjs preview --background --host 127.0.0.1 --po
 
 ## 追加依頼：GARDEN NOTES
 2026-12-08のretired項目のtitleとtopic.titleを「PWA（アプリ化）機能の廃止」、topic.summaryを指定文へ変更。date/type/category/icon/changes/readerDetailsと他の日付の全記録は保持する。履歴のアンカーは共通コンポーネントの既存方式を保持し、トップと全履歴の同じ正本からの描画を照合する。新しい公開イベントや日付は追加しない。本番は未反映。
+
+## 検証結果
+
+- 本文 1660字、4節、比較図1点（4SVG）。圧縮HTML 10696 bytes、DOM 325。
+- 型検査0 errors/0 warnings（既存等10 hints）。270テスト成功、失敗/skipなし。通常・レビュービルド成功、既存のSEO・アクセシビリティ・容量検査合格。
+- 四稿24表示条件、トップ/全履歴12表示条件、第三稿のJavaScript無効320px表示をEdgeで実確認。各条件でJS例外と横はみ出しなし。新図の拡大表示・狭幅SVGの文字境界も確認。幅はPC上のエミュレーションで、実機スマホではない。
+- 第一/第四と比較対象の既存論考を含む174原稿がr3と同一。第二は関連リンク文言1か所だけ。削除は非公開初稿1件のみ。公開URL集合・公開ブックマーク識別子集合は不変。
+- 12月8日の履歴はtitle/topic.title/topic.summaryだけ変更。date/type/changes等は同一。他日付の全データも同一。ID growth-2026-12-08、RETIRED、日付を両画面で確認。トップは既存のコンパクト表示で見出しを示し、説明全文は従来どおり全履歴に表示する。
+- 互換アンカー検査で共通UIのID混入を検出し除去した。元の記事見出しは保全し、共通ブックマークUIと重複するIDは本文へ作らない。
+
+## 代表画面
+
+![第三論考 PC Light](screenshots/ai-technical-debt-and-maintenance-1440-light.jpg)
+
+![第三論考 320px Dark](screenshots/ai-technical-debt-and-maintenance-320-dark.jpg)
+
+![トップの履歴 390px](screenshots/history-home-390-light.jpg)
+
+![全履歴の説明 390px](screenshots/history-all-390-light.jpg)
+
+## 未確認・公開境界
+
+著者と独立AIレビュー担当者のr4確認は未実施。実機スマートフォン、Safari/Firefox、スクリーンリーダー実機、フィールド性能は未検証。原稿と図解の目視はPC/狭幅の代表全体画面で行い、自動描画24条件と同一深度の全画像逐語目視とは区別する。レビュー用ブランチだけをoriginへPushし、masterマージ・本番反映・正式廃止・新規ZIP作成は行わない。
