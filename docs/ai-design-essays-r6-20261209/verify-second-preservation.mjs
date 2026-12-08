@@ -1,0 +1,5 @@
+import assert from 'node:assert/strict';import{execFileSync}from'node:child_process';
+const base='42533126120c90dc55da7b831e039697e84e5156',changed='src/content/essays/software-feature-retirement.md';
+const entries=execFileSync('git',['ls-tree','-rz',base,'src/content','public','src/data','src/lib'],{encoding:'utf8'}).split('\0').filter(Boolean).map(s=>{const k=s.indexOf('\t');return{hash:s.slice(0,k).split(' ')[2],path:s.slice(k+1)};}).filter(e=>e.path!==changed);
+const hashes=execFileSync('git',['hash-object','--stdin-paths'],{input:entries.map(e=>JSON.stringify(e.path)).join('\n')+'\n',encoding:'utf8'}).trim().split('\n');assert.equal(hashes.length,entries.length);for(let i=0;i<entries.length;i++)assert.equal(hashes[i],entries[i].hash,entries[i].path);
+console.log(JSON.stringify({base,method:'Git blob equality using repository clean filters; CRLF normalized',unchangedOtherManuscripts:entries.filter(e=>e.path.startsWith('src/content/')&&e.path.endsWith('.md')).length,unchangedPublicFiles:entries.filter(e=>e.path.startsWith('public/')).length,status:'passed'}));
