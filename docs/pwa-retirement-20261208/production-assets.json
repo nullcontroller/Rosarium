@@ -1,0 +1,18 @@
+[
+  {
+    "path": "/sw.js",
+    "status": 404
+  },
+  {
+    "path": "/sw-staging.js",
+    "status": 404
+  },
+  {
+    "path": "/site.webmanifest",
+    "status": 404
+  },
+  {
+    "path": "/icons/icon-192.png",
+    "status": 404
+  }
+]
