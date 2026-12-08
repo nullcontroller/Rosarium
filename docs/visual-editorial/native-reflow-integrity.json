@@ -3,7 +3,7 @@
     {
       "source": "public/diagrams/ai-development-management/bottleneck-dark.svg",
       "originalSha256": "2cfdcbce7e35dd93d1fdd568c23f63c9e56b13ef92c9be39640f019ef59628d4",
-      "sourceContentSha256": "2cfdcbce7e35dd93d1fdd568c23f63c9e56b13ef92c9be39640f019ef59628d4",
+      "sourceContentSha256": "eab1871b03be88478a14584f4faf1c051857650ad8a207135185709d662321b9",
       "hashNormalization": "UTF-8 with LF line endings; originalSha256 retains the measured raw bytes",
       "output": "public/diagrams/editorial/native--ai-development-management--bottleneck-dark.svg",
       "variant": "mobile",
@@ -15,22 +15,22 @@
       },
       "yExpansionRows": [
         {
-          "y": 531.0,
+          "y": 531,
           "extra": 28
         },
         {
-          "y": 679.0,
+          "y": 679,
           "extra": 28
         }
       ],
       "labels": 16,
-      "originalHeight": 864.0,
-      "outputHeight": 920.0
+      "originalHeight": 864,
+      "outputHeight": 920
     },
     {
       "source": "public/diagrams/ai-development-management/bottleneck-light.svg",
       "originalSha256": "d581e6ec7c09084f1f7fbd33ef982969cfdafa46faaf9d5d3a68cfb31392105c",
-      "sourceContentSha256": "d581e6ec7c09084f1f7fbd33ef982969cfdafa46faaf9d5d3a68cfb31392105c",
+      "sourceContentSha256": "7e4684123405a7f3f63522b408a4dd27e7dc19e15351fc52cb7725fc2621189c",
       "hashNormalization": "UTF-8 with LF line endings; originalSha256 retains the measured raw bytes",
       "output": "public/diagrams/editorial/native--ai-development-management--bottleneck-light.svg",
       "variant": "mobile",
@@ -42,17 +42,17 @@
       },
       "yExpansionRows": [
         {
-          "y": 531.0,
+          "y": 531,
           "extra": 28
         },
         {
-          "y": 679.0,
+          "y": 679,
           "extra": 28
         }
       ],
       "labels": 16,
-      "originalHeight": 864.0,
-      "outputHeight": 920.0
+      "originalHeight": 864,
+      "outputHeight": 920
     },
     {
       "source": "public/diagrams/ai-math-connections/lm-policy-dark.svg",
@@ -69,8 +69,8 @@
       },
       "yExpansionRows": [],
       "labels": 10,
-      "originalHeight": 595.0,
-      "outputHeight": 595.0
+      "originalHeight": 595,
+      "outputHeight": 595
     },
     {
       "source": "public/diagrams/ai-math-connections/lm-policy-light.svg",
@@ -87,8 +87,8 @@
       },
       "yExpansionRows": [],
       "labels": 10,
-      "originalHeight": 595.0,
-      "outputHeight": 595.0
+      "originalHeight": 595,
+      "outputHeight": 595
     },
     {
       "source": "public/diagrams/ai-math-connections/lm-scaling-dark.svg",
@@ -105,8 +105,8 @@
       },
       "yExpansionRows": [],
       "labels": 10,
-      "originalHeight": 595.0,
-      "outputHeight": 595.0
+      "originalHeight": 595,
+      "outputHeight": 595
     },
     {
       "source": "public/diagrams/ai-math-connections/lm-scaling-light.svg",
@@ -123,13 +123,13 @@
       },
       "yExpansionRows": [],
       "labels": 10,
-      "originalHeight": 595.0,
-      "outputHeight": 595.0
+      "originalHeight": 595,
+      "outputHeight": 595
     },
     {
       "source": "public/diagrams/asset-management-app-a-architecture/development-cycle-dark.svg",
       "originalSha256": "22ed18c6aa04d4a47e7773a86d0fd464fac1bec54dccf982d192529984016988",
-      "sourceContentSha256": "22ed18c6aa04d4a47e7773a86d0fd464fac1bec54dccf982d192529984016988",
+      "sourceContentSha256": "5db53cdff9520d97bfd8a3a8a5095b24835b466a0b447171a893ada82ea4654c",
       "hashNormalization": "UTF-8 with LF line endings; originalSha256 retains the measured raw bytes",
       "output": "public/diagrams/editorial/native--asset-management-app-a-architecture--development-cycle-dark.svg",
       "variant": "mobile",
@@ -141,30 +141,30 @@
       },
       "yExpansionRows": [
         {
-          "y": 605.0,
+          "y": 605,
           "extra": 28
         },
         {
-          "y": 635.0,
+          "y": 635,
           "extra": 28
         },
         {
-          "y": 786.0,
+          "y": 786,
           "extra": 28
         },
         {
-          "y": 1003.0,
+          "y": 1003,
           "extra": 28
         }
       ],
       "labels": 22,
-      "originalHeight": 1035.0,
-      "outputHeight": 1147.0
+      "originalHeight": 1035,
+      "outputHeight": 1147
     },
     {
       "source": "public/diagrams/asset-management-app-a-architecture/development-cycle-light.svg",
       "originalSha256": "63e6e9690c97e07a112f86ddcf195d41d70676a7763a69011329415b978fea10",
-      "sourceContentSha256": "63e6e9690c97e07a112f86ddcf195d41d70676a7763a69011329415b978fea10",
+      "sourceContentSha256": "426c60120fb351625a79125f419b2e306f5a3de9e99fbcc5c5e90e721682c390",
       "hashNormalization": "UTF-8 with LF line endings; originalSha256 retains the measured raw bytes",
       "output": "public/diagrams/editorial/native--asset-management-app-a-architecture--development-cycle-light.svg",
       "variant": "mobile",
@@ -176,25 +176,25 @@
       },
       "yExpansionRows": [
         {
-          "y": 605.0,
+          "y": 605,
           "extra": 28
         },
         {
-          "y": 635.0,
+          "y": 635,
           "extra": 28
         },
         {
-          "y": 786.0,
+          "y": 786,
           "extra": 28
         },
         {
-          "y": 1003.0,
+          "y": 1003,
           "extra": 28
         }
       ],
       "labels": 22,
-      "originalHeight": 1035.0,
-      "outputHeight": 1147.0
+      "originalHeight": 1035,
+      "outputHeight": 1147
     },
     {
       "source": "public/diagrams/asset-management-app-a-architecture/monthly-backup-dark.svg",
@@ -211,8 +211,8 @@
       },
       "yExpansionRows": [],
       "labels": 8,
-      "originalHeight": 516.0,
-      "outputHeight": 516.0
+      "originalHeight": 516,
+      "outputHeight": 516
     },
     {
       "source": "public/diagrams/asset-management-app-a-architecture/monthly-backup-light.svg",
@@ -229,8 +229,8 @@
       },
       "yExpansionRows": [],
       "labels": 8,
-      "originalHeight": 516.0,
-      "outputHeight": 516.0
+      "originalHeight": 516,
+      "outputHeight": 516
     },
     {
       "source": "public/diagrams/asset-management-app-a-architecture/monthly-input-dark.svg",
@@ -247,8 +247,8 @@
       },
       "yExpansionRows": [],
       "labels": 8,
-      "originalHeight": 516.0,
-      "outputHeight": 516.0
+      "originalHeight": 516,
+      "outputHeight": 516
     },
     {
       "source": "public/diagrams/asset-management-app-a-architecture/monthly-input-light.svg",
@@ -265,8 +265,8 @@
       },
       "yExpansionRows": [],
       "labels": 8,
-      "originalHeight": 516.0,
-      "outputHeight": 516.0
+      "originalHeight": 516,
+      "outputHeight": 516
     },
     {
       "source": "public/diagrams/asset-management-app-a-architecture/scope-dark.svg",
@@ -283,8 +283,8 @@
       },
       "yExpansionRows": [],
       "labels": 8,
-      "originalHeight": 600.0,
-      "outputHeight": 600.0
+      "originalHeight": 600,
+      "outputHeight": 600
     },
     {
       "source": "public/diagrams/asset-management-app-a-architecture/scope-light.svg",
@@ -301,8 +301,8 @@
       },
       "yExpansionRows": [],
       "labels": 8,
-      "originalHeight": 600.0,
-      "outputHeight": 600.0
+      "originalHeight": 600,
+      "outputHeight": 600
     },
     {
       "source": "public/diagrams/investigation/architecture-dark.svg",
@@ -319,25 +319,25 @@
       },
       "yExpansionRows": [
         {
-          "y": 96.0,
+          "y": 96,
           "extra": 28
         },
         {
-          "y": 210.0,
+          "y": 210,
           "extra": 28
         },
         {
-          "y": 237.0,
+          "y": 237,
           "extra": 28
         },
         {
-          "y": 375.0,
+          "y": 375,
           "extra": 28
         }
       ],
       "labels": 9,
-      "originalHeight": 630.0,
-      "outputHeight": 742.0
+      "originalHeight": 630,
+      "outputHeight": 742
     },
     {
       "source": "public/diagrams/investigation/architecture-light.svg",
@@ -354,25 +354,25 @@
       },
       "yExpansionRows": [
         {
-          "y": 96.0,
+          "y": 96,
           "extra": 28
         },
         {
-          "y": 210.0,
+          "y": 210,
           "extra": 28
         },
         {
-          "y": 237.0,
+          "y": 237,
           "extra": 28
         },
         {
-          "y": 375.0,
+          "y": 375,
           "extra": 28
         }
       ],
       "labels": 9,
-      "originalHeight": 630.0,
-      "outputHeight": 742.0
+      "originalHeight": 630,
+      "outputHeight": 742
     },
     {
       "source": "public/diagrams/investigation/handoff-dark.svg",
@@ -389,41 +389,41 @@
       },
       "yExpansionRows": [
         {
-          "y": 98.0,
+          "y": 98,
           "extra": 28
         },
         {
-          "y": 125.0,
+          "y": 125,
           "extra": 28
         },
         {
-          "y": 152.0,
+          "y": 152,
           "extra": 28
         },
         {
-          "y": 261.0,
+          "y": 261,
           "extra": 28
         },
         {
-          "y": 288.0,
+          "y": 288,
           "extra": 28
         },
         {
-          "y": 396.0,
+          "y": 396,
           "extra": 28
         },
         {
-          "y": 531.0,
+          "y": 531,
           "extra": 28
         },
         {
-          "y": 635.0,
+          "y": 635,
           "extra": 28
         }
       ],
       "labels": 13,
-      "originalHeight": 660.0,
-      "outputHeight": 884.0
+      "originalHeight": 660,
+      "outputHeight": 884
     },
     {
       "source": "public/diagrams/investigation/handoff-light.svg",
@@ -440,41 +440,41 @@
       },
       "yExpansionRows": [
         {
-          "y": 98.0,
+          "y": 98,
           "extra": 28
         },
         {
-          "y": 125.0,
+          "y": 125,
           "extra": 28
         },
         {
-          "y": 152.0,
+          "y": 152,
           "extra": 28
         },
         {
-          "y": 261.0,
+          "y": 261,
           "extra": 28
         },
         {
-          "y": 288.0,
+          "y": 288,
           "extra": 28
         },
         {
-          "y": 396.0,
+          "y": 396,
           "extra": 28
         },
         {
-          "y": 531.0,
+          "y": 531,
           "extra": 28
         },
         {
-          "y": 635.0,
+          "y": 635,
           "extra": 28
         }
       ],
       "labels": 13,
-      "originalHeight": 660.0,
-      "outputHeight": 884.0
+      "originalHeight": 660,
+      "outputHeight": 884
     },
     {
       "source": "public/diagrams/investigation/input-dark.svg",
@@ -491,21 +491,21 @@
       },
       "yExpansionRows": [
         {
-          "y": 96.0,
+          "y": 96,
           "extra": 28
         },
         {
-          "y": 417.0,
+          "y": 417,
           "extra": 28
         },
         {
-          "y": 720.0,
+          "y": 720,
           "extra": 28
         }
       ],
       "labels": 12,
-      "originalHeight": 760.0,
-      "outputHeight": 844.0
+      "originalHeight": 760,
+      "outputHeight": 844
     },
     {
       "source": "public/diagrams/investigation/input-light.svg",
@@ -522,21 +522,21 @@
       },
       "yExpansionRows": [
         {
-          "y": 96.0,
+          "y": 96,
           "extra": 28
         },
         {
-          "y": 417.0,
+          "y": 417,
           "extra": 28
         },
         {
-          "y": 720.0,
+          "y": 720,
           "extra": 28
         }
       ],
       "labels": 12,
-      "originalHeight": 760.0,
-      "outputHeight": 844.0
+      "originalHeight": 760,
+      "outputHeight": 844
     },
     {
       "source": "public/diagrams/investigation/leak-investigation-dark.svg",
@@ -553,41 +553,41 @@
       },
       "yExpansionRows": [
         {
-          "y": 208.0,
+          "y": 208,
           "extra": 28
         },
         {
-          "y": 235.0,
+          "y": 235,
           "extra": 28
         },
         {
-          "y": 366.0,
+          "y": 366,
           "extra": 28
         },
         {
-          "y": 393.0,
+          "y": 393,
           "extra": 28
         },
         {
-          "y": 494.0,
+          "y": 494,
           "extra": 28
         },
         {
-          "y": 521.0,
+          "y": 521,
           "extra": 28
         },
         {
-          "y": 635.0,
+          "y": 635,
           "extra": 28
         },
         {
-          "y": 739.0,
+          "y": 739,
           "extra": 28
         }
       ],
       "labels": 15,
-      "originalHeight": 780.0,
-      "outputHeight": 1004.0
+      "originalHeight": 780,
+      "outputHeight": 1004
     },
     {
       "source": "public/diagrams/investigation/leak-investigation-light.svg",
@@ -604,41 +604,41 @@
       },
       "yExpansionRows": [
         {
-          "y": 208.0,
+          "y": 208,
           "extra": 28
         },
         {
-          "y": 235.0,
+          "y": 235,
           "extra": 28
         },
         {
-          "y": 366.0,
+          "y": 366,
           "extra": 28
         },
         {
-          "y": 393.0,
+          "y": 393,
           "extra": 28
         },
         {
-          "y": 494.0,
+          "y": 494,
           "extra": 28
         },
         {
-          "y": 521.0,
+          "y": 521,
           "extra": 28
         },
         {
-          "y": 635.0,
+          "y": 635,
           "extra": 28
         },
         {
-          "y": 739.0,
+          "y": 739,
           "extra": 28
         }
       ],
       "labels": 15,
-      "originalHeight": 780.0,
-      "outputHeight": 1004.0
+      "originalHeight": 780,
+      "outputHeight": 1004
     },
     {
       "source": "public/diagrams/investigation/lock-paths-dark.svg",
@@ -655,25 +655,25 @@
       },
       "yExpansionRows": [
         {
-          "y": 319.0,
+          "y": 319,
           "extra": 28
         },
         {
-          "y": 346.0,
+          "y": 346,
           "extra": 28
         },
         {
-          "y": 443.0,
+          "y": 443,
           "extra": 28
         },
         {
-          "y": 627.0,
+          "y": 627,
           "extra": 28
         }
       ],
       "labels": 15,
-      "originalHeight": 710.0,
-      "outputHeight": 822.0
+      "originalHeight": 710,
+      "outputHeight": 822
     },
     {
       "source": "public/diagrams/investigation/lock-paths-light.svg",
@@ -690,25 +690,25 @@
       },
       "yExpansionRows": [
         {
-          "y": 319.0,
+          "y": 319,
           "extra": 28
         },
         {
-          "y": 346.0,
+          "y": 346,
           "extra": 28
         },
         {
-          "y": 443.0,
+          "y": 443,
           "extra": 28
         },
         {
-          "y": 627.0,
+          "y": 627,
           "extra": 28
         }
       ],
       "labels": 15,
-      "originalHeight": 710.0,
-      "outputHeight": 822.0
+      "originalHeight": 710,
+      "outputHeight": 822
     },
     {
       "source": "public/diagrams/investigation/method-dark.svg",
@@ -725,29 +725,29 @@
       },
       "yExpansionRows": [
         {
-          "y": 195.0,
+          "y": 195,
           "extra": 28
         },
         {
-          "y": 294.0,
+          "y": 294,
           "extra": 28
         },
         {
-          "y": 393.0,
+          "y": 393,
           "extra": 28
         },
         {
-          "y": 591.0,
+          "y": 591,
           "extra": 28
         },
         {
-          "y": 618.0,
+          "y": 618,
           "extra": 28
         }
       ],
       "labels": 8,
-      "originalHeight": 710.0,
-      "outputHeight": 850.0
+      "originalHeight": 710,
+      "outputHeight": 850
     },
     {
       "source": "public/diagrams/investigation/method-light.svg",
@@ -764,29 +764,29 @@
       },
       "yExpansionRows": [
         {
-          "y": 195.0,
+          "y": 195,
           "extra": 28
         },
         {
-          "y": 294.0,
+          "y": 294,
           "extra": 28
         },
         {
-          "y": 393.0,
+          "y": 393,
           "extra": 28
         },
         {
-          "y": 591.0,
+          "y": 591,
           "extra": 28
         },
         {
-          "y": 618.0,
+          "y": 618,
           "extra": 28
         }
       ],
       "labels": 8,
-      "originalHeight": 710.0,
-      "outputHeight": 850.0
+      "originalHeight": 710,
+      "outputHeight": 850
     },
     {
       "source": "public/diagrams/investigation/scope-comparison-dark.svg",
@@ -803,53 +803,53 @@
       },
       "yExpansionRows": [
         {
-          "y": 133.0,
+          "y": 133,
           "extra": 28
         },
         {
-          "y": 160.0,
+          "y": 160,
           "extra": 28
         },
         {
-          "y": 187.0,
+          "y": 187,
           "extra": 28
         },
         {
-          "y": 214.0,
+          "y": 214,
           "extra": 28
         },
         {
-          "y": 316.0,
+          "y": 316,
           "extra": 28
         },
         {
-          "y": 370.0,
+          "y": 370,
           "extra": 28
         },
         {
-          "y": 498.0,
+          "y": 498,
           "extra": 28
         },
         {
-          "y": 525.0,
+          "y": 525,
           "extra": 28
         },
         {
-          "y": 552.0,
+          "y": 552,
           "extra": 28
         },
         {
-          "y": 579.0,
+          "y": 579,
           "extra": 28
         },
         {
-          "y": 660.0,
+          "y": 660,
           "extra": 28
         }
       ],
       "labels": 14,
-      "originalHeight": 720.0,
-      "outputHeight": 1028.0
+      "originalHeight": 720,
+      "outputHeight": 1028
     },
     {
       "source": "public/diagrams/investigation/scope-comparison-light.svg",
@@ -866,53 +866,53 @@
       },
       "yExpansionRows": [
         {
-          "y": 133.0,
+          "y": 133,
           "extra": 28
         },
         {
-          "y": 160.0,
+          "y": 160,
           "extra": 28
         },
         {
-          "y": 187.0,
+          "y": 187,
           "extra": 28
         },
         {
-          "y": 214.0,
+          "y": 214,
           "extra": 28
         },
         {
-          "y": 316.0,
+          "y": 316,
           "extra": 28
         },
         {
-          "y": 370.0,
+          "y": 370,
           "extra": 28
         },
         {
-          "y": 498.0,
+          "y": 498,
           "extra": 28
         },
         {
-          "y": 525.0,
+          "y": 525,
           "extra": 28
         },
         {
-          "y": 552.0,
+          "y": 552,
           "extra": 28
         },
         {
-          "y": 579.0,
+          "y": 579,
           "extra": 28
         },
         {
-          "y": 660.0,
+          "y": 660,
           "extra": 28
         }
       ],
       "labels": 14,
-      "originalHeight": 720.0,
-      "outputHeight": 1028.0
+      "originalHeight": 720,
+      "outputHeight": 1028
     },
     {
       "source": "public/diagrams/investigation/scope-dark.svg",
@@ -929,33 +929,33 @@
       },
       "yExpansionRows": [
         {
-          "y": 203.0,
+          "y": 203,
           "extra": 28
         },
         {
-          "y": 230.0,
+          "y": 230,
           "extra": 28
         },
         {
-          "y": 257.0,
+          "y": 257,
           "extra": 28
         },
         {
-          "y": 413.0,
+          "y": 413,
           "extra": 28
         },
         {
-          "y": 529.0,
+          "y": 529,
           "extra": 28
         },
         {
-          "y": 556.0,
+          "y": 556,
           "extra": 28
         }
       ],
       "labels": 13,
-      "originalHeight": 610.0,
-      "outputHeight": 778.0
+      "originalHeight": 610,
+      "outputHeight": 778
     },
     {
       "source": "public/diagrams/investigation/scope-light.svg",
@@ -972,33 +972,33 @@
       },
       "yExpansionRows": [
         {
-          "y": 203.0,
+          "y": 203,
           "extra": 28
         },
         {
-          "y": 230.0,
+          "y": 230,
           "extra": 28
         },
         {
-          "y": 257.0,
+          "y": 257,
           "extra": 28
         },
         {
-          "y": 413.0,
+          "y": 413,
           "extra": 28
         },
         {
-          "y": 529.0,
+          "y": 529,
           "extra": 28
         },
         {
-          "y": 556.0,
+          "y": 556,
           "extra": 28
         }
       ],
       "labels": 13,
-      "originalHeight": 610.0,
-      "outputHeight": 778.0
+      "originalHeight": 610,
+      "outputHeight": 778
     },
     {
       "source": "public/diagrams/investigation/separate-problems-dark.svg",
@@ -1015,29 +1015,29 @@
       },
       "yExpansionRows": [
         {
-          "y": 340.0,
+          "y": 340,
           "extra": 28
         },
         {
-          "y": 434.0,
+          "y": 434,
           "extra": 28
         },
         {
-          "y": 648.0,
+          "y": 648,
           "extra": 28
         },
         {
-          "y": 742.0,
+          "y": 742,
           "extra": 28
         },
         {
-          "y": 769.0,
+          "y": 769,
           "extra": 28
         }
       ],
       "labels": 12,
-      "originalHeight": 850.0,
-      "outputHeight": 990.0
+      "originalHeight": 850,
+      "outputHeight": 990
     },
     {
       "source": "public/diagrams/investigation/separate-problems-light.svg",
@@ -1054,29 +1054,29 @@
       },
       "yExpansionRows": [
         {
-          "y": 340.0,
+          "y": 340,
           "extra": 28
         },
         {
-          "y": 434.0,
+          "y": 434,
           "extra": 28
         },
         {
-          "y": 648.0,
+          "y": 648,
           "extra": 28
         },
         {
-          "y": 742.0,
+          "y": 742,
           "extra": 28
         },
         {
-          "y": 769.0,
+          "y": 769,
           "extra": 28
         }
       ],
       "labels": 12,
-      "originalHeight": 850.0,
-      "outputHeight": 990.0
+      "originalHeight": 850,
+      "outputHeight": 990
     },
     {
       "source": "public/diagrams/investigation/swimlanes-dark.svg",
@@ -1115,29 +1115,29 @@
       },
       "yExpansionRows": [
         {
-          "y": 160.0,
+          "y": 160,
           "extra": 28
         },
         {
-          "y": 342.0,
+          "y": 342,
           "extra": 28
         },
         {
-          "y": 443.0,
+          "y": 443,
           "extra": 28
         },
         {
-          "y": 470.0,
+          "y": 470,
           "extra": 28
         },
         {
-          "y": 625.0,
+          "y": 625,
           "extra": 28
         }
       ],
       "labels": 14,
-      "originalHeight": 760.0,
-      "outputHeight": 900.0
+      "originalHeight": 760,
+      "outputHeight": 900
     },
     {
       "source": "public/diagrams/investigation/variable-management-light.svg",
@@ -1154,29 +1154,29 @@
       },
       "yExpansionRows": [
         {
-          "y": 160.0,
+          "y": 160,
           "extra": 28
         },
         {
-          "y": 342.0,
+          "y": 342,
           "extra": 28
         },
         {
-          "y": 443.0,
+          "y": 443,
           "extra": 28
         },
         {
-          "y": 470.0,
+          "y": 470,
           "extra": 28
         },
         {
-          "y": 625.0,
+          "y": 625,
           "extra": 28
         }
       ],
       "labels": 14,
-      "originalHeight": 760.0,
-      "outputHeight": 900.0
+      "originalHeight": 760,
+      "outputHeight": 900
     },
     {
       "source": "public/diagrams/investigation/version-diff-dark.svg",
@@ -1193,45 +1193,45 @@
       },
       "yExpansionRows": [
         {
-          "y": 111.0,
+          "y": 111,
           "extra": 28
         },
         {
-          "y": 138.0,
+          "y": 138,
           "extra": 28
         },
         {
-          "y": 165.0,
+          "y": 165,
           "extra": 28
         },
         {
-          "y": 306.0,
+          "y": 306,
           "extra": 28
         },
         {
-          "y": 333.0,
+          "y": 333,
           "extra": 28
         },
         {
-          "y": 463.0,
+          "y": 463,
           "extra": 28
         },
         {
-          "y": 490.0,
+          "y": 490,
           "extra": 28
         },
         {
-          "y": 647.0,
+          "y": 647,
           "extra": 28
         },
         {
-          "y": 765.0,
+          "y": 765,
           "extra": 28
         }
       ],
       "labels": 17,
-      "originalHeight": 800.0,
-      "outputHeight": 1052.0
+      "originalHeight": 800,
+      "outputHeight": 1052
     },
     {
       "source": "public/diagrams/investigation/version-diff-light.svg",
@@ -1248,45 +1248,45 @@
       },
       "yExpansionRows": [
         {
-          "y": 111.0,
+          "y": 111,
           "extra": 28
         },
         {
-          "y": 138.0,
+          "y": 138,
           "extra": 28
         },
         {
-          "y": 165.0,
+          "y": 165,
           "extra": 28
         },
         {
-          "y": 306.0,
+          "y": 306,
           "extra": 28
         },
         {
-          "y": 333.0,
+          "y": 333,
           "extra": 28
         },
         {
-          "y": 463.0,
+          "y": 463,
           "extra": 28
         },
         {
-          "y": 490.0,
+          "y": 490,
           "extra": 28
         },
         {
-          "y": 647.0,
+          "y": 647,
           "extra": 28
         },
         {
-          "y": 765.0,
+          "y": 765,
           "extra": 28
         }
       ],
       "labels": 17,
-      "originalHeight": 800.0,
-      "outputHeight": 1052.0
+      "originalHeight": 800,
+      "outputHeight": 1052
     },
     {
       "source": "public/diagrams/math-phase-four/computation-contract-dark.svg",
@@ -1303,13 +1303,13 @@
       },
       "yExpansionRows": [
         {
-          "y": 448.0,
+          "y": 448,
           "extra": 28
         }
       ],
       "labels": 15,
-      "originalHeight": 640.0,
-      "outputHeight": 668.0
+      "originalHeight": 640,
+      "outputHeight": 668
     },
     {
       "source": "public/diagrams/math-phase-four/computation-contract-light.svg",
@@ -1326,13 +1326,13 @@
       },
       "yExpansionRows": [
         {
-          "y": 448.0,
+          "y": 448,
           "extra": 28
         }
       ],
       "labels": 15,
-      "originalHeight": 640.0,
-      "outputHeight": 668.0
+      "originalHeight": 640,
+      "outputHeight": 668
     },
     {
       "source": "public/diagrams/math-phase-four/interpretation-flow-dark.svg",
@@ -1349,8 +1349,8 @@
       },
       "yExpansionRows": [],
       "labels": 15,
-      "originalHeight": 640.0,
-      "outputHeight": 640.0
+      "originalHeight": 640,
+      "outputHeight": 640
     },
     {
       "source": "public/diagrams/math-phase-four/interpretation-flow-light.svg",
@@ -1367,8 +1367,8 @@
       },
       "yExpansionRows": [],
       "labels": 15,
-      "originalHeight": 640.0,
-      "outputHeight": 640.0
+      "originalHeight": 640,
+      "outputHeight": 640
     },
     {
       "source": "public/diagrams/math-phase-four/patching-comparison-dark.svg",
@@ -1385,17 +1385,17 @@
       },
       "yExpansionRows": [
         {
-          "y": 207.0,
+          "y": 207,
           "extra": 28
         },
         {
-          "y": 239.0,
+          "y": 239,
           "extra": 28
         }
       ],
       "labels": 11,
-      "originalHeight": 596.0,
-      "outputHeight": 652.0
+      "originalHeight": 596,
+      "outputHeight": 652
     },
     {
       "source": "public/diagrams/math-phase-four/patching-comparison-light.svg",
@@ -1412,17 +1412,17 @@
       },
       "yExpansionRows": [
         {
-          "y": 207.0,
+          "y": 207,
           "extra": 28
         },
         {
-          "y": 239.0,
+          "y": 239,
           "extra": 28
         }
       ],
       "labels": 11,
-      "originalHeight": 596.0,
-      "outputHeight": 652.0
+      "originalHeight": 596,
+      "outputHeight": 652
     },
     {
       "source": "public/diagrams/math-phase-four/proof-pipeline-dark.svg",
@@ -1439,8 +1439,8 @@
       },
       "yExpansionRows": [],
       "labels": 15,
-      "originalHeight": 640.0,
-      "outputHeight": 640.0
+      "originalHeight": 640,
+      "outputHeight": 640
     },
     {
       "source": "public/diagrams/math-phase-four/proof-pipeline-light.svg",
@@ -1457,8 +1457,8 @@
       },
       "yExpansionRows": [],
       "labels": 15,
-      "originalHeight": 640.0,
-      "outputHeight": 640.0
+      "originalHeight": 640,
+      "outputHeight": 640
     },
     {
       "source": "public/diagrams/math-phase-four/proof-steps-dark.svg",
@@ -1475,8 +1475,8 @@
       },
       "yExpansionRows": [],
       "labels": 14,
-      "originalHeight": 594.0,
-      "outputHeight": 594.0
+      "originalHeight": 594,
+      "outputHeight": 594
     },
     {
       "source": "public/diagrams/math-phase-four/proof-steps-light.svg",
@@ -1493,8 +1493,8 @@
       },
       "yExpansionRows": [],
       "labels": 14,
-      "originalHeight": 594.0,
-      "outputHeight": 594.0
+      "originalHeight": 594,
+      "outputHeight": 594
     },
     {
       "source": "public/diagrams/math-phase-four/state-composition-dark.svg",
@@ -1511,13 +1511,13 @@
       },
       "yExpansionRows": [
         {
-          "y": 474.0,
+          "y": 474,
           "extra": 28
         }
       ],
       "labels": 10,
-      "originalHeight": 604.0,
-      "outputHeight": 632.0
+      "originalHeight": 604,
+      "outputHeight": 632
     },
     {
       "source": "public/diagrams/math-phase-four/state-composition-light.svg",
@@ -1534,13 +1534,13 @@
       },
       "yExpansionRows": [
         {
-          "y": 474.0,
+          "y": 474,
           "extra": 28
         }
       ],
       "labels": 10,
-      "originalHeight": 604.0,
-      "outputHeight": 632.0
+      "originalHeight": 604,
+      "outputHeight": 632
     },
     {
       "source": "public/diagrams/math-phase-one/attention-dark.svg",
@@ -1557,8 +1557,8 @@
       },
       "yExpansionRows": [],
       "labels": 4,
-      "originalHeight": 433.0,
-      "outputHeight": 433.0
+      "originalHeight": 433,
+      "outputHeight": 433
     },
     {
       "source": "public/diagrams/math-phase-one/attention-light.svg",
@@ -1575,8 +1575,8 @@
       },
       "yExpansionRows": [],
       "labels": 4,
-      "originalHeight": 433.0,
-      "outputHeight": 433.0
+      "originalHeight": 433,
+      "outputHeight": 433
     },
     {
       "source": "public/diagrams/math-phase-one/efficiency-dark.svg",
@@ -1593,8 +1593,8 @@
       },
       "yExpansionRows": [],
       "labels": 4,
-      "originalHeight": 433.0,
-      "outputHeight": 433.0
+      "originalHeight": 433,
+      "outputHeight": 433
     },
     {
       "source": "public/diagrams/math-phase-one/efficiency-light.svg",
@@ -1611,8 +1611,8 @@
       },
       "yExpansionRows": [],
       "labels": 4,
-      "originalHeight": 433.0,
-      "outputHeight": 433.0
+      "originalHeight": 433,
+      "outputHeight": 433
     },
     {
       "source": "public/diagrams/math-phase-one/guardrail-dark.svg",
@@ -1629,17 +1629,17 @@
       },
       "yExpansionRows": [
         {
-          "y": 365.0,
+          "y": 365,
           "extra": 28
         },
         {
-          "y": 453.0,
+          "y": 453,
           "extra": 28
         }
       ],
       "labels": 10,
-      "originalHeight": 480.0,
-      "outputHeight": 536.0
+      "originalHeight": 480,
+      "outputHeight": 536
     },
     {
       "source": "public/diagrams/math-phase-one/guardrail-light.svg",
@@ -1656,17 +1656,17 @@
       },
       "yExpansionRows": [
         {
-          "y": 365.0,
+          "y": 365,
           "extra": 28
         },
         {
-          "y": 453.0,
+          "y": 453,
           "extra": 28
         }
       ],
       "labels": 10,
-      "originalHeight": 480.0,
-      "outputHeight": 536.0
+      "originalHeight": 480,
+      "outputHeight": 536
     },
     {
       "source": "public/diagrams/math-phase-one/loss-dark.svg",
@@ -1683,8 +1683,8 @@
       },
       "yExpansionRows": [],
       "labels": 4,
-      "originalHeight": 433.0,
-      "outputHeight": 433.0
+      "originalHeight": 433,
+      "outputHeight": 433
     },
     {
       "source": "public/diagrams/math-phase-one/loss-light.svg",
@@ -1701,8 +1701,8 @@
       },
       "yExpansionRows": [],
       "labels": 4,
-      "originalHeight": 433.0,
-      "outputHeight": 433.0
+      "originalHeight": 433,
+      "outputHeight": 433
     },
     {
       "source": "public/diagrams/math-phase-one/search-dark.svg",
@@ -1719,8 +1719,8 @@
       },
       "yExpansionRows": [],
       "labels": 4,
-      "originalHeight": 433.0,
-      "outputHeight": 433.0
+      "originalHeight": 433,
+      "outputHeight": 433
     },
     {
       "source": "public/diagrams/math-phase-one/search-light.svg",
@@ -1737,8 +1737,8 @@
       },
       "yExpansionRows": [],
       "labels": 4,
-      "originalHeight": 433.0,
-      "outputHeight": 433.0
+      "originalHeight": 433,
+      "outputHeight": 433
     },
     {
       "source": "public/diagrams/math-phase-one/truth-dark.svg",
@@ -1755,8 +1755,8 @@
       },
       "yExpansionRows": [],
       "labels": 4,
-      "originalHeight": 433.0,
-      "outputHeight": 433.0
+      "originalHeight": 433,
+      "outputHeight": 433
     },
     {
       "source": "public/diagrams/math-phase-one/truth-light.svg",
@@ -1773,8 +1773,8 @@
       },
       "yExpansionRows": [],
       "labels": 4,
-      "originalHeight": 433.0,
-      "outputHeight": 433.0
+      "originalHeight": 433,
+      "outputHeight": 433
     },
     {
       "source": "public/diagrams/math-phase-three/diffusion-generation-dark.svg",
@@ -1791,21 +1791,21 @@
       },
       "yExpansionRows": [
         {
-          "y": 304.0,
+          "y": 304,
           "extra": 28
         },
         {
-          "y": 585.0,
+          "y": 585,
           "extra": 28
         },
         {
-          "y": 635.0,
+          "y": 635,
           "extra": 28
         }
       ],
       "labels": 12,
-      "originalHeight": 650.0,
-      "outputHeight": 734.0
+      "originalHeight": 650,
+      "outputHeight": 734
     },
     {
       "source": "public/diagrams/math-phase-three/diffusion-generation-light.svg",
@@ -1822,21 +1822,21 @@
       },
       "yExpansionRows": [
         {
-          "y": 304.0,
+          "y": 304,
           "extra": 28
         },
         {
-          "y": 585.0,
+          "y": 585,
           "extra": 28
         },
         {
-          "y": 635.0,
+          "y": 635,
           "extra": 28
         }
       ],
       "labels": 12,
-      "originalHeight": 650.0,
-      "outputHeight": 734.0
+      "originalHeight": 650,
+      "outputHeight": 734
     },
     {
       "source": "public/diagrams/math-phase-three/diffusion-mask-dark.svg",
@@ -1853,21 +1853,21 @@
       },
       "yExpansionRows": [
         {
-          "y": 120.0,
-          "extra": 1.0
+          "y": 120,
+          "extra": 1
         },
         {
-          "y": 240.0,
-          "extra": 1.0
+          "y": 240,
+          "extra": 1
         },
         {
-          "y": 360.0,
-          "extra": 1.0
+          "y": 360,
+          "extra": 1
         }
       ],
       "labels": 14,
-      "originalHeight": 408.0,
-      "outputHeight": 411.0
+      "originalHeight": 408,
+      "outputHeight": 411
     },
     {
       "source": "public/diagrams/math-phase-three/diffusion-mask-light.svg",
@@ -1884,21 +1884,21 @@
       },
       "yExpansionRows": [
         {
-          "y": 120.0,
-          "extra": 1.0
+          "y": 120,
+          "extra": 1
         },
         {
-          "y": 240.0,
-          "extra": 1.0
+          "y": 240,
+          "extra": 1
         },
         {
-          "y": 360.0,
-          "extra": 1.0
+          "y": 360,
+          "extra": 1
         }
       ],
       "labels": 14,
-      "originalHeight": 408.0,
-      "outputHeight": 411.0
+      "originalHeight": 408,
+      "outputHeight": 411
     },
     {
       "source": "public/diagrams/math-phase-three/icl-context-dark.svg",
@@ -1915,8 +1915,8 @@
       },
       "yExpansionRows": [],
       "labels": 10,
-      "originalHeight": 605.0,
-      "outputHeight": 605.0
+      "originalHeight": 605,
+      "outputHeight": 605
     },
     {
       "source": "public/diagrams/math-phase-three/icl-context-light.svg",
@@ -1933,8 +1933,8 @@
       },
       "yExpansionRows": [],
       "labels": 10,
-      "originalHeight": 605.0,
-      "outputHeight": 605.0
+      "originalHeight": 605,
+      "outputHeight": 605
     },
     {
       "source": "public/diagrams/math-phase-three/icl-posterior-dark.svg",
@@ -1951,8 +1951,8 @@
       },
       "yExpansionRows": [],
       "labels": 6,
-      "originalHeight": 421.0,
-      "outputHeight": 421.0
+      "originalHeight": 421,
+      "outputHeight": 421
     },
     {
       "source": "public/diagrams/math-phase-three/icl-posterior-light.svg",
@@ -1969,8 +1969,8 @@
       },
       "yExpansionRows": [],
       "labels": 6,
-      "originalHeight": 421.0,
-      "outputHeight": 421.0
+      "originalHeight": 421,
+      "outputHeight": 421
     },
     {
       "source": "public/diagrams/math-phase-three/moe-load-dark.svg",
@@ -1987,8 +1987,8 @@
       },
       "yExpansionRows": [],
       "labels": 10,
-      "originalHeight": 431.0,
-      "outputHeight": 431.0
+      "originalHeight": 431,
+      "outputHeight": 431
     },
     {
       "source": "public/diagrams/math-phase-three/moe-load-light.svg",
@@ -2005,8 +2005,8 @@
       },
       "yExpansionRows": [],
       "labels": 10,
-      "originalHeight": 431.0,
-      "outputHeight": 431.0
+      "originalHeight": 431,
+      "outputHeight": 431
     },
     {
       "source": "public/diagrams/math-phase-three/moe-routing-dark.svg",
@@ -2023,29 +2023,29 @@
       },
       "yExpansionRows": [
         {
-          "y": 135.0,
+          "y": 135,
           "extra": 28
         },
         {
-          "y": 170.0,
+          "y": 170,
           "extra": 28
         },
         {
-          "y": 274.0,
+          "y": 274,
           "extra": 28
         },
         {
-          "y": 315.0,
+          "y": 315,
           "extra": 28
         },
         {
-          "y": 635.0,
+          "y": 635,
           "extra": 28
         }
       ],
       "labels": 11,
-      "originalHeight": 650.0,
-      "outputHeight": 790.0
+      "originalHeight": 650,
+      "outputHeight": 790
     },
     {
       "source": "public/diagrams/math-phase-three/moe-routing-light.svg",
@@ -2062,29 +2062,29 @@
       },
       "yExpansionRows": [
         {
-          "y": 135.0,
+          "y": 135,
           "extra": 28
         },
         {
-          "y": 170.0,
+          "y": 170,
           "extra": 28
         },
         {
-          "y": 274.0,
+          "y": 274,
           "extra": 28
         },
         {
-          "y": 315.0,
+          "y": 315,
           "extra": 28
         },
         {
-          "y": 635.0,
+          "y": 635,
           "extra": 28
         }
       ],
       "labels": 11,
-      "originalHeight": 650.0,
-      "outputHeight": 790.0
+      "originalHeight": 650,
+      "outputHeight": 790
     },
     {
       "source": "public/diagrams/math-phase-three/ssm-memory-dark.svg",
@@ -2101,21 +2101,21 @@
       },
       "yExpansionRows": [
         {
-          "y": 93.0,
-          "extra": 1.0
+          "y": 93,
+          "extra": 1
         },
         {
-          "y": 424.0,
+          "y": 424,
           "extra": 28
         },
         {
-          "y": 485.0,
+          "y": 485,
           "extra": 28
         }
       ],
       "labels": 7,
-      "originalHeight": 500.0,
-      "outputHeight": 557.0
+      "originalHeight": 500,
+      "outputHeight": 557
     },
     {
       "source": "public/diagrams/math-phase-three/ssm-memory-light.svg",
@@ -2132,21 +2132,21 @@
       },
       "yExpansionRows": [
         {
-          "y": 93.0,
-          "extra": 1.0
+          "y": 93,
+          "extra": 1
         },
         {
-          "y": 424.0,
+          "y": 424,
           "extra": 28
         },
         {
-          "y": 485.0,
+          "y": 485,
           "extra": 28
         }
       ],
       "labels": 7,
-      "originalHeight": 500.0,
-      "outputHeight": 557.0
+      "originalHeight": 500,
+      "outputHeight": 557
     },
     {
       "source": "public/diagrams/math-phase-three/ssm-structure-dark.svg",
@@ -2163,21 +2163,21 @@
       },
       "yExpansionRows": [
         {
-          "y": 135.0,
+          "y": 135,
           "extra": 28
         },
         {
-          "y": 170.0,
+          "y": 170,
           "extra": 28
         },
         {
-          "y": 345.0,
+          "y": 345,
           "extra": 28
         }
       ],
       "labels": 11,
-      "originalHeight": 608.0,
-      "outputHeight": 692.0
+      "originalHeight": 608,
+      "outputHeight": 692
     },
     {
       "source": "public/diagrams/math-phase-three/ssm-structure-light.svg",
@@ -2194,21 +2194,21 @@
       },
       "yExpansionRows": [
         {
-          "y": 135.0,
+          "y": 135,
           "extra": 28
         },
         {
-          "y": 170.0,
+          "y": 170,
           "extra": 28
         },
         {
-          "y": 345.0,
+          "y": 345,
           "extra": 28
         }
       ],
       "labels": 11,
-      "originalHeight": 608.0,
-      "outputHeight": 692.0
+      "originalHeight": 608,
+      "outputHeight": 692
     },
     {
       "source": "public/diagrams/math-phase-two/policy-clip-dark.svg",
@@ -2225,8 +2225,8 @@
       },
       "yExpansionRows": [],
       "labels": 11,
-      "originalHeight": 520.0,
-      "outputHeight": 520.0
+      "originalHeight": 520,
+      "outputHeight": 520
     },
     {
       "source": "public/diagrams/math-phase-two/policy-clip-light.svg",
@@ -2243,8 +2243,8 @@
       },
       "yExpansionRows": [],
       "labels": 11,
-      "originalHeight": 520.0,
-      "outputHeight": 520.0
+      "originalHeight": 520,
+      "outputHeight": 520
     },
     {
       "source": "public/diagrams/math-phase-two/policy-dark.svg",
@@ -2261,13 +2261,13 @@
       },
       "yExpansionRows": [
         {
-          "y": 288.0,
+          "y": 288,
           "extra": 28
         }
       ],
       "labels": 6,
-      "originalHeight": 560.0,
-      "outputHeight": 588.0
+      "originalHeight": 560,
+      "outputHeight": 588
     },
     {
       "source": "public/diagrams/math-phase-two/policy-light.svg",
@@ -2284,13 +2284,13 @@
       },
       "yExpansionRows": [
         {
-          "y": 288.0,
+          "y": 288,
           "extra": 28
         }
       ],
       "labels": 6,
-      "originalHeight": 560.0,
-      "outputHeight": 588.0
+      "originalHeight": 560,
+      "outputHeight": 588
     },
     {
       "source": "public/diagrams/math-phase-two/preference-dark.svg",
@@ -2307,17 +2307,17 @@
       },
       "yExpansionRows": [
         {
-          "y": 103.0,
+          "y": 103,
           "extra": 28
         },
         {
-          "y": 625.0,
+          "y": 625,
           "extra": 28
         }
       ],
       "labels": 14,
-      "originalHeight": 650.0,
-      "outputHeight": 706.0
+      "originalHeight": 650,
+      "outputHeight": 706
     },
     {
       "source": "public/diagrams/math-phase-two/preference-light.svg",
@@ -2334,17 +2334,17 @@
       },
       "yExpansionRows": [
         {
-          "y": 103.0,
+          "y": 103,
           "extra": 28
         },
         {
-          "y": 625.0,
+          "y": 625,
           "extra": 28
         }
       ],
       "labels": 14,
-      "originalHeight": 650.0,
-      "outputHeight": 706.0
+      "originalHeight": 650,
+      "outputHeight": 706
     },
     {
       "source": "public/diagrams/math-phase-two/rlvr-dark.svg",
@@ -2361,8 +2361,8 @@
       },
       "yExpansionRows": [],
       "labels": 7,
-      "originalHeight": 650.0,
-      "outputHeight": 650.0
+      "originalHeight": 650,
+      "outputHeight": 650
     },
     {
       "source": "public/diagrams/math-phase-two/rlvr-light.svg",
@@ -2379,8 +2379,8 @@
       },
       "yExpansionRows": [],
       "labels": 7,
-      "originalHeight": 650.0,
-      "outputHeight": 650.0
+      "originalHeight": 650,
+      "outputHeight": 650
     },
     {
       "source": "public/diagrams/math-phase-two/scaling-dark.svg",
@@ -2397,33 +2397,33 @@
       },
       "yExpansionRows": [
         {
-          "y": 32.0,
+          "y": 32,
           "extra": 28
         },
         {
-          "y": 386.0,
-          "extra": 3.0
+          "y": 386,
+          "extra": 3
         },
         {
-          "y": 477.0,
-          "extra": 3.0
+          "y": 477,
+          "extra": 3
         },
         {
-          "y": 531.0,
-          "extra": 22.0
+          "y": 531,
+          "extra": 22
         },
         {
-          "y": 500.0,
-          "extra": 22.0
+          "y": 500,
+          "extra": 22
         },
         {
-          "y": 535.0,
+          "y": 535,
           "extra": 28
         }
       ],
       "labels": 13,
-      "originalHeight": 570.0,
-      "outputHeight": 676.0
+      "originalHeight": 570,
+      "outputHeight": 676
     },
     {
       "source": "public/diagrams/math-phase-two/scaling-light.svg",
@@ -2440,33 +2440,33 @@
       },
       "yExpansionRows": [
         {
-          "y": 32.0,
+          "y": 32,
           "extra": 28
         },
         {
-          "y": 386.0,
-          "extra": 3.0
+          "y": 386,
+          "extra": 3
         },
         {
-          "y": 477.0,
-          "extra": 3.0
+          "y": 477,
+          "extra": 3
         },
         {
-          "y": 531.0,
-          "extra": 22.0
+          "y": 531,
+          "extra": 22
         },
         {
-          "y": 500.0,
-          "extra": 22.0
+          "y": 500,
+          "extra": 22
         },
         {
-          "y": 535.0,
+          "y": 535,
           "extra": 28
         }
       ],
       "labels": 13,
-      "originalHeight": 570.0,
-      "outputHeight": 676.0
+      "originalHeight": 570,
+      "outputHeight": 676
     },
     {
       "source": "public/diagrams/math-phase-two/speculation-dark.svg",
@@ -2483,21 +2483,21 @@
       },
       "yExpansionRows": [
         {
-          "y": 235.0,
+          "y": 235,
           "extra": 28
         },
         {
-          "y": 366.0,
+          "y": 366,
           "extra": 28
         },
         {
-          "y": 625.0,
+          "y": 625,
           "extra": 28
         }
       ],
       "labels": 12,
-      "originalHeight": 650.0,
-      "outputHeight": 734.0
+      "originalHeight": 650,
+      "outputHeight": 734
     },
     {
       "source": "public/diagrams/math-phase-two/speculation-light.svg",
@@ -2514,21 +2514,21 @@
       },
       "yExpansionRows": [
         {
-          "y": 235.0,
+          "y": 235,
           "extra": 28
         },
         {
-          "y": 366.0,
+          "y": 366,
           "extra": 28
         },
         {
-          "y": 625.0,
+          "y": 625,
           "extra": 28
         }
       ],
       "labels": 12,
-      "originalHeight": 650.0,
-      "outputHeight": 734.0
+      "originalHeight": 650,
+      "outputHeight": 734
     },
     {
       "source": "public/diagrams/spec-reference/architecture-dark.svg",
@@ -2545,21 +2545,21 @@
       },
       "yExpansionRows": [
         {
-          "y": 432.0,
+          "y": 432,
           "extra": 28
         },
         {
-          "y": 531.0,
+          "y": 531,
           "extra": 28
         },
         {
-          "y": 810.0,
+          "y": 810,
           "extra": 28
         }
       ],
       "labels": 16,
-      "originalHeight": 840.0,
-      "outputHeight": 924.0
+      "originalHeight": 840,
+      "outputHeight": 924
     },
     {
       "source": "public/diagrams/spec-reference/architecture-light.svg",
@@ -2576,21 +2576,21 @@
       },
       "yExpansionRows": [
         {
-          "y": 432.0,
+          "y": 432,
           "extra": 28
         },
         {
-          "y": 531.0,
+          "y": 531,
           "extra": 28
         },
         {
-          "y": 810.0,
+          "y": 810,
           "extra": 28
         }
       ],
       "labels": 16,
-      "originalHeight": 840.0,
-      "outputHeight": 924.0
+      "originalHeight": 840,
+      "outputHeight": 924
     },
     {
       "source": "public/diagrams/spec-reference/comparison-dark.svg",
@@ -2607,53 +2607,53 @@
       },
       "yExpansionRows": [
         {
-          "y": 149.0,
-          "extra": 21.0
+          "y": 149,
+          "extra": 21
         },
         {
-          "y": 165.0,
-          "extra": 11.0
+          "y": 165,
+          "extra": 11
         },
         {
-          "y": 154.0,
-          "extra": 15.0
+          "y": 154,
+          "extra": 15
         },
         {
-          "y": 180.0,
-          "extra": 53.0
+          "y": 180,
+          "extra": 53
         },
         {
-          "y": 242.0,
+          "y": 242,
           "extra": 28
         },
         {
-          "y": 389.0,
-          "extra": 21.0
+          "y": 389,
+          "extra": 21
         },
         {
-          "y": 405.0,
-          "extra": 10.0
+          "y": 405,
+          "extra": 10
         },
         {
-          "y": 394.0,
-          "extra": 43.0
+          "y": 394,
+          "extra": 43
         },
         {
-          "y": 510.0,
-          "extra": 24.0
+          "y": 510,
+          "extra": 24
         },
         {
-          "y": 765.0,
+          "y": 765,
           "extra": 28
         },
         {
-          "y": 839.0,
-          "extra": 21.0
+          "y": 839,
+          "extra": 21
         }
       ],
       "labels": 24,
-      "originalHeight": 930.0,
-      "outputHeight": 1205.0
+      "originalHeight": 930,
+      "outputHeight": 1205
     },
     {
       "source": "public/diagrams/spec-reference/comparison-light.svg",
@@ -2670,53 +2670,53 @@
       },
       "yExpansionRows": [
         {
-          "y": 149.0,
-          "extra": 21.0
+          "y": 149,
+          "extra": 21
         },
         {
-          "y": 165.0,
-          "extra": 11.0
+          "y": 165,
+          "extra": 11
         },
         {
-          "y": 154.0,
-          "extra": 15.0
+          "y": 154,
+          "extra": 15
         },
         {
-          "y": 180.0,
-          "extra": 53.0
+          "y": 180,
+          "extra": 53
         },
         {
-          "y": 242.0,
+          "y": 242,
           "extra": 28
         },
         {
-          "y": 389.0,
-          "extra": 21.0
+          "y": 389,
+          "extra": 21
         },
         {
-          "y": 405.0,
-          "extra": 10.0
+          "y": 405,
+          "extra": 10
         },
         {
-          "y": 394.0,
-          "extra": 43.0
+          "y": 394,
+          "extra": 43
         },
         {
-          "y": 510.0,
-          "extra": 24.0
+          "y": 510,
+          "extra": 24
         },
         {
-          "y": 765.0,
+          "y": 765,
           "extra": 28
         },
         {
-          "y": 839.0,
-          "extra": 21.0
+          "y": 839,
+          "extra": 21
         }
       ],
       "labels": 24,
-      "originalHeight": 930.0,
-      "outputHeight": 1205.0
+      "originalHeight": 930,
+      "outputHeight": 1205
     }
   ],
   "unresolved": []

@@ -1,0 +1,10 @@
+*.log
+articles.json
+validation.json
+browser.json
+source-verification.json
+source-review-state.json
+screenshots/
+figure-screenshots/
+bookmark-preservation.json
+analytics-state.txt

@@ -10,7 +10,7 @@ status: "published"
 public: true
 lifecycle: "active"
 published_at: "2026-11-28"
-last_updated: "2026-11-28"
+last_updated: "2026-12-09"
 entry_points: ["ai"]
 tags: ["個人開発", "システム方式設計", "運用設計"]
 series: "asset-management-app-a-architecture"
@@ -24,9 +24,9 @@ AIと人間に、それぞれの評価に適した成果物を渡すことで、
 
 ## レビュー担当ごとに、評価する成果物を変える
 
-Codexは実装結果、変更差分、テスト結果等をZIP形式にまとめる。ChatGPTはレビューZIPで要求との整合性、設計、実装内容、品質、検証結果を確認し、必要に応じて修正指示を作成する。
+実装担当AIは実装結果、変更差分、テスト結果等をZIP形式にまとめる。ChatGPTはレビューZIPで要求との整合性、設計、実装内容、品質、検証結果を確認し、必要に応じて修正指示を作成する。
 
-修正が必要な場合はCodexが再実装・再検証し、その結果を再びレビューへ渡す。実装した内容と検証した結果を対応付けて確認できることを重視した。
+修正が必要な場合は実装担当AIが再実装・再検証し、その結果を再びレビューへ渡す。実装した内容と検証した結果を対応付けて確認できることを重視した。
 
 ## 人間レビューでは動作するシステムを使う
 
@@ -35,8 +35,8 @@ Codexは実装結果、変更差分、テスト結果等をZIP形式にまとめ
 AIには実装と検証の証跡を、人間には操作できるシステムを提供する。異なる役割に同じ確認作業を要求するより、それぞれが評価する内容に適した成果物を用意した。
 
 <figure class="diagram diagram-static">
-  <img class="diagram-light" src="/diagrams/asset-management-app-a-architecture/development-cycle-light.svg" alt="人間の課題発見・改善要求から、ChatGPTの要求整理・実装指示、Codexの実装・テストへ進む。左列のAIレビューはレビューZIP、右列の人間レビューはステージングを評価し、結果を統合する。人間の最終承認後に本番反映・実利用へ進む。修正時は実装工程へ戻る" width="440" height="1035" loading="lazy" />
-  <img class="diagram-dark" src="/diagrams/asset-management-app-a-architecture/development-cycle-dark.svg" alt="人間の課題発見・改善要求から、ChatGPTの要求整理・実装指示、Codexの実装・テストへ進む。左列のAIレビューはレビューZIP、右列の人間レビューはステージングを評価し、結果を統合する。人間の最終承認後に本番反映・実利用へ進む。修正時は実装工程へ戻る" width="440" height="1035" loading="lazy" />
+  <img class="diagram-light" src="/diagrams/asset-management-app-a-architecture/development-cycle-light.svg" alt="人間の課題発見・改善要求から、ChatGPTの要求整理・実装指示、実装担当AIの実装・テストへ進む。左列のAIレビューはレビューZIP、右列の人間レビューはステージングを評価し、結果を統合する。人間の最終承認後に本番反映・実利用へ進む。修正時は実装工程へ戻る" width="440" height="1035" loading="lazy" />
+  <img class="diagram-dark" src="/diagrams/asset-management-app-a-architecture/development-cycle-dark.svg" alt="人間の課題発見・改善要求から、ChatGPTの要求整理・実装指示、実装担当AIの実装・テストへ進む。左列のAIレビューはレビューZIP、右列の人間レビューはステージングを評価し、結果を統合する。人間の最終承認後に本番反映・実利用へ進む。修正時は実装工程へ戻る" width="440" height="1035" loading="lazy" />
   <figcaption>レビューを含む開発サイクル。確認対象の異なる二つのレビュー結果を一つに統合する。戻り経路は下部の注記にまとめている。</figcaption>
 </figure>
 
