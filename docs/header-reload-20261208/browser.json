@@ -1,0 +1,162 @@
+{
+  "rows": [
+    {
+      "width": 1440,
+      "theme": "light",
+      "box": {
+        "x": 1367.203125,
+        "y": 13.796875,
+        "width": 44,
+        "height": 44
+      },
+      "brand": {
+        "x": 28.796875,
+        "y": 0,
+        "width": 308.765625,
+        "height": 71.59375
+      },
+      "menu": null,
+      "keyboardReload": true,
+      "urlPreserved": true,
+      "storagePreserved": true,
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "box": {
+        "x": 1367.203125,
+        "y": 13.796875,
+        "width": 44,
+        "height": 44
+      },
+      "brand": {
+        "x": 28.796875,
+        "y": 0,
+        "width": 308.765625,
+        "height": 71.59375
+      },
+      "menu": null,
+      "keyboardReload": true,
+      "urlPreserved": true,
+      "storagePreserved": true,
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "box": {
+        "x": 278,
+        "y": 8,
+        "width": 44,
+        "height": 44
+      },
+      "brand": {
+        "x": 16,
+        "y": 8,
+        "width": 184.859375,
+        "height": 44
+      },
+      "menu": {
+        "x": 330,
+        "y": 8,
+        "width": 44,
+        "height": 44
+      },
+      "keyboardReload": true,
+      "urlPreserved": true,
+      "storagePreserved": true,
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "box": {
+        "x": 278,
+        "y": 8,
+        "width": 44,
+        "height": 44
+      },
+      "brand": {
+        "x": 16,
+        "y": 8,
+        "width": 184.859375,
+        "height": 44
+      },
+      "menu": {
+        "x": 330,
+        "y": 8,
+        "width": 44,
+        "height": 44
+      },
+      "keyboardReload": true,
+      "urlPreserved": true,
+      "storagePreserved": true,
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "width": 320,
+      "theme": "light",
+      "box": {
+        "x": 208,
+        "y": 8,
+        "width": 44,
+        "height": 44
+      },
+      "brand": {
+        "x": 16,
+        "y": 8,
+        "width": 133.90625,
+        "height": 44
+      },
+      "menu": {
+        "x": 260,
+        "y": 8,
+        "width": 44,
+        "height": 44
+      },
+      "keyboardReload": true,
+      "urlPreserved": true,
+      "storagePreserved": true,
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "width": 320,
+      "theme": "dark",
+      "box": {
+        "x": 208,
+        "y": 8,
+        "width": 44,
+        "height": 44
+      },
+      "brand": {
+        "x": 16,
+        "y": 8,
+        "width": 133.90625,
+        "height": 44
+      },
+      "menu": {
+        "x": 260,
+        "y": 8,
+        "width": 44,
+        "height": 44
+      },
+      "keyboardReload": true,
+      "urlPreserved": true,
+      "storagePreserved": true,
+      "overflow": false,
+      "errors": []
+    }
+  ],
+  "method": "Edge viewport emulation; not physical devices; analytics blocked before navigation",
+  "staging": {
+    "url": "https://nullcontroller.tail8bbb3b.ts.net:8451/reviews/header-reload-20261208-r1/cases/",
+    "status": 200
+  },
+  "status": "passed"
+}

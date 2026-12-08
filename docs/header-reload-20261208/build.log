@@ -1,0 +1,263 @@
+
+> build
+> node scripts/verify-content-ids.mjs && astro build && node scripts/generate-compatibility.mjs && pagefind --site dist && node scripts/verify-links.mjs && node scripts/verify-index.mjs && node scripts/verify-content-lifecycle.mjs && node scripts/verify-navigation.mjs && node scripts/verify-public-site.mjs && node scripts/verify-brand-assets.mjs && npm run accessibility:check && npm run performance:check && npm run seo:check && node scripts/verify-analytics.mjs && node scripts/verify-last-updated.mjs && node scripts/verify-toc.mjs && node scripts/verify-breadcrumbs.mjs && node scripts/verify-design-studies-build.mjs && node scripts/verify-prose-layout.mjs dist && node scripts/verify-design-areas.mjs && node scripts/verify-domain-classification.mjs && node scripts/verify-reader-sitemap.mjs && node scripts/verify-bookmarks-build.mjs && node scripts/verify-pwa.mjs && node scripts/verify-reference-search.mjs && node scripts/verify-client-id.mjs
+
+Content ID guard: 173 current identities; 171 ever-public identities protected; 17 historical deleted identities reserved; no duplicate, rename or reuse.
+20:56:35 [content] Syncing content
+20:56:35 [content] Synced content
+20:56:35 [types] Generated 1.16s
+20:56:35 [build] output: "static"
+20:56:35 [build] mode: "static"
+20:56:35 [build] directory: D:\99.Codexdata\.codex\worktrees\rosarium-header-reload-20261208\Rosarium\dist\
+20:56:35 [build] Collecting build info...
+20:56:35 [build] ✓ Completed in 1.21s.
+20:56:36 [build] Building static entrypoints...
+20:56:37 [vite] ✓ built in 971ms
+20:56:37 [vite] ✓ built in 319ms
+20:56:37 [build] Rearranging server assets...
+
+ generating static routes
+20:56:37   ├─ /404.html (+43ms)
+20:56:37   ├─ /about/index.html (+30ms)
+20:56:38   ├─ /ai/index.html (+29ms)
+20:56:38   ├─ /bookmarks.json (+7ms)
+20:56:38   ├─ /career/index.html (+33ms)
+20:56:38   ├─ /cases/index.html (+20ms)
+20:56:38   ├─ /dx/index.html (+15ms)
+20:56:38   ├─ /feed.json (+10ms)
+20:56:38   ├─ /feed.xml (+8ms)
+20:56:38   ├─ /garden-notes/index.html (+108ms)
+20:56:38   ├─ /llms.txt (+4ms)
+20:56:38   ├─ /opensearch.xml (+3ms)
+20:56:38   ├─ /planning/index.html (+95ms)
+20:56:38   ├─ /reference/index.html (+14ms)
+20:56:38   ├─ /retired/index.html (+26ms)
+20:56:38   ├─ /robots.txt (+3ms)
+20:56:38   ├─ /rss.xml (+7ms)
+20:56:38   ├─ /site.webmanifest (+3ms)
+20:56:38   ├─ /sitemap/index.html (+19ms)
+20:56:38   ├─ /sitemap.xml (+6ms)
+20:56:38   ├─ /system-design/index.html (+23ms)
+20:56:38   ├─ /tools/client-id/index.html (+11ms)
+20:56:38   ├─ /index.html (+17ms)
+20:56:38   ├─ /architecture/change-and-reevaluation/index.html (+114ms)
+20:56:38   ├─ /architecture/cost-latency-routing/index.html (+82ms)
+20:56:38   ├─ /architecture/prompts-as-interfaces/index.html (+144ms)
+20:56:38   ├─ /architecture/reference-architecture/index.html (+71ms)
+20:56:38   ├─ /architecture/requirements-to-system-method/index.html (+17ms)
+20:56:38   ├─ /architecture/security-threat-modeling/index.html (+19ms)
+20:56:38   ├─ /cases/ai-technical-investigation/index.html (+18ms)
+20:56:38   ├─ /cases/ai-technical-investigation/background/index.html (+17ms)
+20:56:38   ├─ /cases/ai-technical-investigation/crash-resolution/index.html (+15ms)
+20:56:38   ├─ /cases/ai-technical-investigation/findings-and-evaluation/index.html (+11ms)
+20:56:38   ├─ /cases/ai-technical-investigation/initial-investigation/index.html (+17ms)
+20:56:38   ├─ /cases/ai-technical-investigation/investigation-input/index.html (+24ms)
+20:56:39   ├─ /cases/ai-technical-investigation/investigation-scope/index.html (+14ms)
+20:56:39   ├─ /cases/ai-technical-investigation/memory-leak-investigation/index.html (+19ms)
+20:56:39   ├─ /cases/ai-technical-investigation/reusable-method/index.html (+15ms)
+20:56:39   ├─ /cases/ai-technical-investigation/shared-library-investigation/index.html (+16ms)
+20:56:39   ├─ /cases/asset-management-app-a-architecture/index.html (+14ms)
+20:56:39   ├─ /cases/asset-management-app-a-architecture/architecture/index.html (+15ms)
+20:56:39   ├─ /cases/asset-management-app-a-architecture/backup-and-recovery/index.html (+13ms)
+20:56:39   ├─ /cases/asset-management-app-a-architecture/cashflow-and-input/index.html (+13ms)
+20:56:39   ├─ /cases/asset-management-app-a-architecture/development-management/index.html (+17ms)
+20:56:39   ├─ /cases/asset-management-app-a-architecture/market-data/index.html (+11ms)
+20:56:39   ├─ /cases/asset-management-app-a-architecture/requirements/index.html (+20ms)
+20:56:39   ├─ /cases/asset-management-app-a-architecture/review-and-quality/index.html (+14ms)
+20:56:39   ├─ /cases/customer-support-ai-dx/index.html (+17ms)
+20:56:39   ├─ /cases/customer-support-ai-dx/customer-experience/index.html (+13ms)
+20:56:39   ├─ /cases/customer-support-ai-dx/design-principles/index.html (+19ms)
+20:56:39   ├─ /cases/customer-support-ai-dx/executive-summary/index.html (+18ms)
+20:56:39   ├─ /cases/customer-support-ai-dx/human-handoff/index.html (+17ms)
+20:56:39   ├─ /cases/customer-support-ai-dx/knowledge-design/index.html (+22ms)
+20:56:39   ├─ /cases/customer-support-ai-dx/poc-effect-evaluation/index.html (+24ms)
+20:56:39   ├─ /cases/customer-support-ai-dx/poc-evaluation/index.html (+14ms)
+20:56:39   ├─ /cases/customer-support-ai-dx/poc-metadata-improvement/index.html (+20ms)
+20:56:39   ├─ /cases/customer-support-ai-dx/responsibility-boundary/index.html (+22ms)
+20:56:39   ├─ /cases/customer-support-ai-dx/stopping-conditions/index.html (+27ms)
+20:56:39   ├─ /cases/customer-support-ai-dx/why-ai/index.html (+20ms)
+20:56:39   ├─ /cases/design-studies/data-migration/index.html (+29ms)
+20:56:39   ├─ /cases/design-studies/document-lifecycle/index.html (+24ms)
+20:56:39   ├─ /cases/design-studies/inquiry-analysis/index.html (+17ms)
+20:56:39   ├─ /cases/design-studies/metadata-batch/index.html (+33ms)
+20:56:39   ├─ /cases/design-studies/qualification-testing/index.html (+24ms)
+20:56:39   ├─ /cases/design-studies/rag-security/index.html (+22ms)
+20:56:39   ├─ /cases/specification-debt-review/index.html (+61ms)
+20:56:39   ├─ /cases/system-understanding/index.html (+33ms)
+20:56:39   ├─ /cases/system-understanding/connecting-ui-and-internals/index.html (+21ms)
+20:56:39   ├─ /cases/system-understanding/human-and-ai-knowledge/index.html (+19ms)
+20:56:39   ├─ /cases/system-understanding/project-structure/index.html (+15ms)
+20:56:39   ├─ /cases/system-understanding/qa-case-study/index.html (+11ms)
+20:56:39   ├─ /cases/system-understanding/qa-case-study-revisited/index.html (+18ms)
+20:56:39   ├─ /cases/system-understanding/qa-evaluation/index.html (+13ms)
+20:56:39   ├─ /cases/system-understanding/qa-operations/index.html (+10ms)
+20:56:39   ├─ /cases/system-understanding/rag-implementation/index.html (+13ms)
+20:56:39   ├─ /cases/system-understanding/rag-improvement/index.html (+9ms)
+20:56:39   ├─ /cases/system-understanding/recovering-code-structure/index.html (+12ms)
+20:56:39   ├─ /cases/system-understanding/system-understanding-problems/index.html (+10ms)
+20:56:39   ├─ /cases/system-understanding/visualizing-process-flows/index.html (+16ms)
+20:56:39   ├─ /cases/three-ai-maintenance/index.html (+21ms)
+20:56:39   ├─ /cases/three-ai-maintenance/code-generation-and-unit-tests/index.html (+19ms)
+20:56:39   ├─ /cases/three-ai-maintenance/cryptography-and-failure-modes/index.html (+32ms)
+20:56:39   ├─ /cases/three-ai-maintenance/implementation-design/index.html (+25ms)
+20:56:39   ├─ /cases/three-ai-maintenance/results-and-reflections/index.html (+25ms)
+20:56:39   ├─ /cases/three-ai-maintenance/reviewable-specifications/index.html (+18ms)
+20:56:39   ├─ /cases/three-ai-maintenance/sharing-current-specifications/index.html (+16ms)
+20:56:39   ├─ /cases/three-ai-maintenance/structuring-failure-handling/index.html (+13ms)
+20:56:40   ├─ /essays/ai-adoption-success-and-value/index.html (+21ms)
+20:56:40   ├─ /essays/ai-capability-and-organization/index.html (+19ms)
+20:56:40   ├─ /essays/ai-career-market/index.html (+14ms)
+20:56:40   ├─ /essays/ai-case-sharing-and-judgment/index.html (+15ms)
+20:56:40   ├─ /essays/ai-essence/index.html (+15ms)
+20:56:40   ├─ /essays/ai-intellectual-collaboration/index.html (+14ms)
+20:56:40   ├─ /essays/ai-investment-strategy/index.html (+16ms)
+20:56:40   ├─ /essays/ai-investment-strategy/business-analysis/index.html (+13ms)
+20:56:40   ├─ /essays/ai-investment-strategy/conclusion/index.html (+11ms)
+20:56:40   ├─ /essays/ai-investment-strategy/delegation-and-responsibility/index.html (+15ms)
+20:56:40   ├─ /essays/ai-investment-strategy/fde-and-capabilities/index.html (+18ms)
+20:56:40   ├─ /essays/ai-investment-strategy/governance-and-risks/index.html (+16ms)
+20:56:40   ├─ /essays/ai-investment-strategy/investment-lifetime/index.html (+27ms)
+20:56:40   ├─ /essays/ai-investment-strategy/knowledge-and-context/index.html (+17ms)
+20:56:40   ├─ /essays/ai-investment-strategy/learning-and-inheritance/index.html (+13ms)
+20:56:40   ├─ /essays/ai-investment-strategy/organization-models/index.html (+15ms)
+20:56:40   ├─ /essays/ai-investment-strategy/references/index.html (+13ms)
+20:56:40   ├─ /essays/ai-investment-strategy/resource-allocation/index.html (+12ms)
+20:56:40   ├─ /essays/ai-investment-strategy/to-be-and-requirements/index.html (+17ms)
+20:56:40   ├─ /essays/ai-investment-strategy/validation-and-outcomes/index.html (+13ms)
+20:56:40   ├─ /essays/ai-operation-management-improvement/index.html (+12ms)
+20:56:40   ├─ /essays/ai-roles-beyond-fde/index.html (+25ms)
+20:56:40   ├─ /essays/ai-verification-cost-and-learning/index.html (+24ms)
+20:56:40   ├─ /essays/dx-and-value/index.html (+17ms)
+20:56:40   ├─ /essays/from-ai-efficiency-to-value/index.html (+18ms)
+20:56:40   ├─ /essays/it-strategy-and-not-building/index.html (+18ms)
+20:56:40   ├─ /essays/legacy-change-and-retirement/index.html (+22ms)
+20:56:40   ├─ /essays/model-competition-and-ecosystems/index.html (+23ms)
+20:56:40   ├─ /essays/rethink-work-before-ai/index.html (+13ms)
+20:56:40   ├─ /essays/trust-in-ai-generated-content/index.html (+14ms)
+20:56:40   ├─ /evaluation-hitl/code-evaluation-acceptance/index.html (+250ms)
+20:56:40   ├─ /evaluation-hitl/human-review-capability/index.html (+14ms)
+20:56:40   ├─ /evaluation-hitl/qa-evaluation/index.html (+112ms)
+20:56:40   ├─ /evaluation-hitl/responsibility-and-hitl/index.html (+155ms)
+20:56:41   ├─ /foundations/ai-business-design/index.html (+24ms)
+20:56:41   ├─ /foundations/ai-business-design/asking-versus-delegating/index.html (+31ms)
+20:56:41   ├─ /foundations/ai-business-design/delegation-and-responsibility/index.html (+31ms)
+20:56:41   ├─ /foundations/ai-business-design/evaluating-business-efficiency/index.html (+97ms)
+20:56:41   ├─ /foundations/ai-business-design/explainable-delegation/index.html (+29ms)
+20:56:41   ├─ /foundations/ai-business-design/human-judgment-capability/index.html (+25ms)
+20:56:41   ├─ /foundations/answer-scope/index.html (+65ms)
+20:56:41   ├─ /foundations/applicability-and-delegation/index.html (+25ms)
+20:56:41   ├─ /foundations/attention-information-flow/index.html (+193ms)
+20:56:41   ├─ /foundations/compute-optimal-scaling/index.html (+126ms)
+20:56:41   ├─ /foundations/conditional-probability/index.html (+247ms)
+20:56:41   ├─ /foundations/diffusion-language-models/index.html (+225ms)
+20:56:42   ├─ /foundations/guardrail-models/index.html (+201ms)
+20:56:42   ├─ /foundations/hallucination-mechanisms/index.html (+77ms)
+20:56:42   ├─ /foundations/in-context-learning/index.html (+126ms)
+20:56:42   ├─ /foundations/language-model-loss/index.html (+146ms)
+20:56:42   ├─ /foundations/layered-hallucination-controls/index.html (+77ms)
+20:56:42   ├─ /foundations/llm-as-probabilistic-model/index.html (+14ms)
+20:56:42   ├─ /foundations/mechanistic-interpretability/index.html (+105ms)
+20:56:42   ├─ /foundations/mixture-of-experts/index.html (+176ms)
+20:56:43   ├─ /foundations/neural-symbolic-proof/index.html (+105ms)
+20:56:43   ├─ /foundations/policy-gradient-learning/index.html (+244ms)
+20:56:43   ├─ /foundations/preference-learning-dpo/index.html (+141ms)
+20:56:43   ├─ /foundations/speculative-decoding/index.html (+110ms)
+20:56:43   ├─ /foundations/state-space-sequence-models/index.html (+159ms)
+20:56:43   ├─ /foundations/test-time-compute-allocation/index.html (+62ms)
+20:56:43   ├─ /foundations/transformer-computational-limits/index.html (+88ms)
+20:56:43   ├─ /foundations/verifiable-reward-reasoning/index.html (+148ms)
+20:56:44   ├─ /knowledge-context/context-before-model-performance/index.html (+44ms)
+20:56:44   ├─ /knowledge-context/human-and-ai-documentation/index.html (+87ms)
+20:56:44   ├─ /knowledge-context/prompt-failure-modes/index.html (+85ms)
+20:56:44   ├─ /knowledge-context/prompt-structure/index.html (+118ms)
+20:56:44   ├─ /knowledge-context/qa-behavior-constraints/index.html (+107ms)
+20:56:44   ├─ /knowledge-context/qa-operations/index.html (+29ms)
+20:56:44   ├─ /practices/adoption-governance/index.html (+27ms)
+20:56:44   ├─ /reference/evaluation-metrics/index.html (+38ms)
+20:56:44   ├─ /reference/glossary/index.html (+430ms)
+20:56:45   ├─ /reference/mathematical-reference/index.html (+182ms)
+20:56:45   ├─ /reference/responsibility-state-model/index.html (+26ms)
+20:56:45   ├─ /software-engineering/ai-design-assistance/index.html (+12ms)
+20:56:45   ├─ /software-engineering/code-generation-models/index.html (+106ms)
+20:56:45   ├─ /software-engineering/code-maintenance-context/index.html (+103ms)
+20:56:45   ├─ /software-engineering/development-workflow/index.html (+203ms)
+20:56:45   ├─ /software-engineering/engineering-judgment-in-ai-code-review/index.html (+11ms)
+20:56:45   ├─ /software-engineering/multi-ai-orchestration/index.html (+289ms)
+20:56:46 ✓ Completed in 8.28s.
+
+20:56:46 [build] ✓ Completed in 9.94s.
+Reference search: 4 public documents, 1357 items, 1535284 decoded bytes; 234206 transfer bytes; /_astro/reference-search.c1951ad98233cf69.json.gz
+20:56:48 [build] 157 page(s) built in 14.50s
+20:56:48 [build] Complete!
+
+Running Pagefind v1.5.2 (Extended)
+Running from: "D:\\99.Codexdata\\.codex\\worktrees\\rosarium-header-reload-20261208\\Rosarium"
+Source:       "dist"
+Output:       "dist\\pagefind"
+
+[Walking source directory]
+Found 221 files matching **/*.{html}
+
+[Parsing files]
+Found a data-pagefind-body element on the site.
+↳ Ignoring pages without this tag.
+
+[Reading languages]
+1 page found without an <html> element.
+Pages without an outer <html> element will not be processed by default.
+If adding this element is not possible, use the root selector config to target a different root element.
+  * "/google57af630fc0ce16af.html" has no <html> element
+Discovered 1 language: ja
+
+[Building search indexes]
+Total:
+  Indexed 1 language
+  Indexed 145 pages
+  Indexed 11046 words
+  Indexed 1 filter
+  Indexed 0 sorts
+Note: Pagefind doesn't support stemming for the language ja.
+Search will still work, but will not match across root words.
+Note: Pagefind doesn't support stemming for the language ja.
+Search will still work, but will not match across root words.
+
+Finished in 2.199 seconds
+Verified 220 HTML pages and 13594 local links/assets, including anchors and base path.
+IA acceptance: 123 active originals; 5 AI domains/17 links; 27 consolidated pages/61 compatibility URLs; references, Career evidence, study identities and shared UI verified.
+Lifecycle audit: original snapshots, publication dates and stable URLs preserved; retired articles internally searchable with lifecycle filters, noindex and absent from ordinary discovery/sitemap/feed.
+Navigation audit: 148 public pages, max 3 steps, 0 orphan pages, 0 pages over five steps, 3 fallback dates.
+Public HTML audit: 157 pages; only Career portfolio repository link allowed, external Career=0; removed routes absent.
+Before integration: {"github":223,"career":1,"zenn":86}
+Verified consolidated Career, retired Details redirect and canonical/OGP/JSON-LD.
+Verified SVG favicon, 6 raster icons, 3 OGP images, manifest and HTML head assets.
+
+> accessibility:check
+> node scripts/verify-accessibility.mjs
+
+Accessibility audit: 157 HTML pages and 513 images verified.
+
+> performance:check
+> node scripts/verify-performance-budget.mjs
+
+Performance budget: HTML 671.9 KiB, JS 171.4 KiB, CSS 99.8 KiB, image 1001.1 KiB, total 20.66 MiB / 22.03 MiB (221 pages).
+
+> seo:check
+> node scripts/verify-seo.mjs
+
+SEO audit: 220 HTML pages, 143 TechArticles, 148 sitemap URLs, no indexable orphans, RSS/JSON Feed/robots/OpenSearch/llms.txt verified. 1 shared description group(s) retained where context is equivalent.
+Verified Home brand identity, social metadata and single author relationship.
+Analytics audit: 220 HTML pages, guarded production loader/config; automation, localhost, Tailscale and explicit/persistent opt-out excluded.
+Last-updated audit: 157 HTML pages, explicit dates and consistent visible/JSON-LD/sitemap values.
+TOC audit: 157 pages; contents=145; reference=147; unique anchors, matching mobile data, single toggle, no empty tabs.
+No-TOC reading candidates: []
+Category path audit: 157 pages; category links exclude search, Garden Notes and breadcrumbs.
+Verified 156 non-Home HTML pages: one breadcrumb, real parent links, unlinked current page, heading order and matching BreadcrumbList.
+Verified six published virtual studies, public hub/context links, indexing, breadcrumbs and responsive diagrams.
+Prose layout: 173 sources, 31 structural breaks preserved, 221 HTML pages checked
+Design areas: six stable articles and area labels, direct Book list, source-owned compact gateway, no cross-category virtual design listings.
+Domain audit: 173 manuscripts; all active public articles reachable from their primary domains; 17 AI foundations; series ownership, search and breadcrumbs agree.
+Architecture guide: four shared domain responsibilities, diagram and ten entry links verified; no article list, counts or listing controls. Header/mobile sitemap entries, analytics-only footer and mobile DOM order verified.
+Bookmark build audit: 122 dynamic eligible article buttons; 48 historical/compatibility exclusions; 172 public resolution records; catalogue matches Collections, private IDs/titles absent, header/panel and Career boundaries verified.
+PWA audit: Rosarium; 148 eligible HTML routes, no private drafts, native waiting lifecycle; worker b52e9dcf90240689.
+Reference search audit: 4 public sources, 1357 unique items, 160 source formulas retained, valid original anchors; 234206 compressed / 1535284 decoded bytes.
+Client ID diagnostic: noindex, no sitemap/search/navigation/PWA document, existing measurement ID, no tag loader or measurement events.

@@ -1,0 +1,12 @@
+<button class="bookmark-icon-button page-reload" type="button" data-page-reload aria-label="ページを更新" title="ページを更新" disabled>
+  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M20 7v5h-5" /><path d="M19.4 12a7.5 7.5 0 1 0-1.9 5" />
+  </svg>
+</button>
+<script>
+  const button = document.querySelector<HTMLButtonElement>("[data-page-reload]");
+  if (button) {
+    button.addEventListener("click", () => window.location.reload());
+    button.disabled = false;
+  }
+</script>

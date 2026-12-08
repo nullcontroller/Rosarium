@@ -36,6 +36,7 @@ import RightSidebarControls from "../components/RightSidebarControls.astro";
 import { pageEntityType, rightSidebarPolicy } from "../lib/layout-policy.mjs";
 import { pageContents, pageOpening } from "../lib/page-contents.mjs";
 import GlobalSearch from "../components/GlobalSearch.astro";
+import PageReload from "../components/PageReload.astro";
 import GoogleAnalytics from "../components/GoogleAnalytics.astro";
 import { getCollection } from "astro:content";
 import { analyticsMetadata } from "../lib/analytics";
@@ -316,6 +317,7 @@ const bingVerification = import.meta.env.PUBLIC_BING_SITE_VERIFICATION;
           <a class="reference-header-tool" href={url("reference")} data-reference-toggle={showRightSidebar && showReference ? true : undefined} aria-controls={showRightSidebar && showReference ? "reference-panel" : undefined} aria-expanded={showRightSidebar && showReference ? "false" : undefined}>{referenceTitle}</a>
           <BookmarkOpen />
           <GlobalSearch />
+          <PageReload />
         </div>
       </div>
       <details class="mobile-navigation" data-mobile-navigation>
