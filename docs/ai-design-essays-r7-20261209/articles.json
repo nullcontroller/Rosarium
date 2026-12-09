@@ -1,0 +1,26 @@
+[
+  {
+    "id": "essays/rethink-work-before-ai",
+    "title": "AI導入の前に、廃止できる業務を探せ",
+    "summary": "自動連携後も残る転記・照合を、IPOとAs-Is／To-Beで分析する架空事例。ECRSを適用し、業務目的・内部統制・後工程への影響から、廃止とAI活用を選び分ける。",
+    "status": "published",
+    "characters": 3132,
+    "figures": 1
+  },
+  {
+    "id": "essays/software-feature-retirement",
+    "title": "機能を廃止するという設計 ― ソフトウェアの引き算",
+    "summary": "標準機能が充実した業務システムを架空例に、守るべき要求と廃止できる機能を分ける。利用記録が乏しい場合も、依存の証拠・不確実性・利用者の負担から安全な移行条件を考える。",
+    "status": "draft",
+    "characters": 4335,
+    "figures": 1
+  },
+  {
+    "id": "essays/ai-technical-debt-and-maintenance",
+    "title": "AIで作ったものを、誰が維持するのか",
+    "summary": "AIで作った機能の維持負担を、既存保守と整理・廃止、使える保守能力の関係から考える。Rosariumと架空の料金計算を例に、変更費用・技術的負債を分析し、AIを理解と整理にも使う判断を示す。",
+    "status": "draft",
+    "characters": 3768,
+    "figures": 1
+  }
+]

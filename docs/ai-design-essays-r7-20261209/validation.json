@@ -1,0 +1,61 @@
+{
+  "gitHeadAtValidation": "998162facd5c6aaf0a6a997844b7bf70252302b5",
+  "base": "998162facd5c6aaf0a6a997844b7bf70252302b5",
+  "manuscriptHashes": {
+    "essays/rethink-work-before-ai": "d7c6ca8f8586b52548dec30afbe865aee3b13197078d32c0a903a9e4cfe0954e",
+    "essays/software-feature-retirement": "b82b80a927edd7a53eee78f0602676631852282f22ad884a11b6d69c719296ba",
+    "essays/ai-technical-debt-and-maintenance": "c8f83d65fc5a2212e7223bc1e8b9b664108badb1248450a7e83cc6e0842e5d94"
+  },
+  "unchangedManuscripts": 173,
+  "articles": [
+    {
+      "id": "essays/rethink-work-before-ai",
+      "title": "AI導入の前に、廃止できる業務を探せ",
+      "summary": "自動連携後も残る転記・照合を、IPOとAs-Is／To-Beで分析する架空事例。ECRSを適用し、業務目的・内部統制・後工程への影響から、廃止とAI活用を選び分ける。",
+      "status": "published",
+      "characters": 3132,
+      "figures": 1,
+      "beforeCharacters": 2700,
+      "htmlBytes": 42891,
+      "gzipBytes": 12955,
+      "dom": 388,
+      "preservedAnchors": 27
+    },
+    {
+      "id": "essays/software-feature-retirement",
+      "title": "機能を廃止するという設計 ― ソフトウェアの引き算",
+      "summary": "標準機能が充実した業務システムを架空例に、守るべき要求と廃止できる機能を分ける。利用記録が乏しい場合も、依存の証拠・不確実性・利用者の負担から安全な移行条件を考える。",
+      "status": "draft",
+      "characters": 4335,
+      "figures": 1,
+      "beforeCharacters": 4335,
+      "htmlBytes": 45377,
+      "gzipBytes": 14152,
+      "dom": 387,
+      "preservedAnchors": 14
+    },
+    {
+      "id": "essays/ai-technical-debt-and-maintenance",
+      "title": "AIで作ったものを、誰が維持するのか",
+      "summary": "AIで作った機能の維持負担を、既存保守と整理・廃止、使える保守能力の関係から考える。Rosariumと架空の料金計算を例に、変更費用・技術的負債を分析し、AIを理解と整理にも使う判断を示す。",
+      "status": "draft",
+      "characters": 3768,
+      "figures": 1,
+      "beforeCharacters": 2928,
+      "htmlBytes": 43776,
+      "gzipBytes": 13360,
+      "dom": 362,
+      "preservedAnchors": 16
+    }
+  ],
+  "withdrawal": {
+    "preservedRevision": "e35135ff4811fa7417eb9eab0794ef2b1080dc75",
+    "removedAssets": 8,
+    "retiredPage": false,
+    "compatibilityPage": false,
+    "ordinaryUrlSetUnchanged": true,
+    "gardenNotesUnchanged": true,
+    "reviewTargets": 63
+  },
+  "status": "passed"
+}
