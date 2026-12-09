@@ -1,0 +1,28 @@
+{
+  "reviewCommit": "2c5d1a299be214901e3637a63e56eb2b9da61106",
+  "base": "73f9678b0d31eff8b12810a3aa0ca9d9eed141f1",
+  "files": [
+    "src/components/CareerPage.astro",
+    "src/components/GlobalSearch.astro",
+    "src/components/GrowthEntry.astro",
+    "src/content.config.ts",
+    "src/layouts/Site.astro",
+    "src/lib/page-contents.mjs",
+    "src/lib/search-sort.ts",
+    "src/lib/site.ts",
+    "src/pages/[...id].astro",
+    "src/pages/ai.astro",
+    "src/pages/cases.astro",
+    "src/pages/garden-notes.astro",
+    "src/styles/global.css",
+    "scripts/page-contents.test.mjs",
+    "scripts/recent-growth.test.mjs",
+    "scripts/search-sort.test.mjs",
+    "src/data/recent-growth.ts"
+  ],
+  "preserved": [
+    "all manuscript content and publication states",
+    "production Home equal-height layout",
+    "all existing production Garden Notes entries"
+  ]
+}

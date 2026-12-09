@@ -37,7 +37,20 @@ import Icon from "./Icon.astro";
         <label><input type="checkbox" value="obsolete" checked />旧記事</label>
         <label><input type="checkbox" value="retired" />退役記事</label>
       </fieldset>
-      <p class="global-search-status" role="status" aria-live="polite"></p>
+      <div class="global-search-result-tools">
+        <p class="global-search-status" role="status" aria-live="polite"></p>
+        <label class="global-search-sort" for="global-search-sort">
+          <span class="visually-hidden">検索結果の並び順</span>
+          <select id="global-search-sort">
+            <option value="relevance">関連度順</option>
+            <option value="updated-desc" selected>更新が新しい順</option>
+            <option value="updated-asc">更新が古い順</option>
+            <option value="published-desc">公開が新しい順</option>
+            <option value="published-asc">公開が古い順</option>
+            <option value="title">タイトル順</option>
+          </select>
+        </label>
+      </div>
       <ol id="global-search-results" class="global-search-results" role="listbox"></ol>
     </div>
   </div>
@@ -46,6 +59,7 @@ import Icon from "./Icon.astro";
 <script>
   import { formatDateJa } from "../lib/site";
   import { parseSearchLifecycles, lifecycleSearchOptions, type SearchLifecycle } from "../lib/search-lifecycle";
+  import { effectiveSearchSort, isSearchSort, searchDate, sortSearchResults, type SearchSort } from "../lib/search-sort";
   type SearchResult = { url: string; meta: Record<string, string> };
   type SearchHit = { data: () => Promise<SearchResult> };
   type PagefindIndex = {
@@ -59,6 +73,8 @@ import Icon from "./Icon.astro";
   const results = root?.querySelector<HTMLOListElement>("#global-search-results");
   const status = root?.querySelector<HTMLElement>(".global-search-status");
   const controls = [...(root?.querySelectorAll<HTMLInputElement>(".search-lifecycle-controls input") ?? [])];
+  const sortControl = root?.querySelector<HTMLSelectElement>("#global-search-sort");
+  let explicitSort: SearchSort | undefined;
   let pagefind: Promise<PagefindIndex> | undefined;
   let timer: ReturnType<typeof setTimeout>;
   let generation = 0;
@@ -122,6 +138,8 @@ import Icon from "./Icon.astro";
   async function search(updateUrl = true) {
     if (!input || !panel || !results || !status) return;
     const query = input.value.trim();
+    const sort = effectiveSearchSort(query, explicitSort);
+    if (sortControl) sortControl.value = sort;
     const selected = controls.filter((control) => control.checked).map((control) => control.value as SearchLifecycle);
     if (updateUrl) {
       const state = new URL(location.href);
@@ -143,7 +161,9 @@ import Icon from "./Icon.astro";
       pagefind ??= import(/* @vite-ignore */ moduleUrl) as Promise<PagefindIndex>;
       const response = await (await pagefind).search(query || null, lifecycleSearchOptions(selected));
       if (run !== generation) return;
-      const data = await Promise.all(response.results.slice(0, 8).map((hit) => hit.data()));
+      // Resolve the complete matched set, then sort, then limit. Pagefind caches fragments.
+      const matched = await Promise.all(response.results.map((hit) => hit.data()));
+      const data = sortSearchResults(matched, sort).slice(0, 8);
       if (run !== generation) return;
       status.textContent = data.length
         ? `検索結果：${response.results.length}件（上位${data.length}件）`
@@ -174,7 +194,9 @@ import Icon from "./Icon.astro";
             "small",
             [
               result.meta.content_kind,
-              formatLastUpdated(result.meta.last_updated),
+              sort.startsWith("published")
+                ? searchDate(result.meta.published_at) !== undefined ? `初回公開：${formatDateJa(result.meta.published_at)}` : "初回公開：不明"
+                : formatLastUpdated(result.meta.last_updated),
             ].filter(Boolean).join(" · "),
           ),
         );
@@ -199,6 +221,18 @@ import Icon from "./Icon.astro";
     timer = setTimeout(() => void search(), 180);
   });
   controls.forEach((control) => control.addEventListener("change", () => { clearTimeout(timer); void search(); }));
+  sortControl?.addEventListener("change", () => {
+    if (!isSearchSort(sortControl.value)) return;
+    explicitSort = sortControl.value;
+    clearTimeout(timer);
+    void search();
+  });
+  root?.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && !event.defaultPrevented) {
+      event.preventDefault();
+      closeSearch(true);
+    }
+  });
   input?.addEventListener("focus", () => { if (panel?.hidden) void search(false); });
   input?.addEventListener("keydown", (event) => {
     const options = resultOptions();

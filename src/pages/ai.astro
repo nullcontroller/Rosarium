@@ -18,7 +18,7 @@ const headings = groups.map(group => ({depth:2,slug:group.id,text:group.title}))
   <span id="math-principles" aria-hidden="true"></span><span id="generation-errors" aria-hidden="true"></span>
   {groups.map(group => <section aria-labelledby={group.id} data-ai-knowledge-group>
     <h2 id={group.id}>{group.title}</h2>
-    <ul class="ai-article-links">{group.entries.map(entry => <li><a href={url(entry.id)}>{entry.data.title}</a></li>)}</ul>
+    <ul class="ai-article-links">{group.entries.map(entry => <li data-content-id={entry.id} data-toc-entry><a href={url(entry.id)}>{entry.data.title}</a></li>)}</ul>
   </section>)}
 </Site>
 <style>
