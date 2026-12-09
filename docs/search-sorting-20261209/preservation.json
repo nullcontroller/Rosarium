@@ -1,0 +1,739 @@
+{
+  "base": "9cf80ce74fbc2a095bbf237ca25b07618bc155d8",
+  "allManuscriptsUnchanged": true,
+  "gardenNotesDataUnchanged": true,
+  "datesAndIdsUnchanged": true,
+  "publicUrlSetUnchanged": true,
+  "bookmarkCatalogUnchanged": true,
+  "publicOnlySearchRetained": true,
+  "indexed": 145,
+  "missingPublicationDate": 1,
+  "entries": [
+    {
+      "id": "architecture/requirements-to-system-method",
+      "updated": "2026-11-26",
+      "published": "2026-10-12"
+    },
+    {
+      "id": "foundations/mechanistic-interpretability",
+      "updated": "2026-11-27",
+      "published": "2026-11-26"
+    },
+    {
+      "id": "reference/mathematical-reference",
+      "updated": "2026-11-29",
+      "published": "2026-09-23"
+    },
+    {
+      "id": "cases/customer-support-ai-dx",
+      "updated": "2026-11-27",
+      "published": "2026-09-28"
+    },
+    {
+      "id": "cases/system-understanding/qa-evaluation",
+      "updated": "2026-10-04",
+      "published": "2026-03"
+    },
+    {
+      "id": "cases/ai-technical-investigation/shared-library-investigation",
+      "updated": "2026-11-26",
+      "published": "2026-10-29"
+    },
+    {
+      "id": "essays/trust-in-ai-generated-content",
+      "updated": "2026-09-28",
+      "published": "2026-08-23 11:47"
+    },
+    {
+      "id": "essays/ai-investment-strategy/to-be-and-requirements",
+      "updated": "2026-12-06",
+      "published": "2026-12-06"
+    },
+    {
+      "id": "cases/system-understanding/human-and-ai-knowledge",
+      "updated": "2026-10-04",
+      "published": "2026-03"
+    },
+    {
+      "id": "architecture/reference-architecture",
+      "updated": "2026-12-04",
+      "published": "2026-09-23"
+    },
+    {
+      "id": "foundations/ai-business-design/asking-versus-delegating",
+      "updated": "2026-10-08",
+      "published": "2026-08"
+    },
+    {
+      "id": "cases/three-ai-maintenance/cryptography-and-failure-modes",
+      "updated": "2026-10-04",
+      "published": "2026-08"
+    },
+    {
+      "id": "essays/ai-investment-strategy/fde-and-capabilities",
+      "updated": "2026-12-06",
+      "published": "2026-12-06"
+    },
+    {
+      "id": "cases/three-ai-maintenance/sharing-current-specifications",
+      "updated": "2026-10-04",
+      "published": "2026-08"
+    },
+    {
+      "id": "foundations/test-time-compute-allocation",
+      "updated": "2026-11-27",
+      "published": "2026-11-26"
+    },
+    {
+      "id": "essays/from-ai-efficiency-to-value",
+      "updated": "2026-10-16",
+      "published": "2026-10-16"
+    },
+    {
+      "id": "foundations/speculative-decoding",
+      "updated": "2026-11-27",
+      "published": "2026-11-26"
+    },
+    {
+      "id": "essays/ai-adoption-success-and-value",
+      "updated": "2026-11-25",
+      "published": "2026-11-25"
+    },
+    {
+      "id": "cases/three-ai-maintenance/code-generation-and-unit-tests",
+      "updated": "2026-09-28",
+      "published": "2026-08"
+    },
+    {
+      "id": "foundations/state-space-sequence-models",
+      "updated": "2026-11-27",
+      "published": "2026-11-26"
+    },
+    {
+      "id": "foundations/language-model-loss",
+      "updated": "2026-11-26",
+      "published": "2026-11-26"
+    },
+    {
+      "id": "reference/evaluation-metrics",
+      "updated": "2026-11-29",
+      "published": "2026-09-23"
+    },
+    {
+      "id": "essays/ai-investment-strategy/references",
+      "updated": "2026-12-06",
+      "published": "2026-12-06"
+    },
+    {
+      "id": "about",
+      "updated": "2026-12-04",
+      "published": null
+    },
+    {
+      "id": "software-engineering/multi-ai-orchestration",
+      "updated": "2026-12-04",
+      "published": "2026-09-23"
+    },
+    {
+      "id": "cases/customer-support-ai-dx/poc-evaluation",
+      "updated": "2026-11-24",
+      "published": "2026-09-28"
+    },
+    {
+      "id": "software-engineering/ai-design-assistance",
+      "updated": "2026-10-08",
+      "published": "2026-04-09 00:14"
+    },
+    {
+      "id": "cases/ai-technical-investigation",
+      "updated": "2026-11-27",
+      "published": "2026-10-29"
+    },
+    {
+      "id": "foundations/verifiable-reward-reasoning",
+      "updated": "2026-11-26",
+      "published": "2026-11-26"
+    },
+    {
+      "id": "cases/ai-technical-investigation/investigation-scope",
+      "updated": "2026-11-26",
+      "published": "2026-11-26"
+    },
+    {
+      "id": "evaluation-hitl/qa-evaluation",
+      "updated": "2026-12-04",
+      "published": "2026-09-23"
+    },
+    {
+      "id": "foundations/ai-business-design/explainable-delegation",
+      "updated": "2026-10-08",
+      "published": "2026-09-23"
+    },
+    {
+      "id": "architecture/security-threat-modeling",
+      "updated": "2026-12-04",
+      "published": "2026-09-23"
+    },
+    {
+      "id": "cases/customer-support-ai-dx/design-principles",
+      "updated": "2026-11-27",
+      "published": "2026-09-28"
+    },
+    {
+      "id": "essays/it-strategy-and-not-building",
+      "updated": "2026-12-05",
+      "published": "2026-10-03"
+    },
+    {
+      "id": "foundations/answer-scope",
+      "updated": "2026-12-04",
+      "published": "2026-09-23"
+    },
+    {
+      "id": "essays/ai-investment-strategy/delegation-and-responsibility",
+      "updated": "2026-12-06",
+      "published": "2026-12-06"
+    },
+    {
+      "id": "cases/asset-management-app-a-architecture/architecture",
+      "updated": "2026-12-04",
+      "published": "2026-11-28"
+    },
+    {
+      "id": "foundations/llm-as-probabilistic-model",
+      "updated": "2026-10-05",
+      "published": "2026-02-28 18:58"
+    },
+    {
+      "id": "knowledge-context/prompt-failure-modes",
+      "updated": "2026-12-04",
+      "published": "2026-09-23"
+    },
+    {
+      "id": "essays/dx-and-value",
+      "updated": "2026-11-26",
+      "published": "2026-09-27"
+    },
+    {
+      "id": "architecture/change-and-reevaluation",
+      "updated": "2026-12-04",
+      "published": "2026-09-23"
+    },
+    {
+      "id": "knowledge-context/human-and-ai-documentation",
+      "updated": "2026-12-04",
+      "published": "2026-09-23"
+    },
+    {
+      "id": "foundations/transformer-computational-limits",
+      "updated": "2026-11-27",
+      "published": "2026-11-26"
+    },
+    {
+      "id": "essays/ai-investment-strategy/validation-and-outcomes",
+      "updated": "2026-12-06",
+      "published": "2026-12-06"
+    },
+    {
+      "id": "foundations/hallucination-mechanisms",
+      "updated": "2026-12-04",
+      "published": "2026-09-23"
+    },
+    {
+      "id": "foundations/conditional-probability",
+      "updated": "2026-12-04",
+      "published": "2026-09-23"
+    },
+    {
+      "id": "essays/ai-investment-strategy/business-analysis",
+      "updated": "2026-12-06",
+      "published": "2026-12-06"
+    },
+    {
+      "id": "essays/legacy-change-and-retirement",
+      "updated": "2026-10-08",
+      "published": "2026-10-03"
+    },
+    {
+      "id": "cases/system-understanding",
+      "updated": "2026-10-04",
+      "published": "2026-02"
+    },
+    {
+      "id": "knowledge-context/prompt-structure",
+      "updated": "2026-12-04",
+      "published": "2026-09-23"
+    },
+    {
+      "id": "foundations/neural-symbolic-proof",
+      "updated": "2026-11-27",
+      "published": "2026-11-26"
+    },
+    {
+      "id": "essays/ai-investment-strategy/investment-lifetime",
+      "updated": "2026-12-06",
+      "published": "2026-12-06"
+    },
+    {
+      "id": "essays/ai-investment-strategy/resource-allocation",
+      "updated": "2026-12-06",
+      "published": "2026-12-06"
+    },
+    {
+      "id": "cases/asset-management-app-a-architecture/requirements",
+      "updated": "2026-12-09",
+      "published": "2026-11-28"
+    },
+    {
+      "id": "cases/system-understanding/project-structure",
+      "updated": "2026-10-04",
+      "published": "2026-03"
+    },
+    {
+      "id": "software-engineering/engineering-judgment-in-ai-code-review",
+      "updated": "2026-11-27",
+      "published": "2026-10-16"
+    },
+    {
+      "id": "cases/customer-support-ai-dx/poc-effect-evaluation",
+      "updated": "2026-11-24",
+      "published": "2026-10-19"
+    },
+    {
+      "id": "evaluation-hitl/code-evaluation-acceptance",
+      "updated": "2026-12-04",
+      "published": "2026-09-23"
+    },
+    {
+      "id": "essays/ai-capability-and-organization",
+      "updated": "2026-11-26",
+      "published": "2026-11-25"
+    },
+    {
+      "id": "cases/design-studies/inquiry-analysis",
+      "updated": "2026-11-25",
+      "published": "2026-11-25"
+    },
+    {
+      "id": "cases/ai-technical-investigation/memory-leak-investigation",
+      "updated": "2026-12-04",
+      "published": "2026-10-29"
+    },
+    {
+      "id": "essays/ai-essence",
+      "updated": "2026-11-26",
+      "published": "2026-11-25"
+    },
+    {
+      "id": "foundations/ai-business-design/delegation-and-responsibility",
+      "updated": "2026-10-08",
+      "published": "2026-08"
+    },
+    {
+      "id": "knowledge-context/qa-operations",
+      "updated": "2026-12-04",
+      "published": "2026-09-23"
+    },
+    {
+      "id": "foundations/ai-business-design/human-judgment-capability",
+      "updated": "2026-10-08",
+      "published": "2026-09-23"
+    },
+    {
+      "id": "reference/responsibility-state-model",
+      "updated": "2026-11-29",
+      "published": "2026-09-23"
+    },
+    {
+      "id": "cases/three-ai-maintenance/results-and-reflections",
+      "updated": "2026-11-27",
+      "published": "2026-08"
+    },
+    {
+      "id": "software-engineering/development-workflow",
+      "updated": "2026-12-04",
+      "published": "2026-09-23"
+    },
+    {
+      "id": "cases/asset-management-app-a-architecture",
+      "updated": "2026-12-09",
+      "published": "2026-11-28"
+    },
+    {
+      "id": "cases/system-understanding/recovering-code-structure",
+      "updated": "2026-10-04",
+      "published": "2026-03"
+    },
+    {
+      "id": "cases/ai-technical-investigation/investigation-input",
+      "updated": "2026-11-26",
+      "published": "2026-11-26"
+    },
+    {
+      "id": "architecture/prompts-as-interfaces",
+      "updated": "2026-12-04",
+      "published": "2026-09-23"
+    },
+    {
+      "id": "cases/asset-management-app-a-architecture/market-data",
+      "updated": "2026-12-04",
+      "published": "2026-11-28"
+    },
+    {
+      "id": "foundations/ai-business-design/evaluating-business-efficiency",
+      "updated": "2026-10-08",
+      "published": "2026-08"
+    },
+    {
+      "id": "cases/ai-technical-investigation/reusable-method",
+      "updated": "2026-12-04",
+      "published": "2026-11-26"
+    },
+    {
+      "id": "software-engineering/code-generation-models",
+      "updated": "2026-12-04",
+      "published": "2026-09-23"
+    },
+    {
+      "id": "cases/system-understanding/connecting-ui-and-internals",
+      "updated": "2026-10-04",
+      "published": "2026-03"
+    },
+    {
+      "id": "cases/system-understanding/qa-case-study",
+      "updated": "2026-10-04",
+      "published": "2026-03"
+    },
+    {
+      "id": "cases/system-understanding/rag-implementation",
+      "updated": "2026-10-04",
+      "published": "2026-03"
+    },
+    {
+      "id": "cases/customer-support-ai-dx/executive-summary",
+      "updated": "2026-11-27",
+      "published": "2026-09-28"
+    },
+    {
+      "id": "cases/ai-technical-investigation/findings-and-evaluation",
+      "updated": "2026-11-27",
+      "published": "2026-11-26"
+    },
+    {
+      "id": "essays/ai-investment-strategy/knowledge-and-context",
+      "updated": "2026-12-06",
+      "published": "2026-12-06"
+    },
+    {
+      "id": "essays/ai-investment-strategy/conclusion",
+      "updated": "2026-12-06",
+      "published": "2026-12-06"
+    },
+    {
+      "id": "essays/ai-intellectual-collaboration",
+      "updated": "2026-11-25",
+      "published": "2026-11-25"
+    },
+    {
+      "id": "evaluation-hitl/responsibility-and-hitl",
+      "updated": "2026-12-04",
+      "published": "2026-09-23"
+    },
+    {
+      "id": "software-engineering/code-maintenance-context",
+      "updated": "2026-12-04",
+      "published": "2026-09-23"
+    },
+    {
+      "id": "foundations/attention-information-flow",
+      "updated": "2026-12-04",
+      "published": "2026-11-26"
+    },
+    {
+      "id": "essays/ai-investment-strategy/learning-and-inheritance",
+      "updated": "2026-12-06",
+      "published": "2026-12-06"
+    },
+    {
+      "id": "career",
+      "updated": "2026-12-04",
+      "published": "2026-09-23"
+    },
+    {
+      "id": "cases/asset-management-app-a-architecture/review-and-quality",
+      "updated": "2026-12-09",
+      "published": "2026-11-28"
+    },
+    {
+      "id": "cases/asset-management-app-a-architecture/development-management",
+      "updated": "2026-12-09",
+      "published": "2026-11-28"
+    },
+    {
+      "id": "essays/model-competition-and-ecosystems",
+      "updated": "2026-10-05",
+      "published": "2026-03-08 22:05"
+    },
+    {
+      "id": "cases/three-ai-maintenance/implementation-design",
+      "updated": "2026-10-04",
+      "published": "2026-08"
+    },
+    {
+      "id": "evaluation-hitl/human-review-capability",
+      "updated": "2026-10-05",
+      "published": "2026-03-28 14:46"
+    },
+    {
+      "id": "cases/design-studies/document-lifecycle",
+      "updated": "2026-11-27",
+      "published": "2026-11-25"
+    },
+    {
+      "id": "essays/ai-investment-strategy/organization-models",
+      "updated": "2026-12-06",
+      "published": "2026-12-06"
+    },
+    {
+      "id": "knowledge-context/context-before-model-performance",
+      "updated": "2026-11-27",
+      "published": "2026-08-22 10:28"
+    },
+    {
+      "id": "reference/glossary",
+      "updated": "2026-11-29",
+      "published": "2026-09-23"
+    },
+    {
+      "id": "cases/system-understanding/system-understanding-problems",
+      "updated": "2026-10-04",
+      "published": "2026-03"
+    },
+    {
+      "id": "foundations/mixture-of-experts",
+      "updated": "2026-11-26",
+      "published": "2026-11-26"
+    },
+    {
+      "id": "foundations/ai-business-design",
+      "updated": "2026-10-08",
+      "published": "2026-02"
+    },
+    {
+      "id": "cases/design-studies/rag-security",
+      "updated": "2026-11-25",
+      "published": "2026-11-25"
+    },
+    {
+      "id": "foundations/policy-gradient-learning",
+      "updated": "2026-11-26",
+      "published": "2026-11-26"
+    },
+    {
+      "id": "essays/ai-roles-beyond-fde",
+      "updated": "2026-10-06",
+      "published": "2026-08-17 07:26"
+    },
+    {
+      "id": "cases/design-studies/qualification-testing",
+      "updated": "2026-11-25",
+      "published": "2026-11-25"
+    },
+    {
+      "id": "architecture/cost-latency-routing",
+      "updated": "2026-12-04",
+      "published": "2026-09-23"
+    },
+    {
+      "id": "cases/three-ai-maintenance/reviewable-specifications",
+      "updated": "2026-09-28",
+      "published": "2026-08"
+    },
+    {
+      "id": "cases/system-understanding/rag-improvement",
+      "updated": "2026-10-04",
+      "published": "2026-03"
+    },
+    {
+      "id": "foundations/preference-learning-dpo",
+      "updated": "2026-11-26",
+      "published": "2026-11-26"
+    },
+    {
+      "id": "foundations/applicability-and-delegation",
+      "updated": "2026-12-04",
+      "published": "2026-09-23"
+    },
+    {
+      "id": "cases/three-ai-maintenance",
+      "updated": "2026-11-27",
+      "published": "2026-07"
+    },
+    {
+      "id": "cases/asset-management-app-a-architecture/cashflow-and-input",
+      "updated": "2026-11-28",
+      "published": "2026-11-28"
+    },
+    {
+      "id": "cases/design-studies/data-migration",
+      "updated": "2026-11-25",
+      "published": "2026-11-25"
+    },
+    {
+      "id": "cases/system-understanding/visualizing-process-flows",
+      "updated": "2026-10-04",
+      "published": "2026-03"
+    },
+    {
+      "id": "cases/ai-technical-investigation/background",
+      "updated": "2026-11-26",
+      "published": "2026-10-29"
+    },
+    {
+      "id": "cases/customer-support-ai-dx/poc-metadata-improvement",
+      "updated": "2026-11-25",
+      "published": "2026-10-19"
+    },
+    {
+      "id": "cases/system-understanding/qa-case-study-revisited",
+      "updated": "2026-10-04",
+      "published": "2026-03"
+    },
+    {
+      "id": "essays/ai-case-sharing-and-judgment",
+      "updated": "2026-11-26",
+      "published": "2026-11-25"
+    },
+    {
+      "id": "cases/ai-technical-investigation/initial-investigation",
+      "updated": "2026-11-26",
+      "published": "2026-10-29"
+    },
+    {
+      "id": "foundations/diffusion-language-models",
+      "updated": "2026-11-26",
+      "published": "2026-11-26"
+    },
+    {
+      "id": "essays/ai-verification-cost-and-learning",
+      "updated": "2026-11-25",
+      "published": "2026-11-25"
+    },
+    {
+      "id": "cases/system-understanding/qa-operations",
+      "updated": "2026-10-04",
+      "published": "2026-03"
+    },
+    {
+      "id": "foundations/layered-hallucination-controls",
+      "updated": "2026-12-04",
+      "published": "2026-09-23"
+    },
+    {
+      "id": "cases/design-studies/metadata-batch",
+      "updated": "2026-11-25",
+      "published": "2026-11-25"
+    },
+    {
+      "id": "foundations/guardrail-models",
+      "updated": "2026-12-04",
+      "published": "2026-09-23"
+    },
+    {
+      "id": "cases/customer-support-ai-dx/responsibility-boundary",
+      "updated": "2026-11-24",
+      "published": "2026-09-28"
+    },
+    {
+      "id": "cases/specification-debt-review",
+      "updated": "2026-12-04",
+      "published": "2026-10-07"
+    },
+    {
+      "id": "essays/ai-career-market",
+      "updated": "2026-10-05",
+      "published": "2026-08-20 08:25"
+    },
+    {
+      "id": "essays/rethink-work-before-ai",
+      "updated": "2026-12-09",
+      "published": "2026-10-03"
+    },
+    {
+      "id": "cases/asset-management-app-a-architecture/backup-and-recovery",
+      "updated": "2026-11-28",
+      "published": "2026-11-28"
+    },
+    {
+      "id": "essays/ai-investment-strategy/governance-and-risks",
+      "updated": "2026-12-06",
+      "published": "2026-12-06"
+    },
+    {
+      "id": "cases/customer-support-ai-dx/why-ai",
+      "updated": "2026-11-27",
+      "published": "2026-09-28"
+    },
+    {
+      "id": "foundations/in-context-learning",
+      "updated": "2026-11-27",
+      "published": "2026-11-26"
+    },
+    {
+      "id": "essays/ai-investment-strategy",
+      "updated": "2026-12-06",
+      "published": "2026-12-06"
+    },
+    {
+      "id": "cases/customer-support-ai-dx/human-handoff",
+      "updated": "2026-11-27",
+      "published": "2026-09-28"
+    },
+    {
+      "id": "knowledge-context/qa-behavior-constraints",
+      "updated": "2026-12-04",
+      "published": "2026-09-23"
+    },
+    {
+      "id": "cases/customer-support-ai-dx/customer-experience",
+      "updated": "2026-11-27",
+      "published": "2026-09-28"
+    },
+    {
+      "id": "essays/ai-operation-management-improvement",
+      "updated": "2026-11-25",
+      "published": "2026-11-25"
+    },
+    {
+      "id": "cases/three-ai-maintenance/structuring-failure-handling",
+      "updated": "2026-11-27",
+      "published": "2026-08"
+    },
+    {
+      "id": "foundations/compute-optimal-scaling",
+      "updated": "2026-11-27",
+      "published": "2026-11-26"
+    },
+    {
+      "id": "cases/customer-support-ai-dx/knowledge-design",
+      "updated": "2026-11-25",
+      "published": "2026-09-28"
+    },
+    {
+      "id": "practices/adoption-governance",
+      "updated": "2026-12-04",
+      "published": "2026-09-23"
+    },
+    {
+      "id": "cases/ai-technical-investigation/crash-resolution",
+      "updated": "2026-12-04",
+      "published": "2026-10-29"
+    },
+    {
+      "id": "cases/customer-support-ai-dx/stopping-conditions",
+      "updated": "2026-11-25",
+      "published": "2026-09-28"
+    }
+  ],
+  "status": "passed"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "rows": [
+    {
+      "theme": "light",
+      "width": 420,
+      "scroll": {
+        "overflow": "auto",
+        "height": 768,
+        "full": 1834
+      },
+      "tocClicks": true,
+      "closeReopen": true
+    },
+    {
+      "theme": "dark",
+      "width": 420,
+      "scroll": {
+        "overflow": "auto",
+        "height": 768,
+        "full": 1834
+      },
+      "tocClicks": true,
+      "closeReopen": true
+    }
+  ]
+}

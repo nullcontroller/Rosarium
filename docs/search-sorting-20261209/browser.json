@@ -1,0 +1,98 @@
+{
+  "method": "Microsoft Edge headless:false; GA blocked before navigation. 390/320px are viewport emulation, not a physical smartphone.",
+  "mock": [
+    {
+      "sort": "relevance",
+      "fullSetBeforeLimit": true,
+      "count": 12
+    },
+    {
+      "sort": "updated-desc",
+      "fullSetBeforeLimit": true,
+      "count": 12
+    },
+    {
+      "sort": "updated-asc",
+      "fullSetBeforeLimit": true,
+      "count": 12
+    },
+    {
+      "sort": "published-desc",
+      "fullSetBeforeLimit": true,
+      "count": 12
+    },
+    {
+      "sort": "published-asc",
+      "fullSetBeforeLimit": true,
+      "count": 12
+    },
+    {
+      "sort": "title",
+      "fullSetBeforeLimit": true,
+      "count": 12
+    }
+  ],
+  "real": [
+    {
+      "width": 1440,
+      "theme": "light",
+      "sorts": 6,
+      "total": 145,
+      "displayed": 8,
+      "overflow": false,
+      "keyboard": true,
+      "errors": []
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "sorts": 6,
+      "total": 145,
+      "displayed": 8,
+      "overflow": false,
+      "keyboard": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "sorts": 6,
+      "total": 145,
+      "displayed": 8,
+      "overflow": false,
+      "keyboard": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "sorts": 6,
+      "total": 145,
+      "displayed": 8,
+      "overflow": false,
+      "keyboard": true,
+      "errors": []
+    },
+    {
+      "width": 320,
+      "theme": "light",
+      "sorts": 6,
+      "total": 145,
+      "displayed": 8,
+      "overflow": false,
+      "keyboard": true,
+      "errors": []
+    },
+    {
+      "width": 320,
+      "theme": "dark",
+      "sorts": 6,
+      "total": 145,
+      "displayed": 8,
+      "overflow": false,
+      "keyboard": true,
+      "errors": []
+    }
+  ],
+  "status": "passed"
+}

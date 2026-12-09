@@ -161,6 +161,7 @@ const bookNavigation = series.length
         {publicationState && <span hidden={publicationState === "公開"}>状態：{publicationState}</span>}
         <ContentHistory lastUpdated={d.last_updated} />
         <span hidden data-pagefind-meta="last_updated">{d.last_updated}</span>
+        {d.published_at && <span hidden data-pagefind-meta="published_at">{d.published_at}</span>}
       </p>
       {d.case_context === "personal" && (d.case_specialty || d.development_period) && (
         <p class="meta">

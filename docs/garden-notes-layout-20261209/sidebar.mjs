@@ -1,0 +1,9 @@
+import fs from 'node:fs';import assert from 'node:assert/strict';
+import {chromium} from '../standalone-integration/browser-runtime.mjs';
+import {blockAnalytics} from '../../scripts/browser-analytics.mjs';
+const b=await chromium.launch({channel:'msedge',headless:false}),rows=[];
+try{for(const theme of ['light','dark']){const c=await b.newContext({viewport:{width:1440,height:1000},colorScheme:theme});await blockAnalytics(c);const p=await c.newPage();await p.goto('http://localhost:4333/garden-notes/',{waitUntil:'networkidle'});
+const before=await p.locator('#right-sidebar').boundingBox();const panel=p.locator('#page-toc-panel');const scroll=await panel.evaluate(el=>({overflow:getComputedStyle(el).overflowY,height:el.clientHeight,full:el.scrollHeight}));assert(['auto','scroll'].includes(scroll.overflow));assert(scroll.full>scroll.height);
+const links=p.locator('#right-sidebar [data-page-heading-toc] a');assert(await links.count()>5);for(const i of [4,(await links.count())-1]){const a=links.nth(i),href=await a.getAttribute('href');await a.click();await p.waitForTimeout(250);assert.equal(decodeURIComponent(new URL(p.url()).hash),decodeURIComponent(href));const target=await p.locator('[id="'+decodeURIComponent(href.slice(1))+'"]').boundingBox();assert(target.y>=0&&target.y<1000);}
+await p.locator('[data-right-sidebar-toggle]:visible').click();assert.equal(await p.locator('#right-sidebar').isVisible(),false);await p.locator('[data-right-sidebar-toggle]:visible').click();const after=await p.locator('#right-sidebar').boundingBox();assert.equal(before.width,after.width);rows.push({theme,width:before.width,scroll,tocClicks:true,closeReopen:true});await c.close();}}finally{await b.close();}
+fs.writeFileSync('docs/garden-notes-layout-20261209/sidebar.json',JSON.stringify({status:'passed',rows},null,2));

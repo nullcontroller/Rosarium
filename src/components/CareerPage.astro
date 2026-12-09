@@ -48,6 +48,7 @@ const d = entry.data;
       <span data-pagefind-meta="content_kind">キャリア</span> ·{" "}
       <span data-pagefind-meta="status">{statusLabel(d.status)}</span>
       <span data-pagefind-meta="last_updated">{d.last_updated}</span>
+      {d.published_at && <span data-pagefind-meta="published_at">{d.published_at}</span>}
     </p>
     <div class="prose">
       <MarkdownBody html={entry.rendered?.html || ""} />

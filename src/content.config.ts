@@ -180,6 +180,7 @@ const career = defineCollection({
     layer: z.literal("career"),
     status: z.enum(["draft", "published", "stable"]),
     last_updated: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
+    published_at: z.string().nullable().optional(),
     source: z.object({
       type: z.literal("repository"),
       url: z.url(),
