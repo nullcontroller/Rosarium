@@ -1,0 +1,907 @@
+## check.log
+
+> check
+> astro check && node scripts/verify-content.mjs && node scripts/verify-content-health.mjs && node scripts/verify-prose-layout.mjs && node scripts/verify-content-ids.mjs
+
+11:22:52 [content] Syncing content
+11:22:52 [content] Synced content
+11:22:52 [types] Generated 1.21s
+11:22:52 [check] Getting diagnostics for Astro files in D:\99.Codexdata\.codex\worktrees\rosarium-ai-design-essays-r8-20261209\Rosarium...
+[96mdocs/ai-design-essays-r2-20261209/decisions.mjs[0m:[93m1[0m:[93m84[0m - [93mwarning[0m[90m ts(6133): [0m'YAML' is declared but its value is never read.
+
+[7m1[0m import fs from 'node:fs';import {load} from 'cheerio';import path from 'node:path';import YAML from 'yaml';
+[7m [0m [93m                                                                                   ~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mdocs/ai-design-essays-r2-20261209/decisions.mjs[0m:[93m1[0m:[93m55[0m - [93mwarning[0m[90m ts(6133): [0m'path' is declared but its value is never read.
+
+[7m1[0m import fs from 'node:fs';import {load} from 'cheerio';import path from 'node:path';import YAML from 'yaml';
+[7m [0m [93m                                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96mdocs/ai-design-essays-r4-20261209/validate.mjs[0m:[93m1[0m:[93m25[0m - [93mwarning[0m[90m ts(6133): [0m'path' is declared but its value is never read.
+
+[7m1[0m import fs from'node:fs';import path from'node:path';import assert from'node:assert/strict';import{execFileSync}from'node:child_process';import{stripTypeScriptTypes}from'node:module';import{load}from'cheerio';import{gzipSync}from'node:zlib';
+[7m [0m [93m                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96mdocs/ai-design-essays-r7-20261209/feature-scope/validate.mjs[0m:[93m4[0m:[93m556[0m - [93mwarning[0m[90m ts(6133): [0m'third' is declared but its value is never read.
+
+[7m4[0m const d='docs/ai-design-essays-r7-20261209/feature-scope',base='563a5598ef9ce47ec0d137a89feee9c66e6a3cbb',git=(...a)=>execFileSync('git',a,{encoding:'utf8'}),norm=s=>s.replaceAll('\r\n','\n'),retired='essays/human-ai-collaborative-review';const allowed=new Set(['essays/software-feature-retirement']);const files=git('ls-tree','-r','--name-only',base,'src/content').trim().split('\n').filter(s=>s.endsWith('.md'));const r={gitHeadAtValidation:git('rev-parse','HEAD').trim(),base,manuscriptHashes:{},unchangedManuscripts:0,articles:[],withdrawal:{}};const third='essays/ai-technical-debt-and-maintenance';for(const file of files){const id=file.replace(/^src\/content\//,'').replace(/\.md$/,'');if(id===retired){assert(!fs.existsSync(file));continue;}const old=git('show',base+':'+file),now=fs.readFileSync(file,'utf8');if(allowed.has(id))continue;assert.equal(norm(now),norm(old),file);r.unchangedManuscripts++;}
+[7m [0m [93m                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           ~~~~~[0m
+
+[96mdocs/entry-diagram-correction-20261205/verify-preservation.mjs[0m:[93m2[0m:[93m1438[0m - [93mwarning[0m[90m ts(6133): [0m'audit' is declared but its value is never read.
+
+[7m2[0m const dir='docs/entry-diagram-correction-20261205',art='../review-artifacts/entry-diagram-correction-20261205',before=JSON.parse(fs.readFileSync(art+'/before/browser.json')),after=JSON.parse(fs.readFileSync(art+'/after/browser.json'));const comparisons=[];for(const r of before.rows){const next=after.rows.find(n=>n.route===r.route&&n.width===r.width&&n.theme===r.theme);assert(next);assert.deepEqual(next.anchors,r.anchors);assert.deepEqual(next.caseCards,r.caseCards);comparisons.push({route:r.route,width:r.width,theme:r.theme,anchorsPreserved:true,caseCardsPreserved:true});}const changed=execFileSync('git',['diff','--name-only','9d42ddc','--','src/content']).toString().trim();assert.equal(changed,'');const pages=[];for(const name of ['cases','about']){const old=fs.readFileSync(art+'/before-live-'+name+'.html'),html=fs.readFileSync('dist/'+name+'/index.html'),a=load(old),b=load(html);const oldMain=a('main').clone(),newMain=b('main').clone();oldMain.find('figure').remove();newMain.find('figure').remove();assert.equal(newMain.text().replace(/\s+/g,' ').trim(),oldMain.text().replace(/\s+/g,' ').trim());assert.deepEqual(newMain.find('a').map((_,n)=>a(n).attr('href')).get(),oldMain.find('a').map((_,n)=>a(n).attr('href')).get());pages.push({page:name,nonFigureTextPreserved:true,linksPreserved:true,oldHtmlBytes:old.length,newHtmlBytes:html.length,oldGzipBytes:gzipSync(old).length,newGzipBytes:gzipSync(html).length});}const audit=JSON.parse(fs.readFileSync(dir+'/source-production-audit.json'));const sizes=JSON.parse(fs.readFileSync(dir+'/figures.json')).map(r=>({file:r.file,beforeBytes:fs.statSync(art+'/before-assets/'+r.file).size,afterBytes:fs.statSync('public/diagrams/editorial/'+r.file).size}));const data={pass:true,allArticleSourcesUnchanged:true,pages,assets:sizes,comparisons};fs.writeFileSync(dir+'/preservation-and-capacity.json',JSON.stringify(data,null,2));console.log(JSON.stringify({pass:true,pages,conditions:comparisons.length}));
+[7m [0m [93m                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             ~~~~~[0m
+
+[96mdocs/garden-notes-reader-history-20261206/stage.mjs[0m:[93m1[0m:[93m25[0m - [93mwarning[0m[90m ts(6133): [0m'path' is declared but its value is never read.
+
+[7m1[0m import fs from'node:fs';import path from'node:path';import{load}from'cheerio';
+[7m [0m [93m                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96mdocs/publish-investment-reform-20261206/verify-release.mjs[0m:[93m3[0m:[93m1277[0m - [93mwarning[0m[90m ts(6133): [0m'i' is declared but its value is never read.
+
+[7m3[0m for(const item of sources){const file='src/content/'+item.id+'.md',now=split(fs.readFileSync(file,'utf8')),before=split(execFileSync('git',['show',item.sha+':'+file]).toString('utf8'));assert.equal(now.body,before.body,item.id+': body');for(const key of Object.keys(before.data).filter(k=>!['status','public','last_updated','published_at'].includes(k)))assert.deepEqual(now.data[key],before.data[key],item.id+': '+key);assert.equal(now.data.status,'published');assert.equal(now.data.public,true);assert.equal(now.data.published_at,'2026-12-06');assert.equal(now.data.last_updated,'2026-12-06');assert.equal(domainAssignments[item.id].primary,'planning');const $=load(fs.readFileSync('dist/'+item.id+'/index.html','utf8'));assert.equal($('h1').text(),now.data.title);assert.equal($('main figure').length,item.figures);assert.equal($('link[rel=canonical]').attr('href'),'https://rosarium-tech.com/'+item.id+'/');assert(!($('meta[name=robots]').attr('content')??'').includes('noindex'));assert.equal($('.header-primary a[href="/planning/"][aria-current="page"]').length,1);const old=load(fs.readFileSync(snapshot+'/reviews/'+item.review+'/index.html','utf8'));const oldIds=old('main h2[id],main h3[id],main span[id]').map((i,e)=>old(e).attr('id')).get();const ids=$('[id]').map((i,e)=>$(e).attr('id')).get();assert.equal(ids.length,new Set(ids).size);for(const id of oldIds)assert(ids.includes(id),id);const assets=[...new Set([...now.body.matchAll(/(?:src|href)="(\/diagrams\/editorial\/[^\"]+\.svg)"/g)].map(m=>m[1]))];for(const asset of assets){assert.deepEqual(fs.readFileSync('public'+asset),execFileSync('git',['show',item.sha+':public'+asset]));assert.deepEqual(fs.readFileSync('dist'+asset),fs.readFileSync('public'+asset));allAssets.add(asset);}const sitemap=fs.readFileSync('dist/sitemap.xml','utf8');assert.equal(sitemap.split('<loc>https://rosarium-tech.com/'+item.id+'/</loc>').length-1,1);const planning=load(fs.readFileSync('dist/planning/index.html','utf8'));assert(planning('a[href="/'+item.id+'/"]').length);const catalog=fs.readFileSync('dist/bookmarks.json','utf8');assert(catalog.includes(item.id));rows.push({id:item.id,approvedSha:item.sha,bodyIdentical:true,metadataAllowedChangesOnly:true,anchors:oldIds.length,svgVariants:assets.length,published:true,planningListed:true,sitemap:true,bookmarkCatalog:true});}
+[7m [0m [93m                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            ~[0m
+[96mdocs/publish-investment-reform-20261206/verify-release.mjs[0m:[93m3[0m:[93m1221[0m - [93mwarning[0m[90m ts(6133): [0m'i' is declared but its value is never read.
+
+[7m3[0m for(const item of sources){const file='src/content/'+item.id+'.md',now=split(fs.readFileSync(file,'utf8')),before=split(execFileSync('git',['show',item.sha+':'+file]).toString('utf8'));assert.equal(now.body,before.body,item.id+': body');for(const key of Object.keys(before.data).filter(k=>!['status','public','last_updated','published_at'].includes(k)))assert.deepEqual(now.data[key],before.data[key],item.id+': '+key);assert.equal(now.data.status,'published');assert.equal(now.data.public,true);assert.equal(now.data.published_at,'2026-12-06');assert.equal(now.data.last_updated,'2026-12-06');assert.equal(domainAssignments[item.id].primary,'planning');const $=load(fs.readFileSync('dist/'+item.id+'/index.html','utf8'));assert.equal($('h1').text(),now.data.title);assert.equal($('main figure').length,item.figures);assert.equal($('link[rel=canonical]').attr('href'),'https://rosarium-tech.com/'+item.id+'/');assert(!($('meta[name=robots]').attr('content')??'').includes('noindex'));assert.equal($('.header-primary a[href="/planning/"][aria-current="page"]').length,1);const old=load(fs.readFileSync(snapshot+'/reviews/'+item.review+'/index.html','utf8'));const oldIds=old('main h2[id],main h3[id],main span[id]').map((i,e)=>old(e).attr('id')).get();const ids=$('[id]').map((i,e)=>$(e).attr('id')).get();assert.equal(ids.length,new Set(ids).size);for(const id of oldIds)assert(ids.includes(id),id);const assets=[...new Set([...now.body.matchAll(/(?:src|href)="(\/diagrams\/editorial\/[^\"]+\.svg)"/g)].map(m=>m[1]))];for(const asset of assets){assert.deepEqual(fs.readFileSync('public'+asset),execFileSync('git',['show',item.sha+':public'+asset]));assert.deepEqual(fs.readFileSync('dist'+asset),fs.readFileSync('public'+asset));allAssets.add(asset);}const sitemap=fs.readFileSync('dist/sitemap.xml','utf8');assert.equal(sitemap.split('<loc>https://rosarium-tech.com/'+item.id+'/</loc>').length-1,1);const planning=load(fs.readFileSync('dist/planning/index.html','utf8'));assert(planning('a[href="/'+item.id+'/"]').length);const catalog=fs.readFileSync('dist/bookmarks.json','utf8');assert(catalog.includes(item.id));rows.push({id:item.id,approvedSha:item.sha,bodyIdentical:true,metadataAllowedChangesOnly:true,anchors:oldIds.length,svgVariants:assets.length,published:true,planningListed:true,sitemap:true,bookmarkCatalog:true});}
+[7m [0m [93m                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    ~[0m
+
+[96mdocs/standalone-integration/compose.mjs[0m:[93m45[0m:[93m145[0m - [93mwarning[0m[90m ts(6133): [0m'm' is declared but its value is never read.
+
+[7m45[0m  if(moved){text=text.replace(/\bid=(['"])([^'"]+)\1/g,(m,q,v)=>v===headingId?m:'id='+q+prefix+v+q);text=text.replace(/href=(['"])#([^'"]+)\1/g,(m,q,v)=>'href='+q+'#'+prefix+v+q);}
+[7m  [0m [93m                                                                                                                                                ~[0m
+
+[96mscripts/editorial-preservation.mjs[0m:[93m5[0m:[93m7[0m - [93mwarning[0m[90m ts(6133): [0m'sha' is declared but its value is never read.
+
+[7m5[0m const sha=b=>createHash('sha256').update(b).digest('hex');
+[7m [0m [93m      ~~~[0m
+
+[96msrc/pages/[...id].astro[0m:[93m246[0m:[93m70[0m - [93mwarning[0m[90m ts(2570): [0mCould not find name 'legacyPocFragments'. Did you mean 'followLegacyPocFragment'?
+
+[7m246[0m       if (Object.hasOwn(legacyPocFragments, alias)) location.replace(legacyPocFragments[alias]);
+[7m   [0m [93m                                                                     ~~~~~~~~~~~~~~~~~~[0m
+[96msrc/pages/[...id].astro[0m:[93m246[0m:[93m25[0m - [93mwarning[0m[90m ts(2570): [0mCould not find name 'legacyPocFragments'. Did you mean 'followLegacyPocFragment'?
+
+[7m246[0m       if (Object.hasOwn(legacyPocFragments, alias)) location.replace(legacyPocFragments[alias]);
+[7m   [0m [93m                        ~~~~~~~~~~~~~~~~~~[0m
+
+Result (392 files):
+- 0 errors
+- 0 warnings
+- 12 hints
+
+Verified: 16 articles, 3 books, 24 chapters, 30 Wiki pages, 15 assets; provenance metadata, coverage audits, order and slugs.
+Verified the public Career gateway, retired private profile and provenance.
+Revision-date diff check: 175 manuscripts against HEAD; editorial date 2026-12-09.
+Verified content health: 175 audited Markdown pages, 171 public pages, 4 canonical references, 3 canonical practices; entry points AI-only=92, DX-only=1, AI+DX=72.
+Verified explicit primary domains for all manuscripts; legacy metadata does not determine ownership.
+Prose layout: 175 sources, 31 structural breaks preserved, 0 HTML pages checked
+Content ID guard: 175 current identities; 171 ever-public identities protected; 19 historical deleted identities reserved; no duplicate, rename or reuse.
+## build.log
+
+> build
+> node scripts/verify-content-ids.mjs && astro build && node scripts/generate-compatibility.mjs && pagefind --site dist && node scripts/verify-links.mjs && node scripts/verify-index.mjs && node scripts/verify-content-lifecycle.mjs && node scripts/verify-navigation.mjs && node scripts/verify-public-site.mjs && node scripts/verify-brand-assets.mjs && npm run accessibility:check && npm run performance:check && npm run seo:check && node scripts/verify-analytics.mjs && node scripts/verify-last-updated.mjs && node scripts/verify-toc.mjs && node scripts/verify-breadcrumbs.mjs && node scripts/verify-design-studies-build.mjs && node scripts/verify-prose-layout.mjs dist && node scripts/verify-design-areas.mjs && node scripts/verify-domain-classification.mjs && node scripts/verify-reader-sitemap.mjs && node scripts/verify-bookmarks-build.mjs && node scripts/verify-browser-site.mjs && node scripts/verify-reference-search.mjs && node scripts/verify-client-id.mjs
+
+Content ID guard: 175 current identities; 171 ever-public identities protected; 19 historical deleted identities reserved; no duplicate, rename or reuse.
+11:15:44 [content] Syncing content
+11:15:44 [content] Synced content
+11:15:44 [types] Generated 1.38s
+11:15:44 [build] output: "static"
+11:15:44 [build] mode: "static"
+11:15:44 [build] directory: D:\99.Codexdata\.codex\worktrees\rosarium-ai-design-essays-r8-20261209\Rosarium\dist\
+11:15:44 [build] Collecting build info...
+11:15:44 [build] ✓ Completed in 1.45s.
+11:15:44 [build] Building static entrypoints...
+11:15:46 [vite] ✓ built in 1.50s
+11:15:46 [vite] ✓ built in 412ms
+11:15:46 [build] Rearranging server assets...
+
+ generating static routes
+11:15:47   ├─ /404.html (+35ms)
+11:15:47   ├─ /about/index.html (+33ms)
+11:15:47   ├─ /ai/index.html (+38ms)
+11:15:47   ├─ /bookmarks.json (+7ms)
+11:15:47   ├─ /career/index.html (+32ms)
+11:15:47   ├─ /cases/index.html (+23ms)
+11:15:47   ├─ /dx/index.html (+18ms)
+11:15:47   ├─ /feed.json (+11ms)
+11:15:47   ├─ /feed.xml (+9ms)
+11:15:47   ├─ /garden-notes/index.html (+131ms)
+11:15:47   ├─ /llms.txt (+4ms)
+11:15:47   ├─ /opensearch.xml (+3ms)
+11:15:47   ├─ /planning/index.html (+14ms)
+11:15:47   ├─ /reference/index.html (+15ms)
+11:15:47   ├─ /retired/index.html (+27ms)
+11:15:47   ├─ /robots.txt (+3ms)
+11:15:47   ├─ /rss.xml (+6ms)
+11:15:47   ├─ /sitemap/index.html (+23ms)
+11:15:47   ├─ /sitemap.xml (+7ms)
+11:15:47   ├─ /system-design/index.html (+25ms)
+11:15:47   ├─ /tools/client-id/index.html (+13ms)
+11:15:47   ├─ /index.html (+14ms)
+11:15:47   ├─ /architecture/change-and-reevaluation/index.html (+129ms)
+11:15:47   ├─ /architecture/cost-latency-routing/index.html (+104ms)
+11:15:47   ├─ /architecture/prompts-as-interfaces/index.html (+173ms)
+11:15:48   ├─ /architecture/reference-architecture/index.html (+67ms)
+11:15:48   ├─ /architecture/requirements-to-system-method/index.html (+20ms)
+11:15:48   ├─ /architecture/security-threat-modeling/index.html (+22ms)
+11:15:48   ├─ /cases/ai-technical-investigation/index.html (+26ms)
+11:15:48   ├─ /cases/ai-technical-investigation/background/index.html (+18ms)
+11:15:48   ├─ /cases/ai-technical-investigation/crash-resolution/index.html (+24ms)
+11:15:48   ├─ /cases/ai-technical-investigation/findings-and-evaluation/index.html (+22ms)
+11:15:48   ├─ /cases/ai-technical-investigation/initial-investigation/index.html (+19ms)
+11:15:48   ├─ /cases/ai-technical-investigation/investigation-input/index.html (+26ms)
+11:15:48   ├─ /cases/ai-technical-investigation/investigation-scope/index.html (+19ms)
+11:15:48   ├─ /cases/ai-technical-investigation/memory-leak-investigation/index.html (+19ms)
+11:15:48   ├─ /cases/ai-technical-investigation/reusable-method/index.html (+24ms)
+11:15:48   ├─ /cases/ai-technical-investigation/shared-library-investigation/index.html (+24ms)
+11:15:48   ├─ /cases/asset-management-app-a-architecture/index.html (+16ms)
+11:15:48   ├─ /cases/asset-management-app-a-architecture/architecture/index.html (+17ms)
+11:15:48   ├─ /cases/asset-management-app-a-architecture/backup-and-recovery/index.html (+102ms)
+11:15:48   ├─ /cases/asset-management-app-a-architecture/cashflow-and-input/index.html (+19ms)
+11:15:48   ├─ /cases/asset-management-app-a-architecture/development-management/index.html (+23ms)
+11:15:48   ├─ /cases/asset-management-app-a-architecture/market-data/index.html (+16ms)
+11:15:48   ├─ /cases/asset-management-app-a-architecture/requirements/index.html (+21ms)
+11:15:48   ├─ /cases/asset-management-app-a-architecture/review-and-quality/index.html (+16ms)
+11:15:48   ├─ /cases/customer-support-ai-dx/index.html (+24ms)
+11:15:48   ├─ /cases/customer-support-ai-dx/customer-experience/index.html (+19ms)
+11:15:48   ├─ /cases/customer-support-ai-dx/design-principles/index.html (+17ms)
+11:15:48   ├─ /cases/customer-support-ai-dx/executive-summary/index.html (+34ms)
+11:15:48   ├─ /cases/customer-support-ai-dx/human-handoff/index.html (+23ms)
+11:15:48   ├─ /cases/customer-support-ai-dx/knowledge-design/index.html (+65ms)
+11:15:48   ├─ /cases/customer-support-ai-dx/poc-effect-evaluation/index.html (+80ms)
+11:15:48   ├─ /cases/customer-support-ai-dx/poc-evaluation/index.html (+15ms)
+11:15:48   ├─ /cases/customer-support-ai-dx/poc-metadata-improvement/index.html (+142ms)
+11:15:49   ├─ /cases/customer-support-ai-dx/responsibility-boundary/index.html (+18ms)
+11:15:49   ├─ /cases/customer-support-ai-dx/stopping-conditions/index.html (+28ms)
+11:15:49   ├─ /cases/customer-support-ai-dx/why-ai/index.html (+23ms)
+11:15:49   ├─ /cases/design-studies/data-migration/index.html (+33ms)
+11:15:49   ├─ /cases/design-studies/document-lifecycle/index.html (+33ms)
+11:15:49   ├─ /cases/design-studies/inquiry-analysis/index.html (+16ms)
+11:15:49   ├─ /cases/design-studies/metadata-batch/index.html (+40ms)
+11:15:49   ├─ /cases/design-studies/qualification-testing/index.html (+20ms)
+11:15:49   ├─ /cases/design-studies/rag-security/index.html (+29ms)
+11:15:49   ├─ /cases/specification-debt-review/index.html (+68ms)
+11:15:49   ├─ /cases/system-understanding/index.html (+28ms)
+11:15:49   ├─ /cases/system-understanding/connecting-ui-and-internals/index.html (+19ms)
+11:15:49   ├─ /cases/system-understanding/human-and-ai-knowledge/index.html (+18ms)
+11:15:49   ├─ /cases/system-understanding/project-structure/index.html (+13ms)
+11:15:49   ├─ /cases/system-understanding/qa-case-study/index.html (+14ms)
+11:15:49   ├─ /cases/system-understanding/qa-case-study-revisited/index.html (+31ms)
+11:15:49   ├─ /cases/system-understanding/qa-evaluation/index.html (+14ms)
+11:15:49   ├─ /cases/system-understanding/qa-operations/index.html (+15ms)
+11:15:49   ├─ /cases/system-understanding/rag-implementation/index.html (+13ms)
+11:15:49   ├─ /cases/system-understanding/rag-improvement/index.html (+13ms)
+11:15:49   ├─ /cases/system-understanding/recovering-code-structure/index.html (+15ms)
+11:15:49   ├─ /cases/system-understanding/system-understanding-problems/index.html (+11ms)
+11:15:49   ├─ /cases/system-understanding/visualizing-process-flows/index.html (+34ms)
+11:15:49   ├─ /cases/three-ai-maintenance/index.html (+19ms)
+11:15:49   ├─ /cases/three-ai-maintenance/code-generation-and-unit-tests/index.html (+19ms)
+11:15:49   ├─ /cases/three-ai-maintenance/cryptography-and-failure-modes/index.html (+33ms)
+11:15:49   ├─ /cases/three-ai-maintenance/implementation-design/index.html (+19ms)
+11:15:49   ├─ /cases/three-ai-maintenance/results-and-reflections/index.html (+22ms)
+11:15:49   ├─ /cases/three-ai-maintenance/reviewable-specifications/index.html (+16ms)
+11:15:49   ├─ /cases/three-ai-maintenance/sharing-current-specifications/index.html (+38ms)
+11:15:49   ├─ /cases/three-ai-maintenance/structuring-failure-handling/index.html (+16ms)
+11:15:49   ├─ /essays/ai-adoption-success-and-value/index.html (+50ms)
+11:15:49   ├─ /essays/ai-capability-and-organization/index.html (+18ms)
+11:15:49   ├─ /essays/ai-career-market/index.html (+17ms)
+11:15:49   ├─ /essays/ai-case-sharing-and-judgment/index.html (+20ms)
+11:15:49   ├─ /essays/ai-essence/index.html (+14ms)
+11:15:49   ├─ /essays/ai-intellectual-collaboration/index.html (+18ms)
+11:15:49   ├─ /essays/ai-investment-strategy/index.html (+17ms)
+11:15:49   ├─ /essays/ai-investment-strategy/business-analysis/index.html (+18ms)
+11:15:49   ├─ /essays/ai-investment-strategy/conclusion/index.html (+83ms)
+11:15:50   ├─ /essays/ai-investment-strategy/delegation-and-responsibility/index.html (+18ms)
+11:15:50   ├─ /essays/ai-investment-strategy/fde-and-capabilities/index.html (+19ms)
+11:15:50   ├─ /essays/ai-investment-strategy/governance-and-risks/index.html (+21ms)
+11:15:50   ├─ /essays/ai-investment-strategy/investment-lifetime/index.html (+26ms)
+11:15:50   ├─ /essays/ai-investment-strategy/knowledge-and-context/index.html (+19ms)
+11:15:50   ├─ /essays/ai-investment-strategy/learning-and-inheritance/index.html (+15ms)
+11:15:50   ├─ /essays/ai-investment-strategy/organization-models/index.html (+14ms)
+11:15:50   ├─ /essays/ai-investment-strategy/references/index.html (+14ms)
+11:15:50   ├─ /essays/ai-investment-strategy/resource-allocation/index.html (+13ms)
+11:15:50   ├─ /essays/ai-investment-strategy/to-be-and-requirements/index.html (+22ms)
+11:15:50   ├─ /essays/ai-investment-strategy/validation-and-outcomes/index.html (+17ms)
+11:15:50   ├─ /essays/ai-operation-management-improvement/index.html (+15ms)
+11:15:50   ├─ /essays/ai-roles-beyond-fde/index.html (+24ms)
+11:15:50   ├─ /essays/ai-verification-cost-and-learning/index.html (+23ms)
+11:15:50   ├─ /essays/dx-and-value/index.html (+16ms)
+11:15:50   ├─ /essays/from-ai-efficiency-to-value/index.html (+17ms)
+11:15:50   ├─ /essays/it-strategy-and-not-building/index.html (+22ms)
+11:15:50   ├─ /essays/legacy-change-and-retirement/index.html (+22ms)
+11:15:50   ├─ /essays/model-competition-and-ecosystems/index.html (+22ms)
+11:15:50   ├─ /essays/rethink-work-before-ai/index.html (+18ms)
+11:15:50   ├─ /essays/trust-in-ai-generated-content/index.html (+16ms)
+11:15:50   ├─ /evaluation-hitl/code-evaluation-acceptance/index.html (+213ms)
+11:15:50   ├─ /evaluation-hitl/human-review-capability/index.html (+16ms)
+11:15:50   ├─ /evaluation-hitl/qa-evaluation/index.html (+104ms)
+11:15:50   ├─ /evaluation-hitl/responsibility-and-hitl/index.html (+157ms)
+11:15:50   ├─ /foundations/ai-business-design/index.html (+26ms)
+11:15:50   ├─ /foundations/ai-business-design/asking-versus-delegating/index.html (+25ms)
+11:15:50   ├─ /foundations/ai-business-design/delegation-and-responsibility/index.html (+26ms)
+11:15:50   ├─ /foundations/ai-business-design/evaluating-business-efficiency/index.html (+32ms)
+11:15:51   ├─ /foundations/ai-business-design/explainable-delegation/index.html (+48ms)
+11:15:51   ├─ /foundations/ai-business-design/human-judgment-capability/index.html (+29ms)
+11:15:51   ├─ /foundations/answer-scope/index.html (+57ms)
+11:15:51   ├─ /foundations/applicability-and-delegation/index.html (+30ms)
+11:15:51   ├─ /foundations/attention-information-flow/index.html (+182ms)
+11:15:51   ├─ /foundations/compute-optimal-scaling/index.html (+109ms)
+11:15:51   ├─ /foundations/conditional-probability/index.html (+204ms)
+11:15:51   ├─ /foundations/diffusion-language-models/index.html (+209ms)
+11:15:51   ├─ /foundations/guardrail-models/index.html (+216ms)
+11:15:52   ├─ /foundations/hallucination-mechanisms/index.html (+85ms)
+11:15:52   ├─ /foundations/in-context-learning/index.html (+138ms)
+11:15:52   ├─ /foundations/language-model-loss/index.html (+125ms)
+11:15:52   ├─ /foundations/layered-hallucination-controls/index.html (+73ms)
+11:15:52   ├─ /foundations/llm-as-probabilistic-model/index.html (+12ms)
+11:15:52   ├─ /foundations/mechanistic-interpretability/index.html (+96ms)
+11:15:52   ├─ /foundations/mixture-of-experts/index.html (+146ms)
+11:15:52   ├─ /foundations/neural-symbolic-proof/index.html (+99ms)
+11:15:52   ├─ /foundations/policy-gradient-learning/index.html (+216ms)
+11:15:53   ├─ /foundations/preference-learning-dpo/index.html (+166ms)
+11:15:53   ├─ /foundations/speculative-decoding/index.html (+101ms)
+11:15:53   ├─ /foundations/state-space-sequence-models/index.html (+192ms)
+11:15:53   ├─ /foundations/test-time-compute-allocation/index.html (+82ms)
+11:15:53   ├─ /foundations/transformer-computational-limits/index.html (+119ms)
+11:15:53   ├─ /foundations/verifiable-reward-reasoning/index.html (+171ms)
+11:15:53   ├─ /knowledge-context/context-before-model-performance/index.html (+32ms)
+11:15:53   ├─ /knowledge-context/human-and-ai-documentation/index.html (+91ms)
+11:15:54   ├─ /knowledge-context/prompt-failure-modes/index.html (+77ms)
+11:15:54   ├─ /knowledge-context/prompt-structure/index.html (+112ms)
+11:15:54   ├─ /knowledge-context/qa-behavior-constraints/index.html (+107ms)
+11:15:54   ├─ /knowledge-context/qa-operations/index.html (+41ms)
+11:15:54   ├─ /practices/adoption-governance/index.html (+14ms)
+11:15:54   ├─ /reference/evaluation-metrics/index.html (+48ms)
+11:15:54   ├─ /reference/glossary/index.html (+479ms)
+11:15:54   ├─ /reference/mathematical-reference/index.html (+215ms)
+11:15:55   ├─ /reference/responsibility-state-model/index.html (+20ms)
+11:15:55   ├─ /software-engineering/ai-design-assistance/index.html (+17ms)
+11:15:55   ├─ /software-engineering/code-generation-models/index.html (+139ms)
+11:15:55   ├─ /software-engineering/code-maintenance-context/index.html (+140ms)
+11:15:55   ├─ /software-engineering/development-workflow/index.html (+184ms)
+11:15:55   ├─ /software-engineering/engineering-judgment-in-ai-code-review/index.html (+28ms)
+11:15:55   ├─ /software-engineering/multi-ai-orchestration/index.html (+236ms)
+11:15:55 ✓ Completed in 8.98s.
+
+11:15:55 [build] ✓ Completed in 11.35s.
+Reference search: 4 public documents, 1357 items, 1535284 decoded bytes; 234206 transfer bytes; /_astro/reference-search.c1951ad98233cf69.json.gz
+11:15:57 [build] 157 page(s) built in 14.19s
+11:15:57 [build] Complete!
+
+Running Pagefind v1.5.2 (Extended)
+Running from: "D:\\99.Codexdata\\.codex\\worktrees\\rosarium-ai-design-essays-r8-20261209\\Rosarium"
+Source:       "dist"
+Output:       "dist\\pagefind"
+
+[Walking source directory]
+Found 221 files matching **/*.{html}
+
+[Parsing files]
+Found a data-pagefind-body element on the site.
+↳ Ignoring pages without this tag.
+
+[Reading languages]
+1 page found without an <html> element.
+Pages without an outer <html> element will not be processed by default.
+If adding this element is not possible, use the root selector config to target a different root element.
+  * "/google57af630fc0ce16af.html" has no <html> element
+Discovered 1 language: ja
+
+[Building search indexes]
+Total:
+  Indexed 1 language
+  Indexed 145 pages
+  Indexed 11060 words
+  Indexed 1 filter
+  Indexed 0 sorts
+Note: Pagefind doesn't support stemming for the language ja.
+Search will still work, but will not match across root words.
+Note: Pagefind doesn't support stemming for the language ja.
+Search will still work, but will not match across root words.
+
+Finished in 1.995 seconds
+Verified 220 HTML pages and 13424 local links/assets, including anchors and base path.
+IA acceptance: 123 active originals; 5 AI domains/17 links; 27 consolidated pages/61 compatibility URLs; references, Career evidence, study identities and shared UI verified.
+Lifecycle audit: original snapshots, publication dates and stable URLs preserved; retired articles internally searchable with lifecycle filters, noindex and absent from ordinary discovery/sitemap/feed.
+Navigation audit: 148 public pages, max 3 steps, 0 orphan pages, 0 pages over five steps, 3 fallback dates.
+Public HTML audit: 157 pages; only Career portfolio repository link allowed, external Career=0; removed routes absent.
+Before integration: {"github":223,"career":1,"zenn":86}
+Verified consolidated Career, retired Details redirect and canonical/OGP/JSON-LD.
+Verified SVG favicon, 2 browser icons, 3 OGP images and HTML head assets.
+
+> accessibility:check
+> node scripts/verify-accessibility.mjs
+
+Accessibility audit: 157 HTML pages and 513 images verified.
+
+> performance:check
+> node scripts/verify-performance-budget.mjs
+
+Performance budget: HTML 669.6 KiB, JS 171.4 KiB, CSS 99.5 KiB, image 1001.1 KiB, total 19.97 MiB / 22.03 MiB (221 pages).
+
+> seo:check
+> node scripts/verify-seo.mjs
+
+SEO audit: 220 HTML pages, 143 TechArticles, 148 sitemap URLs, no indexable orphans, RSS/JSON Feed/robots/OpenSearch/llms.txt verified. 1 shared description group(s) retained where context is equivalent.
+Verified Home brand identity, social metadata and single author relationship.
+Analytics audit: 220 HTML pages, guarded production loader/config; automation, localhost, Tailscale and explicit/persistent opt-out excluded.
+Last-updated audit: 157 HTML pages, explicit dates and consistent visible/JSON-LD/sitemap values.
+TOC audit: 157 pages; contents=145; reference=147; unique anchors, matching mobile data, single toggle, no empty tabs.
+No-TOC reading candidates: []
+Category path audit: 157 pages; category links exclude search, Garden Notes and breadcrumbs.
+Verified 156 non-Home HTML pages: one breadcrumb, real parent links, unlinked current page, heading order and matching BreadcrumbList.
+Verified six published virtual studies, public hub/context links, indexing, breadcrumbs and responsive diagrams.
+Prose layout: 175 sources, 31 structural breaks preserved, 221 HTML pages checked
+Design areas: six stable articles and area labels, direct Book list, source-owned compact gateway, no cross-category virtual design listings.
+Domain audit: 175 manuscripts; all active public articles reachable from their primary domains; 17 AI foundations; series ownership, search and breadcrumbs agree.
+Architecture guide: four shared domain responsibilities, diagram and ten entry links verified; no article list, counts or listing controls. Header/mobile sitemap entries, analytics-only footer and mobile DOM order verified.
+Bookmark build audit: 122 dynamic eligible article buttons; 48 historical/compatibility exclusions; 172 public resolution records; catalogue matches Collections, private IDs/titles absent, header/panel and Career boundaries verified.
+Browser-only audit: 221 HTML; no app manifest, worker, install/update control or PWA-only icons.
+Reference search audit: 4 public sources, 1357 unique items, 160 source formulas retained, valid original anchors; 234206 compressed / 1535284 decoded bytes.
+Client ID diagnostic: noindex, no sitemap/search/navigation document, existing measurement ID, no tag loader or measurement events.
+## review-build.log
+11:18:32 [content] Syncing content
+11:18:32 [content] Synced content
+11:18:33 [types] Generated 1.21s
+11:18:33 [build] output: "static"
+11:18:33 [build] mode: "static"
+11:18:33 [build] directory: D:\99.Codexdata\.codex\worktrees\rosarium-ai-design-essays-r8-20261209\Rosarium\dist-review\
+11:18:33 [build] Collecting build info...
+11:18:33 [build] ✓ Completed in 1.28s.
+11:18:33 [build] Building static entrypoints...
+11:18:33 [vite] ✓ built in 941ms
+11:18:34 [vite] ✓ built in 379ms
+11:18:34 [build] Rearranging server assets...
+
+ generating static routes
+11:18:35   ├─ /404.html (+52ms)
+11:18:35   ├─ /about/index.html (+30ms)
+11:18:35   ├─ /ai/index.html (+30ms)
+11:18:35   ├─ /bookmarks.json (+7ms)
+11:18:35   ├─ /career/index.html (+35ms)
+11:18:35   ├─ /cases/index.html (+25ms)
+11:18:35   ├─ /dx/index.html (+17ms)
+11:18:35   ├─ /feed.json (+11ms)
+11:18:35   ├─ /feed.xml (+9ms)
+11:18:35   ├─ /garden-notes/index.html (+113ms)
+11:18:35   ├─ /llms.txt (+3ms)
+11:18:35   ├─ /opensearch.xml (+2ms)
+11:18:35   ├─ /planning/index.html (+10ms)
+11:18:35   ├─ /reference/index.html (+12ms)
+11:18:35   ├─ /retired/index.html (+21ms)
+11:18:35   ├─ /robots.txt (+3ms)
+11:18:35   ├─ /rss.xml (+6ms)
+11:18:35   ├─ /sitemap/index.html (+21ms)
+11:18:35   ├─ /sitemap.xml (+6ms)
+11:18:35   ├─ /system-design/index.html (+24ms)
+11:18:35   ├─ /tools/client-id/index.html (+12ms)
+11:18:35   ├─ /index.html (+15ms)
+11:18:35   ├─ /architecture/change-and-reevaluation/index.html (+113ms)
+11:18:35   ├─ /architecture/cost-latency-routing/index.html (+95ms)
+11:18:35   ├─ /architecture/prompts-as-interfaces/index.html (+140ms)
+11:18:35   ├─ /architecture/reference-architecture/index.html (+62ms)
+11:18:35   ├─ /architecture/requirements-to-system-method/index.html (+17ms)
+11:18:35   ├─ /architecture/security-threat-modeling/index.html (+24ms)
+11:18:35   ├─ /cases/ai-technical-investigation/index.html (+23ms)
+11:18:35   ├─ /cases/ai-technical-investigation/background/index.html (+18ms)
+11:18:36   ├─ /cases/ai-technical-investigation/crash-resolution/index.html (+23ms)
+11:18:36   ├─ /cases/ai-technical-investigation/findings-and-evaluation/index.html (+14ms)
+11:18:36   ├─ /cases/ai-technical-investigation/initial-investigation/index.html (+15ms)
+11:18:36   ├─ /cases/ai-technical-investigation/investigation-input/index.html (+22ms)
+11:18:36   ├─ /cases/ai-technical-investigation/investigation-scope/index.html (+13ms)
+11:18:36   ├─ /cases/ai-technical-investigation/memory-leak-investigation/index.html (+20ms)
+11:18:36   ├─ /cases/ai-technical-investigation/reusable-method/index.html (+90ms)
+11:18:36   ├─ /cases/ai-technical-investigation/shared-library-investigation/index.html (+28ms)
+11:18:36   ├─ /cases/asset-management-app-a-architecture/index.html (+31ms)
+11:18:36   ├─ /cases/asset-management-app-a-architecture/architecture/index.html (+20ms)
+11:18:36   ├─ /cases/asset-management-app-a-architecture/backup-and-recovery/index.html (+19ms)
+11:18:36   ├─ /cases/asset-management-app-a-architecture/cashflow-and-input/index.html (+19ms)
+11:18:36   ├─ /cases/asset-management-app-a-architecture/development-management/index.html (+23ms)
+11:18:36   ├─ /cases/asset-management-app-a-architecture/market-data/index.html (+16ms)
+11:18:36   ├─ /cases/asset-management-app-a-architecture/requirements/index.html (+21ms)
+11:18:36   ├─ /cases/asset-management-app-a-architecture/review-and-quality/index.html (+13ms)
+11:18:36   ├─ /cases/customer-support-ai-dx/index.html (+17ms)
+11:18:36   ├─ /cases/customer-support-ai-dx/customer-experience/index.html (+17ms)
+11:18:36   ├─ /cases/customer-support-ai-dx/design-principles/index.html (+14ms)
+11:18:36   ├─ /cases/customer-support-ai-dx/executive-summary/index.html (+16ms)
+11:18:36   ├─ /cases/customer-support-ai-dx/human-handoff/index.html (+15ms)
+11:18:36   ├─ /cases/customer-support-ai-dx/knowledge-design/index.html (+18ms)
+11:18:36   ├─ /cases/customer-support-ai-dx/poc-effect-evaluation/index.html (+24ms)
+11:18:36   ├─ /cases/customer-support-ai-dx/poc-evaluation/index.html (+17ms)
+11:18:36   ├─ /cases/customer-support-ai-dx/poc-metadata-improvement/index.html (+17ms)
+11:18:36   ├─ /cases/customer-support-ai-dx/responsibility-boundary/index.html (+18ms)
+11:18:36   ├─ /cases/customer-support-ai-dx/stopping-conditions/index.html (+28ms)
+11:18:36   ├─ /cases/customer-support-ai-dx/why-ai/index.html (+20ms)
+11:18:36   ├─ /cases/design-studies/data-migration/index.html (+35ms)
+11:18:36   ├─ /cases/design-studies/document-lifecycle/index.html (+32ms)
+11:18:36   ├─ /cases/design-studies/inquiry-analysis/index.html (+18ms)
+11:18:36   ├─ /cases/design-studies/metadata-batch/index.html (+41ms)
+11:18:36   ├─ /cases/design-studies/qualification-testing/index.html (+23ms)
+11:18:36   ├─ /cases/design-studies/rag-security/index.html (+24ms)
+11:18:36   ├─ /cases/specification-debt-review/index.html (+40ms)
+11:18:36   ├─ /cases/system-understanding/index.html (+30ms)
+11:18:36   ├─ /cases/system-understanding/connecting-ui-and-internals/index.html (+20ms)
+11:18:36   ├─ /cases/system-understanding/human-and-ai-knowledge/index.html (+22ms)
+11:18:36   ├─ /cases/system-understanding/project-structure/index.html (+18ms)
+11:18:36   ├─ /cases/system-understanding/qa-case-study/index.html (+20ms)
+11:18:36   ├─ /cases/system-understanding/qa-case-study-revisited/index.html (+18ms)
+11:18:36   ├─ /cases/system-understanding/qa-evaluation/index.html (+17ms)
+11:18:36   ├─ /cases/system-understanding/qa-operations/index.html (+17ms)
+11:18:36   ├─ /cases/system-understanding/rag-implementation/index.html (+18ms)
+11:18:37   ├─ /cases/system-understanding/rag-improvement/index.html (+21ms)
+11:18:37   ├─ /cases/system-understanding/recovering-code-structure/index.html (+19ms)
+11:18:37   ├─ /cases/system-understanding/system-understanding-problems/index.html (+17ms)
+11:18:37   ├─ /cases/system-understanding/visualizing-process-flows/index.html (+17ms)
+11:18:37   ├─ /cases/three-ai-maintenance/index.html (+20ms)
+11:18:37   ├─ /cases/three-ai-maintenance/code-generation-and-unit-tests/index.html (+23ms)
+11:18:37   ├─ /cases/three-ai-maintenance/cryptography-and-failure-modes/index.html (+28ms)
+11:18:37   ├─ /cases/three-ai-maintenance/implementation-design/index.html (+23ms)
+11:18:37   ├─ /cases/three-ai-maintenance/results-and-reflections/index.html (+26ms)
+11:18:37   ├─ /cases/three-ai-maintenance/reviewable-specifications/index.html (+20ms)
+11:18:37   ├─ /cases/three-ai-maintenance/sharing-current-specifications/index.html (+21ms)
+11:18:37   ├─ /cases/three-ai-maintenance/structuring-failure-handling/index.html (+20ms)
+11:18:37   ├─ /essays/ai-adoption-success-and-value/index.html (+25ms)
+11:18:37   ├─ /essays/ai-capability-and-organization/index.html (+26ms)
+11:18:37   ├─ /essays/ai-career-market/index.html (+23ms)
+11:18:37   ├─ /essays/ai-case-sharing-and-judgment/index.html (+19ms)
+11:18:37   ├─ /essays/ai-essence/index.html (+16ms)
+11:18:37   ├─ /essays/ai-intellectual-collaboration/index.html (+19ms)
+11:18:37   ├─ /essays/ai-investment-strategy/index.html (+160ms)
+11:18:37   ├─ /essays/ai-investment-strategy/business-analysis/index.html (+16ms)
+11:18:37   ├─ /essays/ai-investment-strategy/conclusion/index.html (+15ms)
+11:18:37   ├─ /essays/ai-investment-strategy/delegation-and-responsibility/index.html (+16ms)
+11:18:37   ├─ /essays/ai-investment-strategy/fde-and-capabilities/index.html (+19ms)
+11:18:37   ├─ /essays/ai-investment-strategy/governance-and-risks/index.html (+15ms)
+11:18:37   ├─ /essays/ai-investment-strategy/investment-lifetime/index.html (+29ms)
+11:18:37   ├─ /essays/ai-investment-strategy/knowledge-and-context/index.html (+15ms)
+11:18:37   ├─ /essays/ai-investment-strategy/learning-and-inheritance/index.html (+17ms)
+11:18:37   ├─ /essays/ai-investment-strategy/organization-models/index.html (+16ms)
+11:18:37   ├─ /essays/ai-investment-strategy/references/index.html (+15ms)
+11:18:37   ├─ /essays/ai-investment-strategy/resource-allocation/index.html (+21ms)
+11:18:37   ├─ /essays/ai-investment-strategy/to-be-and-requirements/index.html (+15ms)
+11:18:37   ├─ /essays/ai-investment-strategy/validation-and-outcomes/index.html (+17ms)
+11:18:37   ├─ /essays/ai-operation-management-improvement/index.html (+18ms)
+11:18:37   ├─ /essays/ai-roles-beyond-fde/index.html (+33ms)
+11:18:37   ├─ /essays/ai-technical-debt-and-maintenance/index.html (+24ms)
+11:18:37   ├─ /essays/ai-verification-cost-and-learning/index.html (+21ms)
+11:18:37   ├─ /essays/dx-and-value/index.html (+20ms)
+11:18:37   ├─ /essays/from-ai-efficiency-to-value/index.html (+24ms)
+11:18:37   ├─ /essays/it-strategy-and-not-building/index.html (+21ms)
+11:18:37   ├─ /essays/legacy-change-and-retirement/index.html (+23ms)
+11:18:37   ├─ /essays/model-competition-and-ecosystems/index.html (+34ms)
+11:18:37   ├─ /essays/rethink-work-before-ai/index.html (+21ms)
+11:18:38   ├─ /essays/software-feature-retirement/index.html (+23ms)
+11:18:38   ├─ /essays/trust-in-ai-generated-content/index.html (+21ms)
+11:18:38   ├─ /evaluation-hitl/code-evaluation-acceptance/index.html (+279ms)
+11:18:38   ├─ /evaluation-hitl/human-review-capability/index.html (+19ms)
+11:18:38   ├─ /evaluation-hitl/qa-evaluation/index.html (+116ms)
+11:18:38   ├─ /evaluation-hitl/responsibility-and-hitl/index.html (+221ms)
+11:18:38   ├─ /foundations/ai-business-design/index.html (+22ms)
+11:18:38   ├─ /foundations/ai-business-design/asking-versus-delegating/index.html (+47ms)
+11:18:38   ├─ /foundations/ai-business-design/delegation-and-responsibility/index.html (+75ms)
+11:18:38   ├─ /foundations/ai-business-design/evaluating-business-efficiency/index.html (+22ms)
+11:18:38   ├─ /foundations/ai-business-design/explainable-delegation/index.html (+21ms)
+11:18:38   ├─ /foundations/ai-business-design/human-judgment-capability/index.html (+32ms)
+11:18:38   ├─ /foundations/answer-scope/index.html (+53ms)
+11:18:38   ├─ /foundations/applicability-and-delegation/index.html (+31ms)
+11:18:38   ├─ /foundations/attention-information-flow/index.html (+173ms)
+11:18:39   ├─ /foundations/compute-optimal-scaling/index.html (+102ms)
+11:18:39   ├─ /foundations/conditional-probability/index.html (+199ms)
+11:18:39   ├─ /foundations/diffusion-language-models/index.html (+198ms)
+11:18:39   ├─ /foundations/guardrail-models/index.html (+202ms)
+11:18:39   ├─ /foundations/hallucination-mechanisms/index.html (+95ms)
+11:18:39   ├─ /foundations/in-context-learning/index.html (+146ms)
+11:18:40   ├─ /foundations/language-model-loss/index.html (+111ms)
+11:18:40   ├─ /foundations/layered-hallucination-controls/index.html (+75ms)
+11:18:40   ├─ /foundations/llm-as-probabilistic-model/index.html (+13ms)
+11:18:40   ├─ /foundations/mechanistic-interpretability/index.html (+118ms)
+11:18:40   ├─ /foundations/mixture-of-experts/index.html (+144ms)
+11:18:40   ├─ /foundations/neural-symbolic-proof/index.html (+98ms)
+11:18:40   ├─ /foundations/policy-gradient-learning/index.html (+201ms)
+11:18:40   ├─ /foundations/preference-learning-dpo/index.html (+155ms)
+11:18:41   ├─ /foundations/speculative-decoding/index.html (+132ms)
+11:18:41   ├─ /foundations/state-space-sequence-models/index.html (+190ms)
+11:18:41   ├─ /foundations/test-time-compute-allocation/index.html (+85ms)
+11:18:41   ├─ /foundations/transformer-computational-limits/index.html (+166ms)
+11:18:41   ├─ /foundations/verifiable-reward-reasoning/index.html (+155ms)
+11:18:41   ├─ /knowledge-context/context-before-model-performance/index.html (+25ms)
+11:18:41   ├─ /knowledge-context/human-and-ai-documentation/index.html (+98ms)
+11:18:41   ├─ /knowledge-context/prompt-failure-modes/index.html (+91ms)
+11:18:41   ├─ /knowledge-context/prompt-structure/index.html (+113ms)
+11:18:42   ├─ /knowledge-context/qa-behavior-constraints/index.html (+142ms)
+11:18:42   ├─ /knowledge-context/qa-operations/index.html (+45ms)
+11:18:42   ├─ /practices/adoption-governance/index.html (+28ms)
+11:18:42   ├─ /reference/evaluation-metrics/index.html (+55ms)
+11:18:42   ├─ /reference/glossary/index.html (+486ms)
+11:18:42   ├─ /reference/mathematical-reference/index.html (+225ms)
+11:18:43   ├─ /reference/responsibility-state-model/index.html (+20ms)
+11:18:43   ├─ /software-engineering/ai-design-assistance/index.html (+18ms)
+11:18:43   ├─ /software-engineering/code-generation-models/index.html (+140ms)
+11:18:43   ├─ /software-engineering/code-maintenance-context/index.html (+96ms)
+11:18:43   ├─ /software-engineering/development-workflow/index.html (+195ms)
+11:18:43   ├─ /software-engineering/engineering-judgment-in-ai-code-review/index.html (+21ms)
+11:18:43   ├─ /software-engineering/multi-ai-orchestration/index.html (+304ms)
+11:18:43 ✓ Completed in 9.05s.
+
+11:18:43 [build] ✓ Completed in 10.86s.
+Reference search: 4 public documents, 1357 items, 1535284 decoded bytes; 234206 transfer bytes; /_astro/reference-search.c1951ad98233cf69.json.gz
+11:18:45 [build] 159 page(s) built in 13.68s
+11:18:45 [build] Complete!
+Verified 63 selected review targets, published promotions, draft isolation and identical public-only search.
+Review analytics: all HTML pages omit GA initialization and loader.
+Review targets retained: 63 selected targets (published targets use normal visibility)
+Browser-only audit: 223 HTML; no app manifest, worker, install/update control or PWA-only icons.
+## validation.log
+{
+  "gitHeadAtValidation": "f6c26d5d1b345552e3a81f6ef7949deb44e1ae2a",
+  "base": "f6c26d5d1b345552e3a81f6ef7949deb44e1ae2a",
+  "manuscriptHashes": {
+    "essays/rethink-work-before-ai": "d7c6ca8f8586b52548dec30afbe865aee3b13197078d32c0a903a9e4cfe0954e",
+    "essays/software-feature-retirement": "98f1042f39de896edd287d16312cee5aa9a5d0ce02437d3e1dfb78967f34c978",
+    "essays/ai-technical-debt-and-maintenance": "612aab7c246d3b48b3d625abb06d65eb6e88ec7250136727fdd4f4bb1db9aa96"
+  },
+  "unchangedManuscripts": 174,
+  "articles": [
+    {
+      "id": "essays/rethink-work-before-ai",
+      "title": "AI導入の前に、廃止できる業務を探せ",
+      "summary": "自動連携後も残る転記・照合を、IPOとAs-Is／To-Beで分析する架空事例。ECRSを適用し、業務目的・内部統制・後工程への影響から、廃止とAI活用を選び分ける。",
+      "status": "published",
+      "characters": 3132,
+      "figures": 1,
+      "beforeCharacters": 3132,
+      "htmlBytes": 42891,
+      "gzipBytes": 12955,
+      "dom": 388,
+      "preservedAnchors": 27
+    },
+    {
+      "id": "essays/software-feature-retirement",
+      "title": "機能を廃止するという設計 ― ソフトウェアの引き算",
+      "summary": "企業のソフトウェア機能の必要性を再評価し、維持・簡素化・統合・移行・廃止を選ぶ。独自集計を架空例に、要求・依存・情報不足・利用者への影響から安全に終える条件を考える。",
+      "status": "draft",
+      "characters": 4879,
+      "figures": 1,
+      "beforeCharacters": 4879,
+      "htmlBytes": 47415,
+      "gzipBytes": 14637,
+      "dom": 396,
+      "preservedAnchors": 14
+    },
+    {
+      "id": "essays/ai-technical-debt-and-maintenance",
+      "title": "AIで作ったものを、誰が維持するのか",
+      "summary": "守るべきものは、作ったソフトウェアではなく提供価値。Rosariumの退役管理と架空の料金計算から、保守能力・技術的負債・企業の制約を分析し、価値を見極めて採用し、維持・代替・廃止を選び直す設計を考える。",
+      "status": "draft",
+      "characters": 5387,
+      "figures": 1,
+      "beforeCharacters": 3768,
+      "htmlBytes": 49750,
+      "gzipBytes": 15478,
+      "dom": 400,
+      "preservedAnchors": 16
+    }
+  ],
+  "withdrawal": {
+    "preservedRevision": "e35135ff4811fa7417eb9eab0794ef2b1080dc75",
+    "removedAssets": 8,
+    "retiredPage": false,
+    "compatibilityPage": false,
+    "ordinaryUrlSetUnchanged": true,
+    "gardenNotesUnchanged": true,
+    "reviewTargets": 63
+  },
+  "status": "passed"
+}
+## browser.log
+## npm test
+
+> test
+> node --test scripts/*.test.mjs
+
+✔ former design guides are integrated into the five existing system design groups (108.5947ms)
+✔ system design routes cover 25 active originals exactly once (109.1658ms)
+✔ integrated guide summaries retain responsibility, information, verification and lifecycle distinctions (0.342ms)
+✔ DX shows public series covers once and counts only published chapters (1.5945ms)
+✔ draft, retired and other-domain covers stay out of the DX series list (3.0602ms)
+✔ AI groups contain one primary-owned entry for every approved article (1.7799ms)
+✔ AI themes are direct article groups without intermediate page targets (1.2515ms)
+✔ prerequisite order remains learning before preference and reward verification (1.2034ms)
+✔ ordinary production readers initialize GA4 immediately, including mobile and CUBOT devices (17.1915ms)
+✔ page_view retains safe campaign attribution while removing arbitrary queries and referrer details (9.7044ms)
+✔ obvious automated clients do not load or initialize analytics (38.6309ms)
+✔ local builds and preview deployments never send production analytics (21.3304ms)
+✔ explicit and persistent opt-out suppress all initialization, including ordinary browser automation (18.16ms)
+✔ blocked storage does not accidentally disable ordinary readers; unrelated query flags do not opt in or out (8.7623ms)
+✔ Tailscale, alternate hosts and HTTP never initialize even with production HTML (30.8195ms)
+✔ browser QA blocker intercepts Google endpoints and installs the measurement disable flag before navigation (6.5068ms)
+✔ the November 26 transitions remain preserved alongside the separately approved November 27 retirement (8658.4237ms)
+✔ unique knowledge is integrated into the existing argument rather than appended (86.9757ms)
+✔ old URLs use the existing noindex canonical redirect pattern and same-day history is additive (0.4683ms)
+✔ all archive text and UI boundary token pairs meet their AA contrast thresholds (165.5416ms)
+✔ archive reason is an unchanged first sentence, not an invented summary (1.3414ms)
+✔ archive destination uses only a literal existing redirect, not guessed links (1.4441ms)
+✔ new eligibility is state-driven and excludes private, historical, Career and compatibility indexes (1.9813ms)
+✔ production catalogue dynamically covers every eligible collection item and omits private data (871.7475ms)
+✔ catalogue distinguishes registered successors, readable retired items, index consolidation and missing items (1.5941ms)
+✔ title and category are resolved fresh without rewriting stored identity (0.7993ms)
+✔ Book cover and chapters remain distinct saved keys (0.8588ms)
+✔ stored JSON preserves unresolved records and collapses only identical qualified IDs (2.8657ms)
+✔ malformed JSON, unknown schema/site, wrong types and extra keys are rejected (0.9297ms)
+✔ stored JSON size, item count and string length are bounded before writes (4.537ms)
+✔ unsafe or external URLs are rejected, snapshot HTML stays inert text (0.7815ms)
+✔ new record keeps collection identity and validates snapshots before persistence (0.8495ms)
+✔ ID guard rejects duplicate, case collision, published rename and retired ID reuse (0.7427ms)
+✔ Home has no breadcrumb; static pages have reader-facing current names (12.9397ms)
+✔ Book, essay series and design studies use real parent pages (0.6043ms)
+✔ Private/unselected covers are not invented; archive routes use existing groups (0.5313ms)
+✔ Career emphasis renders without literal Markdown delimiters (258.9737ms)
+✔ case context uses explicit metadata and the existing business registry (1.5021ms)
+✔ new personal cases are found without names, and chapters are not duplicated (1.4898ms)
+✔ a private draft fixture requires exact review selection and stays out of the public catalogue (0.7481ms)
+✔ the integrated personal case preserves its ID and resolves the approved successor (6.9304ms)
+✔ production keeps the source case until the replacement becomes visible (2.2803ms)
+✔ review and future publication show a single integrated case without an intermediate group (0.2859ms)
+✔ planned compatibility keeps query values and maps known and unknown fragments without chaining (0.5662ms)
+✔ a publication fixture resolves a legacy saved ID through the existing successor catalogue (0.9333ms)
+✔ only the known _ga client format is decoded, preserving full numeric precision (1.5936ms)
+✔ Cookie Store requests only _ga and ignores unrelated results (1.283ms)
+✔ legacy fallback retains exact _ga only; denied cookies are reported without exceptions (1.599ms)
+✔ official get takes precedence and issues no configuration or event commands (0.9208ms)
+✔ late initialization is queried once; absent or non-responsive tags time out to existing cookie (49.7417ms)
+✔ late callbacks cannot overwrite a completed timeout result (13.3658ms)
+✔ missing, unsupported and ambiguous cookies do not manufacture or silently choose IDs (81.9593ms)
+✔ coarse labels distinguish PC, Android Chrome, iOS and Chromium-derived browsers (1.0042ms)
+✔ explicit preview records reuse the production compatibility renderer without publishing other aliases (32.3571ms)
+✔ preview compatibility refuses nonexistent anchors (58.4437ms)
+✔ preview compatibility refuses chains (40.801ms)
+✔ explicit case registries distinguish real work from design studies without inferring from kind (1.5889ms)
+✔ subject labels are independent of DX placement and distinguish essays (0.3556ms)
+✔ canonical AI tag spellings retain reader-purpose extraction (798.3958ms)
+✔ publication starts history and preserves original date precision (4.0559ms)
+✔ new publication is not duplicated as a revision; revisions stay chronological (0.5137ms)
+✔ aggregate counts separate publication, revision and Case without titles (0.9354ms)
+✔ update_note is preserved in the dated revision without duplicating an event (1.0746ms)
+✔ Home includes today through day 29, excluding future, old and month-only dates (18.0259ms)
+✔ confirmed source dates supersede operational fallback without changing revisions (0.3942ms)
+✔ search lifecycle defaults, URL state and OR filters preserve explicit retirement opt-in (2.5597ms)
+✔ retired records remain routable but are excluded from normal discovery (0.3151ms)
+✔ lifecycle never makes drafts or explicitly private content public (0.2481ms)
+✔ ordinary indexes show only active metadata while history URLs remain published (0.2123ms)
+✔ archive categories follow metadata rather than titles and omit individual book chapters (4.4174ms)
+✔ obsolete Cases and articles have separate entrances, while retirement is shared (0.4266ms)
+✔ archive meta labels combine lifecycle and metadata-based content type (1.1091ms)
+✔ essay metadata stays in obsolete articles even at a legacy Case URL (0.8056ms)
+✔ archive anchors survive title changes and distinguish identical slugs in different collections (0.9089ms)
+✔ Japanese date labels preserve known precision without inventing a day (1.2931ms)
+✔ six independent public design studies preserve virtual labels and publication dates (2.3654ms)
+✔ each study explains a concrete scenario before its verification plan (0.7022ms)
+✔ concrete studies connect examples to six valid responsive SVG models (0.9554ms)
+✔ topic boundaries preserve safe retries, business review and version validity (0.2515ms)
+✔ inquiry classification and workload tables reconcile without turning assumptions into results (0.7509ms)
+✔ test, security and revision scenarios state expected outcomes and preserve review boundaries (0.3446ms)
+✔ qualification testing preserves legacy destinations beside their corresponding sections (0.3483ms)
+✔ source-based scenarios retain review work and timing without inventing rollout results (0.2835ms)
+✔ reader-facing examples use Japanese names while keeping diagram identities stable (0.8434ms)
+✔ gateway count follows public active study metadata, excluding the hub and duplicates (2.5126ms)
+✔ study relationships are filtered by their source Case without unrelated fallbacks (0.4212ms)
+✔ another registered source Case remains isolated from existing studies (0.394ms)
+✔ draft previews require an explicit matching ID and nonpublic draft (1.1832ms)
+✔ code-generation branches retain distinct tool and candidate paths (35.8362ms)
+✔ narrow editorial graphs preserve the source states and all transitions (242.3737ms)
+✔ Japanese explanatory labels retain original identities, graph connections and mathematical geometry (3836.8617ms)
+✔ native narrow diagrams retain labels, identifiers and plotted geometry (1072.0826ms)
+✔ case gateway keeps independent real nodes and a single derived virtual node (wide/light) (16.521ms)
+✔ case gateway keeps independent real nodes and a single derived virtual node (wide/dark) (3.3334ms)
+✔ case gateway keeps independent real nodes and a single derived virtual node (narrow/light) (14.5422ms)
+✔ case gateway keeps independent real nodes and a single derived virtual node (narrow/dark) (8.1594ms)
+✔ knowledge map retains four peer areas and distinguishes author/common knowledge (wide) (5.6745ms)
+✔ knowledge map retains four peer areas and distinguishes author/common knowledge (narrow) (10.1922ms)
+✔ reader sitemap uses actual connectors instead of text-arrow diagrams (3.0032ms)
+✔ shutdown article preserves the reported investigation without the withdrawn invented code (2.4194ms)
+✔ daily article revision describes the reported investigation (0.4449ms)
+✔ all 25 dates and 147 raw publication/revision events remain exact (4.5503ms)
+✔ Book release is a single final-state topic without erasing the two earlier publication events (0.3039ms)
+✔ reader summaries are explicit and correction evidence remains visible (0.4406ms)
+✔ reader detail schema rejects empty and duplicate records (0.4048ms)
+✔ reader topic links use direct destinations instead of compatibility hops (5.4846ms)
+✔ site icon assets have valid SVG and expected PNG dimensions (19.0734ms)
+✔ all approved compatibility URLs are unique and resolve without chains (8.7178ms)
+✔ compatibility preserves query and hash, giving explicit mappings precedence (9.3609ms)
+✔ five AI domains cover all 17 current articles exactly once and preserve prerequisite order (0.4366ms)
+✔ virtual study IDs are independent of the listing location (0.2569ms)
+✔ only the approved investigation article is retired and its original manuscript remains intact (8684.8449ms)
+✔ the Book preserves historical bodies outside the explicitly recorded editorial revisions and all first-publication dates (824.2156ms)
+✔ November 27 retirement is additive and prior publication and revision events remain (0.4326ms)
+✔ investment/reform candidate preserves source body and publication identities (108.8501ms)
+✔ investment/reform every legacy heading maps directly to preserved explanation (1.0387ms)
+✔ investment/reform old bookmark resolves without modifying saved user object (6.5825ms)
+✔ investment/reform retains the NPV formula and all stated applicability conditions (2.2819ms)
+✔ Book preserves source blocks except the author-withdrawn checklist (9.2623ms)
+✔ Approved Book is public and all twelve illustrations occur once (0.444ms)
+✔ all 45 migration proposals have direct Book destinations (1.794ms)
+✔ author-withdrawn chapter and cover stay outside Book publication (0.2804ms)
+✔ all 45 approved legacy anchors use the registered direct Book migration (3.9233ms)
+✔ general design is distinct from AI applications and Cases keep their owner (74.2907ms)
+✔ domain-related cases never cross their primary category (15.5462ms)
+✔ curated reading routes use unique existing public active originals (385.4927ms)
+✔ general design breadcrumbs do not manufacture an AI intermediate parent (2.4915ms)
+✔ unclassified manuscripts cannot silently become AI foundations (0.599ms)
+✔ sidebar policy preserves chapter TOC, empty tabs and disabled-page behavior (3.4419ms)
+✔ SEO page types retain article/profile precedence and legacy collection aliases (0.5203ms)
+✔ archive grouping preserves category order, item order and input ownership (75.2723ms)
+[1:1-3:4: Failed to parse Markdown file "undefined":
+Unsupported directive: unknown] {
+  ancestors: [
+    {
+      type: 'containerDirective',
+      name: 'unknown',
+      attributes: {},
+      children: [Array],
+      position: [Object]
+    }
+  ],
+  cause: undefined,
+  column: 1,
+  fatal: true,
+  file: '',
+  line: 1,
+  place: {
+    start: { line: 1, column: 1, offset: 0 },
+    end: { line: 3, column: 4, offset: 19 }
+  },
+  reason: 'Unsupported directive: unknown',
+  ruleId: undefined,
+  source: undefined,
+  actual: undefined,
+  expected: undefined,
+  note: undefined,
+  url: undefined
+}
+✔ seven semantic directives preserve body and escape attributes (179.425ms)
+✔ unsupported directive is rejected (3.542ms)
+✔ Static SVG and base-path links survive Markdown processing (13.5689ms)
+✔ root deployment normalizes legacy local paths without altering external repositories (4.389ms)
+✔ new publications include independent articles and only Book/series overviews, once (2.7468ms)
+✔ updates, retired/integrated, private, draft and unknown-date contents do not appear (0.3805ms)
+✔ 28 November displays the integrated Book overview without its source or seven chapters (93.1658ms)
+✔ HTML and Markdown headings use the same rule and preserve old fragments (18.2629ms)
+✔ short and excluded pages have no contents; hidden and navigation headings do not count (3.0575ms)
+✔ generated ids avoid existing ids and duplicate labels deterministically (6.2042ms)
+✔ indexes use metadata ids and curated anchors, not title-derived ids (2.5596ms)
+✔ Garden Notes remains navigable within a single month and preserves source date anchors (6.5973ms)
+✔ long single-chapter and h3-only articles retain useful sections without including h4 (5.0335ms)
+✔ page opening keeps metadata compact and places shared mobile contents after the title (12.9057ms)
+✔ expanded page contents expose Japanese heading links and exclude history (4.0594ms)
+✔ serial contents use issue labels while existing Books retain chapter labels (2.6391ms)
+✔ a marked Book pitch precedes mobile contents and retained metadata (3.0719ms)
+✔ h3-only articles render the same semantic hierarchy as their existing TOC without changing anchors or text (2.815ms)
+✔ planning retains its entry and legacy anchor without the boundary explanation (28.7201ms)
+✔ planning reader purpose derives existing knowledge tags and excludes Case experience (0.9013ms)
+✔ planning references preserve existing classification; support QA records the SA boundary (34.4557ms)
+✔ planning publication and Career aspirations retain distinct histories (3.1678ms)
+✔ ordinary hard breaks become soft lines without merging paragraphs (10.9381ms)
+✔ code, math, quotes and contents subtitles retain meaningful formatting (19.0651ms)
+✔ publication links resolve locally while unavailable source links retain content (23.7328ms)
+✔ career links become local and removed routes cannot remain clickable (2.9071ms)
+✔ raw HTML diagram sources and source sets use domain-root assets (2.7463ms)
+✔ explicit portfolio link allowance preserves only the approved repository (2.4114ms)
+✔ recorded revisions reject stale dates and unpublished targets (1.7412ms)
+✔ article history uses canonical last_updated before legacy updated_at (0.7371ms)
+✔ plain history stays compatible and today's seven substantive revisions are linked once (3.0463ms)
+✔ history rejects duplicate dates or content links across change items (0.9558ms)
+✔ November renovation records public changes without announcing review-only drafts (2.3225ms)
+✔ content links cannot become external URLs or parent traversal paths (0.2938ms)
+✔ Garden Notes links newly published content without a per-date flag (0.3373ms)
+✔ October 18 highlights the design revision and reported investigation (2.1374ms)
+✔ the article revision appears once, independently of the daily title (15.3682ms)
+✔ PoC publication history is preserved when its body is kept in the two Book PoC chapters (4.7047ms)
+✔ public histories focus on PoC failures and improvements (0.5466ms)
+✔ multiple topics preserve the single daily record and reject invalid topic links (0.3672ms)
+✔ topic destinations are optional and category updates can link both affected categories (0.3589ms)
+✔ the 26 November revised Book topic links only to its overview and preserves the previous daily record (0.5634ms)
+✔ same-day publication and integration preserve both events without duplicate event records (0.5549ms)
+✔ same-day asset application topics represent the final Book while retaining original events (0.2607ms)
+✔ dated appendix keeps the immutable original and verifies both content segments (1.7225ms)
+✔ original and appendix tampering remain errors (2.1676ms)
+✔ appendices require matching date, unique marker and a recorded reason (1.1893ms)
+✔ recorded wrap corrections preserve original checksum protection (0.5558ms)
+✔ approved title references are reversible without weakening recovered body checksums (0.6624ms)
+✔ source metadata classifies blocks and mixed rows without changing facts, keys or anchors (71.4882ms)
+✔ heading classification changes only the following block, including its trailing conditions (7.7576ms)
+✔ all categories are unique, metadata rejects unknown, unclassified or redundant assignments (0.7223ms)
+✔ browsing filters only primary category; search remains global and clearing restores the supplied browse category (0.9638ms)
+✔ result category label and browse grouping do not change the FAQ question or answer (2.5643ms)
+✔ FAQ retains table fields, conditions and anchors while document introduction stays outside FAQ (33.7212ms)
+✔ obsolete category lists are excluded, citations stay page-only and empty headings retain only anchors (7.9783ms)
+✔ unassigned supplements fail rather than silently lose technical conditions (4.2868ms)
+✔ normal and searched items share exactly the same question/answer rendering (1.6048ms)
+✔ formulas in question and answer stay as rendered mathematics (0.9035ms)
+✔ reference index and panel use canonical collection entries in source order (2.4103ms)
+✔ Japanese queries match existing English reference terminology (0.5528ms)
+✔ panel preferences reject corrupt types and clamp supported view settings (0.4613ms)
+✔ desktop width budget preserves room for article and left rail (0.2927ms)
+✔ English aliases retain exact matches after typographic quote rendering (2.5122ms)
+✔ reference normalization preserves mathematical distinctions and normalizes case, width, TeX and existing aliases (0.7289ms)
+✔ item search ranks exact name, prefix, partial name, then explanation (1.9193ms)
+✔ Japanese, English and abbreviations lead to the same item; terms use AND (0.5494ms)
+✔ HTML extraction creates individual table rows and leaf definitions, retaining rendered mathematics and real source anchors (24.3423ms)
+✔ line-broken state labels and semicolon abbreviations retain exact-name priority (4.8916ms)
+✔ symbol aliases come from the actual TeX, including Greek commands and single-letter variables (0.4773ms)
+✔ typographic apostrophes in rendered aliases match typed apostrophes (2.1078ms)
+✔ suggestions correct registered English and Japanese misspellings without modifying input (3.4807ms)
+✔ literal matches rank first, normalization supports kana and fullwidth, symbols remain distinct (2.8127ms)
+✔ suggestions deduplicate titles, bound output and avoid fuzzy overrides on exact matches (0.938ms)
+✔ curated evidence links are bidirectional, bounded and do not repeat body links (14.9224ms)
+✔ explicit recommendations are excluded while later body and inline references remain (10.8553ms)
+✔ ordinary related-word headings are not extracted and headings keep their boundary (1.5032ms)
+✔ review verification follows active, obsolete and directly readable retired lifecycle rules (51.898ms)
+✔ integrated content verifies the registered successor, canonical, redirect and destination anchor (10.6013ms)
+✔ adding a review retains previous targets and removes duplicates (2.5031ms)
+✔ shared staging profile retains all requested review groups (5.7848ms)
+✔ substantive changes require an editorial date, including private drafts (24.741ms)
+✔ same-day edits and tag-only changes do not force a fabricated date (5.8137ms)
+✔ feed activity and change type use last_updated ahead of legacy dates (0.3136ms)
+✔ prose wrap-only edits preserve editorial dates but code changes do not (4.7216ms)
+✔ Home keeps the site introduction and routes professional detail to Career (41.3116ms)
+✔ reference selection precedes actual review and preserves the author's three-way comparison (3.206ms)
+✔ the selected method is consistent in prose, the interactive diagram and Career (3.1808ms)
+✔ observed counts and duration remain distinct from unmeasured superiority and coverage (14.9268ms)
+✔ retained structure figures and the legacy third anchor remain accessible (16.5165ms)
+✔ the review workflow is a static accessible diagram and retains human decisions (9.1689ms)
+✔ seven approved sources keep original body, publication date and identity while retiring (580.1148ms)
+✔ every registered old fragment goes directly to its preserved section without redirect chains (89.172ms)
+✔ existing bookmark identity and saved object survive; successor opens the corresponding section (29.9602ms)
+✔ the original integration history survives subsequent revisions and dates match latest lifecycle events (23.9078ms)
+✔ overview separates search eligibility from item-level answer authorization (4.1346ms)
+✔ support explanations separate comparison, functional selection, responsibility and conditional stopping (0.5337ms)
+✔ support explanations stay Japanese, static and distinguish design from public production results (3.1833ms)
+✔ removed validation-stage comparison is no longer registered (0.2239ms)
+✔ comparison forks from one decision into automatic reply and continued human investigation (1.3183ms)
+✔ PoC diagram labels use the Book's answer accuracy metric rather than search precision (0.2318ms)
+✔ support Book preserves eleven ordered routes and publication metadata (49.3562ms)
+✔ real work, PoC findings and unverified production outcomes are distinct (13.6711ms)
+✔ first PoC evaluates the unfiltered method and reports retrieval 72 percent (2.5087ms)
+✔ initial retrieval finding does not inherit an estimated sample denominator (0.9274ms)
+✔ architecture separates the original system, RAG management and customer QA (1.0901ms)
+✔ candidate generation, approval and revision remain design boundaries (0.9086ms)
+✔ retrieval eligibility and answer permission retain independent checks and human continuation (1.1921ms)
+✔ both PoCs use answer correctness rather than retrieval precision (1.9644ms)
+✔ remaining four percent means conservative escalation, not wrong customer answers (1.086ms)
+✔ specialist routing estimates are not promoted alongside measured retrieval (1.2628ms)
+✔ self-resolution and workload projection remain separate from retrieval percent (1.182ms)
+✔ baseline workload reconciles measured categories without changing business targets (1.2683ms)
+✔ handoff preserves structured facts, sources and continuation of specialist work (1.8598ms)
+✔ initial chapters do not anticipate metadata implementation or measured outcomes (5.924ms)
+✔ final chapter concludes PoC goal achievement without a production-readiness list (1.008ms)
+✔ legacy routes and chapter anchors remain available after the reorganization (1.1276ms)
+✔ real work in other Case and Career is not reclassified (1.6889ms)
+✔ metadata diagrams separate candidate generation, human corrections and approval (0.2163ms)
+✔ two PoCs follow initial retrieval, RAG management construction and improved retrieval (17.8207ms)
+✔ removed editorial notes and deleted chapter sections do not return (17.8702ms)
+✔ one existing Case has nine ordered chapters and preserves old publication dates and retired URLs (72.4849ms)
+✔ the author effort and comparison limit are explicit at the opening and in the listing summary (22.8ms)
+✔ input hypothesis and changes to the requested work remain distinct (1.7128ms)
+✔ lock ownership, separate memory leaks, and the original crash are not equated (2.5247ms)
+✔ the later leak retains rejected candidates, direct code verification, and responsible repair (1.0854ms)
+✔ diagrams are accessible, captioned, dual-theme and honest about the timing boundary (41.2776ms)
+✔ public text is anonymous and future improvements are separated from experience (25.6681ms)
+✔ the author hands off for about two weeks and the reported crash fix belongs to the responsible parties (4.8938ms)
+✔ unconfirmed direct causality is not presented as complete rejection of involvement (6.2137ms)
+✔ release metadata preserves original publication dates and dates new chapters on 26 November (15.7113ms)
+✔ every presentation is tied to a real canonical fenced example (35.8991ms)
+✔ flows retain every step and tables retain every cell without executable markup (34.3822ms)
+✔ all retained real code, templates and unknown blocks remain untouched (0.4174ms)
+✔ integrating duplicate notices preserves every specific SVG label and geometry (64.2419ms)
+✔ absorbing-mask illustration encodes the unchanged probabilities in bar widths (4.0584ms)
+✔ vertical maintenance flow preserves all stages and reference paths at readable widths (1.6372ms)
+✔ diagram labels retain Japanese words and atomic mathematical notation (3.4056ms)
+✔ function arguments and complexity notation remain together (0.466ms)
+ℹ tests 270
+ℹ suites 0
+ℹ pass 270
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 10785.7757
