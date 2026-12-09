@@ -1,0 +1,3 @@
+import fs from 'node:fs';import {load} from 'cheerio';
+const $=load(fs.readFileSync('D:/99.CodexData/.codex/worktrees/rosarium-ai-design-essays-r8-20261209/Rosarium/dist-review/essays/rethink-work-before-ai/index.html','utf8'));fs.writeFileSync('docs/ecrs-business-redesign-20261209/before-anchors.json',JSON.stringify($('main h2[id],main h3[id],main span[id]').toArray().map(e=>$(e).attr('id')),null,2));
+const n=load(fs.readFileSync('dist/essays/rethink-work-before-ai/index.html','utf8'));console.log(JSON.stringify({title:n('title').text(),og:n('meta[property="og:title"]').attr('content'),description:n('meta[name="description"]').attr('content')}));

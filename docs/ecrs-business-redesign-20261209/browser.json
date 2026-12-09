@@ -1,0 +1,157 @@
+{
+  "method": "Microsoft Edge headless:false. Fresh contexts; analytics blocked before navigation. 390/320 are viewport emulation, not a physical smartphone.",
+  "pages": [
+    {
+      "id": "essays/rethink-work-before-ai",
+      "width": 1440,
+      "theme": "light",
+      "http": 200,
+      "overflow": false
+    },
+    {
+      "id": "essays/ai-software-value-lifecycle",
+      "width": 1440,
+      "theme": "light",
+      "http": 200,
+      "overflow": false
+    },
+    {
+      "id": "essays/rethink-work-before-ai",
+      "width": 1440,
+      "theme": "dark",
+      "http": 200,
+      "overflow": false
+    },
+    {
+      "id": "essays/ai-software-value-lifecycle",
+      "width": 1440,
+      "theme": "dark",
+      "http": 200,
+      "overflow": false
+    },
+    {
+      "id": "essays/rethink-work-before-ai",
+      "width": 390,
+      "theme": "light",
+      "http": 200,
+      "overflow": false
+    },
+    {
+      "id": "essays/ai-software-value-lifecycle",
+      "width": 390,
+      "theme": "light",
+      "http": 200,
+      "overflow": false
+    },
+    {
+      "id": "essays/rethink-work-before-ai",
+      "width": 390,
+      "theme": "dark",
+      "http": 200,
+      "overflow": false
+    },
+    {
+      "id": "essays/ai-software-value-lifecycle",
+      "width": 390,
+      "theme": "dark",
+      "http": 200,
+      "overflow": false
+    },
+    {
+      "id": "essays/rethink-work-before-ai",
+      "width": 320,
+      "theme": "light",
+      "http": 200,
+      "overflow": false
+    },
+    {
+      "id": "essays/ai-software-value-lifecycle",
+      "width": 320,
+      "theme": "light",
+      "http": 200,
+      "overflow": false
+    },
+    {
+      "id": "essays/rethink-work-before-ai",
+      "width": 320,
+      "theme": "dark",
+      "http": 200,
+      "overflow": false
+    },
+    {
+      "id": "essays/ai-software-value-lifecycle",
+      "width": 320,
+      "theme": "dark",
+      "http": 200,
+      "overflow": false
+    }
+  ],
+  "svg": [
+    {
+      "url": "/diagrams/ai-design-essays/integration-and-residual-work-wide-light.svg",
+      "overflow": false
+    },
+    {
+      "url": "/diagrams/ai-design-essays/integration-and-residual-work-wide-dark.svg",
+      "overflow": false
+    },
+    {
+      "url": "/diagrams/ai-design-essays/integration-and-residual-work-narrow-light.svg",
+      "overflow": false
+    },
+    {
+      "url": "/diagrams/ai-design-essays/integration-and-residual-work-narrow-dark.svg",
+      "overflow": false
+    },
+    {
+      "url": "/diagrams/ai-design-essays/asset-dependencies-wide-light.svg",
+      "overflow": false
+    },
+    {
+      "url": "/diagrams/ai-design-essays/asset-dependencies-wide-dark.svg",
+      "overflow": false
+    },
+    {
+      "url": "/diagrams/ai-design-essays/asset-dependencies-narrow-light.svg",
+      "overflow": false
+    },
+    {
+      "url": "/diagrams/ai-design-essays/asset-dependencies-narrow-dark.svg",
+      "overflow": false
+    }
+  ],
+  "withdrawal": [
+    {
+      "width": 1440,
+      "theme": "light",
+      "http": 404
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "http": 404
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "http": 404
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "http": 404
+    },
+    {
+      "width": 320,
+      "theme": "light",
+      "http": 404
+    },
+    {
+      "width": 320,
+      "theme": "dark",
+      "http": 404
+    }
+  ],
+  "noJavaScript": true,
+  "status": "passed"
+}

@@ -1,0 +1,36 @@
+{
+  "base": "2ffee78767fb20c8c3d061cff65be3f334eb7b61",
+  "gitHeadAtValidation": "2ffee78767fb20c8c3d061cff65be3f334eb7b61",
+  "manuscriptHashes": {
+    "essays/rethink-work-before-ai": "c8574325bd0da5a68e85c5a9208a25d5e293326c3fc814262bb8c46e7e3f119e",
+    "essays/ai-software-value-lifecycle": "c5697966ec9041d6fd273c656f39ea5e95afdcff02834bd559ed2694392761c0"
+  },
+  "first": {
+    "beforeCharacters": 3132,
+    "afterCharacters": 3502,
+    "figuresBefore": 1,
+    "figuresAfter": 1,
+    "sections": 4,
+    "preservedAnchors": 27,
+    "htmlBytes": 44860,
+    "gzipBytes": 13384
+  },
+  "unchangedManuscripts": 171,
+  "limitedReferenceEdits": [
+    "essays/ai-investment-strategy/to-be-and-requirements",
+    "essays/ai-software-value-lifecycle"
+  ],
+  "unchangedPublicAssets": 460,
+  "modifiedFigures": [
+    "public/diagrams/ai-design-essays/integration-and-residual-work-narrow-dark.svg",
+    "public/diagrams/ai-design-essays/integration-and-residual-work-narrow-light.svg",
+    "public/diagrams/ai-design-essays/integration-and-residual-work-wide-dark.svg",
+    "public/diagrams/ai-design-essays/integration-and-residual-work-wide-light.svg"
+  ],
+  "ordinaryUrlSetUnchanged": true,
+  "bookmarkIdentitiesUnchanged": true,
+  "gardenNotesUnchanged": true,
+  "secondDraft": true,
+  "withdrawnDraftsAbsent": true,
+  "status": "passed"
+}
