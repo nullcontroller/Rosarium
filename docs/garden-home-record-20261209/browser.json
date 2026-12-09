@@ -1,0 +1,62 @@
+{
+  "status": "passed",
+  "method": "Edge headless:false; narrow viewport emulation",
+  "rows": [
+    {
+      "route": "/",
+      "width": 1440,
+      "theme": "light",
+      "recordVisible": true,
+      "overflow": false
+    },
+    {
+      "route": "/garden-notes/",
+      "width": 1440,
+      "theme": "light",
+      "recordVisible": true,
+      "overflow": false
+    },
+    {
+      "route": "/",
+      "width": 1440,
+      "theme": "dark",
+      "recordVisible": true,
+      "overflow": false
+    },
+    {
+      "route": "/garden-notes/",
+      "width": 1440,
+      "theme": "dark",
+      "recordVisible": true,
+      "overflow": false
+    },
+    {
+      "route": "/",
+      "width": 390,
+      "theme": "light",
+      "recordVisible": true,
+      "overflow": false
+    },
+    {
+      "route": "/garden-notes/",
+      "width": 390,
+      "theme": "light",
+      "recordVisible": true,
+      "overflow": false
+    },
+    {
+      "route": "/",
+      "width": 390,
+      "theme": "dark",
+      "recordVisible": true,
+      "overflow": false
+    },
+    {
+      "route": "/garden-notes/",
+      "width": 390,
+      "theme": "dark",
+      "recordVisible": true,
+      "overflow": false
+    }
+  ]
+}

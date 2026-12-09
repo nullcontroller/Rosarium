@@ -46,7 +46,7 @@ const publicationLinks = compact ? articleLinks.filter(link => !titleLinks.has(l
     {!entry.topics && <h3 class="content-title">{entry.title}</h3>}
     {entry.topics && <ul class="growth-topics" role="list" data-growth-topics>
       {entry.topics.map(topic => <li data-growth-topic>
-        <h3 class="content-title">{topic.links?.length === 1 ? <a href={url(topic.links[0].path)}>{topic.title}</a> : topic.title}</h3>
+        <h3 class="content-title">{topic.links?.length === 1 && (!compact || topic.links[0].path !== "") ? <a href={url(topic.links[0].path)}>{topic.title}</a> : topic.title}</h3>
         {topic.links && topic.links.length > 1 && <p class="growth-topic-links">{topic.links.map(link => <a href={url(link.path)}>{link.title}</a>)}</p>}
         {compact ? <p class="content-summary">{topic.summary}</p> : (topic.details?.length ? <ul class="content-summary">{topic.details.map(text => <li>{text}</li>)}</ul> : <p class="content-summary">{topic.summary}</p>)}
       </li>)}

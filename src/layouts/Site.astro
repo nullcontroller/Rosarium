@@ -91,7 +91,7 @@ const {
   toc = "auto",
   expandPageToc = false,
 } = Astro.props;
-const contents = pageContents(await Astro.slots.render("default"), { headings, mode: showRightSidebar ? toc : "never" });
+const contents = pageContents(await Astro.slots.render("default"), { headings, mode: showRightSidebar ? toc : "never", includeEntries: pageEntityType({ ogType, section }) === "CollectionPage" });
 const pageHeadings = contents.headings;
 const opening = pageOpening(contents.html, pageHeadings, bookNavigation, { expanded: expandPageToc });
 const breadcrumbEntries = await getCollection("pages", entry => publishedEntry(entry) || isDraftPreview(entry, process.env.ROSARIUM_DRAFT_PREVIEW));

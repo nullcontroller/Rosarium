@@ -95,3 +95,26 @@ test("h3-only articles render the same semantic hierarchy as their existing TOC 
   assert.equal($('.prose').text(), 'FirstBodyDetailSecond');
   assert.deepEqual(result.headings.map(h => [h.depth, h.slug]), [[2, 'first'], [2, 'second']]);
 });
+
+test("collection contents include every listed article in body order under curated categories", () => {
+  const html='<h1>Index</h1><h2>Intro</h2><section><h2 id="group">Group</h2>'+Array.from({length:35},(_,i)=>`<article data-content-id="articles/${i}"><h3><a href="/articles/${i}/">Title ${i}</a></h3></article>`).join('')+'</section>';
+  const options={headings:[{depth:2,slug:'group',text:'Group'}],includeEntries:true};
+  const result=pageContents(html,options);assert.equal(result.headings.length,36);
+  assert.deepEqual(result.headings.slice(1).map(h=>h.text),Array.from({length:35},(_,i)=>`Title ${i}`));
+  assert(result.headings.slice(1).every(h=>h.depth===3));assert(!result.headings.some(h=>h.text==='Intro'));
+  const $=load(result.html);assert.equal($('h3 a').first().attr('href'),'/articles/0/');
+  assert.deepEqual(pageContents(result.html,options).headings,result.headings);
+});
+test("collection contents preserve existing case wrapper anchors without duplicate title entries", () => {
+  const html='<section><h2 id="business">Business</h2><div id="old-case"><div data-content-id="cases/one"><h3>Current title</h3></div></div></section>';
+  const result=pageContents(html,{includeEntries:true,headings:[{depth:2,slug:'business',text:'Business'},{depth:3,slug:'old-case',text:'Previous title'}]});
+  assert.deepEqual(result.headings,[{depth:2,slug:'business',text:'Business'},{depth:3,slug:'old-case',text:'Current title'}]);
+  assert.equal(load(result.html)('#old-case[data-toc-target]').length,1);
+});
+test("plain title lists share collection contents without adding visible headings or changing article links", () => {
+  const html='<section><h2 id="math">Math</h2><ul><li data-toc-entry data-content-id="articles/math"><a href="/articles/math/">Long title</a></li></ul></section>';
+  const result=pageContents(html,{includeEntries:true,headings:[{depth:2,slug:'math',text:'Math'}]});
+  assert.deepEqual(result.headings.map(h=>[h.depth,h.text]),[[2,'Math'],[3,'Long title']]);
+  const $=load(result.html);assert.equal($('h3').length,0);assert.equal($('li a').attr('href'),'/articles/math/');
+  assert.equal(pageContents(html,{includeEntries:true,mode:'never'}).headings.length,0);
+});

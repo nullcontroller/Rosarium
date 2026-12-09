@@ -6,12 +6,12 @@ import { load } from "cheerio";
  * Extract reading navigation from the rendered body, never from a route name.
  * Existing ids and curated index targets remain authoritative.
  * @param {string} html
- * @param {{headings?: Heading[], mode?: "auto" | "never" | "always"}} options
+ * @param {{headings?: Heading[], mode?: "auto" | "never" | "always", includeEntries?: boolean}} options
  */
-export function pageContents(html, { headings = [], mode = "auto" } = {}) {
+export function pageContents(html, { headings = [], mode = "auto", includeEntries = false } = {}) {
   const $ = load(html, {}, false);
   const excluded = "nav, aside, [hidden], [aria-hidden='true'], [data-toc-exclude]";
-  const nodes = $("h2,h3").filter((_, node) => !$(node).closest(excluded).length);
+  const nodes = $(includeEntries ? "h2,h3,[data-toc-entry]" : "h2,h3").filter((_, node) => !$(node).closest(excluded).length);
   const majorCount = nodes.filter("h2").length;
   if (mode === "never") return { html, headings: [], majorCount, entryCount: 0, reason: "explicit-exclusion" };
 
@@ -29,6 +29,7 @@ export function pageContents(html, { headings = [], mode = "auto" } = {}) {
   /** @type {Heading[]} */
   const extracted = [];
   const entryIds = new Set();
+  const curatedTargets = headings.filter(h => h.depth >= 2 && h.depth <= 3).map(h => ({heading: h, target: $("[id]").filter((_, node) => $(node).attr("id") === h.slug).first()})).filter(item => item.target.length);
   nodes.each((_, node) => {
     const heading = $(node);
     const copy = heading.clone();
@@ -38,7 +39,8 @@ export function pageContents(html, { headings = [], mode = "auto" } = {}) {
     const entry = heading.closest("[data-content-id],[data-history-id],[data-growth-entry]");
     const entryId = entry.attr("data-content-id") ?? entry.attr("data-history-id") ?? entry.find("time").first().attr("datetime");
     if (entryId) entryIds.add(entryId);
-    let slug = heading.attr("id");
+    const preferred = includeEntries ? curatedTargets.find(item => item.target.get(0) === node || item.target.find("h2,h3,[data-toc-entry]").first().get(0) === node)?.heading : undefined;
+    let slug = preferred?.slug ?? heading.attr("id");
     if (!slug) {
       const labelSlug = text.normalize("NFC").toLowerCase().replace(/[^\p{L}\p{N}_-]+/gu, "-").replace(/^-+|-+$/g, "");
       slug = uniqueId(entryId ? `toc-entry-${entryId}` : `toc-${labelSlug || "section"}`);
@@ -48,14 +50,14 @@ export function pageContents(html, { headings = [], mode = "auto" } = {}) {
     const parentSection = heading.parents("section").first();
     const hasParentHeading = entry.length && parentSection.find("h2").first().get(0) !== node && parentSection.find("h2").length > 0;
     const depth = hasParentHeading ? 3 : node.tagName === "h2" || majorCount === 0 ? 2 : 3;
-    extracted.push({ depth, slug, text });
+    if (!includeEntries || !headings.length || preferred || entryId) extracted.push({ depth: preferred?.depth ?? depth, slug, text });
   });
 
   // Existing metadata-generated index links may point at a card wrapper or h1.
   const ids = new Set($("[id]").map((_, node) => $(node).attr("id")).get());
   const curated = headings.filter((heading) => heading.depth >= 2 && heading.depth <= 3 && ids.has(heading.slug));
-  const candidates = curated.length ? curated : extracted;
-  const useful = mode === "always" || majorCount >= 2 || entryIds.size >= 2 || longSections;
+  const candidates = includeEntries ? extracted : curated.length ? curated : extracted;
+  const useful = mode === "always" || (includeEntries && entryIds.size > 0) || majorCount >= 2 || entryIds.size >= 2 || longSections;
   const selected = useful ? candidates.map((heading) => ({ ...heading, depth: majorCount === 0 ? 2 : heading.depth })) : [];
   for (const heading of selected) $("[id]").filter((_, node) => $(node).attr("id") === heading.slug).attr("data-toc-target", "");
   // H3-only imported articles already use top-level TOC entries; match the HTML hierarchy.

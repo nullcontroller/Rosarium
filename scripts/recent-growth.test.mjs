@@ -172,3 +172,10 @@ test("same-day asset application topics represent the final Book while retaining
   assert.deepEqual(original.map(change => change.action).sort(), ["integrated", "published"]);
   assert.equal(day.changes.length, 3);
 });
+
+test("history topics allow the Home destination while retaining invalid-path checks", () => {
+  validateRecentGrowth([{...entry([]), topics:[{title:"Home revision",summary:"Revised",links:[{path:"",title:"トップページ"}]}]}]);
+  for (const path of ["/", "https://example.com", "../", "#home"]) {
+    assert.throws(() => validateRecentGrowth([{...entry([]), topics:[{title:"Home revision",summary:"Revised",links:[{path,title:"Invalid"}]}]}]));
+  }
+});

@@ -1,0 +1,9 @@
+{
+  "excluded": [
+    "src/pages/index.astro",
+    "docs/toc-audit.md",
+    "home-height-*.log"
+  ],
+  "homeIndexSha256": "741f0703dfcfad247d8cf27e793d4b1fe0454a2dfe4571df92a315fa8e6b1a3d",
+  "note": "Concurrent Home height adjustment is preserved, not part of this commit; preview can include it."
+}

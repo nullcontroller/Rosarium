@@ -62,6 +62,20 @@ const informationArchitectureChanges = [
   "記事の見出し階層を整え、図解リンクと補助パネルをキーボードで操作した際の移動・フォーカス復帰を改善した",
 ];
 const curatedRecentGrowth = [
+{
+  date: "2026-12-09",
+  type: "revised",
+  title: "トップページの情報配置と閲覧導線を改善",
+  category: "Rosarium",
+  icon: "updates",
+  changes: ["Garden Notesと実践事例を並べて配置し、重複するリンク、表示幅・余白・配色を整理"],
+  topics: [{
+    title: "トップページの情報配置と閲覧導線を改善",
+    summary: "Garden Notesと実践事例を並べて配置し、更新履歴と実践事例を確認しやすくしました。あわせて、重複するリンクの整理、表示幅・余白・配色の調整を行いました。",
+    links: [{ path: "", title: "トップページ" }],
+  }],
+  readerDetails: [],
+},
 { date: "2026-12-08", type: "retired", title: "PWA（アプリ化）機能の廃止", category: "Rosarium", icon: "updates", changes: ["通常ブラウザでの閲覧に統一し、PWA、専用オフライン閲覧機能及び独自更新ボタンを廃止"], topics: [{ title: "PWA（アプリ化）機能の廃止", summary: "PWAによるアプリ化、専用オフライン閲覧、独自更新ボタンを廃止しました。今後は通常ブラウザでの閲覧を基本とします。" }], readerDetails: [] },
 {
   date: "2026-12-06",
@@ -699,7 +713,7 @@ export function validateRecentGrowth(entries: RecentGrowthItem[]) {
       if (!topic.title.trim() || !topic.summary.trim()) throw new Error("Invalid Garden Notes topic: " + topic.title);
       const topicPaths = new Set<string>();
       for (const link of topic.links ?? []) {
-        if (!link.title.trim() || !/^[a-z0-9-]+(?:\/[a-z0-9-]+)*$/.test(link.path)) throw new Error("Invalid Garden Notes topic link: " + link.path);
+        if (!link.title.trim() || (link.path !== "" && !/^[a-z0-9-]+(?:\/[a-z0-9-]+)*$/.test(link.path))) throw new Error("Invalid Garden Notes topic link: " + link.path);
         if (topicPaths.has(link.path)) throw new Error("Duplicate Garden Notes topic link: " + link.path);
         topicPaths.add(link.path);
       }

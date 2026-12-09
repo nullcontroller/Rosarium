@@ -1,0 +1,226 @@
+{
+  "method": "Microsoft Edge headless:false; desktop viewport emulation; analytics blocked",
+  "rows": [
+    {
+      "route": "/planning/",
+      "width": 1440,
+      "theme": "light",
+      "tocItems": 3,
+      "anchors": 3,
+      "referenceChecked": true,
+      "panelChecked": true,
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "/dx/",
+      "width": 1440,
+      "theme": "light",
+      "tocItems": 7,
+      "anchors": 7,
+      "referenceChecked": true,
+      "panelChecked": true,
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "/system-design/",
+      "width": 1440,
+      "theme": "light",
+      "tocItems": 30,
+      "anchors": 30,
+      "referenceChecked": true,
+      "panelChecked": true,
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "/ai/",
+      "width": 1440,
+      "theme": "light",
+      "tocItems": 22,
+      "anchors": 22,
+      "referenceChecked": true,
+      "panelChecked": true,
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "/cases/",
+      "width": 1440,
+      "theme": "light",
+      "tocItems": 15,
+      "anchors": 15,
+      "referenceChecked": true,
+      "panelChecked": true,
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "/planning/",
+      "width": 1440,
+      "theme": "dark",
+      "tocItems": 3,
+      "anchors": 3,
+      "referenceChecked": true,
+      "panelChecked": true,
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "/dx/",
+      "width": 1440,
+      "theme": "dark",
+      "tocItems": 7,
+      "anchors": 7,
+      "referenceChecked": true,
+      "panelChecked": true,
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "/system-design/",
+      "width": 1440,
+      "theme": "dark",
+      "tocItems": 30,
+      "anchors": 30,
+      "referenceChecked": true,
+      "panelChecked": true,
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "/ai/",
+      "width": 1440,
+      "theme": "dark",
+      "tocItems": 22,
+      "anchors": 22,
+      "referenceChecked": true,
+      "panelChecked": true,
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "/cases/",
+      "width": 1440,
+      "theme": "dark",
+      "tocItems": 15,
+      "anchors": 15,
+      "referenceChecked": true,
+      "panelChecked": true,
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "/planning/",
+      "width": 390,
+      "theme": "light",
+      "tocItems": 3,
+      "anchors": 3,
+      "referenceChecked": true,
+      "panelChecked": false,
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "/dx/",
+      "width": 390,
+      "theme": "light",
+      "tocItems": 7,
+      "anchors": 7,
+      "referenceChecked": true,
+      "panelChecked": false,
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "/system-design/",
+      "width": 390,
+      "theme": "light",
+      "tocItems": 30,
+      "anchors": 30,
+      "referenceChecked": true,
+      "panelChecked": false,
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "/ai/",
+      "width": 390,
+      "theme": "light",
+      "tocItems": 22,
+      "anchors": 22,
+      "referenceChecked": true,
+      "panelChecked": false,
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "/cases/",
+      "width": 390,
+      "theme": "light",
+      "tocItems": 15,
+      "anchors": 15,
+      "referenceChecked": true,
+      "panelChecked": false,
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "/planning/",
+      "width": 390,
+      "theme": "dark",
+      "tocItems": 3,
+      "anchors": 3,
+      "referenceChecked": true,
+      "panelChecked": false,
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "/dx/",
+      "width": 390,
+      "theme": "dark",
+      "tocItems": 7,
+      "anchors": 7,
+      "referenceChecked": true,
+      "panelChecked": false,
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "/system-design/",
+      "width": 390,
+      "theme": "dark",
+      "tocItems": 30,
+      "anchors": 30,
+      "referenceChecked": true,
+      "panelChecked": false,
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "/ai/",
+      "width": 390,
+      "theme": "dark",
+      "tocItems": 22,
+      "anchors": 22,
+      "referenceChecked": true,
+      "panelChecked": false,
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "/cases/",
+      "width": 390,
+      "theme": "dark",
+      "tocItems": 15,
+      "anchors": 15,
+      "referenceChecked": true,
+      "panelChecked": false,
+      "overflow": false,
+      "errors": []
+    }
+  ],
+  "status": "passed"
+}
