@@ -1,13 +1,26 @@
 ---
+import { getCollection } from "astro:content";
+import { representativeCaseIds } from "../lib/navigation";
+import ContentLink from "../components/ContentLink.astro";
 import NavIcon from "../components/NavIcon.astro";
 import Site from "../layouts/Site.astro";
 import GrowthEntry from "../components/GrowthEntry.astro";
 import { recentGrowth } from "../data/recent-growth";
 import PageHeader from "../components/PageHeader.astro";
 import SectionHeading from "../components/SectionHeading.astro";
-import { url } from "../lib/site";
+import { activeEntry, publicEntry, url } from "../lib/site";
 
 const recent = recentGrowth.slice(0, 3);
+const mainCaseId = "cases/customer-support-ai-dx";
+const featuredCaseIds = [
+  ...representativeCaseIds.filter(id => id !== mainCaseId),
+  "cases/asset-management-app-a-architecture",
+];
+const publishedCases = await getCollection("pages", entry => entry.data.section === "cases" && activeEntry(entry) && publicEntry(entry));
+const featuredCases = featuredCaseIds.flatMap(id => {
+  const entry = publishedCases.find(entry => entry.id === id);
+  return entry ? [entry] : [];
+});
 ---
 
 <Site toc="never" rightSidebarInitiallyClosed title="Home" section="">
@@ -28,9 +41,6 @@ const recent = recentGrowth.slice(0, 3);
         <a class="home-navigation-card" href={url("career")}>
           <NavIcon name="career" /><span><strong>作者のキャリア</strong><small>専門性・実務経験・今後の方向性</small></span><span aria-hidden="true">→</span>
         </a>
-        <a class="home-navigation-card" href={url("cases")}>
-          <NavIcon name="cases" /><span><strong>事例を見る</strong><small>実務事例・発展ケーススタディ</small></span><span aria-hidden="true">→</span>
-        </a>
       </nav>
     </PageHeader>
     <aside class="home-main-case" aria-labelledby="home-main-case-heading">
@@ -38,10 +48,11 @@ const recent = recentGrowth.slice(0, 3);
       <h2 id="home-main-case-heading">問い合わせDXの要件・方式設計</h2>
       <p>実際の業務課題をもとにRAG管理システムを設計・構築し、製品・版数・利用環境による検索対象制御を導入。PoCの回答正答率を72％から96％へ改善し、設定した目標を達成した実務事例です。</p>
       <p class="meta">本番運用での業務効果は測定していません。</p>
-      <a class="cta-link" href={url("cases/customer-support-ai-dx")}>問い合わせDXの設計事例を見る <span aria-hidden="true">→</span></a>
+      <a class="cta-link" href={url(mainCaseId)}>問い合わせDXの設計事例を見る <span aria-hidden="true">→</span></a>
     </aside>
   </div>
 
+  <div class="home-lower-layout"><div class="home-lower-grid">
   <section class="home-section home-panel home-garden-notes" aria-labelledby="recent-growth-heading">
     <SectionHeading icon="updates" eyebrow="GARDEN NOTES" title="最近の手入れ" id="recent-growth-heading" />
     <div class="home-growth-toolbar">
@@ -52,11 +63,31 @@ const recent = recentGrowth.slice(0, 3);
       {recent.map((entry) => <GrowthEntry entry={entry} compact />)}
     </div>
   </section>
+  <section class="home-section home-panel home-case-studies" aria-labelledby="home-case-studies-heading">
+    <SectionHeading icon="cases" eyebrow="CASE STUDIES" title="実践事例" id="home-case-studies-heading" />
+    <div class="home-growth-toolbar">
+      <p class="meta">公開中の代表事例です。</p>
+      <a class="cta-link" href={url("cases")}>事例一覧を見る</a>
+    </div>
+    <div class="home-case-list">
+      {featuredCases.map(entry => <ContentLink entry={entry} heading="h3" />)}
+    </div>
+  </section>
+  </div></div>
 
 </Site>
 
 <style>
-  .home-primary-links { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.75rem; margin-top:.5rem; }
+  .home-lower-layout { container: home-lower / inline-size; }
+  .home-lower-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.5rem; align-items: start; }
+  .home-lower-grid > section { min-width: 0; }
+  @container home-lower (min-width: 68rem) {
+    .home-lower-grid { grid-template-columns: minmax(0, 1.85fr) minmax(0, 1fr); align-items: stretch; }
+    .home-lower-grid > section { display: flex; flex-direction: column; }
+    .home-growth-history, .home-case-list { flex: 1; }
+  }
+
+  .home-primary-links { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.75rem; margin-top:.5rem; }
   .home-navigation-card { display:grid; grid-template-columns:auto minmax(0,1fr) auto; align-items:center; gap:.65rem; padding:1rem; border:1px solid var(--line); border-radius:var(--home-panel-radius,.35rem); background:var(--home-panel-surface,var(--surface)); color:var(--ink); text-decoration:none; }
   .home-navigation-card strong { display:block; font-size:1.125rem; line-height:1.5; color:var(--accent); }
   .home-navigation-card small { display:block; margin-top:.25rem; font-size:.875rem; line-height:1.6; color:var(--muted); }
@@ -80,15 +111,8 @@ const recent = recentGrowth.slice(0, 3);
     .home-main-case { padding: 1.25rem 1rem; }
   }
 
-  .home-garden-notes { width: 100%; max-width: none; box-sizing: border-box; }
   .home-growth-toolbar { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .35rem 1.25rem; }
   .home-growth-toolbar > p { margin-block: .3rem; }
   .home-growth-toolbar > a { color: var(--accent); font-weight: 600; text-underline-offset: .2em; }
-  .home-growth-history {
-    padding: .5rem .75rem;
-    border: 1px solid var(--line);
-    overflow-wrap: anywhere;
-    background: var(--home-panel-surface, var(--surface));
-  }
 
 </style>

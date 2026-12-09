@@ -24,7 +24,6 @@
   --nav-hover-surface: var(--soft);
   --nav-current-surface: var(--soft);
   --career-surface: color-mix(in srgb, var(--line) 10%, var(--surface));
-  --growth-divider: none;
   --scroll-fade: color-mix(in srgb, var(--muted) 16%, transparent);
   color-scheme: light;
   font-family: "Yu Gothic UI", "Yu Gothic", system-ui, sans-serif;
@@ -82,7 +81,6 @@
     --nav-hover-surface: #d5e3d7;
     --nav-current-surface: #c3d8c9;
     --career-surface: #e9efe5;
-    --growth-divider: linear-gradient(color-mix(in srgb, var(--line) 65%, transparent), color-mix(in srgb, var(--line) 65%, transparent));
     --scroll-fade: color-mix(in srgb, var(--accent) 18%, transparent);
   }
 }
@@ -97,7 +95,6 @@
     --nav-hover-surface: #d5e3d7;
     --nav-current-surface: #c3d8c9;
     --career-surface: #e9efe5;
-    --growth-divider: linear-gradient(color-mix(in srgb, var(--line) 65%, transparent), color-mix(in srgb, var(--line) 65%, transparent));
     --scroll-fade: color-mix(in srgb, var(--accent) 18%, transparent);
 }
 
@@ -2035,17 +2032,27 @@ blockquote {
 .reading-area p {
   margin-bottom: 0.7rem;
 }
-.growth-list {
+.growth-list,
+.home-case-list {
   display: grid;
   gap: 0;
-  border-top: 1px solid var(--line);
-  margin-block: 1.25rem;
+  margin-block: .75rem;
+  padding-inline: .875rem;
+  border: 1px solid var(--line);
+  background: var(--elevated-surface);
+  overflow-wrap: anywhere;
 }
-
-.growth-entry {
-  padding: 1rem 0;
+.growth-entry,
+.home-case-list .content-entry {
+  padding: .65rem 0;
   border-bottom: 1px solid var(--line);
 }
+.growth-entry:last-child,
+.home-case-list .content-entry:last-child { border-bottom: 0; }
+.growth-entry .growth-meta,
+.home-case-list .content-entry-meta { margin: 0 0 .25rem; }
+.growth-entry .content-title,
+.home-case-list .content-title { margin: .15rem 0; font-size: 1rem; line-height: 1.6; }
 
 .growth-history {
   border-top: 0;
@@ -2069,10 +2076,7 @@ blockquote {
   background: var(--accent);
 }
 
-.growth-entry .content-title,
-.current-growth-list h3 {
-  margin: 0.35rem 0;
-}
+.current-growth-list h3 { margin: .35rem 0; }
 
 .growth-entry .content-summary,
 .current-growth-list p {
@@ -2084,7 +2088,7 @@ blockquote {
   list-style: disc;
 }
 .growth-changes li {
-  margin: 0.45rem 0;
+  margin: .3rem 0;
   line-height: 1.7;
   word-break: normal;
   overflow-wrap: break-word;
@@ -2348,7 +2352,8 @@ article[data-lifecycle="retired"],
 .home-page .home-introduction + .home-section { margin-top: 1rem; }
 
 /* Garden Notes: the changes, rather than the heading, carry the emphasis. */
-.home-page #recent-growth-heading {
+.home-page #recent-growth-heading,
+.home-page #home-case-studies-heading {
   font-size: 1.1rem;
   font-weight: 600;
   line-height: 1.4;
@@ -2560,15 +2565,7 @@ main [data-toc-target] { scroll-margin-top:var(--toc-scroll-offset,6rem); }
 }
 
 /* Reading support surfaces share colors, keeping their existing sizes and borders. */
-.home-growth-history,
-.garden-notes-history,
 .content-history { --surface: var(--elevated-surface); }
-.home-growth-history .growth-entry {
-  background-image: var(--growth-divider);
-  background-size: 100% 1px;
-  background-position: center bottom;
-  background-repeat: no-repeat;
-}
 
 /* Only explicitly marked unmet evaluation values and judgments receive emphasis. */
 .prose .evaluation-unmet { color: var(--evaluation-unmet); font-weight: 700; }
@@ -2698,3 +2695,6 @@ a.sitemap-entry:hover { text-decoration:underline; text-decoration-thickness:.12
   a.sitemap-header-tool { font-size:.8rem; color:var(--ink); text-decoration:none; border:1px solid var(--line); border-radius:4px; }
   a.sitemap-header-tool:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
 }
+
+/* The lower Home lists share density without changing other content cards. */
+.home-case-list .content-summary { margin: .25rem 0 0; font-size: .875rem; line-height: 1.65; -webkit-line-clamp: 4; }
