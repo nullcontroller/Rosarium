@@ -1,0 +1,717 @@
+{
+  "phase": "after",
+  "method": "Edge headless:false; narrow viewport emulation; analytics blocked",
+  "rows": [
+    {
+      "width": 1920,
+      "theme": "light",
+      "links": [
+        {
+          "href": "/about/",
+          "text": "Rosariumとは？目的・領域・読み方→"
+        },
+        {
+          "href": "/career/",
+          "text": "作者のキャリア専門性・実務経験・今後の方向性→"
+        },
+        {
+          "href": "/cases/customer-support-ai-dx/",
+          "text": "問い合わせDXの設計事例を見る →"
+        },
+        {
+          "href": "/garden-notes/",
+          "text": "Garden Notesの全履歴を見る"
+        },
+        {
+          "href": "/essays/ai-investment-strategy/",
+          "text": "IT投資戦略と業務改革の論考を専門書として再構成"
+        },
+        {
+          "href": "/essays/it-strategy-and-not-building/",
+          "text": "AI時代のシステム設計における保守能力と実装範囲の判断を拡充"
+        },
+        {
+          "href": "/cases/",
+          "text": "事例一覧を見る"
+        },
+        {
+          "href": "/cases/specification-debt-review/",
+          "text": "仕様書と実装の不整合をどう解消するか"
+        },
+        {
+          "href": "/cases/three-ai-maintenance/",
+          "text": "複数AIを使い分けるレガシー保守"
+        },
+        {
+          "href": "/cases/asset-management-app-a-architecture/",
+          "text": "個人資産管理Webアプリの設計と開発 ― 低コスト・低保守負担を目指したシステム構築"
+        }
+      ],
+      "duplicates": [],
+      "cases": [
+        "cases/specification-debt-review",
+        "cases/three-ai-maintenance",
+        "cases/asset-management-app-a-architecture"
+      ],
+      "summaries": [
+        "PWAによるアプリ化、専用オフライン閲覧、独自更新ボタンを廃止しました。今後は通常ブラウザでの閲覧を基本とします。",
+        "IT投資戦略と業務改革に関する論考を統合し、専門書『AI時代のIT投資戦略 ― 企業が蓄積すべきは技術ではなく判断力である』として再構成しました。",
+        "個人資産管理での役割分担を起点に、開発能力と保守能力、内製・既製品・作らないの比較、将来の維持責任を説明しました。"
+      ],
+      "more": 0,
+      "available": 1540,
+      "notes": {
+        "x": 311.984375,
+        "y": 488.515625,
+        "width": 984.203125
+      },
+      "caseBox": {
+        "x": 1320.1875,
+        "y": 488.515625,
+        "width": 532.015625
+      },
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "width": 1920,
+      "theme": "dark",
+      "links": [
+        {
+          "href": "/about/",
+          "text": "Rosariumとは？目的・領域・読み方→"
+        },
+        {
+          "href": "/career/",
+          "text": "作者のキャリア専門性・実務経験・今後の方向性→"
+        },
+        {
+          "href": "/cases/customer-support-ai-dx/",
+          "text": "問い合わせDXの設計事例を見る →"
+        },
+        {
+          "href": "/garden-notes/",
+          "text": "Garden Notesの全履歴を見る"
+        },
+        {
+          "href": "/essays/ai-investment-strategy/",
+          "text": "IT投資戦略と業務改革の論考を専門書として再構成"
+        },
+        {
+          "href": "/essays/it-strategy-and-not-building/",
+          "text": "AI時代のシステム設計における保守能力と実装範囲の判断を拡充"
+        },
+        {
+          "href": "/cases/",
+          "text": "事例一覧を見る"
+        },
+        {
+          "href": "/cases/specification-debt-review/",
+          "text": "仕様書と実装の不整合をどう解消するか"
+        },
+        {
+          "href": "/cases/three-ai-maintenance/",
+          "text": "複数AIを使い分けるレガシー保守"
+        },
+        {
+          "href": "/cases/asset-management-app-a-architecture/",
+          "text": "個人資産管理Webアプリの設計と開発 ― 低コスト・低保守負担を目指したシステム構築"
+        }
+      ],
+      "duplicates": [],
+      "cases": [
+        "cases/specification-debt-review",
+        "cases/three-ai-maintenance",
+        "cases/asset-management-app-a-architecture"
+      ],
+      "summaries": [
+        "PWAによるアプリ化、専用オフライン閲覧、独自更新ボタンを廃止しました。今後は通常ブラウザでの閲覧を基本とします。",
+        "IT投資戦略と業務改革に関する論考を統合し、専門書『AI時代のIT投資戦略 ― 企業が蓄積すべきは技術ではなく判断力である』として再構成しました。",
+        "個人資産管理での役割分担を起点に、開発能力と保守能力、内製・既製品・作らないの比較、将来の維持責任を説明しました。"
+      ],
+      "more": 0,
+      "available": 1540,
+      "notes": {
+        "x": 311.984375,
+        "y": 488.515625,
+        "width": 984.203125
+      },
+      "caseBox": {
+        "x": 1320.1875,
+        "y": 488.515625,
+        "width": 532.015625
+      },
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "links": [
+        {
+          "href": "/about/",
+          "text": "Rosariumとは？目的・領域・読み方→"
+        },
+        {
+          "href": "/career/",
+          "text": "作者のキャリア専門性・実務経験・今後の方向性→"
+        },
+        {
+          "href": "/cases/customer-support-ai-dx/",
+          "text": "問い合わせDXの設計事例を見る →"
+        },
+        {
+          "href": "/garden-notes/",
+          "text": "Garden Notesの全履歴を見る"
+        },
+        {
+          "href": "/essays/ai-investment-strategy/",
+          "text": "IT投資戦略と業務改革の論考を専門書として再構成"
+        },
+        {
+          "href": "/essays/it-strategy-and-not-building/",
+          "text": "AI時代のシステム設計における保守能力と実装範囲の判断を拡充"
+        },
+        {
+          "href": "/cases/",
+          "text": "事例一覧を見る"
+        },
+        {
+          "href": "/cases/specification-debt-review/",
+          "text": "仕様書と実装の不整合をどう解消するか"
+        },
+        {
+          "href": "/cases/three-ai-maintenance/",
+          "text": "複数AIを使い分けるレガシー保守"
+        },
+        {
+          "href": "/cases/asset-management-app-a-architecture/",
+          "text": "個人資産管理Webアプリの設計と開発 ― 低コスト・低保守負担を目指したシステム構築"
+        }
+      ],
+      "duplicates": [],
+      "cases": [
+        "cases/specification-debt-review",
+        "cases/three-ai-maintenance",
+        "cases/asset-management-app-a-architecture"
+      ],
+      "summaries": [
+        "PWAによるアプリ化、専用オフライン閲覧、独自更新ボタンを廃止しました。今後は通常ブラウザでの閲覧を基本とします。",
+        "IT投資戦略と業務改革に関する論考を統合し、専門書『AI時代のIT投資戦略 ― 企業が蓄積すべきは技術ではなく判断力である』として再構成しました。",
+        "個人資産管理での役割分担を起点に、開発能力と保守能力、内製・既製品・作らないの比較、将来の維持責任を説明しました。"
+      ],
+      "more": 0,
+      "available": 1099,
+      "notes": {
+        "x": 272.796875,
+        "y": 541.453125,
+        "width": 698.0625
+      },
+      "caseBox": {
+        "x": 994.859375,
+        "y": 541.453125,
+        "width": 377.34375
+      },
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "links": [
+        {
+          "href": "/about/",
+          "text": "Rosariumとは？目的・領域・読み方→"
+        },
+        {
+          "href": "/career/",
+          "text": "作者のキャリア専門性・実務経験・今後の方向性→"
+        },
+        {
+          "href": "/cases/customer-support-ai-dx/",
+          "text": "問い合わせDXの設計事例を見る →"
+        },
+        {
+          "href": "/garden-notes/",
+          "text": "Garden Notesの全履歴を見る"
+        },
+        {
+          "href": "/essays/ai-investment-strategy/",
+          "text": "IT投資戦略と業務改革の論考を専門書として再構成"
+        },
+        {
+          "href": "/essays/it-strategy-and-not-building/",
+          "text": "AI時代のシステム設計における保守能力と実装範囲の判断を拡充"
+        },
+        {
+          "href": "/cases/",
+          "text": "事例一覧を見る"
+        },
+        {
+          "href": "/cases/specification-debt-review/",
+          "text": "仕様書と実装の不整合をどう解消するか"
+        },
+        {
+          "href": "/cases/three-ai-maintenance/",
+          "text": "複数AIを使い分けるレガシー保守"
+        },
+        {
+          "href": "/cases/asset-management-app-a-architecture/",
+          "text": "個人資産管理Webアプリの設計と開発 ― 低コスト・低保守負担を目指したシステム構築"
+        }
+      ],
+      "duplicates": [],
+      "cases": [
+        "cases/specification-debt-review",
+        "cases/three-ai-maintenance",
+        "cases/asset-management-app-a-architecture"
+      ],
+      "summaries": [
+        "PWAによるアプリ化、専用オフライン閲覧、独自更新ボタンを廃止しました。今後は通常ブラウザでの閲覧を基本とします。",
+        "IT投資戦略と業務改革に関する論考を統合し、専門書『AI時代のIT投資戦略 ― 企業が蓄積すべきは技術ではなく判断力である』として再構成しました。",
+        "個人資産管理での役割分担を起点に、開発能力と保守能力、内製・既製品・作らないの比較、将来の維持責任を説明しました。"
+      ],
+      "more": 0,
+      "available": 1099,
+      "notes": {
+        "x": 272.796875,
+        "y": 541.453125,
+        "width": 698.0625
+      },
+      "caseBox": {
+        "x": 994.859375,
+        "y": 541.453125,
+        "width": 377.34375
+      },
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "width": 768,
+      "theme": "light",
+      "links": [
+        {
+          "href": "/about/",
+          "text": "Rosariumとは？目的・領域・読み方→"
+        },
+        {
+          "href": "/career/",
+          "text": "作者のキャリア専門性・実務経験・今後の方向性→"
+        },
+        {
+          "href": "/cases/customer-support-ai-dx/",
+          "text": "問い合わせDXの設計事例を見る →"
+        },
+        {
+          "href": "/garden-notes/",
+          "text": "Garden Notesの全履歴を見る"
+        },
+        {
+          "href": "/essays/ai-investment-strategy/",
+          "text": "IT投資戦略と業務改革の論考を専門書として再構成"
+        },
+        {
+          "href": "/essays/it-strategy-and-not-building/",
+          "text": "AI時代のシステム設計における保守能力と実装範囲の判断を拡充"
+        },
+        {
+          "href": "/cases/",
+          "text": "事例一覧を見る"
+        },
+        {
+          "href": "/cases/specification-debt-review/",
+          "text": "仕様書と実装の不整合をどう解消するか"
+        },
+        {
+          "href": "/cases/three-ai-maintenance/",
+          "text": "複数AIを使い分けるレガシー保守"
+        },
+        {
+          "href": "/cases/asset-management-app-a-architecture/",
+          "text": "個人資産管理Webアプリの設計と開発 ― 低コスト・低保守負担を目指したシステム構築"
+        }
+      ],
+      "duplicates": [],
+      "cases": [
+        "cases/specification-debt-review",
+        "cases/three-ai-maintenance",
+        "cases/asset-management-app-a-architecture"
+      ],
+      "summaries": [
+        "PWAによるアプリ化、専用オフライン閲覧、独自更新ボタンを廃止しました。今後は通常ブラウザでの閲覧を基本とします。",
+        "IT投資戦略と業務改革に関する論考を統合し、専門書『AI時代のIT投資戦略 ― 企業が蓄積すべきは技術ではなく判断力である』として再構成しました。",
+        "個人資産管理での役割分担を起点に、開発能力と保守能力、内製・既製品・作らないの比較、将来の維持責任を説明しました。"
+      ],
+      "more": 0,
+      "available": 433,
+      "notes": {
+        "x": 280,
+        "y": 954.578125,
+        "width": 433
+      },
+      "caseBox": {
+        "x": 280,
+        "y": 1725.578125,
+        "width": 433
+      },
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "width": 768,
+      "theme": "dark",
+      "links": [
+        {
+          "href": "/about/",
+          "text": "Rosariumとは？目的・領域・読み方→"
+        },
+        {
+          "href": "/career/",
+          "text": "作者のキャリア専門性・実務経験・今後の方向性→"
+        },
+        {
+          "href": "/cases/customer-support-ai-dx/",
+          "text": "問い合わせDXの設計事例を見る →"
+        },
+        {
+          "href": "/garden-notes/",
+          "text": "Garden Notesの全履歴を見る"
+        },
+        {
+          "href": "/essays/ai-investment-strategy/",
+          "text": "IT投資戦略と業務改革の論考を専門書として再構成"
+        },
+        {
+          "href": "/essays/it-strategy-and-not-building/",
+          "text": "AI時代のシステム設計における保守能力と実装範囲の判断を拡充"
+        },
+        {
+          "href": "/cases/",
+          "text": "事例一覧を見る"
+        },
+        {
+          "href": "/cases/specification-debt-review/",
+          "text": "仕様書と実装の不整合をどう解消するか"
+        },
+        {
+          "href": "/cases/three-ai-maintenance/",
+          "text": "複数AIを使い分けるレガシー保守"
+        },
+        {
+          "href": "/cases/asset-management-app-a-architecture/",
+          "text": "個人資産管理Webアプリの設計と開発 ― 低コスト・低保守負担を目指したシステム構築"
+        }
+      ],
+      "duplicates": [],
+      "cases": [
+        "cases/specification-debt-review",
+        "cases/three-ai-maintenance",
+        "cases/asset-management-app-a-architecture"
+      ],
+      "summaries": [
+        "PWAによるアプリ化、専用オフライン閲覧、独自更新ボタンを廃止しました。今後は通常ブラウザでの閲覧を基本とします。",
+        "IT投資戦略と業務改革に関する論考を統合し、専門書『AI時代のIT投資戦略 ― 企業が蓄積すべきは技術ではなく判断力である』として再構成しました。",
+        "個人資産管理での役割分担を起点に、開発能力と保守能力、内製・既製品・作らないの比較、将来の維持責任を説明しました。"
+      ],
+      "more": 0,
+      "available": 433,
+      "notes": {
+        "x": 280,
+        "y": 954.578125,
+        "width": 433
+      },
+      "caseBox": {
+        "x": 280,
+        "y": 1725.578125,
+        "width": 433
+      },
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "links": [
+        {
+          "href": "/about/",
+          "text": "Rosariumとは？目的・領域・読み方→"
+        },
+        {
+          "href": "/career/",
+          "text": "作者のキャリア専門性・実務経験・今後の方向性→"
+        },
+        {
+          "href": "/cases/customer-support-ai-dx/",
+          "text": "問い合わせDXの設計事例を見る →"
+        },
+        {
+          "href": "/garden-notes/",
+          "text": "Garden Notesの全履歴を見る"
+        },
+        {
+          "href": "/essays/ai-investment-strategy/",
+          "text": "IT投資戦略と業務改革の論考を専門書として再構成"
+        },
+        {
+          "href": "/essays/it-strategy-and-not-building/",
+          "text": "AI時代のシステム設計における保守能力と実装範囲の判断を拡充"
+        },
+        {
+          "href": "/cases/",
+          "text": "事例一覧を見る"
+        },
+        {
+          "href": "/cases/specification-debt-review/",
+          "text": "仕様書と実装の不整合をどう解消するか"
+        },
+        {
+          "href": "/cases/three-ai-maintenance/",
+          "text": "複数AIを使い分けるレガシー保守"
+        },
+        {
+          "href": "/cases/asset-management-app-a-architecture/",
+          "text": "個人資産管理Webアプリの設計と開発 ― 低コスト・低保守負担を目指したシステム構築"
+        }
+      ],
+      "duplicates": [],
+      "cases": [
+        "cases/specification-debt-review",
+        "cases/three-ai-maintenance",
+        "cases/asset-management-app-a-architecture"
+      ],
+      "summaries": [
+        "PWAによるアプリ化、専用オフライン閲覧、独自更新ボタンを廃止しました。今後は通常ブラウザでの閲覧を基本とします。",
+        "IT投資戦略と業務改革に関する論考を統合し、専門書『AI時代のIT投資戦略 ― 企業が蓄積すべきは技術ではなく判断力である』として再構成しました。",
+        "個人資産管理での役割分担を起点に、開発能力と保守能力、内製・既製品・作らないの比較、将来の維持責任を説明しました。"
+      ],
+      "more": 0,
+      "available": 338,
+      "notes": {
+        "x": 18.390625,
+        "y": 975.734375,
+        "width": 338.21875
+      },
+      "caseBox": {
+        "x": 18.390625,
+        "y": 1896.296875,
+        "width": 338.21875
+      },
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "links": [
+        {
+          "href": "/about/",
+          "text": "Rosariumとは？目的・領域・読み方→"
+        },
+        {
+          "href": "/career/",
+          "text": "作者のキャリア専門性・実務経験・今後の方向性→"
+        },
+        {
+          "href": "/cases/customer-support-ai-dx/",
+          "text": "問い合わせDXの設計事例を見る →"
+        },
+        {
+          "href": "/garden-notes/",
+          "text": "Garden Notesの全履歴を見る"
+        },
+        {
+          "href": "/essays/ai-investment-strategy/",
+          "text": "IT投資戦略と業務改革の論考を専門書として再構成"
+        },
+        {
+          "href": "/essays/it-strategy-and-not-building/",
+          "text": "AI時代のシステム設計における保守能力と実装範囲の判断を拡充"
+        },
+        {
+          "href": "/cases/",
+          "text": "事例一覧を見る"
+        },
+        {
+          "href": "/cases/specification-debt-review/",
+          "text": "仕様書と実装の不整合をどう解消するか"
+        },
+        {
+          "href": "/cases/three-ai-maintenance/",
+          "text": "複数AIを使い分けるレガシー保守"
+        },
+        {
+          "href": "/cases/asset-management-app-a-architecture/",
+          "text": "個人資産管理Webアプリの設計と開発 ― 低コスト・低保守負担を目指したシステム構築"
+        }
+      ],
+      "duplicates": [],
+      "cases": [
+        "cases/specification-debt-review",
+        "cases/three-ai-maintenance",
+        "cases/asset-management-app-a-architecture"
+      ],
+      "summaries": [
+        "PWAによるアプリ化、専用オフライン閲覧、独自更新ボタンを廃止しました。今後は通常ブラウザでの閲覧を基本とします。",
+        "IT投資戦略と業務改革に関する論考を統合し、専門書『AI時代のIT投資戦略 ― 企業が蓄積すべきは技術ではなく判断力である』として再構成しました。",
+        "個人資産管理での役割分担を起点に、開発能力と保守能力、内製・既製品・作らないの比較、将来の維持責任を説明しました。"
+      ],
+      "more": 0,
+      "available": 338,
+      "notes": {
+        "x": 18.390625,
+        "y": 975.734375,
+        "width": 338.21875
+      },
+      "caseBox": {
+        "x": 18.390625,
+        "y": 1896.296875,
+        "width": 338.21875
+      },
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "width": 320,
+      "theme": "light",
+      "links": [
+        {
+          "href": "/about/",
+          "text": "Rosariumとは？目的・領域・読み方→"
+        },
+        {
+          "href": "/career/",
+          "text": "作者のキャリア専門性・実務経験・今後の方向性→"
+        },
+        {
+          "href": "/cases/customer-support-ai-dx/",
+          "text": "問い合わせDXの設計事例を見る →"
+        },
+        {
+          "href": "/garden-notes/",
+          "text": "Garden Notesの全履歴を見る"
+        },
+        {
+          "href": "/essays/ai-investment-strategy/",
+          "text": "IT投資戦略と業務改革の論考を専門書として再構成"
+        },
+        {
+          "href": "/essays/it-strategy-and-not-building/",
+          "text": "AI時代のシステム設計における保守能力と実装範囲の判断を拡充"
+        },
+        {
+          "href": "/cases/",
+          "text": "事例一覧を見る"
+        },
+        {
+          "href": "/cases/specification-debt-review/",
+          "text": "仕様書と実装の不整合をどう解消するか"
+        },
+        {
+          "href": "/cases/three-ai-maintenance/",
+          "text": "複数AIを使い分けるレガシー保守"
+        },
+        {
+          "href": "/cases/asset-management-app-a-architecture/",
+          "text": "個人資産管理Webアプリの設計と開発 ― 低コスト・低保守負担を目指したシステム構築"
+        }
+      ],
+      "duplicates": [],
+      "cases": [
+        "cases/specification-debt-review",
+        "cases/three-ai-maintenance",
+        "cases/asset-management-app-a-architecture"
+      ],
+      "summaries": [
+        "PWAによるアプリ化、専用オフライン閲覧、独自更新ボタンを廃止しました。今後は通常ブラウザでの閲覧を基本とします。",
+        "IT投資戦略と業務改革に関する論考を統合し、専門書『AI時代のIT投資戦略 ― 企業が蓄積すべきは技術ではなく判断力である』として再構成しました。",
+        "個人資産管理での役割分担を起点に、開発能力と保守能力、内製・既製品・作らないの比較、将来の維持責任を説明しました。"
+      ],
+      "more": 0,
+      "available": 268,
+      "notes": {
+        "x": 18.390625,
+        "y": 1078.28125,
+        "width": 268.21875
+      },
+      "caseBox": {
+        "x": 18.390625,
+        "y": 2253.859375,
+        "width": 268.21875
+      },
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "width": 320,
+      "theme": "dark",
+      "links": [
+        {
+          "href": "/about/",
+          "text": "Rosariumとは？目的・領域・読み方→"
+        },
+        {
+          "href": "/career/",
+          "text": "作者のキャリア専門性・実務経験・今後の方向性→"
+        },
+        {
+          "href": "/cases/customer-support-ai-dx/",
+          "text": "問い合わせDXの設計事例を見る →"
+        },
+        {
+          "href": "/garden-notes/",
+          "text": "Garden Notesの全履歴を見る"
+        },
+        {
+          "href": "/essays/ai-investment-strategy/",
+          "text": "IT投資戦略と業務改革の論考を専門書として再構成"
+        },
+        {
+          "href": "/essays/it-strategy-and-not-building/",
+          "text": "AI時代のシステム設計における保守能力と実装範囲の判断を拡充"
+        },
+        {
+          "href": "/cases/",
+          "text": "事例一覧を見る"
+        },
+        {
+          "href": "/cases/specification-debt-review/",
+          "text": "仕様書と実装の不整合をどう解消するか"
+        },
+        {
+          "href": "/cases/three-ai-maintenance/",
+          "text": "複数AIを使い分けるレガシー保守"
+        },
+        {
+          "href": "/cases/asset-management-app-a-architecture/",
+          "text": "個人資産管理Webアプリの設計と開発 ― 低コスト・低保守負担を目指したシステム構築"
+        }
+      ],
+      "duplicates": [],
+      "cases": [
+        "cases/specification-debt-review",
+        "cases/three-ai-maintenance",
+        "cases/asset-management-app-a-architecture"
+      ],
+      "summaries": [
+        "PWAによるアプリ化、専用オフライン閲覧、独自更新ボタンを廃止しました。今後は通常ブラウザでの閲覧を基本とします。",
+        "IT投資戦略と業務改革に関する論考を統合し、専門書『AI時代のIT投資戦略 ― 企業が蓄積すべきは技術ではなく判断力である』として再構成しました。",
+        "個人資産管理での役割分担を起点に、開発能力と保守能力、内製・既製品・作らないの比較、将来の維持責任を説明しました。"
+      ],
+      "more": 0,
+      "available": 268,
+      "notes": {
+        "x": 18.390625,
+        "y": 1078.28125,
+        "width": 268.21875
+      },
+      "caseBox": {
+        "x": 18.390625,
+        "y": 2253.859375,
+        "width": 268.21875
+      },
+      "overflow": false,
+      "errors": []
+    }
+  ],
+  "status": "passed"
+}

@@ -19,7 +19,7 @@ test('28 November displays the integrated Book overview without its source or se
  const entries=ids.map(id=>({id,data:YAML.parse(fs.readFileSync(`src/content/${id}.md`,'utf8').match(/^---\r?\n([\s\S]*?)\r?\n---/)[1])}));
  assert.deepEqual(newPublications(date,entries).map(e=>e.id),[root]);
  const source=fs.readFileSync('src/components/GrowthEntry.astro','utf8');
- assert.match(source,/articleLinks.length > 0/);
+ assert.match(source,/publicationLinks.length > 0/);
  assert.match(source,/<summary>新規公開<\/summary>/);
  assert.doesNotMatch(source,/関連ページ|data-growth-related|showPublicationLinks/);
 });

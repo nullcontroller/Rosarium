@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "base": "8d2808e9e502a2bde2393f8ed0325fc8ff9e3a87",
+  "mainLinks": [
+    "/about/",
+    "/career/",
+    "/cases/customer-support-ai-dx/",
+    "/garden-notes/",
+    "/essays/ai-investment-strategy/",
+    "/essays/it-strategy-and-not-building/",
+    "/cases/",
+    "/cases/specification-debt-review/",
+    "/cases/three-ai-maintenance/",
+    "/cases/asset-management-app-a-architecture/"
+  ],
+  "caseIds": [
+    "cases/specification-debt-review",
+    "cases/three-ai-maintenance",
+    "cases/asset-management-app-a-architecture"
+  ],
+  "duplicateMainLinks": 0,
+  "allManuscriptsAndHistoryDataUnchanged": true,
+  "fullHistoryHtmlByteIdentical": true,
+  "caseIndexHtmlByteIdentical": true,
+  "bookmarkCatalogByteIdentical": true,
+  "homeDateOnly": "2026-12-09",
+  "publishedActiveCases": true
+}

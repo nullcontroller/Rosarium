@@ -1,0 +1,1007 @@
+{
+  "phase": "before",
+  "method": "Edge headless:false; narrow viewport emulation; analytics blocked",
+  "rows": [
+    {
+      "width": 1920,
+      "theme": "light",
+      "links": [
+        {
+          "href": "/about/",
+          "text": "Rosariumとは？目的・領域・読み方→"
+        },
+        {
+          "href": "/career/",
+          "text": "作者のキャリア専門性・実務経験・今後の方向性→"
+        },
+        {
+          "href": "/cases/",
+          "text": "事例を見る実務事例・発展ケーススタディ→"
+        },
+        {
+          "href": "/cases/customer-support-ai-dx/",
+          "text": "問い合わせDXの設計事例を見る →"
+        },
+        {
+          "href": "/garden-notes/",
+          "text": "Garden Notesの全履歴を見る"
+        },
+        {
+          "href": "/garden-notes/#growth-2026-12-08",
+          "text": "全履歴で続きを見る"
+        },
+        {
+          "href": "/essays/ai-investment-strategy/",
+          "text": "IT投資戦略と業務改革の論考を専門書として再構成"
+        },
+        {
+          "href": "/garden-notes/#growth-2026-12-06",
+          "text": "全履歴で続きを見る"
+        },
+        {
+          "href": "/essays/ai-investment-strategy/",
+          "text": "AI時代のIT投資戦略"
+        },
+        {
+          "href": "/essays/it-strategy-and-not-building/",
+          "text": "AI時代のシステム設計における保守能力と実装範囲の判断を拡充"
+        },
+        {
+          "href": "/garden-notes/#growth-2026-12-05",
+          "text": "全履歴で続きを見る"
+        },
+        {
+          "href": "/cases/",
+          "text": "事例一覧を見る"
+        },
+        {
+          "href": "/cases/customer-support-ai-dx/",
+          "text": "生成AI / RAGによる顧客サポートDX"
+        },
+        {
+          "href": "/cases/specification-debt-review/",
+          "text": "仕様書と実装の不整合をどう解消するか"
+        },
+        {
+          "href": "/cases/three-ai-maintenance/",
+          "text": "複数AIを使い分けるレガシー保守"
+        }
+      ],
+      "duplicates": [
+        [
+          "/cases/",
+          2
+        ],
+        [
+          "/cases/customer-support-ai-dx/",
+          2
+        ],
+        [
+          "/essays/ai-investment-strategy/",
+          2
+        ]
+      ],
+      "cases": [
+        "cases/customer-support-ai-dx",
+        "cases/specification-debt-review",
+        "cases/three-ai-maintenance"
+      ],
+      "summaries": [],
+      "more": 3,
+      "available": 1540,
+      "notes": {
+        "x": 311.984375,
+        "y": 488.515625,
+        "width": 984.203125
+      },
+      "caseBox": {
+        "x": 1320.1875,
+        "y": 488.515625,
+        "width": 532.015625
+      },
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "width": 1920,
+      "theme": "dark",
+      "links": [
+        {
+          "href": "/about/",
+          "text": "Rosariumとは？目的・領域・読み方→"
+        },
+        {
+          "href": "/career/",
+          "text": "作者のキャリア専門性・実務経験・今後の方向性→"
+        },
+        {
+          "href": "/cases/",
+          "text": "事例を見る実務事例・発展ケーススタディ→"
+        },
+        {
+          "href": "/cases/customer-support-ai-dx/",
+          "text": "問い合わせDXの設計事例を見る →"
+        },
+        {
+          "href": "/garden-notes/",
+          "text": "Garden Notesの全履歴を見る"
+        },
+        {
+          "href": "/garden-notes/#growth-2026-12-08",
+          "text": "全履歴で続きを見る"
+        },
+        {
+          "href": "/essays/ai-investment-strategy/",
+          "text": "IT投資戦略と業務改革の論考を専門書として再構成"
+        },
+        {
+          "href": "/garden-notes/#growth-2026-12-06",
+          "text": "全履歴で続きを見る"
+        },
+        {
+          "href": "/essays/ai-investment-strategy/",
+          "text": "AI時代のIT投資戦略"
+        },
+        {
+          "href": "/essays/it-strategy-and-not-building/",
+          "text": "AI時代のシステム設計における保守能力と実装範囲の判断を拡充"
+        },
+        {
+          "href": "/garden-notes/#growth-2026-12-05",
+          "text": "全履歴で続きを見る"
+        },
+        {
+          "href": "/cases/",
+          "text": "事例一覧を見る"
+        },
+        {
+          "href": "/cases/customer-support-ai-dx/",
+          "text": "生成AI / RAGによる顧客サポートDX"
+        },
+        {
+          "href": "/cases/specification-debt-review/",
+          "text": "仕様書と実装の不整合をどう解消するか"
+        },
+        {
+          "href": "/cases/three-ai-maintenance/",
+          "text": "複数AIを使い分けるレガシー保守"
+        }
+      ],
+      "duplicates": [
+        [
+          "/cases/",
+          2
+        ],
+        [
+          "/cases/customer-support-ai-dx/",
+          2
+        ],
+        [
+          "/essays/ai-investment-strategy/",
+          2
+        ]
+      ],
+      "cases": [
+        "cases/customer-support-ai-dx",
+        "cases/specification-debt-review",
+        "cases/three-ai-maintenance"
+      ],
+      "summaries": [],
+      "more": 3,
+      "available": 1540,
+      "notes": {
+        "x": 311.984375,
+        "y": 488.515625,
+        "width": 984.203125
+      },
+      "caseBox": {
+        "x": 1320.1875,
+        "y": 488.515625,
+        "width": 532.015625
+      },
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "links": [
+        {
+          "href": "/about/",
+          "text": "Rosariumとは？目的・領域・読み方→"
+        },
+        {
+          "href": "/career/",
+          "text": "作者のキャリア専門性・実務経験・今後の方向性→"
+        },
+        {
+          "href": "/cases/",
+          "text": "事例を見る実務事例・発展ケーススタディ→"
+        },
+        {
+          "href": "/cases/customer-support-ai-dx/",
+          "text": "問い合わせDXの設計事例を見る →"
+        },
+        {
+          "href": "/garden-notes/",
+          "text": "Garden Notesの全履歴を見る"
+        },
+        {
+          "href": "/garden-notes/#growth-2026-12-08",
+          "text": "全履歴で続きを見る"
+        },
+        {
+          "href": "/essays/ai-investment-strategy/",
+          "text": "IT投資戦略と業務改革の論考を専門書として再構成"
+        },
+        {
+          "href": "/garden-notes/#growth-2026-12-06",
+          "text": "全履歴で続きを見る"
+        },
+        {
+          "href": "/essays/ai-investment-strategy/",
+          "text": "AI時代のIT投資戦略"
+        },
+        {
+          "href": "/essays/it-strategy-and-not-building/",
+          "text": "AI時代のシステム設計における保守能力と実装範囲の判断を拡充"
+        },
+        {
+          "href": "/garden-notes/#growth-2026-12-05",
+          "text": "全履歴で続きを見る"
+        },
+        {
+          "href": "/cases/",
+          "text": "事例一覧を見る"
+        },
+        {
+          "href": "/cases/customer-support-ai-dx/",
+          "text": "生成AI / RAGによる顧客サポートDX"
+        },
+        {
+          "href": "/cases/specification-debt-review/",
+          "text": "仕様書と実装の不整合をどう解消するか"
+        },
+        {
+          "href": "/cases/three-ai-maintenance/",
+          "text": "複数AIを使い分けるレガシー保守"
+        }
+      ],
+      "duplicates": [
+        [
+          "/cases/",
+          2
+        ],
+        [
+          "/cases/customer-support-ai-dx/",
+          2
+        ],
+        [
+          "/essays/ai-investment-strategy/",
+          2
+        ]
+      ],
+      "cases": [
+        "cases/customer-support-ai-dx",
+        "cases/specification-debt-review",
+        "cases/three-ai-maintenance"
+      ],
+      "summaries": [],
+      "more": 3,
+      "available": 1099,
+      "notes": {
+        "x": 272.796875,
+        "y": 563.84375,
+        "width": 698.0625
+      },
+      "caseBox": {
+        "x": 994.859375,
+        "y": 563.84375,
+        "width": 377.34375
+      },
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "links": [
+        {
+          "href": "/about/",
+          "text": "Rosariumとは？目的・領域・読み方→"
+        },
+        {
+          "href": "/career/",
+          "text": "作者のキャリア専門性・実務経験・今後の方向性→"
+        },
+        {
+          "href": "/cases/",
+          "text": "事例を見る実務事例・発展ケーススタディ→"
+        },
+        {
+          "href": "/cases/customer-support-ai-dx/",
+          "text": "問い合わせDXの設計事例を見る →"
+        },
+        {
+          "href": "/garden-notes/",
+          "text": "Garden Notesの全履歴を見る"
+        },
+        {
+          "href": "/garden-notes/#growth-2026-12-08",
+          "text": "全履歴で続きを見る"
+        },
+        {
+          "href": "/essays/ai-investment-strategy/",
+          "text": "IT投資戦略と業務改革の論考を専門書として再構成"
+        },
+        {
+          "href": "/garden-notes/#growth-2026-12-06",
+          "text": "全履歴で続きを見る"
+        },
+        {
+          "href": "/essays/ai-investment-strategy/",
+          "text": "AI時代のIT投資戦略"
+        },
+        {
+          "href": "/essays/it-strategy-and-not-building/",
+          "text": "AI時代のシステム設計における保守能力と実装範囲の判断を拡充"
+        },
+        {
+          "href": "/garden-notes/#growth-2026-12-05",
+          "text": "全履歴で続きを見る"
+        },
+        {
+          "href": "/cases/",
+          "text": "事例一覧を見る"
+        },
+        {
+          "href": "/cases/customer-support-ai-dx/",
+          "text": "生成AI / RAGによる顧客サポートDX"
+        },
+        {
+          "href": "/cases/specification-debt-review/",
+          "text": "仕様書と実装の不整合をどう解消するか"
+        },
+        {
+          "href": "/cases/three-ai-maintenance/",
+          "text": "複数AIを使い分けるレガシー保守"
+        }
+      ],
+      "duplicates": [
+        [
+          "/cases/",
+          2
+        ],
+        [
+          "/cases/customer-support-ai-dx/",
+          2
+        ],
+        [
+          "/essays/ai-investment-strategy/",
+          2
+        ]
+      ],
+      "cases": [
+        "cases/customer-support-ai-dx",
+        "cases/specification-debt-review",
+        "cases/three-ai-maintenance"
+      ],
+      "summaries": [],
+      "more": 3,
+      "available": 1099,
+      "notes": {
+        "x": 272.796875,
+        "y": 563.84375,
+        "width": 698.0625
+      },
+      "caseBox": {
+        "x": 994.859375,
+        "y": 563.84375,
+        "width": 377.34375
+      },
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "width": 768,
+      "theme": "light",
+      "links": [
+        {
+          "href": "/about/",
+          "text": "Rosariumとは？目的・領域・読み方→"
+        },
+        {
+          "href": "/career/",
+          "text": "作者のキャリア専門性・実務経験・今後の方向性→"
+        },
+        {
+          "href": "/cases/",
+          "text": "事例を見る実務事例・発展ケーススタディ→"
+        },
+        {
+          "href": "/cases/customer-support-ai-dx/",
+          "text": "問い合わせDXの設計事例を見る →"
+        },
+        {
+          "href": "/garden-notes/",
+          "text": "Garden Notesの全履歴を見る"
+        },
+        {
+          "href": "/garden-notes/#growth-2026-12-08",
+          "text": "全履歴で続きを見る"
+        },
+        {
+          "href": "/essays/ai-investment-strategy/",
+          "text": "IT投資戦略と業務改革の論考を専門書として再構成"
+        },
+        {
+          "href": "/garden-notes/#growth-2026-12-06",
+          "text": "全履歴で続きを見る"
+        },
+        {
+          "href": "/essays/ai-investment-strategy/",
+          "text": "AI時代のIT投資戦略"
+        },
+        {
+          "href": "/essays/it-strategy-and-not-building/",
+          "text": "AI時代のシステム設計における保守能力と実装範囲の判断を拡充"
+        },
+        {
+          "href": "/garden-notes/#growth-2026-12-05",
+          "text": "全履歴で続きを見る"
+        },
+        {
+          "href": "/cases/",
+          "text": "事例一覧を見る"
+        },
+        {
+          "href": "/cases/customer-support-ai-dx/",
+          "text": "生成AI / RAGによる顧客サポートDX"
+        },
+        {
+          "href": "/cases/specification-debt-review/",
+          "text": "仕様書と実装の不整合をどう解消するか"
+        },
+        {
+          "href": "/cases/three-ai-maintenance/",
+          "text": "複数AIを使い分けるレガシー保守"
+        }
+      ],
+      "duplicates": [
+        [
+          "/cases/",
+          2
+        ],
+        [
+          "/cases/customer-support-ai-dx/",
+          2
+        ],
+        [
+          "/essays/ai-investment-strategy/",
+          2
+        ]
+      ],
+      "cases": [
+        "cases/customer-support-ai-dx",
+        "cases/specification-debt-review",
+        "cases/three-ai-maintenance"
+      ],
+      "summaries": [],
+      "more": 3,
+      "available": 433,
+      "notes": {
+        "x": 280,
+        "y": 1053.96875,
+        "width": 433
+      },
+      "caseBox": {
+        "x": 280,
+        "y": 1720.375,
+        "width": 433
+      },
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "width": 768,
+      "theme": "dark",
+      "links": [
+        {
+          "href": "/about/",
+          "text": "Rosariumとは？目的・領域・読み方→"
+        },
+        {
+          "href": "/career/",
+          "text": "作者のキャリア専門性・実務経験・今後の方向性→"
+        },
+        {
+          "href": "/cases/",
+          "text": "事例を見る実務事例・発展ケーススタディ→"
+        },
+        {
+          "href": "/cases/customer-support-ai-dx/",
+          "text": "問い合わせDXの設計事例を見る →"
+        },
+        {
+          "href": "/garden-notes/",
+          "text": "Garden Notesの全履歴を見る"
+        },
+        {
+          "href": "/garden-notes/#growth-2026-12-08",
+          "text": "全履歴で続きを見る"
+        },
+        {
+          "href": "/essays/ai-investment-strategy/",
+          "text": "IT投資戦略と業務改革の論考を専門書として再構成"
+        },
+        {
+          "href": "/garden-notes/#growth-2026-12-06",
+          "text": "全履歴で続きを見る"
+        },
+        {
+          "href": "/essays/ai-investment-strategy/",
+          "text": "AI時代のIT投資戦略"
+        },
+        {
+          "href": "/essays/it-strategy-and-not-building/",
+          "text": "AI時代のシステム設計における保守能力と実装範囲の判断を拡充"
+        },
+        {
+          "href": "/garden-notes/#growth-2026-12-05",
+          "text": "全履歴で続きを見る"
+        },
+        {
+          "href": "/cases/",
+          "text": "事例一覧を見る"
+        },
+        {
+          "href": "/cases/customer-support-ai-dx/",
+          "text": "生成AI / RAGによる顧客サポートDX"
+        },
+        {
+          "href": "/cases/specification-debt-review/",
+          "text": "仕様書と実装の不整合をどう解消するか"
+        },
+        {
+          "href": "/cases/three-ai-maintenance/",
+          "text": "複数AIを使い分けるレガシー保守"
+        }
+      ],
+      "duplicates": [
+        [
+          "/cases/",
+          2
+        ],
+        [
+          "/cases/customer-support-ai-dx/",
+          2
+        ],
+        [
+          "/essays/ai-investment-strategy/",
+          2
+        ]
+      ],
+      "cases": [
+        "cases/customer-support-ai-dx",
+        "cases/specification-debt-review",
+        "cases/three-ai-maintenance"
+      ],
+      "summaries": [],
+      "more": 3,
+      "available": 433,
+      "notes": {
+        "x": 280,
+        "y": 1053.96875,
+        "width": 433
+      },
+      "caseBox": {
+        "x": 280,
+        "y": 1720.375,
+        "width": 433
+      },
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "links": [
+        {
+          "href": "/about/",
+          "text": "Rosariumとは？目的・領域・読み方→"
+        },
+        {
+          "href": "/career/",
+          "text": "作者のキャリア専門性・実務経験・今後の方向性→"
+        },
+        {
+          "href": "/cases/",
+          "text": "事例を見る実務事例・発展ケーススタディ→"
+        },
+        {
+          "href": "/cases/customer-support-ai-dx/",
+          "text": "問い合わせDXの設計事例を見る →"
+        },
+        {
+          "href": "/garden-notes/",
+          "text": "Garden Notesの全履歴を見る"
+        },
+        {
+          "href": "/garden-notes/#growth-2026-12-08",
+          "text": "全履歴で続きを見る"
+        },
+        {
+          "href": "/essays/ai-investment-strategy/",
+          "text": "IT投資戦略と業務改革の論考を専門書として再構成"
+        },
+        {
+          "href": "/garden-notes/#growth-2026-12-06",
+          "text": "全履歴で続きを見る"
+        },
+        {
+          "href": "/essays/ai-investment-strategy/",
+          "text": "AI時代のIT投資戦略"
+        },
+        {
+          "href": "/essays/it-strategy-and-not-building/",
+          "text": "AI時代のシステム設計における保守能力と実装範囲の判断を拡充"
+        },
+        {
+          "href": "/garden-notes/#growth-2026-12-05",
+          "text": "全履歴で続きを見る"
+        },
+        {
+          "href": "/cases/",
+          "text": "事例一覧を見る"
+        },
+        {
+          "href": "/cases/customer-support-ai-dx/",
+          "text": "生成AI / RAGによる顧客サポートDX"
+        },
+        {
+          "href": "/cases/specification-debt-review/",
+          "text": "仕様書と実装の不整合をどう解消するか"
+        },
+        {
+          "href": "/cases/three-ai-maintenance/",
+          "text": "複数AIを使い分けるレガシー保守"
+        }
+      ],
+      "duplicates": [
+        [
+          "/cases/",
+          2
+        ],
+        [
+          "/cases/customer-support-ai-dx/",
+          2
+        ],
+        [
+          "/essays/ai-investment-strategy/",
+          2
+        ]
+      ],
+      "cases": [
+        "cases/customer-support-ai-dx",
+        "cases/specification-debt-review",
+        "cases/three-ai-maintenance"
+      ],
+      "summaries": [],
+      "more": 3,
+      "available": 338,
+      "notes": {
+        "x": 18.390625,
+        "y": 1071.125,
+        "width": 338.21875
+      },
+      "caseBox": {
+        "x": 18.390625,
+        "y": 1798.3125,
+        "width": 338.21875
+      },
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "links": [
+        {
+          "href": "/about/",
+          "text": "Rosariumとは？目的・領域・読み方→"
+        },
+        {
+          "href": "/career/",
+          "text": "作者のキャリア専門性・実務経験・今後の方向性→"
+        },
+        {
+          "href": "/cases/",
+          "text": "事例を見る実務事例・発展ケーススタディ→"
+        },
+        {
+          "href": "/cases/customer-support-ai-dx/",
+          "text": "問い合わせDXの設計事例を見る →"
+        },
+        {
+          "href": "/garden-notes/",
+          "text": "Garden Notesの全履歴を見る"
+        },
+        {
+          "href": "/garden-notes/#growth-2026-12-08",
+          "text": "全履歴で続きを見る"
+        },
+        {
+          "href": "/essays/ai-investment-strategy/",
+          "text": "IT投資戦略と業務改革の論考を専門書として再構成"
+        },
+        {
+          "href": "/garden-notes/#growth-2026-12-06",
+          "text": "全履歴で続きを見る"
+        },
+        {
+          "href": "/essays/ai-investment-strategy/",
+          "text": "AI時代のIT投資戦略"
+        },
+        {
+          "href": "/essays/it-strategy-and-not-building/",
+          "text": "AI時代のシステム設計における保守能力と実装範囲の判断を拡充"
+        },
+        {
+          "href": "/garden-notes/#growth-2026-12-05",
+          "text": "全履歴で続きを見る"
+        },
+        {
+          "href": "/cases/",
+          "text": "事例一覧を見る"
+        },
+        {
+          "href": "/cases/customer-support-ai-dx/",
+          "text": "生成AI / RAGによる顧客サポートDX"
+        },
+        {
+          "href": "/cases/specification-debt-review/",
+          "text": "仕様書と実装の不整合をどう解消するか"
+        },
+        {
+          "href": "/cases/three-ai-maintenance/",
+          "text": "複数AIを使い分けるレガシー保守"
+        }
+      ],
+      "duplicates": [
+        [
+          "/cases/",
+          2
+        ],
+        [
+          "/cases/customer-support-ai-dx/",
+          2
+        ],
+        [
+          "/essays/ai-investment-strategy/",
+          2
+        ]
+      ],
+      "cases": [
+        "cases/customer-support-ai-dx",
+        "cases/specification-debt-review",
+        "cases/three-ai-maintenance"
+      ],
+      "summaries": [],
+      "more": 3,
+      "available": 338,
+      "notes": {
+        "x": 18.390625,
+        "y": 1071.125,
+        "width": 338.21875
+      },
+      "caseBox": {
+        "x": 18.390625,
+        "y": 1798.3125,
+        "width": 338.21875
+      },
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "width": 320,
+      "theme": "light",
+      "links": [
+        {
+          "href": "/about/",
+          "text": "Rosariumとは？目的・領域・読み方→"
+        },
+        {
+          "href": "/career/",
+          "text": "作者のキャリア専門性・実務経験・今後の方向性→"
+        },
+        {
+          "href": "/cases/",
+          "text": "事例を見る実務事例・発展ケーススタディ→"
+        },
+        {
+          "href": "/cases/customer-support-ai-dx/",
+          "text": "問い合わせDXの設計事例を見る →"
+        },
+        {
+          "href": "/garden-notes/",
+          "text": "Garden Notesの全履歴を見る"
+        },
+        {
+          "href": "/garden-notes/#growth-2026-12-08",
+          "text": "全履歴で続きを見る"
+        },
+        {
+          "href": "/essays/ai-investment-strategy/",
+          "text": "IT投資戦略と業務改革の論考を専門書として再構成"
+        },
+        {
+          "href": "/garden-notes/#growth-2026-12-06",
+          "text": "全履歴で続きを見る"
+        },
+        {
+          "href": "/essays/ai-investment-strategy/",
+          "text": "AI時代のIT投資戦略"
+        },
+        {
+          "href": "/essays/it-strategy-and-not-building/",
+          "text": "AI時代のシステム設計における保守能力と実装範囲の判断を拡充"
+        },
+        {
+          "href": "/garden-notes/#growth-2026-12-05",
+          "text": "全履歴で続きを見る"
+        },
+        {
+          "href": "/cases/",
+          "text": "事例一覧を見る"
+        },
+        {
+          "href": "/cases/customer-support-ai-dx/",
+          "text": "生成AI / RAGによる顧客サポートDX"
+        },
+        {
+          "href": "/cases/specification-debt-review/",
+          "text": "仕様書と実装の不整合をどう解消するか"
+        },
+        {
+          "href": "/cases/three-ai-maintenance/",
+          "text": "複数AIを使い分けるレガシー保守"
+        }
+      ],
+      "duplicates": [
+        [
+          "/cases/",
+          2
+        ],
+        [
+          "/cases/customer-support-ai-dx/",
+          2
+        ],
+        [
+          "/essays/ai-investment-strategy/",
+          2
+        ]
+      ],
+      "cases": [
+        "cases/customer-support-ai-dx",
+        "cases/specification-debt-review",
+        "cases/three-ai-maintenance"
+      ],
+      "summaries": [],
+      "more": 3,
+      "available": 268,
+      "notes": {
+        "x": 18.390625,
+        "y": 1173.671875,
+        "width": 268.21875
+      },
+      "caseBox": {
+        "x": 18.390625,
+        "y": 2037.5,
+        "width": 268.21875
+      },
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "width": 320,
+      "theme": "dark",
+      "links": [
+        {
+          "href": "/about/",
+          "text": "Rosariumとは？目的・領域・読み方→"
+        },
+        {
+          "href": "/career/",
+          "text": "作者のキャリア専門性・実務経験・今後の方向性→"
+        },
+        {
+          "href": "/cases/",
+          "text": "事例を見る実務事例・発展ケーススタディ→"
+        },
+        {
+          "href": "/cases/customer-support-ai-dx/",
+          "text": "問い合わせDXの設計事例を見る →"
+        },
+        {
+          "href": "/garden-notes/",
+          "text": "Garden Notesの全履歴を見る"
+        },
+        {
+          "href": "/garden-notes/#growth-2026-12-08",
+          "text": "全履歴で続きを見る"
+        },
+        {
+          "href": "/essays/ai-investment-strategy/",
+          "text": "IT投資戦略と業務改革の論考を専門書として再構成"
+        },
+        {
+          "href": "/garden-notes/#growth-2026-12-06",
+          "text": "全履歴で続きを見る"
+        },
+        {
+          "href": "/essays/ai-investment-strategy/",
+          "text": "AI時代のIT投資戦略"
+        },
+        {
+          "href": "/essays/it-strategy-and-not-building/",
+          "text": "AI時代のシステム設計における保守能力と実装範囲の判断を拡充"
+        },
+        {
+          "href": "/garden-notes/#growth-2026-12-05",
+          "text": "全履歴で続きを見る"
+        },
+        {
+          "href": "/cases/",
+          "text": "事例一覧を見る"
+        },
+        {
+          "href": "/cases/customer-support-ai-dx/",
+          "text": "生成AI / RAGによる顧客サポートDX"
+        },
+        {
+          "href": "/cases/specification-debt-review/",
+          "text": "仕様書と実装の不整合をどう解消するか"
+        },
+        {
+          "href": "/cases/three-ai-maintenance/",
+          "text": "複数AIを使い分けるレガシー保守"
+        }
+      ],
+      "duplicates": [
+        [
+          "/cases/",
+          2
+        ],
+        [
+          "/cases/customer-support-ai-dx/",
+          2
+        ],
+        [
+          "/essays/ai-investment-strategy/",
+          2
+        ]
+      ],
+      "cases": [
+        "cases/customer-support-ai-dx",
+        "cases/specification-debt-review",
+        "cases/three-ai-maintenance"
+      ],
+      "summaries": [],
+      "more": 3,
+      "available": 268,
+      "notes": {
+        "x": 18.390625,
+        "y": 1173.671875,
+        "width": 268.21875
+      },
+      "caseBox": {
+        "x": 18.390625,
+        "y": 2037.5,
+        "width": 268.21875
+      },
+      "overflow": false,
+      "errors": []
+    }
+  ],
+  "status": "passed"
+}

@@ -11,8 +11,13 @@ import SectionHeading from "../components/SectionHeading.astro";
 import { activeEntry, publicEntry, url } from "../lib/site";
 
 const recent = recentGrowth.slice(0, 3);
+const mainCaseId = "cases/customer-support-ai-dx";
+const featuredCaseIds = [
+  ...representativeCaseIds.filter(id => id !== mainCaseId),
+  "cases/asset-management-app-a-architecture",
+];
 const publishedCases = await getCollection("pages", entry => entry.data.section === "cases" && activeEntry(entry) && publicEntry(entry));
-const featuredCases = representativeCaseIds.flatMap(id => {
+const featuredCases = featuredCaseIds.flatMap(id => {
   const entry = publishedCases.find(entry => entry.id === id);
   return entry ? [entry] : [];
 });
@@ -36,9 +41,6 @@ const featuredCases = representativeCaseIds.flatMap(id => {
         <a class="home-navigation-card" href={url("career")}>
           <NavIcon name="career" /><span><strong>作者のキャリア</strong><small>専門性・実務経験・今後の方向性</small></span><span aria-hidden="true">→</span>
         </a>
-        <a class="home-navigation-card" href={url("cases")}>
-          <NavIcon name="cases" /><span><strong>事例を見る</strong><small>実務事例・発展ケーススタディ</small></span><span aria-hidden="true">→</span>
-        </a>
       </nav>
     </PageHeader>
     <aside class="home-main-case" aria-labelledby="home-main-case-heading">
@@ -46,7 +48,7 @@ const featuredCases = representativeCaseIds.flatMap(id => {
       <h2 id="home-main-case-heading">問い合わせDXの要件・方式設計</h2>
       <p>実際の業務課題をもとにRAG管理システムを設計・構築し、製品・版数・利用環境による検索対象制御を導入。PoCの回答正答率を72％から96％へ改善し、設定した目標を達成した実務事例です。</p>
       <p class="meta">本番運用での業務効果は測定していません。</p>
-      <a class="cta-link" href={url("cases/customer-support-ai-dx")}>問い合わせDXの設計事例を見る <span aria-hidden="true">→</span></a>
+      <a class="cta-link" href={url(mainCaseId)}>問い合わせDXの設計事例を見る <span aria-hidden="true">→</span></a>
     </aside>
   </div>
 
@@ -83,7 +85,7 @@ const featuredCases = representativeCaseIds.flatMap(id => {
     .home-lower-grid { grid-template-columns: minmax(0, 1.85fr) minmax(0, 1fr); }
   }
 
-  .home-primary-links { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.75rem; margin-top:.5rem; }
+  .home-primary-links { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.75rem; margin-top:.5rem; }
   .home-navigation-card { display:grid; grid-template-columns:auto minmax(0,1fr) auto; align-items:center; gap:.65rem; padding:1rem; border:1px solid var(--line); border-radius:var(--home-panel-radius,.35rem); background:var(--home-panel-surface,var(--surface)); color:var(--ink); text-decoration:none; }
   .home-navigation-card strong { display:block; font-size:1.125rem; line-height:1.5; color:var(--accent); }
   .home-navigation-card small { display:block; margin-top:.25rem; font-size:.875rem; line-height:1.6; color:var(--muted); }
