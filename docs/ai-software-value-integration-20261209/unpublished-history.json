@@ -1,0 +1,104 @@
+[
+  {
+    "id": "essays/software-feature-retirement",
+    "productionHTTP": 404,
+    "history": [
+      {
+        "sha": "556d69e49a7b2387d74a6f6653748eb00a68d70e",
+        "status": "draft",
+        "public": false
+      },
+      {
+        "sha": "998162facd5c6aaf0a6a997844b7bf70252302b5",
+        "status": "draft",
+        "public": false
+      },
+      {
+        "sha": "42533126120c90dc55da7b831e039697e84e5156",
+        "status": "draft",
+        "public": false
+      },
+      {
+        "sha": "51a1b611c24d0fea875dad379fa456fa9d67a3df",
+        "status": "draft",
+        "public": false
+      },
+      {
+        "sha": "29d3f05633ffcc112a5182a980c553cc095c25bf",
+        "status": "draft",
+        "public": false
+      },
+      {
+        "sha": "90e09ac5fe8fc8f65b89605ef6298e514bfed2ca",
+        "status": "draft",
+        "public": false
+      },
+      {
+        "sha": "c10403b8e5570620c57c8005f25e55de56edb978",
+        "status": "draft",
+        "public": false
+      },
+      {
+        "sha": "01dda02a27905361ee0b3e8174656b496be5148e",
+        "status": "draft",
+        "public": false
+      }
+    ]
+  },
+  {
+    "id": "essays/ai-technical-debt-and-maintenance",
+    "productionHTTP": 404,
+    "history": [
+      {
+        "sha": "09466965dd327bd52a677c0c629cad6048b348dd",
+        "status": "draft",
+        "public": false
+      },
+      {
+        "sha": "8e714a38a3b6813bffe41b27be8b24781f770657",
+        "status": "draft",
+        "public": false
+      },
+      {
+        "sha": "563a5598ef9ce47ec0d137a89feee9c66e6a3cbb",
+        "status": "draft",
+        "public": false
+      },
+      {
+        "sha": "42533126120c90dc55da7b831e039697e84e5156",
+        "status": "draft",
+        "public": false
+      },
+      {
+        "sha": "51a1b611c24d0fea875dad379fa456fa9d67a3df",
+        "status": "draft",
+        "public": false
+      },
+      {
+        "sha": "7ca054a88ca7d8234f84854470c5c39bdf240530",
+        "status": "draft",
+        "public": false
+      },
+      {
+        "sha": "29d3f05633ffcc112a5182a980c553cc095c25bf",
+        "status": "draft",
+        "public": false
+      },
+      {
+        "sha": "90e09ac5fe8fc8f65b89605ef6298e514bfed2ca",
+        "status": "draft",
+        "public": false
+      },
+      {
+        "sha": "c10403b8e5570620c57c8005f25e55de56edb978",
+        "status": "draft",
+        "public": false
+      },
+      {
+        "sha": "01dda02a27905361ee0b3e8174656b496be5148e",
+        "status": "draft",
+        "public": false
+      }
+    ]
+  }
+]

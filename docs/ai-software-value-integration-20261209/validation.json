@@ -1,0 +1,61 @@
+{
+  "base": "8e714a38a3b6813bffe41b27be8b24781f770657",
+  "preservedR9": "09466965dd327bd52a677c0c629cad6048b348dd",
+  "gitHeadAtValidation": "09466965dd327bd52a677c0c629cad6048b348dd",
+  "manuscriptHashes": {
+    "essays/rethink-work-before-ai": "d7c6ca8f8586b52548dec30afbe865aee3b13197078d32c0a903a9e4cfe0954e",
+    "essays/ai-software-value-lifecycle": "dd8f3189118abbb86bc5d1fd2c84c0182e5705679491cddedce34c07716936c4"
+  },
+  "unchangedManuscripts": 173,
+  "before": [
+    {
+      "id": "essays/software-feature-retirement",
+      "r8Characters": 4879,
+      "r9Characters": 4879,
+      "r8Figures": 1,
+      "r9Figures": 1
+    },
+    {
+      "id": "essays/ai-technical-debt-and-maintenance",
+      "r8Characters": 5387,
+      "r9Characters": 4584,
+      "r8Figures": 1,
+      "r9Figures": 0
+    }
+  ],
+  "after": {
+    "id": "essays/ai-software-value-lifecycle",
+    "characters": 3900,
+    "figures": 1,
+    "sections": 6,
+    "htmlBytes": 44048,
+    "gzipBytes": 13487
+  },
+  "assets": {
+    "unchanged": 460,
+    "removed": [
+      "public/diagrams/ai-design-essays/custom-aggregation-retirement-narrow-dark.svg",
+      "public/diagrams/ai-design-essays/custom-aggregation-retirement-narrow-light.svg",
+      "public/diagrams/ai-design-essays/custom-aggregation-retirement-wide-dark.svg",
+      "public/diagrams/ai-design-essays/custom-aggregation-retirement-wide-light.svg",
+      "public/diagrams/ai-design-essays/maintenance-duplication-narrow-dark.svg",
+      "public/diagrams/ai-design-essays/maintenance-duplication-narrow-light.svg",
+      "public/diagrams/ai-design-essays/maintenance-duplication-wide-dark.svg",
+      "public/diagrams/ai-design-essays/maintenance-duplication-wide-light.svg"
+    ],
+    "added": [
+      "public\\diagrams\\ai-design-essays\\asset-dependencies-narrow-dark.svg",
+      "public\\diagrams\\ai-design-essays\\asset-dependencies-narrow-light.svg",
+      "public\\diagrams\\ai-design-essays\\asset-dependencies-wide-dark.svg",
+      "public\\diagrams\\ai-design-essays\\asset-dependencies-wide-light.svg"
+    ]
+  },
+  "ordinaryUrlSetUnchanged": true,
+  "publicBookmarkCatalogUnchanged": true,
+  "gardenNotesUnchanged": true,
+  "unpublishedOldRoutesAbsent": true,
+  "fourthWithdrawn": true,
+  "publicManuscripts": 171,
+  "totalManuscripts": 174,
+  "status": "passed"
+}

@@ -452,3 +452,9 @@ status:draft・public:false・初回公開日なしでレビューする。通�
 
 `src/content/essays/rethink-work-before-ai.md` を存続ID/URLとし、新規の業務廃止原稿の根拠・影響・権限の説明を統合するレビュー候補。旧ECRSの固有知識、役割組替え図、全旧アンカー、初回公開日を維持。公開中の本番本文とGARDEN NOTESは未変更。
 `src/content/essays/retire-work-before-ai.md` は未公開初稿として保全し、レビュー選択から外す。公開済みRETIREDへ変更しない。他の三稿は独立draftのまま、負債返済モデルとPWA事実確認等を修正。判定の全件台帳はdocs/ai-design-essays-r2-20261209/decision-ledger.json。正式な退役・削除の実行は今回ゼロ。
+
+## 2026-12-09：第二・第三論考の統合レビュー候補
+
+`src/content/essays/ai-software-value-lifecycle.md` を新しい非公開正本とする。IT戦略・企画に分類し、一つの架空企業の採用・維持・依存・再評価を軸に再設計した。draft/public:false、初回公開日なし。本番は未変更。
+
+旧 `src/content/essays/software-feature-retirement.md` と `src/content/essays/ai-technical-debt-and-maintenance.md` は未公開原稿としてGit履歴へ保全し、現行原稿・分類・レビュー対象から撤去する。公開記事の退役や旧URL互換ページは新設しない。途中のr9編集は0946696に保全した。上記の過去の制作判断は履歴として残す。第一論考と第四論考撤去を維持する。

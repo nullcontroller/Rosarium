@@ -34,8 +34,7 @@ export const domainResponsibilities = {
 };
 /** @type {Record<string,{primary:string,reason:string}>} */
 export const domainAssignments = {
-  "essays/software-feature-retirement": {"primary":"system-design","reason":"機能廃止の依存分析・移行・互換性・回帰検証を設計する。"},
-  "essays/ai-technical-debt-and-maintenance": {"primary":"planning","reason":"作った後の維持責任とAIによる理解・整理の必要性を問う。"},
+  "essays/ai-software-value-lifecycle": { primary: "planning", reason: "提供価値と維持能力から、企業のソフトウェア資産の採用・維持・統合・代替・廃止を判断する。" },
   "essays/ai-investment-strategy": { primary: "planning", reason: "IT投資・現業改革・組織能力を扱う三部構成のBook。" },
   "essays/ai-investment-strategy/investment-lifetime": { primary: "planning", reason: "IT投資・現業改革・組織能力を扱う三部構成のBook。" },
   "essays/ai-investment-strategy/fde-and-capabilities": { primary: "planning", reason: "IT投資・現業改革・組織能力を扱う三部構成のBook。" },

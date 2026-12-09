@@ -1,0 +1,18 @@
+[
+  {
+    "id": "essays/rethink-work-before-ai",
+    "title": "AI導入の前に、廃止できる業務を探せ",
+    "summary": "自動連携後も残る転記・照合を、IPOとAs-Is／To-Beで分析する架空事例。ECRSを適用し、業務目的・内部統制・後工程への影響から、廃止とAI活用を選び分ける。",
+    "status": "published",
+    "characters": 3132,
+    "figures": 1
+  },
+  {
+    "id": "essays/ai-software-value-lifecycle",
+    "title": "AI時代のソフトウェア設計 ― 何を作り、何を残し、何を手放すか",
+    "summary": "AIで内製ツールが増えた架空の企業を通じ、導入後の依存関係と維持負担を分析する。要求・利用の証拠・企業の制約から維持・統合・移行・廃止を選び、作る前の価値判断へつなげる。",
+    "status": "draft",
+    "characters": 3900,
+    "figures": 1
+  }
+]
