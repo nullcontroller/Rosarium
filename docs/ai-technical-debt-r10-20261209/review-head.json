@@ -1,0 +1,9 @@
+{
+  "title": "AI時代の技術的負債 ― 作ることは容易になっても、維持する責任は消えない",
+  "description": "Rosariumの公開内容への責任と個人用アプリの試行を起点に、企業システムの維持責任、開発能力と保守能力の違い、技術的負債を考える。作る前の価値判断・要求分析・設計を、将来の維持負担へつなげる。",
+  "canonical": "https://rosarium-tech.com/essays/ai-software-value-lifecycle/",
+  "robots": "noindex, follow",
+  "draft": true,
+  "noInventedPublicationDate": true,
+  "status": "passed"
+}

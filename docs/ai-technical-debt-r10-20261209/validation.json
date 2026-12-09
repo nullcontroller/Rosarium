@@ -1,0 +1,43 @@
+{
+  "base": "d9dc1b4608f9935ced4a8d76a436af7a442352d5",
+  "gitHeadAtValidation": "d9dc1b4608f9935ced4a8d76a436af7a442352d5",
+  "manuscriptHashes": {
+    "essays/rethink-work-before-ai": "f875aaccb08a1545dac429b906fd0b7c0956a2cf836a688dba7968bef5a71f39",
+    "essays/ai-software-value-lifecycle": "0343113e2b280c7d24ebec602eccbf48330463e8328170f1bb6e135ae1b1b7f4"
+  },
+  "first": {
+    "beforeCharacters": 3517,
+    "afterCharacters": 3517,
+    "figuresBefore": 1,
+    "figuresAfter": 1,
+    "sections": 5,
+    "preservedAnchors": 29,
+    "htmlBytes": 45411,
+    "gzipBytes": 13793
+  },
+  "second": {
+    "beforeCharacters": 4069,
+    "afterCharacters": 3402,
+    "figuresBefore": 1,
+    "figuresAfter": 1,
+    "sections": 6,
+    "firstPreservedSinceNewInstruction": true
+  },
+  "unchangedManuscripts": 173,
+  "limitedReferenceEdits": [
+    "src/data/knowledge-domains.mjs (second article reason only)"
+  ],
+  "unchangedPublicAssets": 460,
+  "modifiedFigures": [
+    "public/diagrams/ai-design-essays/legacy-value-handover-narrow-dark.svg",
+    "public/diagrams/ai-design-essays/legacy-value-handover-narrow-light.svg",
+    "public/diagrams/ai-design-essays/legacy-value-handover-wide-dark.svg",
+    "public/diagrams/ai-design-essays/legacy-value-handover-wide-light.svg"
+  ],
+  "ordinaryUrlSetUnchanged": true,
+  "bookmarkIdentitiesUnchanged": true,
+  "gardenNotesUnchanged": true,
+  "secondDraft": true,
+  "withdrawnDraftsAbsent": true,
+  "status": "passed"
+}

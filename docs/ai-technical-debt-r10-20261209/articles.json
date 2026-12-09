@@ -1,0 +1,18 @@
+[
+  {
+    "id": "essays/rethink-work-before-ai",
+    "title": "AI導入の前に、業務を再設計せよ ― ECRSによる業務改革",
+    "summary": "IT施策を複数会議へ繰り返し報告する架空例を、業務目的・意思決定権限・ECRSから再設計する。必要な監督や調整を維持し、判断への経路、改善効果の評価、再設計後のAI適用を考える。",
+    "status": "published",
+    "characters": 3517,
+    "figures": 1
+  },
+  {
+    "id": "essays/ai-software-value-lifecycle",
+    "title": "AI時代の技術的負債 ― 作ることは容易になっても、維持する責任は消えない",
+    "summary": "Rosariumの公開内容への責任と個人用アプリの試行を起点に、企業システムの維持責任、開発能力と保守能力の違い、技術的負債を考える。作る前の価値判断・要求分析・設計を、将来の維持負担へつなげる。",
+    "status": "draft",
+    "characters": 3402,
+    "figures": 1
+  }
+]
