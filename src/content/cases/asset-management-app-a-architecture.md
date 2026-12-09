@@ -1,35 +1,37 @@
 ---
-title: "個人資産管理Webアプリの設計と開発 ― 低コスト・低保守負担を目指したシステム構築"
-summary: "個人資産管理の負担を減らす目的から対応範囲・費用・保守性・セキュリティを整理し、方式と運用を決めた事例。生成AIを活用した開発管理と品質保証も扱う。"
+title: "個人資産管理DX ― Excel管理からAI連携型システムへ"
+summary: "表計算で蓄積した業務知識を継承し、ECRSで管理業務を再設計。旧Excel管理の終了、現金と行動判断の支援、Markdownを介した外部AI連携、品質と保守の設計を全7章で扱う個人開発事例。"
 layer: "publication"
 kind: "case"
 section: "cases"
 case_context: "personal"
-case_specialty: "システム方式設計・システムアーキテクチャ"
+case_specialty: "業務再設計・要求分析・システムアーキテクチャ"
 status: "published"
 public: true
 lifecycle: "active"
 published_at: "2026-11-28"
-last_updated: "2026-11-29"
+last_updated: "2026-12-09"
 entry_points: ["ai"]
-tags: ["個人開発", "システム方式設計", "運用設計"]
+tags: ["個人開発", "DX", "IT戦略・企画", "業務再設計", "ECRS", "システム方式設計", "運用設計"]
 series: "asset-management-app-a-architecture"
-series_title: "個人資産管理Webアプリの設計と開発 ― 低コスト・低保守負担を目指したシステム構築"
+series_title: "個人資産管理DX ― Excel管理からAI連携型システムへ"
 order: 0
 ---
 
 ## このBookで扱うこと
 
-本Bookでは、私が個人利用を目的として開発した資産管理Webアプリケーションを、資産管理アプリAと呼ぶ。Excelでの管理を出発点に、システム化の目的、対応範囲、方式、運用を決め、ChatGPTとCodexを活用して実現した過程を説明する。
+ExcelやGoogleスプレッドシートで資産管理を継続的に改善し、そこで育てた業務知識を専用システムへ継承しました。本Bookは、その過程を業務再設計、要求分析、責務分離、品質保証の観点から振り返る個人開発事例です。
 
-追加費用と日常の管理負担を抑えるため、公表価格の夜間取得、収支と月末入力、データの保全を組み合わせた。金融取引を対象外とし、個人利用に必要な管理・計算へ責務を限定した設計と、その実現を支えた開発管理・レビューを扱う。
+何を作ったかに加え、旧管理業務をどう終え、何を人に残し、なぜ生成AIを直接内蔵しなかったのかを説明します。実装と著者の運用を根拠とし、実測していない削減効果や投資成果は示しません。
+
+掲載する画面・レポートは、生成AIによる説明用の再現画像です。数値は架空で、実際の画面や計算結果とは異なります。図解も含め、機能や計算精度を証明する資料としては用いません。各画像は選択すると元の大きさで確認できます。
 
 ## 全7章の構成
 
-1. [システム化の背景と対象範囲の定義](/cases/asset-management-app-a-architecture/requirements/)
-2. [システム全体構成と技術選定](/cases/asset-management-app-a-architecture/architecture/)
-3. [資産価格の取得方式](/cases/asset-management-app-a-architecture/market-data/)
-4. [収支管理と入力業務の設計](/cases/asset-management-app-a-architecture/cashflow-and-input/)
-5. [データ保全とバックアップ](/cases/asset-management-app-a-architecture/backup-and-recovery/)
-6. [生成AIへの開発管理の委任](/cases/asset-management-app-a-architecture/development-management/)
-7. [レビュー方式と品質保証](/cases/asset-management-app-a-architecture/review-and-quality/)
+1. [継続的な業務改善からDXへ](/cases/asset-management-app-a-architecture/requirements/) — 表計算で育てた管理体系を出発点に、専用システムへ移す目的と対象範囲を整理する。
+2. [ECRSによる業務再設計](/cases/asset-management-app-a-architecture/architecture/) — 二重管理を終え、管理対象の統合と人間・システム・外部AIの責務の再配置を行った過程を説明する。
+3. [要求分析と意思決定支援](/cases/asset-management-app-a-architecture/cashflow-and-input/) — 現金、予定収支、生活防衛資金、購入計画を結び付け、今後の行動を検討するための要求を整理する。
+4. [資産管理体系の継承](/cases/asset-management-app-a-architecture/market-data/) — 表計算で育てた分類・評価・配分・判定をデータと計算へ移し、価格取得の品質と運用を設計する。
+5. [AIを内蔵しないという設計判断](/cases/asset-management-app-a-architecture/development-management/) — 決定論的な管理・計算と生成AIの分析を分け、Markdownを手動で外部AIへ渡す連携方式を説明する。
+6. [品質保証と継続運用](/cases/asset-management-app-a-architecture/backup-and-recovery/) — データの世代管理、計算と出力の整合性、外部データの失敗、バックアップ・復旧、変更の受入を扱う。
+7. [設計の到達点と考察](/cases/asset-management-app-a-architecture/review-and-quality/) — 業務知識の継承、旧業務の終了、AIとの責務分離を振り返り、個人運営と企業適用の条件を区別する。

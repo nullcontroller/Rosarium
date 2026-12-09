@@ -1,0 +1,66 @@
+[
+  {
+    "path": "src/content/cases/asset-management-app-a-architecture.md",
+    "title": "\"個人資産管理DX ― Excel管理からAI連携型システムへ\"",
+    "beforeChars": 824,
+    "afterChars": 1239,
+    "beforeFigures": 0,
+    "afterFigures": 0
+  },
+  {
+    "path": "src/content/cases/asset-management-app-a-architecture/architecture.md",
+    "title": "\"02. ECRSによる業務再設計\"",
+    "beforeChars": 867,
+    "afterChars": 1793,
+    "beforeFigures": 1,
+    "afterFigures": 1
+  },
+  {
+    "path": "src/content/cases/asset-management-app-a-architecture/backup-and-recovery.md",
+    "title": "\"06. 品質保証と継続運用\"",
+    "beforeChars": 526,
+    "afterChars": 1526,
+    "beforeFigures": 1,
+    "afterFigures": 0
+  },
+  {
+    "path": "src/content/cases/asset-management-app-a-architecture/cashflow-and-input.md",
+    "title": "\"03. 要求分析と意思決定支援\"",
+    "beforeChars": 664,
+    "afterChars": 1435,
+    "beforeFigures": 1,
+    "afterFigures": 2
+  },
+  {
+    "path": "src/content/cases/asset-management-app-a-architecture/development-management.md",
+    "title": "\"05. AIを内蔵しないという設計判断\"",
+    "beforeChars": 825,
+    "afterChars": 2143,
+    "beforeFigures": 1,
+    "afterFigures": 2
+  },
+  {
+    "path": "src/content/cases/asset-management-app-a-architecture/market-data.md",
+    "title": "\"04. 資産管理体系の継承\"",
+    "beforeChars": 707,
+    "afterChars": 1323,
+    "beforeFigures": 0,
+    "afterFigures": 1
+  },
+  {
+    "path": "src/content/cases/asset-management-app-a-architecture/requirements.md",
+    "title": "\"01. 継続的な業務改善からDXへ\"",
+    "beforeChars": 2430,
+    "afterChars": 1489,
+    "beforeFigures": 1,
+    "afterFigures": 1
+  },
+  {
+    "path": "src/content/cases/asset-management-app-a-architecture/review-and-quality.md",
+    "title": "\"07. 設計の到達点と考察\"",
+    "beforeChars": 847,
+    "afterChars": 1565,
+    "beforeFigures": 1,
+    "afterFigures": 0
+  }
+]

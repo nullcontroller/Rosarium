@@ -1,0 +1,86 @@
+{
+  "status": "passed",
+  "identitiesPreserved": 8,
+  "firstPublishedAt": "2026-11-28",
+  "initialPublicationAndLifecycleUnchanged": true,
+  "bookOrder": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "otherArticlesAndGardenNotesUnchanged": true,
+  "qualityGatesUnchanged": true,
+  "providedImageCount": 7,
+  "imageBytes": 1058179,
+  "sourceAndTargetBytesIdentical": true,
+  "sourceTextForbiddenNames": 0,
+  "renderedBookForbiddenNames": 0,
+  "browserViews": 48,
+  "chrome": "Installed Chrome smoke passed",
+  "implementationRecheck": [
+    {
+      "module": "domain.py",
+      "unchanged": true
+    },
+    {
+      "module": "cash_management.py",
+      "unchanged": true
+    },
+    {
+      "module": "planning.py",
+      "unchanged": true
+    },
+    {
+      "module": "crash_projection.py",
+      "unchanged": true
+    },
+    {
+      "module": "crash_strategy.py",
+      "unchanged": true
+    },
+    {
+      "module": "ai_report.py",
+      "unchanged": true
+    },
+    {
+      "module": "ai_report_views.py",
+      "unchanged": true
+    },
+    {
+      "module": "file_store.py",
+      "unchanged": true
+    },
+    {
+      "module": "external_backup.py",
+      "unchanged": true
+    },
+    {
+      "module": "daily_prices.py",
+      "unchanged": true
+    }
+  ],
+  "beforeChars": 7690,
+  "afterChars": 12513,
+  "beforeFigures": 6,
+  "afterFigures": 7,
+  "normalBuild": "passed",
+  "reviewBuild": "passed",
+  "tests": {
+    "pass": 275,
+    "fail": 0
+  },
+  "typeCheck": {
+    "errors": 0,
+    "warnings": 0,
+    "existingHints": 9
+  },
+  "sizeBudget": "21.03 MiB / 22.03 MiB",
+  "physicalPhone": "not tested",
+  "independentReview": "pending",
+  "production": "not released"
+}

@@ -1,0 +1,45 @@
+{
+  "purpose": "Read-only implementation audit. Source and private data are not redistributed. No application code or data was modified.",
+  "modules": [
+    {
+      "module": "domain.py",
+      "sha256": "5e94ddc9f688b27f33e87333806f54768f400926fc0aa59f64ea0a3e40020d79"
+    },
+    {
+      "module": "cash_management.py",
+      "sha256": "c35b5869d7a18e2b071c6c7ac68a319bbdbbd1bc897624981eebb74266da23d4"
+    },
+    {
+      "module": "planning.py",
+      "sha256": "d6a7e4f1233e166544b06322c539d5d5528b9a64425249764733fd35f29246c7"
+    },
+    {
+      "module": "crash_projection.py",
+      "sha256": "69a3b245b71e2435116808e7285949456eda984b23d22760111db0a4bc2602e2"
+    },
+    {
+      "module": "crash_strategy.py",
+      "sha256": "780e1379af005b1f03b550ab7cb6072139ac15d09f0411a6f3a8240f3b16b307"
+    },
+    {
+      "module": "ai_report.py",
+      "sha256": "da85cb7135e34b18f9d8f9a06f842109581cbb586b750994438fb4e7c332936b"
+    },
+    {
+      "module": "ai_report_views.py",
+      "sha256": "8f686de8f2a7eb4dfd8f5cf2b99d54d5789857720f9f16d15a75f4c1203937f8"
+    },
+    {
+      "module": "file_store.py",
+      "sha256": "55a3215686f84b9d3e7005da2c849b279796a25264ff62ed47275f6cd5124e0d"
+    },
+    {
+      "module": "external_backup.py",
+      "sha256": "8491b9a0f3db01d56785879a19087c529ca135c216a9c8d00d64a14d95c21c99"
+    },
+    {
+      "module": "daily_prices.py",
+      "sha256": "3e7120e5a2b5bfe964bafc3c3b2874f6c0af6ef3dad3d2adf757c5ac0b32ca5c"
+    }
+  ]
+}

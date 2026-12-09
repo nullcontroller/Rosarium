@@ -1,0 +1,37 @@
+{
+  "base": "9fa597b0dc8f9b213fe629e12c5ec2ec49f25977",
+  "sourceFiles": [
+    {
+      "path": "src/content/cases/asset-management-app-a-architecture.md",
+      "sha256": "10c9a4e21d49e939253b233179727c5fdd7cdef35cb0a12b7c032510801da960"
+    },
+    {
+      "path": "src/content/cases/asset-management-app-a-architecture/requirements.md",
+      "sha256": "da3784741c3ca8ffe4d36a5f5ffe50758ba646dd17f59627beab278f79e92dd4"
+    },
+    {
+      "path": "src/content/cases/asset-management-app-a-architecture/architecture.md",
+      "sha256": "2e40ba9536a47359d027155f2c10866e7fe70e3e29a851240fcdcc08df448b1a"
+    },
+    {
+      "path": "src/content/cases/asset-management-app-a-architecture/cashflow-and-input.md",
+      "sha256": "df02b8f3fa7da1d8b02d3e8c4a8c87c818070f3eb55a9a52af3f8f710a4b0f20"
+    },
+    {
+      "path": "src/content/cases/asset-management-app-a-architecture/market-data.md",
+      "sha256": "2933d746e3363ab0d4899ddfd73daf7da9e618b6e2bc32710b9cd56a5b18f10e"
+    },
+    {
+      "path": "src/content/cases/asset-management-app-a-architecture/development-management.md",
+      "sha256": "1442a29ec9719adfc717388cfc34bbf3b722d8b8e74a94cf12b70a21c5c05859"
+    },
+    {
+      "path": "src/content/cases/asset-management-app-a-architecture/backup-and-recovery.md",
+      "sha256": "2f54d38ee15a5fef2e3803a3ffc9b971a4e8c0149a3cfb7c077558b183ae60e3"
+    },
+    {
+      "path": "src/content/cases/asset-management-app-a-architecture/review-and-quality.md",
+      "sha256": "0f1539e70e2c638001d4232c7436ec6d0a462b6412b2cc6432da99f787597dae"
+    }
+  ]
+}
