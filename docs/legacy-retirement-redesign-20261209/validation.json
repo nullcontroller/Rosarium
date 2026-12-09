@@ -1,0 +1,47 @@
+{
+  "base": "c9fed4f42d8b605b9760d2e6aca60039e5c2931b",
+  "gitHeadAtValidation": "c9fed4f42d8b605b9760d2e6aca60039e5c2931b",
+  "manuscriptHashes": {
+    "essays/rethink-work-before-ai": "f875aaccb08a1545dac429b906fd0b7c0956a2cf836a688dba7968bef5a71f39",
+    "essays/ai-software-value-lifecycle": "14fee33243d2efb80939ea03bd64c1388a000be76d494437a7093f7f8090fc1d"
+  },
+  "first": {
+    "beforeCharacters": 3502,
+    "afterCharacters": 3517,
+    "figuresBefore": 1,
+    "figuresAfter": 1,
+    "sections": 5,
+    "preservedAnchors": 29,
+    "htmlBytes": 45411,
+    "gzipBytes": 13793
+  },
+  "second": {
+    "beforeCharacters": 3903,
+    "afterCharacters": 4069,
+    "figuresBefore": 1,
+    "figuresAfter": 1,
+    "sections": 6,
+    "firstPreservedSinceNewInstruction": true
+  },
+  "unchangedManuscripts": 172,
+  "limitedReferenceEdits": [
+    "src/data/knowledge-domains.mjs (second article reason only)"
+  ],
+  "unchangedPublicAssets": 456,
+  "modifiedFigures": [
+    "public/diagrams/ai-design-essays/asset-dependencies-narrow-dark.svg",
+    "public/diagrams/ai-design-essays/asset-dependencies-narrow-light.svg",
+    "public/diagrams/ai-design-essays/asset-dependencies-wide-dark.svg",
+    "public/diagrams/ai-design-essays/asset-dependencies-wide-light.svg",
+    "public/diagrams/ai-design-essays/integration-and-residual-work-narrow-dark.svg",
+    "public/diagrams/ai-design-essays/integration-and-residual-work-narrow-light.svg",
+    "public/diagrams/ai-design-essays/integration-and-residual-work-wide-dark.svg",
+    "public/diagrams/ai-design-essays/integration-and-residual-work-wide-light.svg"
+  ],
+  "ordinaryUrlSetUnchanged": true,
+  "bookmarkIdentitiesUnchanged": true,
+  "gardenNotesUnchanged": true,
+  "secondDraft": true,
+  "withdrawnDraftsAbsent": true,
+  "status": "passed"
+}

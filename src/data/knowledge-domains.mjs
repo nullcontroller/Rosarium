@@ -34,7 +34,7 @@ export const domainResponsibilities = {
 };
 /** @type {Record<string,{primary:string,reason:string}>} */
 export const domainAssignments = {
-  "essays/ai-software-value-lifecycle": { primary: "planning", reason: "提供価値と維持能力から、企業のソフトウェア資産の採用・維持・統合・代替・廃止を判断する。" },
+  "essays/ai-software-value-lifecycle": { primary: "planning", reason: "正常稼働する既存システムの業務価値・経済的寿命・要求適合性から、維持・刷新・代替・退役を判断する。" },
   "essays/ai-investment-strategy": { primary: "planning", reason: "IT投資・現業改革・組織能力を扱う三部構成のBook。" },
   "essays/ai-investment-strategy/investment-lifetime": { primary: "planning", reason: "IT投資・現業改革・組織能力を扱う三部構成のBook。" },
   "essays/ai-investment-strategy/fde-and-capabilities": { primary: "planning", reason: "IT投資・現業改革・組織能力を扱う三部構成のBook。" },
