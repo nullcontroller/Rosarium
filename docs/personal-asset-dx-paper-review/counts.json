@@ -1,0 +1,47 @@
+{
+  "method": "Frontmatter, hidden aliases, figure blocks, HTML tags and whitespace excluded; prose and tables included",
+  "chapters": [
+    {
+      "file": "src/content/cases/asset-management-app-a-architecture.md",
+      "before": 655,
+      "after": 845,
+      "figures": 0
+    },
+    {
+      "file": "src/content/cases/asset-management-app-a-architecture/requirements.md",
+      "before": 894,
+      "after": 752,
+      "figures": 1
+    },
+    {
+      "file": "src/content/cases/asset-management-app-a-architecture/business-requirements.md",
+      "before": 1275,
+      "after": 1437,
+      "figures": 0
+    },
+    {
+      "file": "src/content/cases/asset-management-app-a-architecture/cashflow-and-input.md",
+      "before": 1236,
+      "after": 2728,
+      "figures": 2
+    },
+    {
+      "file": "src/content/cases/asset-management-app-a-architecture/market-data.md",
+      "before": 1257,
+      "after": 1100,
+      "figures": 3
+    },
+    {
+      "file": "src/content/cases/asset-management-app-a-architecture/development-management.md",
+      "before": 1087,
+      "after": 815,
+      "figures": 0
+    },
+    {
+      "file": "src/content/cases/asset-management-app-a-architecture/review-and-quality.md",
+      "before": 415,
+      "after": 944,
+      "figures": 0
+    }
+  ]
+}

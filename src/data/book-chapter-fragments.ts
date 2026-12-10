@@ -1,5 +1,11 @@
 // Compatibility for published Book headings after local editing.
 export const bookChapterLegacyFragments: Record<string, Record<string, string>> = {
+"cases/asset-management-app-a-architecture/market-data": {
+  "portfolio-figure-5-title": "cases/asset-management-app-a-architecture/cashflow-and-input#portfolio-figure-5-title",
+  "portfolio-figure-5-note": "cases/asset-management-app-a-architecture/cashflow-and-input#portfolio-figure-5-note",
+  "portfolio-figure-6-title": "cases/asset-management-app-a-architecture/cashflow-and-input#portfolio-figure-6-title",
+  "portfolio-figure-6-note": "cases/asset-management-app-a-architecture/cashflow-and-input#portfolio-figure-6-note"
+},
 "cases/asset-management-app-a-architecture/cashflow-and-input": {
   "急落してから初めて対応を考えない": "cases/asset-management-app-a-architecture/market-data#資産と配分を同じ情報から確認する",
   "行動の条件を現金の条件と結び付ける": "cases/asset-management-app-a-architecture/market-data#資産と配分を同じ情報から確認する",
