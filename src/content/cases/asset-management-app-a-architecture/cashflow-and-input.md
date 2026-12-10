@@ -1,6 +1,6 @@
 ---
-title: "03. 利便性を重視した機能設計"
-summary: "日常入力の最小化、現金と将来収支、配分、長期予測、急落時の事前の備えを利用場面から説明する。"
+title: "03. 技術調査と設計判断"
+summary: "無料での自動化を検討した結果と代替案、技術選定、実装範囲を限定した判断を比較表で説明する。"
 layer: "publication"
 kind: "case"
 section: "cases"
@@ -35,31 +35,52 @@ order: 3
 <span id="暴落を予測するのではなく自分の判断に備える" aria-hidden="true"></span>
 <span id="figure-4-title" aria-hidden="true"></span>
 <span id="figure-4-caption" aria-hidden="true"></span>
+<span id="日々の確認を同じ情報から行う" aria-hidden="true"></span>
+<span id="portfolio-figure-2-title" aria-hidden="true"></span>
+<span id="portfolio-figure-2-note" aria-hidden="true"></span>
+<span id="現金と将来収支を手作業で組み直さない" aria-hidden="true"></span>
+<span id="portfolio-figure-3-title" aria-hidden="true"></span>
+<span id="portfolio-figure-3-note" aria-hidden="true"></span>
+<span id="急落を予測するのではなく自分の判断に備える" aria-hidden="true"></span>
+<span id="portfolio-figure-4-title" aria-hidden="true"></span>
+<span id="portfolio-figure-4-note" aria-hidden="true"></span>
 
-## 日々の確認を、同じ情報から行う
+## 自動化の可能性を調べ、採用する範囲を決める
 
-資産を確認するときは、評価額だけでなく、目標配分との差と保有方針を並べて見ます。表計算で育てた資産区分と判断基準を継承し、調整する必要があるかを考えられる構造にしました。
+開発当初は、銀行口座、株価、クレジットカードの支払情報を可能な限り自動取得することを検討しました。私が調べた無料の取得方式では、全面的な自動化は実現できませんでした。
 
-<figure class="diagram diagram-static" aria-labelledby="portfolio-figure-2-title" aria-describedby="portfolio-figure-2-note"><a href="/assets/personal-asset-dx/portfolio-02-assets.webp" aria-label="資産配分と個別資産の統合管理を拡大表示"><img src="/assets/personal-asset-dx/portfolio-02-assets.webp" alt="資産配分と個別資産の統合管理。説明用に単純化した再現画像" width="1536" height="1024" loading="lazy" decoding="async" /></a><figcaption class="figure-caption"><p id="portfolio-figure-2-title" class="figure-title"><strong>図2　資産配分と個別資産の統合管理</strong></p><p id="portfolio-figure-2-note" class="figure-note">※ 投資資産だけを分母にした配分と、その差を確認する例です。実際の画面配置をそのまま再現したものではありません。 説明用の再現画像で、数値は架空データです。</p></figcaption></figure>
+<p><strong>表4　検討結果と採用方式</strong></p>
 
-価格情報は一日遅れを基本として自動取得します。日常の資産管理には、常に最速の価格を取り続けることよりも、必要な鮮度で一貫して評価できることを優先しました。前日基準は、休場日にも必ず前日付の価格があるという意味ではなく、基準日と取得状態を確認して使います。
+| 検討対象 | 検討した範囲での結果 | 採用した方式 |
+| --- | --- | --- |
+| 銀行口座情報の自動取得 | 無料方式では実現できなかった | アプリ内で残高・収支を管理 |
+| 場中の株価取得 | 無料方式では実現できなかった | 一日遅れを基本に自動取得 |
+| カード支払額の自動取得 | 無料方式では実現できなかった | 変動額を月1回入力 |
+| 固定費・定例収支 | 登録済み情報を再利用できる | 定例処理で反映 |
+| 資産評価・金融計算・予測 | システム内で処理できる | 自動計算して判断材料を提示 |
 
-## 現金と将来収支を、手作業で組み直さない
+すべての金融機関やサービスで無料取得が不可能だとする一般論ではありません。今回検討した範囲で、有料API等による完全自動化に継続費用を負担するほどの必要性はないと判断しました。
 
-登録した給与・定例収支を再利用し、毎月の定常的な手入力は変動するカード支払額のみとしています。システムが今後の入出金と残高を計算するため、別の表で集計し直す必要を極力なくしました。
+そこで、無料で実現できる自動化と、月1回の入力メンテナンスを組み合わせました。本システムは有料APIや追加の有料サービスを利用せず、既存の有料API契約も使っていません。取得元の利用条件と継続性も考慮します。
 
-<figure class="diagram diagram-static" aria-labelledby="portfolio-figure-3-title" aria-describedby="portfolio-figure-3-note"><a href="/assets/personal-asset-dx/portfolio-03-cash.webp" aria-label="将来収支を把握する現金管理を拡大表示"><img src="/assets/personal-asset-dx/portfolio-03-cash.webp" alt="将来収支を把握する現金管理。説明用に単純化した再現画像" width="1536" height="1024" loading="lazy" decoding="async" /></a><figcaption class="figure-caption"><p id="portfolio-figure-3-title" class="figure-title"><strong>図3　将来収支を把握する現金管理</strong></p><p id="portfolio-figure-3-note" class="figure-note">※ 現在残高に予定収入・支出を反映する例です。生活防衛資金との差額だけで購入可能予算を決めるものではありません。 説明用の再現画像で、数値は架空データです。</p></figcaption></figure>
+## 使い続けられる構成を選ぶ
 
-資金移動はワンボタンで、アプリ内の振替記録と両残高をまとめて更新します。銀行送金とは別の処理です。外部金融情報は読み取り・参照に限定し、金融機関への注文、口座操作、送金、データ変更は行いません。実際の金融取引は人間が行います。人は移動を決断し、記録更新はシステムへ任せます。内部振替を収入や支出として重ねて計上しないことも、使いやすさと計算の正確さを両立する条件です。
+<p><strong>表5　方式選定と判断理由</strong></p>
 
-長期資産形成では、資産別の想定年率、目標配分、年間入金計画を使い、複数の成長シナリオをアプリ内で比較します。予測値は仮定に基づく判断材料であり、人間が別途計算を準備することを前提にしていません。
+| 設計対象 | 採用方式 | 判断理由 |
+| --- | --- | --- |
+| データ保存 | JSONによる正本管理 | 個人利用の管理規模に合う保存方式を選ぶ |
+| システム基盤 | ローカルWebサーバー | 既存環境を使い、維持する基盤を限定する |
+| クライアント | Webアプリケーション | PC・Androidで共通利用する |
+| 金融計算 | 共通計算ロジック | 画面・予測・レポートの一貫性と変更管理 |
+| 整合性 | 更新番号（revision）による競合検出 | 古い画面による上書きを防ぐ |
+| AI連携 | Markdown出力 | モデルやAPIへ直接依存せず外部で分析する |
+| 保全 | 自動バックアップ | 日常の作業を減らし、復旧に備える |
 
-## 急落を予測するのではなく、自分の判断に備える
+生成AIの分析を内蔵すれば、API・認証・料金・モデル変更・出力品質の管理も維持対象になります。分析に必要な情報をMarkdownで渡せれば目的を満たせるため、直接内蔵は選びませんでした。計算とAIの考察を分けることで、モデル変更を金融計算の変更へ直結させない構成にしています。
 
-私は、投資判断における人間自身の判断ミスを重視しています。計算とデータ管理を堅牢にしても、市場急落時の恐怖や焦りから、とっさに普段の方針を外れた決断をする可能性があるからです。
+## 実装しないことも、設計判断に含める
 
-そこで、急落してから対応を考えるのではなく、平常時から状況と対応方針を検討する機能を設けました。購入条件、目標配分に対する不足額、利用可能資金、段階別の購入予算を関連付け、価格だけを見て行動しないための情報を提示します。
+必要以上の機能を持たせないことが、難易度を制御する方針の本質です。十分な利便性を得られるなら、有料APIでの全面自動化や必要以上のリアルタイム性は追求しません。金融機関への操作、AIの直接内蔵、大規模クラウドや過剰なアーキテクチャも採用しませんでした。
 
-<figure class="diagram diagram-static" aria-labelledby="portfolio-figure-4-title" aria-describedby="portfolio-figure-4-note"><a href="/assets/personal-asset-dx/portfolio-04-crash.webp" aria-label="市場急落に備えた段階的購入計画を拡大表示"><img src="/assets/personal-asset-dx/portfolio-04-crash.webp" alt="市場急落に備えた段階的購入計画。説明用に単純化した再現画像" width="1536" height="1024" loading="lazy" decoding="async" /></a><figcaption class="figure-caption"><p id="portfolio-figure-4-title" class="figure-title"><strong>図4　市場急落に備えた段階的購入計画</strong></p><p id="portfolio-figure-4-note" class="figure-note">※ 条件と段階別予算を事前に整理する例です。検討予算は例示用の設定であり、現金画面の単純差額とは別です。 説明用の再現画像で、数値は架空データです。</p></figcaption></figure>
-
-これは暴落を当てる仕組みではなく、自分が落ち着いて判断する環境の設計です。前提が変われば計画を見直します。判断ミスを完全に防ぐことや、投資成果の向上を保証するものではありません。
+実装できる範囲を広げるより、必要性、費用、外部依存、検証・保守の負担を比較して範囲を決めました。金融計算・整合性・保全に必要な品質は削りません。この採用範囲を、次章のシステムと日常操作へ具体化しました。

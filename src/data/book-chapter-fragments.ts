@@ -1,5 +1,36 @@
 // Compatibility for published Book headings after local editing.
 export const bookChapterLegacyFragments: Record<string, Record<string, string>> = {
+"cases/asset-management-app-a-architecture/cashflow-and-input": {
+  "急落してから初めて対応を考えない": "cases/asset-management-app-a-architecture/market-data#資産と配分を同じ情報から確認する",
+  "行動の条件を現金の条件と結び付ける": "cases/asset-management-app-a-architecture/market-data#資産と配分を同じ情報から確認する",
+  "人間が落ち着いて判断できる環境を設計する": "cases/asset-management-app-a-architecture/market-data#資産と配分を同じ情報から確認する",
+  "残高が分かるだけでは使える金額は決まらない": "cases/asset-management-app-a-architecture/market-data#資産と配分を同じ情報から確認する",
+  "実績と予定を混ぜない": "cases/asset-management-app-a-architecture/market-data#資産と配分を同じ情報から確認する",
+  "市場の下落に備え行動条件を整理する": "cases/asset-management-app-a-architecture/market-data#資産と配分を同じ情報から確認する",
+  "長期シミュレーションを予言にしない": "cases/asset-management-app-a-architecture/market-data#資産と配分を同じ情報から確認する",
+  "配分の調整要否を判断できるようにする": "cases/asset-management-app-a-architecture/market-data#資産と配分を同じ情報から確認する",
+  "figure-5-title": "cases/asset-management-app-a-architecture/market-data#資産と配分を同じ情報から確認する",
+  "figure-5-caption": "cases/asset-management-app-a-architecture/market-data#資産と配分を同じ情報から確認する",
+  "現金と将来収支を一つの時間軸で見る": "cases/asset-management-app-a-architecture/market-data#資産と配分を同じ情報から確認する",
+  "figure-3-title": "cases/asset-management-app-a-architecture/market-data#資産と配分を同じ情報から確認する",
+  "figure-3-caption": "cases/asset-management-app-a-architecture/market-data#資産と配分を同じ情報から確認する",
+  "長期の計画をアプリ内で比較する": "cases/asset-management-app-a-architecture/market-data#資産と配分を同じ情報から確認する",
+  "暴落を予測するのではなく自分の判断に備える": "cases/asset-management-app-a-architecture/market-data#資産と配分を同じ情報から確認する",
+  "figure-4-title": "cases/asset-management-app-a-architecture/market-data#資産と配分を同じ情報から確認する",
+  "figure-4-caption": "cases/asset-management-app-a-architecture/market-data#資産と配分を同じ情報から確認する",
+  "日々の確認を同じ情報から行う": "cases/asset-management-app-a-architecture/market-data#資産と配分を同じ情報から確認する",
+  "portfolio-figure-2-title": "cases/asset-management-app-a-architecture/market-data#portfolio-figure-2-title",
+  "portfolio-figure-2-note": "cases/asset-management-app-a-architecture/market-data#portfolio-figure-2-note",
+  "現金と将来収支を手作業で組み直さない": "cases/asset-management-app-a-architecture/market-data#資産と配分を同じ情報から確認する",
+  "portfolio-figure-3-title": "cases/asset-management-app-a-architecture/market-data#portfolio-figure-3-title",
+  "portfolio-figure-3-note": "cases/asset-management-app-a-architecture/market-data#portfolio-figure-3-note",
+  "急落を予測するのではなく自分の判断に備える": "cases/asset-management-app-a-architecture/market-data#資産と配分を同じ情報から確認する",
+  "portfolio-figure-4-title": "cases/asset-management-app-a-architecture/market-data#portfolio-figure-4-title",
+  "portfolio-figure-4-note": "cases/asset-management-app-a-architecture/market-data#portfolio-figure-4-note"
+},
+"cases/asset-management-app-a-architecture/business-requirements": {
+  "設計制約から採用する方式を絞る": "cases/asset-management-app-a-architecture/cashflow-and-input#自動化の可能性を調べ採用する範囲を決める"
+},
   "cases/customer-support-ai-dx/executive-summary": {
     "方式設計の到達点": "cases/customer-support-ai-dx/executive-summary#設計と評価の進め方"
   },

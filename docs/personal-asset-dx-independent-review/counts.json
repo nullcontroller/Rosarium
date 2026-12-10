@@ -1,0 +1,7 @@
+{
+  "before": 8469,
+  "after": 7365,
+  "method": "表紙+現役6章、frontmatter・HTMLタグ・空白を除いたMarkdown文字数。旧3章の互換原稿は計数外。",
+  "figuresBefore": 6,
+  "figuresAfter": 6
+}
