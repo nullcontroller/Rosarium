@@ -27,9 +27,11 @@ order: 4
 資産区分、保有数量、取得情報、価格、為替、目標配分、保有方針、価格条件を、それぞれ意味の異なるデータとして扱います。評価額や配分などの派生値は、保存した事実と条件から計算します。同じ値を画面ごとに別の式で作らない構造にすることで、変更時に確認する場所を明確にしました。
 
 <figure class="diagram diagram-static" aria-labelledby="figure-5-title" aria-describedby="figure-5-caption">
-  <p id="figure-5-title"><strong>図5　資産配分と個別資産の統合管理</strong></p>
   <a href="/assets/personal-asset-dx/04-asset-management.jpg" aria-label="個別資産と配分の管理画面を拡大表示"><img src="/assets/personal-asset-dx/04-asset-management.jpg" alt="個別資産と配分の管理画面。説明用の再現画像で、数値は架空" width="1280" height="721" loading="lazy" decoding="async" /></a>
-  <figcaption id="figure-5-caption">全体の資産配分と個別資産の評価・状態を、同じ管理体系で確認する画面を示す。上段の目標との差と下段の個別条件を結び付けて確認する構成に着目してほしい。表計算で育てた分類と判断基準を継承した例であり、画像内の合計や損益は検証結果ではない。 説明用の再現画像。掲載用の架空データを使用しており、実際の画面・資産状況・計算結果とは異なります。</figcaption>
+  <figcaption class="figure-caption">
+    <p id="figure-5-title" class="figure-title"><strong>図5　資産配分と個別資産の統合管理</strong></p>
+    <p id="figure-5-caption" class="figure-note">※ 全体配分と個別資産の状態を同じ管理体系で確認する画面。画像内の合計・損益は検証結果ではありません。説明用の再現画像で、掲載用の架空データを使用しています。</p>
+  </figcaption>
 </figure>
 
 図5は、配分の比較と個別資産の状態を同時に確認するための構成例です。再現画像の合計や損益には不整合があり、実際の保有内容や検証結果を表していません。

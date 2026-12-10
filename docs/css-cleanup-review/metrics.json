@@ -1,0 +1,381 @@
+{
+  "before": {
+    "files": 8,
+    "embedded": 24,
+    "bytes": 126133,
+    "selectors": 1277
+  },
+  "acceptedHeadBefore": {
+    "files": 7,
+    "bytes": 125696,
+    "selectors": 1273
+  },
+  "after": {
+    "files": 7,
+    "embedded": 24,
+    "bytes": 111443,
+    "selectors": 1112
+  },
+  "fileSizes": [
+    {
+      "file": "src/components/ArchiveList.astro#style-1",
+      "kind": "embedded",
+      "bytes": 2028,
+      "rules": 21,
+      "selectors": 22,
+      "beforeBytes": 2028
+    },
+    {
+      "file": "src/components/BookmarkPanel.astro#style-1",
+      "kind": "embedded",
+      "bytes": 3421,
+      "rules": 30,
+      "selectors": 32,
+      "beforeBytes": 3421
+    },
+    {
+      "file": "src/components/Breadcrumbs.astro#style-1",
+      "kind": "embedded",
+      "bytes": 606,
+      "rules": 6,
+      "selectors": 6,
+      "beforeBytes": 606
+    },
+    {
+      "file": "src/components/CareerPage.astro#style-1",
+      "kind": "embedded",
+      "bytes": 831,
+      "rules": 9,
+      "selectors": 9,
+      "beforeBytes": 831
+    },
+    {
+      "file": "src/components/DesignArea.astro#style-1",
+      "kind": "embedded",
+      "bytes": 114,
+      "rules": 1,
+      "selectors": 1,
+      "beforeBytes": 114
+    },
+    {
+      "file": "src/components/DesignStudiesGateway.astro#style-1",
+      "kind": "embedded",
+      "bytes": 344,
+      "rules": 5,
+      "selectors": 5,
+      "beforeBytes": 344
+    },
+    {
+      "file": "src/components/DesignStudiesList.astro#style-1",
+      "kind": "embedded",
+      "bytes": 75,
+      "rules": 3,
+      "selectors": 3,
+      "beforeBytes": 75
+    },
+    {
+      "file": "src/components/DiagramOperationGuide.astro#style-1",
+      "kind": "embedded",
+      "bytes": 412,
+      "rules": 2,
+      "selectors": 2,
+      "beforeBytes": 412
+    },
+    {
+      "file": "src/components/GrowthEntry.astro#style-1",
+      "kind": "embedded",
+      "bytes": 501,
+      "rules": 8,
+      "selectors": 8,
+      "beforeBytes": 501
+    },
+    {
+      "file": "src/components/ReferencePanel.astro#style-1",
+      "kind": "embedded",
+      "bytes": 3156,
+      "rules": 28,
+      "selectors": 29,
+      "beforeBytes": 3156
+    },
+    {
+      "file": "src/components/ReferencePanel.astro#style-2",
+      "kind": "embedded",
+      "bytes": 1637,
+      "rules": 17,
+      "selectors": 22,
+      "beforeBytes": 1637
+    },
+    {
+      "file": "src/components/RightSidebarControls.astro#style-1",
+      "kind": "embedded",
+      "bytes": 1014,
+      "rules": 8,
+      "selectors": 8,
+      "beforeBytes": 1014
+    },
+    {
+      "file": "src/components/RightSidebarControls.astro#style-2",
+      "kind": "embedded",
+      "bytes": 1119,
+      "rules": 9,
+      "selectors": 11,
+      "beforeBytes": 1119
+    },
+    {
+      "file": "src/components/SpecificationReviewFlow.astro#style-1",
+      "kind": "embedded",
+      "bytes": 1243,
+      "rules": 15,
+      "selectors": 15,
+      "beforeBytes": 1243
+    },
+    {
+      "file": "src/layouts/Site.astro#style-1",
+      "kind": "embedded",
+      "bytes": 34,
+      "rules": 1,
+      "selectors": 1,
+      "beforeBytes": 34
+    },
+    {
+      "file": "src/pages/ai.astro#style-1",
+      "kind": "embedded",
+      "bytes": 204,
+      "rules": 3,
+      "selectors": 3,
+      "beforeBytes": 204
+    },
+    {
+      "file": "src/pages/cases.astro#style-1",
+      "kind": "embedded",
+      "bytes": 195,
+      "rules": 3,
+      "selectors": 3,
+      "beforeBytes": 195
+    },
+    {
+      "file": "src/pages/garden-notes.astro#style-1",
+      "kind": "embedded",
+      "bytes": 317,
+      "rules": 5,
+      "selectors": 5,
+      "beforeBytes": 317
+    },
+    {
+      "file": "src/pages/index.astro#style-1",
+      "kind": "embedded",
+      "bytes": 3294,
+      "rules": 29,
+      "selectors": 31,
+      "beforeBytes": 3294
+    },
+    {
+      "file": "src/pages/retired.astro#style-1",
+      "kind": "embedded",
+      "bytes": 650,
+      "rules": 6,
+      "selectors": 6,
+      "beforeBytes": 650
+    },
+    {
+      "file": "src/pages/retired.astro#style-2",
+      "kind": "embedded",
+      "bytes": 59,
+      "rules": 1,
+      "selectors": 1,
+      "beforeBytes": 59
+    },
+    {
+      "file": "src/pages/sitemap.astro#style-1",
+      "kind": "embedded",
+      "bytes": 1452,
+      "rules": 21,
+      "selectors": 26,
+      "beforeBytes": 1452
+    },
+    {
+      "file": "src/pages/tools/client-id.astro#style-1",
+      "kind": "embedded",
+      "bytes": 755,
+      "rules": 11,
+      "selectors": 11,
+      "beforeBytes": 755
+    },
+    {
+      "file": "src/pages/[...id].astro#style-1",
+      "kind": "embedded",
+      "bytes": 100,
+      "rules": 2,
+      "selectors": 2,
+      "beforeBytes": 100
+    },
+    {
+      "file": "src/styles/archive-colors.css",
+      "kind": "file",
+      "bytes": 3958,
+      "rules": 13,
+      "selectors": 15,
+      "beforeBytes": 3958
+    },
+    {
+      "file": "src/styles/case-diagrams.css",
+      "kind": "file",
+      "bytes": 10247,
+      "rules": 97,
+      "selectors": 110,
+      "beforeBytes": 10247
+    },
+    {
+      "file": "src/styles/global.css",
+      "kind": "file",
+      "bytes": 64757,
+      "rules": 521,
+      "selectors": 635,
+      "beforeBytes": 79010
+    },
+    {
+      "file": "src/styles/navigation-utilities.css",
+      "kind": "file",
+      "bytes": 2962,
+      "rules": 21,
+      "selectors": 22,
+      "beforeBytes": 2962
+    },
+    {
+      "file": "src/styles/reference-search.css",
+      "kind": "file",
+      "bytes": 3840,
+      "rules": 44,
+      "selectors": 48,
+      "beforeBytes": 3840
+    },
+    {
+      "file": "public/diagrams/editorial/figures.css",
+      "kind": "file",
+      "bytes": 992,
+      "rules": 11,
+      "selectors": 12,
+      "beforeBytes": 992
+    },
+    {
+      "file": "public/diagrams/editorial/visual-flows.css",
+      "kind": "file",
+      "bytes": 1126,
+      "rules": 7,
+      "selectors": 8,
+      "beforeBytes": 1126
+    }
+  ],
+  "withdrawn": {
+    "file": "src/styles/asset-dx-captions.css",
+    "bytes": 437,
+    "adopted": false
+  },
+  "compiledBefore": {
+    "files": [
+      {
+        "file": "diagrams/editorial/figures.css",
+        "bytes": 992,
+        "gzip": 450
+      },
+      {
+        "file": "diagrams/editorial/visual-flows.css",
+        "bytes": 1126,
+        "gzip": 497
+      },
+      {
+        "file": "pagefind/pagefind-component-ui.css",
+        "bytes": 43339,
+        "gzip": 7037
+      },
+      {
+        "file": "pagefind/pagefind-modular-ui.css",
+        "bytes": 7549,
+        "gzip": 1698
+      },
+      {
+        "file": "pagefind/pagefind-ui.css",
+        "bytes": 14482,
+        "gzip": 2599
+      },
+      {
+        "file": "_astro/asset-dx-captions.D5NWYcIO.css",
+        "bytes": 315,
+        "gzip": 177
+      },
+      {
+        "file": "_astro/MarkdownBody.D8FYkRbV.css",
+        "bytes": 8734,
+        "gzip": 1943
+      },
+      {
+        "file": "_astro/navigation-utilities.Cmoq1zw0.css",
+        "bytes": 2825,
+        "gzip": 1044
+      },
+      {
+        "file": "_astro/reference-search.Blxn2agk.css",
+        "bytes": 3809,
+        "gzip": 1059
+      },
+      {
+        "file": "_astro/Site.BVdrkfq_.css",
+        "bytes": 102334,
+        "gzip": 23025
+      }
+    ],
+    "count": 10,
+    "bytes": 185505
+  },
+  "compiledAfter": {
+    "files": [
+      {
+        "file": "diagrams/editorial/figures.css",
+        "bytes": 992,
+        "gzip": 450
+      },
+      {
+        "file": "diagrams/editorial/visual-flows.css",
+        "bytes": 1126,
+        "gzip": 497
+      },
+      {
+        "file": "pagefind/pagefind-component-ui.css",
+        "bytes": 43339,
+        "gzip": 7037
+      },
+      {
+        "file": "pagefind/pagefind-modular-ui.css",
+        "bytes": 7549,
+        "gzip": 1698
+      },
+      {
+        "file": "pagefind/pagefind-ui.css",
+        "bytes": 14482,
+        "gzip": 2599
+      },
+      {
+        "file": "_astro/MarkdownBody.D8FYkRbV.css",
+        "bytes": 8734,
+        "gzip": 1943
+      },
+      {
+        "file": "_astro/navigation-utilities.Cmoq1zw0.css",
+        "bytes": 2825,
+        "gzip": 1044
+      },
+      {
+        "file": "_astro/reference-search.Blxn2agk.css",
+        "bytes": 3809,
+        "gzip": 1059
+      },
+      {
+        "file": "_astro/Site.CzTvExA-.css",
+        "bytes": 90906,
+        "gzip": 21064
+      }
+    ],
+    "count": 9,
+    "bytes": 173762
+  }
+}

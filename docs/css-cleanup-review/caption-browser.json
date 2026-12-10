@@ -1,0 +1,572 @@
+{
+  "method": "Installed Edge headless:false; emulated viewports; analytics blocked",
+  "rows": [
+    {
+      "width": 1440,
+      "theme": "light",
+      "route": "requirements",
+      "figures": [
+        {
+          "title": "図1　従来の表計算による資産管理",
+          "titleSize": 16,
+          "noteSize": 14,
+          "noteColor": "rgb(74, 96, 87)",
+          "order": "image-title-note"
+        }
+      ],
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "route": "architecture",
+      "figures": [
+        {
+          "title": "図2　継続的な業務改善からDXへの発展",
+          "titleSize": 16,
+          "noteSize": 14,
+          "noteColor": "rgb(74, 96, 87)",
+          "order": "image-title-note"
+        }
+      ],
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "route": "cashflow-and-input",
+      "figures": [
+        {
+          "title": "図3　将来収支と投資余力を把握する現金管理",
+          "titleSize": 16,
+          "noteSize": 14,
+          "noteColor": "rgb(74, 96, 87)",
+          "order": "image-title-note"
+        },
+        {
+          "title": "図4　市場急落に備えた段階的購入計画",
+          "titleSize": 16,
+          "noteSize": 14,
+          "noteColor": "rgb(74, 96, 87)",
+          "order": "image-title-note"
+        }
+      ],
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "route": "market-data",
+      "figures": [
+        {
+          "title": "図5　資産配分と個別資産の統合管理",
+          "titleSize": 16,
+          "noteSize": 14,
+          "noteColor": "rgb(74, 96, 87)",
+          "order": "image-title-note"
+        }
+      ],
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "route": "development-management",
+      "figures": [
+        {
+          "title": "図6　外部AIへの情報提供に用いるMarkdownレポート",
+          "titleSize": 16,
+          "noteSize": 14,
+          "noteColor": "rgb(74, 96, 87)",
+          "order": "image-title-note"
+        },
+        {
+          "title": "図7　システム・外部AI・人間の責務分離",
+          "titleSize": 16,
+          "noteSize": 14,
+          "noteColor": "rgb(74, 96, 87)",
+          "order": "image-title-note"
+        }
+      ],
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "route": "requirements",
+      "figures": [
+        {
+          "title": "図1　従来の表計算による資産管理",
+          "titleSize": 16,
+          "noteSize": 14,
+          "noteColor": "rgb(166, 185, 186)",
+          "order": "image-title-note"
+        }
+      ],
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "route": "architecture",
+      "figures": [
+        {
+          "title": "図2　継続的な業務改善からDXへの発展",
+          "titleSize": 16,
+          "noteSize": 14,
+          "noteColor": "rgb(166, 185, 186)",
+          "order": "image-title-note"
+        }
+      ],
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "route": "cashflow-and-input",
+      "figures": [
+        {
+          "title": "図3　将来収支と投資余力を把握する現金管理",
+          "titleSize": 16,
+          "noteSize": 14,
+          "noteColor": "rgb(166, 185, 186)",
+          "order": "image-title-note"
+        },
+        {
+          "title": "図4　市場急落に備えた段階的購入計画",
+          "titleSize": 16,
+          "noteSize": 14,
+          "noteColor": "rgb(166, 185, 186)",
+          "order": "image-title-note"
+        }
+      ],
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "route": "market-data",
+      "figures": [
+        {
+          "title": "図5　資産配分と個別資産の統合管理",
+          "titleSize": 16,
+          "noteSize": 14,
+          "noteColor": "rgb(166, 185, 186)",
+          "order": "image-title-note"
+        }
+      ],
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "route": "development-management",
+      "figures": [
+        {
+          "title": "図6　外部AIへの情報提供に用いるMarkdownレポート",
+          "titleSize": 16,
+          "noteSize": 14,
+          "noteColor": "rgb(166, 185, 186)",
+          "order": "image-title-note"
+        },
+        {
+          "title": "図7　システム・外部AI・人間の責務分離",
+          "titleSize": 16,
+          "noteSize": 14,
+          "noteColor": "rgb(166, 185, 186)",
+          "order": "image-title-note"
+        }
+      ],
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "route": "requirements",
+      "figures": [
+        {
+          "title": "図1　従来の表計算による資産管理",
+          "titleSize": 15.04,
+          "noteSize": 13.16,
+          "noteColor": "rgb(74, 96, 87)",
+          "order": "image-title-note"
+        }
+      ],
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "route": "architecture",
+      "figures": [
+        {
+          "title": "図2　継続的な業務改善からDXへの発展",
+          "titleSize": 15.04,
+          "noteSize": 13.16,
+          "noteColor": "rgb(74, 96, 87)",
+          "order": "image-title-note"
+        }
+      ],
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "route": "cashflow-and-input",
+      "figures": [
+        {
+          "title": "図3　将来収支と投資余力を把握する現金管理",
+          "titleSize": 15.04,
+          "noteSize": 13.16,
+          "noteColor": "rgb(74, 96, 87)",
+          "order": "image-title-note"
+        },
+        {
+          "title": "図4　市場急落に備えた段階的購入計画",
+          "titleSize": 15.04,
+          "noteSize": 13.16,
+          "noteColor": "rgb(74, 96, 87)",
+          "order": "image-title-note"
+        }
+      ],
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "route": "market-data",
+      "figures": [
+        {
+          "title": "図5　資産配分と個別資産の統合管理",
+          "titleSize": 15.04,
+          "noteSize": 13.16,
+          "noteColor": "rgb(74, 96, 87)",
+          "order": "image-title-note"
+        }
+      ],
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "route": "development-management",
+      "figures": [
+        {
+          "title": "図6　外部AIへの情報提供に用いるMarkdownレポート",
+          "titleSize": 15.04,
+          "noteSize": 13.16,
+          "noteColor": "rgb(74, 96, 87)",
+          "order": "image-title-note"
+        },
+        {
+          "title": "図7　システム・外部AI・人間の責務分離",
+          "titleSize": 15.04,
+          "noteSize": 13.16,
+          "noteColor": "rgb(74, 96, 87)",
+          "order": "image-title-note"
+        }
+      ],
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "route": "requirements",
+      "figures": [
+        {
+          "title": "図1　従来の表計算による資産管理",
+          "titleSize": 15.04,
+          "noteSize": 13.16,
+          "noteColor": "rgb(166, 185, 186)",
+          "order": "image-title-note"
+        }
+      ],
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "route": "architecture",
+      "figures": [
+        {
+          "title": "図2　継続的な業務改善からDXへの発展",
+          "titleSize": 15.04,
+          "noteSize": 13.16,
+          "noteColor": "rgb(166, 185, 186)",
+          "order": "image-title-note"
+        }
+      ],
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "route": "cashflow-and-input",
+      "figures": [
+        {
+          "title": "図3　将来収支と投資余力を把握する現金管理",
+          "titleSize": 15.04,
+          "noteSize": 13.16,
+          "noteColor": "rgb(166, 185, 186)",
+          "order": "image-title-note"
+        },
+        {
+          "title": "図4　市場急落に備えた段階的購入計画",
+          "titleSize": 15.04,
+          "noteSize": 13.16,
+          "noteColor": "rgb(166, 185, 186)",
+          "order": "image-title-note"
+        }
+      ],
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "route": "market-data",
+      "figures": [
+        {
+          "title": "図5　資産配分と個別資産の統合管理",
+          "titleSize": 15.04,
+          "noteSize": 13.16,
+          "noteColor": "rgb(166, 185, 186)",
+          "order": "image-title-note"
+        }
+      ],
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "route": "development-management",
+      "figures": [
+        {
+          "title": "図6　外部AIへの情報提供に用いるMarkdownレポート",
+          "titleSize": 15.04,
+          "noteSize": 13.16,
+          "noteColor": "rgb(166, 185, 186)",
+          "order": "image-title-note"
+        },
+        {
+          "title": "図7　システム・外部AI・人間の責務分離",
+          "titleSize": 15.04,
+          "noteSize": 13.16,
+          "noteColor": "rgb(166, 185, 186)",
+          "order": "image-title-note"
+        }
+      ],
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "width": 320,
+      "theme": "light",
+      "route": "requirements",
+      "figures": [
+        {
+          "title": "図1　従来の表計算による資産管理",
+          "titleSize": 15.04,
+          "noteSize": 13.16,
+          "noteColor": "rgb(74, 96, 87)",
+          "order": "image-title-note"
+        }
+      ],
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "width": 320,
+      "theme": "light",
+      "route": "architecture",
+      "figures": [
+        {
+          "title": "図2　継続的な業務改善からDXへの発展",
+          "titleSize": 15.04,
+          "noteSize": 13.16,
+          "noteColor": "rgb(74, 96, 87)",
+          "order": "image-title-note"
+        }
+      ],
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "width": 320,
+      "theme": "light",
+      "route": "cashflow-and-input",
+      "figures": [
+        {
+          "title": "図3　将来収支と投資余力を把握する現金管理",
+          "titleSize": 15.04,
+          "noteSize": 13.16,
+          "noteColor": "rgb(74, 96, 87)",
+          "order": "image-title-note"
+        },
+        {
+          "title": "図4　市場急落に備えた段階的購入計画",
+          "titleSize": 15.04,
+          "noteSize": 13.16,
+          "noteColor": "rgb(74, 96, 87)",
+          "order": "image-title-note"
+        }
+      ],
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "width": 320,
+      "theme": "light",
+      "route": "market-data",
+      "figures": [
+        {
+          "title": "図5　資産配分と個別資産の統合管理",
+          "titleSize": 15.04,
+          "noteSize": 13.16,
+          "noteColor": "rgb(74, 96, 87)",
+          "order": "image-title-note"
+        }
+      ],
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "width": 320,
+      "theme": "light",
+      "route": "development-management",
+      "figures": [
+        {
+          "title": "図6　外部AIへの情報提供に用いるMarkdownレポート",
+          "titleSize": 15.04,
+          "noteSize": 13.16,
+          "noteColor": "rgb(74, 96, 87)",
+          "order": "image-title-note"
+        },
+        {
+          "title": "図7　システム・外部AI・人間の責務分離",
+          "titleSize": 15.04,
+          "noteSize": 13.16,
+          "noteColor": "rgb(74, 96, 87)",
+          "order": "image-title-note"
+        }
+      ],
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "width": 320,
+      "theme": "dark",
+      "route": "requirements",
+      "figures": [
+        {
+          "title": "図1　従来の表計算による資産管理",
+          "titleSize": 15.04,
+          "noteSize": 13.16,
+          "noteColor": "rgb(166, 185, 186)",
+          "order": "image-title-note"
+        }
+      ],
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "width": 320,
+      "theme": "dark",
+      "route": "architecture",
+      "figures": [
+        {
+          "title": "図2　継続的な業務改善からDXへの発展",
+          "titleSize": 15.04,
+          "noteSize": 13.16,
+          "noteColor": "rgb(166, 185, 186)",
+          "order": "image-title-note"
+        }
+      ],
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "width": 320,
+      "theme": "dark",
+      "route": "cashflow-and-input",
+      "figures": [
+        {
+          "title": "図3　将来収支と投資余力を把握する現金管理",
+          "titleSize": 15.04,
+          "noteSize": 13.16,
+          "noteColor": "rgb(166, 185, 186)",
+          "order": "image-title-note"
+        },
+        {
+          "title": "図4　市場急落に備えた段階的購入計画",
+          "titleSize": 15.04,
+          "noteSize": 13.16,
+          "noteColor": "rgb(166, 185, 186)",
+          "order": "image-title-note"
+        }
+      ],
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "width": 320,
+      "theme": "dark",
+      "route": "market-data",
+      "figures": [
+        {
+          "title": "図5　資産配分と個別資産の統合管理",
+          "titleSize": 15.04,
+          "noteSize": 13.16,
+          "noteColor": "rgb(166, 185, 186)",
+          "order": "image-title-note"
+        }
+      ],
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "width": 320,
+      "theme": "dark",
+      "route": "development-management",
+      "figures": [
+        {
+          "title": "図6　外部AIへの情報提供に用いるMarkdownレポート",
+          "titleSize": 15.04,
+          "noteSize": 13.16,
+          "noteColor": "rgb(166, 185, 186)",
+          "order": "image-title-note"
+        },
+        {
+          "title": "図7　システム・外部AI・人間の責務分離",
+          "titleSize": 15.04,
+          "noteSize": 13.16,
+          "noteColor": "rgb(166, 185, 186)",
+          "order": "image-title-note"
+        }
+      ],
+      "overflow": false,
+      "errors": []
+    }
+  ],
+  "physicalPhone": false,
+  "status": "passed",
+  "phoneRoute": "Chrome touch emulation passed"
+}

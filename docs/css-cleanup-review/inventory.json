@@ -1,0 +1,586 @@
+{
+  "before": {
+    "files": [
+      {
+        "file": "src/components/ArchiveList.astro#style-1",
+        "kind": "embedded",
+        "bytes": 2028,
+        "rules": 21,
+        "selectors": 22
+      },
+      {
+        "file": "src/components/BookmarkPanel.astro#style-1",
+        "kind": "embedded",
+        "bytes": 3421,
+        "rules": 30,
+        "selectors": 32
+      },
+      {
+        "file": "src/components/Breadcrumbs.astro#style-1",
+        "kind": "embedded",
+        "bytes": 606,
+        "rules": 6,
+        "selectors": 6
+      },
+      {
+        "file": "src/components/CareerPage.astro#style-1",
+        "kind": "embedded",
+        "bytes": 831,
+        "rules": 9,
+        "selectors": 9
+      },
+      {
+        "file": "src/components/DesignArea.astro#style-1",
+        "kind": "embedded",
+        "bytes": 114,
+        "rules": 1,
+        "selectors": 1
+      },
+      {
+        "file": "src/components/DesignStudiesGateway.astro#style-1",
+        "kind": "embedded",
+        "bytes": 344,
+        "rules": 5,
+        "selectors": 5
+      },
+      {
+        "file": "src/components/DesignStudiesList.astro#style-1",
+        "kind": "embedded",
+        "bytes": 75,
+        "rules": 3,
+        "selectors": 3
+      },
+      {
+        "file": "src/components/DiagramOperationGuide.astro#style-1",
+        "kind": "embedded",
+        "bytes": 412,
+        "rules": 2,
+        "selectors": 2
+      },
+      {
+        "file": "src/components/GrowthEntry.astro#style-1",
+        "kind": "embedded",
+        "bytes": 501,
+        "rules": 8,
+        "selectors": 8
+      },
+      {
+        "file": "src/components/ReferencePanel.astro#style-1",
+        "kind": "embedded",
+        "bytes": 3156,
+        "rules": 28,
+        "selectors": 29
+      },
+      {
+        "file": "src/components/ReferencePanel.astro#style-2",
+        "kind": "embedded",
+        "bytes": 1637,
+        "rules": 17,
+        "selectors": 22
+      },
+      {
+        "file": "src/components/RightSidebarControls.astro#style-1",
+        "kind": "embedded",
+        "bytes": 1014,
+        "rules": 8,
+        "selectors": 8
+      },
+      {
+        "file": "src/components/RightSidebarControls.astro#style-2",
+        "kind": "embedded",
+        "bytes": 1119,
+        "rules": 9,
+        "selectors": 11
+      },
+      {
+        "file": "src/components/SpecificationReviewFlow.astro#style-1",
+        "kind": "embedded",
+        "bytes": 1243,
+        "rules": 15,
+        "selectors": 15
+      },
+      {
+        "file": "src/layouts/Site.astro#style-1",
+        "kind": "embedded",
+        "bytes": 34,
+        "rules": 1,
+        "selectors": 1
+      },
+      {
+        "file": "src/pages/ai.astro#style-1",
+        "kind": "embedded",
+        "bytes": 204,
+        "rules": 3,
+        "selectors": 3
+      },
+      {
+        "file": "src/pages/cases.astro#style-1",
+        "kind": "embedded",
+        "bytes": 195,
+        "rules": 3,
+        "selectors": 3
+      },
+      {
+        "file": "src/pages/garden-notes.astro#style-1",
+        "kind": "embedded",
+        "bytes": 317,
+        "rules": 5,
+        "selectors": 5
+      },
+      {
+        "file": "src/pages/index.astro#style-1",
+        "kind": "embedded",
+        "bytes": 3294,
+        "rules": 29,
+        "selectors": 31
+      },
+      {
+        "file": "src/pages/retired.astro#style-1",
+        "kind": "embedded",
+        "bytes": 650,
+        "rules": 6,
+        "selectors": 6
+      },
+      {
+        "file": "src/pages/retired.astro#style-2",
+        "kind": "embedded",
+        "bytes": 59,
+        "rules": 1,
+        "selectors": 1
+      },
+      {
+        "file": "src/pages/sitemap.astro#style-1",
+        "kind": "embedded",
+        "bytes": 1452,
+        "rules": 21,
+        "selectors": 26
+      },
+      {
+        "file": "src/pages/tools/client-id.astro#style-1",
+        "kind": "embedded",
+        "bytes": 755,
+        "rules": 11,
+        "selectors": 11
+      },
+      {
+        "file": "src/pages/[...id].astro#style-1",
+        "kind": "embedded",
+        "bytes": 100,
+        "rules": 2,
+        "selectors": 2
+      },
+      {
+        "file": "src/styles/archive-colors.css",
+        "kind": "file",
+        "bytes": 3958,
+        "rules": 13,
+        "selectors": 15
+      },
+      {
+        "file": "src/styles/asset-dx-captions.css",
+        "kind": "file",
+        "bytes": 437,
+        "rules": 4,
+        "selectors": 4
+      },
+      {
+        "file": "src/styles/case-diagrams.css",
+        "kind": "file",
+        "bytes": 10247,
+        "rules": 97,
+        "selectors": 110
+      },
+      {
+        "file": "src/styles/global.css",
+        "kind": "file",
+        "bytes": 79010,
+        "rules": 664,
+        "selectors": 796
+      },
+      {
+        "file": "src/styles/navigation-utilities.css",
+        "kind": "file",
+        "bytes": 2962,
+        "rules": 21,
+        "selectors": 22
+      },
+      {
+        "file": "src/styles/reference-search.css",
+        "kind": "file",
+        "bytes": 3840,
+        "rules": 44,
+        "selectors": 48
+      },
+      {
+        "file": "public/diagrams/editorial/figures.css",
+        "kind": "file",
+        "bytes": 992,
+        "rules": 11,
+        "selectors": 12
+      },
+      {
+        "file": "public/diagrams/editorial/visual-flows.css",
+        "kind": "file",
+        "bytes": 1126,
+        "rules": 7,
+        "selectors": 8
+      }
+    ],
+    "embedded": 24,
+    "bytes": 126133,
+    "selectors": 1277
+  },
+  "after": {
+    "files": [
+      {
+        "file": "src/components/ArchiveList.astro#style-1",
+        "kind": "embedded",
+        "bytes": 2028,
+        "rules": 21,
+        "selectors": 22
+      },
+      {
+        "file": "src/components/BookmarkPanel.astro#style-1",
+        "kind": "embedded",
+        "bytes": 3421,
+        "rules": 30,
+        "selectors": 32
+      },
+      {
+        "file": "src/components/Breadcrumbs.astro#style-1",
+        "kind": "embedded",
+        "bytes": 606,
+        "rules": 6,
+        "selectors": 6
+      },
+      {
+        "file": "src/components/CareerPage.astro#style-1",
+        "kind": "embedded",
+        "bytes": 831,
+        "rules": 9,
+        "selectors": 9
+      },
+      {
+        "file": "src/components/DesignArea.astro#style-1",
+        "kind": "embedded",
+        "bytes": 114,
+        "rules": 1,
+        "selectors": 1
+      },
+      {
+        "file": "src/components/DesignStudiesGateway.astro#style-1",
+        "kind": "embedded",
+        "bytes": 344,
+        "rules": 5,
+        "selectors": 5
+      },
+      {
+        "file": "src/components/DesignStudiesList.astro#style-1",
+        "kind": "embedded",
+        "bytes": 75,
+        "rules": 3,
+        "selectors": 3
+      },
+      {
+        "file": "src/components/DiagramOperationGuide.astro#style-1",
+        "kind": "embedded",
+        "bytes": 412,
+        "rules": 2,
+        "selectors": 2
+      },
+      {
+        "file": "src/components/GrowthEntry.astro#style-1",
+        "kind": "embedded",
+        "bytes": 501,
+        "rules": 8,
+        "selectors": 8
+      },
+      {
+        "file": "src/components/ReferencePanel.astro#style-1",
+        "kind": "embedded",
+        "bytes": 3156,
+        "rules": 28,
+        "selectors": 29
+      },
+      {
+        "file": "src/components/ReferencePanel.astro#style-2",
+        "kind": "embedded",
+        "bytes": 1637,
+        "rules": 17,
+        "selectors": 22
+      },
+      {
+        "file": "src/components/RightSidebarControls.astro#style-1",
+        "kind": "embedded",
+        "bytes": 1014,
+        "rules": 8,
+        "selectors": 8
+      },
+      {
+        "file": "src/components/RightSidebarControls.astro#style-2",
+        "kind": "embedded",
+        "bytes": 1119,
+        "rules": 9,
+        "selectors": 11
+      },
+      {
+        "file": "src/components/SpecificationReviewFlow.astro#style-1",
+        "kind": "embedded",
+        "bytes": 1243,
+        "rules": 15,
+        "selectors": 15
+      },
+      {
+        "file": "src/layouts/Site.astro#style-1",
+        "kind": "embedded",
+        "bytes": 34,
+        "rules": 1,
+        "selectors": 1
+      },
+      {
+        "file": "src/pages/ai.astro#style-1",
+        "kind": "embedded",
+        "bytes": 204,
+        "rules": 3,
+        "selectors": 3
+      },
+      {
+        "file": "src/pages/cases.astro#style-1",
+        "kind": "embedded",
+        "bytes": 195,
+        "rules": 3,
+        "selectors": 3
+      },
+      {
+        "file": "src/pages/garden-notes.astro#style-1",
+        "kind": "embedded",
+        "bytes": 317,
+        "rules": 5,
+        "selectors": 5
+      },
+      {
+        "file": "src/pages/index.astro#style-1",
+        "kind": "embedded",
+        "bytes": 3294,
+        "rules": 29,
+        "selectors": 31
+      },
+      {
+        "file": "src/pages/retired.astro#style-1",
+        "kind": "embedded",
+        "bytes": 650,
+        "rules": 6,
+        "selectors": 6
+      },
+      {
+        "file": "src/pages/retired.astro#style-2",
+        "kind": "embedded",
+        "bytes": 59,
+        "rules": 1,
+        "selectors": 1
+      },
+      {
+        "file": "src/pages/sitemap.astro#style-1",
+        "kind": "embedded",
+        "bytes": 1452,
+        "rules": 21,
+        "selectors": 26
+      },
+      {
+        "file": "src/pages/tools/client-id.astro#style-1",
+        "kind": "embedded",
+        "bytes": 755,
+        "rules": 11,
+        "selectors": 11
+      },
+      {
+        "file": "src/pages/[...id].astro#style-1",
+        "kind": "embedded",
+        "bytes": 100,
+        "rules": 2,
+        "selectors": 2
+      },
+      {
+        "file": "src/styles/archive-colors.css",
+        "kind": "file",
+        "bytes": 3958,
+        "rules": 13,
+        "selectors": 15
+      },
+      {
+        "file": "src/styles/case-diagrams.css",
+        "kind": "file",
+        "bytes": 10247,
+        "rules": 97,
+        "selectors": 110
+      },
+      {
+        "file": "src/styles/global.css",
+        "kind": "file",
+        "bytes": 64757,
+        "rules": 521,
+        "selectors": 635
+      },
+      {
+        "file": "src/styles/navigation-utilities.css",
+        "kind": "file",
+        "bytes": 2962,
+        "rules": 21,
+        "selectors": 22
+      },
+      {
+        "file": "src/styles/reference-search.css",
+        "kind": "file",
+        "bytes": 3840,
+        "rules": 44,
+        "selectors": 48
+      },
+      {
+        "file": "public/diagrams/editorial/figures.css",
+        "kind": "file",
+        "bytes": 992,
+        "rules": 11,
+        "selectors": 12
+      },
+      {
+        "file": "public/diagrams/editorial/visual-flows.css",
+        "kind": "file",
+        "bytes": 1126,
+        "rules": 7,
+        "selectors": 8
+      }
+    ],
+    "embedded": 24,
+    "bytes": 111443,
+    "selectors": 1112
+  },
+  "exactDuplicateRuleGroups": 0,
+  "remainingCandidates": [
+    {
+      "file": "src/styles/global.css",
+      "line": 847,
+      "selector": ".theme-toc a:hover,\r\n.theme-toc a:focus-visible",
+      "note": "Candidate only; retained without sufficient lifecycle evidence"
+    },
+    {
+      "file": "src/styles/global.css",
+      "line": 852,
+      "selector": ".theme-nav-groups details",
+      "note": "Candidate only; retained without sufficient lifecycle evidence"
+    },
+    {
+      "file": "src/styles/global.css",
+      "line": 855,
+      "selector": ".theme-nav-groups details:last-child",
+      "note": "Candidate only; retained without sufficient lifecycle evidence"
+    },
+    {
+      "file": "src/styles/global.css",
+      "line": 858,
+      "selector": ".theme-nav-groups summary",
+      "note": "Candidate only; retained without sufficient lifecycle evidence"
+    },
+    {
+      "file": "src/styles/global.css",
+      "line": 868,
+      "selector": ".theme-nav-groups summary span",
+      "note": "Candidate only; retained without sufficient lifecycle evidence"
+    },
+    {
+      "file": "src/styles/global.css",
+      "line": 873,
+      "selector": ".theme-nav-groups ul",
+      "note": "Candidate only; retained without sufficient lifecycle evidence"
+    },
+    {
+      "file": "src/styles/global.css",
+      "line": 879,
+      "selector": ".theme-nav-groups li",
+      "note": "Candidate only; retained without sufficient lifecycle evidence"
+    },
+    {
+      "file": "src/styles/global.css",
+      "line": 890,
+      "selector": ".theme-toc-mobile",
+      "note": "Candidate only; retained without sufficient lifecycle evidence"
+    },
+    {
+      "file": "src/styles/global.css",
+      "line": 895,
+      "selector": ".theme-toc-mobile > summary",
+      "note": "Candidate only; retained without sufficient lifecycle evidence"
+    },
+    {
+      "file": "src/styles/global.css",
+      "line": 902,
+      "selector": ".theme-toc-mobile .theme-nav-groups",
+      "note": "Candidate only; retained without sufficient lifecycle evidence"
+    },
+    {
+      "file": "src/styles/global.css",
+      "line": 1150,
+      "selector": ".pagefind-ui",
+      "note": "Candidate only; retained without sufficient lifecycle evidence"
+    },
+    {
+      "file": "src/styles/global.css",
+      "line": 1548,
+      "selector": ".dx-theme-detail h3:not(:first-child)",
+      "note": "Candidate only; retained without sufficient lifecycle evidence"
+    },
+    {
+      "file": "src/styles/global.css",
+      "line": 1616,
+      "selector": ".search-controls",
+      "note": "Candidate only; retained without sufficient lifecycle evidence"
+    },
+    {
+      "file": "src/styles/global.css",
+      "line": 1621,
+      "selector": ".search-controls input",
+      "note": "Candidate only; retained without sufficient lifecycle evidence"
+    },
+    {
+      "file": "src/styles/global.css",
+      "line": 1931,
+      "selector": ".theme-nav-groups summary",
+      "note": "Candidate only; retained without sufficient lifecycle evidence"
+    },
+    {
+      "file": "src/styles/global.css",
+      "line": 1936,
+      "selector": ".theme-nav-groups summary span",
+      "note": "Candidate only; retained without sufficient lifecycle evidence"
+    },
+    {
+      "file": "src/styles/global.css",
+      "line": 2056,
+      "selector": ".content-history",
+      "note": "Candidate only; retained without sufficient lifecycle evidence"
+    },
+    {
+      "file": "src/styles/global.css",
+      "line": 2091,
+      "selector": ".related-case-list",
+      "note": "Candidate only; retained without sufficient lifecycle evidence"
+    },
+    {
+      "file": "src/styles/global.css",
+      "line": 2092,
+      "selector": ".related-case-list > li",
+      "note": "Candidate only; retained without sufficient lifecycle evidence"
+    },
+    {
+      "file": "src/styles/global.css",
+      "line": 2093,
+      "selector": ".related-case-list h3",
+      "note": "Candidate only; retained without sufficient lifecycle evidence"
+    },
+    {
+      "file": "src/styles/global.css",
+      "line": 2094,
+      "selector": ".related-case-list p",
+      "note": "Candidate only; retained without sufficient lifecycle evidence"
+    }
+  ]
+}

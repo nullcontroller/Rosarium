@@ -1,0 +1,1973 @@
+[
+  {
+    "suite": "main",
+    "rows": [
+      {
+        "key": "_-1440-light",
+        "route": "/",
+        "width": 1440,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_planning_-1440-light",
+        "route": "/planning/",
+        "width": 1440,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_dx_-1440-light",
+        "route": "/dx/",
+        "width": 1440,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_system-design_-1440-light",
+        "route": "/system-design/",
+        "width": 1440,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_ai_-1440-light",
+        "route": "/ai/",
+        "width": 1440,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_cases_-1440-light",
+        "route": "/cases/",
+        "width": 1440,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_garden-notes_-1440-light",
+        "route": "/garden-notes/",
+        "width": 1440,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_retired_-1440-light",
+        "route": "/retired/",
+        "width": 1440,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_cases_asset-management-app-a-architecture_requirements_-1440-light",
+        "route": "/cases/asset-management-app-a-architecture/requirements/",
+        "width": 1440,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_cases_asset-management-app-a-architecture_cashflow-and-input_-1440-light",
+        "route": "/cases/asset-management-app-a-architecture/cashflow-and-input/",
+        "width": 1440,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_cases_asset-management-app-a-architecture_development-management_-1440-light",
+        "route": "/cases/asset-management-app-a-architecture/development-management/",
+        "width": 1440,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_cases_ai-technical-investigation_background_-1440-light",
+        "route": "/cases/ai-technical-investigation/background/",
+        "width": 1440,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_cases_system-understanding_connecting-ui-and-internals_-1440-light",
+        "route": "/cases/system-understanding/connecting-ui-and-internals/",
+        "width": 1440,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_essays_dx-and-value_-1440-light",
+        "route": "/essays/dx-and-value/",
+        "width": 1440,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_-1440-dark",
+        "route": "/",
+        "width": 1440,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_planning_-1440-dark",
+        "route": "/planning/",
+        "width": 1440,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_dx_-1440-dark",
+        "route": "/dx/",
+        "width": 1440,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_system-design_-1440-dark",
+        "route": "/system-design/",
+        "width": 1440,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_ai_-1440-dark",
+        "route": "/ai/",
+        "width": 1440,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_cases_-1440-dark",
+        "route": "/cases/",
+        "width": 1440,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_garden-notes_-1440-dark",
+        "route": "/garden-notes/",
+        "width": 1440,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_retired_-1440-dark",
+        "route": "/retired/",
+        "width": 1440,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_cases_asset-management-app-a-architecture_requirements_-1440-dark",
+        "route": "/cases/asset-management-app-a-architecture/requirements/",
+        "width": 1440,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_cases_asset-management-app-a-architecture_cashflow-and-input_-1440-dark",
+        "route": "/cases/asset-management-app-a-architecture/cashflow-and-input/",
+        "width": 1440,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_cases_asset-management-app-a-architecture_development-management_-1440-dark",
+        "route": "/cases/asset-management-app-a-architecture/development-management/",
+        "width": 1440,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_cases_ai-technical-investigation_background_-1440-dark",
+        "route": "/cases/ai-technical-investigation/background/",
+        "width": 1440,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_cases_system-understanding_connecting-ui-and-internals_-1440-dark",
+        "route": "/cases/system-understanding/connecting-ui-and-internals/",
+        "width": 1440,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_essays_dx-and-value_-1440-dark",
+        "route": "/essays/dx-and-value/",
+        "width": 1440,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_-1920-light",
+        "route": "/",
+        "width": 1920,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_planning_-1920-light",
+        "route": "/planning/",
+        "width": 1920,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_dx_-1920-light",
+        "route": "/dx/",
+        "width": 1920,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_system-design_-1920-light",
+        "route": "/system-design/",
+        "width": 1920,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_ai_-1920-light",
+        "route": "/ai/",
+        "width": 1920,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_cases_-1920-light",
+        "route": "/cases/",
+        "width": 1920,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_garden-notes_-1920-light",
+        "route": "/garden-notes/",
+        "width": 1920,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_retired_-1920-light",
+        "route": "/retired/",
+        "width": 1920,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_cases_asset-management-app-a-architecture_requirements_-1920-light",
+        "route": "/cases/asset-management-app-a-architecture/requirements/",
+        "width": 1920,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_cases_asset-management-app-a-architecture_cashflow-and-input_-1920-light",
+        "route": "/cases/asset-management-app-a-architecture/cashflow-and-input/",
+        "width": 1920,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_cases_asset-management-app-a-architecture_development-management_-1920-light",
+        "route": "/cases/asset-management-app-a-architecture/development-management/",
+        "width": 1920,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_cases_ai-technical-investigation_background_-1920-light",
+        "route": "/cases/ai-technical-investigation/background/",
+        "width": 1920,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_cases_system-understanding_connecting-ui-and-internals_-1920-light",
+        "route": "/cases/system-understanding/connecting-ui-and-internals/",
+        "width": 1920,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_essays_dx-and-value_-1920-light",
+        "route": "/essays/dx-and-value/",
+        "width": 1920,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_-1920-dark",
+        "route": "/",
+        "width": 1920,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_planning_-1920-dark",
+        "route": "/planning/",
+        "width": 1920,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_dx_-1920-dark",
+        "route": "/dx/",
+        "width": 1920,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_system-design_-1920-dark",
+        "route": "/system-design/",
+        "width": 1920,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_ai_-1920-dark",
+        "route": "/ai/",
+        "width": 1920,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_cases_-1920-dark",
+        "route": "/cases/",
+        "width": 1920,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_garden-notes_-1920-dark",
+        "route": "/garden-notes/",
+        "width": 1920,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_retired_-1920-dark",
+        "route": "/retired/",
+        "width": 1920,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_cases_asset-management-app-a-architecture_requirements_-1920-dark",
+        "route": "/cases/asset-management-app-a-architecture/requirements/",
+        "width": 1920,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_cases_asset-management-app-a-architecture_cashflow-and-input_-1920-dark",
+        "route": "/cases/asset-management-app-a-architecture/cashflow-and-input/",
+        "width": 1920,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_cases_asset-management-app-a-architecture_development-management_-1920-dark",
+        "route": "/cases/asset-management-app-a-architecture/development-management/",
+        "width": 1920,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_cases_ai-technical-investigation_background_-1920-dark",
+        "route": "/cases/ai-technical-investigation/background/",
+        "width": 1920,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_cases_system-understanding_connecting-ui-and-internals_-1920-dark",
+        "route": "/cases/system-understanding/connecting-ui-and-internals/",
+        "width": 1920,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_essays_dx-and-value_-1920-dark",
+        "route": "/essays/dx-and-value/",
+        "width": 1920,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_-1024-light",
+        "route": "/",
+        "width": 1024,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_planning_-1024-light",
+        "route": "/planning/",
+        "width": 1024,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_dx_-1024-light",
+        "route": "/dx/",
+        "width": 1024,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_system-design_-1024-light",
+        "route": "/system-design/",
+        "width": 1024,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_ai_-1024-light",
+        "route": "/ai/",
+        "width": 1024,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_cases_-1024-light",
+        "route": "/cases/",
+        "width": 1024,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_garden-notes_-1024-light",
+        "route": "/garden-notes/",
+        "width": 1024,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_retired_-1024-light",
+        "route": "/retired/",
+        "width": 1024,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_cases_asset-management-app-a-architecture_requirements_-1024-light",
+        "route": "/cases/asset-management-app-a-architecture/requirements/",
+        "width": 1024,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_cases_asset-management-app-a-architecture_cashflow-and-input_-1024-light",
+        "route": "/cases/asset-management-app-a-architecture/cashflow-and-input/",
+        "width": 1024,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_cases_asset-management-app-a-architecture_development-management_-1024-light",
+        "route": "/cases/asset-management-app-a-architecture/development-management/",
+        "width": 1024,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_cases_ai-technical-investigation_background_-1024-light",
+        "route": "/cases/ai-technical-investigation/background/",
+        "width": 1024,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_cases_system-understanding_connecting-ui-and-internals_-1024-light",
+        "route": "/cases/system-understanding/connecting-ui-and-internals/",
+        "width": 1024,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_essays_dx-and-value_-1024-light",
+        "route": "/essays/dx-and-value/",
+        "width": 1024,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_-1024-dark",
+        "route": "/",
+        "width": 1024,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_planning_-1024-dark",
+        "route": "/planning/",
+        "width": 1024,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_dx_-1024-dark",
+        "route": "/dx/",
+        "width": 1024,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_system-design_-1024-dark",
+        "route": "/system-design/",
+        "width": 1024,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_ai_-1024-dark",
+        "route": "/ai/",
+        "width": 1024,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_cases_-1024-dark",
+        "route": "/cases/",
+        "width": 1024,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_garden-notes_-1024-dark",
+        "route": "/garden-notes/",
+        "width": 1024,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_retired_-1024-dark",
+        "route": "/retired/",
+        "width": 1024,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_cases_asset-management-app-a-architecture_requirements_-1024-dark",
+        "route": "/cases/asset-management-app-a-architecture/requirements/",
+        "width": 1024,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_cases_asset-management-app-a-architecture_cashflow-and-input_-1024-dark",
+        "route": "/cases/asset-management-app-a-architecture/cashflow-and-input/",
+        "width": 1024,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_cases_asset-management-app-a-architecture_development-management_-1024-dark",
+        "route": "/cases/asset-management-app-a-architecture/development-management/",
+        "width": 1024,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_cases_ai-technical-investigation_background_-1024-dark",
+        "route": "/cases/ai-technical-investigation/background/",
+        "width": 1024,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_cases_system-understanding_connecting-ui-and-internals_-1024-dark",
+        "route": "/cases/system-understanding/connecting-ui-and-internals/",
+        "width": 1024,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_essays_dx-and-value_-1024-dark",
+        "route": "/essays/dx-and-value/",
+        "width": 1024,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_-390-light",
+        "route": "/",
+        "width": 390,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_planning_-390-light",
+        "route": "/planning/",
+        "width": 390,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_dx_-390-light",
+        "route": "/dx/",
+        "width": 390,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_system-design_-390-light",
+        "route": "/system-design/",
+        "width": 390,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_ai_-390-light",
+        "route": "/ai/",
+        "width": 390,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_cases_-390-light",
+        "route": "/cases/",
+        "width": 390,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_garden-notes_-390-light",
+        "route": "/garden-notes/",
+        "width": 390,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_retired_-390-light",
+        "route": "/retired/",
+        "width": 390,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_cases_asset-management-app-a-architecture_requirements_-390-light",
+        "route": "/cases/asset-management-app-a-architecture/requirements/",
+        "width": 390,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_cases_asset-management-app-a-architecture_cashflow-and-input_-390-light",
+        "route": "/cases/asset-management-app-a-architecture/cashflow-and-input/",
+        "width": 390,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_cases_asset-management-app-a-architecture_development-management_-390-light",
+        "route": "/cases/asset-management-app-a-architecture/development-management/",
+        "width": 390,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_cases_ai-technical-investigation_background_-390-light",
+        "route": "/cases/ai-technical-investigation/background/",
+        "width": 390,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_cases_system-understanding_connecting-ui-and-internals_-390-light",
+        "route": "/cases/system-understanding/connecting-ui-and-internals/",
+        "width": 390,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_essays_dx-and-value_-390-light",
+        "route": "/essays/dx-and-value/",
+        "width": 390,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_-390-dark",
+        "route": "/",
+        "width": 390,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_planning_-390-dark",
+        "route": "/planning/",
+        "width": 390,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_dx_-390-dark",
+        "route": "/dx/",
+        "width": 390,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_system-design_-390-dark",
+        "route": "/system-design/",
+        "width": 390,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_ai_-390-dark",
+        "route": "/ai/",
+        "width": 390,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_cases_-390-dark",
+        "route": "/cases/",
+        "width": 390,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_garden-notes_-390-dark",
+        "route": "/garden-notes/",
+        "width": 390,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_retired_-390-dark",
+        "route": "/retired/",
+        "width": 390,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_cases_asset-management-app-a-architecture_requirements_-390-dark",
+        "route": "/cases/asset-management-app-a-architecture/requirements/",
+        "width": 390,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_cases_asset-management-app-a-architecture_cashflow-and-input_-390-dark",
+        "route": "/cases/asset-management-app-a-architecture/cashflow-and-input/",
+        "width": 390,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_cases_asset-management-app-a-architecture_development-management_-390-dark",
+        "route": "/cases/asset-management-app-a-architecture/development-management/",
+        "width": 390,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_cases_ai-technical-investigation_background_-390-dark",
+        "route": "/cases/ai-technical-investigation/background/",
+        "width": 390,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_cases_system-understanding_connecting-ui-and-internals_-390-dark",
+        "route": "/cases/system-understanding/connecting-ui-and-internals/",
+        "width": 390,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_essays_dx-and-value_-390-dark",
+        "route": "/essays/dx-and-value/",
+        "width": 390,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      }
+    ],
+    "states": [
+      {
+        "name": "panel-toggle",
+        "width": 1440,
+        "theme": "light",
+        "unchanged": true
+      },
+      {
+        "name": "reference-search",
+        "width": 1440,
+        "theme": "light",
+        "unchanged": true
+      },
+      {
+        "name": "search-results",
+        "width": 1440,
+        "theme": "light",
+        "unchanged": false
+      },
+      {
+        "name": "panel-toggle",
+        "width": 1440,
+        "theme": "dark",
+        "unchanged": true
+      },
+      {
+        "name": "reference-search",
+        "width": 1440,
+        "theme": "dark",
+        "unchanged": true
+      },
+      {
+        "name": "search-results",
+        "width": 1440,
+        "theme": "dark",
+        "unchanged": true
+      },
+      {
+        "name": "panel-toggle",
+        "width": 1920,
+        "theme": "light",
+        "unchanged": true
+      },
+      {
+        "name": "reference-search",
+        "width": 1920,
+        "theme": "light",
+        "unchanged": true
+      },
+      {
+        "name": "search-results",
+        "width": 1920,
+        "theme": "light",
+        "unchanged": true
+      },
+      {
+        "name": "panel-toggle",
+        "width": 1920,
+        "theme": "dark",
+        "unchanged": true
+      },
+      {
+        "name": "reference-search",
+        "width": 1920,
+        "theme": "dark",
+        "unchanged": true
+      },
+      {
+        "name": "search-results",
+        "width": 1920,
+        "theme": "dark",
+        "unchanged": true
+      }
+    ]
+  },
+  {
+    "suite": "-extra",
+    "rows": [
+      {
+        "key": "_essays_ai-essence_-1440-light",
+        "route": "/essays/ai-essence/",
+        "width": 1440,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_foundations_ai-business-design_-1440-light",
+        "route": "/foundations/ai-business-design/",
+        "width": 1440,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_cases_asset-management-app-a-architecture_architecture_-1440-light",
+        "route": "/cases/asset-management-app-a-architecture/architecture/",
+        "width": 1440,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_cases_asset-management-app-a-architecture_market-data_-1440-light",
+        "route": "/cases/asset-management-app-a-architecture/market-data/",
+        "width": 1440,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_essays_ai-essence_-1440-dark",
+        "route": "/essays/ai-essence/",
+        "width": 1440,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_foundations_ai-business-design_-1440-dark",
+        "route": "/foundations/ai-business-design/",
+        "width": 1440,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_cases_asset-management-app-a-architecture_architecture_-1440-dark",
+        "route": "/cases/asset-management-app-a-architecture/architecture/",
+        "width": 1440,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_cases_asset-management-app-a-architecture_market-data_-1440-dark",
+        "route": "/cases/asset-management-app-a-architecture/market-data/",
+        "width": 1440,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_essays_ai-essence_-1920-light",
+        "route": "/essays/ai-essence/",
+        "width": 1920,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_foundations_ai-business-design_-1920-light",
+        "route": "/foundations/ai-business-design/",
+        "width": 1920,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_cases_asset-management-app-a-architecture_architecture_-1920-light",
+        "route": "/cases/asset-management-app-a-architecture/architecture/",
+        "width": 1920,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_cases_asset-management-app-a-architecture_market-data_-1920-light",
+        "route": "/cases/asset-management-app-a-architecture/market-data/",
+        "width": 1920,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_essays_ai-essence_-1920-dark",
+        "route": "/essays/ai-essence/",
+        "width": 1920,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_foundations_ai-business-design_-1920-dark",
+        "route": "/foundations/ai-business-design/",
+        "width": 1920,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_cases_asset-management-app-a-architecture_architecture_-1920-dark",
+        "route": "/cases/asset-management-app-a-architecture/architecture/",
+        "width": 1920,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_cases_asset-management-app-a-architecture_market-data_-1920-dark",
+        "route": "/cases/asset-management-app-a-architecture/market-data/",
+        "width": 1920,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_essays_ai-essence_-1024-light",
+        "route": "/essays/ai-essence/",
+        "width": 1024,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_foundations_ai-business-design_-1024-light",
+        "route": "/foundations/ai-business-design/",
+        "width": 1024,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_cases_asset-management-app-a-architecture_architecture_-1024-light",
+        "route": "/cases/asset-management-app-a-architecture/architecture/",
+        "width": 1024,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_cases_asset-management-app-a-architecture_market-data_-1024-light",
+        "route": "/cases/asset-management-app-a-architecture/market-data/",
+        "width": 1024,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_essays_ai-essence_-1024-dark",
+        "route": "/essays/ai-essence/",
+        "width": 1024,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_foundations_ai-business-design_-1024-dark",
+        "route": "/foundations/ai-business-design/",
+        "width": 1024,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_cases_asset-management-app-a-architecture_architecture_-1024-dark",
+        "route": "/cases/asset-management-app-a-architecture/architecture/",
+        "width": 1024,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_cases_asset-management-app-a-architecture_market-data_-1024-dark",
+        "route": "/cases/asset-management-app-a-architecture/market-data/",
+        "width": 1024,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_essays_ai-essence_-390-light",
+        "route": "/essays/ai-essence/",
+        "width": 390,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_foundations_ai-business-design_-390-light",
+        "route": "/foundations/ai-business-design/",
+        "width": 390,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_cases_asset-management-app-a-architecture_architecture_-390-light",
+        "route": "/cases/asset-management-app-a-architecture/architecture/",
+        "width": 390,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_cases_asset-management-app-a-architecture_market-data_-390-light",
+        "route": "/cases/asset-management-app-a-architecture/market-data/",
+        "width": 390,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_essays_ai-essence_-390-dark",
+        "route": "/essays/ai-essence/",
+        "width": 390,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_foundations_ai-business-design_-390-dark",
+        "route": "/foundations/ai-business-design/",
+        "width": 390,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_cases_asset-management-app-a-architecture_architecture_-390-dark",
+        "route": "/cases/asset-management-app-a-architecture/architecture/",
+        "width": 390,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_cases_asset-management-app-a-architecture_market-data_-390-dark",
+        "route": "/cases/asset-management-app-a-architecture/market-data/",
+        "width": 390,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      }
+    ],
+    "states": [
+      {
+        "name": "panel-toggle",
+        "width": 1440,
+        "theme": "light",
+        "unchanged": true
+      },
+      {
+        "name": "reference-search",
+        "width": 1440,
+        "theme": "light",
+        "unchanged": true
+      },
+      {
+        "name": "search-results",
+        "width": 1440,
+        "theme": "light",
+        "unchanged": true
+      },
+      {
+        "name": "panel-toggle",
+        "width": 1440,
+        "theme": "dark",
+        "unchanged": true
+      },
+      {
+        "name": "reference-search",
+        "width": 1440,
+        "theme": "dark",
+        "unchanged": false
+      },
+      {
+        "name": "search-results",
+        "width": 1440,
+        "theme": "dark",
+        "unchanged": true
+      },
+      {
+        "name": "panel-toggle",
+        "width": 1920,
+        "theme": "light",
+        "unchanged": true
+      },
+      {
+        "name": "reference-search",
+        "width": 1920,
+        "theme": "light",
+        "unchanged": false
+      },
+      {
+        "name": "search-results",
+        "width": 1920,
+        "theme": "light",
+        "unchanged": true
+      },
+      {
+        "name": "panel-toggle",
+        "width": 1920,
+        "theme": "dark",
+        "unchanged": true
+      },
+      {
+        "name": "reference-search",
+        "width": 1920,
+        "theme": "dark",
+        "unchanged": false
+      },
+      {
+        "name": "search-results",
+        "width": 1920,
+        "theme": "dark",
+        "unchanged": true
+      },
+      {
+        "name": "search-results",
+        "width": 1024,
+        "theme": "light",
+        "unchanged": true
+      },
+      {
+        "name": "search-results",
+        "width": 1024,
+        "theme": "dark",
+        "unchanged": true
+      },
+      {
+        "name": "search-results",
+        "width": 390,
+        "theme": "light",
+        "unchanged": true
+      },
+      {
+        "name": "search-results",
+        "width": 390,
+        "theme": "dark",
+        "unchanged": true
+      }
+    ]
+  },
+  {
+    "suite": "-misc",
+    "rows": [
+      {
+        "key": "_career_-1440-light",
+        "route": "/career/",
+        "width": 1440,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_about_-1440-light",
+        "route": "/about/",
+        "width": 1440,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_reference_-1440-light",
+        "route": "/reference/",
+        "width": 1440,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_cases_system-understanding_-1440-light",
+        "route": "/cases/system-understanding/",
+        "width": 1440,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_career_-1440-dark",
+        "route": "/career/",
+        "width": 1440,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_about_-1440-dark",
+        "route": "/about/",
+        "width": 1440,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_reference_-1440-dark",
+        "route": "/reference/",
+        "width": 1440,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_cases_system-understanding_-1440-dark",
+        "route": "/cases/system-understanding/",
+        "width": 1440,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_career_-1920-light",
+        "route": "/career/",
+        "width": 1920,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_about_-1920-light",
+        "route": "/about/",
+        "width": 1920,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_reference_-1920-light",
+        "route": "/reference/",
+        "width": 1920,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_cases_system-understanding_-1920-light",
+        "route": "/cases/system-understanding/",
+        "width": 1920,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_career_-1920-dark",
+        "route": "/career/",
+        "width": 1920,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_about_-1920-dark",
+        "route": "/about/",
+        "width": 1920,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_reference_-1920-dark",
+        "route": "/reference/",
+        "width": 1920,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_cases_system-understanding_-1920-dark",
+        "route": "/cases/system-understanding/",
+        "width": 1920,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_career_-1024-light",
+        "route": "/career/",
+        "width": 1024,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_about_-1024-light",
+        "route": "/about/",
+        "width": 1024,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_reference_-1024-light",
+        "route": "/reference/",
+        "width": 1024,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_cases_system-understanding_-1024-light",
+        "route": "/cases/system-understanding/",
+        "width": 1024,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_career_-1024-dark",
+        "route": "/career/",
+        "width": 1024,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_about_-1024-dark",
+        "route": "/about/",
+        "width": 1024,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_reference_-1024-dark",
+        "route": "/reference/",
+        "width": 1024,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_cases_system-understanding_-1024-dark",
+        "route": "/cases/system-understanding/",
+        "width": 1024,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_career_-390-light",
+        "route": "/career/",
+        "width": 390,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_about_-390-light",
+        "route": "/about/",
+        "width": 390,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_reference_-390-light",
+        "route": "/reference/",
+        "width": 390,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_cases_system-understanding_-390-light",
+        "route": "/cases/system-understanding/",
+        "width": 390,
+        "theme": "light",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_career_-390-dark",
+        "route": "/career/",
+        "width": 390,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_about_-390-dark",
+        "route": "/about/",
+        "width": 390,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_reference_-390-dark",
+        "route": "/reference/",
+        "width": 390,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      },
+      {
+        "key": "_cases_system-understanding_-390-dark",
+        "route": "/cases/system-understanding/",
+        "width": 390,
+        "theme": "dark",
+        "styleAndGeometryUnchanged": true,
+        "pageErrors": [],
+        "overflow": false
+      }
+    ],
+    "states": [
+      {
+        "name": "panel-toggle",
+        "width": 1440,
+        "theme": "light",
+        "unchanged": true
+      },
+      {
+        "name": "reference-search",
+        "width": 1440,
+        "theme": "light",
+        "unchanged": true
+      },
+      {
+        "name": "search-results",
+        "width": 1440,
+        "theme": "light",
+        "unchanged": true
+      },
+      {
+        "name": "panel-toggle",
+        "width": 1440,
+        "theme": "dark",
+        "unchanged": true
+      },
+      {
+        "name": "reference-search",
+        "width": 1440,
+        "theme": "dark",
+        "unchanged": true
+      },
+      {
+        "name": "search-results",
+        "width": 1440,
+        "theme": "dark",
+        "unchanged": true
+      },
+      {
+        "name": "panel-toggle",
+        "width": 1920,
+        "theme": "light",
+        "unchanged": true
+      },
+      {
+        "name": "reference-search",
+        "width": 1920,
+        "theme": "light",
+        "unchanged": true
+      },
+      {
+        "name": "search-results",
+        "width": 1920,
+        "theme": "light",
+        "unchanged": true
+      },
+      {
+        "name": "panel-toggle",
+        "width": 1920,
+        "theme": "dark",
+        "unchanged": true
+      },
+      {
+        "name": "reference-search",
+        "width": 1920,
+        "theme": "dark",
+        "unchanged": true
+      },
+      {
+        "name": "search-results",
+        "width": 1920,
+        "theme": "dark",
+        "unchanged": true
+      },
+      {
+        "name": "search-results",
+        "width": 1024,
+        "theme": "light",
+        "unchanged": true
+      },
+      {
+        "name": "search-results",
+        "width": 1024,
+        "theme": "dark",
+        "unchanged": true
+      },
+      {
+        "name": "search-results",
+        "width": 390,
+        "theme": "light",
+        "unchanged": true
+      },
+      {
+        "name": "search-results",
+        "width": 390,
+        "theme": "dark",
+        "unchanged": true
+      }
+    ]
+  },
+  {
+    "suite": "-runtime",
+    "rows": [],
+    "states": [
+      {
+        "name": "panel-toggle",
+        "width": 1440,
+        "theme": "light",
+        "unchanged": true
+      },
+      {
+        "name": "reference-search",
+        "width": 1440,
+        "theme": "light",
+        "unchanged": true
+      },
+      {
+        "name": "search-results",
+        "width": 1440,
+        "theme": "light",
+        "unchanged": true
+      },
+      {
+        "name": "panel-toggle",
+        "width": 1440,
+        "theme": "dark",
+        "unchanged": true
+      },
+      {
+        "name": "reference-search",
+        "width": 1440,
+        "theme": "dark",
+        "unchanged": true
+      },
+      {
+        "name": "search-results",
+        "width": 1440,
+        "theme": "dark",
+        "unchanged": true
+      },
+      {
+        "name": "panel-toggle",
+        "width": 1920,
+        "theme": "light",
+        "unchanged": true
+      },
+      {
+        "name": "reference-search",
+        "width": 1920,
+        "theme": "light",
+        "unchanged": true
+      },
+      {
+        "name": "search-results",
+        "width": 1920,
+        "theme": "light",
+        "unchanged": true
+      },
+      {
+        "name": "panel-toggle",
+        "width": 1920,
+        "theme": "dark",
+        "unchanged": true
+      },
+      {
+        "name": "reference-search",
+        "width": 1920,
+        "theme": "dark",
+        "unchanged": true
+      },
+      {
+        "name": "search-results",
+        "width": 1920,
+        "theme": "dark",
+        "unchanged": true
+      },
+      {
+        "name": "search-results",
+        "width": 1024,
+        "theme": "light",
+        "unchanged": true
+      },
+      {
+        "name": "search-results",
+        "width": 1024,
+        "theme": "dark",
+        "unchanged": true
+      },
+      {
+        "name": "search-results",
+        "width": 390,
+        "theme": "light",
+        "unchanged": true
+      },
+      {
+        "name": "search-results",
+        "width": 390,
+        "theme": "dark",
+        "unchanged": true
+      }
+    ]
+  }
+]

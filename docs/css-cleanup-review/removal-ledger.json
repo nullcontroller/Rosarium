@@ -1,0 +1,1068 @@
+{
+  "families": [
+    "home-primary-panels",
+    "home-career",
+    "home-final-links",
+    "home-introduction",
+    "recommended-reading",
+    "recommended-reading-body",
+    "sidebar-note",
+    "hero-author",
+    "section-index",
+    "use-case-index",
+    "use-case-entry",
+    "use-case-directory",
+    "use-case-publications",
+    "use-case-actions",
+    "reading-path",
+    "content-entry-points",
+    "domain-cross-link",
+    "document-footer",
+    "library-links",
+    "status-note",
+    "dx-category-list",
+    "dx-category",
+    "dx-theme-introduction",
+    "dx-theme-detail",
+    "dx-theme-questions",
+    "dx-featured-articles",
+    "dx-theme-all",
+    "content-dx-topics",
+    "secondary-reading",
+    "compact-heading",
+    "about-index",
+    "purpose-shortcuts",
+    "content-end-nav",
+    "related-design-list",
+    "publication-filters",
+    "publication-list",
+    "all-publications",
+    "secondary-publication-navigation",
+    "reading-route",
+    "reading-directory",
+    "reading-domain",
+    "reading-domain-secondary",
+    "reading-area",
+    "reading-question",
+    "reading-category",
+    "current-growth-list",
+    "obsolete-content-group",
+    "design-flow",
+    "design-area-list"
+  ],
+  "generatedPages": 221,
+  "removed": [
+    {
+      "selector": ".recommended-reading",
+      "line": 461,
+      "css": ".recommended-reading {\r\n  margin: 2rem 0;\r\n  border-top: 1px solid var(--line);\r\n  border-bottom: 1px solid var(--line);\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".recommended-reading > summary",
+      "line": 466,
+      "css": ".recommended-reading > summary {\r\n  cursor: pointer;\r\n  min-height: 52px;\r\n  display: flex;\r\n  align-items: center;\r\n  font-weight: 650;\r\n  color: var(--ink);\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".recommended-reading > summary::marker",
+      "line": 474,
+      "css": ".recommended-reading > summary::marker {\r\n  color: var(--accent);\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".recommended-reading-body",
+      "line": 477,
+      "css": ".recommended-reading-body {\r\n  padding: 0 0 1rem;\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".sidebar-note",
+      "line": 775,
+      "css": ".sidebar-note {\r\n  font-size: 0.68rem;\r\n  color: var(--muted);\r\n  margin: 2rem 0.6rem;\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".hero-author",
+      "line": 945,
+      "css": ".hero-author {\r\n  color: var(--muted);\r\n  font-size: 0.9rem;\r\n  font-weight: 600;\r\n  letter-spacing: 0.08em;\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".section-index > a",
+      "line": 1024,
+      "css": ".section-index > a {\r\n  display: flex;\r\n  align-items: center;\r\n  gap: 1rem;\r\n  text-decoration: none;\r\n  padding: 1.3rem 0;\r\n  border-bottom: 1px solid var(--line);\r\n  color: var(--ink);\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".section-index > a > div",
+      "line": 1033,
+      "css": ".section-index > a > div {\r\n  flex: 1;\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".use-case-index",
+      "line": 1036,
+      "css": ".use-case-index {\r\n  border-top: 1px solid var(--line);\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".use-case-entry",
+      "line": 1039,
+      "css": ".use-case-entry {\r\n  display: grid;\r\n  grid-template-columns: 2.5rem minmax(0, 1fr);\r\n  gap: 1rem;\r\n  padding: 1.4rem 0;\r\n  border-bottom: 1px solid var(--line);\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".use-case-entry h3",
+      "line": 1046,
+      "css": ".use-case-entry h3 {\r\n  margin: 0;\r\n  font-size: 1.08rem;\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".use-case-entry p",
+      "line": 1050,
+      "css": ".use-case-entry p {\r\n  margin: 0.4rem 0 0.65rem;\r\n  color: var(--muted);\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".home-final-links",
+      "line": 1057,
+      "css": ".home-final-links {\r\n  margin-top: 4rem;\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".section-index h3",
+      "line": 1060,
+      "css": ".section-index h3 {\r\n  margin: 0;\r\n  font-size: 1rem;\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".section-index p",
+      "line": 1064,
+      "css": ".section-index p {\r\n  margin: 0.25rem 0 0;\r\n  font-size: 0.8rem;\r\n  color: var(--muted);\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".reading-path",
+      "line": 1069,
+      "css": ".reading-path {\r\n  margin-top: 2.5rem;\r\n  font-size: 0.9rem;\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".content-entry-points",
+      "line": 1095,
+      "css": ".content-entry-points {\r\n  display: flex;\r\n  align-items: center;\r\n  flex-wrap: wrap;\r\n  gap: 0.35rem 0.5rem;\r\n  margin: 0.7rem 0;\r\n  color: var(--muted);\r\n  font-size: 0.76rem;\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".content-entry-points a",
+      "line": 1104,
+      "css": ".content-entry-points a {\r\n  display: inline-flex;\r\n  min-height: 32px;\r\n  align-items: center;\r\n  padding: 0.1rem 0.55rem;\r\n  border: 1px solid var(--line);\r\n  border-radius: 999px;\r\n  color: var(--accent);\r\n  background: var(--surface);\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".domain-cross-link a",
+      "line": 1118,
+      "css": ".domain-cross-link a {\r\n  display: inline-flex;\r\n  min-height: 44px;\r\n  align-items: center;\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".document-footer",
+      "line": 1185,
+      "css": ".document-footer {\r\n  margin-top: 2rem;\r\n  border-top: 1px solid var(--line);\r\n  padding-top: 1rem;\r\n  font-size: 0.75rem;\r\n  color: var(--muted);\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".sidebar-note",
+      "line": 1440,
+      "css": ".sidebar-note {\r\n    display: none;\r\n  }",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".use-case-entry",
+      "line": 1459,
+      "css": ".use-case-entry {\r\n    grid-template-columns: 2rem minmax(0, 1fr);\r\n    gap: 0.6rem;\r\n  }",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".library-links",
+      "line": 1550,
+      "css": ".library-links {\r\n  display: flex;\r\n  flex-wrap: wrap;\r\n  gap: 1rem 2rem;\r\n  border-block: 1px solid var(--line);\r\n  padding: 1rem 0;\r\n  margin-bottom: 2rem;\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".library-links a",
+      "line": 1558,
+      "css": ".library-links a {\r\n  text-decoration: none;\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".library-links .action-link",
+      "line": 1561,
+      "css": ".library-links .action-link {\r\n  text-decoration-line: underline;\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".library-links strong",
+      "line": 1564,
+      "css": ".library-links strong {\r\n  margin-left: 0.5rem;\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".current-growth-list .content-title a",
+      "line": 1628,
+      "css": ".content-title a,\r\n.current-growth-list .content-title a,\r\n.related-design-list a {\r\n  color: var(--accent);\r\n  text-decoration-line: underline;\r\n  text-decoration-thickness: 1px;\r\n  text-decoration-color: color-mix(in srgb, var(--accent) 55%, transparent);\r\n  text-underline-offset: 0.25em;\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".related-design-list a",
+      "line": 1628,
+      "css": ".content-title a,\r\n.current-growth-list .content-title a,\r\n.related-design-list a {\r\n  color: var(--accent);\r\n  text-decoration-line: underline;\r\n  text-decoration-thickness: 1px;\r\n  text-decoration-color: color-mix(in srgb, var(--accent) 55%, transparent);\r\n  text-underline-offset: 0.25em;\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".current-growth-list .content-title a:hover",
+      "line": 1637,
+      "css": ".content-title a:hover,\r\n.content-title a:focus-visible,\r\n.current-growth-list .content-title a:hover,\r\n.current-growth-list .content-title a:focus-visible {\r\n  text-decoration-thickness: 2px;\r\n  text-decoration-color: currentColor;\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".current-growth-list .content-title a:focus-visible",
+      "line": 1637,
+      "css": ".content-title a:hover,\r\n.content-title a:focus-visible,\r\n.current-growth-list .content-title a:hover,\r\n.current-growth-list .content-title a:focus-visible {\r\n  text-decoration-thickness: 2px;\r\n  text-decoration-color: currentColor;\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".status-note",
+      "line": 1684,
+      "css": ".status-note,\r\n.site-last-updated {\r\n  color: var(--muted);\r\n  font-size: 0.78rem;\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".status-note",
+      "line": 1689,
+      "css": ".status-note {\r\n  margin-top: -0.55rem;\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".dx-category-list",
+      "line": 1696,
+      "css": ".dx-category-list {\r\n  margin-top: 2rem;\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".dx-category-list > h2:first-child",
+      "line": 1699,
+      "css": ".dx-category-list > h2:first-child {\r\n  margin-top: 0;\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".dx-category",
+      "line": 1702,
+      "css": ".dx-category {\r\n  display: grid;\r\n  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);\r\n  gap: 1.5rem 2rem;\r\n  padding: 2rem 0;\r\n  border-bottom: 1px solid var(--line);\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".dx-category:first-of-type",
+      "line": 1709,
+      "css": ".dx-category:first-of-type { border-top: 1px solid var(--line); }",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".dx-theme-introduction h2",
+      "line": 1710,
+      "css": ".dx-theme-introduction h2 { margin: 0 0 .75rem; font-size: 1.5rem; }",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".dx-theme-introduction p",
+      "line": 1711,
+      "css": ".dx-theme-introduction p { margin: 0; line-height: 1.8; }",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".dx-theme-introduction p + p",
+      "line": 1712,
+      "css": ".dx-theme-introduction p + p { margin-top: 0.85em; }",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".dx-theme-detail h3",
+      "line": 1713,
+      "css": ".dx-theme-detail h3 { margin: 0 0 .65rem; font-size: 1rem; color: var(--muted); }",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".dx-theme-questions",
+      "line": 1715,
+      "css": ".dx-theme-questions { margin: 0; padding-inline-start: 1.25rem; }",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".dx-theme-questions li",
+      "line": 1716,
+      "css": ".dx-theme-questions li { margin: .45rem 0; }",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".dx-featured-articles",
+      "line": 1717,
+      "css": ".dx-featured-articles { list-style: none; padding: 0; margin: 0; }",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".dx-featured-articles li",
+      "line": 1718,
+      "css": ".dx-featured-articles li { padding-inline-start: 1rem; border-inline-start: 2px solid var(--line); }",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".dx-featured-articles h4",
+      "line": 1719,
+      "css": ".dx-featured-articles h4 { margin: 0 0 .5rem; font-size: 1.1rem; line-height: 1.6; }",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".dx-featured-articles p",
+      "line": 1720,
+      "css": ".dx-featured-articles p { margin: 0; line-height: 1.8; }",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".dx-theme-all",
+      "line": 1721,
+      "css": ".dx-theme-all { margin: 1rem 0 0; font-size: .9rem; }",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".dx-category a",
+      "line": 1722,
+      "css": ".dx-category a { text-underline-offset: .25em; }",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".dx-category a:hover",
+      "line": 1723,
+      "css": ".dx-category a:hover,\r\n.dx-category a:focus-visible {\r\n  text-decoration-thickness: 2px;\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".dx-category a:focus-visible",
+      "line": 1723,
+      "css": ".dx-category a:hover,\r\n.dx-category a:focus-visible {\r\n  text-decoration-thickness: 2px;\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".content-dx-topics",
+      "line": 1727,
+      "css": ".content-dx-topics {\r\n  display: flex;\r\n  flex-wrap: wrap;\r\n  gap: 0.4rem 0.8rem;\r\n  margin-top: 0.65rem;\r\n  color: var(--muted);\r\n  font-size: 0.78rem;\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".secondary-reading",
+      "line": 1735,
+      "css": ".secondary-reading {\r\n  display: flex;\r\n  align-items: center;\r\n  flex-wrap: wrap;\r\n  gap: 0.7rem clamp(1.4rem, 4vw, 2.8rem);\r\n  margin-top: 3rem;\r\n  padding-top: 1.25rem;\r\n  border-top: 1px solid var(--line);\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".secondary-reading .eyebrow",
+      "line": 1744,
+      "css": ".secondary-reading .eyebrow {\r\n  flex-basis: 100%;\r\n  margin: 0;\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".compact-heading",
+      "line": 1764,
+      "css": ".compact-heading {\r\n  margin-top: 1.5rem;\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".compact-heading > .icon-heading",
+      "line": 1767,
+      "css": ".compact-heading > .icon-heading {\r\n  margin-top: 0;\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".about-index",
+      "line": 1786,
+      "css": ".about-index {\r\n  list-style: none;\r\n  padding: 0;\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".about-index li",
+      "line": 1790,
+      "css": ".about-index li {\r\n  display: grid;\r\n  grid-template-columns: 2.25rem minmax(0, 1fr);\r\n  gap: 0.8rem;\r\n  align-items: start;\r\n  padding: 0.75rem 0;\r\n  border-bottom: 1px solid var(--line);\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".purpose-shortcuts",
+      "line": 1803,
+      "css": ".purpose-shortcuts {\r\n  display: flex;\r\n  flex-wrap: wrap;\r\n  gap: 0.45rem;\r\n  margin: 1.25rem 0 0.5rem;\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".purpose-shortcuts a",
+      "line": 1809,
+      "css": ".purpose-shortcuts a {\r\n  display: inline-flex;\r\n  min-height: 44px;\r\n  align-items: center;\r\n  gap: 0.3rem;\r\n  padding: 0.35rem 0.7rem;\r\n  border: 1px solid var(--line);\r\n  border-radius: 999px;\r\n  color: var(--ink);\r\n  background: var(--surface);\r\n  text-decoration: none;\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".purpose-shortcuts a:hover",
+      "line": 1821,
+      "css": ".purpose-shortcuts a:hover,\r\n.purpose-shortcuts a:focus-visible,\r\n.purpose-shortcuts a[aria-current] {\r\n  border-color: var(--accent);\r\n  background: var(--soft);\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".purpose-shortcuts a:focus-visible",
+      "line": 1821,
+      "css": ".purpose-shortcuts a:hover,\r\n.purpose-shortcuts a:focus-visible,\r\n.purpose-shortcuts a[aria-current] {\r\n  border-color: var(--accent);\r\n  background: var(--soft);\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".purpose-shortcuts a[aria-current]",
+      "line": 1821,
+      "css": ".purpose-shortcuts a:hover,\r\n.purpose-shortcuts a:focus-visible,\r\n.purpose-shortcuts a[aria-current] {\r\n  border-color: var(--accent);\r\n  background: var(--soft);\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".content-end-nav",
+      "line": 1827,
+      "css": ".content-end-nav {\r\n  display: flex;\r\n  flex-wrap: wrap;\r\n  gap: 0.5rem 1.5rem;\r\n  padding: 1rem 0;\r\n  margin-top: 2rem;\r\n  border-block: 1px solid var(--line);\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".content-end-nav a",
+      "line": 1835,
+      "css": ".content-end-nav a {\r\n  display: inline-flex;\r\n  min-height: 44px;\r\n  align-items: center;\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".related-design-list",
+      "line": 1840,
+      "css": ".related-design-list {\r\n  list-style: none;\r\n  padding: 0;\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".publication-filters",
+      "line": 1914,
+      "css": ".publication-filters {\r\n  display: flex;\r\n  flex-wrap: wrap;\r\n  align-items: end;\r\n  gap: 1rem;\r\n  margin: 2rem 0 1rem;\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".publication-filters label",
+      "line": 1921,
+      "css": ".publication-filters label {\r\n  display: flex;\r\n  flex-direction: column;\r\n  gap: 0.3rem;\r\n  font-size: 0.85rem;\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".publication-filters select",
+      "line": 1927,
+      "css": ".publication-filters select {\r\n  max-width: 100%;\r\n  padding: 0.5rem;\r\n  background: var(--surface);\r\n  color: var(--ink);\r\n  border: 1px solid var(--line);\r\n  font: inherit;\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".publication-list > [hidden]",
+      "line": 1935,
+      "css": ".publication-list > [hidden] {\r\n  display: none;\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".use-case-directory",
+      "line": 1938,
+      "css": ".use-case-directory {\r\n  margin-top: 2.5rem;\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".use-case-publications",
+      "line": 1941,
+      "css": ".use-case-publications {\r\n  padding: 2.2rem 0 2.8rem;\r\n  border-top: 1px solid var(--line);\r\n  scroll-margin-top: 6.5rem;\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".use-case-publications > h3",
+      "line": 1946,
+      "css": ".use-case-publications > h3 {\r\n  margin-top: 0.25rem;\r\n  font-size: 1.3rem;\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".use-case-publications h4",
+      "line": 1950,
+      "css": ".use-case-publications h4 {\r\n  margin: 1.5rem 0 0;\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".use-case-actions",
+      "line": 1953,
+      "css": ".use-case-actions {\r\n  display: flex;\r\n  flex-wrap: wrap;\r\n  gap: 0.5rem 1.5rem;\r\n  margin-top: 1.2rem;\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".all-publications",
+      "line": 1959,
+      "css": ".all-publications,\r\n.secondary-publication-navigation {\r\n  margin-top: 2.5rem;\r\n  border-top: 1px solid var(--line);\r\n  padding-top: 1rem;\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".secondary-publication-navigation",
+      "line": 1959,
+      "css": ".all-publications,\r\n.secondary-publication-navigation {\r\n  margin-top: 2.5rem;\r\n  border-top: 1px solid var(--line);\r\n  padding-top: 1rem;\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".all-publications > summary",
+      "line": 1965,
+      "css": ".all-publications > summary,\r\n.secondary-publication-navigation > summary {\r\n  cursor: pointer;\r\n  font-weight: 650;\r\n  padding: 0.6rem 0;\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".secondary-publication-navigation > summary",
+      "line": 1965,
+      "css": ".all-publications > summary,\r\n.secondary-publication-navigation > summary {\r\n  cursor: pointer;\r\n  font-weight: 650;\r\n  padding: 0.6rem 0;\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".reading-route",
+      "line": 1971,
+      "css": ".reading-route {\r\n  list-style: none;\r\n  padding: 0;\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".reading-route li",
+      "line": 1975,
+      "css": ".reading-route li {\r\n  padding: 0.75rem 0;\r\n  border-bottom: 1px solid var(--line);\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".reading-route li + li::before",
+      "line": 1979,
+      "css": ".reading-route li + li::before {\r\n  content: \"↓\";\r\n  color: var(--muted);\r\n  display: block;\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".reading-route span",
+      "line": 1984,
+      "css": ".reading-route span {\r\n  display: block;\r\n  font-size: 0.9rem;\r\n  color: var(--muted);\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".dx-category",
+      "line": 2005,
+      "css": ".dx-category {\r\n    grid-template-columns: minmax(0, 1fr);\r\n    gap: 1.5rem;\r\n  }",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".reading-directory",
+      "line": 2016,
+      "css": ".reading-directory {\r\n  border-top: 1px solid var(--line);\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".reading-domain",
+      "line": 2019,
+      "css": ".reading-domain {\r\n  margin-top: 2.25rem;\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".reading-domain > h2",
+      "line": 2022,
+      "css": ".reading-domain > h2 {\r\n  margin-top: 0.25rem;\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".reading-domain-secondary",
+      "line": 2025,
+      "css": ".reading-domain-secondary {\r\n  padding-top: 0.5rem;\r\n  border-top: 1px solid var(--line);\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".reading-domain-secondary h2 a",
+      "line": 2029,
+      "css": ".reading-domain-secondary h2 a {\r\n  color: var(--ink);\r\n  text-decoration-color: var(--accent);\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".reading-area",
+      "line": 2033,
+      "css": ".reading-area {\r\n  display: grid;\r\n  grid-template-columns: minmax(0, 1fr);\r\n  padding: 1.5rem 0;\r\n  border-bottom: 1px solid var(--line);\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".reading-question",
+      "line": 2039,
+      "css": ".reading-question {\r\n  margin: 0;\r\n  font-size: clamp(1.2rem, 2vw, 1.55rem);\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".reading-question a",
+      "line": 2043,
+      "css": ".reading-question a {\r\n  color: var(--ink);\r\n  text-decoration-color: var(--accent);\r\n  text-underline-offset: 0.2em;\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".reading-category",
+      "line": 2048,
+      "css": ".reading-category {\r\n  margin: 0.45rem 0 0;\r\n  color: var(--accent);\r\n  font-size: 0.82rem;\r\n  font-weight: 700;\r\n  letter-spacing: 0.04em;\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".reading-area p",
+      "line": 2055,
+      "css": ".reading-area p {\r\n  margin-bottom: 0.7rem;\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".current-growth-list h3",
+      "line": 2102,
+      "css": ".current-growth-list h3 { margin: .35rem 0; }",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".current-growth-list p",
+      "line": 2104,
+      "css": ".growth-entry .content-summary,\r\n.current-growth-list p {\r\n  margin: 0;\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".current-growth-list",
+      "line": 2140,
+      "css": ".current-growth-list {\r\n  display: grid;\r\n  gap: 1rem;\r\n  margin-block: 1.25rem;\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".current-growth-list article",
+      "line": 2146,
+      "css": ".current-growth-list article {\r\n  border-inline-start: 3px solid var(--accent);\r\n  padding: 0.75rem 0 0.75rem 1rem;\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".obsolete-content-group",
+      "line": 2190,
+      "css": ".case-group-obsolete,\r\n.obsolete-content-group,\r\n.content-lifecycle-note,\r\n.content-entry[data-lifecycle=\"obsolete\"],\r\narticle[data-lifecycle=\"obsolete\"],\r\narticle[data-lifecycle=\"retired\"],\r\n[data-series-index=\"cases/system-understanding\"],\r\n.prose .case-position-note {\r\n  --ink: var(--obsolete-ink);\r\n  --muted: var(--obsolete-muted);\r\n  --line: var(--obsolete-line);\r\n  --soft: var(--obsolete-bg);\r\n  --accent: var(--obsolete-link);\r\n  color: var(--ink);\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".obsolete-content-group",
+      "line": 2207,
+      "css": ".obsolete-content-group { margin-top: 1.5rem; }",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".obsolete-content-group a:hover",
+      "line": 2220,
+      "css": ".obsolete-content-group a:hover,\r\n.obsolete-content-group a:focus-visible,\r\n.content-entry[data-lifecycle=\"obsolete\"] a:hover,\r\n.content-entry[data-lifecycle=\"obsolete\"] a:focus-visible,\r\n.case-group-obsolete a:hover,\r\n.case-group-obsolete a:focus-visible,\r\n[data-series-index=\"cases/system-understanding\"] a:hover,\r\n[data-series-index=\"cases/system-understanding\"] a:focus-visible {\r\n  color: var(--obsolete-hover);\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".obsolete-content-group a:focus-visible",
+      "line": 2220,
+      "css": ".obsolete-content-group a:hover,\r\n.obsolete-content-group a:focus-visible,\r\n.content-entry[data-lifecycle=\"obsolete\"] a:hover,\r\n.content-entry[data-lifecycle=\"obsolete\"] a:focus-visible,\r\n.case-group-obsolete a:hover,\r\n.case-group-obsolete a:focus-visible,\r\n[data-series-index=\"cases/system-understanding\"] a:hover,\r\n[data-series-index=\"cases/system-understanding\"] a:focus-visible {\r\n  color: var(--obsolete-hover);\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".purpose-shortcuts",
+      "line": 2266,
+      "css": ".purpose-shortcuts {\r\n    display: grid;\r\n    grid-template-columns: 1fr;\r\n  }",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".purpose-shortcuts a",
+      "line": 2270,
+      "css": ".purpose-shortcuts a {\r\n    border-radius: 4px;\r\n  }",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".publication-filters",
+      "line": 2273,
+      "css": ".publication-filters {\r\n    align-items: stretch;\r\n  }",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".publication-filters label",
+      "line": 2276,
+      "css": ".publication-filters label,\r\n  .publication-filters select,\r\n  .publication-filters button {\r\n    width: 100%;\r\n    min-height: 44px;\r\n  }",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".publication-filters select",
+      "line": 2276,
+      "css": ".publication-filters label,\r\n  .publication-filters select,\r\n  .publication-filters button {\r\n    width: 100%;\r\n    min-height: 44px;\r\n  }",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".publication-filters button",
+      "line": 2276,
+      "css": ".publication-filters label,\r\n  .publication-filters select,\r\n  .publication-filters button {\r\n    width: 100%;\r\n    min-height: 44px;\r\n  }",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".reading-area",
+      "line": 2285,
+      "css": ".reading-area {\r\n    grid-template-columns: minmax(0, 1fr);\r\n  }",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".design-flow",
+      "line": 2302,
+      "css": ".design-flow {\r\n  display: grid;\r\n  grid-template-columns: repeat(3, minmax(0, 1fr));\r\n  gap: 0.55rem;\r\n  margin: 1.25rem 0;\r\n  padding: 0;\r\n  list-style: none;\r\n  counter-reset: design-stage;\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".design-flow li",
+      "line": 2311,
+      "css": ".design-flow li {\r\n  position: relative;\r\n  min-height: 3rem;\r\n  padding: 0.75rem 0.8rem 0.75rem 2.6rem;\r\n  border-inline-start: 2px solid var(--accent);\r\n  background: color-mix(in srgb, var(--accent) 7%, var(--surface));\r\n  counter-increment: design-stage;\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".design-flow li::before",
+      "line": 2319,
+      "css": ".design-flow li::before {\r\n  content: counter(design-stage, decimal-leading-zero);\r\n  position: absolute;\r\n  inset-inline-start: 0.75rem;\r\n  color: var(--muted);\r\n  font-size: 0.76rem;\r\n  font-variant-numeric: tabular-nums;\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".design-area-list",
+      "line": 2327,
+      "css": ".design-area-list {\r\n  display: grid;\r\n  grid-template-columns: repeat(2, minmax(0, 1fr));\r\n  gap: 0;\r\n  margin: 1.25rem 0;\r\n  padding: 0;\r\n  list-style: none;\r\n  border-block-start: 1px solid var(--border);\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".design-area-list li",
+      "line": 2336,
+      "css": ".design-area-list li {\r\n  padding: 1rem 1.1rem 1rem 0;\r\n  border-block-end: 1px solid var(--border);\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".design-area-list li:nth-child(even)",
+      "line": 2340,
+      "css": ".design-area-list li:nth-child(even) {\r\n  padding-inline-start: 1.1rem;\r\n  border-inline-start: 1px solid var(--border);\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".design-area-list h3",
+      "line": 2344,
+      "css": ".design-area-list h3,\r\n.design-area-list p {\r\n  margin-block: 0.25rem;\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".design-area-list p",
+      "line": 2344,
+      "css": ".design-area-list h3,\r\n.design-area-list p {\r\n  margin-block: 0.25rem;\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".design-flow",
+      "line": 2349,
+      "css": ".design-flow,\r\n  .design-area-list {\r\n    grid-template-columns: 1fr;\r\n  }",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".design-area-list",
+      "line": 2349,
+      "css": ".design-flow,\r\n  .design-area-list {\r\n    grid-template-columns: 1fr;\r\n  }",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".design-area-list li",
+      "line": 2353,
+      "css": ".design-area-list li,\r\n  .design-area-list li:nth-child(even) {\r\n    padding-inline: 0;\r\n    border-inline-start: 0;\r\n  }",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".design-area-list li:nth-child(even)",
+      "line": 2353,
+      "css": ".design-area-list li,\r\n  .design-area-list li:nth-child(even) {\r\n    padding-inline: 0;\r\n    border-inline-start: 0;\r\n  }",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".home-introduction .document-title-row",
+      "line": 2372,
+      "css": ".home-introduction .document-title-row { margin-bottom: 0.75rem; }",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".home-introduction h1",
+      "line": 2373,
+      "css": ".home-introduction h1 { margin-block: 0.25rem; }",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".home-introduction p",
+      "line": 2374,
+      "css": ".home-introduction p { margin-block: 0.5rem; }",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".home-page .home-introduction + .home-section",
+      "line": 2375,
+      "css": ".home-page .home-introduction + .home-section { margin-top: 1rem; }",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".home-primary-panels",
+      "line": 2390,
+      "css": ".home-primary-panels { display:grid; grid-template-columns:minmax(0,1fr); align-items:start; gap:1.5rem; margin-top:1rem; }",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".home-primary-panels > .home-section",
+      "line": 2391,
+      "css": ".home-primary-panels > .home-section { margin:0; min-width:0; padding:1rem; border:1px solid var(--line); }",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".home-primary-panels #home-career-heading",
+      "line": 2392,
+      "css": ".home-primary-panels #home-career-heading { font-size:1.1rem; font-weight:600; line-height:1.4; margin:.2rem 0 .6rem; }",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".home-primary-panels .growth-list",
+      "line": 2393,
+      "css": ".home-primary-panels .growth-list { margin:.75rem 0 0; border:0; }",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".home-primary-panels .growth-entry",
+      "line": 2394,
+      "css": ".home-primary-panels .growth-entry { border:0; padding:.5rem 0; }",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".home-primary-panels .content-title",
+      "line": 2395,
+      "css": ".home-primary-panels .content-title { font-size:1rem; }",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".home-page .hero.home-introduction",
+      "line": 2399,
+      "css": ".home-page .hero.home-introduction { padding-block:.75rem; margin-bottom:.75rem; }",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".home-introduction .document-title-row",
+      "line": 2400,
+      "css": ".home-introduction .document-title-row { margin-bottom:.35rem; }",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".home-primary-panels",
+      "line": 2401,
+      "css": ".home-primary-panels { gap:1.5rem; margin-top:.5rem; }",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".home-primary-panels > .home-section",
+      "line": 2402,
+      "css": ".home-primary-panels > .home-section { height:auto; min-height:0; padding:clamp(.875rem,2vw,1.5rem); border:0; border-top:1px solid color-mix(in srgb, var(--line) 65%, transparent); }",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".home-primary-panels > .home-career",
+      "line": 2403,
+      "css": ".home-primary-panels > .home-career { background:var(--career-surface); }",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".home-primary-panels > .home-panel",
+      "line": 2405,
+      "css": ".home-primary-panels > .home-panel {\r\n  background:var(--home-panel-surface, transparent);\r\n  border-inline:var(--home-panel-border-width, 0) solid var(--line);\r\n  border-bottom:var(--home-panel-border-width, 0) solid var(--line);\r\n  border-radius:var(--home-panel-radius, 0);\r\n}",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".home-primary-panels > .home-panel.home-career",
+      "line": 2411,
+      "css": ".home-primary-panels > .home-panel.home-career { background:var(--home-panel-surface, var(--career-surface)); }",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".home-primary-panels .home-career > p:last-child",
+      "line": 2413,
+      "css": ".home-primary-panels .home-career > p:last-child { margin-bottom:0; }",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".home-primary-panels .section-heading",
+      "line": 2414,
+      "css": ".home-primary-panels .section-heading { margin-bottom:.5rem; }",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".home-primary-panels p",
+      "line": 2415,
+      "css": ".home-primary-panels p { margin-block:.55rem; line-height:1.65; }",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".home-primary-panels .growth-changes li",
+      "line": 2416,
+      "css": ".home-primary-panels .growth-changes li { margin-block:.3rem; line-height:1.65; }",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".home-primary-panels .document-title-row",
+      "line": 2417,
+      "css": ".home-primary-panels .document-title-row { margin-bottom:.5rem; }",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".home-primary-panels .home-career .cta-link",
+      "line": 2418,
+      "css": ".home-primary-panels .home-career .cta-link { display:inline-flex; align-items:center; min-height:44px; }",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".home-primary-panels > .home-section > .section-heading",
+      "line": 2420,
+      "css": ".home-primary-panels > .home-section > .section-heading { padding-top:0; border-top:0; }",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".home-page .hero.home-introduction",
+      "line": 2426,
+      "css": ".home-page .hero.home-introduction { padding-block:0; margin-bottom:.125rem; }",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".home-page .home-introduction .document-title-row",
+      "line": 2427,
+      "css": ".home-page .home-introduction .document-title-row { margin-bottom:.25rem; }",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".home-page .home-introduction p",
+      "line": 2428,
+      "css": ".home-page .home-introduction p { margin-block:.375rem; }",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".home-page .home-primary-panels",
+      "line": 2429,
+      "css": ".home-page .home-primary-panels { gap:.5rem; margin-top:.125rem; }",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".home-page .home-primary-panels > .home-section",
+      "line": 2430,
+      "css": ".home-page .home-primary-panels > .home-section { padding-block:.5rem; }",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".home-page .home-primary-panels .section-heading",
+      "line": 2431,
+      "css": ".home-page .home-primary-panels .section-heading { margin-block:0 .125rem; }",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".home-page .home-primary-panels #recent-growth-heading",
+      "line": 2432,
+      "css": ".home-page .home-primary-panels #recent-growth-heading,\r\n  .home-page .home-primary-panels #home-career-heading { margin-block:.125rem; }",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".home-page .home-primary-panels #home-career-heading",
+      "line": 2432,
+      "css": ".home-page .home-primary-panels #recent-growth-heading,\r\n  .home-page .home-primary-panels #home-career-heading { margin-block:.125rem; }",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".home-page .home-primary-panels .growth-list",
+      "line": 2435,
+      "css": ".home-page .home-primary-panels .growth-list { margin-top:.125rem; }",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".home-page .home-primary-panels .growth-entry",
+      "line": 2436,
+      "css": ".home-page .home-primary-panels .growth-entry { padding-block:.125rem; }",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".home-page .home-primary-panels .growth-meta",
+      "line": 2437,
+      "css": ".home-page .home-primary-panels .growth-meta { margin-block:.125rem; }",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".home-page .home-primary-panels .content-title",
+      "line": 2438,
+      "css": ".home-page .home-primary-panels .content-title { margin-block:.125rem; }",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".home-page .home-primary-panels .growth-changes li",
+      "line": 2439,
+      "css": ".home-page .home-primary-panels .growth-changes li { margin-block:.2rem; }",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".home-page .home-primary-panels > .home-section > p:last-child",
+      "line": 2440,
+      "css": ".home-page .home-primary-panels > .home-section > p:last-child { margin-block:.25rem 0; }",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".home-page .home-primary-panels > .home-section",
+      "line": 2445,
+      "css": ".home-page .home-primary-panels > .home-section { padding-inline:var(--home-panel-padding, 0); }",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".home-page .home-primary-panels .growth-entry",
+      "line": 2446,
+      "css": ".home-page .home-primary-panels .growth-entry { row-gap:.125rem; }",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".home-page .home-primary-panels .growth-entry > div",
+      "line": 2447,
+      "css": ".home-page .home-primary-panels .growth-entry > div { display:contents; }",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".home-page .home-primary-panels .growth-entry > .icon",
+      "line": 2448,
+      "css": ".home-page .home-primary-panels .growth-entry > .icon { grid-column:1; grid-row:1; }",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".home-page .home-primary-panels .growth-meta",
+      "line": 2449,
+      "css": ".home-page .home-primary-panels .growth-meta { grid-column:2; grid-row:1; align-self:center; margin-block:0; }",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".home-page .home-primary-panels .content-title",
+      "line": 2450,
+      "css": ".home-page .home-primary-panels .content-title,\r\n  .home-page .home-primary-panels .growth-changes { grid-column:1 / -1; }",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    },
+    {
+      "selector": ".home-page .home-primary-panels .growth-changes",
+      "line": 2450,
+      "css": ".home-page .home-primary-panels .content-title,\r\n  .home-page .home-primary-panels .growth-changes { grid-column:1 / -1; }",
+      "reason": "Required positive ancestor/target class absent from component/Markdown/JS producers and every generated review HTML; not a dynamic state namespace. Pseudo-elements cannot exist without that ancestor."
+    }
+  ],
+  "merged": [
+    [
+      ".diagram-static .diagram-dark",
+      "[data-theme=\"dark\"] .diagram-static .diagram-light"
+    ],
+    [
+      ".theme-toc-mobile",
+      ".book-toc-mobile"
+    ],
+    [
+      ".sidebar nav",
+      ".sidebar .nav-group"
+    ]
+  ],
+  "retained": [
+    "Dynamic state namespaces",
+    "theme-toc pending lifecycle audit",
+    "related-case-list",
+    "content-history",
+    "Light/Dark fallback token blocks",
+    "all embedded component styles"
+  ]
+}

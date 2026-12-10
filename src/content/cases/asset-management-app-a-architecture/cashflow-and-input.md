@@ -26,9 +26,11 @@ order: 3
 そこで、現金・預金、給与・賞与、予定収入、予定支出、生活防衛資金を同じ時間軸で確認できる要求にしました。目的は、入力した条件のもとで現金がどのように推移し、どの時点で余力が不足し得るかを検討できることです。
 
 <figure class="diagram diagram-static" aria-labelledby="figure-3-title" aria-describedby="figure-3-caption">
-  <p id="figure-3-title"><strong>図3　将来収支と投資余力を把握する現金管理</strong></p>
   <a href="/assets/personal-asset-dx/03-cash-management.jpg" aria-label="現金管理と将来収支の確認画面を拡大表示"><img src="/assets/personal-asset-dx/03-cash-management.jpg" alt="現金管理と将来収支の確認画面。説明用の再現画像で、数値は架空" width="1280" height="720" loading="lazy" decoding="async" /></a>
-  <figcaption id="figure-3-caption">現在の現金と、予定収入・支出に基づく残高推移を合わせて確認する画面を示す。生活防衛資金と投資余力を同時に確認し、現在の残高だけで資金を使えると判断しないための構成である。表示数値には不整合があり、計算の正確性を示すものではない。 説明用の再現画像。掲載用の架空データを使用しており、実際の画面・資産状況・計算結果とは異なります。</figcaption>
+  <figcaption class="figure-caption">
+    <p id="figure-3-title" class="figure-title"><strong>図3　将来収支と投資余力を把握する現金管理</strong></p>
+    <p id="figure-3-caption" class="figure-note">※ 予定収支と残高推移を資金条件とともに確認する画面。現金・生活防衛資金・投資余力の表示には不整合があります。説明用の再現画像で、掲載用の架空データを使用しています。</p>
+  </figcaption>
 </figure>
 
 図3の再現画像には、現金残高と生活防衛資金、投資余力の表示に整合しない箇所があります。画面構成の説明に用い、表示額や「確保済み」の表示を計算の正確性の根拠にはしていません。実際の要求は、資金の不足も隠さず確認できることです。
@@ -50,9 +52,11 @@ order: 3
 図4の段階的購入計画では、下落条件、段階ごとの購入予定、対象資産への配分を、現金余力と生活防衛資金に照らし合わせます。将来の予定資金を使う場合は、使用可能となる時点も区別します。人間の判断特性を考慮するヒューマンファクターの視点を、対応条件と資金制約を事前に確認できる画面へ結び付けています。
 
 <figure class="diagram diagram-static" aria-labelledby="figure-4-title" aria-describedby="figure-4-caption">
-  <p id="figure-4-title"><strong>図4　市場急落に備えた段階的購入計画</strong></p>
   <a href="/assets/personal-asset-dx/05-purchase-planning.jpg" aria-label="暴落時の段階的な購入計画画面を拡大表示"><img src="/assets/personal-asset-dx/05-purchase-planning.jpg" alt="暴落時の段階的な購入計画画面。説明用の再現画像で、数値は架空" width="1280" height="720" loading="lazy" decoding="async" /></a>
-  <figcaption id="figure-4-caption">下落条件、段階ごとの購入予定、資金配分と前提条件を整理する画面を示す。購入額の表だけでなく、現金余力と生活防衛資金の条件に着目してほしい。急落時に初めて考えるのではなく、平常時に対応方針を検討するための意思決定支援であり、相場予測や売買の自動実行ではない。 説明用の再現画像。掲載用の架空データを使用しており、実際の画面・資産状況・計算結果とは異なります。</figcaption>
+  <figcaption class="figure-caption">
+    <p id="figure-4-title" class="figure-title"><strong>図4　市場急落に備えた段階的購入計画</strong></p>
+    <p id="figure-4-caption" class="figure-note">※ 下落条件ごとの購入予定と資金制約を、平常時から検討する画面。相場予測・自動売買ではありません。説明用の再現画像で、掲載用の架空データを使用しています。</p>
+  </figcaption>
 </figure>
 
 事前に整理した計画を判断のよりどころにし、その場の感情だけに依存した行動を避けることを目指しています。ただし、計画への機械的な服従を求めるものではありません。収支や必要資金、前提が変われば、計画を見直す必要があります。図4の下落率・配分・購入額は掲載用の架空データであり、著者の売買方針や推奨条件を示しません。

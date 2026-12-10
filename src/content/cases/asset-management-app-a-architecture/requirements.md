@@ -28,9 +28,11 @@ order: 1
 図1に示す表計算の運用が、新しい仕組みの要求分析の土台になりました。どの分類を残すべきか、現金と投資資産をどう分けるか、どの条件を確認してから行動するか。使いながら見直した知識があったからこそ、システムに任せる処理を具体的に定義できました。
 
 <figure class="diagram diagram-static" aria-labelledby="figure-1-title" aria-describedby="figure-1-caption">
-  <p id="figure-1-title"><strong>図1　従来の表計算による資産管理</strong></p>
   <a href="/assets/personal-asset-dx/01-spreadsheet.jpg" aria-label="従来の表計算による資産管理表を拡大表示"><img src="/assets/personal-asset-dx/01-spreadsheet.jpg" alt="従来の表計算による資産管理表。説明用の再現画像で、数値は架空" width="1280" height="720" loading="lazy" decoding="async" /></a>
-  <figcaption id="figure-1-caption">目標配分と実績、個別資産の評価、保有方針を一つの管理表で扱っていた構成を示す。上段の全体把握と下段の個別管理の関係に着目してほしい。継続的な改善で蓄積した分類・計算・判断基準が、新システムの要求分析の出発点になった。 説明用の再現画像。掲載用の架空データを使用しており、実際の画面・資産状況・計算結果とは異なります。</figcaption>
+  <figcaption class="figure-caption">
+    <p id="figure-1-title" class="figure-title"><strong>図1　従来の表計算による資産管理</strong></p>
+    <p id="figure-1-caption" class="figure-note">※ 目標と実績、個別資産を表計算で管理していた構成。ここで育てた分類・計算・判断基準を新システムへ継承しました。説明用の再現画像で、掲載用の架空データを使用しています。</p>
+  </figcaption>
 </figure>
 
 一方、管理体系が高度になるほど、数式や参照関係の維持、入力内容の確認、データ更新、AIへ渡す情報の整理も必要になります。表計算で実現できる機能の多さと、その体系を人が無理なく維持できることは別の問題でした。掲載画像は構成を説明するための再現であり、以前の管理表のすべての処理が手動だったことを示すものではありません。

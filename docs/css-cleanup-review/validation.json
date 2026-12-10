@@ -1,0 +1,27 @@
+{
+  "check": "passed, 0 errors/0 warnings; 9 existing hints",
+  "tests": "275 passed",
+  "normalBuild": "passed",
+  "reviewBuild": "passed; 60 review targets preserved",
+  "capacityLimitRelaxed": false,
+  "newDependencies": false,
+  "dedicatedCaptionCss": false,
+  "finalCompiledSite": {
+    "file": "/_astro/Site.CzTvExA-.css",
+    "bytes": 90906,
+    "matchesStage": true
+  },
+  "contentChangedOnly": [
+    "src/content/cases/asset-management-app-a-architecture.md",
+    "src/content/cases/asset-management-app-a-architecture/architecture.md",
+    "src/content/cases/asset-management-app-a-architecture/cashflow-and-input.md",
+    "src/content/cases/asset-management-app-a-architecture/development-management.md",
+    "src/content/cases/asset-management-app-a-architecture/market-data.md",
+    "src/content/cases/asset-management-app-a-architecture/requirements.md"
+  ],
+  "otherManuscriptsUnchanged": true,
+  "hostingChanged": false,
+  "productionPublished": false,
+  "independentReview": "pending",
+  "authorApproval": "pending"
+}

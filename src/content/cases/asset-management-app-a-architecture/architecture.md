@@ -26,9 +26,11 @@ order: 2
 従来は、複数の管理項目を表や数式で結び付け、必要に応じて情報を整理してAIへ渡していました。再設計後は、保存したデータから同じ計算結果を画面とレポートへ供給し、人は実績入力、例外の確認、方針の見直しを担います。
 
 <figure class="diagram diagram-static" aria-labelledby="figure-2-title" aria-describedby="figure-2-caption">
-  <p id="figure-2-title"><strong>図2　継続的な業務改善からDXへの発展</strong></p>
   <a href="/assets/personal-asset-dx/02-development-and-redesign.jpg" aria-label="個人資産管理の発展とDXへの道筋を拡大表示"><img src="/assets/personal-asset-dx/02-development-and-redesign.jpg" alt="個人資産管理の発展とDXへの道筋。説明用の再現画像で、数値は架空" width="1280" height="720" loading="lazy" decoding="async" /></a>
-  <figcaption id="figure-2-caption">表計算の改善、管理体系の高度化、業務再設計、専用システムへの移行という発展を示す。下段では、更新・計算・確認・情報提供を誰が担うかの変化を比較する。旧管理にも自動計算があり、移行後にも入力と確認は残る点に留意してほしい。 説明用の再現画像。掲載用の架空データを使用しており、実際の画面・資産状況・計算結果とは異なります。</figcaption>
+  <figcaption class="figure-caption">
+    <p id="figure-2-title" class="figure-title"><strong>図2　継続的な業務改善からDXへの発展</strong></p>
+    <p id="figure-2-caption" class="figure-note">※ 表計算の改善から業務再設計・専用システムへの移行を示す概念図。旧管理にも自動計算があり、移行後も人による入力・確認は残ります。説明用の再現画像で、掲載用の架空データを使用しています。</p>
+  </figcaption>
 </figure>
 
 図2は発展の方向を説明する概念図です。旧管理表にも自動計算があり、移行後にも入力と確認は残ります。「人間の役割を判断へ集中する」は目標であり、すべての管理作業がなくなったという実測結果ではありません。
