@@ -10,7 +10,7 @@ status: "published"
 public: true
 lifecycle: "active"
 published_at: "2026-11-28"
-last_updated: "2026-12-09"
+last_updated: "2026-12-10"
 entry_points: ["ai"]
 tags: ["個人開発", "DX", "IT戦略・企画", "業務再設計", "ECRS", "システム方式設計", "運用設計"]
 series: "asset-management-app-a-architecture"
@@ -27,25 +27,27 @@ order: 5
 
 代わりに、資産、収支、保有方針、投資計画、長期予測、整合性検証結果をMarkdownにまとめて出力します。著者が内容と共有範囲を確認し、必要なときに外部AIへ手動で渡す方式です。レポートの生成と、外部AIへの送信を分けています。
 
-<figure class="diagram diagram-static">
+<figure class="diagram diagram-static" aria-labelledby="figure-6-title" aria-describedby="figure-6-caption">
+  <p id="figure-6-title"><strong>図6　外部AIへの情報提供に用いるMarkdownレポート</strong></p>
   <a href="/assets/personal-asset-dx/06-markdown-report.jpg" aria-label="外部AIへ提供するMarkdownレポートを拡大表示"><img src="/assets/personal-asset-dx/06-markdown-report.jpg" alt="外部AIへ提供するMarkdownレポート。説明用の再現画像で、数値は架空" width="1280" height="721" loading="lazy" decoding="async" /></a>
-  <figcaption>外部AIへの情報提供に使用するMarkdownレポートのイメージ。右側は説明用の表示例で、実装済みプレビューではない。 説明用の再現画像。掲載用の架空データを使用しており、実際の画面・資産状況・計算結果とは異なります。</figcaption>
+  <figcaption id="figure-6-caption">資産・現金・配分・計画の情報を、外部AIが参照できるMarkdownに構造化して渡す考え方を示す。左側は記述例、右側は内容を視覚的に整理した説明用イメージであり、実装済みプレビューではない。実際の連携では人が共有範囲を確認し、必要な情報を手動で渡す。 説明用の再現画像。掲載用の架空データを使用しており、実際の画面・資産状況・計算結果とは異なります。</figcaption>
 </figure>
 
-左側はMarkdownの記述例、右側は内容を視覚的に整理した説明用イメージです。右側のようなプレビュー機能が実装されていることを示してはいません。画像内の資金額や分析例も、計算精度や投資判断の妥当性の根拠には用いません。
+図6の左側はMarkdownの記述例、右側は内容を視覚的に整理した説明用イメージです。右側のようなプレビュー機能が実装されていることを示してはいません。画像内の資金額や分析例も、計算精度や投資判断の妥当性の根拠には用いません。
 
 ## 計算と考察を、異なる責務として扱う
 
-<figure class="diagram diagram-static">
+<figure class="diagram diagram-static" aria-labelledby="figure-7-title" aria-describedby="figure-7-caption">
+  <p id="figure-7-title"><strong>図7　システム・外部AI・人間の責務分離</strong></p>
   <a href="/assets/personal-asset-dx/07-ai-responsibilities.jpg" aria-label="資産管理システムと外部AIと人間の責務分離を拡大表示"><img src="/assets/personal-asset-dx/07-ai-responsibilities.jpg" alt="資産管理システムと外部AIと人間の責務分離。説明用の再現画像で、数値は架空" width="1280" height="721" loading="lazy" decoding="async" /></a>
-  <figcaption>Markdownを介して外部AIへ手動で情報を渡す連携アーキテクチャ。生成AIの直接組込みを避け、システム内部の保守責務を限定する。 説明用の再現画像。掲載用の架空データを使用しており、実際の画面・資産状況・計算結果とは異なります。</figcaption>
+  <figcaption id="figure-7-caption">取得・保存・計算・整合性検証を行うシステムから、Markdownを介して外部AIへ分析材料を渡し、人が根拠を確認して判断する流れを示す。計算結果とAIの考察を区別し、生成AIを直接組み込む保守責務を限定した点に着目してほしい。矢印には手動の受け渡しを含み、自動API連携を意味しない。 説明用の再現画像。掲載用の架空データを使用しており、実際の画面・資産状況・計算結果とは異なります。</figcaption>
 </figure>
 
 資産管理システムは、取得・保存・計算・設定条件との比較・整合性検証を担います。Markdownは、それらの結果と前提を外部へ渡すための表現です。外部AIには、論点の整理、条件の検討、別の見方の提示を求め、人が根拠と妥当性を確認して最終判断を行います。
 
 この関心の分離によって、価格計算の正しさを生成AIの応答に依存させず、AIのモデル変更を計算機能の変更へ直結させないようにしました。特定モデルのAPI呼び出しを組み込まず、テキストの出力境界を置く点で疎結合にしています。ただし、外部AIごとの入力制限や解釈の違いは残るため、どのサービスでも同じ分析になる保証はありません。
 
-図の矢印は情報の受け渡しを示し、自動API連携を示すものではありません。図中の「AIへの直接依存を回避」は生成AIの直接組込みを避ける意味で、価格取得元や外部ツールへの依存までなくなる意味ではありません。
+図7の矢印は情報の受け渡しを示し、自動API連携を示すものではありません。図中の「AIへの直接依存を回避」は生成AIの直接組込みを避ける意味で、価格取得元や外部ツールへの依存までなくなる意味ではありません。
 
 ## Markdownにも、出力仕様と品質が必要になる
 

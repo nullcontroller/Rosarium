@@ -1,0 +1,430 @@
+{
+  "method": "Installed Edge, headless:false. Desktop viewport emulation, not physical smartphone. Analytics blocked before navigation.",
+  "rows": [
+    {
+      "route": "/cases/asset-management-app-a-architecture/",
+      "width": 1440,
+      "theme": "light",
+      "images": 0,
+      "overflow": false,
+      "jsErrors": []
+    },
+    {
+      "route": "/cases/asset-management-app-a-architecture/requirements/",
+      "width": 1440,
+      "theme": "light",
+      "images": 1,
+      "overflow": false,
+      "jsErrors": []
+    },
+    {
+      "route": "/cases/asset-management-app-a-architecture/architecture/",
+      "width": 1440,
+      "theme": "light",
+      "images": 1,
+      "overflow": false,
+      "jsErrors": []
+    },
+    {
+      "route": "/cases/asset-management-app-a-architecture/cashflow-and-input/",
+      "width": 1440,
+      "theme": "light",
+      "images": 2,
+      "overflow": false,
+      "jsErrors": []
+    },
+    {
+      "route": "/cases/asset-management-app-a-architecture/market-data/",
+      "width": 1440,
+      "theme": "light",
+      "images": 1,
+      "overflow": false,
+      "jsErrors": []
+    },
+    {
+      "route": "/cases/asset-management-app-a-architecture/development-management/",
+      "width": 1440,
+      "theme": "light",
+      "images": 2,
+      "overflow": false,
+      "jsErrors": []
+    },
+    {
+      "route": "/cases/asset-management-app-a-architecture/backup-and-recovery/",
+      "width": 1440,
+      "theme": "light",
+      "images": 0,
+      "overflow": false,
+      "jsErrors": []
+    },
+    {
+      "route": "/cases/asset-management-app-a-architecture/review-and-quality/",
+      "width": 1440,
+      "theme": "light",
+      "images": 0,
+      "overflow": false,
+      "jsErrors": []
+    },
+    {
+      "route": "/cases/asset-management-app-a-architecture/",
+      "width": 1440,
+      "theme": "dark",
+      "images": 0,
+      "overflow": false,
+      "jsErrors": []
+    },
+    {
+      "route": "/cases/asset-management-app-a-architecture/requirements/",
+      "width": 1440,
+      "theme": "dark",
+      "images": 1,
+      "overflow": false,
+      "jsErrors": []
+    },
+    {
+      "route": "/cases/asset-management-app-a-architecture/architecture/",
+      "width": 1440,
+      "theme": "dark",
+      "images": 1,
+      "overflow": false,
+      "jsErrors": []
+    },
+    {
+      "route": "/cases/asset-management-app-a-architecture/cashflow-and-input/",
+      "width": 1440,
+      "theme": "dark",
+      "images": 2,
+      "overflow": false,
+      "jsErrors": []
+    },
+    {
+      "route": "/cases/asset-management-app-a-architecture/market-data/",
+      "width": 1440,
+      "theme": "dark",
+      "images": 1,
+      "overflow": false,
+      "jsErrors": []
+    },
+    {
+      "route": "/cases/asset-management-app-a-architecture/development-management/",
+      "width": 1440,
+      "theme": "dark",
+      "images": 2,
+      "overflow": false,
+      "jsErrors": []
+    },
+    {
+      "route": "/cases/asset-management-app-a-architecture/backup-and-recovery/",
+      "width": 1440,
+      "theme": "dark",
+      "images": 0,
+      "overflow": false,
+      "jsErrors": []
+    },
+    {
+      "route": "/cases/asset-management-app-a-architecture/review-and-quality/",
+      "width": 1440,
+      "theme": "dark",
+      "images": 0,
+      "overflow": false,
+      "jsErrors": []
+    },
+    {
+      "route": "/cases/asset-management-app-a-architecture/",
+      "width": 390,
+      "theme": "light",
+      "images": 0,
+      "overflow": false,
+      "jsErrors": []
+    },
+    {
+      "route": "/cases/asset-management-app-a-architecture/requirements/",
+      "width": 390,
+      "theme": "light",
+      "images": 1,
+      "overflow": false,
+      "jsErrors": []
+    },
+    {
+      "route": "/cases/asset-management-app-a-architecture/architecture/",
+      "width": 390,
+      "theme": "light",
+      "images": 1,
+      "overflow": false,
+      "jsErrors": []
+    },
+    {
+      "route": "/cases/asset-management-app-a-architecture/cashflow-and-input/",
+      "width": 390,
+      "theme": "light",
+      "images": 2,
+      "overflow": false,
+      "jsErrors": []
+    },
+    {
+      "route": "/cases/asset-management-app-a-architecture/market-data/",
+      "width": 390,
+      "theme": "light",
+      "images": 1,
+      "overflow": false,
+      "jsErrors": []
+    },
+    {
+      "route": "/cases/asset-management-app-a-architecture/development-management/",
+      "width": 390,
+      "theme": "light",
+      "images": 2,
+      "overflow": false,
+      "jsErrors": []
+    },
+    {
+      "route": "/cases/asset-management-app-a-architecture/backup-and-recovery/",
+      "width": 390,
+      "theme": "light",
+      "images": 0,
+      "overflow": false,
+      "jsErrors": []
+    },
+    {
+      "route": "/cases/asset-management-app-a-architecture/review-and-quality/",
+      "width": 390,
+      "theme": "light",
+      "images": 0,
+      "overflow": false,
+      "jsErrors": []
+    },
+    {
+      "route": "/cases/asset-management-app-a-architecture/",
+      "width": 390,
+      "theme": "dark",
+      "images": 0,
+      "overflow": false,
+      "jsErrors": []
+    },
+    {
+      "route": "/cases/asset-management-app-a-architecture/requirements/",
+      "width": 390,
+      "theme": "dark",
+      "images": 1,
+      "overflow": false,
+      "jsErrors": []
+    },
+    {
+      "route": "/cases/asset-management-app-a-architecture/architecture/",
+      "width": 390,
+      "theme": "dark",
+      "images": 1,
+      "overflow": false,
+      "jsErrors": []
+    },
+    {
+      "route": "/cases/asset-management-app-a-architecture/cashflow-and-input/",
+      "width": 390,
+      "theme": "dark",
+      "images": 2,
+      "overflow": false,
+      "jsErrors": []
+    },
+    {
+      "route": "/cases/asset-management-app-a-architecture/market-data/",
+      "width": 390,
+      "theme": "dark",
+      "images": 1,
+      "overflow": false,
+      "jsErrors": []
+    },
+    {
+      "route": "/cases/asset-management-app-a-architecture/development-management/",
+      "width": 390,
+      "theme": "dark",
+      "images": 2,
+      "overflow": false,
+      "jsErrors": []
+    },
+    {
+      "route": "/cases/asset-management-app-a-architecture/backup-and-recovery/",
+      "width": 390,
+      "theme": "dark",
+      "images": 0,
+      "overflow": false,
+      "jsErrors": []
+    },
+    {
+      "route": "/cases/asset-management-app-a-architecture/review-and-quality/",
+      "width": 390,
+      "theme": "dark",
+      "images": 0,
+      "overflow": false,
+      "jsErrors": []
+    },
+    {
+      "route": "/cases/asset-management-app-a-architecture/",
+      "width": 320,
+      "theme": "light",
+      "images": 0,
+      "overflow": false,
+      "jsErrors": []
+    },
+    {
+      "route": "/cases/asset-management-app-a-architecture/requirements/",
+      "width": 320,
+      "theme": "light",
+      "images": 1,
+      "overflow": false,
+      "jsErrors": []
+    },
+    {
+      "route": "/cases/asset-management-app-a-architecture/architecture/",
+      "width": 320,
+      "theme": "light",
+      "images": 1,
+      "overflow": false,
+      "jsErrors": []
+    },
+    {
+      "route": "/cases/asset-management-app-a-architecture/cashflow-and-input/",
+      "width": 320,
+      "theme": "light",
+      "images": 2,
+      "overflow": false,
+      "jsErrors": []
+    },
+    {
+      "route": "/cases/asset-management-app-a-architecture/market-data/",
+      "width": 320,
+      "theme": "light",
+      "images": 1,
+      "overflow": false,
+      "jsErrors": []
+    },
+    {
+      "route": "/cases/asset-management-app-a-architecture/development-management/",
+      "width": 320,
+      "theme": "light",
+      "images": 2,
+      "overflow": false,
+      "jsErrors": []
+    },
+    {
+      "route": "/cases/asset-management-app-a-architecture/backup-and-recovery/",
+      "width": 320,
+      "theme": "light",
+      "images": 0,
+      "overflow": false,
+      "jsErrors": []
+    },
+    {
+      "route": "/cases/asset-management-app-a-architecture/review-and-quality/",
+      "width": 320,
+      "theme": "light",
+      "images": 0,
+      "overflow": false,
+      "jsErrors": []
+    },
+    {
+      "route": "/cases/asset-management-app-a-architecture/",
+      "width": 320,
+      "theme": "dark",
+      "images": 0,
+      "overflow": false,
+      "jsErrors": []
+    },
+    {
+      "route": "/cases/asset-management-app-a-architecture/requirements/",
+      "width": 320,
+      "theme": "dark",
+      "images": 1,
+      "overflow": false,
+      "jsErrors": []
+    },
+    {
+      "route": "/cases/asset-management-app-a-architecture/architecture/",
+      "width": 320,
+      "theme": "dark",
+      "images": 1,
+      "overflow": false,
+      "jsErrors": []
+    },
+    {
+      "route": "/cases/asset-management-app-a-architecture/cashflow-and-input/",
+      "width": 320,
+      "theme": "dark",
+      "images": 2,
+      "overflow": false,
+      "jsErrors": []
+    },
+    {
+      "route": "/cases/asset-management-app-a-architecture/market-data/",
+      "width": 320,
+      "theme": "dark",
+      "images": 1,
+      "overflow": false,
+      "jsErrors": []
+    },
+    {
+      "route": "/cases/asset-management-app-a-architecture/development-management/",
+      "width": 320,
+      "theme": "dark",
+      "images": 2,
+      "overflow": false,
+      "jsErrors": []
+    },
+    {
+      "route": "/cases/asset-management-app-a-architecture/backup-and-recovery/",
+      "width": 320,
+      "theme": "dark",
+      "images": 0,
+      "overflow": false,
+      "jsErrors": []
+    },
+    {
+      "route": "/cases/asset-management-app-a-architecture/review-and-quality/",
+      "width": 320,
+      "theme": "dark",
+      "images": 0,
+      "overflow": false,
+      "jsErrors": []
+    }
+  ],
+  "errors": [],
+  "search": [
+    {
+      "url": "/cases/asset-management-app-a-architecture/",
+      "title": "個人資産管理DX ― Excel管理からAI連携型システムへ"
+    },
+    {
+      "url": "/cases/asset-management-app-a-architecture/requirements/",
+      "title": "01. 継続的な業務改善からDXへ"
+    },
+    {
+      "url": "/cases/asset-management-app-a-architecture/market-data/",
+      "title": "04. 資産管理体系の継承"
+    },
+    {
+      "url": "/cases/asset-management-app-a-architecture/review-and-quality/",
+      "title": "07. 設計の到達点と考察"
+    },
+    {
+      "url": "/cases/asset-management-app-a-architecture/development-management/",
+      "title": "05. AIを内蔵しないという設計判断"
+    },
+    {
+      "url": "/cases/asset-management-app-a-architecture/backup-and-recovery/",
+      "title": "06. 品質保証と継続運用"
+    },
+    {
+      "url": "/cases/asset-management-app-a-architecture/architecture/",
+      "title": "02. ECRSによる業務再設計"
+    },
+    {
+      "url": "/cases/asset-management-app-a-architecture/cashflow-and-input/",
+      "title": "03. 要求分析と意思決定支援"
+    },
+    {
+      "url": "/reference/glossary/",
+      "title": "基本用語集"
+    }
+  ],
+  "enlarge": "Image link opens unchanged source image",
+  "status": "passed"
+}

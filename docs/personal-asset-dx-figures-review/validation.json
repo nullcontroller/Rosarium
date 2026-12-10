@@ -1,0 +1,73 @@
+{
+  "base": "43820e065670e473df06188b7fcdbc50dac8c653",
+  "figures": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "tables": [
+    "表1　対象とする要求と残す責務",
+    "表2　ECRSによる業務の変更と残る責務"
+  ],
+  "imagesUnchanged": 7,
+  "otherArticlesUnchanged": true,
+  "chapter6Unchanged": true,
+  "qualityGatesUnchanged": true,
+  "initialPublicationDatesUnchanged": true,
+  "tests": 275,
+  "typeErrors": 0,
+  "typeWarnings": 0,
+  "existingHints": 9,
+  "normalBuild": "passed",
+  "reviewBuild": "passed",
+  "browserViews": 48,
+  "physicalSmartphone": "not tested",
+  "statistics": [
+    {
+      "id": "cases/asset-management-app-a-architecture",
+      "beforeChars": 1238,
+      "afterChars": 1305
+    },
+    {
+      "id": "cases/asset-management-app-a-architecture/requirements",
+      "beforeChars": 1030,
+      "afterChars": 1186
+    },
+    {
+      "id": "cases/asset-management-app-a-architecture/architecture",
+      "beforeChars": 662,
+      "afterChars": 810
+    },
+    {
+      "id": "cases/asset-management-app-a-architecture/cashflow-and-input",
+      "beforeChars": 1434,
+      "afterChars": 2068
+    },
+    {
+      "id": "cases/asset-management-app-a-architecture/market-data",
+      "beforeChars": 1322,
+      "afterChars": 1474
+    },
+    {
+      "id": "cases/asset-management-app-a-architecture/development-management",
+      "beforeChars": 2142,
+      "afterChars": 2399
+    },
+    {
+      "id": "cases/asset-management-app-a-architecture/backup-and-recovery",
+      "beforeChars": 1525,
+      "afterChars": 1560
+    },
+    {
+      "id": "cases/asset-management-app-a-architecture/review-and-quality",
+      "beforeChars": 1564,
+      "afterChars": 2172
+    }
+  ],
+  "independentReview": "pending",
+  "production": "unchanged"
+}

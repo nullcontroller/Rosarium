@@ -10,7 +10,7 @@ status: "published"
 public: true
 lifecycle: "active"
 published_at: "2026-11-28"
-last_updated: "2026-12-09"
+last_updated: "2026-12-10"
 entry_points: ["ai"]
 tags: ["個人開発", "DX", "IT戦略・企画", "業務再設計", "ECRS", "システム方式設計", "運用設計"]
 series: "asset-management-app-a-architecture"
@@ -25,16 +25,19 @@ order: 2
 
 従来は、複数の管理項目を表や数式で結び付け、必要に応じて情報を整理してAIへ渡していました。再設計後は、保存したデータから同じ計算結果を画面とレポートへ供給し、人は実績入力、例外の確認、方針の見直しを担います。
 
-<figure class="diagram diagram-static">
+<figure class="diagram diagram-static" aria-labelledby="figure-2-title" aria-describedby="figure-2-caption">
+  <p id="figure-2-title"><strong>図2　継続的な業務改善からDXへの発展</strong></p>
   <a href="/assets/personal-asset-dx/02-development-and-redesign.jpg" aria-label="個人資産管理の発展とDXへの道筋を拡大表示"><img src="/assets/personal-asset-dx/02-development-and-redesign.jpg" alt="個人資産管理の発展とDXへの道筋。説明用の再現画像で、数値は架空" width="1280" height="720" loading="lazy" decoding="async" /></a>
-  <figcaption>表計算の改善から業務再設計、専用システムへの移行を示す概念図。 説明用の再現画像。掲載用の架空データを使用しており、実際の画面・資産状況・計算結果とは異なります。</figcaption>
+  <figcaption id="figure-2-caption">表計算の改善、管理体系の高度化、業務再設計、専用システムへの移行という発展を示す。下段では、更新・計算・確認・情報提供を誰が担うかの変化を比較する。旧管理にも自動計算があり、移行後にも入力と確認は残る点に留意してほしい。 説明用の再現画像。掲載用の架空データを使用しており、実際の画面・資産状況・計算結果とは異なります。</figcaption>
 </figure>
 
-図は発展の方向を説明する概念図です。旧管理表にも自動計算があり、移行後にも入力と確認は残ります。「人間の役割を判断へ集中する」は目標であり、すべての管理作業がなくなったという実測結果ではありません。
+図2は発展の方向を説明する概念図です。旧管理表にも自動計算があり、移行後にも入力と確認は残ります。「人間の役割を判断へ集中する」は目標であり、すべての管理作業がなくなったという実測結果ではありません。
 
 ## 四つの問いを、同じ管理業務へ適用する
 
 ECRSは、排除・結合・再配置・簡素化という観点で業務を見直す方法です。[東京都の業務見直しの説明](https://www.spt.metro.tokyo.lg.jp/seisakukikaku/versionup2024/pageindices/index105.html)でも、この四つの問いが使われています。本件では、四原則を次の変更へ結び付けました。
+
+<p id="table-2-title"><strong>表2　ECRSによる業務の変更と残る責務</strong></p>
 
 | 原則 | 見直した仕事 | 再設計後も必要なこと |
 | --- | --- | --- |
