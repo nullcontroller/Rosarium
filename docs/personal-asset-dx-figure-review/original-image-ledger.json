@@ -1,0 +1,79 @@
+[
+  {
+    "file": "public/assets/personal-asset-dx/01-spreadsheet.jpg",
+    "width": 1280,
+    "height": 720,
+    "sourceBytes": 152348,
+    "bytes": 152348,
+    "sourceSha256": "521c9e7e72f4ef2d58196dbcef914cf9de89d0c38471bff976312d2ae2fa3530",
+    "sha256": "521c9e7e72f4ef2d58196dbcef914cf9de89d0c38471bff976312d2ae2fa3530",
+    "rgbaSha256": "58622607cd3036e30bc18d7cd6b918d92e5ff0d40ac1461a0f74bb9bb0189474",
+    "pixelEquality": true
+  },
+  {
+    "file": "public/assets/personal-asset-dx/02-development-and-redesign.jpg",
+    "width": 1280,
+    "height": 720,
+    "sourceBytes": 139953,
+    "bytes": 139953,
+    "sourceSha256": "5c98cb89e51f20a1a2b32c4496463e57bb7680c13dd57a91c40cde04012a9984",
+    "sha256": "5c98cb89e51f20a1a2b32c4496463e57bb7680c13dd57a91c40cde04012a9984",
+    "rgbaSha256": "d19d0f0f2d6974eb10e5f5922293c191ce04db3ac9589f2eb15bb6b5c2b9cb37",
+    "pixelEquality": true
+  },
+  {
+    "file": "public/assets/personal-asset-dx/03-cash-management.jpg",
+    "width": 1280,
+    "height": 720,
+    "sourceBytes": 129968,
+    "bytes": 129968,
+    "sourceSha256": "6f4cf43de9dcda4a8253037b73f594fd5c6c8cf2738b8ed0cec2745f6432efdb",
+    "sha256": "6f4cf43de9dcda4a8253037b73f594fd5c6c8cf2738b8ed0cec2745f6432efdb",
+    "rgbaSha256": "c0c5a7167aea68ad0bd8cd13011f5c1ca89a16cad81366a5528474e826388eb0",
+    "pixelEquality": true
+  },
+  {
+    "file": "public/assets/personal-asset-dx/04-asset-management.jpg",
+    "width": 1280,
+    "height": 721,
+    "sourceBytes": 157472,
+    "bytes": 157472,
+    "sourceSha256": "2d1ae40b9fa02df9189fd515c0e9f87d0839e7ee4a510f54b033c8f8f2601434",
+    "sha256": "2d1ae40b9fa02df9189fd515c0e9f87d0839e7ee4a510f54b033c8f8f2601434",
+    "rgbaSha256": "98ab93cbb4a80776894a1fbab511991aed5a9b87b7baff2d6672f3a469458489",
+    "pixelEquality": true
+  },
+  {
+    "file": "public/assets/personal-asset-dx/05-purchase-planning.jpg",
+    "width": 1280,
+    "height": 720,
+    "sourceBytes": 151573,
+    "bytes": 151573,
+    "sourceSha256": "1274836a78b92b6fd46aee06a0f0a5deb83acafc56fdbce5f3d6d11a67d38de2",
+    "sha256": "1274836a78b92b6fd46aee06a0f0a5deb83acafc56fdbce5f3d6d11a67d38de2",
+    "rgbaSha256": "08adc07771b584b52ab40254b7efac27205998b67cb114e136649201b3e6267b",
+    "pixelEquality": true
+  },
+  {
+    "file": "public/assets/personal-asset-dx/06-markdown-report.jpg",
+    "width": 1280,
+    "height": 721,
+    "sourceBytes": 165424,
+    "bytes": 165424,
+    "sourceSha256": "19a4890fbfbd2022676b17506f63e988540a4e45630f4eb3c574d468e814b29f",
+    "sha256": "19a4890fbfbd2022676b17506f63e988540a4e45630f4eb3c574d468e814b29f",
+    "rgbaSha256": "ca0f11c75ec26ff6ad4bc6f03493200bb403bb49338781874705b30b1d8ae5d4",
+    "pixelEquality": true
+  },
+  {
+    "file": "public/assets/personal-asset-dx/07-ai-responsibilities.jpg",
+    "width": 1280,
+    "height": 721,
+    "sourceBytes": 161441,
+    "bytes": 161441,
+    "sourceSha256": "5796b09e2926d2f3b3adafe9be964049cfacd3a515cdff121b712018ca4f2b94",
+    "sha256": "5796b09e2926d2f3b3adafe9be964049cfacd3a515cdff121b712018ca4f2b94",
+    "rgbaSha256": "9e4cdb7cba51113add4b936e378c2f7c812d0a14b521c7cfee927cbc6c548a8f",
+    "pixelEquality": true
+  }
+]

@@ -138,14 +138,14 @@ assert.ok(
   "Practices needs adoption, education and transfer; development workflow belongs to AI Design",
 );
 assert.ok(publicEntries.some(({ file, data }) => file.endsWith("software-engineering/development-workflow.md") && data.layer === "ai-design" && data.design_topic === "software-engineering"), "Development workflow must remain discoverable in AI Design");
-assert.equal(aiOnly.length, 92, "Eight published integrated Book manuscripts add AI entry points; the source case and Book remain in cases");
+assert.equal(aiOnly.length, 94, "Two requirements chapters extend the existing personal Case Book; previous identities remain preserved");
 assert.equal(
   dxOnly.length,
   1,
   "Legacy lifecycle essay has a DX entry point; AI case links remain discovery paths",
 );
 assert.equal(aiAndDx.length, 72, "58 existing AI/DX manuscripts plus 14 approved Book pages; old Essay identities remain archived");
-assert.equal(files.length, 173, "159 existing manuscripts plus 14 approved published Book pages; original identities remain preserved");
+assert.equal(files.length, 175, "173 existing manuscripts plus two requirements chapters; original identities remain preserved");
 const bookPages = files.filter(file => file.includes("essays/ai-investment-strategy"));
 assert.equal(bookPages.length, 14);
 for (const file of bookPages) { const {data} = parse(file); assert.equal(data.status, "published"); assert.equal(data.public, true); assert.equal(data.publication_format, "book"); assert.equal(data.series, "ai-investment-strategy"); }

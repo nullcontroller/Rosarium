@@ -1,0 +1,38 @@
+{
+  "layers": {
+    "Presentation": "プレゼンテーション層",
+    "Application": "アプリケーション層",
+    "Domain": "ドメイン層",
+    "Data": "データ層",
+    "Integration": "インテグレーション層",
+    "Report": "レポート層",
+    "Validation": "バリデーション層",
+    "Operations": "オペレーション層"
+  },
+  "tables": [
+    "表1　業務要件と実現したいこと",
+    "表2　業務要件を具体化した機能要件",
+    "表3　論理層と責務"
+  ],
+  "imagesAltered": false,
+  "ratings": {
+    "A": [
+      "表1",
+      "表2",
+      "表3"
+    ],
+    "B": [
+      "図2",
+      "図7"
+    ],
+    "C": [
+      "図1",
+      "図3",
+      "図4",
+      "図5",
+      "図6"
+    ],
+    "D": []
+  },
+  "structureChanged": false
+}

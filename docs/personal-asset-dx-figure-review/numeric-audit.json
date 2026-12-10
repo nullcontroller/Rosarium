@@ -1,0 +1,14 @@
+{
+  "scope": "掲載用の架空データのみ。実資産・投資成果の検証ではない。",
+  "checks": {
+    "holdingValueSum": 10230000,
+    "detailGainSum": 336050,
+    "allocationDifferencePoints": 1.1000000000000014,
+    "cashMinusReserve": -330000,
+    "monthlyNet": 72000,
+    "stagePurchaseTotal": 600000,
+    "newPurchasesOnlyAverage": 21477.650535648318,
+    "dayChangePercent": 2.1698113207547167
+  },
+  "conditionalCalculation": "newPurchasesOnlyAverageは新規購入だけ・表示単価と予算を使用する条件付き計算。既存保有分を含む平均取得単価の正解とは断定しない。"
+}

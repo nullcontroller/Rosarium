@@ -440,3 +440,10 @@ status:draft・public:false・初回公開日なしでレビューする。通�
 - `src/content/essays/ai-investment-strategy/resource-allocation.md`：統合原稿を保全し既存Book形式へ分配。draft/public false。
 - `src/content/essays/ai-investment-strategy/conclusion.md`：統合原稿を保全し既存Book形式へ分配。draft/public false。
 - `src/content/essays/ai-investment-strategy/references.md`：統合原稿を保全し既存Book形式へ分配。draft/public false。
+
+## 個人資産管理DX：要件起点の章追加（2026-12-10 レビュー候補）
+
+- `src/content/cases/asset-management-app-a-architecture/business-requirements.md`：既存Book内の業務要件章。新規の独立事例ではなく、要求と設計をつなぐ章として追加。初回公開日は未設定。本番未公開。
+- `src/content/cases/asset-management-app-a-architecture/system-requirements.md`：既存Book内のシステム要件章。機能・金融計算・非機能を設計判断の前提として追加。初回公開日は未設定。本番未公開。
+
+既存Bookの8原稿（目次含む）のURL・ID・初回公開履歴を維持し、全10原稿をレビュー枝で準備する。GARDEN NOTESの公開履歴は追加しない。

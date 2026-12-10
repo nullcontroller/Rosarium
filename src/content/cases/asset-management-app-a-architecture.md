@@ -1,6 +1,6 @@
 ---
 title: "個人資産管理DX ― Excel管理からAI連携型システムへ"
-summary: "表計算で育てた知識から管理業務を再設計し、旧Excel管理を終了。判断と決断への集中、人間の判断ミスへの備え、必要十分な実装と外部AI活用を全7章で振り返るDX実践事例。"
+summary: "合理的な投資判断を目的に、表計算で育てた知識から業務要件・システム要件を整理。管理作業の削減、機能・アーキテクチャ設計、外部AI活用、品質と運用を全9章で説明する個人開発事例。"
 layer: "publication"
 kind: "case"
 section: "cases"
@@ -20,18 +20,24 @@ order: 0
 
 ## このBookで扱うこと
 
-ExcelやGoogleスプレッドシートで資産管理を継続的に改善し、そこで育てた業務知識を専用システムへ継承しました。何を作ったかだけでなく、なぜ業務を変え、どの作業を終え、何を人間の役割として残したかを振り返る個人開発の実践事例です。
+個人専用の資産管理・資産形成支援システムを、システム概要、業務要件、システム要件から順に説明します。そのうえで、要件が業務再設計、機能、アーキテクチャ、品質保証と運用へどうつながったかを振り返ります。
 
-中心にあるのは、日常の管理作業を減らし、人間が判断と決断に集中できる環境を設計することです。人間自身の判断ミスへの備え、必要十分な機能の選定、生成AIを内蔵せずに活用する方式も、この目的からつながっています。
+目的は合理的な投資判断です。日常の手動管理を大きく減らし、人間が判断と決断に集中できる環境を、表計算で蓄積した知識を使って設計しました。人間自身の判断ミスへの備え、必要十分な実装、外部AIの活用も、この目的に結び付いています。
 
 掲載する7枚は説明用の再現画像です。架空データを使用し、数値の不整合や実装と異なる表示を含むため、実際の資産状況や計算精度の証拠には用いません。注記を添え、掲載順に図1〜図7として示します。画像を選択すると元の大きさで確認できます。
 
-## 全7章の構成
+**図1・図3〜図6には、計算・集計範囲・算出前提に修正が必要な箇所があります。画像は未修正のレビュー用であり、数値の妥当性を示す例としては扱いません。**
 
-1. [継続的な業務改善からDXへ](/cases/asset-management-app-a-architecture/requirements/) — 表計算を使い込んで蓄積した業務知識を、管理業務の再設計と専用システムの要求へつなげた経緯を紹介する。
-2. [管理業務そのものを再設計する](/cases/asset-management-app-a-architecture/architecture/) — 旧Excel管理を終了し、管理対象の統合、役割の再配置、日常操作の簡素化へつなげたECRSの実践を説明する。
-3. [人間は判断と決断に集中する](/cases/asset-management-app-a-architecture/market-data/) — 価格取得・資産評価・現金と将来収支の管理をシステムへ移し、日常入力を絞って判断材料をアプリ内に提示する設計を説明する。
-4. [人間の判断ミスに備える](/cases/asset-management-app-a-architecture/cashflow-and-input/) — 市場急落時のとっさの判断ミスを考慮し、現金余力と対応方針を平常時から検討できる仕組みを紹介する。
-5. [必要なものだけを作る](/cases/asset-management-app-a-architecture/backup-and-recovery/) — 必要十分な機能と運用品質を選び、共通の計算・整合性検証・データ保全によって長期的な保守性を支える判断を説明する。
-6. [AIを内蔵せずに活用する](/cases/asset-management-app-a-architecture/development-management/) — Markdownを介して外部AIの分析を活用し、計算と考察を分離することで保守範囲を限定したアーキテクチャ上の判断を説明する。
-7. [個人資産管理DXを通じて得た知見](/cases/asset-management-app-a-architecture/review-and-quality/) — 業務改善で育てた知識から、旧業務の終了、人間の判断支援、必要十分な実装、外部AI活用へつながった設計判断を振り返る。
+<span id="全7章の構成" aria-hidden="true"></span>
+
+## 全9章の構成
+
+1. [システム概要と開発目的](/cases/asset-management-app-a-architecture/requirements/) — 個人専用の資産管理・資産形成支援システムの目的と対象を示し、表計算で蓄積した知識が要件定義につながった経緯を説明する。
+2. [業務要件](/cases/asset-management-app-a-architecture/business-requirements/) — 投資判断のために実現したい12の業務上の要求を、具体的な技術や実装方法と分けて整理する。
+3. [システム要件](/cases/asset-management-app-a-architecture/system-requirements/) — 業務要件を機能・金融計算・非機能の要求へ具体化し、個人利用に適した技術構成と確認範囲を整理する。
+4. [ECRSによる資産管理の再設計](/cases/asset-management-app-a-architecture/architecture/) — 業務要件とシステム要件を踏まえ、手動管理を減らすために実施した排除・結合・再配置・簡素化を説明する。
+5. [投資判断を支える機能設計](/cases/asset-management-app-a-architecture/cashflow-and-input/) — 配分・現金・長期シミュレーション・購入計画を要求に結び付け、人間の判断と急落時の事前の備えを支える機能を説明する。
+6. [システムアーキテクチャ](/cases/asset-management-app-a-architecture/market-data/) — 正本データと共通金融計算を中心に、論理的な責務分離、更新番号、保存競合、商品と戦略分類の分離を説明する。
+7. [AI連携と開発体制](/cases/asset-management-app-a-architecture/development-management/) — Markdownを介した外部AIの活用と、利用者・設計レビュー・実装テストの役割を分けた開発プロセスを説明する。
+8. [品質保証と継続運用](/cases/asset-management-app-a-architecture/backup-and-recovery/) — 金融計算の検証、更新番号と競合検出、定期取得、バックアップ・復旧を個人利用に適した品質水準で継続する設計を説明する。
+9. [個人資産管理DXの到達点](/cases/asset-management-app-a-architecture/review-and-quality/) — 要件定義から業務再設計、手動管理の削減、判断支援、AI活用、保守へつながった著者の設計判断を振り返る。
