@@ -1,0 +1,100 @@
+{
+  "method": "Installed Edge headless:false; emulated viewports, not physical smartphone; analytics blocked",
+  "rows": [
+    {
+      "width": 1920,
+      "initial": "light",
+      "layoutUnchanged": true,
+      "clickWithoutReload": true,
+      "spaceAndEnter": true,
+      "reloadAndNavigationPersisted": true,
+      "switchesSynchronized": true,
+      "errors": []
+    },
+    {
+      "width": 1920,
+      "initial": "dark",
+      "layoutUnchanged": true,
+      "clickWithoutReload": true,
+      "spaceAndEnter": true,
+      "reloadAndNavigationPersisted": true,
+      "switchesSynchronized": true,
+      "errors": []
+    },
+    {
+      "width": 1440,
+      "initial": "light",
+      "layoutUnchanged": true,
+      "clickWithoutReload": true,
+      "spaceAndEnter": true,
+      "reloadAndNavigationPersisted": true,
+      "switchesSynchronized": true,
+      "errors": []
+    },
+    {
+      "width": 1440,
+      "initial": "dark",
+      "layoutUnchanged": true,
+      "clickWithoutReload": true,
+      "spaceAndEnter": true,
+      "reloadAndNavigationPersisted": true,
+      "switchesSynchronized": true,
+      "errors": []
+    },
+    {
+      "width": 1024,
+      "initial": "light",
+      "layoutUnchanged": true,
+      "clickWithoutReload": true,
+      "spaceAndEnter": true,
+      "reloadAndNavigationPersisted": true,
+      "switchesSynchronized": true,
+      "errors": []
+    },
+    {
+      "width": 1024,
+      "initial": "dark",
+      "layoutUnchanged": true,
+      "clickWithoutReload": true,
+      "spaceAndEnter": true,
+      "reloadAndNavigationPersisted": true,
+      "switchesSynchronized": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "initial": "light",
+      "layoutUnchanged": true,
+      "clickWithoutReload": true,
+      "spaceAndEnter": true,
+      "reloadAndNavigationPersisted": true,
+      "switchesSynchronized": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "initial": "dark",
+      "layoutUnchanged": true,
+      "clickWithoutReload": true,
+      "spaceAndEnter": true,
+      "reloadAndNavigationPersisted": true,
+      "switchesSynchronized": true,
+      "errors": []
+    }
+  ],
+  "special": [
+    {
+      "kind": "system-change",
+      "status": "passed"
+    },
+    {
+      "kind": "invalid-saved-value",
+      "status": "passed"
+    },
+    {
+      "kind": "storage-unavailable",
+      "status": "passed"
+    }
+  ],
+  "status": "passed"
+}

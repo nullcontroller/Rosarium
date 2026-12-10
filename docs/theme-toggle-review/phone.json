@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "browser": "installed Chrome",
+  "existingPhoneRoute": true,
+  "touchEmulated": true,
+  "physicalDevice": false,
+  "reloadPersisted": true,
+  "errors": []
+}

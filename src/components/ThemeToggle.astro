@@ -1,0 +1,11 @@
+---
+import Icon from "./Icon.astro";
+interface Props { id?: string; }
+---
+<button id={Astro.props.id} class="navigation-theme" data-theme-toggle type="button" role="switch" aria-label="ダークモード" aria-checked="false" title="Light／Darkを切り替える">
+  <span class="theme-track" aria-hidden="true">
+    <span class="theme-thumb"></span>
+    <Icon name="sun" size="meta" />
+    <Icon name="moon" size="meta" />
+  </span>
+</button>

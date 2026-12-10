@@ -1,4 +1,5 @@
 ---
+import ThemeToggle from "../components/ThemeToggle.astro";
 import BookmarkOpen from "../components/BookmarkOpen.astro";
 import BookmarkPanel from "../components/BookmarkPanel.astro";
 import "../styles/global.css";
@@ -292,7 +293,7 @@ const bingVerification = import.meta.env.PUBLIC_BING_SITE_VERIFICATION;
 
       <div class="header-links">
         <nav class="header-primary" aria-label="主要ページ">
-          <button id="theme" class="navigation-theme" data-theme-toggle type="button" aria-label="配色を切り替える">配色切替</button>
+          <ThemeToggle id="theme" />
           <div class="header-primary-group">
           {headerNavigation.map(item => (
             <a href={url(item.path)} aria-current={navigationMatches(item, section) ? "page" : undefined}>
@@ -319,7 +320,7 @@ const bingVerification = import.meta.env.PUBLIC_BING_SITE_VERIFICATION;
             <BookmarkOpen menu />
             <a class="sitemap-entry" href={url("sitemap")}>サイトマップ</a>
             <a href={url("reference")}>{referenceTitle}</a>
-            <button class="navigation-theme" type="button" data-theme-toggle aria-label="配色を切り替える">配色切替</button>
+            <ThemeToggle />
             <a class="navigation-archive" href={url(retiredNavigation.path)}>{retiredNavigation.title}</a>
           </div>
         </nav>
@@ -500,17 +501,24 @@ const bingVerification = import.meta.env.PUBLIC_BING_SITE_VERIFICATION;
         if (mobileMenu?.open && event.target instanceof Node && !mobileMenu.contains(event.target)) mobileMenu.open = false;
       });
       const themeButtons = document.querySelectorAll("[data-theme-toggle]");
+      const systemTheme = matchMedia("(prefers-color-scheme: dark)");
+      const isDarkTheme = () =>
+        document.documentElement.dataset.theme === "dark" ||
+        (document.documentElement.dataset.theme !== "light" && systemTheme.matches);
+      const syncThemeButtons = () => {
+        const checked = String(isDarkTheme());
+        themeButtons.forEach(button => button.setAttribute("aria-checked", checked));
+      };
       try {
         const saved = localStorage.getItem("adf-theme");
-        if (saved) document.documentElement.dataset.theme = saved;
+        if (saved === "light" || saved === "dark") document.documentElement.dataset.theme = saved;
       } catch {}
+      syncThemeButtons();
+      systemTheme.addEventListener("change", syncThemeButtons);
       themeButtons.forEach(theme => theme.addEventListener("click", () => {
-        const dark =
-          document.documentElement.dataset.theme === "dark" ||
-          (!document.documentElement.dataset.theme &&
-            matchMedia("(prefers-color-scheme: dark)").matches);
-        const next = dark ? "light" : "dark";
+        const next = isDarkTheme() ? "light" : "dark";
         document.documentElement.dataset.theme = next;
+        syncThemeButtons();
         try {
           localStorage.setItem("adf-theme", next);
         } catch {}

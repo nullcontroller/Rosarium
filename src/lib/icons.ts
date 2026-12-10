@@ -1,6 +1,8 @@
 import type { CollectionEntry } from "astro:content";
 
 export type IconName =
+  | "sun"
+  | "moon"
   | "home"
   | "about"
   | "career"
