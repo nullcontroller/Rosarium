@@ -1,0 +1,142 @@
+{
+  "base": "b926f4551845aa7540d44ab14cdf2b10258dc77b",
+  "chapters": [
+    {
+      "file": "requirements",
+      "order": 1,
+      "title": "継続的な業務改善からDXへ",
+      "aliases": [
+        "記録する道具から判断を支える仕組みへ",
+        "引き受ける範囲を決める",
+        "従来の資産管理",
+        "機能要求",
+        "table-1-title"
+      ],
+      "originalPublishedAt": "\"2026-11-28\"",
+      "images": 1
+    },
+    {
+      "file": "architecture",
+      "order": 2,
+      "title": "管理業務そのものを再設計する",
+      "aliases": [
+        "画面を移す前に仕事の流れを変える",
+        "四つの問いを同じ管理業務へ適用する",
+        "二重管理をやめても確認はなくさない",
+        "改善をどう評価するか"
+      ],
+      "originalPublishedAt": "\"2026-11-28\"",
+      "images": 1
+    },
+    {
+      "file": "market-data",
+      "order": 3,
+      "title": "人間は判断と決断に集中する",
+      "aliases": [
+        "管理の知識をデータと規則へ移す",
+        "評価の前提をそろえる",
+        "価格の即時性より必要な運用品質を選ぶ",
+        "自動取得にも維持する仕事が残る"
+      ],
+      "originalPublishedAt": "\"2026-11-28\"",
+      "images": 1
+    },
+    {
+      "file": "cashflow-and-input",
+      "order": 4,
+      "title": "人間の判断ミスに備える",
+      "aliases": [
+        "残高が分かるだけでは使える金額は決まらない",
+        "実績と予定を混ぜない",
+        "市場の下落に備え行動条件を整理する",
+        "長期シミュレーションを予言にしない"
+      ],
+      "originalPublishedAt": "\"2026-11-28\"",
+      "images": 2
+    },
+    {
+      "file": "backup-and-recovery",
+      "order": 5,
+      "title": "必要なものだけを作る",
+      "aliases": [
+        "同じ事実から同じ計算を使う",
+        "失敗時の振る舞いを決める",
+        "バックアップを保存と復旧の両方で考える",
+        "aiによる開発でも受入条件を変えない"
+      ],
+      "originalPublishedAt": "\"2026-11-28\"",
+      "images": 0
+    },
+    {
+      "file": "development-management",
+      "order": 6,
+      "title": "AIを内蔵せずに活用する",
+      "aliases": [
+        "分析機能をどこまで自分で維持するか",
+        "計算と考察を異なる責務として扱う",
+        "markdownにも出力仕様と品質が必要になる",
+        "人を最後に押印する係にしない",
+        "開発管理を委任する目的",
+        "人間chatgptcodexの責任分界",
+        "人間の判断がボトルネックになる構造",
+        "実利用を起点とする短い改善サイクル"
+      ],
+      "originalPublishedAt": "\"2026-11-28\"",
+      "images": 2
+    },
+    {
+      "file": "review-and-quality",
+      "order": 7,
+      "title": "個人資産管理DXを通じて得た知見",
+      "aliases": [
+        "使い込んだ知識が要求になった",
+        "導入と同時に旧業務の終わりを設計する",
+        "必要十分な機能を保守し続けられる形で作る",
+        "個人の実践を企業へ移すときの条件",
+        "aiのためにシステムを複雑にしない",
+        "レビュー担当ごとに評価する成果物を変える",
+        "人間レビューでは動作するシステムを使う"
+      ],
+      "originalPublishedAt": "\"2026-11-28\"",
+      "images": 0
+    }
+  ],
+  "figures": [
+    {
+      "n": 1,
+      "asset": "01-spreadsheet.jpg",
+      "chapter": 1
+    },
+    {
+      "n": 2,
+      "asset": "02-development-and-redesign.jpg",
+      "chapter": 2
+    },
+    {
+      "n": 3,
+      "asset": "04-asset-management.jpg",
+      "chapter": 3
+    },
+    {
+      "n": 4,
+      "asset": "03-cash-management.jpg",
+      "chapter": 4
+    },
+    {
+      "n": 5,
+      "asset": "05-purchase-planning.jpg",
+      "chapter": 4
+    },
+    {
+      "n": 6,
+      "asset": "06-markdown-report.jpg",
+      "chapter": 6
+    },
+    {
+      "n": 7,
+      "asset": "07-ai-responsibilities.jpg",
+      "chapter": 6
+    }
+  ],
+  "cssChanged": false
+}

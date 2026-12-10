@@ -1,0 +1,312 @@
+{
+  "method": "Installed Edge; viewport emulation; analytics blocked",
+  "physicalPhone": false,
+  "rows": [
+    {
+      "route": "cover",
+      "width": 1440,
+      "theme": "light",
+      "figures": [],
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "requirements",
+      "width": 1440,
+      "theme": "light",
+      "figures": [
+        "図1　従来の表計算による資産管理"
+      ],
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "architecture",
+      "width": 1440,
+      "theme": "light",
+      "figures": [
+        "図2　継続的な業務改善からDXへの発展"
+      ],
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "market-data",
+      "width": 1440,
+      "theme": "light",
+      "figures": [
+        "図3　資産配分と個別資産の統合管理"
+      ],
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "cashflow-and-input",
+      "width": 1440,
+      "theme": "light",
+      "figures": [
+        "図4　将来収支と投資余力を把握する現金管理",
+        "図5　市場急落に備えた段階的購入計画"
+      ],
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "backup-and-recovery",
+      "width": 1440,
+      "theme": "light",
+      "figures": [],
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "development-management",
+      "width": 1440,
+      "theme": "light",
+      "figures": [
+        "図6　外部AIへの情報提供に用いるMarkdownレポート",
+        "図7　システム・外部AI・人間の責務分離"
+      ],
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "review-and-quality",
+      "width": 1440,
+      "theme": "light",
+      "figures": [],
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "cover",
+      "width": 1440,
+      "theme": "dark",
+      "figures": [],
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "requirements",
+      "width": 1440,
+      "theme": "dark",
+      "figures": [
+        "図1　従来の表計算による資産管理"
+      ],
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "architecture",
+      "width": 1440,
+      "theme": "dark",
+      "figures": [
+        "図2　継続的な業務改善からDXへの発展"
+      ],
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "market-data",
+      "width": 1440,
+      "theme": "dark",
+      "figures": [
+        "図3　資産配分と個別資産の統合管理"
+      ],
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "cashflow-and-input",
+      "width": 1440,
+      "theme": "dark",
+      "figures": [
+        "図4　将来収支と投資余力を把握する現金管理",
+        "図5　市場急落に備えた段階的購入計画"
+      ],
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "backup-and-recovery",
+      "width": 1440,
+      "theme": "dark",
+      "figures": [],
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "development-management",
+      "width": 1440,
+      "theme": "dark",
+      "figures": [
+        "図6　外部AIへの情報提供に用いるMarkdownレポート",
+        "図7　システム・外部AI・人間の責務分離"
+      ],
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "review-and-quality",
+      "width": 1440,
+      "theme": "dark",
+      "figures": [],
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "cover",
+      "width": 390,
+      "theme": "light",
+      "figures": [],
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "requirements",
+      "width": 390,
+      "theme": "light",
+      "figures": [
+        "図1　従来の表計算による資産管理"
+      ],
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "architecture",
+      "width": 390,
+      "theme": "light",
+      "figures": [
+        "図2　継続的な業務改善からDXへの発展"
+      ],
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "market-data",
+      "width": 390,
+      "theme": "light",
+      "figures": [
+        "図3　資産配分と個別資産の統合管理"
+      ],
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "cashflow-and-input",
+      "width": 390,
+      "theme": "light",
+      "figures": [
+        "図4　将来収支と投資余力を把握する現金管理",
+        "図5　市場急落に備えた段階的購入計画"
+      ],
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "backup-and-recovery",
+      "width": 390,
+      "theme": "light",
+      "figures": [],
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "development-management",
+      "width": 390,
+      "theme": "light",
+      "figures": [
+        "図6　外部AIへの情報提供に用いるMarkdownレポート",
+        "図7　システム・外部AI・人間の責務分離"
+      ],
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "review-and-quality",
+      "width": 390,
+      "theme": "light",
+      "figures": [],
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "cover",
+      "width": 390,
+      "theme": "dark",
+      "figures": [],
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "requirements",
+      "width": 390,
+      "theme": "dark",
+      "figures": [
+        "図1　従来の表計算による資産管理"
+      ],
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "architecture",
+      "width": 390,
+      "theme": "dark",
+      "figures": [
+        "図2　継続的な業務改善からDXへの発展"
+      ],
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "market-data",
+      "width": 390,
+      "theme": "dark",
+      "figures": [
+        "図3　資産配分と個別資産の統合管理"
+      ],
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "cashflow-and-input",
+      "width": 390,
+      "theme": "dark",
+      "figures": [
+        "図4　将来収支と投資余力を把握する現金管理",
+        "図5　市場急落に備えた段階的購入計画"
+      ],
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "backup-and-recovery",
+      "width": 390,
+      "theme": "dark",
+      "figures": [],
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "development-management",
+      "width": 390,
+      "theme": "dark",
+      "figures": [
+        "図6　外部AIへの情報提供に用いるMarkdownレポート",
+        "図7　システム・外部AI・人間の責務分離"
+      ],
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "review-and-quality",
+      "width": 390,
+      "theme": "dark",
+      "figures": [],
+      "overflow": false,
+      "errors": []
+    }
+  ],
+  "status": "passed",
+  "phoneRoute": "Existing HTTPS route: Chrome touch emulation passed"
+}
