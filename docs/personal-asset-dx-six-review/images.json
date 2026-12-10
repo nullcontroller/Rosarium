@@ -1,0 +1,50 @@
+[
+  {
+    "file": "public/assets/personal-asset-dx/portfolio-01-spreadsheet.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 140388,
+    "sha256": "cf98877743eef0501405b633e2caeec7f3dca3d029f967883e83443e8e9669a4",
+    "method": "built-in image_gen; WebP quality90 optimization; original JPEGs preserved"
+  },
+  {
+    "file": "public/assets/personal-asset-dx/portfolio-02-assets.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 145532,
+    "sha256": "90ca2be7eba5bc027f64fece9fdaae85316604e9ada52ca8fff792dff61b53ce",
+    "method": "built-in image_gen; WebP quality90 optimization; original JPEGs preserved"
+  },
+  {
+    "file": "public/assets/personal-asset-dx/portfolio-03-cash.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 139244,
+    "sha256": "d05e2a3773b048b9669f89c29d2a1c1a8626f6eb0a58a3584309039d5e4d52f3",
+    "method": "built-in image_gen; WebP quality90 optimization; original JPEGs preserved"
+  },
+  {
+    "file": "public/assets/personal-asset-dx/portfolio-04-crash.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 166646,
+    "sha256": "6abb64dc247c53768e1c89d90e5d09556ca23c4dc9bd466c75dec1fb602a7a6a",
+    "method": "built-in image_gen; WebP quality90 optimization; original JPEGs preserved"
+  },
+  {
+    "file": "public/assets/personal-asset-dx/portfolio-05-markdown.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 140900,
+    "sha256": "3f21f4e7643d367a1e983a665dce21cf58600bfdf11017b7a56b5168f707785b",
+    "method": "built-in image_gen; WebP quality90 optimization; original JPEGs preserved"
+  },
+  {
+    "file": "public/assets/personal-asset-dx/portfolio-06-responsibilities.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 121524,
+    "sha256": "9a098ada356c46d6d18cc4dfa8d65ccea4515cc5a9689e185d57f2925a72287b",
+    "method": "built-in image_gen; WebP quality90 optimization; original JPEGs preserved"
+  }
+]

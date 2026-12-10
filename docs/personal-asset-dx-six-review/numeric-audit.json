@@ -1,0 +1,13 @@
+{
+  "spreadsheet": 1000000,
+  "assets": 1000000,
+  "allocation": [
+    5,
+    -5,
+    0
+  ],
+  "cashDifference": 300000,
+  "forecast": 1600000,
+  "stageBudget": 400000,
+  "remaining": 100000
+}

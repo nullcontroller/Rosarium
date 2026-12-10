@@ -6,9 +6,9 @@ import {aiKnowledgeGroups} from '../src/data/ai-knowledge-groups.mjs';
 import {designStudies,designStudyGroups} from '../src/data/design-studies.mjs';
 import {primaryDomain} from '../src/data/knowledge-domains.mjs';
 test('all approved compatibility URLs are unique and resolve without chains',()=>{
- assert.equal(compatibilityUrls.length,63);const urls=new Set(compatibilityUrls.map(r=>r.from));assert.equal(urls.size,63);
+ assert.equal(compatibilityUrls.length,66);const urls=new Set(compatibilityUrls.map(r=>r.from));assert.equal(urls.size,66);
  for(const r of compatibilityUrls){for(const to of [r.to,...Object.values(r.fragments)])assert(!urls.has(new URL(to,'https://rosarium-tech.com').pathname));assert.equal(compatibilityFor(r.from.slice(1,-1)),r);}
- assert.equal(compatibilityUrls.filter(r=>['他ページへ統合','廃止'].includes(r.disposition)).length,27);
+ assert.equal(compatibilityUrls.filter(r=>['他ページへ統合','廃止'].includes(r.disposition)).length,30);
 });
 test('compatibility preserves query and hash, giving explicit mappings precedence',()=>{
  for(const r of compatibilityUrls){const u=compatibilityDestination(r,new URL('https://rosarium-tech.com'+r.from+'?q=test&lifecycle=obsolete#unknown'));

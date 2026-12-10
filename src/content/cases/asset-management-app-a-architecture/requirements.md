@@ -1,6 +1,6 @@
 ---
-title: "01. システム概要と開発目的"
-summary: "個人専用の資産管理・資産形成支援システムの目的と対象を示し、表計算で蓄積した知識が要件定義につながった経緯を説明する。"
+title: "01. 開発概要"
+summary: "個人専用システムの目的、AI支援による約1週間の初期開発、利便性・保守性の方針と表計算からの知識継承を示す。"
 layer: "publication"
 kind: "case"
 section: "cases"
@@ -25,26 +25,35 @@ order: 1
 <span id="従来の資産管理" aria-hidden="true"></span>
 <span id="機能要求" aria-hidden="true"></span>
 <span id="table-1-title" aria-hidden="true"></span>
-## 何のためのシステムか
+<span id="何のためのシステムか" aria-hidden="true"></span>
+<span id="表計算を使い込んだ知識が要件になった" aria-hidden="true"></span>
+<span id="figure-1-title" aria-hidden="true"></span>
+<span id="figure-1-caption" aria-hidden="true"></span>
 
-このシステムは、私自身の金融資産、現金、収支、資産配分、投資方針を一元管理し、将来の資産形成を検討するための個人専用Webアプリケーションです。現在の評価額を記録するだけでなく、リバランスの要否、将来の資金余力、市場急落時の対応を判断する材料を提示します。
+## 投資判断に集中できる仕組みを、自分で設計する
 
-目的は、合理的な投資判断と決断に集中できる環境を作ることです。価格を更新し、情報を集め、計算し直す日常の管理作業を大きく減らすために、情報の取得、計算、予測、判断材料の提示をシステムへ移しました。
+私自身の金融資産、現金、収支、資産配分、投資方針を一元管理する、個人専用の資産管理・投資判断支援システムです。価格を更新し、別の表で計算し直す作業を減らし、必要な情報を見て判断と決断に集中できる環境を目指しました。
 
-管理の対象は資産と資金の情報、条件に基づく計算、投資方針と履歴です。金融機関での送金や証券会社への注文を実行するシステムではありません。何をするかを決めるのは、利用者である私自身です。
+<p><strong>表1　開発概要</strong></p>
 
-## 表計算を使い込んだ知識が、要件になった
+| 項目 | 内容 |
+| --- | --- |
+| 開発対象 | 個人資産管理・投資判断支援システム |
+| 開発形態 | AI支援による個人開発。開発者は著者1人 |
+| 初期開発期間 | 約1週間（著者説明）。以後も継続的に改修 |
+| 利用環境 | PC・Android |
+| 主要な設計方針 | 利便性・保守性 |
+| 構成 | PythonとHTML・CSS・JavaScriptによるローカルサーバー型Webアプリケーション |
+| AI活用 | 開発支援と、Markdownを介した外部AIによる分析 |
 
-もともとはExcelやGoogleスプレッドシートを継続的に改良し、資産配分、評価額、売買判定、保有方針、給与管理、長期シミュレーションを組み合わせていました。数式による自動計算や条件判定も、専用システムを作る前から利用していました。
+約1週間は初期開発の期間であり、その後のすべての改修を含む期間ではありません。短期間に機能を増やしたことよりも、何を必要とし、どこまで実装し、どう維持するかを決めた過程を扱います。
 
-<figure class="diagram diagram-static" aria-labelledby="figure-1-title" aria-describedby="figure-1-caption">
-  <a href="/assets/personal-asset-dx/01-spreadsheet.jpg" aria-label="従来の表計算による資産管理表を拡大表示"><img src="/assets/personal-asset-dx/01-spreadsheet.jpg" alt="従来の表計算による資産管理表。説明用の再現画像で、数値は架空" width="1280" height="720" loading="lazy" decoding="async" /></a>
-  <figcaption class="figure-caption">
-    <p id="figure-1-title" class="figure-title"><strong>図1　従来の表計算による資産管理</strong></p>
-    <p id="figure-1-caption" class="figure-note">※ 表計算で育てた管理体系を示す再現画像。個別損益の合計とサマリーの損益が一致せず、数値の修正が必要です。掲載用の架空データを使用しています。</p>
-  </figcaption>
-</figure>
+## 表計算で蓄積した知識を、要求へ継承する
 
-表計算を使いこなせなかったから、別の道具へ移ったわけではありません。使い込み、改善する中で、資産をどう分類し、何を比較し、どの条件を判断に使うかという知識が蓄積されました。その知識を、新システムの業務要件、データ構造、計算ロジックへ継承しています。
+以前からExcel・Googleスプレッドシートを継続的に改良し、資産配分、評価、売買判定、保有方針、給与、長期シミュレーションを管理していました。数式による自動計算も利用しており、表計算を使いこなせなかったから専用システムへ移ったわけではありません。
 
-一方、管理体系の高度化とともに、データ更新、数式や参照関係の維持、整合性確認、分析用の情報整理が必要になりました。そこで、既存の表をそのまま画面へ置き換える前に、実現したい業務とシステムへ求める条件を整理しました。次の2章では、この設計の出発点を説明します。
+<figure class="diagram diagram-static" aria-labelledby="portfolio-figure-1-title" aria-describedby="portfolio-figure-1-note"><a href="/assets/personal-asset-dx/portfolio-01-spreadsheet.webp" aria-label="従来の表計算による資産管理を拡大表示"><img src="/assets/personal-asset-dx/portfolio-01-spreadsheet.webp" alt="従来の表計算による資産管理。説明用に単純化した再現画像" width="1536" height="1024" loading="lazy" decoding="async" /></a><figcaption class="figure-caption"><p id="portfolio-figure-1-title" class="figure-title"><strong>図1　従来の表計算による資産管理</strong></p><p id="portfolio-figure-1-note" class="figure-note">※ 資産区分・目標配分・評価・判断条件の管理を、少数の項目に絞って示しています。 説明用の再現画像で、数値は架空データです。</p></figcaption></figure>
+
+改善を重ねる中で、何を集計し、どの条件で判断するかが明確になりました。一方、情報更新、数式と参照関係の維持、分析用の情報整理には手間が残りました。その知識を業務要件とシステム要件へ整理し、管理と計算をシステムへ移しました。
+
+システムが扱うのは資産情報と判断材料です。金融機関への送金や証券会社への注文は実行しません。必要な品質を守りながら、人間が日常的に行う管理作業を極力減らすことを設計の出発点にしました。

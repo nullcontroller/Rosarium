@@ -1,0 +1,7 @@
+{
+  "before": 11002,
+  "after": 7131,
+  "method": "表紙と主たる章の本文。frontmatterとHTMLタグ・空白を除き、Markdown本文の文字数を計数。前版9章、新版6章。互換ページは新版の読書本文から除外。",
+  "figuresBefore": 7,
+  "figuresAfter": 6
+}

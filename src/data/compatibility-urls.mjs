@@ -3,6 +3,53 @@ import { standaloneIntegrationPlans } from "./standalone-integrations.mjs";
 import { caseIntegrationPlans } from "./case-integrations.mjs";
 /** Approved compatibility URLs. Identity, publication state and article sources are unchanged. */
 export const compatibilityUrls = [
+  ...[
+  {
+    "from": "/cases/asset-management-app-a-architecture/system-requirements/",
+    "to": "/cases/asset-management-app-a-architecture/business-requirements/#要求を機能と品質へ具体化する",
+    "disposition": "他ページへ統合",
+    "fragments": {
+      "業務上の要求をシステムの条件へ具体化する": "/cases/asset-management-app-a-architecture/business-requirements/#要求を機能と品質へ具体化する",
+      "table-2-title": "/cases/asset-management-app-a-architecture/business-requirements/#要求を機能と品質へ具体化する",
+      "金融計算は前提と評価範囲からそろえる": "/cases/asset-management-app-a-architecture/business-requirements/#要求を機能と品質へ具体化する",
+      "個人利用に必要な非機能品質を選ぶ": "/cases/asset-management-app-a-architecture/business-requirements/#要求を機能と品質へ具体化する"
+    }
+  },
+  {
+    "from": "/cases/asset-management-app-a-architecture/architecture/",
+    "to": "/cases/asset-management-app-a-architecture/business-requirements/#管理方法の見直しにも要求を使う",
+    "disposition": "他ページへ統合",
+    "fragments": {
+      "道具を替える前に仕事を選び直す": "/cases/asset-management-app-a-architecture/business-requirements/#管理方法の見直しにも要求を使う",
+      "ecrsを実際の仕事の変更に使う": "/cases/asset-management-app-a-architecture/business-requirements/#管理方法の見直しにも要求を使う",
+      "画面を移す前に仕事の流れを変える": "/cases/asset-management-app-a-architecture/business-requirements/#管理方法の見直しにも要求を使う",
+      "四つの問いを同じ管理業務へ適用する": "/cases/asset-management-app-a-architecture/business-requirements/#管理方法の見直しにも要求を使う",
+      "二重管理をやめても確認はなくさない": "/cases/asset-management-app-a-architecture/business-requirements/#管理方法の見直しにも要求を使う",
+      "改善をどう評価するか": "/cases/asset-management-app-a-architecture/business-requirements/#管理方法の見直しにも要求を使う",
+      "手動管理を減らすために業務の流れを変える": "/cases/asset-management-app-a-architecture/business-requirements/#管理方法の見直しにも要求を使う",
+      "figure-2-title": "/cases/asset-management-app-a-architecture/business-requirements/#管理方法の見直しにも要求を使う",
+      "figure-2-caption": "/cases/asset-management-app-a-architecture/business-requirements/#管理方法の見直しにも要求を使う",
+      "ecrsを具体的な仕事の変更へつなげる": "/cases/asset-management-app-a-architecture/business-requirements/#管理方法の見直しにも要求を使う"
+    }
+  },
+  {
+    "from": "/cases/asset-management-app-a-architecture/backup-and-recovery/",
+    "to": "/cases/asset-management-app-a-architecture/development-management/#日常運用と失敗時の復旧を設計する",
+    "disposition": "他ページへ統合",
+    "fragments": {
+      "作れることと作る必要があることを分ける": "/cases/asset-management-app-a-architecture/development-management/#日常運用と失敗時の復旧を設計する",
+      "共通の計算と整合したデータを保つ": "/cases/asset-management-app-a-architecture/development-management/#日常運用と失敗時の復旧を設計する",
+      "次の変更と復旧まで考えておく": "/cases/asset-management-app-a-architecture/development-management/#日常運用と失敗時の復旧を設計する",
+      "同じ事実から同じ計算を使う": "/cases/asset-management-app-a-architecture/development-management/#日常運用と失敗時の復旧を設計する",
+      "失敗時の振る舞いを決める": "/cases/asset-management-app-a-architecture/development-management/#日常運用と失敗時の復旧を設計する",
+      "バックアップを保存と復旧の両方で考える": "/cases/asset-management-app-a-architecture/development-management/#日常運用と失敗時の復旧を設計する",
+      "aiによる開発でも受入条件を変えない": "/cases/asset-management-app-a-architecture/development-management/#日常運用と失敗時の復旧を設計する",
+      "計算がそろうことと正しいことを分けて確かめる": "/cases/asset-management-app-a-architecture/development-management/#日常運用と失敗時の復旧を設計する",
+      "保存と外部取得の失敗を扱う": "/cases/asset-management-app-a-architecture/development-management/#日常運用と失敗時の復旧を設計する",
+      "復旧と保守まで含めて必要十分にする": "/cases/asset-management-app-a-architecture/development-management/#日常運用と失敗時の復旧を設計する"
+    }
+  }
+],
   ...investmentBookIntegrations.map(plan => plan.compatibility),
   ...standaloneIntegrationPlans.map(plan => plan.compatibility),
   caseIntegrationPlans[0].compatibility,
