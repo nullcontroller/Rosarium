@@ -50,7 +50,7 @@ order: 3
 
 <figure class="diagram diagram-static" aria-labelledby="portfolio-figure-3-title" aria-describedby="portfolio-figure-3-note"><a href="/assets/personal-asset-dx/portfolio-03-cash.webp" aria-label="将来収支を把握する現金管理を拡大表示"><img src="/assets/personal-asset-dx/portfolio-03-cash.webp" alt="将来収支を把握する現金管理。説明用に単純化した再現画像" width="1536" height="1024" loading="lazy" decoding="async" /></a><figcaption class="figure-caption"><p id="portfolio-figure-3-title" class="figure-title"><strong>図3　将来収支を把握する現金管理</strong></p><p id="portfolio-figure-3-note" class="figure-note">※ 現在残高に予定収入・支出を反映する例です。生活防衛資金との差額だけで購入可能予算を決めるものではありません。 説明用の再現画像で、数値は架空データです。</p></figcaption></figure>
 
-資金移動はワンボタンで、アプリ内の振替記録と両残高をまとめて更新します。銀行送金とは別の処理です。人は移動を決断し、記録更新はシステムへ任せます。内部振替を収入や支出として重ねて計上しないことも、使いやすさと計算の正確さを両立する条件です。
+資金移動はワンボタンで、アプリ内の振替記録と両残高をまとめて更新します。銀行送金とは別の処理です。外部金融情報は読み取り・参照に限定し、金融機関への注文、口座操作、送金、データ変更は行いません。実際の金融取引は人間が行います。人は移動を決断し、記録更新はシステムへ任せます。内部振替を収入や支出として重ねて計上しないことも、使いやすさと計算の正確さを両立する条件です。
 
 長期資産形成では、資産別の想定年率、目標配分、年間入金計画を使い、複数の成長シナリオをアプリ内で比較します。予測値は仮定に基づく判断材料であり、人間が別途計算を準備することを前提にしていません。
 
