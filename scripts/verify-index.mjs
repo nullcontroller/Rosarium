@@ -50,7 +50,8 @@ for(const [role,id,lifecycle] of [['cases','current-cases','active'],['obsolete'
  const cases=page(role);
  const group=cases('section').filter((_,node)=>cases(node).attr('aria-labelledby')===id);
  assert.equal(group.length,1,id);
- assert(group.hasClass('information-panel'),id);
+ if(role==='obsolete')assert(group.hasClass('information-panel'),id);
+ else assert(!group.hasClass('information-panel'),'Current cases use individual common card frames, without an enclosing panel');
  const cards=group.find('[data-content-id]');assert(cards.length>0,id);
  for(const card of cards.toArray())assert.equal(cases(card).attr('data-lifecycle'),lifecycle,id);
 }
