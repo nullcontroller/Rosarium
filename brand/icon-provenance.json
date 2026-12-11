@@ -1,6 +1,6 @@
 {
   "source": "Author-supplied official Rosarium rose icon, 2026-12-11",
-  "processing": "Original RGB preserved; only neutral exterior corner background made transparent; derivatives resized without changing aspect ratio; Apple Touch Icon uses an opaque brand background; public PNG filenames include the first 12 SHA-256 characters; ICO embeds the unchanged approved 32px PNG",
+  "processing": "Original RGB preserved; only neutral exterior corner background made transparent; derivatives resized without changing aspect ratio; Apple Touch Icon uses an opaque brand background; public PNG filenames include the first 12 SHA-256 characters; ICO preserves the approved 32px PNG pixels in a 32-bit bitmap container",
   "files": [
     {
       "path": "brand/site-icon-source.png",
@@ -44,8 +44,8 @@
     },
     {
       "path": "public/favicon.ico",
-      "sha256": "4bff8276eb679363428b23f827f17877a3d8d44a676edb8a6ad0b2acdefeb4e8",
-      "bytes": 3417
+      "sha256": "9f17668cbfe8c8ecea71975707e9afb3019b6615c55dc5b530ee476b02e2bf60",
+      "bytes": 4286
     }
   ]
 }

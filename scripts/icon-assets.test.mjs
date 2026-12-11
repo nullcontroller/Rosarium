@@ -24,7 +24,7 @@ test("author-supplied rose original and its PNG derivatives retain verified iden
 });
 
 
-test("cache-busted URLs match approved bytes and ICO embeds the approved PNG", async () => {
+test("cache-busted URLs match approved bytes and ICO uses a browser-compatible 32-bit bitmap", async () => {
   const provenance = JSON.parse(await readFile("brand/icon-provenance.json", "utf8"));
   for (const record of provenance.files.filter(r => r.path.startsWith("public/") && r.path.endsWith(".png"))) {
     assert(record.path.endsWith(`.${record.sha256.slice(0, 12)}.png`), record.path);
@@ -36,5 +36,9 @@ test("cache-busted URLs match approved bytes and ICO embeds the approved PNG", a
   assert.equal(ico[6], 32);
   assert.equal(ico[7], 32);
   assert.equal(ico.readUInt32LE(18), 22);
-  assert.deepEqual(ico.subarray(22), await readFile("public/" + brandAsset("icons/favicon-32x32.png")));
+  assert.equal(ico.readUInt32LE(22), 40);
+  assert.equal(ico.readInt32LE(26), 32);
+  assert.equal(ico.readInt32LE(30), 64);
+  assert.equal(ico.readUInt16LE(36), 32);
+  assert.equal(ico.length, 4286);
 });
