@@ -43,7 +43,9 @@ function New-Graphics([System.Drawing.Bitmap]$bitmap) {
 }
 
 function Save-SquareIcon([string]$path, [int]$size, [double]$scale, [bool]$opaque = $false) {
-  $source = [System.Drawing.Image]::FromFile($renderAsset)
+  $iconSource = Join-Path $brandDir 'site-icon-fullbleed.png'
+  if (-not (Test-Path -LiteralPath $iconSource)) { $iconSource = $renderAsset }
+  $source = [System.Drawing.Image]::FromFile($iconSource)
   $bitmap = [System.Drawing.Bitmap]::new($size, $size)
   $graphics = New-Graphics $bitmap
   if ($opaque) { $graphics.Clear($deepRose) } else { $graphics.Clear([System.Drawing.Color]::Transparent) }
@@ -116,16 +118,27 @@ foreach ($relative in @('icons/brand-mark-96.png', 'icons/favicon-32x32.png', 'i
   $records += [pscustomobject]@{ path = "public/$versioned"; sha256 = $hash; bytes = (Get-Item -LiteralPath (Join-Path $root "public/$versioned")).Length }
 }
 $faviconRecord = $records | Where-Object { $_.path -match '/favicon-32x32\.' }
-$pngBytes = [System.IO.File]::ReadAllBytes((Join-Path $root $faviconRecord.path))
+$bitmap = [System.Drawing.Bitmap]::new((Join-Path $root $faviconRecord.path))
 $icoStream = [System.IO.MemoryStream]::new()
 $icoWriter = [System.IO.BinaryWriter]::new($icoStream)
 $icoWriter.Write([uint16]0); $icoWriter.Write([uint16]1); $icoWriter.Write([uint16]1)
 $icoWriter.Write([byte]32); $icoWriter.Write([byte]32); $icoWriter.Write([byte]0); $icoWriter.Write([byte]0)
 $icoWriter.Write([uint16]1); $icoWriter.Write([uint16]32)
-$icoWriter.Write([uint32]$pngBytes.Length); $icoWriter.Write([uint32]22); $icoWriter.Write($pngBytes)
+$icoWriter.Write([uint32]4264); $icoWriter.Write([uint32]22)
+$icoWriter.Write([uint32]40); $icoWriter.Write([int32]32); $icoWriter.Write([int32]64)
+$icoWriter.Write([uint16]1); $icoWriter.Write([uint16]32); $icoWriter.Write([uint32]0)
+$icoWriter.Write([uint32]4096)
+1..4 | ForEach-Object { $icoWriter.Write([uint32]0) }
+for ($y = 31; $y -ge 0; $y--) {
+  for ($x = 0; $x -lt 32; $x++) {
+    $pixel = $bitmap.GetPixel($x, $y)
+    $icoWriter.Write([byte]$pixel.B); $icoWriter.Write([byte]$pixel.G); $icoWriter.Write([byte]$pixel.R); $icoWriter.Write([byte]$pixel.A)
+  }
+}
+$icoWriter.Write([byte[]]::new(128))
 $icoPath = Join-Path $root 'public/favicon.ico'
 [System.IO.File]::WriteAllBytes($icoPath, $icoStream.ToArray())
-$icoWriter.Dispose(); $icoStream.Dispose()
+$bitmap.Dispose(); $icoWriter.Dispose(); $icoStream.Dispose()
 $records += [pscustomobject]@{ path = 'public/favicon.ico'; sha256 = (Get-FileHash -LiteralPath $icoPath -Algorithm SHA256).Hash.ToLowerInvariant(); bytes = (Get-Item -LiteralPath $icoPath).Length }
 # Remove only superseded, recorded PNG derivatives inside this repository's public directory.
 foreach ($old in $previousPublicFiles) {

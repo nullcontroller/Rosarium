@@ -1,6 +1,6 @@
 {
   "source": "Author-supplied official Rosarium rose icon, 2026-12-11",
-  "processing": "Original RGB preserved; only neutral exterior corner background made transparent; derivatives resized without changing aspect ratio; Apple Touch Icon uses an opaque brand background; public PNG filenames include the first 12 SHA-256 characters; ICO embeds the unchanged approved 32px PNG",
+  "processing": "Author original and transparent source preserved; author-requested full-bleed image edit fills exterior white corners with deep rose-purple; browser/header icons use opaque full-bleed artwork; OGP bytes preserved; public PNG filenames use 12 SHA-256 characters; ICO preserves favicon PNG pixels.",
   "files": [
     {
       "path": "brand/site-icon-source.png",
@@ -13,19 +13,19 @@
       "bytes": 3378515
     },
     {
-      "path": "public/icons/brand-mark-96.883f894deaef.png",
-      "sha256": "883f894deaef9258d919d9775d9140a1455a2b00ee97b27ab45246c583aa42ce",
-      "bytes": 23053
+      "path": "public/icons/brand-mark-96.67763db0f4ed.png",
+      "sha256": "67763db0f4ed7745dab4da32d06acc863da403b5c159d5c3b6beaa5fe4162aaf",
+      "bytes": 23432
     },
     {
-      "path": "public/icons/favicon-32x32.c44bd75c7ddb.png",
-      "sha256": "c44bd75c7ddb179be90861f543f48f450a5b0cd9981a8e4eb484cf754528e456",
-      "bytes": 3395
+      "path": "public/icons/favicon-32x32.cd9e7b3bd311.png",
+      "sha256": "cd9e7b3bd3111995f59e4fe8d90cea3ebde7cbabe491e5dc6dc97b955611665d",
+      "bytes": 3320
     },
     {
-      "path": "public/icons/apple-touch-icon.9d3e482b85eb.png",
-      "sha256": "9d3e482b85eb170924fa005de4536165c5cffb360be34362b90d565aa647980e",
-      "bytes": 70840
+      "path": "public/icons/apple-touch-icon.f61351712071.png",
+      "sha256": "f61351712071f7e782371f84d84417edcc375f07f66297c72e3d8270648668eb",
+      "bytes": 72542
     },
     {
       "path": "public/og/site.17e4f658a091.png",
@@ -44,8 +44,13 @@
     },
     {
       "path": "public/favicon.ico",
-      "sha256": "4bff8276eb679363428b23f827f17877a3d8d44a676edb8a6ad0b2acdefeb4e8",
-      "bytes": 3417
+      "sha256": "06cb39da4b3d2338b67f8cc4ad4f209a9f0f352e9a4cea4b43a9a30325df287a",
+      "bytes": 4286
+    },
+    {
+      "path": "brand/site-icon-fullbleed.png",
+      "sha256": "59fdd59322726701cbc1276c3d6b35743256fc0abecd5cad0391b74d640fd20e",
+      "bytes": 2224203
     }
   ]
 }

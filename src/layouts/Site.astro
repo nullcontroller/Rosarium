@@ -400,6 +400,22 @@ const bingVerification = import.meta.env.PUBLIC_BING_SITE_VERIFICATION;
       </p>
     </footer>
     <script>
+      // Separators belong only between links on the same rendered row.
+      const headerNav = document.querySelector<HTMLElement>(".header-primary");
+      if (headerNav) {
+        const syncDividers = () => {
+          let previousTop: number | undefined;
+          headerNav.querySelectorAll<HTMLAnchorElement>("a").forEach(link => {
+            const visible = link.getClientRects().length > 0;
+            const top = link.getBoundingClientRect().top;
+            link.toggleAttribute("data-nav-divider", visible && previousTop !== undefined && Math.abs(top - previousTop) < 1);
+            if (visible) previousTop = top;
+          });
+        };
+        new ResizeObserver(syncDividers).observe(headerNav);
+        document.fonts.ready.then(syncDividers);
+        syncDividers();
+      }
       // Shared page-heading navigation: desktop and mobile use the same targets.
       const headingLinks = [...document.querySelectorAll<HTMLAnchorElement>("[data-page-heading-toc] a[href^='#']")];
       const targets = [...new Set(headingLinks.map((link) => document.getElementById(decodeURIComponent(link.hash.slice(1)))))].filter((target): target is HTMLElement => !!target);
