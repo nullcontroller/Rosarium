@@ -1,56 +1,20 @@
-/* Archive groups: blue history, amber cases, neutral retirement. Labels and icons remain essential. */
+/* Historical context is conveyed by labels and icons on the common neutral surfaces. */
 :root {
-  --archive-obsolete-accent: #214f99;
-  --archive-obsolete-ink: #18355d;
-  --archive-obsolete-muted: #385371;
-  --archive-obsolete-bg: #e1ebfa;
-  --archive-obsolete-line: #536f96;
-  --archive-retired-accent: #414957;
-  --archive-retired-ink: #343b47;
-  --archive-retired-muted: #505968;
-  --archive-retired-bg: #e3e5e9;
-  --archive-retired-line: #606975;
-  --archive-obsolete-cases-accent: #89550d;
-  --archive-obsolete-cases-ink: #593b12;
-  --archive-obsolete-cases-muted: #6c5129;
-  --archive-obsolete-cases-bg: #faebcf;
-  --archive-obsolete-cases-line: #89550d;
-}
-@media (prefers-color-scheme: dark) {
- :root:not([data-theme="light"]) {
-  --archive-obsolete-accent: #a6c9ff;
-  --archive-obsolete-ink: #e0edff;
-  --archive-obsolete-muted: #b8cce7;
-  --archive-obsolete-bg: #182d4d;
-  --archive-obsolete-line: #719bcc;
-  --archive-retired-accent: #ced3dd;
-  --archive-retired-ink: #e2e5eb;
-  --archive-retired-muted: #bfc5cf;
-  --archive-retired-bg: #2d3038;
-  --archive-retired-line: #929aa9;
-  --archive-obsolete-cases-accent: #f0c475;
-  --archive-obsolete-cases-ink: #f9e5c1;
-  --archive-obsolete-cases-muted: #dcc499;
-  --archive-obsolete-cases-bg: #382b13;
-  --archive-obsolete-cases-line: #b38b4a;
- }
-}
-:root[data-theme="dark"] {
-  --archive-obsolete-accent: #a6c9ff;
-  --archive-obsolete-ink: #e0edff;
-  --archive-obsolete-muted: #b8cce7;
-  --archive-obsolete-bg: #182d4d;
-  --archive-obsolete-line: #719bcc;
-  --archive-retired-accent: #ced3dd;
-  --archive-retired-ink: #e2e5eb;
-  --archive-retired-muted: #bfc5cf;
-  --archive-retired-bg: #2d3038;
-  --archive-retired-line: #929aa9;
-  --archive-obsolete-cases-accent: #f0c475;
-  --archive-obsolete-cases-ink: #f9e5c1;
-  --archive-obsolete-cases-muted: #dcc499;
-  --archive-obsolete-cases-bg: #382b13;
-  --archive-obsolete-cases-line: #b38b4a;
+  --archive-obsolete-accent: var(--muted);
+  --archive-obsolete-ink: var(--ink);
+  --archive-obsolete-muted: var(--muted);
+  --archive-obsolete-bg: var(--soft);
+  --archive-obsolete-line: var(--muted);
+  --archive-retired-accent: var(--muted);
+  --archive-retired-ink: var(--ink);
+  --archive-retired-muted: var(--muted);
+  --archive-retired-bg: var(--soft);
+  --archive-retired-line: var(--muted);
+  --archive-obsolete-cases-accent: var(--muted);
+  --archive-obsolete-cases-ink: var(--ink);
+  --archive-obsolete-cases-muted: var(--muted);
+  --archive-obsolete-cases-bg: var(--soft);
+  --archive-obsolete-cases-line: var(--muted);
 }
 [data-archive-kind="obsolete"] {
   --archive-accent: var(--archive-obsolete-accent);
