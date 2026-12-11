@@ -22,7 +22,8 @@ for(const file of walk(root).filter(f=>f.endsWith(".html"))){
  assert.equal(page('footer > p.meta').length,1,file);
  assert(page('footer').text().includes('Google Analytics'),file);
  assert.equal(page('footer a[href="https://policies.google.com/technologies/partner-sites?hl=ja"]').length,1,file);
- assert.equal(page('.header-primary a[href="/sitemap/"]').length,0,file);
+ assert.equal(page('.header-primary-group a[href="/sitemap/"]').length,0,file);
+ assert.equal(page('.header-primary > .mobile-sitemap-entry[href="/sitemap/"]').length,1,file);
  assert.equal(page('[data-mobile-navigation]').length,0,`${file}: navigation stays in the left frame`);
  const header=page('.header-primary-group > a'),sidebar=page('.sidebar .nav-group > .nav-item > a');
  assert.deepEqual(header.map((_,a)=>page(a).attr('href')).get(),expected.filter(path=>path!=='/obsolete/'),file+': shared header order, excluding history');
@@ -31,7 +32,7 @@ for(const file of walk(root).filter(f=>f.endsWith(".html"))){
  assert.equal(sidebar.last().attr('href'),'/obsolete/',file+': history retained in sidebar');
  assert.equal(page('[data-theme-toggle]').length,1,file+': one shared theme switch');
  assert.equal(page('.header-actions > #theme[role="switch"][aria-checked="false"][aria-label]').length,1,file+': accessible switch');
- assert.equal(page('#theme').prevAll('.global-search').length,1,file+': switch after search, allowing component scripts');
+ assert.equal(page('#theme').prevAll('.global-search').length,1,file+': switch follows search');
  assert.equal(page('.sidebar [data-theme-toggle]').length,0,file);
  assert(!page('.masthead,.sidebar').text().includes('配色切替'),file+': no legacy text button');
 }
