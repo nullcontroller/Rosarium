@@ -12,8 +12,3 @@ export function pageEntityType({ ogType, section }) {
     : ogType === "profile" ? "ProfilePage"
     : collectionSections.has(section || "") || section?.startsWith("dx/") ? "CollectionPage" : "WebPage";
 }
-/** @param {{showRightSidebar: boolean, showReference: boolean, headingCount: number, chapterCount: number}} page */
-export function rightSidebarPolicy({ showRightSidebar, showReference, headingCount, chapterCount }) {
-  const hasPageToc = !!chapterCount || headingCount > 0;
-  return { hasPageToc, referenceSidebar: showRightSidebar && hasPageToc };
-}

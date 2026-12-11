@@ -105,7 +105,7 @@ const bookNavigation = series.length
 <Site
   title={d.title}
   seoTitle={d.seo_title}
-  showRightSidebar={d.layer !== "reference"}
+  toc={d.layer === "reference" ? "never" : "auto"}
   summary={d.summary}
   canonical={d.canonical}
   ogType="article"

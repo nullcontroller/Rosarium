@@ -64,7 +64,7 @@ assert.equal(page('')('main .growth-entry').length,0,'Home must not contain full
 assert.equal(page('')('main [data-content-id]').length,3,'Home limits representative content');
 assert.equal(page('')('main [data-content-id][data-lifecycle="obsolete"]').length,0,'Home representatives must be current');
 assert(!fs.existsSync(path.join(root,'cases/design-studies/index.html')),'Abolished virtual index remains');
-assert.equal(page('cases/customer-support-ai-dx')('.book-toc .page-toc-panel > ol > li').length,12,'Retain 11 real-work chapters plus introduction');
+assert.equal(page('cases/customer-support-ai-dx')('main details.book-toc-mobile:not([data-page-heading-toc]) > ol > li').length,12,'Retain 11 real-work chapters plus introduction');
 for(const file of walk(root).filter(f=>f.endsWith('.html')&&!f.endsWith('google57af630fc0ce16af.html'))){const $=load(fs.readFileSync(file,'utf8'));if($('meta[http-equiv=refresh]').length)continue;assert.equal($('h1').length,1,file);assert.equal($('header.masthead > a.brand').length,1,file);assert.equal($('.katex-error,adf-directive').length,0,file);assert.equal($('.header-primary').length,1,file);assert.equal($('.global-search').length,1,file);assert.equal($('#theme').length,1,file);}
 console.log(`Portfolio acceptance: ${sources.length} retained sources, role indexes, Career evidence, chapters and shared UI verified.`);
 

@@ -5,10 +5,11 @@ import PageHeader from "../components/PageHeader.astro";
 import ContentLink from "../components/ContentLink.astro";
 import { publishedEntry } from "../lib/site";
 const all = await getCollection("pages", publishedEntry);
+const summary = "立林裕太朗の考えと実践を紹介します。要件整理、既存システムの調査・改善、AIの業務適用と品質保証に取り組んできました。";
 const representatives = ["cases/customer-support-ai-dx", "cases/asset-management-app-a-architecture", "essays/it-strategy-and-not-building"].flatMap(id => all.filter(entry => entry.id === id && entry.data.lifecycle === "active"));
 ---
-<Site title="Home" section="" toc="never">
-  <PageHeader title="Rosarium" summary="業務の課題を理解し、要求から設計・実装・評価へつなぐ。立林裕太朗の考えと実践を紹介する技術ポートフォリオです。" />
+<Site title="Home" section="" toc="never" summary={summary}>
+  <PageHeader title="Rosarium" summary={summary} />
   <section aria-labelledby="home-profile">
     <h2 id="home-profile">私の考えと、取り組む仕事</h2>
     <div class="document-list">
@@ -25,6 +26,7 @@ const representatives = ["cases/customer-support-ai-dx", "cases/asset-management
         <p>一つのシステムに継続して関わり、要件・方式・実装・評価・運用をつなぐ技術専門職を志向しています。</p>
       </section>
     </div>
+    <p>経歴・資格・専門性と今後の志向は<a href="/career/">著者について</a>で紹介します。</p>
   </section>
   <section aria-labelledby="home-evidence">
     <h2 id="home-evidence">代表的な実践と設計判断</h2>

@@ -1,23 +1,23 @@
 ---
 import Site from "../layouts/Site.astro";
 import PageHeader from "../components/PageHeader.astro";
-const summary = "Rosariumは、著者の考え、実践能力、今後取り組みたい仕事を伝える技術ポートフォリオです。公開する内容の選び方と品質への考え方を紹介します。";
+const summary = "Rosariumという薔薇園の名前と世界観、コンテンツを選び、手入れする運営思想、公開する情報への責任と品質方針を紹介します。";
 ---
 <Site title="Rosariumとは" section="about" summary={summary}>
   <PageHeader title="Rosariumとは" summary={summary} />
   <article class="prose">
     <section class="information-panel">
-      <h2>この庭を公開する目的</h2>
-      <p>著者が何を考え、何ができ、どのような仕事に取り組みたいかを伝えるためのポートフォリオです。実際の経験、要求分析、設計判断とその根拠から専門性を確認できる場を目指しています。</p>
+      <h2 id="toc-この庭を公開する目的">Rosariumという薔薇園</h2>
+      <p>Rosariumは薔薇園を意味します。コンテンツを選び、必要な手入れを続ける庭として、このサイトを運営しています。</p>
     </section>
     <section class="information-panel">
       <h2>薔薇園として、選び、手入れする</h2>
-      <p>Rosariumは薔薇園を意味します。記事を増やし続けるより、一つひとつの内容を選び、必要な手入れを続ける庭として運営します。学習範囲は広く、公開範囲は厳選し、掲載内容は深く。著者の実践や判断を伝える価値と、品質を維持できる範囲を重視します。</p>
+      <p>記事を増やし続けるより、一つひとつの掲載価値と、品質を維持できる範囲を重視します。学習範囲は広く、公開範囲は厳選し、掲載内容は深く。実践や判断を伝える内容を選び、誤りや変化に応じて手入れを続けます。</p>
     </section>
     <section class="information-panel">
       <h2>公開品質と読み方</h2>
       <p>本人の担当と他者・AIの役割、実績と将来の志向、期待効果と実測成果を区別します。事例では判断の根拠と検証範囲、論考では主張と適用条件を示します。</p>
-      <p>著者自身の情報は<a href="/career/">著者について</a>、正式な公開変更は<a href="/garden-notes/">Garden Notes</a>で確認できます。</p>
+      <p>著者の概要と代表実績は<a href="/">庭</a>、詳しい経歴・専門性・今後の志向は<a href="/career/">著者について</a>、正式な公開変更は<a href="/garden-notes/">Garden Notes</a>で確認できます。</p>
     </section>
   </article>
 </Site>

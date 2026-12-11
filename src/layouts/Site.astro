@@ -25,8 +25,7 @@ import { dxCategories } from "../lib/dx";
 const headerNavigation = ["", "career", "projects", "cases", "essays"].map((path) => navigationItemForPath(path)!);
 const retiredNavigation = { path: "about", title: "公開方針" };
 import NavIcon from "../components/NavIcon.astro";
-import RightSidebarControls from "../components/RightSidebarControls.astro";
-import { pageEntityType, rightSidebarPolicy } from "../lib/layout-policy.mjs";
+import { pageEntityType } from "../lib/layout-policy.mjs";
 import { pageContents, pageOpening } from "../lib/page-contents.mjs";
 import GlobalSearch from "../components/GlobalSearch.astro";
 import GoogleAnalytics from "../components/GoogleAnalytics.astro";
@@ -54,11 +53,6 @@ interface Props {
     tocLabel?: string;
     items: { title: string; href: string; current: boolean }[];
   };
-  showRightSidebar?: boolean;
-  showReference?: boolean;
-  rightSidebarCollapsible?: boolean;
-  rightSidebarInitiallyClosed?: boolean;
-  mobilePageToc?: boolean;
   expandPageToc?: boolean;
   pageTocDepth?: number;
   toc?: "auto" | "never" | "always";
@@ -80,15 +74,11 @@ const {
   lastUpdated,
   showLastUpdated = true,
   bookNavigation,
-  showRightSidebar = true,
-  showReference = false,
-  rightSidebarCollapsible = true,
-  rightSidebarInitiallyClosed = false,
   toc = "auto",
   expandPageToc = false,
   pageTocDepth = 3,
 } = Astro.props;
-const contents = pageContents(await Astro.slots.render("default"), { headings, mode: showRightSidebar ? toc : "never", includeEntries: pageEntityType({ ogType, section }) === "CollectionPage" });
+const contents = pageContents(await Astro.slots.render("default"), { headings, mode: toc, includeEntries: pageEntityType({ ogType, section }) === "CollectionPage" });
 const pageHeadings = contents.headings;
 const opening = pageOpening(contents.html, pageHeadings, bookNavigation, { expanded: expandPageToc, mobileDepth: pageTocDepth });
 const breadcrumbEntries = await getCollection("pages", entry => publishedEntry(entry) || isDraftPreview(entry, process.env.ROSARIUM_DRAFT_PREVIEW));
@@ -108,9 +98,6 @@ const breadcrumbs = buildBreadcrumbs({
   primaryPath: entryPrimaryPath,
   archiveGroup: getArchiveGroup,
   designStudyIds: [],
-});
-const { hasPageToc, referenceSidebar } = rightSidebarPolicy({
-  showRightSidebar, showReference, headingCount: pageHeadings.length, chapterCount: bookNavigation?.items.length ?? 0,
 });
 const effectiveLastUpdated =
   lastUpdated ?? staticLastUpdatedForPath(Astro.url.pathname);
@@ -313,10 +300,6 @@ const bingVerification = import.meta.env.PUBLIC_BING_SITE_VERIFICATION;
       class:list={[
         "shell",
         "global-frame",
-        !showRightSidebar && section !== "" && "standalone-reading",
-        referenceSidebar && "has-toc",
-        referenceSidebar && rightSidebarInitiallyClosed && "right-sidebar-collapsed",
-        referenceSidebar && bookNavigation && "has-book-toc",
       ]}
     >
         <aside class="sidebar" aria-label="主要ナビゲーション">
@@ -384,7 +367,7 @@ const bingVerification = import.meta.env.PUBLIC_BING_SITE_VERIFICATION;
         id="main"
         tabindex="-1"
         data-pagefind-ignore={!internalSearch ? true : undefined}
-        data-toc-policy={showRightSidebar ? toc : "never"}
+        data-toc-policy={toc}
         data-toc-reason={contents.reason}
       >
         <div class="page-prelude">
@@ -400,28 +383,8 @@ const bingVerification = import.meta.env.PUBLIC_BING_SITE_VERIFICATION;
         </div>
         <Fragment set:html={opening.html} />
       </main>
-      {referenceSidebar && (
-        <aside hidden={rightSidebarInitiallyClosed} data-initially-closed={String(rightSidebarInitiallyClosed)} data-collapsible={String(rightSidebarCollapsible)} id="right-sidebar" class:list={[bookNavigation ? "book-toc" : "toc", "reference-sidebar"]} aria-label="右補助パネル">
-          <div class="right-sidebar-toolbar">
-          <div class="reference-tabs" aria-label="目次">
-            {hasPageToc && <button id="page-toc-tab" type="button" aria-current="true" aria-controls="page-toc-panel">目次</button>}
-                      </div>
-          </div>
-          {hasPageToc && <div id="page-toc-panel" class="page-toc-panel" aria-label="目次">
-            {bookNavigation ? <>
-              <p class="book-toc-title">{bookNavigation.title}</p>
-              <ol>{bookNavigation.items.map((item) => <li class:list={[item.current && "current"]}><a href={item.href} aria-current={item.current ? "page" : undefined}>{item.title}</a></li>)}</ol>
-            </> : null}
-            {pageHeadings.length > 0 && <div data-page-heading-toc>
-              {bookNavigation && <p class="page-toc-caption">このページの見出し</p>}
-              <ol>{pageHeadings.map((h) => <li class:list={[h.depth === 3 && "sub"]}><a href={"#" + h.slug}>{h.text}</a></li>)}</ol>
-            </div>}
-          </div>}
-                            </aside>
-      )}
       </div>
     </div>
-    {referenceSidebar && <RightSidebarControls collapsible={rightSidebarCollapsible} initiallyClosed={rightSidebarInitiallyClosed} />}
 
     <footer class="site-footer">
       <p class="meta" data-pagefind-ignore>

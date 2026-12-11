@@ -1,16 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { pageEntityType, readingSections, rightSidebarPolicy } from "../src/lib/layout-policy.mjs";
-test("sidebar policy preserves chapter TOC, empty tabs and disabled-page behavior", () => {
-  for (const showRightSidebar of [false, true]) for (const showReference of [false, true]) {
-    for (const headingCount of [0, 1, 3]) for (const chapterCount of [0, 2]) {
-      const hasPageToc = chapterCount > 0 || headingCount > 0;
-      assert.deepEqual(rightSidebarPolicy({showRightSidebar, showReference, headingCount, chapterCount}), {
-        hasPageToc, referenceSidebar: showRightSidebar && hasPageToc,
-      });
-    }
-  }
-});
+import { pageEntityType, readingSections } from "../src/lib/layout-policy.mjs";
 test("SEO page types retain article/profile precedence and legacy collection aliases", () => {
   for (const section of [undefined, "", "ai", "dx/value-design", "books", "series", "career", "retired"]) {
     assert.equal(pageEntityType({ogType:"article",section}),"TechArticle");
