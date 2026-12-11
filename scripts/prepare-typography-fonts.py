@@ -4,6 +4,7 @@ Production builds need no Python or font service. Run after building retained co
 Requires authoring-only fonttools[woff]; no application dependency is added.
 """
 import argparse,base64,hashlib,io,json,re,copy
+from html import unescape
 from pathlib import Path
 from html.parser import HTMLParser
 from fontTools.ttLib import TTFont
@@ -46,7 +47,10 @@ for asset,svg in originals.items():
  # Replace only typography; preserve colour, labels, geometry and responsive variants.
  t=Text();t.feed(svg);chars=''.join(sorted(set(t.all+' ')));key=hashlib.sha256(chars.encode()).hexdigest()
  if key not in cache:cache[key]=font_bytes(sans,chars)
- data=cache[key];face='@font-face{font-family:"Noto Sans JP";font-style:normal;font-weight:400 600;font-display:swap;src:url(data:font/woff2;base64,'+base64.b64encode(data).decode()+') format("woff2")}';svg=re.sub(r'font-family="[^"]+"','font-family="Noto Sans JP, sans-serif"',svg);svg=re.sub(r'font-family:[^;}]+','font-family:"Noto Sans JP",sans-serif',svg)
+ data=cache[key];face='@font-face{font-family:"Noto Sans JP";font-style:normal;font-weight:400 600;font-display:swap;src:url(data:font/woff2;base64,'+base64.b64encode(data).decode()+') format("woff2")}';svg=re.sub(r'font-family="[^"]+"','font-family="Noto Sans JP, sans-serif"',svg)
+ # Decode XML entities inside style text before matching CSS declarations: the
+ # semicolon in &apos; is not a declaration separator.
+ svg=re.sub(r'(<style\b[^>]*>)([\s\S]*?)(</style>)',lambda m:m[1]+re.sub(r'font-family:[^;}]+','font-family:"Noto Sans JP",sans-serif',unescape(m[2]).replace(';Noto Sans JP\',sans-serif',''))+m[3],svg)
  svg=re.sub(r'font-weight="(?:650|700|800|900)"','font-weight="600"',svg);svg=re.sub(r'font-weight:(?:650|700|800|900)','font-weight:600',svg)
  svg=svg.replace('</svg>','<style data-typography-font="noto-sans-jp">'+face+'</style></svg>')
  Path('public'+asset).write_text(svg,encoding='utf8');embedded+=len(data)

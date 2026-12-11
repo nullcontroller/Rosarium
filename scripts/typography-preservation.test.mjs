@@ -13,5 +13,8 @@ test('Noto fonts are self-hosted WOFF2 with distributed OFL notices',()=>{
 });
 test('diagram typography preserves all text, colours and geometry',()=>{
  const audit=JSON.parse(fs.readFileSync('docs/visual-quality/typography-preservation.json'));assert.equal(audit.assets.length,124);
- for(const row of audit.assets){const svg=fs.readFileSync('public'+row.asset,'utf8');assert.equal(hash(structure(svg)),row.contentAndColourSha256,row.asset);assert.equal(hash(svg.replaceAll('\r\n','\n')),row.afterSha256,row.asset);const font=svg.match(/data:font\/woff2;base64,([A-Za-z0-9+/=]+)/)?.[1];assert(font,row.asset);assert.equal(Buffer.from(font,'base64').subarray(0,4).toString(),'wOF2');}
+ for(const row of audit.assets){const svg=fs.readFileSync('public'+row.asset,'utf8');assert.equal(hash(structure(svg)),row.contentAndColourSha256,row.asset);assert.equal(hash(svg.replaceAll('\r\n','\n')),row.afterSha256,row.asset);const font=svg.match(/data:font\/woff2;base64,([A-Za-z0-9+/=]+)/)?.[1];assert(font,row.asset);assert.equal(Buffer.from(font,'base64').subarray(0,4).toString(),'wOF2');
+  assert(!svg.includes(';Noto Sans JP&apos;,sans-serif'),row.asset+' must not contain an unterminated CSS string');
+  if(row.fontCssRepair){const original=svg.replace('font-family:"Noto Sans JP",sans-serif','font-family:"Noto Sans JP",sans-serif'+row.fontCssRepair.removed).replaceAll('\r\n','\n');assert.equal(hash(original),row.fontCssRepair.beforeSha256,'Repair changes only the exact malformed font suffix');assert.equal(hash(structure(original)),row.fontCssRepair.beforeStructureSha256);}
+ }
 });

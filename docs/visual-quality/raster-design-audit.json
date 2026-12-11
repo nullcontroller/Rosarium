@@ -1,0 +1,56 @@
+[
+  {
+    "asset": "/assets/personal-asset-dx/portfolio-01-spreadsheet.webp",
+    "beforeBytes": 140388,
+    "afterBytes": 118162,
+    "beforeSha256": "cf98877743eef0501405b633e2caeec7f3dca3d029f967883e83443e8e9669a4",
+    "afterSha256": "1cafc6240726b04c6fdebefbcf345caec1a4b39d919291257bd1c5150f568bef",
+    "review": "All Japanese labels, values, signs and relationships visually compared; no content changes found",
+    "editableOriginal": false
+  },
+  {
+    "asset": "/assets/personal-asset-dx/portfolio-02-assets.webp",
+    "beforeBytes": 145532,
+    "afterBytes": 121798,
+    "beforeSha256": "90ca2be7eba5bc027f64fece9fdaae85316604e9ada52ca8fff792dff61b53ce",
+    "afterSha256": "938cab768b6d32ac94880c7e1c560ce6f421c64a639e05858ad7e97841f047ad",
+    "review": "All Japanese labels, values, signs and relationships visually compared; no content changes found",
+    "editableOriginal": false
+  },
+  {
+    "asset": "/assets/personal-asset-dx/portfolio-03-cash.webp",
+    "beforeBytes": 139244,
+    "afterBytes": 123950,
+    "beforeSha256": "d05e2a3773b048b9669f89c29d2a1c1a8626f6eb0a58a3584309039d5e4d52f3",
+    "afterSha256": "7734b378669183fbaccedb4c976050f8358c0a5c629da54c943230713f39ecdd",
+    "review": "All Japanese labels, values, signs and relationships visually compared; no content changes found",
+    "editableOriginal": false
+  },
+  {
+    "asset": "/assets/personal-asset-dx/portfolio-04-crash.webp",
+    "beforeBytes": 166646,
+    "afterBytes": 150532,
+    "beforeSha256": "6abb64dc247c53768e1c89d90e5d09556ca23c4dc9bd466c75dec1fb602a7a6a",
+    "afterSha256": "89d7ac4703b3666b9fb0bac9bdc0fbd0256e3f21ac286547dda43aabd8b503d1",
+    "review": "All Japanese labels, values, signs and relationships visually compared; no content changes found",
+    "editableOriginal": false
+  },
+  {
+    "asset": "/assets/personal-asset-dx/portfolio-05-markdown.webp",
+    "beforeBytes": 140900,
+    "afterBytes": 126868,
+    "beforeSha256": "3f21f4e7643d367a1e983a665dce21cf58600bfdf11017b7a56b5168f707785b",
+    "afterSha256": "1566800e068b50f5a016b6ee685ae39578afb0fb04585a5175f68f004bb24c94",
+    "review": "All Japanese labels, values, signs and relationships visually compared; no content changes found",
+    "editableOriginal": false
+  },
+  {
+    "asset": "/assets/personal-asset-dx/portfolio-06-responsibilities.webp",
+    "beforeBytes": 121524,
+    "afterBytes": 101866,
+    "beforeSha256": "9a098ada356c46d6d18cc4dfa8d65ccea4515cc5a9689e185d57f2925a72287b",
+    "afterSha256": "92b73bce49f5f16a9841220650537626db93930bba5217a560a9439b7aac3ba0",
+    "review": "All Japanese labels, values, signs and relationships visually compared; no content changes found",
+    "editableOriginal": false
+  }
+]

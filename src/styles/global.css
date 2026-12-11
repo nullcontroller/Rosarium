@@ -2584,7 +2584,8 @@ a.sitemap-entry:hover { text-decoration:underline; text-decoration-thickness:.12
 .career-case,
 .document-list > .content-entry {
   min-width: 0;
-  padding: clamp(1rem, 2.2vw, 1.6rem);
+  --panel-padding: clamp(1rem, 2.2vw, 1.6rem);
+  padding: var(--panel-padding);
   border: 1px solid var(--line);
   border-radius: .35rem;
   background: var(--elevated-surface);
@@ -2593,7 +2594,7 @@ a.sitemap-entry:hover { text-decoration:underline; text-decoration-thickness:.12
 .information-panel > :first-child { margin-top: 0; }
 .information-panel > :last-child { margin-bottom: 0; }
 .information-panel > h2 { margin-block: 0 .75rem; }
-.content-frame :is(h1,h2,h3,h4),.nav-group-title,.content-title { text-align: center; }
+.nav-group-title { text-align: center; }
 .document-list { display: grid; gap: 1.25rem; margin-block: 1.5rem; }
 .information-panel .document-list { gap: 0; margin-block: .75rem 0; }
 .information-panel .document-list > .content-entry {
@@ -2613,7 +2614,7 @@ a.sitemap-entry:hover { text-decoration:underline; text-decoration-thickness:.12
 
 /* Shared navigation hierarchy uses one set of visual groups on both surfaces. */
 .nav-group + .nav-group { margin-top:1rem; padding-top:.75rem; border-top:1px solid var(--line); }
-.nav-group-title { color:var(--category-accent); font-size: var(--text-caption); font-weight: var(--weight-semibold); letter-spacing:.035em; line-height: var(--leading-ui); margin:0 0 .35rem; }
+.nav-group-title { color:var(--brand-ink); background:var(--brand-surface); padding:.45rem .2rem; border-radius:.2rem; font-size: var(--text-caption); font-weight: var(--weight-semibold); letter-spacing:.035em; line-height: var(--leading-ui); margin:0 0 .35rem; }
 .nav-group[data-nav-group="history"] { margin-top:2.25rem; padding-top:1rem; }
 .masthead a.sitemap-header-tool { color:var(--brand-ink); }
 .masthead .brand:focus-visible, .header-primary-group > a:focus-visible { outline-color:var(--brand-gold); }
@@ -2649,7 +2650,7 @@ body .shell.global-frame { display:grid; grid-template-columns:var(--left-rail-w
 }
 @media (max-width:600px) {
   .content-frame > main { padding:.65rem; }
-  .information-panel, .career-case, .document-list > .content-entry { padding:.75rem; }
+  .information-panel, .career-case, .document-list > .content-entry { --panel-padding:.75rem; padding:var(--panel-padding); }
   .document-list > .icon-entry { grid-template-columns:minmax(0,1fr); }
   .document-list > .icon-entry > .icon { display:none; }
 }
@@ -2660,3 +2661,29 @@ h3, h4 { font-family: var(--font-body); font-weight: var(--weight-semibold); }
 small, .meta, .document-footer, .site-footer, figcaption, .figure-note { font-size: var(--text-caption); }
 .header-primary { font-size: var(--text-menu); font-weight: var(--weight-medium); }
 .document-list :is(h2,h3,h4), .content-title, .document-list > .information-panel h3 { font-family: var(--font-body); font-size: var(--text-card); font-weight: var(--weight-semibold); line-height: var(--leading-ui); }
+
+/* Heading roles: page title, section divider, rose panel band, lower-level marker. */
+.page-heading h1 { color:var(--ink); }
+.content-frame h2 { border-bottom:2px solid var(--line); padding-bottom:.5rem; }
+.content-frame :is(h3,h4):not(.content-title) { color:var(--accent); border-inline-start:3px solid var(--line); padding-inline:.65rem; }
+.content-frame .information-panel > :is(h2,h3,h4),
+.content-frame .career-case > :is(h2,h3,h4) {
+  color:var(--bg);
+  background:var(--accent);
+  border:0;
+  border-bottom:1px solid var(--line);
+  margin:0 calc(-1 * var(--panel-padding)) .85rem;
+  padding:.65rem var(--panel-padding);
+  text-align:left;
+}
+.information-panel > :is(h2,h3,h4):first-child,
+.career-case > :is(h2,h3,h4):first-child { margin-top:calc(-1 * var(--panel-padding)); border-radius:.25rem .25rem 0 0; }
+.information-panel > :is(h2,h3,h4) a,
+.career-case > :is(h2,h3,h4) a { color:inherit; }
+body:not(.reading-page) .information-panel > :is(h2,h3,h4),
+body:not(.reading-page) .career-case > :is(h2,h3,h4),
+.content-frame [data-case-contents] > h2 { text-align:center; }
+.reading-page .content-frame :is(h1,h2,h3,h4,h5,h6),
+.content-title { text-align:left; }
+.reading-page .content-frame [data-case-contents] > h2 { text-align:center; }
+[data-case-contents="chapters"] > ol { list-style:none; padding-inline-start:1.25rem; }

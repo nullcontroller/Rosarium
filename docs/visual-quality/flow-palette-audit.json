@@ -438,10 +438,11 @@
   {
     "asset": "/diagrams/investigation/variable-management-light.svg",
     "beforeSha256": "61e5720671a38f70982a400e5d7ad47cbbdb7c28e2c2c0ae6453832f89fc70e3",
-    "afterSha256": "c1cf6dd98fd3bc58e6d842d719109e52464cd4fe92895622af7bbb0a4f383f7e",
-    "nonColourSha256": "809e8bd6e24988b444cd2e46e58bd9affb5f1857430e7d896cd97d1d824843b6",
+    "afterSha256": "497eea78a57fab44871cdc6c05e99e434761858c54dba992ef4c74dc4ad3e1a8",
+    "nonColourSha256": "e44818d498bf87f18cb91889e784ea25026f5571ad24b0d45a69af8f245082f6",
     "labelsAndGeometryPreserved": true,
-    "beforeTypographySha256": "c3cc1f41cd8573deddc19d0e6d2f493da6571fb6fe900ae1c3c4dbbdb93c1155"
+    "beforeTypographySha256": "c3cc1f41cd8573deddc19d0e6d2f493da6571fb6fe900ae1c3c4dbbdb93c1155",
+    "beforeFontCssRepairSha256": "c1cf6dd98fd3bc58e6d842d719109e52464cd4fe92895622af7bbb0a4f383f7e"
   },
   {
     "asset": "/diagrams/editorial/native--investigation--variable-management-light.svg",
@@ -454,10 +455,11 @@
   {
     "asset": "/diagrams/investigation/variable-management-dark.svg",
     "beforeSha256": "d3439b7ddd379cd5ba85d7a656250b885fef500bbb3e60bd7b2e240eb65b6716",
-    "afterSha256": "53ff7d42a413a537ac702e794ba015f4761420e21ee4689e5d9e44b71ed5a869",
-    "nonColourSha256": "809e8bd6e24988b444cd2e46e58bd9affb5f1857430e7d896cd97d1d824843b6",
+    "afterSha256": "2dd906f0065501022f463fbc7386a65169b1ada1586ce36079932a599421504e",
+    "nonColourSha256": "e44818d498bf87f18cb91889e784ea25026f5571ad24b0d45a69af8f245082f6",
     "labelsAndGeometryPreserved": true,
-    "beforeTypographySha256": "a9afcf3493688c24d07a253c27c69d4e81163674ef9400ed58269b6c837af58b"
+    "beforeTypographySha256": "a9afcf3493688c24d07a253c27c69d4e81163674ef9400ed58269b6c837af58b",
+    "beforeFontCssRepairSha256": "53ff7d42a413a537ac702e794ba015f4761420e21ee4689e5d9e44b71ed5a869"
   },
   {
     "asset": "/diagrams/editorial/native--investigation--variable-management-dark.svg",

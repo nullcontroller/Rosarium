@@ -54,6 +54,7 @@ interface Props {
     items: { title: string; href: string; current: boolean }[];
   };
   expandPageToc?: boolean;
+  caseOverview?: boolean;
   pageTocDepth?: number;
   toc?: "auto" | "never" | "always";
 }
@@ -76,11 +77,12 @@ const {
   bookNavigation,
   toc = "auto",
   expandPageToc = false,
+  caseOverview = false,
   pageTocDepth = 3,
 } = Astro.props;
 const contents = pageContents(await Astro.slots.render("default"), { headings, mode: toc, includeEntries: pageEntityType({ ogType, section }) === "CollectionPage" });
 const pageHeadings = contents.headings;
-const opening = pageOpening(contents.html, pageHeadings, bookNavigation, { expanded: expandPageToc, mobileDepth: pageTocDepth });
+const opening = pageOpening(contents.html, pageHeadings, bookNavigation, { expanded: expandPageToc, mobileDepth: pageTocDepth, caseOverview });
 const breadcrumbEntries = await getCollection("pages", entry => publishedEntry(entry) || isDraftPreview(entry, process.env.ROSARIUM_DRAFT_PREVIEW));
 const breadcrumbLabels = Object.fromEntries([
   ...sections.map(([path, title]) => [path, title]),

@@ -3,6 +3,20 @@ import assert from "node:assert/strict";
 import { load } from "cheerio";
 import { pageContents, pageOpening } from "../src/lib/page-contents.mjs";
 
+test('case covers show real chapters once, after the abstract, without a collapsed duplicate',()=>{
+ const source='<header class="document-header"><h1>Case</h1><p>Summary</p></header><div class="prose" data-section-panels="opening"><h2 id="abstract">要旨</h2><p>Keep exact prose.</p><h2 id="chapters">全2章の構成</h2><ol><li><a href="/one/">One</a></li><li><a href="/two/">Two</a></li></ol></div>';
+ const nav={items:[{title:'全体構成',href:'/case/',current:true},{title:'01. One',href:'/one/'},{title:'02. Two',href:'/two/'}]};
+ const $=load(pageOpening(source,[{depth:2,slug:'abstract',text:'要旨'}],nav,{caseOverview:true}).html);
+ assert.equal($('[data-case-contents] > h2').text(),'全2章の構成');assert.equal($('[data-case-contents] h2').attr('id'),'chapters');
+ assert.deepEqual($('[data-case-contents] a').map((_,e)=>$(e).attr('href')).get(),['/one/','/two/']);assert.equal($('details').length,0);assert.equal($('[data-case-contents]').parents('.information-panel').length,0);assert.equal($('p').last().text(),'Keep exact prose.');
+});
+test('single-page case contents use existing section anchors and keep body text',()=>{
+ const source='<header class="document-header"><h1>Case</h1><p>Summary</p></header><h2 id="scope">Scope</h2><p>Exact content</p><h2 id="result">Result</h2>';
+ const headings=[{depth:2,slug:'scope',text:'Scope'},{depth:2,slug:'result',text:'Result'}];
+ const $=load(pageOpening(source,headings,undefined,{caseOverview:true}).html);
+ assert.equal($('[data-case-contents] h2').text(),'事例の構成');assert.deepEqual($('[data-case-contents] a').map((_,e)=>$(e).attr('href')).get(),['#scope','#result']);assert.equal($('.document-header').next().attr('data-case-contents'),'');assert.equal($('p').last().text(),'Exact content');assert.equal($('details').length,0);
+});
+
 test("entrance panels preserve content, anchors and controls without nested result cards", () => {
   const source='<h1>Case</h1><div class="prose" data-section-panels="all"><p>Opening</p><h2 id="role">Role</h2>Plain scope <p>My scope</p><button data-check>Check</button><h2 id="results">Results</h2><div class="career-case-grid"><section class="career-case"><h3>Evidence</h3><p>Observed</p></section></div><h2 id="future">Future</h2><p>Aspiration</p></div>';
   const contents=pageContents(source);

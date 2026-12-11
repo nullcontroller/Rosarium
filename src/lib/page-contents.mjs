@@ -72,13 +72,13 @@ export function pageContents(html, { headings = [], mode = "auto", includeEntrie
 }
 
 /** Place shared reading controls after the title; metadata occupies one prelude. */
-export function pageOpening(html, headings = [], bookNavigation, { expanded = false, mobileDepth = 3 } = {}) {
+export function pageOpening(html, headings = [], bookNavigation, { expanded = false, mobileDepth = 3, caseOverview = false } = {}) {
   const $ = load(html, {}, false);
   const breadcrumb = $(".breadcrumb").first();
   const breadcrumbHtml = breadcrumb.length ? $.html(breadcrumb) : "";
   breadcrumb.remove();
   const controls = [];
-  if (bookNavigation?.items.length) {
+  if (!caseOverview && bookNavigation?.items.length) {
     const detail = $('<details class="book-toc-mobile"><summary></summary><ol></ol></details>');
     detail.find('summary').text(bookNavigation.tocLabel ?? ('このBookの目次（全' + bookNavigation.chapterCount + '章）'));
     for (const item of bookNavigation.items) {
@@ -90,7 +90,7 @@ export function pageOpening(html, headings = [], bookNavigation, { expanded = fa
     controls.push(detail);
   }
   const mobileHeadings = headings.filter(heading => heading.depth <= mobileDepth && heading.text.trim() && $("[id]").toArray().some(node => $(node).attr("id") === heading.slug));
-  if (mobileHeadings.length) {
+  if (!caseOverview && mobileHeadings.length) {
     const detail = $('<details class="book-toc-mobile" data-page-heading-toc><summary></summary><ol></ol></details>');
     detail.attr("data-page-toc-depth", String(mobileDepth));
     detail.find('summary').text(`目次（${mobileHeadings.length}項目）`);
@@ -105,6 +105,26 @@ export function pageOpening(html, headings = [], bookNavigation, { expanded = fa
     introduction.after(metadata);
   }
   const opening = introduction.length ? introduction : $('.page-heading,.document-header,.hero,.document-title-row').first();
+  if (caseOverview) {
+    const chapters = bookNavigation?.items.filter(item => !item.current) ?? [];
+    const existing = $('h2').filter((_, node) => /^全\d+章の構成$/.test($(node).text().trim())).first();
+    const frame = $('<section class="information-panel" data-case-contents><h2></h2><ol></ol></section>');
+    if (chapters.length) frame.attr('data-case-contents','chapters');
+    const title = frame.find('h2').text(chapters.length ? `全${chapters.length}章の構成` : '事例の構成');
+    if (existing.attr('id')) title.attr('id', existing.attr('id'));
+    const items = chapters.length ? chapters : mobileHeadings.filter(heading => heading.depth === 2 && heading.slug !== title.attr('id')).map(heading => ({title:heading.text, href:'#' + heading.slug}));
+    for (const item of items) frame.find('ol').append($('<li></li>').append($('<a></a>').attr('href',item.href).text(item.title)));
+    // Replace only the existing chapter index in rendered HTML; source prose and old anchors stay intact.
+    if (existing.length) { existing.next('ol').remove(); existing.replaceWith(frame); }
+    else {
+      const abstract = $('h2').filter((_, node) => /^(要旨|概要|事例の概要|開発概要)$/.test($(node).text().trim())).first();
+      if (abstract.length) {
+        const nextSection = abstract.nextAll('h2').first();
+        if (nextSection.length) nextSection.before(frame); else abstract.parent().append(frame);
+      } else if ($('.document-header,.page-heading,.hero,.document-title-row').length) $('.document-header,.page-heading,.hero,.document-title-row').first().after(frame);
+      else $('h1').first().after(frame);
+    }
+  }
   if (opening.length) opening.after(...controls);
   else if (controls.length) $('h1').first().after(...controls);
   // Opt in only at portfolio entrances. Wrap already-rendered semantic groups,
@@ -115,7 +135,7 @@ export function pageOpening(html, headings = [], bookNavigation, { expanded = fa
     for (const headingNode of host.attr('data-section-panels') === 'all' ? sections : sections.slice(0, 2)) {
       const heading = $(headingNode);
       const siblings = [];
-      for (let next = headingNode.nextSibling; next && !(next.type === 'tag' && next.name === 'h2'); next = next.nextSibling) siblings.push(next);
+      for (let next = headingNode.nextSibling; next && !(next.type === 'tag' && (next.name === 'h2' || next.attribs?.['data-case-contents'] !== undefined)); next = next.nextSibling) siblings.push(next);
       const following = $(siblings);
       if (!following.length || following.is('.career-case-grid') || following.find('.career-case-grid').length) continue;
       const panel = $('<section class="information-panel"></section>');

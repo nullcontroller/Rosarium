@@ -117,9 +117,14 @@
     {
       "asset": "/diagrams/investigation/variable-management-light.svg",
       "beforeSha256": "c3cc1f41cd8573deddc19d0e6d2f493da6571fb6fe900ae1c3c4dbbdb93c1155",
-      "afterSha256": "c1cf6dd98fd3bc58e6d842d719109e52464cd4fe92895622af7bbb0a4f383f7e",
-      "contentAndColourSha256": "ed2a50f47c3ebce51c497fa4e9c3dd613cf79a054d7d03f5d29664f223c4111a",
-      "bytes": 38507
+      "afterSha256": "497eea78a57fab44871cdc6c05e99e434761858c54dba992ef4c74dc4ad3e1a8",
+      "contentAndColourSha256": "0dd7768e9afd72fb7e8d4d5d902d1ec0126c91c5c3d1b562246b98bd2ae45587",
+      "bytes": 38477,
+      "fontCssRepair": {
+        "beforeSha256": "c1cf6dd98fd3bc58e6d842d719109e52464cd4fe92895622af7bbb0a4f383f7e",
+        "beforeStructureSha256": "ed2a50f47c3ebce51c497fa4e9c3dd613cf79a054d7d03f5d29664f223c4111a",
+        "removed": ";Noto Sans JP&apos;,sans-serif"
+      }
     },
     {
       "asset": "/diagrams/editorial/native--investigation--variable-management-light.svg",
@@ -131,9 +136,14 @@
     {
       "asset": "/diagrams/investigation/variable-management-dark.svg",
       "beforeSha256": "a9afcf3493688c24d07a253c27c69d4e81163674ef9400ed58269b6c837af58b",
-      "afterSha256": "53ff7d42a413a537ac702e794ba015f4761420e21ee4689e5d9e44b71ed5a869",
-      "contentAndColourSha256": "ba0557515083c8800688ca3fc0a51fbf8b5135f226bb3fbd414923296cb33866",
-      "bytes": 38507
+      "afterSha256": "2dd906f0065501022f463fbc7386a65169b1ada1586ce36079932a599421504e",
+      "contentAndColourSha256": "fae75f530ff35cd6e77f8d8db8f7c2dd32af18a9cc74078d95240d7b86b85b52",
+      "bytes": 38477,
+      "fontCssRepair": {
+        "beforeSha256": "53ff7d42a413a537ac702e794ba015f4761420e21ee4689e5d9e44b71ed5a869",
+        "beforeStructureSha256": "ba0557515083c8800688ca3fc0a51fbf8b5135f226bb3fbd414923296cb33866",
+        "removed": ";Noto Sans JP&apos;,sans-serif"
+      }
     },
     {
       "asset": "/diagrams/editorial/native--investigation--variable-management-dark.svg",

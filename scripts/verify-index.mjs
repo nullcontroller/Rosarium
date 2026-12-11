@@ -12,6 +12,18 @@ const walk=d=>fs.readdirSync(d,{withFileTypes:true}).flatMap(e=>e.isDirectory()?
 const page=id=>load(fs.readFileSync(path.join(root,id,'index.html'),'utf8'));
 const sources=walk('src/content').filter(f=>f.endsWith('.md')).map(f=>({id:path.relative('src/content',f).replaceAll('\\','/').replace(/\.md$/,''),data:YAML.parse(fs.readFileSync(f,'utf8').match(/^---\r?\n([\s\S]*?)\r?\n---/)[1])}));
 const active=sources.filter(e=>e.data.public!==false&&['published','stable'].includes(e.data.status)&&(e.data.lifecycle??'active')==='active'&&!compatibilityFor(e.id));
+const caseContentsAudit=[];
+for(const entry of sources.filter(e=>e.data.public!==false&&['published','stable'].includes(e.data.status)&&!compatibilityFor(e.id)&&(!e.data.series||e.data.order===0)&&(e.id.startsWith('cases/')||e.id==='software-engineering/engineering-judgment-in-ai-code-review'))){
+ const $=page(entry.id),frame=$('main [data-case-contents]');
+ assert.equal(frame.length,1,entry.id+': one always-visible case structure');
+ assert.equal(frame.closest('details').length,0);assert.equal($('main details.book-toc-mobile').length,0,entry.id+': no duplicate contents');
+ const chapters=sources.filter(e=>e.data.series&&e.data.series===entry.data.series&&(e.data.order??0)>0&&e.data.public!==false&&e.data.lifecycle!=='retired'&&!compatibilityFor(e.id)&&['published','stable'].includes(e.data.status)).sort((a,b)=>a.data.order-b.data.order);
+ if(chapters.length){assert.equal(frame.find('h2').text(),`全${chapters.length}章の構成`);assert.deepEqual(frame.find('a').map((_,a)=>$(a).attr('href')).get(),chapters.map(e=>'/'+e.id+'/'));assert.deepEqual(frame.find('a').map((_,a)=>$(a).text()).get(),chapters.map(e=>e.data.title));}
+ else {assert.equal(frame.find('h2').text(),'事例の構成');assert(frame.find('a').length,entry.id);for(const a of frame.find('a').toArray()){const href=$(a).attr('href');assert(href.startsWith('#'));const target=$('[id]').filter((_,e)=>$(e).attr('id')===decodeURIComponent(href.slice(1)));assert.equal(target.length,1);assert.equal($(a).text(),target.text());}}
+ caseContentsAudit.push({id:entry.id,title:entry.data.title,chapters:chapters.length,items:frame.find('a').length,result:'pass'});
+}
+if(process.env.ROSARIUM_CASE_CONTENTS_AUDIT)fs.writeFileSync(process.env.ROSARIUM_CASE_CONTENTS_AUDIT,JSON.stringify(caseContentsAudit,null,2));
+console.log(`Case contents: all ${caseContentsAudit.length} published case entrances verified`);
 const sitemap=fs.readFileSync(path.join(root,'sitemap.xml'),'utf8');
 for(const entry of sources){
  if(entry.data.public===false||entry.data.status==='draft')continue;
@@ -64,7 +76,7 @@ assert.equal(page('')('main .growth-entry').length,0,'Home must not contain full
 assert.equal(page('')('main [data-content-id]').length,3,'Home limits representative content');
 assert.equal(page('')('main [data-content-id][data-lifecycle="obsolete"]').length,0,'Home representatives must be current');
 assert(!fs.existsSync(path.join(root,'cases/design-studies/index.html')),'Abolished virtual index remains');
-assert.equal(page('cases/customer-support-ai-dx')('main details.book-toc-mobile:not([data-page-heading-toc]) > ol > li').length,12,'Retain 11 real-work chapters plus introduction');
+assert.equal(page('cases/customer-support-ai-dx')('main [data-case-contents] > ol > li').length,11,'Show all 11 real-work chapters without a self-link');
 for(const file of walk(root).filter(f=>f.endsWith('.html')&&!f.endsWith('google57af630fc0ce16af.html'))){const $=load(fs.readFileSync(file,'utf8'));if($('meta[http-equiv=refresh]').length)continue;assert.equal($('h1').length,1,file);assert.equal($('header.masthead > a.brand').length,1,file);assert.equal($('.katex-error,adf-directive').length,0,file);assert.equal($('.header-primary').length,1,file);assert.equal($('.global-search').length,1,file);assert.equal($('#theme').length,1,file);}
 console.log(`Portfolio acceptance: ${sources.length} retained sources, role indexes, Career evidence, chapters and shared UI verified.`);
 

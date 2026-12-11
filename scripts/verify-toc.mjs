@@ -12,16 +12,16 @@ for (const file of walk("dist").filter((file) => file.endsWith(".html"))) {
   const $ = load(fs.readFileSync(file, "utf8"));
   if (!$("main").length) continue; // Verification token, not a reading page.
   const body = $("main").clone();
-  body.find("details.book-toc-mobile,nav,aside,[hidden],[aria-hidden='true'],[data-toc-exclude]").remove();
+  body.find("details.book-toc-mobile,[data-case-contents],nav,aside,[hidden],[aria-hidden='true'],[data-toc-exclude]").remove();
   const majorCount = body.find("h2").length;
-  const hasToc = $("main details.book-toc-mobile").length > 0;
+  const hasToc = $("main details.book-toc-mobile,main [data-case-contents]").length > 0;
   const policy = $("main").attr("data-toc-policy");
   const reason = $("main").attr("data-toc-reason");
-  const mobileTargets = $("main [data-page-heading-toc] a").map((_, node) => $(node).attr("href")).get();
+  const mobileTargets = $("main [data-page-heading-toc] a,main [data-case-contents] a[href^='#']").map((_, node) => $(node).attr("href")).get();
   const desktopTargets = mobileTargets;
   const mobileDepth=Number($("main details[data-page-heading-toc]").attr("data-page-toc-depth") ?? 3);
   assert([2,3].includes(mobileDepth),`Unsupported mobile TOC depth: ${file}`);
-  assert.equal($("main details[data-page-heading-toc]").length, mobileTargets.length ? 1 : 0, `Unique top contents: ${file}`);
+  assert.equal($("main [data-page-heading-toc],main [data-case-contents]").length, hasToc && mobileTargets.length ? 1 : $("main [data-case-contents]").length, `Unique top contents: ${file}`);
   for(const detail of $("main details.book-toc-mobile").toArray())assert($(detail).find('a[href]').length>0,`Empty mobile contents: ${file}`);
   if(file.replaceAll('\\','/').endsWith('garden-notes/index.html')){
     assert($("main details[data-page-heading-toc]").is('[open]'),'Garden Notes month links must be initially exposed');
@@ -31,7 +31,7 @@ for (const file of walk("dist").filter((file) => file.endsWith(".html"))) {
   if (policy !== "never" && body.find("h3").length >= 2 && body.text().replace(/\s/g, "").length >= 1000) assert(hasToc, `Long sections without contents: ${file}`);
   if (policy === "never") assert(!hasToc, `Explicit TOC exclusion: ${file}`);
   assert.equal($("#right-sidebar,[data-right-sidebar-toggle],#page-toc-panel,#page-toc-tab,#reference-sidebar-tab").length, 0, `Retired right panel remains: ${file}`);
-  if (hasToc) assert($("main details.book-toc-mobile a").length > 0, `Empty top contents: ${file}`);
+  if (hasToc) assert($("main details.book-toc-mobile a,main [data-case-contents] a").length > 0, `Empty top contents: ${file}`);
   for (const href of desktopTargets) {
     const id = decodeURIComponent(href.slice(1));
     const target = $("[id]").filter((_, node) => $(node).attr("id") === id);
