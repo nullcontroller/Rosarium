@@ -63,20 +63,20 @@ const targetFor = (entry: Entry) => compatibilityFor(entry.id)?.to;
   .archive-actions[hidden] { display: none; }
   .archive-actions button { min-height: 44px; padding: .4rem .8rem; font: inherit; color: var(--obsolete-link); background: var(--obsolete-bg); border: 1px solid var(--obsolete-line); border-radius: 4px; cursor: pointer; }
   .archive-group { margin: 0 0 1.75rem; padding: 1.125rem; border: 1px solid var(--archive-line); border-radius: 8px; background: var(--archive-bg); }
-  .archive-group-title { display: flex; flex-wrap: wrap; align-items: center; gap: .625rem; margin: 0 0 .625rem; font-size: 1.25rem; line-height: 1.6; color: var(--archive-accent); }
+  .archive-group-title { display: flex; flex-wrap: wrap; align-items: center; gap: .625rem; margin: 0 0 .625rem; font-size: var(--text-heading); line-height: var(--leading-heading); color: var(--archive-accent); }
   .archive-group-title .archive-state-icon { margin: 0; }
   .archive-group > details { border-top: 1px solid var(--archive-line); }
   summary { cursor: pointer; padding: .875rem 0; color: var(--archive-ink); }
-  summary h3 { display: inline; margin: 0; font-size: 1.125rem; line-height: 1.7; color: inherit; }
-  .archive-count { color: var(--obsolete-muted); font-size: 1rem; font-weight: 400; margin-left: .5rem; white-space: nowrap; }
+  summary h3 { display: inline; margin: 0; font-size: var(--text-card); line-height: var(--leading-ui); color: inherit; }
+  .archive-count { color: var(--obsolete-muted); font-size: var(--text-caption); font-weight: var(--weight-regular); margin-left: .5rem; white-space: nowrap; }
   .retired-list { list-style: none; padding: 0 .5rem; margin: 0; }
   .retired-list > li { padding: .75rem 0; margin: 0; border: 0; border-bottom: 1px solid var(--obsolete-line); }
   .retired-list > li:last-child { border-bottom: 0; }
-  .retired-list h4 { font-size: 1.0625rem; line-height: 1.7; margin: 0; color: var(--obsolete-ink); }
+  .retired-list h4 { font-size: var(--text-card); line-height: var(--leading-ui); margin: 0; color: var(--obsolete-ink); }
   .retired-list a { color: var(--obsolete-link); text-decoration: underline; text-underline-offset: .2em; }
   .retired-list a:hover, .retired-list a:focus-visible { color: var(--obsolete-hover); }
   .archive-list :is(a, button, summary):focus-visible { outline: 2px solid var(--obsolete-hover); outline-offset: 3px; }
-  .retired-list p { margin: .25rem 0 0; line-height: 1.7; }
-  .retired-reason { color: var(--obsolete-muted); font-size: .9375rem; }
-  .archive-destination { font-size: 1rem; }
+  .retired-list p { margin: .25rem 0 0; line-height: var(--leading-body); }
+  .retired-reason { color: var(--obsolete-muted); font-size: var(--text-caption); }
+  .archive-destination { font-size: var(--text-body); }
 </style>

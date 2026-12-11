@@ -67,10 +67,10 @@ const publicationLinks = compact ? articleLinks.filter(link => !titleLinks.has(l
 <style>
   .growth-topics { list-style:none; padding:0; margin:.3rem 0; }
   .growth-topics > li + li { margin-top:.5rem; }
-  .growth-topics h3 { font-size:1rem; line-height:1.6; margin:0; }
+  .growth-topics h3 { font-size:var(--text-card); line-height:var(--leading-ui); margin:0; }
   .growth-topics p { margin:.25rem 0; }
   .growth-topic-links { display:flex; flex-wrap:wrap; gap:.25rem 1rem; }
-  .growth-details { margin-block:.3rem; color:var(--muted); font-size:.875rem; overflow-wrap:anywhere; }
+  .growth-details { margin-block:.3rem; color:var(--muted); font-size:var(--text-caption); overflow-wrap:anywhere; }
   .growth-details summary { cursor:pointer; }
   .growth-details ul { padding-inline-start:1.25rem; }
 </style>
