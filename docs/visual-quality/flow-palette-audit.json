@@ -306,5 +306,881 @@
     "before": "20a30297aaa0c7ce654c97aada2677a4e93c988bc3044d9048cedf7326d4c852",
     "after": "405b1f39850fcca8f227c273511b10aa5ee6025ea589767cc0c3dc54d0f323d0",
     "nonStyleContentPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/career-expertise-wide-light.svg",
+    "beforeSha256": "e29b0a54306c27c794cddd39d6a6a72d0253f8574886589d325f61d7340a804a",
+    "afterSha256": "ee78ab75619aa3523d3e1841c5accb12726a4cbb0978c866bfb4a9eca878a11d",
+    "nonColourSha256": "cb297afa5453c2be10c503035dc7470dd2224b4201aedf8a4d21cf7539f01bc8",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/career-expertise-wide-dark.svg",
+    "beforeSha256": "d38633877e50052d77d47fa8d63a63f3708f4238a00879dd64b01f1d23965a42",
+    "afterSha256": "1dfd31549a2cdf11f40f8e7bfa142e75d4d15b9b350de6f03610fdea2028d458",
+    "nonColourSha256": "cb297afa5453c2be10c503035dc7470dd2224b4201aedf8a4d21cf7539f01bc8",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/career-expertise-narrow-light.svg",
+    "beforeSha256": "95978ca8517f1c0c8da260dd622d3c8dd192ae8351694bae67dcbc1fba4f1067",
+    "afterSha256": "440efb59e216950825d77e359b61e709924ec1f78239e63ffcceb6b2ddf1859a",
+    "nonColourSha256": "e27e9d6065ff792e3cfd18c0fcb6bca5f8e720d8210518c0d13b94b335ef96c8",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/career-expertise-narrow-dark.svg",
+    "beforeSha256": "299f0bf3374dca09a14042095c52535e2cbff804e342c132cf627e93f9398d84",
+    "afterSha256": "1add097cbaafd4d65ee8490020978e09843066dd3779deddd2c047b875111c90",
+    "nonColourSha256": "e27e9d6065ff792e3cfd18c0fcb6bca5f8e720d8210518c0d13b94b335ef96c8",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/career-problem-solving-wide-light.svg",
+    "beforeSha256": "e021c7d08a1b9a5b3659f99c152f671b49180962d5cf69f7da0620ff3cea9f4b",
+    "afterSha256": "7db3b598cd8ccb2cb1704d7cc846011225953c964fb4f1756930b6a02e4e2fdf",
+    "nonColourSha256": "1b80d6cad87e0b9d2d43bc29f50a5b1a940f0c25e81da23f497e7f2285eee90a",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/career-problem-solving-wide-dark.svg",
+    "beforeSha256": "6f82f6ea28fa8fad03da50ad12db8d942a96acd44b892e08f51ea80dbb022b1e",
+    "afterSha256": "293a293e6536fec3ff9eb23a9e13aea3aee833a56d221d69e88636e9b44faa3a",
+    "nonColourSha256": "1b80d6cad87e0b9d2d43bc29f50a5b1a940f0c25e81da23f497e7f2285eee90a",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/career-problem-solving-narrow-light.svg",
+    "beforeSha256": "53b0f5fd39b2e2a8ed8c122687eca32aba6b6e1c4753921d547aff74a000f12b",
+    "afterSha256": "c8962cf3c2d3731351dc20fe2b22ec0774647bf10ea4d19feb430765725dca2a",
+    "nonColourSha256": "002dd94f41fc1718c7175b2459d2cda0b037cd2b89810cd4062f4c6e3acdae7c",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/career-problem-solving-narrow-dark.svg",
+    "beforeSha256": "84c9c6b01b469abe682fb5b018ae9d5c360d72d0a829a82c9c22ea9d9e5b6ddd",
+    "afterSha256": "7960fb4477e90c9dcd723f6e20a152fce64cf552decc1e1be3efb605471b1d95",
+    "nonColourSha256": "002dd94f41fc1718c7175b2459d2cda0b037cd2b89810cd4062f4c6e3acdae7c",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/investigation/architecture-light.svg",
+    "beforeSha256": "944233967e0955098741f25a5bc204239938c88ccbcae2b69051daa3fbafdd25",
+    "afterSha256": "2d5aa759d3382522620ea19d1ce3cb3ab8ba0942aea50e9a1caaf555089dcce7",
+    "nonColourSha256": "4355d7478f417e28c04ec63e061d21a2640ed0e1292dd489273cda4069a28291",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/native--investigation--architecture-light.svg",
+    "beforeSha256": "84e7a0b4e5ffa339f8b98c69bfb86dd4c020d960ee0af9f53e4b1a73642441c9",
+    "afterSha256": "6e67e05e8a5fd37e58c205b49a980fb38131e69203c4f0a314e6dbc5498d4329",
+    "nonColourSha256": "e043d3d3166d173649dd1e61eb6c2c710afe6e48d18620f8100b20abe4937be5",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/investigation/architecture-dark.svg",
+    "beforeSha256": "efc4d72e5e915dc974f6f26e46fc7e6155ab060e6f8bf7b417c3013ec091cca7",
+    "afterSha256": "5cf9a62a80da059ea4482c40d0fa3f9d7c8dc5d60d2a0bca413c1a306945c378",
+    "nonColourSha256": "4355d7478f417e28c04ec63e061d21a2640ed0e1292dd489273cda4069a28291",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/native--investigation--architecture-dark.svg",
+    "beforeSha256": "7f53a939516b45b12d07bae4757a3ebba2b448f10722d79a11fc6e541e115dc3",
+    "afterSha256": "4107a47175b07872f6b027060358ec7802a3c0a6ec8223c7ade6c8374d4d43f0",
+    "nonColourSha256": "e043d3d3166d173649dd1e61eb6c2c710afe6e48d18620f8100b20abe4937be5",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/investigation/swimlanes-light.svg",
+    "beforeSha256": "a24d4865f23ca9940a0e3c9be127e10e0aa54dbefe54710d9b680f5d892b658f",
+    "afterSha256": "db157c149bd265b6012391de4fdc6b89b8aaa3b023662cc8c3bb1f81eddb5114",
+    "nonColourSha256": "b8a8e51bdfa4fd340d637ec0125e6e800d8e8cee45e84c8af3b7a8e0eb234037",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/native--investigation--swimlanes-light.svg",
+    "beforeSha256": "d45dda07d608ebe751fc0ef0a2d50cb69acfc4f2af774cbab241397facf50045",
+    "afterSha256": "a319f04669bf8d3f0d1eb04c674aa2fa6d8db9b5817135832d028b437dde10d8",
+    "nonColourSha256": "c0f5b6e9e8fe16b066f06ce83f2ba2e507049b3e8e332f4d1a125f6ecaa3e880",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/investigation/swimlanes-dark.svg",
+    "beforeSha256": "77c1efba0744a60eb419fe4bba9cbd3f1376d141bdd1cda3658a845e28cb12cf",
+    "afterSha256": "60199816025cebd988505b89438a02971e6b2285c3e8d4b6e3b685dc29ae4b01",
+    "nonColourSha256": "b8a8e51bdfa4fd340d637ec0125e6e800d8e8cee45e84c8af3b7a8e0eb234037",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/native--investigation--swimlanes-dark.svg",
+    "beforeSha256": "10b58bd333c2652a5c10ebec21850f64f3196236e8696b0038ed650bf809ed97",
+    "afterSha256": "b368091e659e92ce3072c984141ca8e6f3cd025d612df8f54c2fb0f6e054a6e1",
+    "nonColourSha256": "c0f5b6e9e8fe16b066f06ce83f2ba2e507049b3e8e332f4d1a125f6ecaa3e880",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/investigation/variable-management-light.svg",
+    "beforeSha256": "61e5720671a38f70982a400e5d7ad47cbbdb7c28e2c2c0ae6453832f89fc70e3",
+    "afterSha256": "c3cc1f41cd8573deddc19d0e6d2f493da6571fb6fe900ae1c3c4dbbdb93c1155",
+    "nonColourSha256": "47b2a70c40a36272de7fa9e50fb496f65ef18463f2c97cd4d396a607e772725d",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/native--investigation--variable-management-light.svg",
+    "beforeSha256": "ce63197730307c452dc9056ea6c14166a9528b926eb1adcd2c6c7cf66dc2b10b",
+    "afterSha256": "5b620dc479366f2abb9c99a38f4680d8aa797b9012b82586ddc523427c817907",
+    "nonColourSha256": "65d248d2832af3d19b718eca98a69466c8d38a25409b95dc3be3b93c7010ad60",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/investigation/variable-management-dark.svg",
+    "beforeSha256": "d3439b7ddd379cd5ba85d7a656250b885fef500bbb3e60bd7b2e240eb65b6716",
+    "afterSha256": "a9afcf3493688c24d07a253c27c69d4e81163674ef9400ed58269b6c837af58b",
+    "nonColourSha256": "47b2a70c40a36272de7fa9e50fb496f65ef18463f2c97cd4d396a607e772725d",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/native--investigation--variable-management-dark.svg",
+    "beforeSha256": "b8d8f0fd9f7d4357c0f666538d2354188aa4a402166b792a44be9c418df84ed8",
+    "afterSha256": "c3b5eb7a2a4beb09ef5b640b39dc02cf7eefee2057df991f46359b2fae1e54d5",
+    "nonColourSha256": "65d248d2832af3d19b718eca98a69466c8d38a25409b95dc3be3b93c7010ad60",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/investigation/separate-problems-light.svg",
+    "beforeSha256": "0fca4ec0e55a65966fa733719a5e949d6b7597eea00959b4f8d906b62eb73f70",
+    "afterSha256": "432ad5ec721beea21d7a912f0648c632fdf1f325e0a56560cbb15f8531821382",
+    "nonColourSha256": "5fae5c24e8c2d5a7584c2d237ba777390acbe7d6e6d129b45e707b61db3e3322",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/native--investigation--separate-problems-light.svg",
+    "beforeSha256": "7505462ec00e4ea5e6d8e8018e1bfcbae2678798457972fdff3547540b5a6636",
+    "afterSha256": "dd9fce943f85a9e2c2c3c60e7f1cd5eb035acdfb198b7101d37eb48ec995fe90",
+    "nonColourSha256": "8d32c9a7032b534ed0483aac5a6eb910ef17c6f75d26a4f0132b8ea73a3918da",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/investigation/separate-problems-dark.svg",
+    "beforeSha256": "e8d107ad80622e0d4653e0665cc6037a8ad602babf9d9e58beba739484cf3e6a",
+    "afterSha256": "2a6c4e17bb03ca013b19225d9b6fbde24391b8c51206fa8f26d91b5da198f500",
+    "nonColourSha256": "5fae5c24e8c2d5a7584c2d237ba777390acbe7d6e6d129b45e707b61db3e3322",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/native--investigation--separate-problems-dark.svg",
+    "beforeSha256": "af0b82557354e5be89978cabed09b3b311a93db2b6d9ad2901610889c7e332d6",
+    "afterSha256": "2db61e9636dc96633f7fcd63f003bae0b165075e56959212888c08fdb78b425d",
+    "nonColourSha256": "8d32c9a7032b534ed0483aac5a6eb910ef17c6f75d26a4f0132b8ea73a3918da",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/investigation/lock-paths-light.svg",
+    "beforeSha256": "86e667e6f58cad5ab0661c70e167902d0e04012b3b5f14c0b68dc4d2e9a396d0",
+    "afterSha256": "ae2a2e98c0d49659bb34783dbeb47f417fbfd0348ba4808f8b47602508231375",
+    "nonColourSha256": "c6304ee03c14ba40f92b396df4dd5a453f1569ccc9bbf3483b5406f5da01ace8",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/native--investigation--lock-paths-light.svg",
+    "beforeSha256": "14591aef017bc3f1588e97c3bc2c6faa5aca82b7f027769e585ee3a6629f8789",
+    "afterSha256": "ffc288e93223defc6ead169a9aba0e487b7bd428b38c49df543e98d355b4cf91",
+    "nonColourSha256": "652d947e508848269cac9a16539b084347bf4470552311cdb3d12843031d2fbb",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/investigation/lock-paths-dark.svg",
+    "beforeSha256": "1658b045249003a1a4137c0bd254cc276e66c6b5a95bb7bf43fd8defe285c31b",
+    "afterSha256": "0fae2cbadd6377d3f9a15dfeab7338b7ddc4d821bb04f2240dd0cd9ee9eef694",
+    "nonColourSha256": "c6304ee03c14ba40f92b396df4dd5a453f1569ccc9bbf3483b5406f5da01ace8",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/native--investigation--lock-paths-dark.svg",
+    "beforeSha256": "f1318aea131cdd9e0a9c4f8a900202e2256d145bf92fa1897da3b0e96b55fcde",
+    "afterSha256": "ef20450004c8c6750be177861efc24b9a69b45842f9eff84e3632702f63af80c",
+    "nonColourSha256": "652d947e508848269cac9a16539b084347bf4470552311cdb3d12843031d2fbb",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/investigation/input-light.svg",
+    "beforeSha256": "681e49f6ed0b8c6fa58418cc6f97bfbc28570c5587d3dede9af86331c59abb3d",
+    "afterSha256": "6db7f0e9acc3376a24281686dcc316cd2e66a5b76daf3e370e6479f7c31c9ba1",
+    "nonColourSha256": "98d47f5192e0693524e568b5a8889d4456fffb504d146d0433408f21c7587b4b",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/native--investigation--input-light.svg",
+    "beforeSha256": "2378be71b1f21c2d06dd314489314345120ef629cb7f866b47f1b8283626ffef",
+    "afterSha256": "d98602805d952eea87edeb3740539cd96c03cbd23b84e79245771765775bbf54",
+    "nonColourSha256": "db07caae763f180d47f930474070f1ee67cb36600a96ccb55290c6f5d50467f8",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/investigation/input-dark.svg",
+    "beforeSha256": "db27bee7ff2c0ddf64edcf6e72d57daec050f6ad280a346af3c1812cc82d1b41",
+    "afterSha256": "4a4658e0014ecb653252e6c3160ca5b9f8fab66c65943a6aba829c597fdb737f",
+    "nonColourSha256": "98d47f5192e0693524e568b5a8889d4456fffb504d146d0433408f21c7587b4b",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/native--investigation--input-dark.svg",
+    "beforeSha256": "1404b212f835f8580affcc3253e15ec8b74521d66c383556a3b2aa0680dcb060",
+    "afterSha256": "2d7ceb6e9694b6d9e8ab7191948cc38bd133c6c08a93d53904a87f94d741ffdc",
+    "nonColourSha256": "db07caae763f180d47f930474070f1ee67cb36600a96ccb55290c6f5d50467f8",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/investigation/scope-light.svg",
+    "beforeSha256": "36dc56afeaaaf7bbb136229d8e142c925084aeacb6c6975f2d7d7c1899b4835c",
+    "afterSha256": "f9c3f70e0c4682fb089a905c8a6a6bf63a1a5fbe4fde97ab40b62640b078d25f",
+    "nonColourSha256": "8acb648a0f5a1352aa48a1e985aeff6ec6eb71bfdcd5a9fc1ccfaf3ac7d191b8",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/native--investigation--scope-light.svg",
+    "beforeSha256": "b1a59cf028f957f8a3baedb46caed85208125d155ebea122b2d9495862c85b00",
+    "afterSha256": "4e71ed565b5196a250b84d3142f1ab3e8a4212178ac1f13e1b6288c514ec19ce",
+    "nonColourSha256": "24f85719e6734a201a9b3f57d97153460488e5bf9fecbf245235665aea880752",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/investigation/scope-dark.svg",
+    "beforeSha256": "af8e9f228e11a303bd5b49335ca5b2a56737134d5bd928b738d3fc77a00bcba3",
+    "afterSha256": "f28ef89cd2fb42667b5d4d4f157f7e4fcdc9d0204bc88ab2dfe4511e24437235",
+    "nonColourSha256": "8acb648a0f5a1352aa48a1e985aeff6ec6eb71bfdcd5a9fc1ccfaf3ac7d191b8",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/native--investigation--scope-dark.svg",
+    "beforeSha256": "b54ace0b3cfa3e31e8e8c13c356924082113b9b5debffde79727527edd66fd6c",
+    "afterSha256": "dfde963ea748db1f53bef7922f70468c4f91d067b1272300a54b010f57be7938",
+    "nonColourSha256": "24f85719e6734a201a9b3f57d97153460488e5bf9fecbf245235665aea880752",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/investigation/scope-comparison-light.svg",
+    "beforeSha256": "91d6ee50f7fec5e5a0999f4236982c0d62835cb6067fee072f17dfbbc1901d8e",
+    "afterSha256": "f6046abb6ebc42801fc231aad37dfa376f6525d88bbd2c6252214488347b2278",
+    "nonColourSha256": "73e9868109a5fb46faa2a1aa0b1d17ee9f3822199a0f66ac998cc6b2aaf9e9b4",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/native--investigation--scope-comparison-light.svg",
+    "beforeSha256": "d1bc7bc8809f3b9ad659057ec2a55fda30980113e08decb3d961959300d83bba",
+    "afterSha256": "142a1a6147c36b42feb55927919c2d739df6dd21a960c60851f172e1018c5034",
+    "nonColourSha256": "3284066ee15a2698ef5ff9a7943fa98a1d206da2ca0d3e57126f414beafafd35",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/investigation/scope-comparison-dark.svg",
+    "beforeSha256": "2f14637c051c2480235ffc0e3352b2460fd660f3662685d94bd18ef689dc3f3b",
+    "afterSha256": "85e66f13e5dd295fecc3fd29476d5021732d0d94dc8e4e55f4b87ae877b305f1",
+    "nonColourSha256": "73e9868109a5fb46faa2a1aa0b1d17ee9f3822199a0f66ac998cc6b2aaf9e9b4",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/native--investigation--scope-comparison-dark.svg",
+    "beforeSha256": "1af988f79feddcf64a8e6b2ad9988b19817b44eead2975a0c8cfb5eeee6dc412",
+    "afterSha256": "799b2091dfeeef2da38ac7afc26fbb15516302eb3ceb73a0d06d598ad8d0c4b2",
+    "nonColourSha256": "3284066ee15a2698ef5ff9a7943fa98a1d206da2ca0d3e57126f414beafafd35",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/investigation/version-diff-light.svg",
+    "beforeSha256": "d20a48913f7f893b7300fafe813b971851a9537ec308573ea76074ab34806fdf",
+    "afterSha256": "83d650d8679afe1bc3fba82fb223c7999ad6dd2b18e217b325661c8804a31074",
+    "nonColourSha256": "aaf77946837cd468354834b9fa52992c12731df64c178e5c26cde94a66b5a1ec",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/native--investigation--version-diff-light.svg",
+    "beforeSha256": "cf9113bf9a3da387045be975fd5f9073c369c97d475242873c7e0fdb46102b37",
+    "afterSha256": "91b1b3e6bb0011829a65ad0e1d28b864a6a5f42417f6c6685941e6492a26d45b",
+    "nonColourSha256": "65b2b8bbb182c65dae24b5fe9de86a178add7f194ca5f53468c212943ce720c5",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/investigation/version-diff-dark.svg",
+    "beforeSha256": "ac22886c0beed90a54b6c88ece055a9e1ec3e6f03deec269ee3b26ff45a93139",
+    "afterSha256": "2e26c5205d422eb2bddadeea4af5d169e205bfde3d1e8243ce56c362bf21235c",
+    "nonColourSha256": "aaf77946837cd468354834b9fa52992c12731df64c178e5c26cde94a66b5a1ec",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/native--investigation--version-diff-dark.svg",
+    "beforeSha256": "5b04fea36b606301c11014dc50b6331db82cab76c23f5b3271c433df5e2defd4",
+    "afterSha256": "34c0b942f8a8b7aeb2100750192fa462662cbe3fa5aaa4cbd38aa66948fa7f83",
+    "nonColourSha256": "65b2b8bbb182c65dae24b5fe9de86a178add7f194ca5f53468c212943ce720c5",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/investigation/leak-investigation-light.svg",
+    "beforeSha256": "7bc67ef2362ca7674ea2e5fd48208a568a45e3b6d7f720b27df63b6588957bb7",
+    "afterSha256": "8dee2b56e312981791db0ff06f1a99a6adf17b60bb41b5b5e1a7aa5d7c5edffd",
+    "nonColourSha256": "b631bed7f60cbb74a3e75753dd6ab8fb767ff1fba54243710971d46ce92e37d8",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/native--investigation--leak-investigation-light.svg",
+    "beforeSha256": "f56ca5ce66f56da8013f3caaad54d28240e222a18e2245b9fd447e89dafa0362",
+    "afterSha256": "b653eafae20281ca3d0711c2b5a3d87aa07993ff96ad598e934586c634a8f4ca",
+    "nonColourSha256": "dd675e9e15e7c6565cfcf6404a335b3fc44ddf0336baae8556a55387c5b694fb",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/investigation/leak-investigation-dark.svg",
+    "beforeSha256": "7e2f94b01079147abb014b7db31e6079c53eb14fe5394774fbe9511405b75217",
+    "afterSha256": "a9672fd0c1d07791ed93ff4d7584fb3d131e5fabc69cf3c93b4f64672c4dffa8",
+    "nonColourSha256": "b631bed7f60cbb74a3e75753dd6ab8fb767ff1fba54243710971d46ce92e37d8",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/native--investigation--leak-investigation-dark.svg",
+    "beforeSha256": "851dc277eb99e81b1e0c19b1d5e504f57b454ff31b958a24818ecbc3d63d8088",
+    "afterSha256": "781df5b59eb2b6de3a6d352f4d0cc3f0dbf1e2cb590663842b0d80119b4ed86d",
+    "nonColourSha256": "dd675e9e15e7c6565cfcf6404a335b3fc44ddf0336baae8556a55387c5b694fb",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/investigation/method-light.svg",
+    "beforeSha256": "c1f1a5f77dc6c03b1c2aadc1deaf3cac14e1d58902ada866df16d6a4f6b3adac",
+    "afterSha256": "fe9bf9d64ab5561b78b17383559af239d79aa2aae69c3a0023c93ceb5d06fe03",
+    "nonColourSha256": "38c782cafcaeeb72d51dac064c5a5d69e393a3c57901df54b34260f61550f95d",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/native--investigation--method-light.svg",
+    "beforeSha256": "67a799c059d4bfd33e59912c06eb12c343fdebde7e3f2d9063c7c2ed2331ef85",
+    "afterSha256": "c4f212c9c38cd3b9cd6b01f42c8a6bfbabe429a2f352eb851374d6fd099b93e2",
+    "nonColourSha256": "11b392ef7e5caa8c163766ab91760930ad554e2cb7964b5b50d9585a676d3029",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/investigation/method-dark.svg",
+    "beforeSha256": "9a4ff08ec01ae66ab1519d7e45e2b0b2e4c27d660fb3a948d099be790e24d1c1",
+    "afterSha256": "b620a75a7dfe552153789b29695c1ef7ac83e4d90c96b764a2e9097eac0c95dc",
+    "nonColourSha256": "38c782cafcaeeb72d51dac064c5a5d69e393a3c57901df54b34260f61550f95d",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/native--investigation--method-dark.svg",
+    "beforeSha256": "33df1c8a9fe7658fa8788b83bbd15e2c370948e143d027798529fd73817b5835",
+    "afterSha256": "3523a91a11ba3ee6f075d4372bde752415f8aba0c7ad9a70ca20f261e6b6d101",
+    "nonColourSha256": "11b392ef7e5caa8c163766ab91760930ad554e2cb7964b5b50d9585a676d3029",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/investigation/handoff-light.svg",
+    "beforeSha256": "23977cd0129ba0c001b04221a502173e135d8c45a4ac0d471182522f4142356d",
+    "afterSha256": "fd503788a736f41ccf5416e18d0de96babd5fffd5ed8693b265a1d1a6b437ff7",
+    "nonColourSha256": "f8f8cdc455b452ca7a9c85de8a0b9e678cf5bc8f42b7e9d4cdb62022cefb5525",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/native--investigation--handoff-light.svg",
+    "beforeSha256": "fcaef1eef92cd5e6f12bad11b068c30a8edd8123c16e1f291d913b589038affd",
+    "afterSha256": "c5dcba1b9066c0d00a94e0dcc539836791d1f27994e120e90ca3e44c9f743ba3",
+    "nonColourSha256": "658088b7138c2800286b671dfc60f2739c1b112800e55ff6cadf08a3ccec7640",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/investigation/handoff-dark.svg",
+    "beforeSha256": "60d31b4ae4ed2613755ae9e83c84fb12fba4f3c672cb10dd347951635d51dffe",
+    "afterSha256": "f9a6c008079ab3ac1864e1dd50e2f4bd4134bf966342200f687070b3c28cda26",
+    "nonColourSha256": "f8f8cdc455b452ca7a9c85de8a0b9e678cf5bc8f42b7e9d4cdb62022cefb5525",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/native--investigation--handoff-dark.svg",
+    "beforeSha256": "5ea9213085660e6ac50ce36f070dce07944fc84003f8e2c08dc7c2988c6d2ec6",
+    "afterSha256": "c42256c1bc58dd8c31116d5eaf34acae92423daca2ccc476653319aabbc5e700",
+    "nonColourSha256": "658088b7138c2800286b671dfc60f2739c1b112800e55ff6cadf08a3ccec7640",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/spec-reference/comparison-light.svg",
+    "beforeSha256": "3c6c7e7229d9a84a41999d7c3acd74192c89f472aefd0fcfd006c990199d87a0",
+    "afterSha256": "c41edda841680f8084df37e7ce08c965a59deb8e042a8508daf63a0b5c35a9da",
+    "nonColourSha256": "10a2fa290b48296279067dbcb043b7194462344d7c6230469f4ef0df9186bf3f",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/native--spec-reference--comparison-light.svg",
+    "beforeSha256": "316c2b698db81c5a692ffd48b03b1ed835fc032a9909df92dfcb46e15aa28f36",
+    "afterSha256": "400648fc72634c8c492bc7ffac58f2c18fc20c940c2a16ccd4030f9a791d3e13",
+    "nonColourSha256": "bf8a4c7ea4b4eedaa04f5ef25025adc36b4d96708269e1f5022750a50e83728d",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/spec-reference/comparison-dark.svg",
+    "beforeSha256": "435163f19c03e6a52ffaf2c60f5abd64490ec5e1fa2c8f1ee997ca664b46a0f8",
+    "afterSha256": "ecd0e6397093549d85e2aa54aaaada2fd15bbb3b7268808c3b65e5f746cbb1ba",
+    "nonColourSha256": "10a2fa290b48296279067dbcb043b7194462344d7c6230469f4ef0df9186bf3f",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/native--spec-reference--comparison-dark.svg",
+    "beforeSha256": "d435b65817248be02d37d51eaacaa9a582882a2f1b5a0e824f7a9faff9600f88",
+    "afterSha256": "c67a83d5f29f4e853c63653998118dd61e6d2b70a1435aa410b7f053e33266e9",
+    "nonColourSha256": "bf8a4c7ea4b4eedaa04f5ef25025adc36b4d96708269e1f5022750a50e83728d",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/spec-reference/architecture-light.svg",
+    "beforeSha256": "455380dc22f0248c87c1d4f132db35431f2bcd71e547a4080c56c5d4b1274232",
+    "afterSha256": "f0d8e6a52a4e622e401581894e04f7e2c36e762faabce32ea2b0275847b0e5cd",
+    "nonColourSha256": "5c352701ef48b50eb23f365620eaac3193d7145df5d412e475c7d4f2e809c99d",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/native--spec-reference--architecture-light.svg",
+    "beforeSha256": "2a8a112342507fc6043d3d0e90ec381d3345d27a49150ac6b98a77d4e1a4b02d",
+    "afterSha256": "c0f92002582ab1bd663a68fad4b50f2f2f08a26150bd218f27fa41f3a091fa6e",
+    "nonColourSha256": "93f021b977a760461c7c369619db6a0fd91474ebf044a72f0fc1bafd2305df07",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/spec-reference/architecture-dark.svg",
+    "beforeSha256": "95d3ec376254567c8ce5b359dbf536975cdebe4d11a699fd2fcab0caac324251",
+    "afterSha256": "07e389852463540663baa9752f44d9342567a70e82a33c396b56c38617aec456",
+    "nonColourSha256": "5c352701ef48b50eb23f365620eaac3193d7145df5d412e475c7d4f2e809c99d",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/native--spec-reference--architecture-dark.svg",
+    "beforeSha256": "d6ddf6916e768181a148450cde5190a56116bdd277e8c2b24a9a1f01017518cb",
+    "afterSha256": "db1940fe17191218c1527a8c7b38bacbcd31f231acf2148050ec69513b691370",
+    "nonColourSha256": "93f021b977a760461c7c369619db6a0fd91474ebf044a72f0fc1bafd2305df07",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/operational-reform-analysis-wide-light.svg",
+    "beforeSha256": "b6559569bdcfbde3167035b52ccb8834829361fac6de79f69c0d0888ceaf62ab",
+    "afterSha256": "9c714f8a9384ea08b8e8099ceb181a77f188e65eb45e8a1396ae66fa3433d5ad",
+    "nonColourSha256": "119d192e6366b21c4b88c994e7fa07348ad4fc63111bfd221e744d7595a7e4c0",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/operational-reform-analysis-wide-dark.svg",
+    "beforeSha256": "21efa038802076b2193cb243027f5cdd9557118bcd8b9af004dd48fc1922e1a5",
+    "afterSha256": "78d729426faa0c33db2915e2f9b8608fd2bb7ba2992afb20e59fda1009c75e1c",
+    "nonColourSha256": "119d192e6366b21c4b88c994e7fa07348ad4fc63111bfd221e744d7595a7e4c0",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/operational-reform-analysis-narrow-light.svg",
+    "beforeSha256": "301c162650ed7e5257987075c4c0bf07eba127bd1cdf519ae1c1aba0bd7207a5",
+    "afterSha256": "3f34db59d15a8a2b2fbc6b8d58eaf265b263acd617aeeb442d4cb88ae23a7aa0",
+    "nonColourSha256": "52ec0c15db3fe28456a6efa93b01b8882a53464ba1820804d9be2c193c793589",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/operational-reform-analysis-narrow-dark.svg",
+    "beforeSha256": "1a4408df8eda5e0c4a0f8b8f8a304837dadaf78373016f813ac161bb80dfa148",
+    "afterSha256": "4d6c9de5fb9d5d86cb0fa0ea4b826a550c295320d900ea629cc11ea78a6982e3",
+    "nonColourSha256": "52ec0c15db3fe28456a6efa93b01b8882a53464ba1820804d9be2c193c793589",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/operational-reform-delegation-wide-light.svg",
+    "beforeSha256": "8485764f6131612b0807af155a35094c444b111be3b6b1534155e0588de3d1bf",
+    "afterSha256": "cfaf6b4a111146bbec8e7a2a947191422d682e160b21e8622fcc57b9b0553f8f",
+    "nonColourSha256": "bb8dbf71e1803c65b1464da8df69d5b20d36ad36f6280e03b631831f67eb9683",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/operational-reform-delegation-wide-dark.svg",
+    "beforeSha256": "1a35ff5395e8b96c778a5c36ebb32388d91a0f3354f198a73ea64eeea8cb1c4a",
+    "afterSha256": "5ae290422482180781b50d21747219bdd56d4e8361ad7532b4c313bf3426c273",
+    "nonColourSha256": "bb8dbf71e1803c65b1464da8df69d5b20d36ad36f6280e03b631831f67eb9683",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/operational-reform-delegation-narrow-light.svg",
+    "beforeSha256": "605db0e2c1d9ccaa38eec7c4639990b892453aba2bb76f219ff6fbdef0d57c96",
+    "afterSha256": "c92cfc51403fbcfe3d7432ff7e86863da05633e7d1925b1bdbd2b7dca594c72f",
+    "nonColourSha256": "5ac2315192ca436af8f7f89a0dc52bdfb8c90c2e667ee2cde2cb40502c3073fd",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/operational-reform-delegation-narrow-dark.svg",
+    "beforeSha256": "332925f359c6fb41c5eb56241c62457fad87f5aa5b8ed9541fb196790f304b9b",
+    "afterSha256": "02e195a3e5af8cf4fcec6ad828cfa69d4532af8d9d14580b0732cfdec83f6a94",
+    "nonColourSha256": "5ac2315192ca436af8f7f89a0dc52bdfb8c90c2e667ee2cde2cb40502c3073fd",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/it-investment-internalization-wide-light.svg",
+    "beforeSha256": "82b719b1606a9f04d9a4356934c79ff8e433272c778785fff90a82030c18f5ae",
+    "afterSha256": "61f6b40f1b3c83bcd135a236ea422870e92cd1295a658af29136e5b034eef949",
+    "nonColourSha256": "a8fdbb64ccbce61b6d4da7f5508a4edc05fa107786b4ad00da7e5bab8ea3155e",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/it-investment-internalization-wide-dark.svg",
+    "beforeSha256": "74675168a8d649a75e074eeefe8f8a612dc6644558871cabe9587f9154603996",
+    "afterSha256": "0315ed5d4a7d27116050561463f8ef7d0b6fb7e561f773d12b8b07675a140889",
+    "nonColourSha256": "a8fdbb64ccbce61b6d4da7f5508a4edc05fa107786b4ad00da7e5bab8ea3155e",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/it-investment-internalization-narrow-light.svg",
+    "beforeSha256": "acb88dc657275c000103bdcdf7235a76136441b69ce10ae48af21bff9fdb1935",
+    "afterSha256": "df9a0da6e77a15e5d4e9aed253f0b939420f0a2a6fda0fd2f416ccae7daa3be3",
+    "nonColourSha256": "be1634345cf1ef7b513a3317066f603980412677de2d73fa63d8a1a859cebba1",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/it-investment-internalization-narrow-dark.svg",
+    "beforeSha256": "7d8dcc8937e8ae9d423cf63a4d3eb82fbddfb0ec81832a3ffed39de22ff5ef8b",
+    "afterSha256": "ee719a962ab24ef85b5890c05f8afa9ddaeeb62c40dc2481027de3d9c992fae3",
+    "nonColourSha256": "be1634345cf1ef7b513a3317066f603980412677de2d73fa63d8a1a859cebba1",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/it-investment-knowledge-boundaries-wide-light.svg",
+    "beforeSha256": "69f3e8fe12d827be910a511b603e972d5834e2ce4d75604f74ad56800e4cf4f3",
+    "afterSha256": "d09c168281dffc6ab669fe27bff922c00e04cacbf0d0dc24994a1c37e5b8069b",
+    "nonColourSha256": "b2dcb5f67e27fa17c33e4c7cd2eafd57c7bf30575de2a168c0d7ca979c6311a7",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/it-investment-knowledge-boundaries-wide-dark.svg",
+    "beforeSha256": "187f1875ce8b0583721152173b726cfc5bc8a9e95d9c56b92a546f5441db2fca",
+    "afterSha256": "f6f520ba6873d845d998008313bbbf08b67b0df6586b849c0e590ddc5032f476",
+    "nonColourSha256": "b2dcb5f67e27fa17c33e4c7cd2eafd57c7bf30575de2a168c0d7ca979c6311a7",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/it-investment-knowledge-boundaries-narrow-light.svg",
+    "beforeSha256": "2d0a9b069555a23f02979684f84469df66344307622c72a1bd266f995c50a0e8",
+    "afterSha256": "08f866c61755b29d10418f507e396bbb776661263392774beaa75e2003d99a1b",
+    "nonColourSha256": "f1371e49e1ed581753bb028a303b54e6968cb1e55545e6f581388e827f79f963",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/it-investment-knowledge-boundaries-narrow-dark.svg",
+    "beforeSha256": "8df1b12779a334689683a7ce047c60bd4655af1eeac8f24d7e7e381592838cab",
+    "afterSha256": "4b7d87c95e12ac332574429422064b6879f49fcb0fa29463a8fec84715c3e5e7",
+    "nonColourSha256": "f1371e49e1ed581753bb028a303b54e6968cb1e55545e6f581388e827f79f963",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/it-investment-boundary-wide-light.svg",
+    "beforeSha256": "f2d9483b7b342ed5b6ea17974de3b7e35d72477d3f5d79184cfa236318945f9e",
+    "afterSha256": "c793a452d9348cf6aaf155d48908d5038b4bc323fe95c5e558355490689813c9",
+    "nonColourSha256": "c4eb9d3fc61296e38c7168f30b28b7bbe8b135ef25d5a91538ad52866e1a41d8",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/it-investment-boundary-wide-dark.svg",
+    "beforeSha256": "5cd2fbb3266fa1142df4c29fed93b0606f049e0a29171c3222070679860ee679",
+    "afterSha256": "b79a5c3a93a779fd6786fc08af57f22d90331c94d92a1d713709256e427a5e1e",
+    "nonColourSha256": "c4eb9d3fc61296e38c7168f30b28b7bbe8b135ef25d5a91538ad52866e1a41d8",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/it-investment-boundary-narrow-light.svg",
+    "beforeSha256": "fc36cb31118633a38155507909e6d8ad7fed47c151d10ec87cc837918b6bf54e",
+    "afterSha256": "f92cdcdc0b6cf8f03a14af4a515a264905e2600707d6dd59931f479905ee500b",
+    "nonColourSha256": "a1de69aa325a3e20c1d6a51d11361f3d3fbfee9560ea47d07694216a5270e0a0",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/it-investment-boundary-narrow-dark.svg",
+    "beforeSha256": "8a02222f03316825d214d8e9429e19f71c6aa36cf0620ccaba067eff31930db4",
+    "afterSha256": "5c1ee1b8bdff354e3132c2195487829b1959fee97bcc8898ca0636b5cf3ad769",
+    "nonColourSha256": "a1de69aa325a3e20c1d6a51d11361f3d3fbfee9560ea47d07694216a5270e0a0",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/it-investment-cycle-wide-light.svg",
+    "beforeSha256": "cdf8e2b25051576d8ad7f55857d724118898ec100cbbb9f1b39e7723fb7de2e5",
+    "afterSha256": "3e1111ea1dec474febd6e58607e98cf7438a7dc99ca0e356e506d15de857aee2",
+    "nonColourSha256": "a0903705e4b94c42ab9bef716254987d3c9b767262fd40451e8d9f127db2890f",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/it-investment-cycle-wide-dark.svg",
+    "beforeSha256": "806f19028b4f8e69a9a869e6132abe6e2bba95d5ca1396468454ae83a4356354",
+    "afterSha256": "a2dd784c34e1161c2baef71798934cb2c578ab6346f31b7e976b8735a023eaae",
+    "nonColourSha256": "a0903705e4b94c42ab9bef716254987d3c9b767262fd40451e8d9f127db2890f",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/it-investment-cycle-narrow-light.svg",
+    "beforeSha256": "9bd95773fd090d3e855c183b1144d3561d3a26426c11a786f1d98b6620c60cba",
+    "afterSha256": "130908e8735c1f41ad8a3c67afdadb8879154074931ae246128f7a5ff2105a28",
+    "nonColourSha256": "8c3c33e1e2af15dd9a6e51203e0ead94f77e1af7b3646671c62c0b826b3300d0",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/it-investment-cycle-narrow-dark.svg",
+    "beforeSha256": "c895c2a9448ad16cb2207cbd33bbd244313d25738a24143812e0ed5be2e76f55",
+    "afterSha256": "c36e12e11e4fbb77f34358f304e388880972e421d7c1e14e692e9f7924ba7185",
+    "nonColourSha256": "8c3c33e1e2af15dd9a6e51203e0ead94f77e1af7b3646671c62c0b826b3300d0",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/it-investment-lifetime-wide-light.svg",
+    "beforeSha256": "cdd96724c50599f46bf007ec3903b248639f1eee6319a8bac4830b413112592e",
+    "afterSha256": "168b32570f7ff41d230e6f0fa6108f1c48e498964d7b97f2db6f710bd4bc315e",
+    "nonColourSha256": "d1bd6c48ddb11150e1a5c5f0e42bb10e9e5fb1814a244931fe849aaf6f77953a",
+    "labelsAndGeometryPreserved": true,
+    "functionalColourPreserved": "Benefit curve / human role identifier"
+  },
+  {
+    "asset": "/diagrams/editorial/it-investment-lifetime-wide-dark.svg",
+    "beforeSha256": "5f5bfac78c5cf3267b2ae5686c199db4ee699798c424f318b1035e64523ca88a",
+    "afterSha256": "23cd5760594f80b83fc68e92e6987c486ade92477049b26cd79243bc7a9ab309",
+    "nonColourSha256": "d1bd6c48ddb11150e1a5c5f0e42bb10e9e5fb1814a244931fe849aaf6f77953a",
+    "labelsAndGeometryPreserved": true,
+    "functionalColourPreserved": "Benefit curve / human role identifier"
+  },
+  {
+    "asset": "/diagrams/editorial/it-investment-lifetime-narrow-light.svg",
+    "beforeSha256": "1d7da2785fd22c6d4aeea6655c25442ebc6915f26d98f7ce139b57791aa2d453",
+    "afterSha256": "65172006c56286f9ac6a8ad6fdb229baab3e466d8dce67b4eba0005605adff14",
+    "nonColourSha256": "913d6e12bfe6e191aa7bc1211c48118b3f50ae6ccb1145efb12901eab9758014",
+    "labelsAndGeometryPreserved": true,
+    "functionalColourPreserved": "Benefit curve / human role identifier"
+  },
+  {
+    "asset": "/diagrams/editorial/it-investment-lifetime-narrow-dark.svg",
+    "beforeSha256": "989e0d66b187d0d2835a26c28c909b35121386199de289401b0cd93e32158f21",
+    "afterSha256": "50439ba9655681fdd4cbe1af4e8421ca76b3e4f89b8dd50fba2caac9d091f9cc",
+    "nonColourSha256": "913d6e12bfe6e191aa7bc1211c48118b3f50ae6ccb1145efb12901eab9758014",
+    "labelsAndGeometryPreserved": true,
+    "functionalColourPreserved": "Benefit curve / human role identifier"
+  },
+  {
+    "asset": "/diagrams/editorial/operational-reform-knowledge-wide-light.svg",
+    "beforeSha256": "71575c987e40e12ff4ad7ec21cb0019a9777b3ba1417de145a6661a3e01b2e75",
+    "afterSha256": "844db0a5afe94d4d12b9232c3e33ddd64824c9fe8d9627e2ab3f0a382feddd79",
+    "nonColourSha256": "7546bd8540602c56776d707f10d2e064a4cda735abe6d47389a75ea130cd345f",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/operational-reform-knowledge-wide-dark.svg",
+    "beforeSha256": "74592246e17a90dad0de3715ceffb91dc19f2115d3e7e769d2a4b637b41ed462",
+    "afterSha256": "61647947335e6bd4466b993ccc71f205dae298ed2b95fb05768da15eaeaafeec",
+    "nonColourSha256": "7546bd8540602c56776d707f10d2e064a4cda735abe6d47389a75ea130cd345f",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/operational-reform-knowledge-narrow-light.svg",
+    "beforeSha256": "d314cd649750370733a111b9dfe0593b2f994a1ba02faa3e89ba1ad218773257",
+    "afterSha256": "f0d6884a424ecfa2b939c87dc314aaf40cb1ce928ba708f239041f61c2d1bb98",
+    "nonColourSha256": "ae7e33683bbb2c97c09d5aff615572cf24fa5cc38948516c95e68acd28748ea4",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/operational-reform-knowledge-narrow-dark.svg",
+    "beforeSha256": "47d9f615328cb7385afb5d8af9472b92c601a6a8a60fc198090d1df8a68029c1",
+    "afterSha256": "e05b1b288148a9e35d7cfb531ff44394e571407bc0d9251fed1d4c080a0cfffd",
+    "nonColourSha256": "ae7e33683bbb2c97c09d5aff615572cf24fa5cc38948516c95e68acd28748ea4",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/it-investment-capability-wide-light.svg",
+    "beforeSha256": "94c18a46c33427d44cbd2aff27a1aa8f631e93e2b75f47acd17667c3a32514aa",
+    "afterSha256": "5e1e90759ba7b625ea902ba26535bda16e8c5d7154f032d1bf095c734a299315",
+    "nonColourSha256": "e10c61ebc9ef2cb63d8df0e70bdda8c4f117005363b486c41cc32e974b40165b",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/it-investment-capability-wide-dark.svg",
+    "beforeSha256": "bf84f099182ea188dcdc26e6fd7c08b8ec1fcfcefaf6891de1da1aa9fe225d72",
+    "afterSha256": "e42a38a9fd0e9c19bf585f29d35d40f2f86fc3d3ddad067e22979e145c6a0f13",
+    "nonColourSha256": "e10c61ebc9ef2cb63d8df0e70bdda8c4f117005363b486c41cc32e974b40165b",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/it-investment-capability-narrow-light.svg",
+    "beforeSha256": "41e9503c3cb1a834ed9b07b779248e1879997392b18f53159be248d4f3fe5ab8",
+    "afterSha256": "91aedec8752f115cce755a0d551ddeacd47ee162946014c909ecf751cf739c11",
+    "nonColourSha256": "e6e85ec18374922cd6c62511ba98551b4cc19601244f1b505dad7a1bc9fb1d54",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/it-investment-capability-narrow-dark.svg",
+    "beforeSha256": "0d2740a88a188ac5e47554c3c7217d60c6463f0bb5f76c50ff999c47d55fd3c7",
+    "afterSha256": "9e205c906e9b84a6fd8d8cf9f208b4fba3a8b252ce1b326c39ac844a75566a10",
+    "nonColourSha256": "e6e85ec18374922cd6c62511ba98551b4cc19601244f1b505dad7a1bc9fb1d54",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/it-investment-models-wide-light.svg",
+    "beforeSha256": "6be58ecfe4ddd312fbc9174e698e75da733e80b5c74d4bae30463f998badec39",
+    "afterSha256": "43f948cd456b672e0a45a0e08faa0d30b8fce6f3a7076eaa1f61a12d6c97e59b",
+    "nonColourSha256": "e7430013a6c99ff682ab858613e688e2ba0215c690a3b9ff50a0c76092b20759",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/it-investment-models-wide-dark.svg",
+    "beforeSha256": "e9992032f58083c5736b8f14acb8cacb5c938f8898e337c3623173036e73a370",
+    "afterSha256": "d2dacda8dd6f8f53605c80ef80cabb09be005dc8be0af7a1b0820774b4dcb1b3",
+    "nonColourSha256": "e7430013a6c99ff682ab858613e688e2ba0215c690a3b9ff50a0c76092b20759",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/it-investment-models-narrow-light.svg",
+    "beforeSha256": "09ac8287efbef72e8115e3a528a3a6f381afb35c696f7348b3468374a11f721a",
+    "afterSha256": "956bade867d0c4f3cb0b902b91f8cb0e6bffbc7622611a536169bcc0e9ea958d",
+    "nonColourSha256": "c224f1ca6cbce7226a535ed462a9a8ff3de364b0dec17812c0b1019dcd21243b",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/it-investment-models-narrow-dark.svg",
+    "beforeSha256": "ab41638e2c237b837565f42df8dd096c58bde151b1cbd1b5a87e4862516f4840",
+    "afterSha256": "de1c9d9423a5d3d7668e7a03e08ac699a793fa4b1aab8685b6eb8ac528c78835",
+    "nonColourSha256": "c224f1ca6cbce7226a535ed462a9a8ff3de364b0dec17812c0b1019dcd21243b",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/operational-reform-redesign-wide-light.svg",
+    "beforeSha256": "37b53b52ce6e5ff903774ee9a206e8b28a123fcb2281fdf72f84ea1b52dd1a10",
+    "afterSha256": "748929cbf10017c7aeb9e48dcdeac42ba2db040088334e98d10ca1845278c218",
+    "nonColourSha256": "d0d4893cd5758c8c8b48d0773179e95d705a322ebe883ba074e8a91fefdc358d",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/operational-reform-redesign-wide-dark.svg",
+    "beforeSha256": "52d50896c00acabc86e96e266cd8494a6cd68a46874b2bfd9641832a51d2212f",
+    "afterSha256": "37a345d974b49b8c322cc17b6ed1422f56e5d541c1b006773f317d7f4ddb2e2b",
+    "nonColourSha256": "d0d4893cd5758c8c8b48d0773179e95d705a322ebe883ba074e8a91fefdc358d",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/operational-reform-redesign-narrow-light.svg",
+    "beforeSha256": "5946c9cdaae05cd4d3dc32e36f4bec1dfc2ed32ed1ef68e78abc8dae039ed100",
+    "afterSha256": "ebd38ba9200fb61a28316de711ecf6c3c423c57a3862ef8233e544436d7edc96",
+    "nonColourSha256": "b4756ab097db11d3843a49c7817ae875cdc78cebec0bf39ce81217271f5ed999",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/operational-reform-redesign-narrow-dark.svg",
+    "beforeSha256": "549fbd249eaec206d247ac2574eaa7c97e7e5fc4800e541275e996216eea8720",
+    "afterSha256": "8b2e75cd2d63fd4100cc8d133c5410f2f7333c6475438aa85ccc3f9e6fd9a37e",
+    "nonColourSha256": "b4756ab097db11d3843a49c7817ae875cdc78cebec0bf39ce81217271f5ed999",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/operational-reform-evaluation-wide-light.svg",
+    "beforeSha256": "38b4e5d0203aa5a6943fe09c0485b3bd6f3dadb3ee1f762f46eff22db08f3e07",
+    "afterSha256": "d5f26db2b00a52b02ec8a6bb27052c9bd10ef2e8b15985d4294fa4b5fc2631e6",
+    "nonColourSha256": "34444c6e46669d23e6c24874efe8f3b80e4196477d4f3fdf4564e5fde264a0ee",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/operational-reform-evaluation-wide-dark.svg",
+    "beforeSha256": "d2354266dc60a255f062ca541f125e482310073d17db66b81d68be4798ce80f8",
+    "afterSha256": "a4de0f0757cb348d67390d735fda79615a580d1912a5498b1370c499c351aae5",
+    "nonColourSha256": "34444c6e46669d23e6c24874efe8f3b80e4196477d4f3fdf4564e5fde264a0ee",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/operational-reform-evaluation-narrow-light.svg",
+    "beforeSha256": "d815e32d59aef555655412ba606e5abf3392969fdb7fa1a1d8984a9e54bd864d",
+    "afterSha256": "6afc0e13abc92694caf317487d892fe80f2ebe15602710667fe30c49669b820e",
+    "nonColourSha256": "dd92c7724c5473388da137d1b6d37c5b11e42e1f8a52be02ee6c655c0ea2ebb2",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/operational-reform-evaluation-narrow-dark.svg",
+    "beforeSha256": "ceab0c5fd684fce37424162c08aeadd393e688e2c2de0b3b1e0a8344b52fe9d0",
+    "afterSha256": "27061df40d459bed41c1c4d01d21925d62189db31df115bd72f90fce73b2ce60",
+    "nonColourSha256": "dd92c7724c5473388da137d1b6d37c5b11e42e1f8a52be02ee6c655c0ea2ebb2",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/scope-roles-wide-light.svg",
+    "beforeSha256": "d2406e9e420289032403d66e0c36d5a5b70f39cfd91ffe9ba3a54f0676b67743",
+    "afterSha256": "13a88caa79f20b7444b389c521ae4ceae6880fc238567dfff7149720ae00d8c4",
+    "nonColourSha256": "e73646f32c9fba7658601e7ab330cf2cf2290379be406f85f4a1da7487ca5399",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/scope-roles-wide-dark.svg",
+    "beforeSha256": "c45a950d028fbeb9940ebae73879d7022152ed6fafcd1d12abd37cbcfe27b957",
+    "afterSha256": "08b7f7eb7785783cc638c9b0a4bb3c808b582972eba85112703387b93b02b4b9",
+    "nonColourSha256": "e73646f32c9fba7658601e7ab330cf2cf2290379be406f85f4a1da7487ca5399",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/scope-roles-narrow-light.svg",
+    "beforeSha256": "f22a98f388d7b1a9cf0b8f66a6219eae6d9c1727aed8392efe9f7b2c2da5631a",
+    "afterSha256": "34c7f689fa5ef6ba8f6b0a5582f27757433f1724b88f59867d32d0352b3702c7",
+    "nonColourSha256": "2b8a66c9a432a4992672a7508344b00f69bc1c2c8147314ef62ed27407161578",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/scope-roles-narrow-dark.svg",
+    "beforeSha256": "06b8bbd64aafea094e9f7c19a07301484214f6b4c65a01e9d85ea7097cb33176",
+    "afterSha256": "06ecd4712408ca8f0e1fcc4422a7e245e8909d43cc3d30959d616714bc4a91fc",
+    "nonColourSha256": "2b8a66c9a432a4992672a7508344b00f69bc1c2c8147314ef62ed27407161578",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/scope-capacity-wide-light.svg",
+    "beforeSha256": "b6b0f74ded1a8bf1cfd3c7b68fdcf1ed41cf1eca9218fbcbbd9f492a700fad64",
+    "afterSha256": "1fdaa5ff8ff49e1f2e6a873172bd72f1502428c5c404b47cc3c629b5fbe870d2",
+    "nonColourSha256": "fd0c2068739b8dc6c3f5ea68698d8c191209771f5f59a5d1bb6d8ee45c780f27",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/scope-capacity-wide-dark.svg",
+    "beforeSha256": "1d2e872be30adc744cb8474a2b456e8e9a7f062a2833cd98929e2179bce1a1e3",
+    "afterSha256": "aadc7d941d23483482f0e5289e86b37df4be82ccde491dab7b799826621ed7df",
+    "nonColourSha256": "fd0c2068739b8dc6c3f5ea68698d8c191209771f5f59a5d1bb6d8ee45c780f27",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/scope-capacity-narrow-light.svg",
+    "beforeSha256": "0f62d9abf46c1cacb605840394f3568350e9da04339c0e50275e59d9ba6bd7f6",
+    "afterSha256": "e68af6dc01998bd1b5a007f6f8f33dcf5e84ad604700cc235cfb51e49d70c993",
+    "nonColourSha256": "d2a8bda10d145cfe32a9471a562fcb22533d380dce4f10acdd9a46b055b10b2c",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/scope-capacity-narrow-dark.svg",
+    "beforeSha256": "03a6c2e996c4a21ac4af906e7dc80b885293a4c39b822bd37979965c8916596e",
+    "afterSha256": "f6f89491ad2f10eaf4bf9c96cc67872102cbaef0a540d54f907c311c9506c223",
+    "nonColourSha256": "d2a8bda10d145cfe32a9471a562fcb22533d380dce4f10acdd9a46b055b10b2c",
+    "labelsAndGeometryPreserved": true
+  },
+  {
+    "asset": "/diagrams/editorial/ecrs-handoff-wide-light.svg",
+    "beforeSha256": "9094dc9c0a38e7e1c1581d4a5a84359e77bae9845a6a4c226c9cb3f0becc76eb",
+    "afterSha256": "71aee1369e6f07837c5db68a52aa66c9a5bb5347219b0f30cf094f7792cac472",
+    "nonColourSha256": "7654604d62b49a86bf48f340907a9fc79358fdb02185a086c6d948cd417a71cb",
+    "labelsAndGeometryPreserved": true,
+    "functionalColourPreserved": "Benefit curve / human role identifier"
+  },
+  {
+    "asset": "/diagrams/editorial/ecrs-handoff-wide-dark.svg",
+    "beforeSha256": "92b4bf6045f5365afd8f4f0c6a3da7a9d173e2b5b8cd705ee6f9860d2477c709",
+    "afterSha256": "7663c8a7739da0bdc5fed71d2bc31912a4a0cef65e1632b6a28742bdda7d4118",
+    "nonColourSha256": "7654604d62b49a86bf48f340907a9fc79358fdb02185a086c6d948cd417a71cb",
+    "labelsAndGeometryPreserved": true,
+    "functionalColourPreserved": "Benefit curve / human role identifier"
+  },
+  {
+    "asset": "/diagrams/editorial/ecrs-handoff-narrow-light.svg",
+    "beforeSha256": "e4fcafd9396bb417d728bb19a79dcc4480aa35a77c0b462cade9d24a2020f47a",
+    "afterSha256": "d8ff9090cc1081faaf555159f7c21816ab55d3094650aa0530f3f05a13c4a7e6",
+    "nonColourSha256": "5d372d1d2e09c0e1d748537a818c56afa87828a09feeaf16fd123fbba6e18635",
+    "labelsAndGeometryPreserved": true,
+    "functionalColourPreserved": "Benefit curve / human role identifier"
+  },
+  {
+    "asset": "/diagrams/editorial/ecrs-handoff-narrow-dark.svg",
+    "beforeSha256": "5f0cd653608a60b5c125683e074933116da81571baa70d0d430ed156c1d9b591",
+    "afterSha256": "57d1805f338051feab5e2827e94c66c27f02858a0c7cbcd2afe358f859e733ad",
+    "nonColourSha256": "5d372d1d2e09c0e1d748537a818c56afa87828a09feeaf16fd123fbba6e18635",
+    "labelsAndGeometryPreserved": true,
+    "functionalColourPreserved": "Benefit curve / human role identifier"
   }
 ]
