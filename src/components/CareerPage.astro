@@ -1,6 +1,7 @@
 ---
 import { getEntry, render } from "astro:content";
 import Site from "../layouts/Site.astro";
+import { brandAsset } from "../lib/brand-assets.mjs";
 import MarkdownBody from "./MarkdownBody.astro";
 
 import { statusLabel, publicEntry, base } from "../lib/site";
@@ -23,7 +24,7 @@ const d = entry.data;
   title={d.seo_title ?? d.title}
   analyticsTitle={d.title}
   summary={d.summary}
-  ogImage="og/career.png"
+  ogImage={brandAsset("og/career.png")}
   ogType="profile"
   section="career"
   lastUpdated={d.last_updated}
