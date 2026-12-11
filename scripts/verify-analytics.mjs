@@ -14,12 +14,12 @@ const walk = (dir) => fs.readdirSync(dir, { withFileTypes: true }).flatMap((entr
 const pages = walk("dist").filter((file) => file.endsWith(".html") && !file.endsWith("google57af630fc0ce16af.html"));
 const representativeTypes = new Map([
   ["/", "home"], ["/about/", "about"],
-  ["/ai/", "ai"], ["/dx/", "dx"], ["/planning/", "planning"], ["/system-design/", "system-design"],
+  ["/projects/", "index"], ["/essays/", "index"],
   ["/essays/rethink-work-before-ai/", "article"],
-  ["/foundations/ai-business-design/", "book"],
+  ["/essays/ai-investment-strategy/", "book"],
   ["/cases/customer-support-ai-dx/", "case"],
   ["/career/", "career"], ["/garden-notes/", "garden_notes"],
-  ["/reference/", "reference"],
+
 ]);
 for (const file of pages) {
   const $ = load(fs.readFileSync(file, "utf8"));

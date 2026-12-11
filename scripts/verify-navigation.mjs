@@ -16,7 +16,7 @@ const routeFromUrl = (value) => {
 const htmlForRoute = (route) =>
   path.join("dist", ...(route ? route.split("/") : []), "index.html");
 // Archive pages are noindex bridges to indexed obsolete content.
-for (const route of ["retired"]) locations.push(`https://rosarium-tech.com/${route}/`);
+assert(!fs.existsSync("dist/retired/index.html"), "The abolished archive must not appear in navigation");
 const routes = new Set(locations.map(routeFromUrl));
 const pages = new Map();
 

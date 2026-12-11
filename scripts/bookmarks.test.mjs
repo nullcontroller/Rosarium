@@ -53,6 +53,7 @@ test("new eligibility is state-driven and excludes private, historical, Career a
   assert(
     !isBookmarkable(
       entry("cases/design-studies", { section: "cases", layer: "case" }),
+      [{ from: "/cases/design-studies/" }],
     ),
   );
 });
@@ -97,7 +98,7 @@ test("catalogue distinguishes registered successors, readable retired items, ind
     entry("cases/design-studies", { section: "cases", layer: "case" }),
     entry("cases/customer-support-ai-dx", { section: "cases", layer: "case" }),
   ];
-  const c = buildBookmarkCatalog(originals);
+  const c = buildBookmarkCatalog(originals, [{ from: "/cases/design-studies/", to: "/cases/", disposition: "統合", fragments: {} }]);
   assert.equal(
     resolveBookmark(item("foundations/llm-as-probabilistic-model"), c).state,
     "退役記事",
@@ -114,7 +115,7 @@ test("catalogue distinguishes registered successors, readable retired items, ind
     section: "software-engineering",
     layer: "ai-design",
   });
-  const integrated = buildBookmarkCatalog([target]);
+  const integrated = buildBookmarkCatalog([target], [{ from: "/software-engineering/code-generation-boundaries/", to: "/software-engineering/development-workflow/", disposition: "簡素化", fragments: {} }]);
   const saved = item("software-engineering/code-generation-boundaries");
   assert.equal(
     resolveBookmark(saved, integrated).url,

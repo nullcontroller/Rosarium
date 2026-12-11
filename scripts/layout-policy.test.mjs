@@ -6,7 +6,7 @@ test("sidebar policy preserves chapter TOC, empty tabs and disabled-page behavio
     for (const headingCount of [0, 1, 3]) for (const chapterCount of [0, 2]) {
       const hasPageToc = chapterCount > 0 || headingCount > 0;
       assert.deepEqual(rightSidebarPolicy({showRightSidebar, showReference, headingCount, chapterCount}), {
-        hasPageToc, referenceSidebar: showRightSidebar && (hasPageToc || showReference),
+        hasPageToc, referenceSidebar: showRightSidebar && hasPageToc,
       });
     }
   }

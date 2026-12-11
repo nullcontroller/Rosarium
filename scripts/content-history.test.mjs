@@ -39,8 +39,8 @@ test("new publication is not duplicated as a revision; revisions stay chronologi
   assert.equal(events[4].type, "revised");
   assert(events[4].text.includes("AIと人間の役割分担を図解"));
   const adoptionEvents = contentHistory("practices/ai-adoption-and-effective-use", {});
-  assert.deepEqual(adoptionEvents.map(event => event.date), ["2026-09-23", "2026-10-07", "2026-10-08", "2026-10-16"]);
-  assert.equal(adoptionEvents.at(-1).type, "integrated");
+  assert.equal(adoptionEvents.length, 1, "Deleted sources no longer need individual article history data");
+  assert(recentGrowth.some(day=>day.changes.some(change=>typeof change==="string" && change.includes("統合"))), "Formal integration history remains in Garden Notes");
 });
 
 test("aggregate counts separate publication, revision and Case without titles", () => {
@@ -50,16 +50,16 @@ test("aggregate counts separate publication, revision and Case without titles", 
 });
 
 test("update_note is preserved in the dated revision without duplicating an event", () => {
-  const id = "foundations/applicability-and-delegation";
+  const id = "example/article";
   const data = { updated_at: "2026-10-08", update_note: "価値・Riskに加え、検証・修正・復旧の負担を含む委任判断を追加" };
   const events = contentHistory(id, data);
   assert.equal(events.filter(event => event.date === "2026-10-08").length, 1);
   assert(events.find(event => event.date === "2026-10-08").text.includes(data.update_note));
-  assert.equal(events.at(-1).date, "2026-12-04");
+  assert.equal(events.at(-1).date, "2026-10-08");
   assert.equal(contentHistory("example/article", data).at(-1).type, "revised");
-  const long = contentHistory("practices/adoption-governance", { updated_at: "2026-10-09", update_note: "追加の実質改訂" });
-  assert.equal(long.length, 5);
-  assert(long.some(event => event.date === "2026-12-04" && event.type === "revised"));
+  const long = contentHistory("example/second", { updated_at: "2026-10-09", update_note: "追加の実質改訂" });
+  assert.equal(long.length, 2);
+  assert(long.some(event => event.date === "2026-10-09" && event.type === "revised"));
   assert.equal(long[0].type, "published");
 });
 

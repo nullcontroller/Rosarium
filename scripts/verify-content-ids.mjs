@@ -81,7 +81,15 @@ export function verifyContentIds() {
     .trim()
     .split(/\r?\n/)
     .filter((file) => file.endsWith(".md"));
+  // Author-approved removals are recorded in Git, not a new deleted-content registry.
+  // The reserved-ID guard below still prevents reusing a deleted identity.
+  const approvedRemoved = new Set(git(
+    "log", "HEAD", "--grep=^Content-Removal-Approved: author$",
+    "--format=", "--name-only", "--diff-filter=D", "--", "src/content",
+  ).split(/\r?\n/).filter(Boolean));
   const remember = (commit, file) => {
+    if (approvedRemoved.has(file)) return;
+    if (protectedEntries.has(key(identityForFile(file)))) return;
     const d = data(git("show", `${commit}:${file}`));
     if (d && d.public !== false && d.status !== "draft") {
       const identity = identityForFile(file);

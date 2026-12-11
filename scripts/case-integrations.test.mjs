@@ -10,7 +10,7 @@ test("production keeps the source case until the replacement becomes visible", (
   const source = entry(plan.sourceId), other = entry("cases/another-personal");
   assert.deepEqual(integratedPersonalCases([source, other]), [source, other]);
   assert.equal(integrationPreview(plan.sourceId, new Set([plan.sourceId]), true), undefined);
-  assert.deepEqual(compatibilityUrls.find(record => record.from === plan.compatibility.from), plan.compatibility);
+  assert.equal(compatibilityUrls.find(record => record.from === plan.compatibility.from), undefined, "The author-approved old source URL now uses common 404");
 });
 test("review and future publication show a single integrated case without an intermediate group", () => {
   const source = entry(plan.sourceId), book = entry(plan.bookId), other = entry("cases/another-personal");
@@ -34,7 +34,7 @@ test("a publication fixture resolves a legacy saved ID through the existing succ
   const savedIdentity = { collection: "pages", id: plan.sourceId };
   const source = entry(plan.sourceId, { lifecycle: "retired" });
   const successor = entry(plan.successorId);
-  const records = buildBookmarkCatalog([source, successor]).records;
+  const records = buildBookmarkCatalog([source, successor], [plan.compatibility]).records;
   const record = records.find(r => r.collection === savedIdentity.collection && r.id === savedIdentity.id);
   assert.equal(record.resolution, "integrated");
   assert.equal(record.lifecycle, "retired");

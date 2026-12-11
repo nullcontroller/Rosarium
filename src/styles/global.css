@@ -2324,40 +2324,6 @@ article[data-lifecycle="retired"],
   font-size: 0.76rem;
   font-variant-numeric: tabular-nums;
 }
-.design-area-list {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0;
-  margin: 1.25rem 0;
-  padding: 0;
-  list-style: none;
-  border-block-start: 1px solid var(--border);
-}
-.design-area-list li {
-  padding: 1rem 1.1rem 1rem 0;
-  border-block-end: 1px solid var(--border);
-}
-.design-area-list li:nth-child(even) {
-  padding-inline-start: 1.1rem;
-  border-inline-start: 1px solid var(--border);
-}
-.design-area-list h3,
-.design-area-list p {
-  margin-block: 0.25rem;
-}
-@media (max-width: 700px) {
-  .design-flow,
-  .design-area-list {
-    grid-template-columns: 1fr;
-  }
-  .design-area-list li,
-  .design-area-list li:nth-child(even) {
-    padding-inline: 0;
-    border-inline-start: 0;
-  }
-}
-
-
 /* Case/Book indexes: titles lead; chapter navigation belongs to the Book. */
 .book-list-entry .content-title {
   font-size: clamp(1.3rem, 1.1rem + 0.6vw, 1.85rem);
@@ -2701,7 +2667,6 @@ main [data-toc-target] { scroll-margin-top:var(--toc-scroll-offset,6rem); }
 
 
 /* Design-study domain is the primary identifier, before the article title. */
-.document-header > .design-area { order: -1; }
 
 /* Utility-link placement stays stable; typography follows ordinary links. */
 a.sitemap-entry {
@@ -2720,3 +2685,6 @@ a.sitemap-entry:hover { text-decoration:underline; text-decoration-thickness:.12
 
 /* The lower Home lists share density without changing other content cards. */
 .home-case-list .content-summary { margin: .25rem 0 0; font-size: .875rem; line-height: 1.65; -webkit-line-clamp: 4; }
+
+/* Shared narrow layout previously lived in the removed dictionary panel. */
+@media (max-width:760px){.sidebar{display:none}.masthead .brand{width:max-content}}

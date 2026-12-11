@@ -1,107 +1,31 @@
 ---
 import { getCollection } from "astro:content";
 import Site from "../layouts/Site.astro";
-import DesignStudiesGateway from "../components/DesignStudiesGateway.astro";
-import SeriesIndex from "../components/SeriesIndex.astro";
-import { caseStudies, type Entry } from "../lib/navigation";
-import { base, activeEntry, url } from "../lib/site";
 import PageHeader from "../components/PageHeader.astro";
-import { independentCases } from "../lib/case-context.mjs";
-import { isDraftPreview } from "../lib/draft-preview.mjs";
-import { visibleDesignStudies } from "../lib/design-study-discovery";
-import { integratedPersonalCases } from "../data/case-integrations.mjs";
-const all = await getCollection("pages", entry => activeEntry(entry) || isDraftPreview(entry, process.env.ROSARIUM_DRAFT_PREVIEW));
-const personalCases: Entry[] = integratedPersonalCases(independentCases(all, "personal", caseStudies));
-const virtualCases = visibleDesignStudies(all);
-const businessArticles: Entry[] = independentCases(all, "business", caseStudies);
-const caseGroups = [{ id: "active-cases", studies: caseStudies.filter((study) => all.some((entry) => entry.id === study.book)) }];
-const caseAnchor = (id: string) => `case-${id.split("/").pop()}`;
-
-const headings = [
-  { depth: 2, slug: "active-cases-heading", text: "業務実務事例" },
-  ...caseGroups.filter((group) => group.studies.length > 0).flatMap((group) => [
-  ...group.studies.map((study) => ({ depth: 3, slug: caseAnchor(study.book), text: all.find((entry) => entry.id === study.book)!.data.title })),
-  ]),
-  ...(personalCases.length ? [{ depth: 2, slug: "personal-cases-heading", text: "個人開発事例" }] : []),
-  ...(virtualCases.length ? [{ depth: 2, slug: "virtual-cases-heading", text: "仮想設計事例" }] : []),
-  { depth: 2, slug: "past-cases-heading", text: "過去の事例" },
-];
+import ContentLink from "../components/ContentLink.astro";
+import { publishedEntry } from "../lib/site";
+const entries = (await getCollection("pages", publishedEntry))
+  .filter(
+    (entry) =>
+      entry.id.startsWith("cases/") &&
+      !entry.id.startsWith("cases/asset-management-app-a-architecture") &&
+      (!entry.data.series || entry.data.order === 0),
+  )
+  .sort((a, b) => (a.data.order ?? 0) - (b.data.order ?? 0));
 ---
 
-<Site title="事例" section="cases" headings={headings}>
-  <PageHeader alignHero navigationPath="cases" title="事例" />
-  <link slot="head" rel="stylesheet" href={`${base}/diagrams/editorial/figures.css`} />
-  <figure class="diagram diagram-static editorial-figure">
-    <div class="editorial-wide">
-      <img class="diagram-light" src={`${base}/diagrams/editorial/case-families-wide-light.svg`} width="680" height="208" loading="lazy" alt="業務実務事例と個人開発事例は対等な区分。実務から条件を変えた仮想設計が派生し、実際の業務成果とは区別される。" />
-      <img class="diagram-dark" src={`${base}/diagrams/editorial/case-families-wide-dark.svg`} width="680" height="208" loading="lazy" alt="業務実務事例と個人開発事例は対等な区分。実務から条件を変えた仮想設計が派生し、実際の業務成果とは区別される。" />
-    </div>
-    <div class="editorial-narrow">
-      <img class="diagram-light" src={`${base}/diagrams/editorial/case-families-narrow-light.svg`} width="280" height="208" loading="lazy" alt="業務実務事例と個人開発事例は対等な区分。実務から条件を変えた仮想設計が派生し、実際の業務成果とは区別される。" />
-      <img class="diagram-dark" src={`${base}/diagrams/editorial/case-families-narrow-dark.svg`} width="280" height="208" loading="lazy" alt="業務実務事例と個人開発事例は対等な区分。実務から条件を変えた仮想設計が派生し、実際の業務成果とは区別される。" />
-    </div>
-  </figure>
-  {caseGroups
-    .filter((group) => group.studies.length > 0)
-    .map((group) => (
-      <section id={group.id} aria-labelledby="active-cases-heading">
-        <h2 id="active-cases-heading">業務実務事例</h2>
-        <p>実際の業務課題、著者の担当範囲と設計判断、確認できた結果を示します。</p>
-        {group.studies.map((study) => (
-          <div id={caseAnchor(study.book)} class="case-study-index">
-            <SeriesIndex
-              entry={all.find((e) => e.id === study.book)!}
-              all={all}
-              showCover={false}
-              showIcons={false}
-              heading="h3"
-            >
-              <div slot="details">
-                {study.referenceNote && <p class="meta">{study.referenceNote}</p>}
-                <dl class="case-outcome" aria-label="課題から結果まで">
-                  <div>
-                    <dt>課題</dt>
-                    <dd>{study.challenge}</dd>
-                  </div>
-                  <div>
-                    <dt>設計</dt>
-                    <dd>{study.designSummary}</dd>
-                  </div>
-                  <div>
-                    <dt>{study.book === "cases/customer-support-ai-dx" ? "設計の到達点" : "結果"}</dt>
-                    <dd>{study.result}</dd>
-                  </div>
-                </dl>
-                <DesignStudiesGateway entries={all} caseId={study.book} heading="h4" />
-              </div>
-            </SeriesIndex>
-          </div>
-        ))}
-        {businessArticles.map(entry => <SeriesIndex entry={entry} all={all} showCover={false} showIcons={false} heading="h3" />)}
-      </section>
+<Site
+  title="実践事例"
+  section="cases"
+  summary="実際の業務で担当した課題、比較した選択肢、設計判断と確認できた結果を示します。詳細章では判断の根拠と検証範囲を確認できます。"
+>
+  <PageHeader
+    title="実践事例"
+    summary="実際の業務で担当した課題、比較した選択肢、設計判断と確認できた結果を示します。詳細章では判断の根拠と検証範囲を確認できます。"
+  />
+  <div class="document-list">
+    {entries.map((entry) => (
+      <ContentLink entry={entry} heading="h2" />
     ))}
-  {personalCases.length > 0 && (
-    <section id="personal-cases" aria-labelledby="personal-cases-heading">
-      <h2 id="personal-cases-heading">個人開発事例</h2>
-      <p>個人で企画・設計・開発・運用したシステムの技術的な実践と設計判断を示します。</p>
-      {personalCases.map(entry => <SeriesIndex entry={entry} all={all} showCover={false} showIcons={false} heading="h3" />)}
-    </section>
-  )}
-  {virtualCases.length > 0 && (
-    <section id="virtual-cases" aria-labelledby="virtual-cases-heading">
-      <h2 id="virtual-cases-heading">仮想設計事例</h2>
-      <p>実務経験から条件を変えて検討した設計事例です。実際の業務成果とは区別します。</p>
-      {virtualCases.map(entry => <SeriesIndex entry={entry} all={all} showCover={false} showIcons={false} heading="h3" />)}
-    </section>
-  )}
-  <section id="past-cases" aria-labelledby="past-cases-heading">
-    <h2 id="past-cases-heading">過去の事例</h2>
-    <p><a href={url("retired/obsolete-cases")}>過去の参考事例（OBSOLETE）</a></p>
-  </section>
+  </div>
 </Site>
-
-<style>
-  #past-cases { margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }
-  #past-cases h2 { margin-top: 0; }
-  #personal-cases :global(.content-title) { text-wrap: balance; }
-</style>

@@ -1,4 +1,3 @@
-import { designStudyGroups } from "../data/design-studies.mjs";
 import { load } from "cheerio";
 
 /** Visible page names come from rendered headings, not URL segments or SEO suffixes. */
@@ -26,13 +25,9 @@ export function buildBreadcrumbs({ pathname, title, entries, labels, primaryPath
     add(path);
   };
   const entry = byId.get(route);
-  if (route === "cases/design-studies" || designStudyIds.includes(route)) {
-    add("cases");
-    const group = designStudyGroups.find(group => route.startsWith(group.idBase + "/"));
-    if (group) add(group.caseId);
-  } else if (entry) {
+  if (entry) {
     const archive = archiveGroup(entry);
-    if (archive) { add("retired"); }
+    if (archive) { add("cases"); }
     else addArea(primaryPath(entry));
     const cover = entry.data.series && entries.find(other => other.data.series === entry.data.series && other.data.order === 0);
     if (cover && cover.id !== route) add(cover.id);

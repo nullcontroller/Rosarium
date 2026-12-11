@@ -1,4 +1,3 @@
-import { designStudyDiagrams } from "./design-study-diagrams.ts";
 
 export type CaseNodeKind =
   "human" | "ai" | "knowledge" | "system" | "decision" | "feedback";
@@ -47,7 +46,6 @@ export interface CaseDiagramModel {
 }
 // Reader-facing explanations; overview and chapter diagrams serve different reading questions.
 export const caseDiagrams: Record<string, CaseDiagramModel> = {
-  ...designStudyDiagrams,
   "maintenance-documentation-debt": {
     "title": "AIは候補を提示し、人間が変更を判断する",
     "intro": "今回は現在のコードを正本として仕様書を照合しました。コードだけでは決まらない部分は人間が判断し、最終修正も人間が行います。",

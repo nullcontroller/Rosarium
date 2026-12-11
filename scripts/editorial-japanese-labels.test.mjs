@@ -3,6 +3,13 @@ test('Japanese explanatory labels retain original identities, graph connections 
  const changes=JSON.parse(fs.readFileSync('docs/visual-editorial/japanese-label-changes.json'));
  assert(changes.length>0);
  for(const file of new Set(changes.map(r=>r.file))){
+  if(!fs.existsSync(file)){
+   const sourceId=file.match(/^public\/diagrams\/static\/(.+)-\d+-(?:light|dark)\.svg$/)?.[1]?.replaceAll('--','/');
+   const approved=new Set(execFileSync('git',['diff','--diff-filter=D','--name-only','4ccaf28^','4ccaf28','--','src/content'],{encoding:'utf8'}).trim().split('\n'));
+   assert(sourceId&&approved.has('src/content/'+sourceId+'.md'), 'Missing asset must belong to an author-approved removed source: '+file);
+   assert(!fs.existsSync('src/content/'+sourceId+'.md'));
+   continue;
+  }
   const $=load(fs.readFileSync(file,'utf8'),{xmlMode:true});
   const old=load(execFileSync('git',['show',`8dbd326c980ae4c703aa294d0c5f056ce702f3c9:${file}`],{encoding:'utf8'}),{xmlMode:true});
   const graphIds=q=>q('g.node').toArray().map(e=>q(e).attr('id'));

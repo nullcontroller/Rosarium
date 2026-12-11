@@ -4,7 +4,6 @@ import { label } from "./site";
 import { iconForPath } from "./icons";
 import { archiveTitle } from "./archive";
 import { dxCategories } from "./dx";
-import { designStudies } from "../data/design-studies.mjs";
 import { caseContext } from "./case-context.mjs";
 import { domainLabels, primaryDomain, domainResponsibilities } from "../data/knowledge-domains.mjs";
 export type Entry = CollectionEntry<"pages">;
@@ -61,66 +60,12 @@ export const readingCategories = [
 ] as const satisfies readonly NavigationItem[];
 
 export const navigation: readonly (readonly NavigationItem[])[] = [
-  [
-    {
-      path: "",
-      title: "庭",
-      summary: "Rosariumの入口",
-      icon: iconForPath(""),
-    },
-  ],
-  [
-    {
-      path: "planning",
-      title: "IT戦略・企画",
-      summary: domainResponsibilities["planning"].role,
-      icon: iconForPath("planning"),
-      sections: ["planning"],
-    },
-    {
-      path: "dx",
-      title: "DX",
-      summary: domainResponsibilities["dx"].role,
-      icon: iconForPath("dx"),
-      sections: ["dx", "practices", ...dxCategories.map((category) => `dx/${category.id}`)],
-    },
-    {
-      path: "system-design",
-      title: "システム設計",
-      summary: domainResponsibilities["system-design"].role,
-      icon: iconForPath("system-design"),
-      sections: ["system-design", "ai-design", "architecture", "knowledge-context", "evaluation-hitl", "software-engineering"],
-    },
-    {
-      path: "ai",
-      title: "AI・数理",
-      summary: domainResponsibilities["ai"].role,
-      icon: iconForPath("articles"),
-      sections: ["ai", "ai-mathematics", "ai-theory"],
-    },
-    {
-      path: "cases",
-      title: "事例",
-      summary: "実務での課題、設計判断、実装、結果をまとめた事例。",
-      icon: iconForPath("cases"),
-      sections: ["cases"],
-    },
-    {
-      path: "career",
-      title: "キャリア",
-      summary: "運営者の専門性・実務経験・今後の方向性。",
-      icon: iconForPath("career"),
-    },
-  ],
-  [
-    {
-      path: "retired",
-      title: archiveTitle,
-      shortLabel: "旧・退役",
-      summary: "旧記事・役割を終えた記事",
-      icon: iconForPath("retired"),
-    },
-  ],
+[{"path":"","title":"庭","summary":"著者の思想・能力・今後の方向性","icon":"home"},
+{"path":"cases","title":"実践事例","summary":"実務での課題と設計判断","icon":"cases"},
+{"path":"projects","title":"個人開発","summary":"要求分析から開発・運用まで","icon":"cases"},
+{"path":"essays","title":"論考","summary":"IT戦略・業務改革・設計思想","icon":"articles"},
+{"path":"career","title":"キャリア","summary":"経験・専門性・希望する仕事","icon":"career"}],
+[{path:"about",title:"Rosariumとは？",summary:"目的と公開方針",icon:iconForPath("about")},{path:"garden-notes",title:"Garden Notes",summary:"主要な公開変更履歴",icon:iconForPath("updates")}],
 ];
 export const designTopics = [
   [
@@ -173,10 +118,7 @@ export const layerPath = (layer: string) =>
     career: "career",
     reference: "reference",
   })[layer] || "about";
-export const entryPrimaryPath = (entry: Entry) => {
-  const domain = primaryDomain(entry);
-  return domain;
-};
+export const entryPrimaryPath = (entry: Entry) => entry.id.startsWith("cases/asset-management-app-a-architecture") ? "projects" : entry.id.startsWith("cases/") ? "cases" : "essays";
 export const publicationType = (e: Entry) =>
   !e.data.publication_format && e.data.kind === "case" ? "Case" :
   ({ article: "Article", book: "Book", series: "連載", essay: "Essay" })[
@@ -386,7 +328,6 @@ export const navigationItemForPath = (path: string) =>
 // Reader-facing types use explicit evidence registries, never titles or kind: case alone.
 export const contentType = (entry: Entry) => {
   if (caseContext(entry, caseStudies) === "personal") return "個人開発事例";
-  if (entry.id === "cases/design-studies" || designStudies.some(study => study.id === entry.id)) return "仮想設計";
   if (entry.id === "software-engineering/engineering-judgment-in-ai-code-review") return "実務事例";
   if (caseStudies.some(study => entry.id === study.book || entry.id.startsWith(study.book + "/"))) return "実務事例";
   if (entry.data.kind === "case" || entry.data.layer === "case" || entry.data.section === "cases") return "事例";

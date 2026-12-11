@@ -1,104 +1,34 @@
 ---
 import Site from "../layouts/Site.astro";
 import PageHeader from "../components/PageHeader.astro";
-import { archiveTitle } from "../lib/archive";
-import { base, url, staticLastUpdatedForPath } from "../lib/site";
 ---
 
-<Site showReference={false}
+<Site
   title="Rosariumとは？"
-  summary="Rosariumの目的と制作背景、扱う専門領域、コンテンツの読み方、発信・編集方針を紹介します。"
   section="about"
+  summary="著者の考え、実践能力、今後取り組みたい仕事を伝えるための技術ポートフォリオです。"
 >
-  <link slot="head" rel="stylesheet" href={`${base}/diagrams/editorial/figures.css`} />
   <PageHeader title="Rosariumとは？" />
-  <article class="prose" data-pagefind-body>
-    <span hidden data-pagefind-meta="title">Rosariumとは？</span>
-    <span hidden data-pagefind-meta="summary">Rosariumの目的と制作背景、扱う専門領域、コンテンツの読み方、発信・編集方針を紹介します。</span>
-    <span hidden data-pagefind-meta="last_updated">{staticLastUpdatedForPath("about")}</span>
-    <span hidden data-pagefind-meta="content_kind">サイト紹介</span>
-    <span hidden data-pagefind-meta="icon">about</span>
-    <h2>Rosariumの目的</h2>
+  <article class="prose">
+    <h2>この庭で伝えたいこと</h2>
     <p>
-      Rosariumは、IT戦略・企画、DX、システム設計、AI・数理の専門知識と、具体的な問題解決・設計判断を整理・公開する技術ポートフォリオです。著者の経歴・専門性・今後の方向性はキャリアページにまとめています。
-    </p>
-    <figure class="diagram diagram-static editorial-figure">
-      <div class="editorial-wide">
-        <img class="diagram-light" src={`${base}/diagrams/editorial/knowledge-map-wide-light.svg`} width="680" height="318" loading="lazy" alt="四つの専門領域が対等な視点から事例に関係し、用語・数式集が共通知識として支える。キャリアは著者の経験・専門性を示す。" />
-        <img class="diagram-dark" src={`${base}/diagrams/editorial/knowledge-map-wide-dark.svg`} width="680" height="318" loading="lazy" alt="四つの専門領域が対等な視点から事例に関係し、用語・数式集が共通知識として支える。キャリアは著者の経験・専門性を示す。" />
-      </div>
-      <div class="editorial-narrow">
-        <img class="diagram-light" src={`${base}/diagrams/editorial/knowledge-map-narrow-light.svg`} width="280" height="462" loading="lazy" alt="四つの専門領域と事例の関係、キャリア、共通知識としての用語・数式集。" />
-        <img class="diagram-dark" src={`${base}/diagrams/editorial/knowledge-map-narrow-dark.svg`} width="280" height="462" loading="lazy" alt="四つの専門領域と事例の関係、キャリア、共通知識としての用語・数式集。" />
-      </div>
-    </figure>
-    <p>担当経験はキャリア、実務での判断と成果は事例、判断を支える原則は技術記事で確認できます。実務事例、仮想設計ケーススタディ、研究・考察を区別して掲載しています。</p>
-    <p><a href={url("career")}>担当経験と職務の強みを見る</a> · <a href={url("cases")}>実務成果と設計事例を見る</a></p>
-    <h2>制作した背景と、知識を公開する理由</h2>
-    <p>
-      学習と実務の両方から、仕事やシステムの課題を捉え、適切な手段を選ぶ判断を考えています。
+      Rosariumは、著者が何を考え、何ができ、どのような仕事に取り組みたいかを伝えるための技術ポートフォリオです。
     </p>
     <p>
-      技術の説明だけでなく、使う場面の条件や、人間が担う判断との関係を大切にしています。
+      技術知識の網羅性や記事数ではなく、実際の経験、要求分析、設計判断とその根拠を重視します。学習範囲は広く、公開範囲は厳選し、掲載内容は深く。長期的に品質を維持できる範囲を選びます。
     </p>
+    <h2>経験と考察を分けて読む</h2>
     <p>
-      Rosariumでは、こうした考え方と具体的な事例を、学習や設計の参考として読める形で紹介しています。
+      <a href="/cases/">実践事例</a>では本人の担当・判断・確認結果、
+      <a href="/projects/">個人開発</a>では要求から運用までの選択、
+      <a href="/essays/">論考</a>
+      では思想と適用条件を示します。期待効果、試算と実測成果を区別します。
     </p>
-    <h2>Rosariumという名前について</h2>
-    <p>Rosariumは「薔薇園」「薔薇の庭」を意味する言葉です。</p>
+    <h2>現在と今後</h2>
     <p>
-      記事をただ増やすのではなく、知識を育て、手入れし、剪定し、植え替える場所として運営しています。
-    </p>
-    <p>
-      知識には有効な条件があります。前提や環境が変わったときには、現在の判断にそのまま使えるかを確かめる必要があります。
-    </p>
-    <h2>公開した知識にも手を入れる</h2>
-    <p>
-      知識のライフサイクル（Knowledge
-      Lifecycle）は、決まった順番で一度進めて終わるものではありません。学習や利用から得た情報を、次の見直しへ戻します。
-    </p>
-    <p>記事を読む際には、根拠、前提、適用範囲を確認してください。過去の事例には、現在とは異なる技術環境での判断が含まれます。</p>
-    <p>現役記事（ACTIVE）は現在の考え方として公開し、旧記事（OBSOLETE）は当時の前提や判断を示す参考記事として残します。退役記事（RETIRED）は独立した役割を終えた記録です。</p>
-    <p>現在の考え方と過去の記録を区別し、判断の前提を確かめながら読めるようにしています。</p>
-    <p><a href={url("retired")}>{archiveTitle}</a></p>
-    <h2>扱う専門領域</h2>
-    <p>
-      業務や利用者の課題を起点に、AI・人間・データ・既存システムの役割を決め、運用・改善・終了までを考えます。
-    </p>
-    <p>
-      AIを業務へ適用する設計（Applied
-      AI）、業務やサービスのあり方を変えるDX、仕組み全体を組み立てるシステムアーキテクチャを、一続きの設計問題として扱います。
-    </p>
-    <p><a href={url("planning")}>IT戦略・企画</a>では「何を、なぜ、どこまで実現するか」を、<a href={url("system-design")}>システム設計</a>では「要求をどのようなシステムとして実現するか」を扱います。実装・検証・運用へつなぎ、評価結果から前の判断へ戻ります。現在、企画を担当した公開事例はありません。</p>
-    <p>以下の領域を、事例と合わせて整理しています。</p>
-    <ul>
-      <li>回答に使う知識とその場の条件（ナレッジ / コンテキスト）</li>
-      <li>結果の評価と人間の判断（評価・ヒューマンレビュー）</li>
-      <li>システムの維持・変更・終了（Software Lifecycle）</li>
-      <li>既存資産の理解と改善（Legacy Modernization）</li>
-    </ul>
-    <h2>コンテンツの構成と読み方</h2>
-    <p>関心に応じて、必要な領域から読めます。<a href={url("planning")}>IT戦略・企画</a>は何を、なぜ、どこまで実現するか、<a href={url("dx")}>DX</a>は業務・組織の変革、<a href={url("system-design")}>システム設計</a>は要求を要件・方式へ具体化する判断、<a href={url("ai")}>AI・数理</a>は数学的・計算的な基礎を扱います。</p>
-    <p>技術記事を読む経路の一例として、次の流れがあります。業務の設計課題がある場合は、システム設計から直接読めます。</p>
-    <ol>
-      <li><a href={url("ai-theory")}>AI理論</a>：なぜそう振る舞うかを理解する。</li>
-      <li><a href={url("ai-design")}>AI設計</a>：その性質を前提に、どう設計するかを考える。</li>
-      <li><a href={url("practices")}>実践知</a>：業務・組織・開発への適用を考える。</li>
-    </ol>
-    <p>確率・分布・数式を深掘りするときは<a href={url("ai-mathematics")}>数学</a>を、専門領域を横断する論考は<a href={url("essays")}>考察の一覧</a>を参照できます。各領域の役割や関係は<a href={url("sitemap")}>サイトマップ</a>に整理しています。</p>
-    <h2>複雑な構造を可視化して伝える</h2>
-    <p>AI・Knowledge・人間の判断・既存システム・Feedback Loopの関係は、文章だけでは把握しにくいことがあります。事例では、文章と図、必要なinteractionを組み合わせ、処理の流れと責任の境界を辿れるようにします。</p>
-    <p>図は装飾として増やすのではなく、設計判断を理解するために使います。操作しなくても主要な構造が読める説明を残し、動きや選択によって詳細を確かめられる形を目指します。</p>
-    <h2>発信・編集方針</h2>
-    <p>
-      AIを使うこと自体を目的にせず、誰にどんな価値が届くかを先に考えます。
-    </p>
-    <p>
-      AIの出力をそのまま業務上の確定事項にせず、根拠を確認できること、評価できること、人間が責任を持つ範囲を明らかにすることを重視しています。
-    </p>
-    <p>
-      仕組みを作った後の運用と改善も設計対象です。新しく作ることだけでなく、何を残し、変え、統合し、終わらせるかまで考えます。
+      経歴・専門性と、これから深めたい領域は<a href="/career/">キャリア</a>
+      で区別して説明します。主要な公開変更は
+      <a href="/garden-notes/">Garden Notes</a>に記録します。
     </p>
   </article>
-  <p><a href={url()}>庭に戻る</a></p>
 </Site>

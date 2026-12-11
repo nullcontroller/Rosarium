@@ -60,4 +60,4 @@ Copilotからは、再現条件の確認、更新前後の比較、ログの取�
 
 この過程で見直したのは、プロンプトの表現だけではない。何を判断材料として渡すかと、AIに何を実行させるかの両方であった。次章では、横断検索で見つかった不具合を、私がどのように評価したかを述べる。
 
-情報の役割は[Instruction・Knowledge・Evidenceの責務分離](/knowledge-context/instruction-knowledge-evidence/)、依頼の整理は[プロンプト設計の基本構造](/knowledge-context/prompt-structure/)でも扱っている。
+情報の役割はInstruction・Knowledge・Evidenceの責務分離、依頼の整理はプロンプト設計の基本構造でも扱っている。

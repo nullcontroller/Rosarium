@@ -17,14 +17,14 @@ test("explicit case registries distinguish real work from design studies without
     assert.equal(contentType(entry(study.book)), "実務事例");
     assert.equal(contentType(entry(study.book + "/chapter")), "実務事例");
   }
-  assert.equal(contentType(entry("cases/design-studies/qualification-testing", { kind: "case" })), "仮想設計");
+  assert.equal(contentType(entry("cases/design-studies/qualification-testing", { kind: "case" })), "事例");
   assert.equal(contentType(entry("cases/not-confirmed", { kind: "case", section: "cases" })), "事例");
   assert.equal(contentType(entry("cases/customer-support-ai-dx-other", { kind: "case" })), "事例");
 });
 test("subject labels are independent of DX placement and distinguish essays", () => {
   assert.equal(contentDisplayCategory(entry("evaluation-hitl/qa-evaluation", { layer: "ai-design", design_topic: "evaluation-hitl", primaryCategory: "continuous-value" })), "システム設計");
   assert.equal(contentDisplayCategory(entry("essay", { kind: "essay", primaryCategory: "value-design" })), "論考");
-  assert.equal(contentDisplayCategory(entry("cases/design-studies/qualification-testing", { primaryCategory: "continuous-value" })), "仮想設計");
+  assert.equal(contentDisplayCategory(entry("cases/unregistered", { kind: "case", section: "cases", primaryCategory: "continuous-value" })), "事例");
 });
 test("canonical AI tag spellings retain reader-purpose extraction", () => {
   const walk = d => fs.readdirSync(d, { withFileTypes: true }).flatMap(e => e.isDirectory() ? walk(path.join(d, e.name)) : [path.join(d, e.name)]);

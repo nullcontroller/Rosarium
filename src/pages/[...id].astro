@@ -1,15 +1,12 @@
 ---
 import { hasVisualCodeForArticle } from "../lib/visual-code-presentations.mjs";
 import { isInlineIllustrationAdopted } from "../lib/visual-image-decisions.mjs";
-import ReferenceSearch from "../components/ReferenceSearch.astro";
 import BookmarkToggle from "../components/BookmarkToggle.astro";
 import { isBookmarkable } from "../lib/bookmark-catalog.mjs";
 import { compatibilityFor } from "../data/compatibility-urls.mjs";
 import { integrationPreview } from "../data/case-integrations.mjs";
 import { getCollection, render } from "astro:content";
 import { isDraftPreview } from "../lib/draft-preview.mjs";
-import DesignArea from "../components/DesignArea.astro";
-import { designStudies, designAreaFor } from "../data/design-studies.mjs";
 import Site from "../layouts/Site.astro";
 import { supportPocLegacyFragments } from "../data/support-poc-fragments";
 import { splitRelatedContent, caseEvidenceLinks } from "../lib/related-content.mjs";
@@ -31,7 +28,6 @@ import { bookChapterLegacyFragments } from "../data/book-chapter-fragments";
 import ContentHistory from "../components/ContentHistory.astro";
 import { base, url, layerLabel, publicEntry, publishedEntry, formatDateJa } from "../lib/site";
 import LifecycleNote from "../components/LifecycleNote.astro";
-import DesignStudiesList from "../components/DesignStudiesList.astro";
 import { getArchiveGroup } from "../lib/archive";
 import { iconForEntry } from "../lib/icons";
 import Icon from "../components/Icon.astro";
@@ -62,12 +58,6 @@ const visibleEntries = await getCollection("pages", entry => publicEntry(entry) 
 const visibleIds = new Set(visibleEntries.map(entry => entry.id));
 const pendingIntegration = integrationPreview(entry.id, visibleIds, Boolean(process.env.ROSARIUM_DRAFT_PREVIEW));
 const pendingSuccessor = pendingIntegration && visibleEntries.find(item => item.id === pendingIntegration.successorId);
-const visibleStudies = designStudies.filter(study => visibleIds.has(study.id));
-const studyLinks = visibleStudies
-  .filter(study => study.chapters.some(chapter => entry.id === `${study.sourceCase}/${chapter}`));
-if (studyLinks.length) {
-  content.body += `<section data-design-studies-preview><h2>条件を変えた設計検討</h2><p>実務の追加実績とは区別した仮想設計です。</p><ul>${studyLinks.map(study => `<li><a href="${url(study.id)}">${study.question}</a></li>`).join("")}</ul></section>`;
-}
 const primaryPath = entryPrimaryPath(entry);
 const { headings } = await render(entry);
 const all = await getCollection("pages", publicEntry);
@@ -133,16 +123,15 @@ const bookNavigation = series.length
 >
   {(content.body.includes('editorial-figure') || content.body.includes('/diagrams/')) && <link slot="head" rel="stylesheet" href={`${base}/diagrams/editorial/figures.css`} />}
   {hasVisualCodeForArticle(entry.id) && <link slot="head" rel="stylesheet" href={`${base}/diagrams/editorial/visual-flows.css`} />}
-  {d.layer === "reference" && <ReferenceSearch />}
+
   {d.status === "draft" && <p class="meta" role="note">レビュー用初稿：内容・公開可否は所有者の確認前です。</p>}
   <article data-editorial-reviewed={content.body.includes('editorial-figure') || undefined} id={d.layer === "reference" ? "reference-main-browse" : undefined} data-lifecycle={d.lifecycle} data-archive-kind={getArchiveGroup(entry)} data-pagefind-body>
     <header class="document-header">
-      <DesignArea id={entry.id} />
-      <p class="eyebrow" hidden={!!designAreaFor(entry.id)}>
+      <p class="eyebrow">
         <span hidden data-pagefind-meta="content_kind">{type}</span>
         <span hidden data-pagefind-meta="category">{contentCategory(entry)}</span>
         <span hidden data-pagefind-meta="layer">{layerLabel(d.layer)}</span>
-        {!designAreaFor(entry.id) && <span>{articleType}</span>}
+        <span>{articleType}</span>
       </p>
       <div class="document-title-row">
         <Icon name={iconForEntry(entry)} size="page" />
@@ -150,13 +139,12 @@ const bookNavigation = series.length
         {isBookmarkable(entry) && <BookmarkToggle id={entry.id} />}
       </div>
       <span hidden data-pagefind-meta="icon">{iconForEntry(entry)}</span>
-      {d.summary && !designAreaFor(entry.id) && (
+      {d.summary && (
         <p class="lead" hidden={isBookIntroduction} data-pagefind-meta="summary">
           {d.summary}
         </p>
       )}
       <p class="meta">
-        {designAreaFor(entry.id) && <span>仮想設計 · </span>}
         <span hidden data-pagefind-meta="status">公開</span>
         {publicationState && <span hidden={publicationState === "公開"}>状態：{publicationState}</span>}
         <ContentHistory lastUpdated={d.last_updated} />
@@ -169,7 +157,6 @@ const bookNavigation = series.length
           {d.development_period && <span>開発期間：{d.development_period}（実作業工数ではありません）</span>}
         </p>
       )}
-      {designAreaFor(entry.id) && <p class="lead" data-pagefind-meta="summary">{d.summary}</p>}
       {d.status === "draft" && d.published_at && <p class="meta" data-publication-planned>公開予定：<time datetime={d.published_at}>{formatDateJa(d.published_at)}</time></p>}
       {(d.publication_format || d.layer === "publication") && (
         <span hidden data-pagefind-meta="publication">{timing.value}</span>
@@ -213,7 +200,6 @@ const bookNavigation = series.length
     <div class="prose" data-book-introduction={isBookIntroduction ? "" : undefined} data-toc-exclude={isBookIntroduction ? "" : undefined} id={isBookIntroduction ? "このbookについて" : undefined}>
       <MarkdownBody html={content.body} />
     </div>
-    <DesignStudiesList entries={all} caseId={entry.id} />
     {evidenceLinks.length > 0 && <section class="case-knowledge-links" aria-labelledby="evidence-links-heading">
       <h2 id="evidence-links-heading">{d.section === "cases" ? "この事例で使う設計原則" : "この原則を使う事例"}</h2>
       <ul>{evidenceLinks.map(item => <li><a href={url(item.id)}>{item.data.title}</a></li>)}</ul>

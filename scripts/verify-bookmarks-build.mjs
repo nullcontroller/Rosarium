@@ -48,7 +48,7 @@ for (const entry of entries) {
     excluded++;
   }
 }
-for (const route of ["", "career", "ai", "retired"]) {
+for (const route of ["", "career", "cases", "projects", "essays"]) {
   const $ = load(
     fs.readFileSync(`${root}/${route ? route + "/" : ""}index.html`, "utf8"),
   );

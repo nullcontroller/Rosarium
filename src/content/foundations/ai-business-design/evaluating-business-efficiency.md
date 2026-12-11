@@ -1,11 +1,11 @@
 ---
-summary: "要件をAIで文章化した後、理解・説明・合意形成が不足して手戻りになった経験から、業務全体の効率を考えます。レビューしやすさ、確認コスト、総工数と経過時間を区別した評価、改善後の業務の流れを扱います。"
+summary: 要件をAIで文書化しても設計レビューの合意に至らなかった経験から、理解・説明・レビューまで含めた業務の完成条件を考えます。
 layer: publication
-title: 02. AI導入は効率化とは限らない
-kind: principle
+title: AI導入は効率化とは限らない
+kind: essay
 section: foundations
 status: published
-last_updated: "2026-10-08"
+last_updated: "2026-12-10"
 entry_points:
   - ai
   - dx
@@ -17,7 +17,7 @@ tags:
   - aiエージェント
   - hitl
   - aiガバナンス
-published_at: "2026-08"
+published_at: 2026-08
 canonical: https://zenn.dev/nullcontroller/books/76ed12dcc7e5d7/view/62ecee
 source:
   type: zenn
@@ -28,14 +28,17 @@ source:
   url: https://zenn.dev/nullcontroller/books/76ed12dcc7e5d7/view/62ecee
   published_at: null
   publication_month: 2026-08
-  topics: ["システム設計","生成ai","aiエージェント","hitl","aiガバナンス"]
+  topics:
+    - システム設計
+    - 生成ai
+    - aiエージェント
+    - hitl
+    - aiガバナンス
   zenn_type: null
   metadata:
     title: 第2章　AI導入は効率化とは限らない
     free: false
-series: ai-business-design
-series_title: 『生成AIを業務へ組み込む設計原則 ― AI・人間・既存システムの責任をどう分けるか』
-order: 2
+order: 10
 updated_at: "2026-10-08"
 update_type: revised
 ---
@@ -104,7 +107,7 @@ Markdownは、AIとの情報交換や要件の構造化、中間成果物とし�
 
 必要な承認を省くことが解決にはなりません。根拠や差分を添える、確認しやすい形式にする、生成範囲を小さくするなど、責任を持ってレビューできる仕事へAIの役割を縮めます。
 
-誰が承認し、どの条件でAIを止め、人へ判断を戻すかは、[AI出力の責任境界とHITL](/evaluation-hitl/responsibility-and-hitl/)の設計対象です。その確認工程を含めても価値があるかを評価し、委任範囲へ戻します。範囲の選び方は[AI適用可否と委任レベルの設計](/foundations/applicability-and-delegation/)で整理しています。
+誰が承認し、どの条件でAIを止め、人へ判断を戻すかは、AI出力の責任境界とHITLの設計対象です。その確認工程を含めても価値があるかを評価し、委任範囲へ戻します。範囲の選び方はAI適用可否と委任レベルの設計で整理しています。
 
 ## 自分の言葉で説明できることを確かめる
 
@@ -130,5 +133,3 @@ AIが理解したように見える文章を生成することと、自分が理
 6. レビュー・審議で論点を確認し、合意する
 
 AI導入は、一工程へのツール追加ではなく、AIを含む業務の開始から完了までを設計し直すことです。再設計しても必ず効率化するとは限らないため、導入後の結果を評価し、必要なら既存の方法へ戻すことも選びます。
-
-次の[第03章　AIに聞くことと、AIに仕事を任せることは違う](/foundations/ai-business-design/asking-versus-delegating/)では、仕事に必要な情報をAIが利用できる条件を考えます。

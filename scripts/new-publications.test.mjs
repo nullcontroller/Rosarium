@@ -15,7 +15,8 @@ test('updates, retired/integrated, private, draft and unknown-date contents do n
 });
 test('28 November displays the integrated Book overview without its source or seven chapters',()=>{
  const root='cases/asset-management-app-a-architecture';
- const ids=[root,...fs.readdirSync(`src/content/${root}`).map(n=>`${root}/${n.replace(/\.md$/,'')}`),'cases/ai-development-management'];
+ const ids=[root,...fs.readdirSync(`src/content/${root}`).map(n=>`${root}/${n.replace(/\.md$/,'')}`)];
+ assert(!fs.existsSync('src/content/cases/ai-development-management.md'));
  const entries=ids.map(id=>({id,data:YAML.parse(fs.readFileSync(`src/content/${id}.md`,'utf8').match(/^---\r?\n([\s\S]*?)\r?\n---/)[1])}));
  assert.deepEqual(newPublications(date,entries).map(e=>e.id),[root]);
  const source=fs.readFileSync('src/components/GrowthEntry.astro','utf8');
