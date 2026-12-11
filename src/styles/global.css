@@ -23,7 +23,7 @@
   --obsolete-hover: var(--ink);
   --elevated-surface: #fffafc;
   --nav-surface: #e4d5df;
-  --category-accent: #80546a;
+  --category-accent: #73475d;
   --brand-surface: #493044;
   --brand-ink: #fffafc;
   --brand-line: #c5a0b4;
@@ -2699,8 +2699,8 @@ body .global-frame { display:grid; grid-template-columns:var(--left-rail-width, 
 .sidebar-tools { display:none; }
 .document-list > .information-panel { margin:0; }
 .document-list > .information-panel h3 { margin:0 0 .75rem; font-size:1.05rem; }
-@media (min-width:1440px) {
-  .has-toc:not(.right-sidebar-collapsed) > .content-frame, .has-book-toc:not(.right-sidebar-collapsed) > .content-frame { grid-template-columns:minmax(0,1fr) var(--right-rail-width); }
+@media (min-width:1200px) {
+  .has-toc:not(.right-sidebar-collapsed) > .content-frame, .has-book-toc:not(.right-sidebar-collapsed) > .content-frame { grid-template-columns:minmax(0,1fr) var(--right-rail-width,16rem); }
 }
 @media (max-width:1199px) {
   body .global-frame { --left-rail-width:clamp(5.5rem,24vw,13rem); }
