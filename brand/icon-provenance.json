@@ -1,0 +1,46 @@
+{
+  "source": "Author-supplied official Rosarium rose icon, 2026-12-11",
+  "processing": "Original RGB preserved; only neutral exterior corner background made transparent; derivatives resized without changing aspect ratio; Apple Touch Icon uses an opaque brand background",
+  "files": [
+    {
+      "path": "brand/site-icon-source.png",
+      "sha256": "eea054ebd561844b1459e5c4a9c03c32daa799de67c49bcefda94d14217c2b51",
+      "bytes": 2818968
+    },
+    {
+      "path": "brand/site-icon-transparent.png",
+      "sha256": "32805f304ac0105a29eb0f05c37fa21137a29871939a262edb559fd959013155",
+      "bytes": 3378515
+    },
+    {
+      "path": "public/icons/brand-mark-96.png",
+      "sha256": "883f894deaef9258d919d9775d9140a1455a2b00ee97b27ab45246c583aa42ce",
+      "bytes": 23053
+    },
+    {
+      "path": "public/icons/favicon-32x32.png",
+      "sha256": "c44bd75c7ddb179be90861f543f48f450a5b0cd9981a8e4eb484cf754528e456",
+      "bytes": 3395
+    },
+    {
+      "path": "public/icons/apple-touch-icon.png",
+      "sha256": "9d3e482b85eb170924fa005de4536165c5cffb360be34362b90d565aa647980e",
+      "bytes": 70840
+    },
+    {
+      "path": "public/og/site.png",
+      "sha256": "17e4f658a0915761e480251cbc425cf3d38757f421e6662e3eea449ccef566fd",
+      "bytes": 163380
+    },
+    {
+      "path": "public/og/career.png",
+      "sha256": "dbbe1adea91c055d05af5d091ffe0d7f953c425f99de3ba1c72dcc932aa9dc38",
+      "bytes": 162804
+    },
+    {
+      "path": "public/og/ai-design.png",
+      "sha256": "26645f4ff465f7baec2c60f98caf9da53afd148de71afb1633fb691d7bc150ee",
+      "bytes": 163566
+    }
+  ]
+}

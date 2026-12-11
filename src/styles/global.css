@@ -31,10 +31,10 @@
   --leading-body: 1.8;
   --leading-heading: 1.5;
   --leading-ui: 1.6;
-  --frame-max: 92rem;
+  --frame-max: min(96%, 160rem);
   --frame-gutter: clamp(.5rem, 1vw, 1rem);
   --frame-gap: var(--frame-gutter);
-  --frame-outer-inline: max(var(--frame-gutter), calc((100% - var(--frame-max)) / 2 + var(--frame-gutter)));
+  --frame-outer-inline: calc((100% - var(--frame-max)) / 2);
 
   --bg: #f0e9ee;
   --surface: #fffafc;
@@ -2379,7 +2379,6 @@ article[data-lifecycle="retired"],
 }
 /* Rails represent navigation and reading assistance, not equal columns. */
 @media (min-width: 1440px) {
-  .shell { --left-rail-width: clamp(220px, 13.5vw, 260px); grid-template-columns: var(--left-rail-width) minmax(0, 1fr); }
   .sidebar { padding-inline: .75rem; }
   .sidebar nav a { padding-inline: .4rem; gap: .5rem; }
 }
@@ -2626,7 +2625,7 @@ a.sitemap-entry:hover { text-decoration:underline; text-decoration-thickness:.12
 
 
 /* One persistent menu frame and one reading frame at every viewport width. */
-body .shell.global-frame { display:grid; grid-template-columns:var(--left-rail-width, 14rem) minmax(0,1fr); gap:var(--frame-gap); padding:var(--frame-gutter); align-items:start; max-width:var(--frame-max); margin-inline:auto; }
+body .shell.global-frame { --left-rail-width:clamp(18.75rem,20vw,20rem); display:grid; grid-template-columns:var(--left-rail-width) minmax(0,1fr); gap:var(--frame-gap); padding:var(--frame-gutter) 0; align-items:start; width:var(--frame-max); margin-inline:auto; }
 .global-frame > .sidebar, .content-frame { min-width:0; border:1px solid var(--line); border-radius:.35rem; }
 .global-frame > .sidebar { display:block; width:100%; min-width:0; padding:1rem .65rem; }
 .sidebar-navigation { min-height:100%; display:flex; flex-direction:column; }
@@ -2635,6 +2634,7 @@ body .shell.global-frame { display:grid; grid-template-columns:var(--left-rail-w
 .content-frame { display:grid; grid-template-columns:minmax(0,1fr); column-gap:var(--frame-gap); align-items:start; background:var(--surface); }
 .content-frame > main { width:100%; max-width:none; margin:0; padding:clamp(.65rem,2vw,2rem); background:transparent; }
 .reading-page .content-frame > main, .home-page .content-frame > main { background:transparent; }
+.reading-page .prose { max-width:56rem; margin-inline:auto; }
 .sidebar-tools { display:none; }
 .document-list > .information-panel { margin:0; }
 .document-list > .information-panel h3 { margin:0 0 .75rem; font-size: var(--text-card); }

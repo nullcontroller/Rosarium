@@ -10,17 +10,16 @@ const dimensions = (file) => {
 for (const [file, size] of [
   ["public/icons/favicon-32x32.png", 32],
   ["public/icons/apple-touch-icon.png", 180],
+  ["public/icons/brand-mark-96.png", 96],
 ]) assert.deepEqual(dimensions(file), [size, size], file);
 
-const favicon = fs.readFileSync("public/favicon.svg", "utf8");
-assert.match(favicon, /^<svg[\s\S]*<\/svg>\s*$/);
-for (const term of ["本と薔薇と光", "#17383b", "#87dfcd"])
-  assert(favicon.includes(term), term);
+assert(!fs.existsSync("public/favicon.svg"), "Old book icon must not return");
 
 for (const file of ["site.png", "career.png", "ai-design.png"])
   assert.deepEqual(dimensions("public/og/" + file), [1200, 630], file);
 
 const home = fs.readFileSync("dist/index.html", "utf8");
-for (const path of ["favicon.svg", "icons/favicon-32x32.png", "icons/apple-touch-icon.png"])
+for (const path of ["icons/brand-mark-96.png", "icons/favicon-32x32.png", "icons/apple-touch-icon.png"])
   assert(home.includes("/" + path), path);
-console.log("Verified SVG favicon, 2 browser icons, 3 OGP images and HTML head assets.");
+assert(!home.includes('/favicon.svg'));
+console.log("Verified author-supplied rose header icon, 2 browser icons, 3 OGP images and HTML head assets.");
