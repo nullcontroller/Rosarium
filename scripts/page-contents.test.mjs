@@ -145,3 +145,15 @@ test("plain title lists share collection contents without adding visible heading
   const $=load(result.html);assert.equal($('h3').length,0);assert.equal($('li a').attr('href'),'/articles/math/');
   assert.equal(pageContents(html,{includeEntries:true,mode:'never'}).headings.length,0);
 });
+
+
+test("month contents expose real links initially and skip nonexistent or empty targets",()=>{
+ const source='<header class="page-heading"><h1>Garden Notes</h1></header><h2 id="notes-2026-12">2026年12月</h2><h3 id="day">記録</h3><h2 id="notes-2026-11">2026年11月</h2>';
+ const headings=[{depth:2,slug:'notes-2026-12',text:'2026年12月'},{depth:3,slug:'day',text:'記録'},{depth:2,slug:'notes-2026-11',text:'2026年11月'},{depth:2,slug:'missing',text:'Missing'}];
+ const $=load(pageOpening(source,headings,undefined,{expanded:true,mobileDepth:2}).html);
+ assert($('details[data-page-heading-toc]').is('[open]'));
+ assert.equal($('details summary').text(),'目次（2項目）');
+ assert.deepEqual($('details a').map((_,el)=>$(el).attr('href')).get(),['#notes-2026-12','#notes-2026-11']);
+ assert.equal($('[id="day"]').length,1);
+ assert.equal(load(pageOpening('<h1>Short</h1>',[{depth:2,slug:'missing',text:'Missing'}]).html)('details').length,0);
+});

@@ -72,7 +72,7 @@ export function pageContents(html, { headings = [], mode = "auto", includeEntrie
 }
 
 /** Place shared reading controls after the title; metadata occupies one prelude. */
-export function pageOpening(html, headings = [], bookNavigation, { expanded = false } = {}) {
+export function pageOpening(html, headings = [], bookNavigation, { expanded = false, mobileDepth = 3 } = {}) {
   const $ = load(html, {}, false);
   const breadcrumb = $(".breadcrumb").first();
   const breadcrumbHtml = breadcrumb.length ? $.html(breadcrumb) : "";
@@ -89,10 +89,13 @@ export function pageOpening(html, headings = [], bookNavigation, { expanded = fa
     }
     controls.push(detail);
   }
-  if (headings.length) {
-    const detail = $('<details class="book-toc-mobile" data-page-heading-toc><summary>目次</summary><ol></ol></details>');
+  const mobileHeadings = headings.filter(heading => heading.depth <= mobileDepth && heading.text.trim() && $("[id]").toArray().some(node => $(node).attr("id") === heading.slug));
+  if (mobileHeadings.length) {
+    const detail = $('<details class="book-toc-mobile" data-page-heading-toc><summary></summary><ol></ol></details>');
+    detail.attr("data-page-toc-depth", String(mobileDepth));
+    detail.find('summary').text(`目次（${mobileHeadings.length}項目）`);
     if (expanded) detail.attr("open", "");
-    for (const heading of headings) detail.find('ol').append($('<li></li>').toggleClass('sub', heading.depth === 3).append($('<a></a>').attr('href', '#' + heading.slug).text(heading.text)));
+    for (const heading of mobileHeadings) detail.find('ol').append($('<li></li>').toggleClass('sub', heading.depth === 3).append($('<a></a>').attr('href', '#' + heading.slug).text(heading.text)));
     controls.push(detail);
   }
   const introduction = $('[data-book-introduction]').first();

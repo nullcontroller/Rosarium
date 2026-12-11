@@ -21,7 +21,15 @@ for (const file of walk("dist").filter((file) => file.endsWith(".html"))) {
   const reason = $("main").attr("data-toc-reason");
   const mobileTargets = $("main [data-page-heading-toc] a").map((_, node) => $(node).attr("href")).get();
   const desktopTargets = $("#page-toc-panel [data-page-heading-toc] a").map((_, node) => $(node).attr("href")).get();
-  assert.deepEqual(mobileTargets, desktopTargets, `Mobile/Desktop headings: ${file}`);
+  const mobileDepth=Number($("main details[data-page-heading-toc]").attr("data-page-toc-depth") ?? 3);
+  assert([2,3].includes(mobileDepth),`Unsupported mobile TOC depth: ${file}`);
+  const expectedMobile=$("#page-toc-panel [data-page-heading-toc] a").filter((_,node)=>mobileDepth===3 || !$(node).parent().hasClass("sub")).map((_,node)=>$(node).attr("href")).get();
+  assert.deepEqual(mobileTargets, expectedMobile, `Mobile/Desktop headings: ${file}`);
+  for(const detail of $("main details.book-toc-mobile").toArray())assert($(detail).find('a[href]').length>0,`Empty mobile contents: ${file}`);
+  if(file.replaceAll('\\','/').endsWith('garden-notes/index.html')){
+    assert($("main details[data-page-heading-toc]").is('[open]'),'Garden Notes month links must be initially exposed');
+    assert(mobileTargets.length>0 && mobileTargets.every(href=>href.startsWith('#notes-')),'Garden Notes mobile TOC must link its real months');
+  }
   if (policy !== "never" && majorCount >= 2) assert(hasToc, `Multiple major headings without contents: ${file}`);
   if (policy !== "never" && body.find("h3").length >= 2 && body.text().replace(/\s/g, "").length >= 1000) assert(hasToc, `Long sections without contents: ${file}`);
   if (policy === "never") assert(!hasToc, `Explicit TOC exclusion: ${file}`);
