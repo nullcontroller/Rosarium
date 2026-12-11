@@ -1,8 +1,5 @@
 ---
-import BookmarkOpen from "../components/BookmarkOpen.astro";
-import BookmarkPanel from "../components/BookmarkPanel.astro";
 import "../styles/global.css";
-import navigationStyles from "../styles/navigation-utilities.css?url";
 import "../styles/archive-colors.css";
 import "katex/dist/katex.min.css";
 import {
@@ -18,17 +15,15 @@ import {
   sections,
 } from "../lib/site";
 import { essayCategories, essayCategoryPath } from "../data/essay-categories.mjs";
-import { navigation, navigationMatches, navigationItemForPath, readingCategories, designTopics, entryPrimaryPath } from "../lib/navigation";
+import { navigation, navigationGroups, navigationMatches, readingCategories, designTopics, entryPrimaryPath } from "../lib/navigation";
 import Breadcrumbs from "../components/Breadcrumbs.astro";
 import { buildBreadcrumbs, breadcrumbTitle } from "../lib/breadcrumbs.mjs";
 import { isDraftPreview } from "../lib/draft-preview.mjs";
 import { archiveTitle, archiveLifecycles, getArchiveGroup } from "../lib/archive";
 import { dxCategories } from "../lib/dx";
-const headerNavigation = ["", "cases", "projects", "essays", "career"].map((path) => navigationItemForPath(path)!);
-const retiredNavigation = { path: "about", title: "公開方針" };
+const headerNavigation = navigation.flat().filter(item => item.path !== "obsolete");
 import NavIcon from "../components/NavIcon.astro";
-import RightSidebarControls from "../components/RightSidebarControls.astro";
-import { pageEntityType, rightSidebarPolicy } from "../lib/layout-policy.mjs";
+import { pageEntityType } from "../lib/layout-policy.mjs";
 import { pageContents, pageOpening } from "../lib/page-contents.mjs";
 import GlobalSearch from "../components/GlobalSearch.astro";
 import GoogleAnalytics from "../components/GoogleAnalytics.astro";
@@ -56,12 +51,8 @@ interface Props {
     tocLabel?: string;
     items: { title: string; href: string; current: boolean }[];
   };
-  showRightSidebar?: boolean;
-  showReference?: boolean;
-  rightSidebarCollapsible?: boolean;
-  rightSidebarInitiallyClosed?: boolean;
-  mobilePageToc?: boolean;
   expandPageToc?: boolean;
+  caseOverview?: boolean;
   pageTocDepth?: number;
   toc?: "auto" | "never" | "always";
 }
@@ -82,16 +73,14 @@ const {
   lastUpdated,
   showLastUpdated = true,
   bookNavigation,
-  showRightSidebar = true,
-  showReference = false,
-  rightSidebarCollapsible = true,
-  rightSidebarInitiallyClosed = false,
   toc = "auto",
   expandPageToc = false,
+  caseOverview = false,
+  pageTocDepth = 3,
 } = Astro.props;
-const contents = pageContents(await Astro.slots.render("default"), { headings, mode: showRightSidebar ? toc : "never", includeEntries: pageEntityType({ ogType, section }) === "CollectionPage" });
+const contents = pageContents(await Astro.slots.render("default"), { headings, mode: toc, includeEntries: pageEntityType({ ogType, section }) === "CollectionPage" });
 const pageHeadings = contents.headings;
-const opening = pageOpening(contents.html, pageHeadings, bookNavigation, { expanded: expandPageToc });
+const opening = pageOpening(contents.html, pageHeadings, bookNavigation, { expanded: expandPageToc, mobileDepth: pageTocDepth, caseOverview });
 const breadcrumbEntries = await getCollection("pages", entry => publishedEntry(entry) || isDraftPreview(entry, process.env.ROSARIUM_DRAFT_PREVIEW));
 const breadcrumbLabels = Object.fromEntries([
   ...sections.map(([path, title]) => [path, title]),
@@ -109,9 +98,6 @@ const breadcrumbs = buildBreadcrumbs({
   primaryPath: entryPrimaryPath,
   archiveGroup: getArchiveGroup,
   designStudyIds: [],
-});
-const { hasPageToc, referenceSidebar } = rightSidebarPolicy({
-  showRightSidebar, showReference, headingCount: pageHeadings.length, chapterCount: bookNavigation?.items.length ?? 0,
 });
 const effectiveLastUpdated =
   lastUpdated ?? staticLastUpdatedForPath(Astro.url.pathname);
@@ -197,7 +183,8 @@ const bingVerification = import.meta.env.PUBLIC_BING_SITE_VERIFICATION;
 <!doctype html>
 <html lang="ja">
   <head>
-    <link rel="stylesheet" href={navigationStyles} />
+    <link rel="preload" href={assetUrl("fonts/noto-sans-jp-400-600.woff2")} as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href={assetUrl("fonts/noto-serif-jp-600.woff2")} as="font" type="font/woff2" crossorigin />
     <meta name="analytics-content-type" content={analyticsPage.content_type} />
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width" />
@@ -235,7 +222,6 @@ const bingVerification = import.meta.env.PUBLIC_BING_SITE_VERIFICATION;
     )}
     <title>{htmlTitle}</title>
     <link rel="canonical" href={canonicalUrl} />
-    <link rel="icon" type="image/svg+xml" href={assetUrl("favicon.svg")} />
     <link
       rel="icon"
       type="image/png"
@@ -272,7 +258,7 @@ const bingVerification = import.meta.env.PUBLIC_BING_SITE_VERIFICATION;
     <slot name="head" />
     <GoogleAnalytics page={analyticsPage} enabled={!noindex && title !== "404"} />
   </head>
-  <body class:list={[section === "" && "home-page"]}>
+  <body class:list={[section === "" && "home-page", ogType === "article" && "reading-page"]}>
     <a class="skip" href="#main">
       本文へ移動
     </a>
@@ -280,7 +266,7 @@ const bingVerification = import.meta.env.PUBLIC_BING_SITE_VERIFICATION;
       <a class="brand" href={url()}>
         <img
           class="brand-mark"
-          src={assetUrl("favicon.svg")}
+          src={assetUrl("icons/brand-mark-96.png")}
           width="40"
           height="40"
           alt=""
@@ -290,64 +276,41 @@ const bingVerification = import.meta.env.PUBLIC_BING_SITE_VERIFICATION;
       </a>
 
       <div class="header-links">
-        <nav class="header-primary" aria-label="主要ページ">
-          <button id="theme" class="navigation-theme" data-theme-toggle type="button" aria-label="配色を切り替える">配色切替</button>
+        <nav class="header-primary" aria-label="主要ページへのショートカット">
           <div class="header-primary-group">
           {headerNavigation.map(item => (
             <a href={url(item.path)} aria-current={navigationMatches(item, section) ? "page" : undefined}>
-              {item.headerLabel ?? item.title}
+              {item.title}
             </a>
           ))}
           </div>
         </nav>
         <div class="header-actions">
           <a class="sitemap-header-tool sitemap-entry" href={url("sitemap")}>サイトマップ</a>
-          <BookmarkOpen />
           <GlobalSearch />
+          <button id="theme" class="theme-switch" data-theme-toggle type="button" role="switch" aria-label="ダークモードを使用" aria-checked="false" title="Light／Darkを切り替える">
+            <svg class="theme-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+            <svg class="theme-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.5 14A9 9 0 0 1 10 3.5 9 9 0 1 0 20.5 14Z"/></svg>
+          </button>
         </div>
       </div>
-      <details class="mobile-navigation" data-mobile-navigation>
-        <summary aria-label="メニュー" aria-controls="mobile-navigation-links"><span aria-hidden="true">☰</span><span class="visually-hidden">メニュー</span></summary>
-        <nav id="mobile-navigation-links" aria-label="モバイル主要ナビゲーション">
-          {headerNavigation.map(item => <a href={url(item.path)} aria-current={navigationMatches(item, section) ? "page" : undefined}>{item.title}</a>)}
-          {navigation[1].map(item => <a href={url(item.path)} aria-current={navigationMatches(item, section) ? "page" : undefined}>{item.title}</a>)}
-          <div class="mobile-navigation-auxiliary">
-            <BookmarkOpen menu />
-            <a class="sitemap-entry" href={url("sitemap")}>サイトマップ</a>
-            <button class="navigation-theme" type="button" data-theme-toggle aria-label="配色を切り替える">配色切替</button>
-          </div>
-        </nav>
-      </details>
+
 
     </header>
-    <BookmarkPanel />
     <div
       class:list={[
         "shell",
         "global-frame",
-        !showRightSidebar && section !== "" && "standalone-reading",
-        referenceSidebar && "has-toc",
-        referenceSidebar && rightSidebarInitiallyClosed && "right-sidebar-collapsed",
-        referenceSidebar && bookNavigation && "has-book-toc",
       ]}
     >
         <aside class="sidebar" aria-label="主要ナビゲーション">
           <div class="sidebar-navigation">
             <p class="sidebar-label">ナビゲーション</p>
             <nav>
-              {navigation.map((group, i) => (
-                <div
-                  class:list={[
-                    "nav-group",
-                    i === 1 && "nav-spacing",
-                    i === 2 && "nav-lifecycle",
-                    i >= 2 && "nav-divider",
-                    i >= 2 ? "nav-auxiliary" : "nav-main",
-                  ]}
-                  role="group"
-                  aria-label={i === 1 ? "補助ナビ" : "主要ナビ"}
-                >
-                  {group.map((item) => (
+              {navigationGroups.map(group => (
+                <Fragment><div class="nav-group" data-nav-group={group.id} role="group" aria-labelledby={group.label ? `desktop-nav-${group.id}` : undefined} aria-label={!group.label ? "サイト紹介" : undefined}>
+                  {group.label && <p class="nav-group-title" id={`desktop-nav-${group.id}`}>{group.label}</p>}
+                  {group.items.map((item) => (
                     <div
                       class:list={["nav-item", item.children && "nav-parent"]}
                     >
@@ -394,15 +357,18 @@ const bingVerification = import.meta.env.PUBLIC_BING_SITE_VERIFICATION;
                     </div>
                   ))}
                 </div>
+                {group.id === "records" && <div class="sidebar-tools"><a href={url("sitemap")}>サイトマップ</a></div>}
+                </Fragment>
               ))}
             </nav>
           </div>
         </aside>
+      <div class="content-frame">
       <main
         id="main"
         tabindex="-1"
         data-pagefind-ignore={!internalSearch ? true : undefined}
-        data-toc-policy={showRightSidebar ? toc : "never"}
+        data-toc-policy={toc}
         data-toc-reason={contents.reason}
       >
         <div class="page-prelude">
@@ -418,27 +384,8 @@ const bingVerification = import.meta.env.PUBLIC_BING_SITE_VERIFICATION;
         </div>
         <Fragment set:html={opening.html} />
       </main>
-      {referenceSidebar && (
-        <aside hidden={rightSidebarInitiallyClosed} data-initially-closed={String(rightSidebarInitiallyClosed)} data-collapsible={String(rightSidebarCollapsible)} id="right-sidebar" class:list={[bookNavigation ? "book-toc" : "toc", "reference-sidebar"]} aria-label="右補助パネル">
-          <div class="right-sidebar-toolbar">
-          <div class="reference-tabs" aria-label="目次">
-            {hasPageToc && <button id="page-toc-tab" type="button" aria-current="true" aria-controls="page-toc-panel">目次</button>}
-                      </div>
-          </div>
-          {hasPageToc && <div id="page-toc-panel" class="page-toc-panel" aria-label="目次">
-            {bookNavigation ? <>
-              <p class="book-toc-title">{bookNavigation.title}</p>
-              <ol>{bookNavigation.items.map((item) => <li class:list={[item.current && "current"]}><a href={item.href} aria-current={item.current ? "page" : undefined}>{item.title}</a></li>)}</ol>
-            </> : null}
-            {pageHeadings.length > 0 && <div data-page-heading-toc>
-              {bookNavigation && <p class="page-toc-caption">このページの見出し</p>}
-              <ol>{pageHeadings.map((h) => <li class:list={[h.depth === 3 && "sub"]}><a href={"#" + h.slug}>{h.text}</a></li>)}</ol>
-            </div>}
-          </div>}
-                            </aside>
-      )}
+      </div>
     </div>
-    {referenceSidebar && <RightSidebarControls collapsible={rightSidebarCollapsible} initiallyClosed={rightSidebarInitiallyClosed} />}
 
     <footer class="site-footer">
       <p class="meta" data-pagefind-ignore>
@@ -475,36 +422,24 @@ const bingVerification = import.meta.env.PUBLIC_BING_SITE_VERIFICATION;
         }, { passive: true });
         updateHeading();
       }
-      const mobileMenu = document.querySelector<HTMLDetailsElement>("[data-mobile-navigation]");
-      const menuToggle = mobileMenu?.querySelector<HTMLElement>("summary");
-      const syncMenu = () => {
-        menuToggle?.setAttribute("aria-expanded", String(mobileMenu?.open ?? false));
-        if (mobileMenu && !mobileMenu.open && mobileMenu.contains(document.activeElement)) menuToggle?.focus();
-      };
-      syncMenu();
-      mobileMenu?.addEventListener("toggle", syncMenu);
-      document.addEventListener("keydown", (event) => {
-        if (event.key === "Escape" && mobileMenu?.open) { event.preventDefault(); mobileMenu.open = false; menuToggle?.focus(); }
-      });
-      mobileMenu?.querySelectorAll("a").forEach(link => link.addEventListener("click", () => { mobileMenu.open = false; }));
-      document.addEventListener("click", (event) => {
-        if (mobileMenu?.open && event.target instanceof Node && !mobileMenu.contains(event.target)) mobileMenu.open = false;
-      });
       const themeButtons = document.querySelectorAll("[data-theme-toggle]");
+      const systemTheme = matchMedia("(prefers-color-scheme: dark)");
+      const isDark = () => document.documentElement.dataset.theme === "dark" ||
+        (!document.documentElement.dataset.theme && systemTheme.matches);
+      const syncTheme = () => themeButtons.forEach(button => button.setAttribute("aria-checked", String(isDark())));
       try {
         const saved = localStorage.getItem("adf-theme");
         if (saved) document.documentElement.dataset.theme = saved;
       } catch {}
+      syncTheme();
+      systemTheme.addEventListener("change", syncTheme);
       themeButtons.forEach(theme => theme.addEventListener("click", () => {
-        const dark =
-          document.documentElement.dataset.theme === "dark" ||
-          (!document.documentElement.dataset.theme &&
-            matchMedia("(prefers-color-scheme: dark)").matches);
-        const next = dark ? "light" : "dark";
+        const next = isDark() ? "light" : "dark";
         document.documentElement.dataset.theme = next;
         try {
           localStorage.setItem("adf-theme", next);
         } catch {}
+        syncTheme();
       }));
     </script>
   </body>

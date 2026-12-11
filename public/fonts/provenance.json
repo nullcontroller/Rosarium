@@ -1,0 +1,30 @@
+{
+  "license": "SIL Open Font License 1.1",
+  "runtime": "self-hosted; no external font requests",
+  "fontTools": "authoring-only 4.69.1",
+  "sansSource": {
+    "url": "https://github.com/google/fonts/tree/main/ofl/notosansjp",
+    "sha256": "c2f3b4d463500a2ddcd3849cded1fceeb9fd6d1c32e6cbecd568453ba50fc68f"
+  },
+  "serifSource": {
+    "url": "https://github.com/google/fonts/tree/main/ofl/notoserifjp",
+    "sha256": "2fd527ba12b6a44ec30d796d633360da0aeba6c5d4af1304ce12bb4dc15a7dfc"
+  },
+  "fonts": [
+    {
+      "file": "noto-sans-jp-400-600.woff2",
+      "bytes": 239180,
+      "sha256": "badd4a06a54ca8c6ea2ece61acfd7528f8999f853eac43fe56446a56bfb0e0fa",
+      "characters": 1115
+    },
+    {
+      "file": "noto-serif-jp-600.woff2",
+      "bytes": 119368,
+      "sha256": "b22b6687062a78bfa4a8097554c40fa8b42583edf970314e46f908f8b52e152e",
+      "characters": 719
+    }
+  ],
+  "svgFiles": 124,
+  "uniqueSvgSubsets": 45,
+  "embeddedFontBytes": 3010648
+}

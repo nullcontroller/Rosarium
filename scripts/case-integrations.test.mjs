@@ -2,7 +2,6 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { caseIntegrationPlans, integratedPersonalCases, integrationPreview } from "../src/data/case-integrations.mjs";
 import { compatibilityDestination, compatibilityUrls } from "../src/data/compatibility-urls.mjs";
-import { buildBookmarkCatalog } from "../src/lib/bookmark-catalog.mjs";
 const plan = caseIntegrationPlans[0];
 const entry = (id, extra = {}) => ({ collection: "pages", id, data: { title: id, status: "published", public: true, lifecycle: "active", section: "cases", kind: "case", case_context: "personal", ...extra } });
 
@@ -29,19 +28,4 @@ test("planned compatibility keeps query values and maps known and unknown fragme
   assert.equal(unknown.pathname, `/${plan.successorId}/`);
   assert.equal(decodeURIComponent(unknown.hash), "#開発管理を委任する目的");
   assert(!compatibilityUrls.some(record => record.from === result.pathname || record.from === unknown.pathname));
-});
-test("a publication fixture resolves a legacy saved ID through the existing successor catalogue", () => {
-  const savedIdentity = { collection: "pages", id: plan.sourceId };
-  const source = entry(plan.sourceId, { lifecycle: "retired" });
-  const successor = entry(plan.successorId);
-  const records = buildBookmarkCatalog([source, successor], [plan.compatibility]).records;
-  const record = records.find(r => r.collection === savedIdentity.collection && r.id === savedIdentity.id);
-  assert.equal(record.resolution, "integrated");
-  assert.equal(record.lifecycle, "retired");
-  assert.equal(record.canAdd, false);
-  assert.equal(record.successor.id, plan.successorId);
-  assert.equal(savedIdentity.id, plan.sourceId);
-  const current = buildBookmarkCatalog([entry(plan.sourceId)], []).records.find(r => r.id === plan.sourceId);
-  assert.equal(current.resolution, "direct");
-  assert.equal(current.canAdd, true);
 });

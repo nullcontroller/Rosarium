@@ -55,14 +55,14 @@ const layouts = [false, true].map(mobile => {
 .spec-flow { --flow-ai: #e9f2ff; --flow-human: #eaf5ed; --flow-line: #455d72; --flow-box: #fff; }
 [data-theme="dark"] .spec-flow { --flow-ai: #172e49; --flow-human: #193b30; --flow-line: #b8cbdc; --flow-box: #18242d; }
 .spec-flow svg { max-width: 780px; margin-inline: auto; }
-.spec-flow text { fill: var(--ink); font: 16px system-ui, sans-serif; }
-.spec-flow .area-heading { font-weight: 700; }
+.spec-flow text { fill: var(--ink); font: 16px var(--font-body); }
+.spec-flow .area-heading { font-weight: var(--weight-semibold); }
 .spec-flow .ai-area { fill: var(--flow-ai); stroke: #5486b5; }
 .spec-flow .human-area { fill: var(--flow-human); stroke: #56866b; stroke-dasharray: 5 3; }
 .spec-flow .flow-node { fill: var(--flow-box); stroke: var(--flow-line); stroke-width: 1.5; }
 .spec-flow .arrows { fill: none; stroke: var(--flow-line); stroke-width: 2; }
 .spec-flow marker path { fill: var(--flow-line); }
-.spec-flow .branch-label { paint-order: stroke; stroke: var(--flow-human); stroke-width: 5px; font-size: 15px; font-weight: 700; }
+.spec-flow .branch-label { paint-order: stroke; stroke: var(--flow-human); stroke-width: 5px; font-size: 15px; font-weight: var(--weight-semibold); }
 .spec-flow .flow-desktop { display: none; }
 @container (min-width: 600px) { .spec-flow .flow-mobile { display:none; } .spec-flow .flow-desktop { display:block; } }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .spec-flow { --flow-ai: #172e49; --flow-human: #193b30; --flow-line: #b8cbdc; --flow-box: #18242d; } }

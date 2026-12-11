@@ -4,7 +4,7 @@ import PageHeader from '../../components/PageHeader.astro';
 import { measurementId } from '../../components/GoogleAnalytics.astro';
 ---
 
-<Site title="ブラウザ識別IDの確認" summary="このブラウザに保存されているGA4クライアントIDを確認します。" noindex showLastUpdated={false} showRightSidebar={false}>
+<Site title="ブラウザ識別IDの確認" summary="このブラウザに保存されているGA4クライアントIDを確認します。" noindex showLastUpdated={false} toc="never">
   <PageHeader title="ブラウザ識別IDの確認" summary="このブラウザ自身のGA4識別情報を表示します。" />
   <section class="client-identity" data-client-identity data-measurement-id={measurementId} aria-label="ブラウザ識別情報">
     <h2>GA4クライアントID</h2>

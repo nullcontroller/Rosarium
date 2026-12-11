@@ -1,8 +1,6 @@
 ---
 import { hasVisualCodeForArticle } from "../lib/visual-code-presentations.mjs";
 import { isInlineIllustrationAdopted } from "../lib/visual-image-decisions.mjs";
-import BookmarkToggle from "../components/BookmarkToggle.astro";
-import { isBookmarkable } from "../lib/bookmark-catalog.mjs";
 import { compatibilityFor } from "../data/compatibility-urls.mjs";
 import { integrationPreview } from "../data/case-integrations.mjs";
 import { getCollection, render } from "astro:content";
@@ -72,6 +70,8 @@ const series = d.series
 const readingSequence = series;
 const isSerial = series.some(item => item.data.publication_format === "series" && item.data.kind === "essay" && item.data.order === 0);
 const seriesIntroduction = series.find(item => item.data.order === 0);
+const caseOverview = ["実務事例", "個人開発事例", "事例", "仮想設計"].includes(type)
+  && (!series.length || (seriesIntroduction ?? series[0]).id === entry.id);
 const position = readingSequence.findIndex((e) => e.id === entry.id);
 const previous = isSerial ? series.find(item => item.data.order === (d.order ?? 0) - 1) : readingSequence[position - 1],
   next = isSerial ? series.find(item => item.data.order === (d.order ?? 0) + 1) : readingSequence[position + 1];
@@ -107,7 +107,7 @@ const bookNavigation = series.length
 <Site
   title={d.title}
   seoTitle={d.seo_title}
-  showRightSidebar={d.layer !== "reference"}
+  toc={d.layer === "reference" ? "never" : caseOverview ? "always" : "auto"}
   summary={d.summary}
   canonical={d.canonical}
   ogType="article"
@@ -120,6 +120,7 @@ const bookNavigation = series.length
   section={primaryPath}
   headings={headings.filter((heading) => content.body.includes(`id="${heading.slug}"`)).map((heading) => ({ ...heading, text: heading.text.replace("Related Design Principles", "関連する設計原則").replace("Related Design", "関連する設計") }))}
   bookNavigation={bookNavigation}
+  caseOverview={caseOverview}
 >
   {(content.body.includes('editorial-figure') || content.body.includes('/diagrams/')) && <link slot="head" rel="stylesheet" href={`${base}/diagrams/editorial/figures.css`} />}
   {hasVisualCodeForArticle(entry.id) && <link slot="head" rel="stylesheet" href={`${base}/diagrams/editorial/visual-flows.css`} />}
@@ -136,7 +137,6 @@ const bookNavigation = series.length
       <div class="document-title-row">
         <Icon name={iconForEntry(entry)} size="page" />
         <h1 data-pagefind-meta="title">{d.title}</h1>
-        {isBookmarkable(entry) && <BookmarkToggle id={entry.id} />}
       </div>
       <span hidden data-pagefind-meta="icon">{iconForEntry(entry)}</span>
       {d.summary && (

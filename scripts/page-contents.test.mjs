@@ -3,6 +3,20 @@ import assert from "node:assert/strict";
 import { load } from "cheerio";
 import { pageContents, pageOpening } from "../src/lib/page-contents.mjs";
 
+test('case covers show real chapters once, after the abstract, without a collapsed duplicate',()=>{
+ const source='<header class="document-header"><h1>Case</h1><p>Summary</p></header><div class="prose" data-section-panels="opening"><h2 id="abstract">要旨</h2><p>Keep exact prose.</p><h2 id="chapters">全2章の構成</h2><ol><li><a href="/one/">One</a></li><li><a href="/two/">Two</a></li></ol></div>';
+ const nav={items:[{title:'全体構成',href:'/case/',current:true},{title:'01. One',href:'/one/'},{title:'02. Two',href:'/two/'}]};
+ const $=load(pageOpening(source,[{depth:2,slug:'abstract',text:'要旨'}],nav,{caseOverview:true}).html);
+ assert.equal($('[data-case-contents] > h2').text(),'全2章の構成');assert.equal($('[data-case-contents] h2').attr('id'),'chapters');
+ assert.deepEqual($('[data-case-contents] a').map((_,e)=>$(e).attr('href')).get(),['/one/','/two/']);assert.equal($('details').length,0);assert.equal($('[data-case-contents]').parents('.information-panel').length,0);assert.equal($('p').last().text(),'Keep exact prose.');
+});
+test('single-page case contents use existing section anchors and keep body text',()=>{
+ const source='<header class="document-header"><h1>Case</h1><p>Summary</p></header><h2 id="scope">Scope</h2><p>Exact content</p><h2 id="result">Result</h2>';
+ const headings=[{depth:2,slug:'scope',text:'Scope'},{depth:2,slug:'result',text:'Result'}];
+ const $=load(pageOpening(source,headings,undefined,{caseOverview:true}).html);
+ assert.equal($('[data-case-contents] h2').text(),'事例の構成');assert.deepEqual($('[data-case-contents] a').map((_,e)=>$(e).attr('href')).get(),['#scope','#result']);assert.equal($('.document-header').next().attr('data-case-contents'),'');assert.equal($('p').last().text(),'Exact content');assert.equal($('details').length,0);
+});
+
 test("entrance panels preserve content, anchors and controls without nested result cards", () => {
   const source='<h1>Case</h1><div class="prose" data-section-panels="all"><p>Opening</p><h2 id="role">Role</h2>Plain scope <p>My scope</p><button data-check>Check</button><h2 id="results">Results</h2><div class="career-case-grid"><section class="career-case"><h3>Evidence</h3><p>Observed</p></section></div><h2 id="future">Future</h2><p>Aspiration</p></div>';
   const contents=pageContents(source);
@@ -144,4 +158,16 @@ test("plain title lists share collection contents without adding visible heading
   assert.deepEqual(result.headings.map(h=>[h.depth,h.text]),[[2,'Math'],[3,'Long title']]);
   const $=load(result.html);assert.equal($('h3').length,0);assert.equal($('li a').attr('href'),'/articles/math/');
   assert.equal(pageContents(html,{includeEntries:true,mode:'never'}).headings.length,0);
+});
+
+
+test("month contents expose real links initially and skip nonexistent or empty targets",()=>{
+ const source='<header class="page-heading"><h1>Garden Notes</h1></header><h2 id="notes-2026-12">2026年12月</h2><h3 id="day">記録</h3><h2 id="notes-2026-11">2026年11月</h2>';
+ const headings=[{depth:2,slug:'notes-2026-12',text:'2026年12月'},{depth:3,slug:'day',text:'記録'},{depth:2,slug:'notes-2026-11',text:'2026年11月'},{depth:2,slug:'missing',text:'Missing'}];
+ const $=load(pageOpening(source,headings,undefined,{expanded:true,mobileDepth:2}).html);
+ assert($('details[data-page-heading-toc]').is('[open]'));
+ assert.equal($('details summary').text(),'目次（2項目）');
+ assert.deepEqual($('details a').map((_,el)=>$(el).attr('href')).get(),['#notes-2026-12','#notes-2026-11']);
+ assert.equal($('[id="day"]').length,1);
+ assert.equal(load(pageOpening('<h1>Short</h1>',[{depth:2,slug:'missing',text:'Missing'}]).html)('details').length,0);
 });

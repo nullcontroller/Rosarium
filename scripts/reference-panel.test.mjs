@@ -13,20 +13,13 @@ test("normal site search, mathematical rendering and ordinary TOC survive dictio
   assert(config.includes('"remark-math"'));
   assert(config.includes('"rehype-katex"'));
   assert(!config.includes("referenceSearchBuild"));
-  for(const file of ["src/components/GlobalSearch.astro","src/lib/page-contents.mjs","src/components/RightSidebarControls.astro"])
+  for(const file of ["src/components/GlobalSearch.astro","src/lib/page-contents.mjs"])
     assert(fs.existsSync(file),file);
 });
 
-import { panelPreferences, panelWidthBounds } from "../src/lib/reference-panel.mjs";
-test("panel preferences reject corrupt types and clamp supported view settings", () => {
-  assert.deepEqual(panelPreferences(null), { version: 1, scale: 100, width: 420 });
-  assert.equal(panelPreferences({ scale: "150", width: Infinity }).scale, 100);
-  assert.equal(panelPreferences({ scale: 999, width: 9999 }).scale, 150);
-  assert.equal(panelPreferences({ scale: -1, width: -1 }).width, 320);
-  assert.equal(panelPreferences({ scale: 74 }).scale, 70);
-});
-test("desktop width budget preserves room for article and left rail", () => {
-  assert.deepEqual(panelWidthBounds(1440, 220), { min: 320, max: 660 });
-  assert.equal(panelWidthBounds(1920, 260).max, 720);
-  assert.equal(panelWidthBounds(800, 220).max, 320);
+test("right panel implementation and saved-view preferences are retired", () => {
+  for(const file of ["src/components/RightSidebarControls.astro", "src/lib/reference-panel.mjs"]) assert(!fs.existsSync(file),file);
+  const layout=fs.readFileSync("src/layouts/Site.astro","utf8");
+  assert(!/right-sidebar|rightSidebar|RightSidebarControls/.test(layout));
+  assert(layout.includes("pageOpening(contents.html, pageHeadings, bookNavigation"));
 });

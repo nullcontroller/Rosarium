@@ -1,4 +1,4 @@
-/** Approved migrations; bookmarkTo preserves the relevant section without altering other bookmark resolutions. */
+/** Approved source migrations and direct fragment destinations. */
 export const standaloneIntegrationPlans = [
   {
     "sourceId": "essays/ai-investment-value-cost-evolution",
@@ -15,7 +15,6 @@ export const standaloneIntegrationPlans = [
         "標準のai環境を比較の出発点にする": "/essays/it-strategy-and-not-building/#former-ai-investment-value-cost-evolution--標準のai環境を比較の出発点にする",
         "最適化するのは価値と総コストの関係": "/essays/it-strategy-and-not-building/#former-ai-investment-value-cost-evolution--最適化するのは価値と総コストの関係"
       },
-      "bookmarkTo": "/essays/it-strategy-and-not-building/#former-ai-investment-value-cost-evolution"
     }
   },
   {
@@ -33,7 +32,6 @@ export const standaloneIntegrationPlans = [
         "判断能力を学習目標へ落とす": "/practices/adoption-governance/#former-education-and-capability--判断能力を学習目標へ落とす",
         "更新サイクル": "/practices/adoption-governance/#former-education-and-capability--更新サイクル"
       },
-      "bookmarkTo": "/practices/adoption-governance/#former-education-and-capability"
     }
   },
   {
@@ -59,7 +57,6 @@ export const standaloneIntegrationPlans = [
         "まとめ": "/knowledge-context/prompt-structure/#former-instruction-knowledge-evidence--まとめ",
         "参考資料": "/knowledge-context/prompt-structure/#former-instruction-knowledge-evidence--参考資料"
       },
-      "bookmarkTo": "/knowledge-context/prompt-structure/#former-instruction-knowledge-evidence"
     }
   },
   {
@@ -89,7 +86,6 @@ export const standaloneIntegrationPlans = [
         "まとめ": "/evaluation-hitl/qa-evaluation/#former-datasets-and-regression--まとめ",
         "参考資料": "/evaluation-hitl/qa-evaluation/#former-datasets-and-regression--参考資料"
       },
-      "bookmarkTo": "/evaluation-hitl/qa-evaluation/#former-datasets-and-regression"
     }
   },
   {
@@ -117,7 +113,6 @@ export const standaloneIntegrationPlans = [
         "まとめ": "/architecture/change-and-reevaluation/#former-observability-and-slo--まとめ",
         "参考資料": "/architecture/change-and-reevaluation/#former-observability-and-slo--参考資料"
       },
-      "bookmarkTo": "/architecture/change-and-reevaluation/#former-observability-and-slo"
     }
   },
   {
@@ -137,7 +132,6 @@ export const standaloneIntegrationPlans = [
         "速さを式だけで決めない": "/foundations/attention-information-flow/#former-attention-efficiency--速さを式だけで決めない",
         "一次資料と研究の境界": "/foundations/attention-information-flow/#former-attention-efficiency--一次資料と研究の境界"
       },
-      "bookmarkTo": "/foundations/attention-information-flow/#former-attention-efficiency"
     }
   },
   {
@@ -165,7 +159,6 @@ export const standaloneIntegrationPlans = [
         "結論": "/foundations/conditional-probability/#former-temperature-design--結論",
         "参考資料": "/foundations/conditional-probability/#former-temperature-design--参考資料"
       },
-      "bookmarkTo": "/foundations/conditional-probability/#former-temperature-design"
     }
   }
 ];

@@ -4,6 +4,8 @@ import assert from "node:assert/strict";
 import { load } from "cheerio";
 const root = process.argv[2] || "dist";
 for (const name of [
+  "bookmarks.json",
+  "bookmarks/index.html",
   "sw.js",
   "sw-staging.js",
   "site.webmanifest",
@@ -39,6 +41,8 @@ for (const file of walk(root)) {
         !/serviceWorker\s*\.\s*register\s*\(/.test($(script).text()),
         file,
       );
+    assert.equal($('[data-bookmark-toggle],[data-bookmarks-open],#bookmark-panel,[data-bookmark-list]').length, 0, file);
+    assert.equal($('#right-sidebar,[data-right-sidebar-toggle],.reference-sidebar').length, 0, file);
     pages++;
   } else if (
     file.endsWith(".js") &&
@@ -50,6 +54,9 @@ for (const file of walk(root)) {
       ),
       file,
     );
+}
+for (const file of walk(root).filter(file => /\.(?:js|css)$/.test(file) && !file.includes(path.sep + "pagefind" + path.sep))) {
+  assert(!/rosarium\.bookmarks|bookmarks\.json|bookmark-panel|bookmark-toggle|bookmark-icon-button|rosarium-right-sidebar-closed|data-right-sidebar-toggle|right-sidebar-open/.test(fs.readFileSync(file, "utf8")), `Retired reading feature code remains: ${file}`);
 }
 if (root === "dist-review")
   assert.match(

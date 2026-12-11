@@ -1,45 +1,24 @@
 ---
-title: "05. データ保全とバックアップ"
-summary: "毎月末に外付けHDDへ自動バックアップし、保存成功後に最新3回分を残す。データ保全、容量管理、手作業削減の関係を説明する。"
+title: "08. 品質保証と継続運用"
+summary: "金融計算の検証、更新番号と競合検出、定期取得、バックアップ・復旧を個人利用に適した品質水準で継続する設計を説明する。"
 layer: "publication"
 kind: "case"
 section: "cases"
 case_context: "personal"
-case_specialty: "システム方式設計・システムアーキテクチャ"
+case_specialty: "業務再設計・要求分析・システムアーキテクチャ"
 status: "published"
 public: true
-lifecycle: "active"
+lifecycle: "retired"
+lifecycle_reason: "6章構成への再編に伴い、要件・アーキテクチャ・品質保証の説明を現行章へ統合したため。既存URLと履歴は保全する。"
 published_at: "2026-11-28"
-last_updated: "2026-11-28"
+last_updated: "2026-12-10"
 entry_points: ["ai"]
-tags: ["個人開発", "システム方式設計", "運用設計"]
+tags: ["個人開発", "DX", "IT戦略・企画", "業務再設計", "ECRS", "システム方式設計", "運用設計"]
 series: "asset-management-app-a-architecture"
-series_title: "個人資産管理Webアプリの設計と開発 ― 低コスト・低保守負担を目指したシステム構築"
-order: 5
+series_title: "個人資産管理DX ― Excel管理からAI連携型システムへ"
+order: 8
 ---
 
-## この章の問い
+## 統合先
 
-日常的な手動作業を増やさず、資産データの保全とバックアップ容量の管理をどう続けるか。
-
-## 月末の自動バックアップ
-
-継続して管理している資産データを保全するため、毎月末に外付けHDDへ自動バックアップする運用とした。毎回手動でコピーする作業を減らし、月次の管理にデータ保全を組み込んだ。
-
-## 最新3回分を保持する
-
-バックアップは最新3回分を保持し、それより古いものを自動削除する。保存数を制限することで、容量が増え続けることと、古い保存物を手動で整理する作業を抑える。
-
-古いバックアップを削除するのは、新しいバックアップの保存成功後とした。保存が失敗した場合に、既存の復旧元まで先に失わないためである。
-
-<figure class="diagram diagram-static">
-  <img class="diagram-light" src="/diagrams/asset-management-app-a-architecture/monthly-backup-light.svg" alt="月末に外付けHDDへバックアップし、保存成功後に最新3回分を残す。" width="480" height="600" loading="lazy" />
-  <img class="diagram-dark" src="/diagrams/asset-management-app-a-architecture/monthly-backup-dark.svg" alt="月末に外付けHDDへバックアップし、保存成功後に最新3回分を残す。" width="480" height="600" loading="lazy" />
-  <figcaption>月末に外付けHDDへバックアップし、保存成功後に最新3回分を残す。</figcaption>
-</figure>
-
-月末の自動保存と、保存成功後の世代整理を組み合わせ、保全を続けながら日常の手作業と容量の増大を抑える方式にした。
-
-## 次の論点
-
-[第6章：生成AIへの開発管理の委任](/cases/asset-management-app-a-architecture/development-management/)へ進む。
+この章の説明は[新しい章](/cases/asset-management-app-a-architecture/development-management/)へ統合しました。既存URLと履歴は保全しています。

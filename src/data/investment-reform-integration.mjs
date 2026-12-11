@@ -7,7 +7,6 @@ export const investmentBookIntegrations = [
       "from": "/essays/ai-investment-and-organizational-judgment/",
       "to": "/essays/ai-investment-strategy/",
       "disposition": "簡素化",
-      "bookmarkTo": "/essays/ai-investment-strategy/",
       "fragments": {
         "aiの進化によって投資すべき能力が変わる": "/essays/ai-investment-strategy/#第ⅰ部なぜ業務改革の習慣を変えるのか",
         "依頼先ではなく業務改革の習慣を変える": "/essays/ai-investment-strategy/#第ⅰ部なぜ業務改革の習慣を変えるのか",
@@ -47,7 +46,6 @@ export const investmentBookIntegrations = [
       "from": "/essays/ai-operational-reform-and-strategist/",
       "to": "/essays/ai-investment-strategy/",
       "disposition": "簡素化",
-      "bookmarkTo": "/essays/ai-investment-strategy/",
       "fragments": {
         "依頼先ではなく改革の主体を変える": "/essays/ai-investment-strategy/#第ⅰ部なぜ業務改革の習慣を変えるのか",
         "現業担当者から改革を構想するストラテジストへ": "/essays/ai-investment-strategy/business-analysis/#第ⅱ部現業担当者はどう改革を構想するか",
