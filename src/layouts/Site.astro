@@ -17,6 +17,7 @@ import {
   absoluteUrl,
   sections,
 } from "../lib/site";
+import { essayCategories, essayCategoryPath } from "../data/essay-categories.mjs";
 import { navigation, navigationMatches, navigationItemForPath, readingCategories, designTopics, entryPrimaryPath } from "../lib/navigation";
 import Breadcrumbs from "../components/Breadcrumbs.astro";
 import { buildBreadcrumbs, breadcrumbTitle } from "../lib/breadcrumbs.mjs";
@@ -99,6 +100,7 @@ const breadcrumbLabels = Object.fromEntries([
   ...designTopics.map(([key, title]) => [`ai-design/${key}`, title]),
   ...dxCategories.map(item => [`dx/${item.id}`, item.title]),
   ...archiveLifecycles.map(item => [`retired/${item.id}`, item.title]),
+  ...essayCategories.map(category => [essayCategoryPath(category), category.title]),
   ["retired", archiveTitle],  ["cases/design-studies", "発展ケーススタディ"],
 ]);
 const breadcrumbs = buildBreadcrumbs({
@@ -308,6 +310,7 @@ const bingVerification = import.meta.env.PUBLIC_BING_SITE_VERIFICATION;
         <summary aria-label="メニュー" aria-controls="mobile-navigation-links"><span aria-hidden="true">☰</span><span class="visually-hidden">メニュー</span></summary>
         <nav id="mobile-navigation-links" aria-label="モバイル主要ナビゲーション">
           {headerNavigation.map(item => <a href={url(item.path)} aria-current={navigationMatches(item, section) ? "page" : undefined}>{item.title}</a>)}
+          {navigation[1].map(item => <a href={url(item.path)} aria-current={navigationMatches(item, section) ? "page" : undefined}>{item.title}</a>)}
           <div class="mobile-navigation-auxiliary">
             <BookmarkOpen menu />
             <a class="sitemap-entry" href={url("sitemap")}>サイトマップ</a>

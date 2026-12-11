@@ -64,8 +64,8 @@ export const navigation: readonly (readonly NavigationItem[])[] = [
 {"path":"cases","title":"実践事例","summary":"実務での課題と設計判断","icon":"cases"},
 {"path":"projects","title":"個人開発","summary":"要求分析から開発・運用まで","icon":"cases"},
 {"path":"essays","title":"論考","summary":"IT戦略・業務改革・設計思想","icon":"articles"},
-{"path":"career","title":"キャリア","summary":"経験・専門性・希望する仕事","icon":"career"}],
-[{path:"about",title:"Rosariumとは？",summary:"目的と公開方針",icon:iconForPath("about")},{path:"garden-notes",title:"Garden Notes",summary:"主要な公開変更履歴",icon:iconForPath("updates")}],
+{"path":"career","title":"著者について","summary":"経験・専門性・希望する仕事","icon":"career"}],
+[{path:"obsolete",title:"Obsolete",summary:"過去の技術環境での実践経験",icon:iconForPath("obsolete")},{path:"about",title:"Rosariumとは",summary:"目的と公開方針",icon:iconForPath("about")},{path:"garden-notes",title:"Garden Notes",summary:"主要な公開変更履歴",icon:iconForPath("updates")}],
 ];
 export const designTopics = [
   [
@@ -118,7 +118,7 @@ export const layerPath = (layer: string) =>
     career: "career",
     reference: "reference",
   })[layer] || "about";
-export const entryPrimaryPath = (entry: Entry) => entry.id.startsWith("cases/asset-management-app-a-architecture") ? "projects" : entry.id.startsWith("cases/") ? "cases" : "essays";
+export const entryPrimaryPath = (entry: Entry) => entry.id.startsWith("cases/asset-management-app-a-architecture") ? "projects" : entry.id.startsWith("cases/") ? entry.data.lifecycle === "obsolete" ? "obsolete" : "cases" : "essays";
 export const publicationType = (e: Entry) =>
   !e.data.publication_format && e.data.kind === "case" ? "Case" :
   ({ article: "Article", book: "Book", series: "連載", essay: "Essay" })[

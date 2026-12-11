@@ -1,0 +1,18 @@
+---
+import { getCollection } from "astro:content";
+import Site from "../layouts/Site.astro";
+import PageHeader from "../components/PageHeader.astro";
+import ContentLink from "../components/ContentLink.astro";
+import { caseStudies } from "../lib/navigation";
+import { publishedEntry } from "../lib/site";
+const entries = (await getCollection("pages", publishedEntry)).filter(entry => entry.id.startsWith("cases/") && entry.data.lifecycle === "obsolete" && (!entry.data.series || entry.data.order === 0));
+const summary = "過去の技術環境や制約のもとで取り組んだ実践経験です。当時の要求分析・設計判断・改善の経験を、現在の技術選定とは区別して紹介します。";
+---
+<Site title="Obsolete" section="obsolete" summary={summary} searchLifecycle="obsolete">
+  <PageHeader title="Obsolete" summary={summary} />
+  <section class="case-group case-group-obsolete information-panel" data-archive-kind="obsolete-cases" aria-labelledby="obsolete-cases">
+    <h2 id="obsolete-cases">過去の実践事例</h2>
+    <div class="document-list">{entries.map(entry => <ContentLink entry={entry} heading="h3" evidence={caseStudies.find(study => study.book === entry.id)} />)}</div>
+  </section>
+  <p><a href="/cases/">現在の専門性を示す実践事例を見る</a></p>
+</Site>

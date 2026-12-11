@@ -1,3 +1,4 @@
+import { essayCategoryFor, essayCategoryPath } from "../data/essay-categories.mjs";
 import { load } from "cheerio";
 
 /** Visible page names come from rendered headings, not URL segments or SEO suffixes. */
@@ -27,13 +28,18 @@ export function buildBreadcrumbs({ pathname, title, entries, labels, primaryPath
   const entry = byId.get(route);
   if (entry) {
     const archive = archiveGroup(entry);
-    if (archive) { add("cases"); }
-    else addArea(primaryPath(entry));
+    if (archive) { add(labels.obsolete && primaryPath(entry) === "obsolete" ? "obsolete" : "cases"); }
+    else {
+      addArea(primaryPath(entry));
+      const category = essayCategoryFor(entry);
+      if (category && labels[essayCategoryPath(category)]) add(essayCategoryPath(category));
+    }
     const cover = entry.data.series && entries.find(other => other.data.series === entry.data.series && other.data.order === 0);
     if (cover && cover.id !== route) add(cover.id);
     else if (!archive && primaryPath(entry) === "ai-design" && entry.data.design_topic) add(`ai-design/${entry.data.design_topic}`);
   } else {
-    if (route.startsWith("dx/")) add("dx");
+    if (route.startsWith("essays/")) add("essays");
+    else if (route.startsWith("dx/")) add("dx");
     else if (route.startsWith("ai-design/")) { add("system-design"); add("ai-design"); }
     else if (route.startsWith("retired/")) add("retired");
     else if (route.startsWith("career/")) add("career");

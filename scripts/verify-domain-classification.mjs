@@ -1,3 +1,4 @@
+import { essayCategoryFor, essayCategoryPath } from "../src/data/essay-categories.mjs";
 import { compatibilityFor } from "../src/data/compatibility-urls.mjs";
 import fs from "node:fs";
 import path from "node:path";
@@ -22,10 +23,13 @@ for(const entry of entries) {
   assert(domainLabels[owner],entry.id);
   const current = (entry.data.lifecycle ?? "active") === "active" && entry.data.public !== false && ["published","stable"].includes(entry.data.status);
   if(current && !compatibilityFor(entry.id) && !["career","reference"].includes(owner)) {
-    const direct = links(role).includes(`/${entry.id}/`);
+    const category = essayCategoryFor(entry);
+    const listing = category ? essayCategoryPath(category) : role;
+    if(category)assert(links(role).includes(`/${listing}/`), `${entry.id}: category not reachable from essays`);
+    const direct = links(listing).includes(`/${entry.id}/`);
     const cover = entry.data.series && entries.find(other=>other.data.series===entry.data.series && other.data.order===0);
     const viaMathHub = owner === "ai" && entry.data.ai_theme === "ai-mathematics" && links(role).includes("/ai-mathematics/") && links("ai-mathematics").includes(`/${entry.id}/`);
-    assert(direct || viaMathHub || (cover && links(role).includes(`/${cover.id}/`) && links(cover.id).includes(`/${entry.id}/`)),entry.id+": unreachable from primary domain");
+    assert(direct || viaMathHub || (cover && links(listing).includes(`/${cover.id}/`) && links(cover.id).includes(`/${entry.id}/`)),entry.id+": unreachable from primary domain");
     const $ = page(entry.id);
     assert.equal($('[data-pagefind-meta="category"]').text(),domainLabels[owner],entry.id+": search owner");
     for(const selector of [".header-primary-group > a[aria-current=page]", "#mobile-navigation-links > a[aria-current=page]"]) assert.equal($(selector).attr("href"),`/${role}/`,entry.id+": active navigation");

@@ -1,10 +1,10 @@
 ---
-title: "Career"
-seo_title: "Career | 立林裕太朗のソフトウェア開発・保守とAI活用"
+title: "著者について"
+seo_title: "著者について | 立林裕太朗のソフトウェア開発・保守とAI活用"
 summary: "立林裕太朗の専門性、技術的バックグラウンド、代表実績と担当範囲、今後のキャリアを紹介します。詳細な経歴・資格・スキルセットはLinkedInにまとめています。"
 layer: career
 status: stable
-last_updated: "2026-12-04"
+last_updated: "2026-12-10"
 source:
   type: repository
   url: https://github.com/nullcontroller/Rosarium/blob/master/src/content/career/overview.md
@@ -13,9 +13,11 @@ published_at: "2026-09-23"
 publication_date_basis: fallback
 ---
 
-## 何をする人か
+<span id="何をする人か" aria-hidden="true"></span>
 
-**既存ソフトウェアの問題を調べ、仕様と変更影響を確認し、設計・改修・検証につなぐエンジニアです。** 要件整理から実装・評価までを経験してきました。AIにはコードや資料の探索を支援させ、根拠の確認と技術的な判断は自分で行います。
+## プロフィール
+
+立林裕太朗です。**既存ソフトウェアの問題を調べ、仕様と変更影響を確認し、設計・改修・検証につなぐエンジニアです。** 要件整理から実装・評価までを経験してきました。AIにはコードや資料の探索を支援させ、根拠の確認と技術的な判断は自分で行います。
 
 <figure class="diagram diagram-static editorial-figure" data-career-diagram="expertise">
 <div class="editorial-wide">
@@ -46,7 +48,9 @@ publication_date_basis: fallback
 <figcaption>工程は必要に応じて往復し、著者自身が根拠を確認して技術判断を行います。</figcaption>
 </figure>
 
-## 技術的バックグラウンド
+<span id="技術的バックグラウンド" aria-hidden="true"></span>
+
+## 実務経験・経歴
 
 2016年から、C# / .NETによるWindows向け業務ユーティリティの開発・保守に従事しています。外部システム連携を含む複数のユーティリティで、要件整理、設計、実装、評価、保守を経験してきました。
 
@@ -97,6 +101,10 @@ publication_date_basis: fallback
 </section>
 </div>
 
+## 個人開発で示す能力
+
+自分の管理業務を対象に、要求・制約を定め、方式選定、AIを使った開発管理、品質保証と運用を行っています。[個人資産管理の設計・開発事例](/cases/asset-management-app-a-architecture/)で具体的な判断を確認できます。
+
 ## 仕事で重視すること
 
 - **要求と方式を混同しない。**
@@ -121,5 +129,7 @@ ITストラテジストとして、経営や業務の課題を捉え、どのよ
 
 **要件整理、AIの業務適用、既存システムの改善を継続的に担う技術専門職**を志向しています。
 一つのシステムやサービスに継続して関わり、要件・方式・実装・評価・運用をつなぐ働き方が希望です。
+
+## 職歴・保有資格の詳細
 
 **職歴・在籍期間・資格・詳細なスキルセットは[LinkedInプロフィール](https://www.linkedin.com/in/%E8%A3%95%E5%A4%AA%E6%9C%97-%E7%AB%8B%E6%9E%97-99076b352/)を参照してください。**
