@@ -1,6 +1,7 @@
 [
   "cases/asset-management-app-a-architecture",
   "cases/asset-management-app-a-architecture/requirements",
+  "cases/asset-management-app-a-architecture/business-requirements",
   "cases/asset-management-app-a-architecture/architecture",
   "cases/asset-management-app-a-architecture/market-data",
   "cases/asset-management-app-a-architecture/cashflow-and-input",

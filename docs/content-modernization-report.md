@@ -440,3 +440,7 @@ status:draft・public:false・初回公開日なしでレビューする。通�
 - `src/content/essays/ai-investment-strategy/resource-allocation.md`：統合原稿を保全し既存Book形式へ分配。draft/public false。
 - `src/content/essays/ai-investment-strategy/conclusion.md`：統合原稿を保全し既存Book形式へ分配。draft/public false。
 - `src/content/essays/ai-investment-strategy/references.md`：統合原稿を保全し既存Book形式へ分配。draft/public false。
+
+## 最新DXレビュー版の再採用
+
+- `src/content/cases/asset-management-app-a-architecture/business-requirements.md`：著者の最新版指定に従い、7aaa985の「02. 要求分析と要件定義」を本文・メタデータのバイト一致で採用。新規の加筆は行わず、6章構成に必要な現行章として含める。
