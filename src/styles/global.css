@@ -543,13 +543,13 @@ blockquote {
 .sidebar nav a {
   text-align: center;
   display: grid;
-  grid-template-columns: 2.25rem minmax(0, 1fr);
+  grid-template-columns: 2.25rem minmax(0, 1fr) 2.25rem;
   gap: 0.65rem;
   align-items: center;
   text-decoration: none;
   padding: 0.7rem 0.55rem;
   color: var(--ink);
-  border-left: 2px solid transparent;
+  border-inline: 2px solid transparent;
 }
 .sidebar nav a .nav-copy > span {
   line-height: var(--leading-ui);
@@ -722,7 +722,7 @@ blockquote {
   border-color: transparent;
 }
 .sidebar nav small {
-  text-align: left;
+  text-align: center;
   line-height: var(--leading-ui);
   display: block;
   font-size: var(--text-caption);
@@ -731,12 +731,12 @@ blockquote {
 }
 .sidebar nav a:hover {
   background: var(--nav-hover-surface);
-  border-color: var(--accent);
+  border-left-color: var(--accent);
 }
 .sidebar nav a[aria-current],
 .sidebar nav a[data-section-active] {
   background: var(--nav-current-surface);
-  border-color: var(--accent);
+  border-left-color: var(--accent);
 }
 .nav-children {
   margin-left: 0.5rem;
