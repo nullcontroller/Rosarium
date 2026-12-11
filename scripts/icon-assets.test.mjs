@@ -16,6 +16,7 @@ test("author-supplied rose original and its PNG derivatives retain verified iden
     ["public/" + brandAsset("icons/apple-touch-icon.png"), [180, 180]],
     ["public/" + brandAsset("icons/favicon-32x32.png"), [32, 32]],
     ["public/" + brandAsset("icons/brand-mark-96.png"), [96, 96]],
+    ["public/" + brandAsset("icons/favicon-512.png"), [512, 512]],
   ]);
   for (const [path, size] of expected) {
     const png = await readFile(path);
