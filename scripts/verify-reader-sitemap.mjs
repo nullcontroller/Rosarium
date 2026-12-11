@@ -30,8 +30,8 @@ for(const file of walk(root).filter(f=>f.endsWith(".html"))){
  assert.equal(header.filter('[href="/obsolete/"]').length,0);
  assert.equal(sidebar.last().attr('href'),'/obsolete/',file+': history retained in sidebar');
  assert.equal(page('[data-theme-toggle]').length,1,file+': one shared theme switch');
- assert.equal(page('.header-actions > #theme[role="switch"][aria-checked="false"][aria-label]').length,1,file+': accessible switch');
- assert.equal(page('#theme').prevAll('.global-search').length,1,file+': switch after search, allowing component scripts');
+ assert.equal(page('.masthead > #theme[role="switch"][aria-checked="false"][aria-label]').length,1,file+': accessible switch');
+ assert.equal(page('.masthead').children().first().attr('id'),'theme',file+': theme switch is the first header control');
  assert.equal(page('.sidebar [data-theme-toggle]').length,0,file);
  assert(!page('.masthead,.sidebar').text().includes('配色切替'),file+': no legacy text button');
 }
