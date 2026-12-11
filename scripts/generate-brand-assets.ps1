@@ -43,7 +43,9 @@ function New-Graphics([System.Drawing.Bitmap]$bitmap) {
 }
 
 function Save-SquareIcon([string]$path, [int]$size, [double]$scale, [bool]$opaque = $false) {
-  $source = [System.Drawing.Image]::FromFile($renderAsset)
+  $iconSource = Join-Path $brandDir 'site-icon-fullbleed.png'
+  if (-not (Test-Path -LiteralPath $iconSource)) { $iconSource = $renderAsset }
+  $source = [System.Drawing.Image]::FromFile($iconSource)
   $bitmap = [System.Drawing.Bitmap]::new($size, $size)
   $graphics = New-Graphics $bitmap
   if ($opaque) { $graphics.Clear($deepRose) } else { $graphics.Clear([System.Drawing.Color]::Transparent) }
