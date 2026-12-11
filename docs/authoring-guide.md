@@ -3,6 +3,10 @@
 このRepositoryはKnowledge / Publishing as Codeの母艦です。本文の正本は標準Markdownです。
 既存Zennの文章を統合・要約・リライトする場合は、移行作業と分離してレビューしてください。
 
+## リニューアル時の既存記事保全
+
+維持記事は2026年12月10日時点の著者承認済み正本と内容を完全一致させる。表題・概要・本文・図表・引用・日付は改訂しない。基準版を特定し、複数候補があれば著者へ確認してから復元する。分類等の管理用メタデータは記事内容と分離して検証し、制作中の原稿を巻き戻さない。本節はリニューアルにおいて記事改善を促す他の一般規約に優先する。
+
 ## 新規ページ
 
 `src/content/{section}/{semantic-slug}.md`を追加します。通常ページはMDXを使いません。
@@ -416,6 +420,6 @@ node scripts/preview-review.mjs
 
 起動はリポジトリ直下で npm run build → node scripts/build-review.mjs → node scripts/preview-review.mjs。確認URLは http://localhost:4325/、待受は127.0.0.1のみ、停止は node scripts/preview-review.mjs stop。状態確認は node scripts/preview-review.mjs status。ポート競合時は別ポートへ自動変更せず停止する。原稿を変更したら停止して両ビルドを再生成し、同じ起動コマンドで再確認する。レビュー対象のbranch・SHA・未コミット状態・ビルド時刻は起動ログと /review-build.json を参照する。通常出力distとレビュー出力dist-reviewを混同しない。localhostでの確認は公開承認ではない。
 
-RosariumはPWA・独自更新ボタン・Service Worker・専用offline機能を提供しない。更新はブラウザ標準の再読み込みを使う。ブックマークは従来のIndexedDB実装を維持し、保存領域を削除する処理は追加しない。旧HTTPS、localhost、127.0.0.1は別オリジンであり、旧オリジンの保存データをlocalhostから直接参照・移行しない。読書位置などブラウザ自身の状態も一括初期化しない。
+RosariumはPWA・独自更新ボタン・Service Worker・専用offline機能を提供しない。更新はブラウザ標準の再読み込みを使う。独自のブックマーク機能は提供しない。既存の保存領域を削除・移行する処理も追加しない。旧HTTPS、localhost、127.0.0.1は別オリジンであり、旧オリジンの保存データをlocalhostから直接参照・移行しない。読書位置などブラウザ自身の状態も一括初期化しない。
 
 著者が利用者なしとして完全削除を承認したため、旧Service Workerの退役配信用URLや移行スクリプトは残さない。登録済み環境では古いworkerがブラウザの登録解除・終了まで残る可能性がある。サイトから他アプリのworker/cacheやIndexedDB/LocalStorageを削除しない。旧インストールのショートカットをブラウザから自動削除することはできない。過去のレビュー証跡と公開履歴はその時点の記録として保持する。

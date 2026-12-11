@@ -3,7 +3,6 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import YAML from "yaml";
 import { caseContext, independentCases } from "../src/lib/case-context.mjs";
-import { buildBookmarkCatalog, isBookmarkable } from "../src/lib/bookmark-catalog.mjs";
 import { primaryDomain } from "../src/data/knowledge-domains.mjs";
 import { isDraftPreview } from "../src/lib/draft-preview.mjs";
 const fixture = (id, extra = {}) => ({ collection: "pages", id, data: { section: "cases", kind: "case", lifecycle: "active", status: "published", public: true, title: id, ...extra } });
@@ -29,8 +28,6 @@ test("a private draft fixture requires exact review selection and stays out of t
   assert.equal(draft.data.published_at, null);
   assert.equal(isDraftPreview(draft, ""), false);
   assert.equal(isDraftPreview(draft, draft.id), true);
-  assert.equal(isBookmarkable(draft), false);
-  assert.equal(buildBookmarkCatalog([draft]).records.length, 0);
 });
 test("the removed duplicate stays unavailable while the personal development chapter survives", () => {
   const savedIdentity = {collection:"pages",id:"cases/ai-development-management"};
@@ -39,8 +36,4 @@ test("the removed duplicate stays unavailable while the personal development cha
   const successor = { collection: "pages", id: successorId, data: YAML.parse(successorRaw.match(/^---\r?\n([\s\S]*?)\r?\n---/)[1]) };
   assert(!fs.existsSync(`src/content/${savedIdentity.id}.md`));
   assert.equal(primaryDomain(successor), "cases");
-  const record = buildBookmarkCatalog([article, successor]).records.find(e => e.id === savedIdentity.id);
-  assert.equal(record, undefined, "No permanent archive record is generated for the deleted duplicate");
-  assert.equal(savedIdentity.id, "cases/ai-development-management", "Stored user identity is not rewritten");
-  assert.equal(isBookmarkable(successor), true);
 });

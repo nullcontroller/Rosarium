@@ -1,6 +1,4 @@
 ---
-import BookmarkOpen from "../components/BookmarkOpen.astro";
-import BookmarkPanel from "../components/BookmarkPanel.astro";
 import "../styles/global.css";
 import navigationStyles from "../styles/navigation-utilities.css?url";
 import "../styles/archive-colors.css";
@@ -303,14 +301,12 @@ const bingVerification = import.meta.env.PUBLIC_BING_SITE_VERIFICATION;
         </nav>
         <div class="header-actions">
           <a class="sitemap-header-tool sitemap-entry" href={url("sitemap")}>サイトマップ</a>
-          <BookmarkOpen />
           <GlobalSearch />
         </div>
       </div>
 
 
     </header>
-    <BookmarkPanel />
     <div
       class:list={[
         "shell",
@@ -375,7 +371,7 @@ const bingVerification = import.meta.env.PUBLIC_BING_SITE_VERIFICATION;
                     </div>
                   ))}
                 </div>
-                {group.id === "records" && <div class="sidebar-tools"><BookmarkOpen menu /><a href={url("sitemap")}>サイトマップ</a><button type="button" data-theme-toggle aria-label="配色を切り替える">配色切替</button></div>}
+                {group.id === "records" && <div class="sidebar-tools"><a href={url("sitemap")}>サイトマップ</a><button type="button" data-theme-toggle aria-label="配色を切り替える">配色切替</button></div>}
                 </Fragment>
               ))}
             </nav>

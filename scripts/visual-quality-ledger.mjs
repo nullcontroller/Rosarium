@@ -1,7 +1,7 @@
 import fs from'node:fs';import{load}from'cheerio';import{execFileSync}from'node:child_process';
 const inv=JSON.parse(fs.readFileSync('docs/visual-quality/inventory.json'));const code=JSON.parse(fs.readFileSync('docs/visual-quality/code-block-classification.json'));const changed=new Set(execFileSync('git',['diff','--name-only'],{encoding:'utf8'}).trim().split('\n').map(f=>'/'+f.replace(/^public\//,'')));const palette=JSON.parse(fs.readFileSync('docs/visual-quality/flow-palette-audit.json'));const rows=[];
 for(const v of inv.visuals){const $=load(v.baselineOuterHtml);let role=v.kind,decision='維持',reason='',manual=[];
- if(v.kind==='inline-svg'){role=v.baselineOuterHtml.includes('M6 3h12v18l-6-4-6 4Z')?'操作アイコン':'数式レンダリングの部品';reason=role==='操作アイコン'?'ブックマークの操作を示す既存アイコン。独立した解説図には数えず、機能回帰で確認する':'独立した解説図ではなく、親数式の一部として表示・保全を確認する';}
+ if(v.kind==='inline-svg'){role='インライン図形';reason='本文の図形または数式の一部として表示と内容の保全を確認する';}
  if(v.kind==='code-block'){const c=code.find(r=>r.body===v.text.trimEnd());decision=c?.presentation?(c.presentation.kind==='flow'?'改修':'文章または表への変更'):'維持';reason=c?.classification??'レンダリング済みのコード・記述例。元の言語と本文を確認する';role=c?.presentation?'説明用の疑似図解・列挙':'コード・記述例';}
  if(v.kind==='image'){decision='不採用';reason=v.assets.some(a=>a.endsWith('.png'))?'本文に対応する定義のない数式風装飾と概念イラスト。本文の確率モデルを説明する図ではない':'英語の小さな説明が密集した装飾的な表紙。本文の役割説明と重複';}
  if(v.kind==='diagram'){

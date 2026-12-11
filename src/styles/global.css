@@ -2690,7 +2690,6 @@ body .shell.global-frame { display:grid; grid-template-columns:var(--left-rail-w
   .sidebar .nav-group-title { font-size:.75rem; }
   .sidebar-tools { display:flex; flex-direction:column; gap:.25rem; padding-top:1rem; margin-top:1rem; border-top:1px solid var(--line); }
   .sidebar-tools > a, .sidebar-tools > button { font-size:.8125rem; min-width:0; min-height:44px; padding:.5rem .2rem; overflow-wrap:anywhere; }
-  .sidebar-tools .bookmark-menu-open { display:flex; flex-wrap:wrap; justify-content:center; }
 }
 @media (max-width:600px) {
   .content-frame > main { padding:.65rem; }

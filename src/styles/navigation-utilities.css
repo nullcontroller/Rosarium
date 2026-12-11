@@ -10,9 +10,3 @@
 .masthead .header-primary .navigation-archive{display:flex;justify-self:end;align-items:center}
 .masthead :is(.reference-header-tool,.sitemap-header-tool){display:inline-flex;align-items:center;min-height:44px;padding:.4rem .65rem;font-size:.875rem;color:var(--accent);white-space:nowrap}
 }
-@media(max-width:1199px){
-.masthead .mobile-navigation-auxiliary{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.25rem .75rem}
-.masthead .mobile-navigation-auxiliary>.bookmark-menu-open{grid-column:1/-1;justify-self:start}
-.masthead .mobile-navigation-auxiliary>.navigation-theme{justify-self:start}
-.masthead .mobile-navigation-auxiliary>.navigation-archive{justify-self:end;font-size:.8125rem}
-}

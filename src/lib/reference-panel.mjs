@@ -1,4 +1,4 @@
-/** Browser-only view preferences; never reads article or bookmark storage. */
+/** Browser-only view preferences; only reads its own view settings. */
 export function panelPreferences(value) {
   const scale = Number.isFinite(value?.scale) ? Math.round(value.scale / 10) * 10 : 100;
   const width = Number.isFinite(value?.width) ? value.width : 420;
