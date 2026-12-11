@@ -104,5 +104,22 @@ export function pageOpening(html, headings = [], bookNavigation, { expanded = fa
   const opening = introduction.length ? introduction : $('.page-heading,.document-header,.hero,.document-title-row').first();
   if (opening.length) opening.after(...controls);
   else if (controls.length) $('h1').first().after(...controls);
+  // Opt in only at portfolio entrances. Wrap already-rendered semantic groups,
+  // preserving heading ids, interactive controls, order and the existing TOC.
+  $('[data-section-panels]').each((_, node) => {
+    const host = $(node);
+    const sections = host.children('h2').toArray();
+    for (const headingNode of host.attr('data-section-panels') === 'all' ? sections : sections.slice(0, 2)) {
+      const heading = $(headingNode);
+      const siblings = [];
+      for (let next = headingNode.nextSibling; next && !(next.type === 'tag' && next.name === 'h2'); next = next.nextSibling) siblings.push(next);
+      const following = $(siblings);
+      if (!following.length || following.is('.career-case-grid') || following.find('.career-case-grid').length) continue;
+      const panel = $('<section class="information-panel"></section>');
+      if (heading.attr('id')) panel.attr('aria-labelledby', heading.attr('id'));
+      panel.insertBefore(heading).append(heading, following);
+    }
+    host.removeAttr('data-section-panels');
+  });
   return {html: $.html(), breadcrumbHtml};
 }

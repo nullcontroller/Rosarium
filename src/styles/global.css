@@ -2688,3 +2688,37 @@ a.sitemap-entry:hover { text-decoration:underline; text-decoration-thickness:.12
 
 /* Shared narrow layout previously lived in the removed dictionary panel. */
 @media (max-width:760px){.sidebar{display:none}.masthead .brand{width:max-content}}
+
+/* Portfolio information units share the existing surfaces and historical palette. */
+.information-panel,
+.page-heading,
+.document-header,
+.career-case,
+.document-list > .content-entry {
+  min-width: 0;
+  padding: clamp(.9rem, 2vw, 1.35rem);
+  border: 1px solid var(--line);
+  border-radius: .35rem;
+  background: var(--elevated-surface);
+}
+.information-panel { margin-block: 1.5rem; }
+.information-panel > :first-child { margin-top: 0; }
+.information-panel > :last-child { margin-bottom: 0; }
+.information-panel > h2 { margin-block: 0 .75rem; }
+.document-list { display: grid; gap: 1rem; margin-block: 1.25rem; }
+.information-panel .document-list { gap: 0; margin-block: .75rem 0; }
+.information-panel .document-list > .content-entry {
+  padding: 1rem 0;
+  border: 0;
+  border-top: 1px solid var(--line);
+  border-radius: 0;
+  background: transparent;
+}
+.document-list .content-summary {
+  display: block;
+  -webkit-line-clamp: unset;
+  overflow: visible;
+}
+.case-group-obsolete { background: var(--archive-bg); }
+.case-group + .case-group { margin-top: 2.5rem; }
+article[data-archive-kind] .document-header { background: var(--archive-bg); }

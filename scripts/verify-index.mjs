@@ -44,6 +44,17 @@ for(const role of ['cases','projects','essays']) {
  assert.deepEqual([...links].sort(),expected.map(e=>e.id).sort(),`${role}: missing or misplaced content`);
 }
 const career=page('career');assert.equal(career('[data-career-case]').length,4);assert.equal(career('[data-career-case] a[href^="/cases/"]').length,4);assert(career('a[href*="linkedin.com"]').length);
+const cases=page('cases');
+for(const [id,lifecycle] of [['current-cases','active'],['obsolete-cases','obsolete']]){
+ const group=cases('section').filter((_,node)=>cases(node).attr('aria-labelledby')===id);
+ assert.equal(group.length,1,id);
+ assert(group.hasClass('information-panel'),id);
+ const cards=group.find('[data-content-id]');assert(cards.length>0,id);
+ for(const card of cards.toArray())assert.equal(cases(card).attr('data-lifecycle'),lifecycle,id);
+}
+assert(cases('#obsolete-cases').text().includes('Obsolete'));
+assert.equal(cases('section[aria-labelledby="obsolete-cases"]').attr('data-archive-kind'),'obsolete-cases');
+assert.equal(page('')('main [data-content-id][data-lifecycle="obsolete"]').length,0,'Home representatives must be current');
 assert(!fs.existsSync(path.join(root,'cases/design-studies/index.html')),'Abolished virtual index remains');
 assert.equal(page('cases/customer-support-ai-dx')('.book-toc .page-toc-panel > ol > li').length,12,'Retain 11 real-work chapters plus introduction');
 for(const file of walk(root).filter(f=>f.endsWith('.html')&&!f.endsWith('google57af630fc0ce16af.html'))){const $=load(fs.readFileSync(file,'utf8'));if($('meta[http-equiv=refresh]').length)continue;assert.equal($('h1').length,1,file);assert.equal($('header.masthead > a.brand').length,1,file);assert.equal($('.katex-error,adf-directive').length,0,file);assert.equal($('.header-primary').length,1,file);assert.equal($('.global-search').length,1,file);assert.equal($('#theme').length,1,file);}

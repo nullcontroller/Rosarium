@@ -197,7 +197,7 @@ const bookNavigation = series.length
     )}
     {seriesPosition && <p class="series-position-inline">{seriesPosition}</p>}
     {isSerial && seriesIntroduction && d.order !== 0 && <p><a href={url(seriesIntroduction.id)}>シリーズ一覧へ</a></p>}
-    <div class="prose" data-book-introduction={isBookIntroduction ? "" : undefined} data-toc-exclude={isBookIntroduction ? "" : undefined} id={isBookIntroduction ? "このbookについて" : undefined}>
+    <div class="prose" data-section-panels={(!d.series || d.order === 0) && (d.section === "cases" || d.publication_format === "book" || d.publication_format === "series") ? "opening" : undefined} data-book-introduction={isBookIntroduction ? "" : undefined} data-toc-exclude={isBookIntroduction ? "" : undefined} id={isBookIntroduction ? "このbookについて" : undefined}>
       <MarkdownBody html={content.body} />
     </div>
     {evidenceLinks.length > 0 && <section class="case-knowledge-links" aria-labelledby="evidence-links-heading">

@@ -31,6 +31,7 @@ const d = entry.data;
 >
   <link slot="head" rel="stylesheet" href={`${base}/diagrams/editorial/figures.css`} />
   <article data-pagefind-body>
+    <header class="document-header">
     <div class="document-title-row">
       <Icon name="career" size="page" />
       <h1 data-pagefind-meta="title">{d.title}</h1>
@@ -50,7 +51,8 @@ const d = entry.data;
       <span data-pagefind-meta="last_updated">{d.last_updated}</span>
       {d.published_at && <span data-pagefind-meta="published_at">{d.published_at}</span>}
     </p>
-    <div class="prose">
+    </header>
+    <div class="prose" data-section-panels="all">
       <MarkdownBody html={entry.rendered?.html || ""} />
     </div>
   </article>
@@ -58,7 +60,6 @@ const d = entry.data;
 
 <style>
   .prose :global(.career-case-grid) { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr)); gap:1rem; align-items:start; margin-block:1rem 1.5rem; }
-  .prose :global(.career-case) { min-width:0; padding:1rem; border:1px solid var(--line); border-radius:.35rem; background:var(--surface); }
   .prose :global(.career-case .career-domain) { margin:0 0 .4rem; color:var(--muted); }
   .prose :global(.career-case h3) { margin:0 0 .75rem; font-size:1.2rem; line-height:1.5; }
   .prose :global(.career-case dl) { margin:0; }

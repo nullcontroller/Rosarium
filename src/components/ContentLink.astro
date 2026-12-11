@@ -31,7 +31,7 @@ const category = contentDisplayCategory(entry);
         {d.title}
       </a>
     </Heading>
-    {d.lifecycle === "obsolete" && <p class="case-reference-note"><span>OBSOLETE</span> 当時の前提に基づく参考記事</p>}
+    {d.lifecycle === "obsolete" && <p class="case-reference-note"><span>OBSOLETE</span> {d.section === "cases" ? "過去の技術環境での実践経験" : "当時の前提に基づく参考記事"}</p>}
     <p class="content-summary">{d.summary}</p>
   </div>
 </div>
