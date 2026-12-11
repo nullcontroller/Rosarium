@@ -292,8 +292,6 @@ blockquote {
   width: 2.5rem;
   height: 2.5rem;
   flex: 0 0 auto;
-  border-radius: 0.6rem;
-  box-shadow: 0 0 0 1px var(--brand-gold);
 }
 .brand-name {
   display: block;
