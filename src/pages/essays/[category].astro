@@ -1,0 +1,21 @@
+---
+import { getCollection } from "astro:content";
+import Site from "../../layouts/Site.astro";
+import PageHeader from "../../components/PageHeader.astro";
+import ContentLink from "../../components/ContentLink.astro";
+import { publishedEntry } from "../../lib/site";
+import { essayCategories } from "../../data/essay-categories.mjs";
+export function getStaticPaths() {
+  return essayCategories.map(category => ({ params: { category: category.slug }, props: { category } }));
+}
+const { category } = Astro.props;
+const all = await getCollection("pages", publishedEntry);
+const entries = category.ids.flatMap(id => all.filter(entry => entry.id === id));
+---
+<Site title={category.title} section="essays" summary={category.summary}>
+  <PageHeader title={category.title} summary={category.summary} />
+  <div class="document-list">
+    {entries.map(entry => <ContentLink entry={entry} heading="h2" />)}
+  </div>
+  <p><a href="/essays/">論考のテーマを選び直す</a></p>
+</Site>

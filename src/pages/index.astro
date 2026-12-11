@@ -3,88 +3,30 @@ import { getCollection } from "astro:content";
 import Site from "../layouts/Site.astro";
 import PageHeader from "../components/PageHeader.astro";
 import ContentLink from "../components/ContentLink.astro";
-import GrowthEntry from "../components/GrowthEntry.astro";
-import { recentGrowth } from "../data/recent-growth";
-import { publishedEntry } from "../lib/site";
+import { navigation } from "../lib/navigation";
+import { publishedEntry, url } from "../lib/site";
 const all = await getCollection("pages", publishedEntry);
-const pick = (ids: string[]) =>
-  ids.flatMap((id) => {
-    const e = all.find((x) => x.id === id);
-    return e ? [e] : [];
-  });
-const cases = pick([
-  "cases/customer-support-ai-dx",
-  "cases/ai-technical-investigation",
-  "cases/three-ai-maintenance",
-]).filter((entry) => entry.data.lifecycle === "active");
-const projects = pick(["cases/asset-management-app-a-architecture"]);
-const essays = pick([
-  "essays/it-strategy-and-not-building",
-  "essays/from-ai-efficiency-to-value",
-]);
+const representatives = ["cases/customer-support-ai-dx", "cases/asset-management-app-a-architecture", "essays/it-strategy-and-not-building"].flatMap(id => all.filter(entry => entry.id === id && entry.data.lifecycle === "active"));
 ---
-
 <Site title="Home" section="" toc="never">
-  <PageHeader
-    title="Rosarium"
-    summary="業務の課題を理解し、要求から方式、実装・評価へつなぐ。著者の思想、実践と今後の方向性を紹介する技術ポートフォリオです。"
-  />
-  <section class="information-panel">
-    <h2>著者について</h2>
-    <p>
-      既存ソフトウェアの問題を調べ、仕様と変更影響を確認し、設計・改修・検証につなぐエンジニアです。要件整理から実装・評価までを経験し、AIには探索や比較を支援させ、根拠の確認と採否判断は自分で行います。
-    </p>
+  <PageHeader title="Rosarium" summary="業務の課題を理解し、要求から設計・実装・評価へつなぐ。立林裕太朗の考えと実践を紹介する技術ポートフォリオです。" />
+  <section class="information-panel" aria-labelledby="home-profile">
+    <h2 id="home-profile">私の考えと、取り組む仕事</h2>
+    <dl>
+      <dt><strong>何を考えているか</strong></dt>
+      <dd>必要な価値から手段を選び、利便性・品質・保守・費用の釣り合う範囲を設計します。</dd>
+      <dt><strong>何ができるか</strong></dt>
+      <dd>要件整理、既存システムの調査・改善、AIの業務適用と品質保証を経験しています。</dd>
+      <dt><strong>どのような仕事がしたいか</strong></dt>
+      <dd>一つのシステムに継続して関わり、要件・方式・実装・評価・運用をつなぐ技術専門職を志向しています。</dd>
+    </dl>
   </section>
-  <section class="information-panel">
-    <h2>何を考えているか</h2>
-    <p>
-      技術導入を目的にせず、必要な価値から実現手段を選びます。利便性だけでなく、品質、保守、リスクと維持負担を含めて、必要十分な範囲を設計します。
-    </p>
-    <a href="/essays/">考えと判断原則を読む</a>
+  <section aria-labelledby="home-evidence">
+    <h2 id="home-evidence">代表的な実践と設計判断</h2>
+    <div class="document-list">{representatives.map(entry => <ContentLink entry={entry} heading="h3" />)}</div>
   </section>
-  <section class="information-panel">
-    <h2>何ができるか</h2>
-    <p>
-      業務要求の整理、システム方式の比較、既存コードと仕様の照合、障害の仮説検証、AIを組み込んだ開発・保守と品質保証に取り組んできました。
-    </p>
-    <div class="document-list">
-      {cases.map((entry) => (
-        <ContentLink entry={entry} heading="h3" />
-      ))}
-    </div>
-    <a href="/cases/">実践事例一覧を見る</a>
-  </section>
-  <section class="information-panel">
-    <h2>個人開発での設計と運用</h2>
-    <div class="document-list">
-      {projects.map((entry) => (
-        <ContentLink entry={entry} heading="h3" />
-      ))}
-    </div>
-    <a href="/projects/">個人開発を見る</a>
-  </section>
-  <section class="information-panel">
-    <h2>設計思想を示す論考</h2>
-    <div class="document-list">
-      {essays.map((entry) => (
-        <ContentLink entry={entry} heading="h3" />
-      ))}
-    </div>
-  </section>
-  <section class="information-panel">
-    <h2>どのような仕事がしたいか</h2>
-    <p>
-      要件整理、AIの業務適用、既存システムの改善を継続して担う技術専門職を志向しています。一つのシステムに継続して関わり、要件・方式・実装・評価・運用をつなぐ働き方を希望しています。IT戦略・価値発見は今後広げたい領域です。
-    </p>
-    <a href="/career/">経歴・専門性・今後の方向性を見る</a>
-  </section>
-  <section>
-    <h2>GARDEN NOTES／最近の手入れ</h2>
-    <div class="growth-list">
-      {recentGrowth.slice(0, 3).map((entry) => (
-        <GrowthEntry entry={entry} compact />
-      ))}
-    </div>
-    <a href="/garden-notes/">Garden Notesの全履歴を見る</a>
-  </section>
+  <nav class="information-panel" aria-labelledby="home-destinations">
+    <h2 id="home-destinations">関心に合わせて、この庭を歩く</h2>
+    <ul>{navigation.flat().filter(item => item.path).map(item => <li><a href={url(item.path)}>{item.title}</a> — {item.summary}</li>)}</ul>
+  </nav>
 </Site>

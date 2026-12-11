@@ -3,6 +3,7 @@ import { getCollection } from "astro:content";
 import Site from "../layouts/Site.astro";
 import PageHeader from "../components/PageHeader.astro";
 import ContentLink from "../components/ContentLink.astro";
+import { caseStudies } from "../lib/navigation";
 import { publishedEntry } from "../lib/site";
 const entries = (await getCollection("pages", publishedEntry))
   .filter(
@@ -13,7 +14,7 @@ const entries = (await getCollection("pages", publishedEntry))
   )
   .sort((a, b) => (a.data.order ?? 0) - (b.data.order ?? 0));
 const current = entries.filter((entry) => entry.data.lifecycle === "active");
-const obsolete = entries.filter((entry) => entry.data.lifecycle === "obsolete");
+
 ---
 
 <Site
@@ -25,27 +26,13 @@ const obsolete = entries.filter((entry) => entry.data.lifecycle === "obsolete");
     title="実践事例"
     summary="実際の業務で担当した課題、比較した選択肢、設計判断と確認できた結果を示します。詳細章では判断の根拠と検証範囲を確認できます。"
   />
-  <section class="case-group information-panel" aria-labelledby="current-cases">
+  <section class="case-group" aria-labelledby="current-cases">
     <h2 id="current-cases">現行の実践事例</h2>
     <div class="document-list">
       {current.map((entry) => (
-        <ContentLink entry={entry} heading="h3" />
+        <ContentLink entry={entry} heading="h3" evidence={caseStudies.find(study => study.book === entry.id)} />
       ))}
     </div>
   </section>
-  <section
-    class="case-group case-group-obsolete information-panel"
-    data-archive-kind="obsolete-cases"
-    aria-labelledby="obsolete-cases"
-  >
-    <h2 id="obsolete-cases">過去の実践事例（Obsolete）</h2>
-    <p class="case-group-description">
-      過去の技術環境や制約のもとで取り組んだ実践経験です。現在の構成とは分けて掲載し、当時の要求分析・設計判断・改善の経験を示します。
-    </p>
-    <div class="document-list">
-      {obsolete.map((entry) => (
-        <ContentLink entry={entry} heading="h3" />
-      ))}
-    </div>
-  </section>
+  <p id="obsolete-cases"><a href="/obsolete/">過去の技術環境での実践経験（Obsolete）を見る</a></p>
 </Site>

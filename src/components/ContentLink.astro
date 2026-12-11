@@ -10,8 +10,9 @@ interface Props {
   heading?: "h2" | "h3" | "p";
   current?: boolean;
   showIcon?: boolean;
+  evidence?: { challenge: string; designSummary: string; result: string };
 }
-const { entry, heading: Heading = "h2", current = false, showIcon = true } = Astro.props;
+const { entry, heading: Heading = "h2", current = false, showIcon = true, evidence } = Astro.props;
 const d = entry.data;
 const format = publicationType(entry);
 const category = contentDisplayCategory(entry);
@@ -32,6 +33,7 @@ const category = contentDisplayCategory(entry);
       </a>
     </Heading>
     {d.lifecycle === "obsolete" && <p class="case-reference-note"><span>OBSOLETE</span> {d.section === "cases" ? "過去の技術環境での実践経験" : "当時の前提に基づく参考記事"}</p>}
-    <p class="content-summary">{d.summary}</p>
+    <p class="content-summary">{evidence?.challenge ?? d.summary}</p>
+    {evidence && <dl><dt><strong>担当・設計判断</strong></dt><dd>{evidence.designSummary}</dd><dt><strong>成果・評価</strong></dt><dd>{evidence.result}</dd></dl>}
   </div>
 </div>

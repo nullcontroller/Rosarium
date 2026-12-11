@@ -46,8 +46,9 @@ test("planning publication and Career aspirations retain distinct histories", ()
   assert(events.some(event => event.date === "2026-10-12"));
   assert(events.some(event => event.date === "2026-11-24"));
   assert(events.some(event => event.date === "2026-11-26"));
-  assert.equal(events.at(-1).date, "2026-12-04");
-  assert(events.at(-1).text?.includes("技術判断"));
+  assert(events.some(event => event.date === "2026-12-04" && event.text?.includes("技術判断")), "Previous published Career revision is preserved");
+  assert.equal(events.at(-1).date, "2026-12-10");
+  assert(events.at(-1).text?.includes("著者について"));
   assert(events.some(event => event.text?.includes("今後深めたい")));
   const direction = text.split("## 目指すキャリア")[1]?.split("\n## ")[0];
   assert(direction, "Career must distinguish the desired career from current experience");

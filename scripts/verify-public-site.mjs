@@ -85,9 +85,9 @@ const homepage = load(fs.readFileSync("dist/index.html", "utf8"));
 assert.equal(homepage("h1").text(), "Rosarium");
 const career = load(fs.readFileSync("dist/career/index.html", "utf8"));
 for (const text of [
-  "何をする人か",
+  "プロフィール",
   "現在の専門性",
-  "技術的バックグラウンド",
+  "実務経験・経歴",
   "代表実績・設計事例",
   "仕事で重視すること",
   "目指すキャリア",
@@ -137,7 +137,7 @@ console.log(
 console.log("Before integration: " + JSON.stringify(baseline));
 
 // Career is the canonical profile; retired Details is a compatibility redirect.
-for (const [route, title] of [["career", "Career"]]) {
+for (const [route, title] of [["career", "著者について"]]) {
   const html = fs.readFileSync(`dist/${route}/index.html`, "utf8");
   const $ = load(html);
   const canonical = `https://rosarium-tech.com/${route}/`;

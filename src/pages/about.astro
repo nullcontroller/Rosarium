@@ -1,40 +1,23 @@
 ---
 import Site from "../layouts/Site.astro";
 import PageHeader from "../components/PageHeader.astro";
+const summary = "Rosariumは、著者の考え、実践能力、今後取り組みたい仕事を伝える技術ポートフォリオです。公開する内容の選び方と品質への考え方を紹介します。";
 ---
-
-<Site
-  title="Rosariumとは？"
-  section="about"
-  summary="著者の考え、実践能力、今後取り組みたい仕事を伝えるための技術ポートフォリオです。"
->
-  <PageHeader title="Rosariumとは？" />
+<Site title="Rosariumとは" section="about" summary={summary}>
+  <PageHeader title="Rosariumとは" summary={summary} />
   <article class="prose">
     <section class="information-panel">
-      <h2>この庭で伝えたいこと</h2>
-      <p>
-        Rosariumは、著者が何を考え、何ができ、どのような仕事に取り組みたいかを伝えるための技術ポートフォリオです。
-      </p>
-      <p>
-        技術知識の網羅性や記事数ではなく、実際の経験、要求分析、設計判断とその根拠を重視します。学習範囲は広く、公開範囲は厳選し、掲載内容は深く。長期的に品質を維持できる範囲を選びます。
-      </p>
+      <h2>この庭を公開する目的</h2>
+      <p>著者が何を考え、何ができ、どのような仕事に取り組みたいかを伝えるためのポートフォリオです。実際の経験、要求分析、設計判断とその根拠から専門性を確認できる場を目指しています。</p>
     </section>
     <section class="information-panel">
-      <h2>経験と考察を分けて読む</h2>
-      <p>
-        <a href="/cases/">実践事例</a>では本人の担当・判断・確認結果、
-        <a href="/projects/">個人開発</a>では要求から運用までの選択、
-        <a href="/essays/">論考</a>
-        では思想と適用条件を示します。期待効果、試算と実測成果を区別します。
-      </p>
+      <h2>薔薇園として、選び、手入れする</h2>
+      <p>Rosariumは薔薇園を意味します。記事を増やし続けるより、一つひとつの内容を選び、必要な手入れを続ける庭として運営します。学習範囲は広く、公開範囲は厳選し、掲載内容は深く。著者の実践や判断を伝える価値と、品質を維持できる範囲を重視します。</p>
     </section>
     <section class="information-panel">
-      <h2>現在と今後</h2>
-      <p>
-        経歴・専門性と、これから深めたい領域は<a href="/career/">キャリア</a>
-        で区別して説明します。主要な公開変更は
-        <a href="/garden-notes/">Garden Notes</a>に記録します。
-      </p>
+      <h2>公開品質と読み方</h2>
+      <p>本人の担当と他者・AIの役割、実績と将来の志向、期待効果と実測成果を区別します。事例では判断の根拠と検証範囲、論考では主張と適用条件を示します。</p>
+      <p>著者自身の情報は<a href="/career/">著者について</a>、正式な公開変更は<a href="/garden-notes/">Garden Notes</a>で確認できます。</p>
     </section>
   </article>
 </Site>

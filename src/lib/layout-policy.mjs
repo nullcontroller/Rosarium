@@ -4,7 +4,7 @@ export const readingSections = new Set([
 ]);
 const collectionSections = new Set([
   "ai-design", "ai-mathematics", "ai-theory", "ai", "practices", "cases", "projects", "articles", "dx",
-  "books", "series", "essays", "overview", "reference", "updates", "planning", "system-design",
+  "books", "series", "essays", "obsolete", "overview", "reference", "updates", "planning", "system-design",
 ]);
 /** @param {{ogType: string, section?: string}} page */
 export function pageEntityType({ ogType, section }) {

@@ -3,6 +3,7 @@ import path from 'node:path';
 import assert from 'node:assert/strict';
 import {load} from 'cheerio';
 import YAML from 'yaml';
+import {essayCategories,essayCategoryPath} from '../src/data/essay-categories.mjs';
 import {compatibilityUrls,compatibilityFor} from '../src/data/compatibility-urls.mjs';
 import {aiKnowledgeGroups} from '../src/data/ai-knowledge-groups.mjs';
 import {primaryDomain,domainEntries} from '../src/data/knowledge-domains.mjs';
@@ -33,29 +34,49 @@ for(const record of compatibilityUrls){const $=page(record.from.slice(1,-1));
 }
 for(const domain of ['planning','dx','system-design','ai','reference','retired'])
  assert(!fs.existsSync(path.join(root,domain,'index.html')),`Abolished index remains: ${domain}`);
-for(const role of ['cases','projects','essays']) {
+for(const role of ['cases','obsolete','projects',...essayCategories.map(essayCategoryPath)]) {
  const $=page(role);
  const expected=sources.filter(e=>e.data.public!==false && e.data.status!=='draft' &&
   e.id!=='career/overview' && (!e.data.series || e.data.order===0) &&
   (role==='projects' ? e.id.startsWith('cases/asset-management-app-a-architecture') :
-   role==='cases' ? e.id.startsWith('cases/')&&!e.id.startsWith('cases/asset-management-app-a-architecture') : !e.id.startsWith('cases/')));
+   role==='cases' ? e.id.startsWith('cases/')&&!e.id.startsWith('cases/asset-management-app-a-architecture')&&(e.data.lifecycle??'active')==='active' :
+   role==='obsolete' ? e.id.startsWith('cases/')&&e.data.lifecycle==='obsolete' : essayCategories.find(category=>essayCategoryPath(category)===role).ids.includes(e.id)));
  const links=$('main [data-content-id]').map((_,el)=>$(el).attr('data-content-id')).get();
  assert.equal(new Set(links).size,links.length,`${role}: duplicate content`);
  assert.deepEqual([...links].sort(),expected.map(e=>e.id).sort(),`${role}: missing or misplaced content`);
 }
 const career=page('career');assert.equal(career('[data-career-case]').length,4);assert.equal(career('[data-career-case] a[href^="/cases/"]').length,4);assert(career('a[href*="linkedin.com"]').length);
-const cases=page('cases');
-for(const [id,lifecycle] of [['current-cases','active'],['obsolete-cases','obsolete']]){
+for(const [role,id,lifecycle] of [['cases','current-cases','active'],['obsolete','obsolete-cases','obsolete']]){
+ const cases=page(role);
  const group=cases('section').filter((_,node)=>cases(node).attr('aria-labelledby')===id);
  assert.equal(group.length,1,id);
- assert(group.hasClass('information-panel'),id);
+ if(role==='obsolete')assert(group.hasClass('information-panel'),id);
+ else assert(!group.hasClass('information-panel'),'Current cases use individual common card frames, without an enclosing panel');
  const cards=group.find('[data-content-id]');assert(cards.length>0,id);
  for(const card of cards.toArray())assert.equal(cases(card).attr('data-lifecycle'),lifecycle,id);
 }
-assert(cases('#obsolete-cases').text().includes('Obsolete'));
-assert.equal(cases('section[aria-labelledby="obsolete-cases"]').attr('data-archive-kind'),'obsolete-cases');
+assert.equal(page('cases')('main [data-content-id][data-lifecycle=obsolete]').length,0);
+assert.equal(page('obsolete')('section[aria-labelledby="obsolete-cases"]').attr('data-archive-kind'),'obsolete-cases');
+const essays=page('essays');
+assert.equal(essays('main [data-content-id]').length,0,'Essay entrance contains category links only');
+for(const category of essayCategories)assert.equal(essays(`main a[href="/${essayCategoryPath(category)}/"]`).length,1);
+assert.equal(page('')('main .growth-entry').length,0,'Home must not contain full history');
+assert.equal(page('')('main [data-content-id]').length,3,'Home limits representative content');
 assert.equal(page('')('main [data-content-id][data-lifecycle="obsolete"]').length,0,'Home representatives must be current');
 assert(!fs.existsSync(path.join(root,'cases/design-studies/index.html')),'Abolished virtual index remains');
 assert.equal(page('cases/customer-support-ai-dx')('.book-toc .page-toc-panel > ol > li').length,12,'Retain 11 real-work chapters plus introduction');
 for(const file of walk(root).filter(f=>f.endsWith('.html')&&!f.endsWith('google57af630fc0ce16af.html'))){const $=load(fs.readFileSync(file,'utf8'));if($('meta[http-equiv=refresh]').length)continue;assert.equal($('h1').length,1,file);assert.equal($('header.masthead > a.brand').length,1,file);assert.equal($('.katex-error,adf-directive').length,0,file);assert.equal($('.header-primary').length,1,file);assert.equal($('.global-search').length,1,file);assert.equal($('#theme').length,1,file);}
 console.log(`Portfolio acceptance: ${sources.length} retained sources, role indexes, Career evidence, chapters and shared UI verified.`);
+
+const destinations=['','cases','projects','essays','career','obsolete','about','garden-notes'];
+for(const id of destinations){
+ const $=page(id);
+ for(const destination of destinations){
+  const href=destination?`/${destination}/`:'/';
+  assert($(`.sidebar a[href="${href}"]`).length, `${id}: missing sidebar destination ${href}`);
+  assert($(`.mobile-navigation a[href="${href}"]`).length, `${id}: missing mobile destination ${href}`);
+ }
+}
+assert.equal(page('career')('h1').text(),'著者について');
+for(const id of destinations.filter(Boolean))assert.equal(page('')(`main a[href="/${id}/"]`).length,1,`Home destination ${id}`);
+for(const id of ['何をする人か','技術的バックグラウンド'])assert.equal(page('career')(`[id="${id}"]`).length,1,`Preserved Career anchor ${id}`);
