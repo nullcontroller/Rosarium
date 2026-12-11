@@ -2639,7 +2639,7 @@ body .shell.global-frame { --left-rail-width:clamp(18.75rem,20vw,20rem); display
 .document-list > .information-panel { margin:0; }
 .document-list > .information-panel h3 { margin:0 0 .75rem; font-size: var(--text-card); }
 @media (max-width:1199px) {
-  body .shell.global-frame { --left-rail-width:clamp(5.5rem,24vw,13rem); }
+  body .shell.global-frame { --left-rail-width:clamp(6.25rem,25vw,14rem); }
   .global-frame > .sidebar { position:sticky; top:0; height:100dvh; padding:.65rem .3rem; border:1px solid var(--line); }
   .sidebar-label, .sidebar .icon, .sidebar nav small { display:none; }
   .sidebar nav a { display:block; min-height:44px; padding:.65rem .25rem; }
