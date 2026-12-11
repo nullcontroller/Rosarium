@@ -481,22 +481,8 @@ blockquote {
   justify-content: stretch;
   min-height: calc(100vh - 160px);
 }
-.shell.has-toc,
-.shell.has-theme-toc,
-.shell.has-book-toc {
-  grid-template-columns: clamp(280px, 18vw, 380px) minmax(0, 1fr) clamp(
-      260px,
-      17vw,
-      320px
-    );
-}
-.shell.has-book-toc {
-  grid-template-columns: clamp(280px, 18vw, 380px) minmax(0, 1fr) clamp(
-      240px,
-      17vw,
-      320px
-    );
-}
+
+
 .sidebar {
   background: var(--nav-surface);
   padding: 2.3rem 1.1rem;
@@ -1247,12 +1233,7 @@ blockquote {
     min-width: 22rem;
     gap: 1.4rem;
   }
-  .shell,
-  .shell.has-toc,
-  .shell.has-theme-toc,
-  .shell.has-book-toc {
-    grid-template-columns: 240px minmax(0, 1fr);
-  }
+
   .sidebar {
     width: 240px;
     min-width: 240px;
@@ -2434,7 +2415,6 @@ article[data-lifecycle="retired"],
 /* Rails represent navigation and reading assistance, not equal columns. */
 @media (min-width: 1440px) {
   .shell { --left-rail-width: clamp(220px, 13.5vw, 260px); --right-rail-width: clamp(340px, 20vw, 380px); grid-template-columns: var(--left-rail-width) minmax(0, 1fr); }
-  .shell.has-toc, .shell.has-theme-toc, .shell.has-book-toc { grid-template-columns: var(--left-rail-width) minmax(0, 1fr) var(--right-rail-width); }
   .sidebar { padding-inline: .75rem; }
   .sidebar nav a { padding-inline: .4rem; gap: .5rem; }
 }
@@ -2533,7 +2513,6 @@ main [data-toc-target] { scroll-margin-top:var(--toc-scroll-offset,6rem); }
   .global-search[data-open] .global-search-panel { top:4rem; right:var(--header-inline); width:calc(100vw - var(--header-inline) - var(--header-inline)); }
   .breadcrumb { overflow-wrap:anywhere; }
   .sidebar { display:none; }
-  .shell, .shell.has-toc, .shell.has-theme-toc, .shell.has-book-toc { grid-template-columns:minmax(0,1fr); }
   .toc, .theme-toc, .book-toc { display:none; }
   .book-toc-mobile { display:block; }
 }
@@ -2687,7 +2666,7 @@ a.sitemap-entry:hover { text-decoration:underline; text-decoration-thickness:.12
 
 
 /* One persistent menu frame and one reading frame at every viewport width. */
-body .global-frame { display:grid; grid-template-columns:var(--left-rail-width, 14rem) minmax(0,1fr); gap:clamp(.5rem,1vw,1rem); padding:clamp(.5rem,1vw,1rem); align-items:start; }
+body .shell.global-frame { display:grid; grid-template-columns:var(--left-rail-width, 14rem) minmax(0,1fr); gap:clamp(.5rem,1vw,1rem); padding:clamp(.5rem,1vw,1rem); align-items:start; }
 .global-frame > .sidebar, .content-frame { min-width:0; border:1px solid var(--line); border-radius:.35rem; }
 .global-frame > .sidebar { display:block; width:100%; min-width:0; padding:1rem .65rem; }
 .sidebar-navigation { min-height:100%; display:flex; flex-direction:column; }
@@ -2703,7 +2682,7 @@ body .global-frame { display:grid; grid-template-columns:var(--left-rail-width, 
   .has-toc:not(.right-sidebar-collapsed) > .content-frame, .has-book-toc:not(.right-sidebar-collapsed) > .content-frame { grid-template-columns:minmax(0,1fr) var(--right-rail-width,16rem); }
 }
 @media (max-width:1199px) {
-  body .global-frame { --left-rail-width:clamp(5.5rem,24vw,13rem); }
+  body .shell.global-frame { --left-rail-width:clamp(5.5rem,24vw,13rem); }
   .global-frame > .sidebar { position:sticky; top:0; height:100dvh; padding:.65rem .3rem; border:1px solid var(--line); }
   .sidebar-label, .sidebar .icon, .sidebar nav small { display:none; }
   .sidebar nav a { display:block; min-height:44px; padding:.65rem .25rem; }
