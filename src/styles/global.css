@@ -1,16 +1,16 @@
-/* Warm paper, navy and sand define the brand and navigation hierarchy. */
+/* Warm paper and sand support the deep teal of the Rosarium brand. */
 :root {
   --bg: #f5f1ea;
   --surface: #fdfbf7;
   --ink: #283c52;
   --muted: #535d68;
   --line: #c4b69f;
-  --accent: #4c6682;
+  --accent: #28615f;
   --evaluation-unmet: #9c2549;
   --soft: #ede5d8;
   --aux-surface: #e8dfd0;
   --aux-border: var(--line);
-  --aux-selected: #d8e0e8;
+  --aux-selected: #dce7e2;
   --aux-hover: #e4d8c7;
   --brand-gold: #b39a70;
   --garden-green: #496b58;
@@ -24,11 +24,11 @@
   --elevated-surface: #fdfbf7;
   --nav-surface: #e8dfd0;
   --category-accent: #705734;
-  --brand-surface: #283c52;
+  --brand-surface: #17383b;
   --brand-ink: #fdfbf7;
-  --brand-line: #526c88;
+  --brand-line: #527875;
   --nav-hover-surface: var(--soft);
-  --nav-current-surface: #d8e0e8;
+  --nav-current-surface: #dce7e2;
   --career-surface: var(--elevated-surface);
   --home-background: var(--bg);
   --home-panel-surface: var(--elevated-surface);
@@ -46,21 +46,21 @@
     --ink: #f1ece3;
     --muted: #bfc5cc;
     --line: #666b73;
-    --accent: #abc2db;
+    --accent: #9bd5c8;
     --evaluation-unmet: #ff9db7;
     --soft: #343431;
     --aux-surface: #2e3031;
-    --aux-selected: #3d4d5d;
+    --aux-selected: #34534f;
     --aux-hover: #3a3a36;
     --brand-gold: #c7ae83;
     --garden-green: #9bb7a2;
     --elevated-surface: #2c3037;
-    --nav-current-surface: #40546a;
-    --nav-surface: #29333d;
+    --nav-current-surface: #34534f;
+    --nav-surface: #283936;
     --category-accent: #d0b78e;
-    --brand-surface: #1d2e41;
+    --brand-surface: #17383b;
     --brand-ink: #f5f1ea;
-    --brand-line: #6c7d90;
+    --brand-line: #719b91;
     color-scheme: dark;
   }
 }
@@ -70,21 +70,21 @@
   --ink: #f1ece3;
   --muted: #bfc5cc;
   --line: #666b73;
-  --accent: #abc2db;
+  --accent: #9bd5c8;
   --evaluation-unmet: #ff9db7;
   --soft: #343431;
   --aux-surface: #2e3031;
-  --aux-selected: #3d4d5d;
+  --aux-selected: #34534f;
   --aux-hover: #3a3a36;
   --brand-gold: #c7ae83;
   --garden-green: #9bb7a2;
   --elevated-surface: #2c3037;
-  --nav-current-surface: #40546a;
-  --nav-surface: #29333d;
+  --nav-current-surface: #34534f;
+  --nav-surface: #283936;
   --category-accent: #d0b78e;
-  --brand-surface: #1d2e41;
+  --brand-surface: #17383b;
   --brand-ink: #f5f1ea;
-  --brand-line: #6c7d90;
+  --brand-line: #719b91;
   color-scheme: dark;
 }
 
