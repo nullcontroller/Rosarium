@@ -32,7 +32,7 @@ for(const entry of entries) {
     assert(direct || viaMathHub || (cover && links(listing).includes(`/${cover.id}/`) && links(cover.id).includes(`/${entry.id}/`)),entry.id+": unreachable from primary domain");
     const $ = page(entry.id);
     assert.equal($('[data-pagefind-meta="category"]').text(),domainLabels[owner],entry.id+": search owner");
-    for(const selector of [".header-primary-group > a[aria-current=page]", "#mobile-navigation-links .nav-group > a[aria-current=page]"]) assert.equal($(selector).attr("href"),`/${role}/`,entry.id+": active navigation");
+    for(const selector of [".header-primary-group > a[aria-current=page]", ".sidebar .nav-item > a[data-section-active]"]) assert.equal($(selector).attr("href"),`/${role}/`,entry.id+": active navigation");
     assert($(".breadcrumb a").toArray().some(el=>$(el).attr("href")===`/${role}/`),entry.id+": breadcrumb owner");
   }
   report.push({id:entry.id,title:entry.data.title,owner,lifecycle:entry.data.lifecycle??"active",public:entry.data.public!==false,current,reason:domainAssignments[entry.id]?.reason ?? (owner==="cases" ? "事例の正本と担当・仮想設計の区別を維持" : owner==="career" ? "著者の専門性と将来の志向" : "参照定義として既存の独立した階層を維持")});

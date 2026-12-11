@@ -74,7 +74,7 @@ for(const id of destinations){
  for(const destination of destinations){
   const href=destination?`/${destination}/`:'/';
   assert($(`.sidebar a[href="${href}"]`).length, `${id}: missing sidebar destination ${href}`);
-  assert($(`.mobile-navigation a[href="${href}"]`).length, `${id}: missing mobile destination ${href}`);
+  assert($(`.sidebar a[href="${href}"]`).length, `${id}: missing mobile destination ${href}`);
  }
 }
 assert.equal(page('career')('h1').text(),'著者について');
@@ -84,7 +84,7 @@ for(const id of ['何をする人か','技術的バックグラウンド'])asser
 const groupIds=['about','portfolio','works','thoughts','records','history'];
 const groupLinks=[['/about/'],['/','/career/'],['/projects/','/cases/'],['/essays/'],['/garden-notes/'],['/obsolete/']];
 const groupLabels=['プロフィール','実績','思想','記録','過去の実績'];
-for(const id of destinations){const $=page(id);for(const surface of ['.sidebar nav','#mobile-navigation-links']){
+for(const id of destinations){const $=page(id);for(const surface of ['.sidebar nav']){
  const groups=$(`${surface} > .nav-group`);assert.deepEqual(groups.map((_,el)=>$(el).attr('data-nav-group')).get(),groupIds,`${id}: navigation hierarchy`);
  groups.each((index,el)=>assert.deepEqual($(el).find('a').map((_,link)=>$(link).attr('href')).get(),groupLinks[index],`${id}: grouped destinations`));
  assert.deepEqual(groups.find('.nav-group-title').map((_,el)=>$(el).text()).get(),groupLabels,`${id}: PC/mobile category labels`);
@@ -93,3 +93,6 @@ for(const id of destinations){const $=page(id);for(const surface of ['.sidebar n
 }}
 assert.equal(page('')('h1').text(),'Rosarium');
 assert.equal(page('')('meta[http-equiv="refresh"]').length,0,'Home remains the default page');
+
+for(const id of destinations){const $=page(id);assert.equal($('.global-frame > .sidebar').length,1,id);assert.equal($('.global-frame > .content-frame > main').length,1,id);assert.equal($('[data-mobile-navigation]').length,0,'Top-expanding menu must not return');}
+for(const id of ['home-thoughts','home-capabilities','home-aspirations']){const $=page('');assert.equal($(`section.information-panel[aria-labelledby="${id}"]`).length,1,'Each portfolio question has its own frame');}

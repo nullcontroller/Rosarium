@@ -17,13 +17,12 @@ for(const file of walk(root).filter(f=>f.endsWith(".html"))){
  const page=load(fs.readFileSync(file,"utf8"));if(!page("main").length)continue;
  assert.equal(page('header .header-actions > a[href="/sitemap/"]').length,1,file);
  assert.equal(page('footer a[href="/sitemap/"]').length,0,file);
- assert.equal(page('.mobile-navigation a[href="/sitemap/"]').length,1,file);
+ assert.equal(page('.sidebar-tools a[href="/sitemap/"]').length,1,file);
  assert.equal(page('footer > p').length,1,file);
  assert.equal(page('footer > p.meta').length,1,file);
  assert(page('footer').text().includes('Google Analytics'),file);
  assert.equal(page('footer a[href="https://policies.google.com/technologies/partner-sites?hl=ja"]').length,1,file);
  assert.equal(page('.header-primary a[href="/sitemap/"]').length,0,file);
- const dom=page('header *').toArray();
- assert(dom.indexOf(page('.global-search-toggle')[0])<dom.indexOf(page('.mobile-navigation > summary')[0]),`${file}: search must precede menu in DOM`);
+ assert.equal(page('[data-mobile-navigation]').length,0,`${file}: navigation stays in the left frame`);
 }
 console.log("Portfolio sitemap and shared header/mobile/footer navigation verified.");
