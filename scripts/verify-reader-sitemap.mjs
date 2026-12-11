@@ -7,7 +7,7 @@ const root=process.argv[2]||"dist";
 const walk=d=>fs.readdirSync(d,{withFileTypes:true}).flatMap(e=>e.isDirectory()?walk(path.join(d,e.name)):[path.join(d,e.name)]);
 const $=load(fs.readFileSync(path.join(root,"sitemap/index.html"),"utf8"));
 const guide=$("[data-architecture-guide]");assert.equal(guide.length,1);
-const expected=["/about/","/","/career/","/projects/","/cases/","/essays/","/garden-notes/","/obsolete/"];
+const expected=["/","/about/","/career/","/projects/","/cases/","/essays/","/garden-notes/","/obsolete/"];
 const links=guide.find("a[href]").map((_,el)=>$(el).attr("href")).get();
 assert.deepEqual(links,expected,"Portfolio sitemap must follow the shared navigation hierarchy");
 assert.equal(new Set(links).size,links.length,"Duplicate sitemap destination");

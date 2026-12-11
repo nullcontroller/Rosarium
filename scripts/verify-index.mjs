@@ -82,13 +82,13 @@ assert.equal(page('')('main #home-destinations, main nav[aria-labelledby="home-d
 for(const id of ['何をする人か','技術的バックグラウンド'])assert.equal(page('career')(`[id="${id}"]`).length,1,`Preserved Career anchor ${id}`);
 
 const groupIds=['rosarium','profile','works','thoughts','records','history'];
-const groupLinks=[['/about/','/'],['/career/'],['/projects/','/cases/'],['/essays/'],['/garden-notes/'],['/obsolete/']];
+const groupLinks=[['/','/about/'],['/career/'],['/projects/','/cases/'],['/essays/'],['/garden-notes/'],['/obsolete/']];
 const groupLabels=['Rosarium','プロフィール','実績','思想','記録','過去の実績'];
 for(const id of destinations){const $=page(id);for(const surface of ['.sidebar nav']){
  const groups=$(`${surface} > .nav-group`);assert.deepEqual(groups.map((_,el)=>$(el).attr('data-nav-group')).get(),groupIds,`${id}: navigation hierarchy`);
  groups.each((index,el)=>assert.deepEqual($(el).find('a').map((_,link)=>$(link).attr('href')).get(),groupLinks[index],`${id}: grouped destinations`));
  assert.deepEqual(groups.find('.nav-group-title').map((_,el)=>$(el).text()).get(),groupLabels,`${id}: PC/mobile category labels`);
- const first=groups.first().find('a').first();assert.equal(first.find('.nav-copy > span').text() || first.text().trim(),'Rosariumとは？');
+ const first=groups.first().find('a').first();assert.equal(first.find('.nav-copy > span').text() || first.text().trim(),'庭');
  assert.equal(groups.last().find('a').attr('href'),'/obsolete/');
 }}
 assert.equal(page('')('h1').text(),'Rosarium');
