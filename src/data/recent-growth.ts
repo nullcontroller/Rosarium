@@ -63,6 +63,45 @@ const informationArchitectureChanges = [
 ];
 const curatedRecentGrowth = [
   {
+    date: "2026-12-10",
+    type: "revised",
+    title: "思想・実績・キャリアを伝えるポートフォリオへ再編",
+    category: "Rosarium",
+    icon: "updates",
+    summaryChanges: [
+      "庭・実践事例・個人開発・論考・キャリアを中心とする閲覧導線へ再編",
+      "事例の担当範囲と設計判断を入口で確認できるよう改善",
+      "一般的な技術解説と不要な旧記事の公開を終了し、用語・数式集を廃止",
+    ],
+    changes: [
+      "著者の思想、実践能力、今後の方向性を伝えるポートフォリオとして、主要ナビゲーション、庭、一覧、サイト紹介を再構成",
+      "掲載目的に照らして不要な記事と旧記事の公開を終了し、用語・数式集とその専用機能を廃止。過去の正式な公開履歴は維持",
+      {
+        action: "revised",
+        text: "事例の担当範囲と設計判断を入口で明示し、既存の論考へ具体的な経験を集約",
+        contentIds: [
+          "cases/customer-support-ai-dx",
+          "cases/asset-management-app-a-architecture",
+          "essays/ai-intellectual-collaboration",
+          "essays/it-strategy-and-not-building",
+          "foundations/ai-business-design/evaluating-business-efficiency",
+        ],
+      },
+    ],
+    topics: [
+      {
+        title: "思想・実績・キャリアを伝える入口へ",
+        summary: "著者が何を考え、何ができ、どのような仕事をしたいのかを、代表事例と論考から確認できる構成へ再編しました。事例の入口には担当範囲と設計判断を示しています。",
+        links: [{ path: "", title: "庭" }],
+      },
+      {
+        title: "公開範囲とサイト機能を整理",
+        summary: "一般的な技術解説と不要な旧記事の公開を終了し、独立した用語・数式集を廃止しました。実践事例、設計判断、必要な数式と過去の公開履歴は維持しています。",
+      },
+    ],
+    readerDetails: [],
+  },
+  {
     "date": "2026-12-09",
     "type": "revised",
     "title": "トップページの情報配置と閲覧導線を改善",
