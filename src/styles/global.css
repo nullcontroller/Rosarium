@@ -2654,9 +2654,9 @@ body .shell.global-frame { --left-rail-width:clamp(18.75rem,20vw,20rem); display
 @media (max-width:760px) {
   .masthead > .brand { padding-inline-start:0; }
   .masthead .theme-switch { position:relative; inset:auto; }
-  .masthead .header-primary { display:flex; grid-column:1 / -1; grid-row:2; flex-wrap:wrap; justify-content:center; gap:0 .25rem; width:100%; border-top:1px solid var(--brand-line); }
-  .masthead .header-primary a { color:var(--brand-ink); padding-inline:.35rem; }
-  .masthead .header-primary a[aria-current] { background:transparent; box-shadow:inset 0 -2px var(--brand-gold); }
+  .masthead .header-primary { display:flex; grid-column:1 / -1; grid-row:2; flex-wrap:wrap; justify-content:center; gap:0 .125rem; width:100%; border-top:1px solid var(--brand-line); }
+  .masthead .header-primary a { color:var(--brand-ink); padding-inline:.25rem; }
+  .masthead .header-primary a[aria-current] { background:transparent; box-shadow:inset 0 -2px var(--brand-gold); text-decoration:none; }
   .masthead .header-primary .mobile-sitemap-entry { display:inline-flex; }
   .masthead .global-search { position:static; }
   .masthead .global-search[data-open] .global-search-panel { position:absolute; top:100%; }
