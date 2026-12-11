@@ -6,7 +6,6 @@ import navigationStyles from "../styles/navigation-utilities.css?url";
 import "../styles/archive-colors.css";
 import "katex/dist/katex.min.css";
 import {
-  referenceTitle,
   assetUrl,
   formatDateJa,
   siteDescription,
@@ -22,13 +21,11 @@ import { navigation, navigationMatches, navigationItemForPath, readingCategories
 import Breadcrumbs from "../components/Breadcrumbs.astro";
 import { buildBreadcrumbs, breadcrumbTitle } from "../lib/breadcrumbs.mjs";
 import { isDraftPreview } from "../lib/draft-preview.mjs";
-import { designStudies } from "../data/design-studies.mjs";
 import { archiveTitle, archiveLifecycles, getArchiveGroup } from "../lib/archive";
 import { dxCategories } from "../lib/dx";
-const headerNavigation = ["", "planning", "dx", "system-design", "ai", "cases", "career"].map((path) => navigationItemForPath(path)!);
-const retiredNavigation = navigationItemForPath("retired")!;
+const headerNavigation = ["", "cases", "projects", "essays", "career"].map((path) => navigationItemForPath(path)!);
+const retiredNavigation = { path: "about", title: "公開方針" };
 import NavIcon from "../components/NavIcon.astro";
-import ReferencePanel from "../components/ReferencePanel.astro";
 import RightSidebarControls from "../components/RightSidebarControls.astro";
 import { pageEntityType, rightSidebarPolicy } from "../lib/layout-policy.mjs";
 import { pageContents, pageOpening } from "../lib/page-contents.mjs";
@@ -85,7 +82,7 @@ const {
   showLastUpdated = true,
   bookNavigation,
   showRightSidebar = true,
-  showReference = true,
+  showReference = false,
   rightSidebarCollapsible = true,
   rightSidebarInitiallyClosed = false,
   toc = "auto",
@@ -102,14 +99,14 @@ const breadcrumbLabels = Object.fromEntries([
   ...designTopics.map(([key, title]) => [`ai-design/${key}`, title]),
   ...dxCategories.map(item => [`dx/${item.id}`, item.title]),
   ...archiveLifecycles.map(item => [`retired/${item.id}`, item.title]),
-  ["retired", archiveTitle], ["reference", referenceTitle], ["cases/design-studies", "発展ケーススタディ"],
+  ["retired", archiveTitle],  ["cases/design-studies", "発展ケーススタディ"],
 ]);
 const breadcrumbs = buildBreadcrumbs({
   pathname: Astro.url.pathname, title: breadcrumbTitle(contents.html, title),
   entries: breadcrumbEntries, labels: breadcrumbLabels,
   primaryPath: entryPrimaryPath,
   archiveGroup: getArchiveGroup,
-  designStudyIds: designStudies.map(study => study.id),
+  designStudyIds: [],
 });
 const { hasPageToc, referenceSidebar } = rightSidebarPolicy({
   showRightSidebar, showReference, headingCount: pageHeadings.length, chapterCount: bookNavigation?.items.length ?? 0,
@@ -300,13 +297,9 @@ const bingVerification = import.meta.env.PUBLIC_BING_SITE_VERIFICATION;
             </a>
           ))}
           </div>
-          <a class="mobile-retired-link navigation-archive" href={url(retiredNavigation.path)} aria-current={section === retiredNavigation.path ? "page" : undefined}>
-            {retiredNavigation.title}
-          </a>
         </nav>
         <div class="header-actions">
           <a class="sitemap-header-tool sitemap-entry" href={url("sitemap")}>サイトマップ</a>
-          <a class="reference-header-tool" href={url("reference")} data-reference-toggle={showRightSidebar && showReference ? true : undefined} aria-controls={showRightSidebar && showReference ? "reference-panel" : undefined} aria-expanded={showRightSidebar && showReference ? "false" : undefined}>{referenceTitle}</a>
           <BookmarkOpen />
           <GlobalSearch />
         </div>
@@ -318,9 +311,7 @@ const bingVerification = import.meta.env.PUBLIC_BING_SITE_VERIFICATION;
           <div class="mobile-navigation-auxiliary">
             <BookmarkOpen menu />
             <a class="sitemap-entry" href={url("sitemap")}>サイトマップ</a>
-            <a href={url("reference")}>{referenceTitle}</a>
             <button class="navigation-theme" type="button" data-theme-toggle aria-label="配色を切り替える">配色切替</button>
-            <a class="navigation-archive" href={url(retiredNavigation.path)}>{retiredNavigation.title}</a>
           </div>
         </nav>
       </details>
@@ -351,7 +342,7 @@ const bingVerification = import.meta.env.PUBLIC_BING_SITE_VERIFICATION;
                     i >= 2 ? "nav-auxiliary" : "nav-main",
                   ]}
                   role="group"
-                  aria-label={i === 2 ? retiredNavigation.title : "主要ナビ"}
+                  aria-label={i === 1 ? "補助ナビ" : "主要ナビ"}
                 >
                   {group.map((item) => (
                     <div
@@ -427,12 +418,11 @@ const bingVerification = import.meta.env.PUBLIC_BING_SITE_VERIFICATION;
       {referenceSidebar && (
         <aside hidden={rightSidebarInitiallyClosed} data-initially-closed={String(rightSidebarInitiallyClosed)} data-collapsible={String(rightSidebarCollapsible)} id="right-sidebar" class:list={[bookNavigation ? "book-toc" : "toc", "reference-sidebar"]} aria-label="右補助パネル">
           <div class="right-sidebar-toolbar">
-          <div class="reference-tabs" role="tablist" aria-label="右補助パネルの表示">
-            {hasPageToc && <button id="page-toc-tab" type="button" role="tab" aria-selected="true" aria-controls="page-toc-panel">目次</button>}
-            {showReference && <button id="reference-sidebar-tab" type="button" role="tab" aria-selected={hasPageToc ? "false" : "true"} aria-controls="reference-panel" tabindex={hasPageToc ? -1 : 0}>{referenceTitle}</button>}
+          <div class="reference-tabs" aria-label="目次">
+            {hasPageToc && <button id="page-toc-tab" type="button" aria-current="true" aria-controls="page-toc-panel">目次</button>}
+                      </div>
           </div>
-          </div>
-          {hasPageToc && <div id="page-toc-panel" class="page-toc-panel" role="tabpanel" aria-labelledby="page-toc-tab">
+          {hasPageToc && <div id="page-toc-panel" class="page-toc-panel" aria-label="目次">
             {bookNavigation ? <>
               <p class="book-toc-title">{bookNavigation.title}</p>
               <ol>{bookNavigation.items.map((item) => <li class:list={[item.current && "current"]}><a href={item.href} aria-current={item.current ? "page" : undefined}>{item.title}</a></li>)}</ol>
@@ -442,13 +432,11 @@ const bingVerification = import.meta.env.PUBLIC_BING_SITE_VERIFICATION;
               <ol>{pageHeadings.map((h) => <li class:list={[h.depth === 3 && "sub"]}><a href={"#" + h.slug}>{h.text}</a></li>)}</ol>
             </div>}
           </div>}
-          {showReference && <div data-reference-sidebar-slot></div>}
-          {showReference && <noscript><style>.reference-tabs { display: none; }</style><p><a href={url("reference")}>{referenceTitle}を開く</a></p></noscript>}
-        </aside>
+                            </aside>
       )}
     </div>
     {referenceSidebar && <RightSidebarControls collapsible={rightSidebarCollapsible} initiallyClosed={rightSidebarInitiallyClosed} />}
-    {showRightSidebar && showReference && <ReferencePanel />}
+
     <footer class="site-footer">
       <p class="meta" data-pagefind-ignore>
         利用状況を把握し、コンテンツや導線を改善するため、Google Analytics

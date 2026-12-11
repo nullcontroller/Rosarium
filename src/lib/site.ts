@@ -28,7 +28,7 @@ export const sections = [
 ] as const;
 export const base = "";
 export const siteDescription =
-  "立林裕太朗の技術ポートフォリオ。ソフトウェア開発・保守の実務を土台に、IT戦略・企画、DX、システム設計、AI・数理の知識と、具体的な問題解決・設計判断を紹介します。";
+  "著者の思想、実務・個人開発における設計判断、今後の方向性を紹介する技術ポートフォリオ。要求分析、開発・保守、AI活用と品質保証の経験を示します。";
 
 // Reader-facing introductions are shared by page headings and SEO descriptions.
 export const pageIntroductions: Record<string, string> = {
@@ -82,8 +82,9 @@ export const staticPageLastUpdated: Record<string, string> = {
   // Retired Details compatibility redirect; excluded from the sitemap.
   "career/details": "2026-10-04",
   // Site-wide last public change; independent of Garden Notes and individual page histories.
-  "": "2026-12-09",
-  sitemap: "2026-12-06",
+  "": "2026-12-10",
+  sitemap: "2026-12-10",
+  projects: "2026-12-10",
   ai: "2026-12-09",
   "ai-design": "2026-11-27",
   "ai-design/applicability": "2026-11-27",
@@ -96,7 +97,7 @@ export const staticPageLastUpdated: Record<string, string> = {
   "ai-mathematics": "2026-11-27",
   "ai-theory": "2026-11-27",
   books: "2026-11-29",
-  cases: "2026-12-09",
+  cases: "2026-12-10",
   "cases/design-studies": "2026-11-25",
   dx: "2026-12-09",
   planning: "2026-12-09",
@@ -106,7 +107,7 @@ export const staticPageLastUpdated: Record<string, string> = {
   "dx/selection-retirement": "2026-10-08",
   "dx/system-transformation": "2026-11-27",
   "dx/continuous-value": "2026-11-27",
-  essays: "2026-11-26",
+  essays: "2026-12-10",
   practices: "2026-11-27",
   reference: "2026-11-29",
   series: "2026-11-26",
@@ -120,7 +121,7 @@ export const staticPageLastUpdated: Record<string, string> = {
   career: "2026-10-04",
   "career/profile": "2026-09-28",
   search: "2026-09-28",
-  about: "2026-12-04",
+  about: "2026-12-10",
   retired: "2026-12-06",
   "retired/obsolete": "2026-10-05",
   "retired/obsolete-cases": "2026-10-05",

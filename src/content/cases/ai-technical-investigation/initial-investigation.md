@@ -63,7 +63,7 @@ Copilotは、Bの終了処理における排他制御の扱いを問題として
 
 コードから得た候補の修正で現象が残ったため、私はクラッシュ時の実行情報を集める方向へ進んだ。次章では、観測された状態と原因候補を照合し、BからCへ調査を移した過程を述べる。
 
-ここで扱ったのはロックの所有権の解放漏れであり、メモリリークの確認とは区別する。一般的なAPI契約については、[Microsoftの同期オブジェクト破棄の説明](https://learn.microsoft.com/en-us/windows/win32/api/synchapi/nf-synchapi-deletecriticalsection)も参照できる。対象コードを読む判断は、[終了処理の順序に着目した調査の記録](/software-engineering/engineering-judgment-in-ai-code-review/)でも考察している。
+ここで扱ったのはロックの所有権の解放漏れであり、メモリリークの確認とは区別する。一般的なAPI契約については、[Microsoftの同期オブジェクト破棄の説明](https://learn.microsoft.com/en-us/windows/win32/api/synchapi/nf-synchapi-deletecriticalsection)も参照できる。対象コードを読む判断は、終了処理の順序に着目した調査の記録でも考察している。
 
 <span id="回答の形式より次のコード調査へ進めるかを見た"></span>
 <span id="調査方針を得る依頼と原因を断定させる依頼を分けた"></span>

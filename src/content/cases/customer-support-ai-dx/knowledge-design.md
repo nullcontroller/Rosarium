@@ -68,4 +68,4 @@ order: 8
 
 検索対象の適格性と回答許可判定は別です。文書が見つかっても、専門判断が必要な案件へ自動回答は許可しません。管理する属性の粒度と確認・承認は[第09章](/cases/customer-support-ai-dx/stopping-conditions/)で、改善後のPoCは[第10章](/cases/customer-support-ai-dx/poc-metadata-improvement/)で扱います。
 
-参照資料の役割は[指示・参照資料・回答根拠の区別](/knowledge-context/instruction-knowledge-evidence/)と[ナレッジ設計](/ai-design/knowledge-context/)でも整理しています。
+参照資料の役割は指示・参照資料・回答根拠の区別とナレッジ設計でも整理しています。

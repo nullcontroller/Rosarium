@@ -1,20 +1,20 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { referenceEntries, referenceSearchText } from "../src/lib/reference.ts";
+import fs from "node:fs";
 
-test("reference index and panel use canonical collection entries in source order", () => {
-  const entries = [
-    { id: "reference/math", data: { layer: "reference", order: 20 } },
-    { id: "reference/terms", data: { layer: "reference", order: 10 } },
-    { id: "foundations/glossary", data: { layer: "reference", order: 0 } },
-    { id: "essay", data: { layer: "publication", order: 0 } },
-  ];
-  assert.deepEqual(referenceEntries(entries).map((entry) => entry.id), ["reference/terms", "reference/math"]);
+test("abolished dictionaries and their dedicated panel are absent", () => {
+  for(const file of ["src/pages/reference.astro","src/components/ReferencePanel.astro","src/components/ReferenceSearch.astro","src/styles/reference-search.css","src/lib/reference.ts"])
+    assert(!fs.existsSync(file),file);
+  assert(!fs.existsSync("src/content/reference/glossary.md"));
+  assert(!fs.existsSync("src/content/reference/mathematical-reference.md"));
 });
-test("Japanese queries match existing English reference terminology", () => {
-  assert.equal(referenceSearchText("コンテキスト"), referenceSearchText("Context"));
-  assert.equal(referenceSearchText("ナレッジ"), referenceSearchText("Knowledge"));
-  assert.equal(referenceSearchText("ＲＡＧ"), referenceSearchText("RAG"));
+test("normal site search, mathematical rendering and ordinary TOC survive dictionary removal", () => {
+  const config=fs.readFileSync("astro.config.mjs","utf8");
+  assert(config.includes('"remark-math"'));
+  assert(config.includes('"rehype-katex"'));
+  assert(!config.includes("referenceSearchBuild"));
+  for(const file of ["src/components/GlobalSearch.astro","src/lib/page-contents.mjs","src/components/RightSidebarControls.astro"])
+    assert(fs.existsSync(file),file);
 });
 
 import { panelPreferences, panelWidthBounds } from "../src/lib/reference-panel.mjs";

@@ -1,5 +1,6 @@
 import { compatibilityFor } from "../src/data/compatibility-urls.mjs";
 import fs from "node:fs";
+import { execFileSync } from "node:child_process";
 import crypto from "node:crypto";
 import assert from "node:assert/strict";
 import YAML from "yaml";
@@ -25,19 +26,29 @@ const integrationTargets = {
   "software-engineering/ai-driven-development": "software-engineering/development-workflow"
 };
 const integratedEntries = new Set(Object.keys(integrationTargets));
-const archiveTop = load(fs.readFileSync("dist/retired/index.html", "utf8"));
+assert(!fs.existsSync("dist/retired/index.html"), "The author-abolished archive index must not be generated");
+const approvedRemoved = new Set(execFileSync("git", ["log", "HEAD", "--grep=^Content-Removal-Approved: author$", "--format=", "--name-only", "--diff-filter=D", "--", "src/content"], {encoding:"utf8"}).split(/\r?\n/).filter(Boolean));
+const archiveTop = load("");
 const retiredIndex=archiveTop;
 const historical = fs.readdirSync("src/content", { recursive: true })
   .filter((file) => file.endsWith(".md"))
   .map((file) => ({ id: file.replaceAll("\\", "/").replace(/\.md$/, ""), data: YAML.parse(fs.readFileSync(`src/content/${file}`, "utf8").match(/^---\r?\n([\s\S]*?)\r?\n---/)[1]) }))
   .filter((entry) => publishedEntry(entry) && !entry.data.source?.chapter_slug && ["obsolete", "retired"].includes(entry.data.lifecycle));
-assert.equal(archiveTop("[data-history-id]").length,historical.length);
-for(const entry of historical){const item=archiveTop(`[data-history-id="${entry.id}"]`);assert.equal(item.length,1);assert(item.text().includes(archiveReason(entry.data.lifecycle_reason)));}
-for(const group of archiveLifecycles)assert.equal(archiveTop(`[data-archive-entrance="${group.id}"] small`).text(),`${historical.filter(entry=>getArchiveGroup(entry)===group.id).length}件`);
+for(const entry of historical) {
+  assert(fs.existsSync(`dist/${entry.id}/index.html`), `Retained historical experience missing: ${entry.id}`);
+  assert(entry.data.lifecycle_reason?.trim(), `Historical context must remain explained: ${entry.id}`);
+}
 for (const record of report.entries) {
   counts[record.lifecycle] = (counts[record.lifecycle] ?? 0) + 1;
   if (record.lifecycle === "DELETE") { assert.equal(record.original_slug, "test"); assert.equal(record.recovered, true); continue; }
   assert.equal(digest(fs.readFileSync(record.source_snapshot)), record.source_sha256);
+  if (!fs.existsSync(`src/content/${record.destination}.md`)) {
+    assert(approvedRemoved.has(`src/content/${record.destination}.md`), `Unapproved source removal: ${record.destination}`);
+    assert(!fs.existsSync(`dist/${record.destination}/index.html`), `Removed source still served: ${record.destination}`);
+    assert(!sitemap.includes(`https://rosarium-tech.com/${record.destination}/`));
+    for (const feed of feeds) assert(!feed.includes(`https://rosarium-tech.com/${record.destination}/`));
+    continue;
+  }
   const raw = fs.readFileSync(`src/content/${record.destination}.md`, "utf8").replace(/\r\n/g, "\n");
   const match = raw.match(/^---\n([\s\S]*?)\n---\n/);
   const data = YAML.parse(match[1]);
@@ -98,4 +109,4 @@ for (const record of report.entries) {
 }
 assert.deepEqual(counts, { ACTIVE: 9, OBSOLETE: 3, RETIRED: 4, DELETE: 1 });
 assert.equal(report.unrecoverable.length, 0);
-console.log("Lifecycle audit: original snapshots, publication dates and stable URLs preserved; retired articles internally searchable with lifecycle filters, noindex and absent from ordinary discovery/sitemap/feed.");
+console.log("Lifecycle audit: retained source snapshots, publication dates and visible historical context verified; approved removals absent from serving, sitemap and feeds.");

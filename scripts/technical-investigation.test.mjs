@@ -11,7 +11,7 @@ test('one existing Case has nine ordered chapters and preserves old publication 
  assert.deepEqual(chapters.map(e=>e.order),[1,2,3,4,5,6,7,8,9]);
  chapters.forEach((e,i)=>{assert(e.title.startsWith(String(i+1).padStart(2,'0')+'. '));assert.equal(e.series,'ai-technical-investigation');assert.equal(e.last_updated,['crash-resolution','memory-leak-investigation','reusable-method'].includes(slugs[i])?'2026-12-04':['findings-and-evaluation'].includes(slugs[i])?'2026-11-27':'2026-11-26');});
  for(const slug of ['background','initial-investigation','shared-library-investigation','crash-resolution','memory-leak-investigation'])assert.equal(parse(read(slug)).data.published_at,'2026-10-29');
- assert.equal(parse(read('investigation-principles')).data.lifecycle,'retired');
+ assert(!fs.existsSync(root+'investigation-principles.md'));
 });
 test('the author effort and comparison limit are explicit at the opening and in the listing summary',()=>{
  const overview=parse(fs.readFileSync('src/content/cases/ai-technical-investigation.md','utf8'));

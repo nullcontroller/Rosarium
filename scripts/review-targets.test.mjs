@@ -8,7 +8,7 @@ test("adding a review retains previous targets and removes duplicates", () => {
 });
 test("shared staging profile retains all requested review groups", () => {
   const ids = readReviewTargets();
-  assert.equal(ids.filter(id => id.startsWith("cases/design-studies/")).length, 6);
+  assert.equal(ids.filter(id => id.startsWith("cases/design-studies/")).length, 0);
   assert(!ids.includes("essays/ai-essence"), "Published series is available through the normal build, not the draft allowlist");
   assert(!ids.includes("essays/cognitive-surrender"));
   assert(!ids.includes("essays/what-is-ai"));

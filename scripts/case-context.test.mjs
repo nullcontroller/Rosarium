@@ -20,8 +20,8 @@ test("new personal cases are found without names, and chapters are not duplicate
   assert.deepEqual(independentCases(entries, "personal", registry).map(e => e.id), ["cases/book", "cases/first", "cases/second"]);
   assert.deepEqual(independentCases(entries, "business", registry), []);
 });
-const raw = fs.readFileSync("src/content/cases/ai-development-management.md", "utf8");
-const article = { collection: "pages", id: "cases/ai-development-management", data: YAML.parse(raw.match(/^---\r?\n([\s\S]*?)\r?\n---/)[1]) };
+const raw = fs.readFileSync("src/content/cases/asset-management-app-a-architecture.md", "utf8");
+const article = { collection: "pages", id: "cases/asset-management-app-a-architecture", data: YAML.parse(raw.match(/^---\r?\n([\s\S]*?)\r?\n---/)[1]) };
 const draft = { ...article, data: { ...article.data, public: false, status: "draft", published_at: null } };
 test("a private draft fixture requires exact review selection and stays out of the public catalogue", () => {
   assert.equal(draft.data.public, false);
@@ -32,20 +32,15 @@ test("a private draft fixture requires exact review selection and stays out of t
   assert.equal(isBookmarkable(draft), false);
   assert.equal(buildBookmarkCatalog([draft]).records.length, 0);
 });
-test("the integrated personal case preserves its ID and resolves the approved successor", () => {
-  const source = article;
+test("the removed duplicate stays unavailable while the personal development chapter survives", () => {
+  const savedIdentity = {collection:"pages",id:"cases/ai-development-management"};
   const successorId = "cases/asset-management-app-a-architecture/development-management";
   const successorRaw = fs.readFileSync(`src/content/${successorId}.md`, "utf8");
   const successor = { collection: "pages", id: successorId, data: YAML.parse(successorRaw.match(/^---\r?\n([\s\S]*?)\r?\n---/)[1]) };
-  assert.equal(source.data.lifecycle, "retired");
-  assert.equal(primaryDomain(source), "cases");
+  assert(!fs.existsSync(`src/content/${savedIdentity.id}.md`));
   assert.equal(primaryDomain(successor), "cases");
-  assert.equal(isBookmarkable(source), false);
-  const record = buildBookmarkCatalog([source, successor]).records.find(e => e.id === source.id);
-  assert.equal(record.id, "cases/ai-development-management");
-  assert.equal(record.resolution, "integrated");
-  assert.equal(record.successor.id, successorId);
-  assert.equal(record.successor.url, `/${successorId}/`);
-  assert.equal(record.canAdd, false);
+  const record = buildBookmarkCatalog([article, successor]).records.find(e => e.id === savedIdentity.id);
+  assert.equal(record, undefined, "No permanent archive record is generated for the deleted duplicate");
+  assert.equal(savedIdentity.id, "cases/ai-development-management", "Stored user identity is not rewritten");
   assert.equal(isBookmarkable(successor), true);
 });

@@ -1,5 +1,4 @@
 import { defineConfig } from "astro/config";
-import { referenceSearchBuild } from "./scripts/reference-search-build.mjs";
 import { unified } from "@astrojs/markdown-remark";
 import directive from "remark-directive";
 import math from "remark-math";
@@ -9,7 +8,7 @@ import {
   localUrls,
 } from "./src/lib/markdown.mjs";
 export default defineConfig({
-  integrations: [referenceSearchBuild()],
+  integrations: [],
   site: "https://rosarium-tech.com",
   trailingSlash: "always",
   vite: { preview: { strictPort: true } },

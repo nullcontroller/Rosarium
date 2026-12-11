@@ -10,7 +10,7 @@ const months = [...new Set(recentGrowth.map((entry) => entry.date.slice(0, 7)))]
   month,
   entries: recentGrowth.filter((entry) => entry.date.startsWith(month)),
 }));
-const description = "Rosariumで行った主な公開・改訂・統合・剪定の記録。AI・DX・システム設計に関する知識や事例がどう変化したかをまとめています。";
+const description = "Rosariumで行った主な公開・改訂・統合・剪定の記録。掲載内容や閲覧導線の主な変更を確認できます。";
 ---
 
 <Site showReference={false} title="Garden Notes" summary={description} section="garden-notes">

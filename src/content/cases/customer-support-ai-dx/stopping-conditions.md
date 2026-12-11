@@ -83,4 +83,4 @@ order: 9
 
 <div data-case-diagram="support-stopping-conditions"></div>
 
-有人対応は正常な処理経路の一つです。受渡しと調査再開の詳細は[第05章](/cases/customer-support-ai-dx/human-handoff/)を、処理の責任分界は[責任境界と状態遷移](/reference/responsibility-state-model/)を参照してください。
+有人対応は正常な処理経路の一つです。受渡しと調査再開の詳細は[第05章](/cases/customer-support-ai-dx/human-handoff/)を、処理の責任分界は責任境界と状態遷移を参照してください。

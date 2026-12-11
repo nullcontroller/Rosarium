@@ -12,12 +12,11 @@ const read=id=>fs.readFileSync(`src/content/${id}.md`,"utf8").replace(/\r\n/g,"\
 const before=id=>execFileSync("git",["show",`${baseline}:src/content/${id}.md`],{encoding:"utf8"}).replace(/\r\n/g,"\n");
 const data=t=>YAML.parse(t.split("---")[1]);
 const body=t=>t.slice(t.indexOf("\n---",4)+4);
-test("the November 26 transitions remain preserved alongside the separately approved November 27 retirement",()=>{
- const files=execFileSync("git",["ls-tree","-r","--name-only",baseline,"src/content"],{encoding:"utf8"}).trim().split("\n").filter(f=>f.endsWith(".md")).map(f=>f.replace(/^src\/content\//,""));const changes=[];
- for(const f of files){const id=f.replaceAll("\\","/").replace(/\.md$/,"");if((data(read(id)).lifecycle??"active")!==(data(before(id)).lifecycle??"active"))changes.push(id);}
- assert.deepEqual(changes.sort(),[...ids,"software-engineering/engineering-judgment-in-ai-code-review",...standaloneIntegrationPlans.filter(p => files.includes(p.sourceId+".md")).map(p => p.sourceId)].sort());
- for(const id of ids){assert.equal(body(read(id)),body(before(id)));assert.equal(data(read(id)).lifecycle,"retired");assert(data(read(id)).lifecycle_reason);assert.equal(data(read(id)).published_at,data(before(id)).published_at);}
+test('approved retired duplicates are removed while retained source publication dates survive',()=>{
+ for(const id of ids) assert(!fs.existsSync('src/content/'+id+'.md'),id);
+ for(const id of ['essays/ai-case-sharing-and-judgment','essays/ai-capability-and-organization']) assert.equal(data(read(id)).published_at,data(before(id)).published_at);
 });
+
 test("unique knowledge is integrated into the existing argument rather than appended",()=>{
  const third=read("essays/ai-case-sharing-and-judgment"),sixth=read("essays/ai-capability-and-organization");
  for(const phrase of ["約1時間の社内共有会","情報環境","承認者、許容誤差","品質、時間、コスト、レビュー負荷、例外率","今後の評価方法としての提案"])assert(third.includes(phrase),phrase);
@@ -25,8 +24,9 @@ test("unique knowledge is integrated into the existing argument rather than appe
  assert(third.indexOf("約1時間の社内共有会")<third.indexOf("## 1."));assert(sixth.indexOf("少数の担当者")<sixth.indexOf("## 5."));
  for(const id of ["essays/ai-case-sharing-and-judgment","essays/ai-capability-and-organization"]){assert.equal(data(read(id)).published_at,data(before(id)).published_at);assert.equal(data(read(id)).last_updated,"2026-11-26");}
 });
-test("old URLs use the existing noindex canonical redirect pattern and same-day history is additive",()=>{
- for(const id of ids.slice(1)) assert(compatibilityFor(id)?.to);
- const day=recentGrowth.find(e=>e.date==="2026-11-26");assert.equal(day.topics.length,5);assert(day.topics.some(t=>t.title==="企画判断の解説と既存論考を統合・整理"&&t.summary.includes("退役")));
- for(const id of ids)assert(day.changes.some(c=>typeof c!=="string"&&c.contentIds.includes(id)));
+test('deleted duplicate URLs have no dedicated redirect; formal history text remains',()=>{
+ for(const id of ids) assert.equal(compatibilityFor(id),undefined);
+ const day=recentGrowth.find(e=>e.date==='2026-11-26');assert.equal(day.topics.length,5);
+ assert(day.topics.some(t=>t.title==='企画判断の解説と既存論考を統合・整理'&&t.summary.includes('退役')));
+ for(const id of ids) assert(!day.changes.some(c=>typeof c!=='string'&&c.contentIds.includes(id)));
 });

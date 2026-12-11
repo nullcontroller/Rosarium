@@ -124,7 +124,7 @@ for (const file of htmlFiles) {
   }
 }
 
-for (const route of ["index.html", "ai/index.html", "dx/index.html", "cases/index.html", "career/index.html"]) {
+for (const route of ["index.html", "projects/index.html", "essays/index.html", "cases/index.html", "career/index.html"]) {
   const $ = load(fs.readFileSync(path.join("dist", route), "utf8"));
   assert(!$('meta[name="robots"]').attr("content")?.includes("noindex"), `Main page is noindex: ${route}`);
 }
@@ -146,13 +146,13 @@ assert.ok(sitemap.startsWith('<?xml version="1.0"'), "Invalid sitemap XML");
 
 const search = load(fs.readFileSync("dist/search/index.html", "utf8"));
 const about = load(fs.readFileSync("dist/about/index.html", "utf8"));
-const overview = load(fs.readFileSync("dist/overview/index.html", "utf8"));
+assert(!fs.existsSync("dist/overview/index.html"), "Abolished overview must use common 404");
 const notFound = load(fs.readFileSync("dist/404.html", "utf8"));
 assert.match(search('meta[name="robots"]').attr("content") || "", /noindex/);
 assert(!about('meta[name="robots"]').attr("content")?.includes("noindex"));
 assert.equal(about('link[rel="canonical"]').attr("href"), "https://rosarium-tech.com/about/");
 assert.equal(about('meta[http-equiv="refresh"]').length, 0);
-assert.match(overview('meta[name="robots"]').attr("content") || "", /noindex/);
+
 assert.match(notFound('meta[name="robots"]').attr("content") || "", /noindex/);
 
 const robotsFile = fs.readFileSync("dist/robots.txt", "utf8");
@@ -214,8 +214,8 @@ console.log(
 const home = load(fs.readFileSync("dist/index.html", "utf8"));
 assert.equal(home("title").text(), "Rosarium");
 const homeDescription = home('meta[name="description"]').attr("content");
-assert(homeDescription.includes("立林裕太朗の技術ポートフォリオ"));
-for(const domain of ["IT戦略・企画","DX","システム設計","AI・数理"]) assert(homeDescription.includes(domain));
+assert(homeDescription.includes("技術ポートフォリオ"));
+for(const term of ["思想","設計判断","方向性"]) assert(homeDescription.includes(term));
 for (const [selector, expected] of [
   ['meta[property="og:title"]', home("title").text()],
   ['meta[name="twitter:title"]', home("title").text()],

@@ -10,10 +10,10 @@ test("Home has no breadcrumb; static pages have reader-facing current names",()=
   assert.equal(breadcrumbTitle('<h1>記事の題名</h1>', 'SEO用タイトル'),"記事の題名");
 });
 test("Book, essay series and design studies use real parent pages",()=>{
-  for(const [route,expected] of [["/essays/chapter/",["","ai","essays/series","essays/chapter"]],["/cases/book/chapter/",["","cases","cases/book","cases/book/chapter"]],["/cases/design-studies/example/",["","cases","cases/customer-support-ai-dx","cases/design-studies/example"]]]) assert.deepEqual(resolve(route).map(c=>c.path),expected);
+  for(const [route,expected] of [["/essays/chapter/",["","ai","essays/series","essays/chapter"]],["/cases/book/chapter/",["","cases","cases/book","cases/book/chapter"]]]) assert.deepEqual(resolve(route).map(c=>c.path),expected);
 });
 test("Private/unselected covers are not invented; archive routes use existing groups",()=>{
   assert(!resolve("/essays/chapter/",{entries:[entries[1]]}).some(c=>c.path==="essays/series"));
-  assert.deepEqual(resolve("/essays/chapter/",{archiveGroup:()=>"retired"}).map(c=>c.path),["","retired","essays/series","essays/chapter"]);
+  assert.deepEqual(resolve("/essays/chapter/",{archiveGroup:()=>"retired"}).map(c=>c.path),["","cases","essays/series","essays/chapter"]);
   assert.deepEqual(resolve("/ai-design/evaluation/").map(c=>c.path),["","system-design","ai-design","ai-design/evaluation"]);
 });

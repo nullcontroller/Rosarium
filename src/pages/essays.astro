@@ -1,0 +1,30 @@
+---
+import { getCollection } from "astro:content";
+import Site from "../layouts/Site.astro";
+import PageHeader from "../components/PageHeader.astro";
+import ContentLink from "../components/ContentLink.astro";
+import { publishedEntry } from "../lib/site";
+const entries = (await getCollection("pages", publishedEntry))
+  .filter(
+    (entry) =>
+      !entry.id.startsWith("cases/") &&
+      (!entry.data.series || entry.data.order === 0),
+  )
+  .sort((a, b) => (a.data.order ?? 0) - (b.data.order ?? 0));
+---
+
+<Site
+  title="論考"
+  section="essays"
+  summary="何を作り、何を作らず、何を人間の判断に残すか。IT投資、業務改革、AIとの協働、保守と品質に関する私の考えをまとめています。"
+>
+  <PageHeader
+    title="論考"
+    summary="何を作り、何を作らず、何を人間の判断に残すか。IT投資、業務改革、AIとの協働、保守と品質に関する私の考えをまとめています。"
+  />
+  <div class="document-list">
+    {entries.map((entry) => (
+      <ContentLink entry={entry} heading="h2" />
+    ))}
+  </div>
+</Site>

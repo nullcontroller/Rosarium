@@ -124,33 +124,31 @@ for (const id of [
   "architecture/agents-tools-and-workflows.md",
 ]) {
   const entry = entryPointEntries.find(({ file }) => file.endsWith(id));
-  assert.ok(
-    entry && !entryPointsOf(entry).includes("dx"),
-    `Technical AI content must not be classified as DX: ${id}`,
-  );
+  assert.equal(entry, undefined, `Author-approved general explanation must remain removed: ${id}`);
 }
 assert.ok(
-  canonicalReferences.length >= 4,
-  "Reference needs glossary, mathematics, metrics and responsibility state",
+  canonicalReferences.length === 0,
+  "Independent glossary, mathematics, metrics and responsibility dictionaries are abolished",
 );
 assert.ok(
-  canonicalPractices.length >= 3,
-  "Practices needs adoption, education and transfer; development workflow belongs to AI Design",
+  canonicalPractices.length === 0,
+  "General adoption, education and transfer guides have been removed by the author",
 );
-assert.ok(publicEntries.some(({ file, data }) => file.endsWith("software-engineering/development-workflow.md") && data.layer === "ai-design" && data.design_topic === "software-engineering"), "Development workflow must remain discoverable in AI Design");
-assert.equal(aiOnly.length, 92, "Eight published integrated Book manuscripts add AI entry points; the source case and Book remain in cases");
+assert(!fs.existsSync(`${root}/software-engineering/development-workflow.md`), "General development workflow guide must remain removed");
+assert.equal(aiOnly.length, 38, "Renewal retains 38 legacy AI-only entry metadata records");
 assert.equal(
   dxOnly.length,
   1,
   "Legacy lifecycle essay has a DX entry point; AI case links remain discovery paths",
 );
-assert.equal(aiAndDx.length, 72, "58 existing AI/DX manuscripts plus 14 approved Book pages; old Essay identities remain archived");
-assert.equal(files.length, 173, "159 existing manuscripts plus 14 approved published Book pages; original identities remain preserved");
+assert.equal(aiAndDx.length, 40, "Renewal retains 40 dual entry metadata records");
+assert.equal(files.length, 80, "Author-approved renewal retains 80 sources, including Book chapters and Career");
 const bookPages = files.filter(file => file.includes("essays/ai-investment-strategy"));
 assert.equal(bookPages.length, 14);
 for (const file of bookPages) { const {data} = parse(file); assert.equal(data.status, "published"); assert.equal(data.public, true); assert.equal(data.publication_format, "book"); assert.equal(data.series, "ai-investment-strategy"); }
-for (const id of ["essays/ai-investment-and-organizational-judgment", "essays/ai-operational-reform-and-strategist"]) { const {data} = parse(`${root}/${id}.md`); assert.equal(data.status, "published"); assert.equal(data.public, true); assert.equal(data.published_at, "2026-12-06"); }
-for (const id of ["essays/ai-operational-reform-and-strategist", "essays/ai-investment-and-organizational-judgment"]) { const {data} = parse(`${root}/${id}.md`); assert.equal(data.lifecycle, "retired", "Integrated operational essay must not remain a second active article"); }
+for (const id of ["essays/ai-investment-and-organizational-judgment", "essays/ai-operational-reform-and-strategist"]) {
+  assert(!fs.existsSync(`${root}/${id}.md`), "Integrated duplicate must remain removed; the investment Book is retained");
+}
 for (const id of ["what-is-ai", "cognitive-surrender"]) {
   assert(!fs.existsSync(`${root}/essays/${id}.md`), `Rejected manuscript must stay removed: ${id}`);
 }

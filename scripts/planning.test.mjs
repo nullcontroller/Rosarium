@@ -5,21 +5,11 @@ import YAML from "yaml";
 import { isPlanningKnowledge, planningPublishedAt } from "../src/lib/planning.ts";
 import { contentHistory } from "../src/data/content-history.ts";
 const entry = (tags, extra = {}) => ({ data: { tags, kind: "essay", section: "essays", ...extra } });
-test("planning retains its entry and legacy anchor without the boundary explanation", () => {
-  const planning = fs.readFileSync("src/pages/planning.astro", "utf8");
-  assert(!planning.includes('aria-labelledby="handoff"'));
-  assert(!planning.includes('slug: "handoff"'));
-  assert(!planning.includes("IPAの区分"));
-  assert(planning.includes('id="handoff" aria-hidden="true"'));
-  assert(planning.includes('id="scope"'));
-  assert(!planning.includes("<RelatedCases"));
-  assert(planning.includes("primaryDomain(entry)"));
-  const details = fs.readFileSync("src/content/architecture/requirements-to-system-method.md", "utf8");
-  for (const topic of ["経営課題・価値発見・IT戦略", "対象・投資・優先順位", "KPI・成果指標と費用対効果", "業務・組織の再設計", "新技術・PoCの企画判断"]) assert(details.includes(topic));
-  for (const file of ["src/content/career/overview.md", "src/content/cases/customer-support-ai-dx.md"]) {
-    assert(!fs.readFileSync(file, "utf8").includes("/planning/#handoff"));
-  }
+test("removed domain index is absent; experience and Career do not link its old handoff", () => {
+  assert(!fs.existsSync("src/pages/planning.astro"));
+  for (const file of ["src/content/career/overview.md", "src/content/cases/customer-support-ai-dx.md"]) assert(!fs.readFileSync(file,"utf8").includes("/planning/#handoff"));
 });
+
 test("planning reader purpose derives existing knowledge tags and excludes Case experience", () => {
   for (const tag of ["IT戦略", "システム企画", "ECRS"]) assert(isPlanningKnowledge(entry([tag])));
   assert(!isPlanningKnowledge(entry(["DX", "PoC", "KPI"])));
