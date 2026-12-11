@@ -62,8 +62,8 @@ export const readingCategories = [
 // Display groups only: paths and content identities remain unchanged.
 export const navigationGroups: readonly { id: string; label: string; items: readonly NavigationItem[] }[] = [
   { id: "rosarium", label: "Rosarium", items: [
-    {path:"about",title:"Rosariumとは？",summary:"薔薇園の世界観と公開方針",icon:iconForPath("about")},
     {path:"",title:"庭",summary:"著者の概要と代表実績",icon:iconForPath("")},
+    {path:"about",title:"Rosariumとは？",summary:"薔薇園の世界観と公開方針",icon:iconForPath("about")},
   ] },
   { id: "profile", label: "プロフィール", items: [
     {path:"career",title:"著者について",summary:"経験・専門性・希望する仕事",icon:iconForPath("career")},

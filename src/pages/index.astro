@@ -5,7 +5,7 @@ import PageHeader from "../components/PageHeader.astro";
 import ContentLink from "../components/ContentLink.astro";
 import { publishedEntry } from "../lib/site";
 const all = await getCollection("pages", publishedEntry);
-const summary = "立林裕太朗の考えと実践を紹介します。要件整理、既存システムの調査・改善、AIの業務適用と品質保証に取り組んできました。";
+const summary = "立林裕太朗の考えと実践を紹介する技術ポートフォリオです。要件整理、既存システムの調査・改善、AIの業務適用と品質保証に取り組んできました。";
 const representatives = ["cases/customer-support-ai-dx", "cases/asset-management-app-a-architecture", "essays/it-strategy-and-not-building"].flatMap(id => all.filter(entry => entry.id === id && entry.data.lifecycle === "active"));
 ---
 <Site title="Home" section="" toc="never" summary={summary}>
