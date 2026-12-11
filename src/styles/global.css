@@ -2680,6 +2680,9 @@ a.sitemap-entry:hover { text-decoration:underline; text-decoration-thickness:.12
 .information-panel > :first-child { margin-top: 0; }
 .information-panel > :last-child { margin-bottom: 0; }
 .information-panel > h2 { margin-block: 0 .75rem; }
+.information-panel > :is(h2,h3,h4),
+.career-case > :is(h2,h3,h4),
+.document-list > .content-entry .content-title { text-align: center; }
 .document-list { display: grid; gap: 1.25rem; margin-block: 1.5rem; }
 .information-panel .document-list { gap: 0; margin-block: .75rem 0; }
 .information-panel .document-list > .content-entry {
