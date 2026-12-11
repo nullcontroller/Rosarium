@@ -274,6 +274,9 @@ const bingVerification = import.meta.env.PUBLIC_BING_SITE_VERIFICATION;
         />
         <span class="brand-name">Rosarium</span>
       </a>
+      <button class="mobile-menu-toggle" type="button" aria-label="メニュー" aria-controls="site-menu" aria-expanded="false">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" /></svg>
+      </button>
 
       <div class="header-links">
         <nav class="header-primary" aria-label="主要ページへのショートカット">
@@ -303,7 +306,7 @@ const bingVerification = import.meta.env.PUBLIC_BING_SITE_VERIFICATION;
         "global-frame",
       ]}
     >
-        <aside class="sidebar" aria-label="主要ナビゲーション">
+        <aside id="site-menu" class="sidebar" aria-label="主要ナビゲーション">
           <div class="sidebar-navigation">
             <p class="sidebar-label">ナビゲーション</p>
             <nav>
@@ -421,6 +424,34 @@ const bingVerification = import.meta.env.PUBLIC_BING_SITE_VERIFICATION;
           requestAnimationFrame(() => { updateHeading(); pending = false; });
         }, { passive: true });
         updateHeading();
+      }
+      const menuButton = document.querySelector<HTMLButtonElement>(".mobile-menu-toggle");
+      const menu = document.getElementById("site-menu");
+      if (menuButton && menu) {
+        const phoneMenu = matchMedia("(max-width:760px)");
+        const setMenu = (open: boolean, restoreFocus = false) => {
+          if (open) menu.style.setProperty("--menu-top", `${menuButton.closest("header")!.getBoundingClientRect().bottom}px`);
+          menu.toggleAttribute("data-mobile-open", open);
+          menuButton.setAttribute("aria-expanded", String(open));
+          if (restoreFocus) menuButton.focus();
+        };
+        menuButton.addEventListener("click", () => {
+          const open = menuButton.getAttribute("aria-expanded") !== "true";
+          setMenu(open);
+          if (open) menu.querySelector<HTMLAnchorElement>("a")?.focus();
+        });
+        document.addEventListener("keydown", (event) => {
+          if (event.key === "Escape" && menu.hasAttribute("data-mobile-open")) {
+            event.preventDefault();
+            setMenu(false, true);
+          }
+        });
+        const closeOutside = (event: Event) => {
+          if (event.target instanceof Node && !menu.contains(event.target) && !menuButton.contains(event.target)) setMenu(false);
+        };
+        document.addEventListener("click", closeOutside);
+        document.addEventListener("focusin", closeOutside);
+        phoneMenu.addEventListener("change", () => setMenu(false));
       }
       const themeButtons = document.querySelectorAll("[data-theme-toggle]");
       const systemTheme = matchMedia("(prefers-color-scheme: dark)");
