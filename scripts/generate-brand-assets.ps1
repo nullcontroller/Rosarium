@@ -102,3 +102,39 @@ Save-Ogp (Join-Path $ogDir "site.png") "PERSONAL SITE" "Rosarium" "立林 裕太
 Save-Ogp (Join-Path $ogDir "career.png") "立林 裕太朗" "Own Career" "応用AI・要件定義を軸に、システム企画へ専門性を広げる" "OWN CAREER"
 Save-Ogp (Join-Path $ogDir "ai-design.png") "SYSTEM DESIGN" "AI Design" "AIを業務システムへ組み込むための設計知識" "Applied AI / Architecture / Evaluation / Operations"
 
+
+# Package approved output with content-addressed URLs. Do not regenerate images at build time.
+$provenancePath = Join-Path $brandDir 'icon-provenance.json'
+$provenance = Get-Content -LiteralPath $provenancePath -Raw | ConvertFrom-Json
+$previousPublicFiles = @($provenance.files | Where-Object { $_.path.StartsWith("public/") })
+$records = @($provenance.files | Where-Object { -not $_.path.StartsWith('public/') })
+foreach ($relative in @('icons/brand-mark-96.png', 'icons/favicon-32x32.png', 'icons/apple-touch-icon.png', 'og/site.png', 'og/career.png', 'og/ai-design.png')) {
+  $generatedPath = Join-Path $root "public/$relative"
+  $hash = (Get-FileHash -LiteralPath $generatedPath -Algorithm SHA256).Hash.ToLowerInvariant()
+  $versioned = $relative -replace '\.png$', ".$($hash.Substring(0, 12)).png"
+  Move-Item -LiteralPath $generatedPath -Destination (Join-Path $root "public/$versioned") -Force
+  $records += [pscustomobject]@{ path = "public/$versioned"; sha256 = $hash; bytes = (Get-Item -LiteralPath (Join-Path $root "public/$versioned")).Length }
+}
+$faviconRecord = $records | Where-Object { $_.path -match '/favicon-32x32\.' }
+$pngBytes = [System.IO.File]::ReadAllBytes((Join-Path $root $faviconRecord.path))
+$icoStream = [System.IO.MemoryStream]::new()
+$icoWriter = [System.IO.BinaryWriter]::new($icoStream)
+$icoWriter.Write([uint16]0); $icoWriter.Write([uint16]1); $icoWriter.Write([uint16]1)
+$icoWriter.Write([byte]32); $icoWriter.Write([byte]32); $icoWriter.Write([byte]0); $icoWriter.Write([byte]0)
+$icoWriter.Write([uint16]1); $icoWriter.Write([uint16]32)
+$icoWriter.Write([uint32]$pngBytes.Length); $icoWriter.Write([uint32]22); $icoWriter.Write($pngBytes)
+$icoPath = Join-Path $root 'public/favicon.ico'
+[System.IO.File]::WriteAllBytes($icoPath, $icoStream.ToArray())
+$icoWriter.Dispose(); $icoStream.Dispose()
+$records += [pscustomobject]@{ path = 'public/favicon.ico'; sha256 = (Get-FileHash -LiteralPath $icoPath -Algorithm SHA256).Hash.ToLowerInvariant(); bytes = (Get-Item -LiteralPath $icoPath).Length }
+# Remove only superseded, recorded PNG derivatives inside this repository's public directory.
+foreach ($old in $previousPublicFiles) {
+  if ($old.path -match '^public/(icons|og)/[a-z0-9.-]+\.png$' -and $old.path -notin $records.path) {
+    $oldPath = [System.IO.Path]::GetFullPath((Join-Path $root $old.path))
+    $publicRoot = [System.IO.Path]::GetFullPath((Join-Path $root 'public')) + [System.IO.Path]::DirectorySeparatorChar
+    if (-not $oldPath.StartsWith($publicRoot, [System.StringComparison]::OrdinalIgnoreCase)) { throw 'Invalid derivative path' }
+    if (Test-Path -LiteralPath $oldPath) { Remove-Item -LiteralPath $oldPath }
+  }
+}
+$provenance.files = $records
+$provenance | ConvertTo-Json -Depth 5 | Set-Content -LiteralPath $provenancePath -Encoding utf8

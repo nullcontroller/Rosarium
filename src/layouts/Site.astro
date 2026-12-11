@@ -1,5 +1,6 @@
 ---
 import "../styles/global.css";
+import { brandAsset } from "../lib/brand-assets.mjs";
 import "../styles/archive-colors.css";
 import "katex/dist/katex.min.css";
 import {
@@ -62,7 +63,7 @@ const {
   seoTitle,
   summary = introductionForPath(Astro.url.pathname) ?? siteDescription,
   canonical,
-  ogImage = "og/site.png",
+  ogImage = brandAsset("og/site.png"),
   ogType = "website",
   section,
   headings = [],
@@ -226,12 +227,13 @@ const bingVerification = import.meta.env.PUBLIC_BING_SITE_VERIFICATION;
       rel="icon"
       type="image/png"
       sizes="32x32"
-      href={assetUrl("icons/favicon-32x32.png")}
+      href={assetUrl(brandAsset("icons/favicon-32x32.png"))}
     />
+    <link rel="icon" type="image/png" sizes="96x96" href={assetUrl(brandAsset("icons/brand-mark-96.png"))} />
     <link
       rel="apple-touch-icon"
       sizes="180x180"
-      href={assetUrl("icons/apple-touch-icon.png")}
+      href={assetUrl(brandAsset("icons/apple-touch-icon.png"))}
     />
     <link
       rel="alternate"
@@ -266,7 +268,7 @@ const bingVerification = import.meta.env.PUBLIC_BING_SITE_VERIFICATION;
       <a class="brand" href={url()}>
         <img
           class="brand-mark"
-          src={assetUrl("icons/brand-mark-96.png")}
+          src={assetUrl(brandAsset("icons/brand-mark-96.png"))}
           width="40"
           height="40"
           alt=""
