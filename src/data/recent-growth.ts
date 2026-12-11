@@ -87,6 +87,7 @@ const curatedRecentGrowth = [
           "foundations/ai-business-design/evaluating-business-efficiency",
         ],
       },
+      "実践事例を現行と過去の技術環境での事例に分け、主要ページの紹介・担当範囲・設計判断・今後の方向性を共通の枠で読み取りやすくした",
     ],
     topics: [
       {
@@ -97,6 +98,11 @@ const curatedRecentGrowth = [
       {
         title: "公開範囲とサイト機能を整理",
         summary: "一般的な技術解説と不要な旧記事の公開を終了し、独立した用語・数式集を廃止しました。実践事例、設計判断、必要な数式と過去の公開履歴は維持しています。",
+      },
+      {
+        title: "実践事例の区分とサイト全体の視認性を改善",
+        summary: "現行と過去の実践事例を分け、過去の技術環境での経験と設計判断を示しました。既存の配色と共通の枠を使い、専門性・担当範囲・成果・今後の方向性を確認しやすくしました。",
+        links: [{ path: "cases", title: "実践事例" }],
       },
     ],
     readerDetails: [],

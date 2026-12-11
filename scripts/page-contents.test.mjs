@@ -3,6 +3,33 @@ import assert from "node:assert/strict";
 import { load } from "cheerio";
 import { pageContents, pageOpening } from "../src/lib/page-contents.mjs";
 
+test("entrance panels preserve content, anchors and controls without nested result cards", () => {
+  const source='<h1>Case</h1><div class="prose" data-section-panels="all"><p>Opening</p><h2 id="role">Role</h2>Plain scope <p>My scope</p><button data-check>Check</button><h2 id="results">Results</h2><div class="career-case-grid"><section class="career-case"><h3>Evidence</h3><p>Observed</p></section></div><h2 id="future">Future</h2><p>Aspiration</p></div>';
+  const contents=pageContents(source);
+  const headings=contents.headings;
+  const result=pageOpening(contents.html,headings);
+  const $=load(result.html);
+  assert.equal($('.information-panel').length,2);
+  assert.equal($('.information-panel .career-case-grid').length,0);
+  assert.equal($('.prose > p').first().text(),'Opening');
+  assert.equal($('.prose').text(),load(contents.html)('.prose').text());
+  assert.equal($('[data-check]').length,1);
+  assert.equal($('.information-panel[aria-labelledby="role"] button').text(),'Check');
+  for(const id of ['role','results','future'])assert.equal($('[id]').filter((_,node)=>$(node).attr('id')===id).length,1);
+  assert.deepEqual(pageContents(result.html).headings.map(h=>h.slug),headings.map(h=>h.slug));
+  assert.equal(pageOpening(result.html).html,result.html);
+});
+
+test("only the first two entrance sections are framed; ordinary article prose is unchanged",()=>{
+  const source='<h1>Book</h1><div class="prose" data-section-panels="opening"><h2 id="a">A</h2><p>Role</p><h2 id="b">B</h2><figure><img src="/example.svg" alt="Evidence"></figure><h2 id="c">C</h2><p>Detail</p></div>';
+  const $=load(pageOpening(source).html);
+  assert.equal($('.information-panel').length,2);
+  assert.equal($('.prose > h2').attr('id'),'c');
+  assert.equal(load(pageOpening($.html()).html)('.information-panel').length,2);
+  assert.equal($('figure img').attr('alt'),'Evidence');
+  assert.equal(load(pageOpening('<h1>Essay</h1><div class="prose"><h2>Argument</h2><p>Text</p></div>').html)('.information-panel').length,0);
+});
+
 test("HTML and Markdown headings use the same rule and preserve old fragments", () => {
   const page = pageContents('<h2 id="old">First</h2><h3>Child</h3><h4>Detail</h4><h2>Second</h2>');
   assert.deepEqual(page.headings.map((h) => h.depth), [2, 3, 2]);
