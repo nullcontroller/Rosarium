@@ -51,6 +51,11 @@
       "path": "brand/site-icon-fullbleed.png",
       "sha256": "59fdd59322726701cbc1276c3d6b35743256fc0abecd5cad0391b74d640fd20e",
       "bytes": 2224203
+    },
+    {
+      "path": "public/icons/favicon-512.8f40bbaaa9f3.png",
+      "sha256": "8f40bbaaa9f3e35baa71e54c21439a01fb7af5a97f330132986fc1f25a328d06",
+      "bytes": 386520
     }
   ]
 }
