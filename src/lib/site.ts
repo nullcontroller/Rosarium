@@ -129,7 +129,7 @@ export const staticPageLastUpdated: Record<string, string> = {
   "retired/obsolete": "2026-10-05",
   "retired/obsolete-cases": "2026-10-05",
   "retired/retired": "2026-12-06",
-  "garden-notes": "2026-12-10",
+  "garden-notes": "2026-12-11",
   articles: "2026-11-27",
   overview: "2026-09-28",
   updates: "2026-09-28",
