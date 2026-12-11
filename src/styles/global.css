@@ -1,18 +1,18 @@
-/* Warm paper and sand support the deep teal of the Rosarium brand. */
+/* Rose, petal and gold tones share one palette across portfolio and reading pages. */
 :root {
-  --bg: #f5f1ea;
-  --surface: #fdfbf7;
-  --ink: #283c52;
-  --muted: #535d68;
-  --line: #c4b69f;
-  --accent: #28615f;
+  --bg: #f7f3f5;
+  --surface: #fffafc;
+  --ink: #493044;
+  --muted: #624c5c;
+  --line: #b58ca2;
+  --accent: #7b4861;
   --evaluation-unmet: #9c2549;
-  --soft: #ede5d8;
-  --aux-surface: #e8dfd0;
+  --soft: #eee4e9;
+  --aux-surface: #eee4e9;
   --aux-border: var(--line);
-  --aux-selected: #dce7e2;
-  --aux-hover: #e4d8c7;
-  --brand-gold: #b39a70;
+  --aux-selected: #e2cbd7;
+  --aux-hover: #e7d8e0;
+  --brand-gold: #b69a70;
   --garden-green: #496b58;
   --obsolete-bg: var(--soft);
   --obsolete-badge: var(--soft);
@@ -21,14 +21,14 @@
   --obsolete-line: var(--line);
   --obsolete-link: var(--muted);
   --obsolete-hover: var(--ink);
-  --elevated-surface: #fdfbf7;
-  --nav-surface: #e8dfd0;
-  --category-accent: #705734;
-  --brand-surface: #17383b;
-  --brand-ink: #fdfbf7;
-  --brand-line: #527875;
+  --elevated-surface: #fffafc;
+  --nav-surface: #eee4e9;
+  --category-accent: #80546a;
+  --brand-surface: #493044;
+  --brand-ink: #fffafc;
+  --brand-line: #c5a0b4;
   --nav-hover-surface: var(--soft);
-  --nav-current-surface: #dce7e2;
+  --nav-current-surface: #e2cbd7;
   --career-surface: var(--elevated-surface);
   --home-background: var(--bg);
   --home-panel-surface: var(--elevated-surface);
@@ -41,50 +41,50 @@
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --bg: #202226;
-    --surface: #25282e;
-    --ink: #f1ece3;
-    --muted: #bfc5cc;
-    --line: #666b73;
-    --accent: #9bd5c8;
+    --bg: #242027;
+    --surface: #2d2730;
+    --ink: #f4eaf0;
+    --muted: #d1bac8;
+    --line: #8d7183;
+    --accent: #e0acc6;
     --evaluation-unmet: #ff9db7;
-    --soft: #343431;
-    --aux-surface: #2e3031;
-    --aux-selected: #34534f;
-    --aux-hover: #3a3a36;
-    --brand-gold: #c7ae83;
+    --soft: #3a2e38;
+    --aux-surface: #332a33;
+    --aux-selected: #58404f;
+    --aux-hover: #493442;
+    --brand-gold: #d5bb90;
     --garden-green: #9bb7a2;
-    --elevated-surface: #2c3037;
-    --nav-current-surface: #34534f;
-    --nav-surface: #283936;
-    --category-accent: #d0b78e;
-    --brand-surface: #17383b;
-    --brand-ink: #f5f1ea;
-    --brand-line: #719b91;
+    --elevated-surface: #332b35;
+    --nav-current-surface: #58404f;
+    --nav-surface: #30252e;
+    --category-accent: #d8bc92;
+    --brand-surface: #352331;
+    --brand-ink: #fff5fa;
+    --brand-line: #aa849a;
     color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
-  --bg: #202226;
-  --surface: #25282e;
-  --ink: #f1ece3;
-  --muted: #bfc5cc;
-  --line: #666b73;
-  --accent: #9bd5c8;
+  --bg: #242027;
+  --surface: #2d2730;
+  --ink: #f4eaf0;
+  --muted: #d1bac8;
+  --line: #8d7183;
+  --accent: #e0acc6;
   --evaluation-unmet: #ff9db7;
-  --soft: #343431;
-  --aux-surface: #2e3031;
-  --aux-selected: #34534f;
-  --aux-hover: #3a3a36;
-  --brand-gold: #c7ae83;
+  --soft: #3a2e38;
+  --aux-surface: #332a33;
+  --aux-selected: #58404f;
+  --aux-hover: #493442;
+  --brand-gold: #d5bb90;
   --garden-green: #9bb7a2;
-  --elevated-surface: #2c3037;
-  --nav-current-surface: #34534f;
-  --nav-surface: #283936;
-  --category-accent: #d0b78e;
-  --brand-surface: #17383b;
-  --brand-ink: #f5f1ea;
-  --brand-line: #719b91;
+  --elevated-surface: #332b35;
+  --nav-current-surface: #58404f;
+  --nav-surface: #30252e;
+  --category-accent: #d8bc92;
+  --brand-surface: #352331;
+  --brand-ink: #fff5fa;
+  --brand-line: #aa849a;
   color-scheme: dark;
 }
 
@@ -1402,8 +1402,7 @@ blockquote {
   .shell > main {
     padding: 2rem 1.15rem 3rem;
     width: 100%;
-    max-width: 100vw;
-    overflow-x: hidden;
+    max-width: 100%;
   }
   .shell > main p {
     overflow-wrap: anywhere;

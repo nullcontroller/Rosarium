@@ -3,8 +3,7 @@ import { getCollection } from "astro:content";
 import Site from "../layouts/Site.astro";
 import PageHeader from "../components/PageHeader.astro";
 import ContentLink from "../components/ContentLink.astro";
-import { navigation } from "../lib/navigation";
-import { publishedEntry, url } from "../lib/site";
+import { publishedEntry } from "../lib/site";
 const all = await getCollection("pages", publishedEntry);
 const representatives = ["cases/customer-support-ai-dx", "cases/asset-management-app-a-architecture", "essays/it-strategy-and-not-building"].flatMap(id => all.filter(entry => entry.id === id && entry.data.lifecycle === "active"));
 ---
@@ -25,8 +24,4 @@ const representatives = ["cases/customer-support-ai-dx", "cases/asset-management
     <h2 id="home-evidence">代表的な実践と設計判断</h2>
     <div class="document-list">{representatives.map(entry => <ContentLink entry={entry} heading="h3" />)}</div>
   </section>
-  <nav class="information-panel" aria-labelledby="home-destinations">
-    <h2 id="home-destinations">関心に合わせて、この庭を歩く</h2>
-    <ul>{navigation.flat().filter(item => item.path).map(item => <li><a href={url(item.path)}>{item.title}</a> — {item.summary}</li>)}</ul>
-  </nav>
 </Site>

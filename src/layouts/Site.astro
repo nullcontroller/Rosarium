@@ -24,7 +24,7 @@ import { buildBreadcrumbs, breadcrumbTitle } from "../lib/breadcrumbs.mjs";
 import { isDraftPreview } from "../lib/draft-preview.mjs";
 import { archiveTitle, archiveLifecycles, getArchiveGroup } from "../lib/archive";
 import { dxCategories } from "../lib/dx";
-const headerNavigation = ["", "career", "cases", "projects", "essays"].map((path) => navigationItemForPath(path)!);
+const headerNavigation = ["", "career", "projects", "cases", "essays"].map((path) => navigationItemForPath(path)!);
 const retiredNavigation = { path: "about", title: "公開方針" };
 import NavIcon from "../components/NavIcon.astro";
 import RightSidebarControls from "../components/RightSidebarControls.astro";
