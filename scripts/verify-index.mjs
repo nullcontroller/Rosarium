@@ -94,7 +94,7 @@ assert.equal(page('')('main #home-destinations, main nav[aria-labelledby="home-d
 for(const id of ['何をする人か','技術的バックグラウンド'])assert.equal(page('career')(`[id="${id}"]`).length,1,`Preserved Career anchor ${id}`);
 
 const groupIds=['rosarium','profile','works','thoughts','records','history'];
-const groupLinks=[['/','/about/'],['/career/'],['/projects/','/cases/'],['/essays/'],['/garden-notes/'],['/obsolete/']];
+const groupLinks=[['/','/about/'],['/career/'],['/cases/','/projects/'],['/essays/'],['/garden-notes/'],['/obsolete/']];
 const groupLabels=['Rosarium','プロフィール','実績','思想','記録','過去の実績'];
 for(const id of destinations){const $=page(id);for(const surface of ['.sidebar nav']){
  const groups=$(`${surface} > .nav-group`);assert.deepEqual(groups.map((_,el)=>$(el).attr('data-nav-group')).get(),groupIds,`${id}: navigation hierarchy`);

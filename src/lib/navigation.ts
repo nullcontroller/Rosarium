@@ -12,7 +12,6 @@ export type NavigationItem = {
   path: string;
   title: string;
   shortLabel?: string;
-  headerLabel?: string;
   summary: string;
   icon: ReturnType<typeof iconForPath>;
   question?: string;
@@ -69,8 +68,8 @@ export const navigationGroups: readonly { id: string; label: string; items: read
     {path:"career",title:"著者について",summary:"経験・専門性・希望する仕事",icon:iconForPath("career")},
   ] },
   { id: "works", label: "実績", items: [
+    {path:"cases",title:"開発事例",summary:"実務での課題と設計判断",icon:iconForPath("cases")},
     {path:"projects",title:"個人開発",summary:"要求分析から開発・運用まで",icon:iconForPath("cases")},
-    {path:"cases",title:"実践事例",summary:"実務での課題と設計判断",icon:iconForPath("cases")},
   ] },
   { id: "thoughts", label: "思想", items: [{path:"essays",title:"論考",summary:"IT戦略・業務改革・設計思想",icon:iconForPath("essays")}] },
   { id: "records", label: "記録", items: [{path:"garden-notes",title:"Garden Notes",summary:"主要な公開変更履歴",icon:iconForPath("updates")}] },

@@ -31,7 +31,7 @@
   --leading-body: 1.8;
   --leading-heading: 1.5;
   --leading-ui: 1.6;
-  --frame-max: min(96%, 160rem);
+  --frame-max: min(96%, 112rem);
   --frame-gutter: clamp(.5rem, 1vw, 1rem);
   --frame-gap: var(--frame-gutter);
   --frame-outer-inline: calc((100% - var(--frame-max)) / 2);
@@ -309,20 +309,21 @@ blockquote {
   align-items: center;
 }
 .header-primary {
-  justify-self: center;
-  justify-content: space-between;
-  min-width: clamp(28rem, 36vw, 39rem);
-  gap: clamp(2.25rem, 3.5vw, 4.5rem);
-}
-.header-primary {
-  font-size: clamp(1.06rem, 1.4vw, 1.16rem);
-  font-weight: var(--weight-semibold);
   letter-spacing: 0.025em;
 }
 .header-actions {
   justify-self: end;
-  gap: 1.35rem;
+  gap: .5rem;
 }
+.header-actions .theme-switch { position:relative; display:grid; grid-template-columns:1fr 1fr; place-items:center; width:4.75rem; height:2.75rem; flex-shrink:0; padding:.25rem; border:1px solid var(--brand-line); border-radius:2rem; background:var(--brand-surface); color:var(--brand-ink); }
+.theme-switch::before { content:""; position:absolute; box-sizing:border-box; inset-inline-start:.25rem; top:50%; width:calc(50% - .25rem); height:2rem; transform:translateY(-50%); border:1px solid var(--brand-line); border-radius:50%; background:var(--aux-selected); }
+.theme-switch[aria-checked="true"]::before { transform:translate(100%,-50%); }
+.theme-switch svg { position:relative; width:1.15rem; height:1.15rem; pointer-events:none; }
+.theme-switch .theme-sun,.theme-switch[aria-checked="true"] .theme-moon { color:var(--ink); }
+.theme-switch .theme-moon,.theme-switch[aria-checked="true"] .theme-sun { color:var(--brand-ink); }
+.theme-switch:focus-visible { outline-color:var(--brand-gold); }
+.header-actions .global-search-field { height:2.75rem; }
+.header-actions .global-search-field input { height:100%; padding-block:0; line-height:var(--leading-ui); }
 .global-search {
   position: relative;
   width: clamp(13rem, 22vw, 20rem);
@@ -2460,8 +2461,8 @@ main [data-toc-target] { scroll-margin-top:var(--toc-scroll-offset,6rem); }
   .masthead .brand-name { font-size:1.8rem; }
   .masthead .brand-mark { width:1.75rem; height:1.75rem; }
   .masthead .header-primary { display:none; }
-  .masthead .header-actions { position:static; grid-column:2; grid-row:1; margin-inline-end:0; gap:0; }
-  .masthead .header-actions > #theme, .masthead .header-actions > .reference-header-tool, .masthead .sitemap-header-tool { display:none; }
+  .masthead .header-actions { position:static; grid-column:2; grid-row:1; margin-inline-end:0; gap:.5rem; }
+  .masthead .sitemap-header-tool { display:none; }
   .masthead .global-search { width:max-content; }
   .masthead .global-search-toggle { display:inline-flex; min-width:44px; justify-content:center; }
   .masthead .global-search-label { display:none; }
@@ -2510,7 +2511,9 @@ main [data-toc-target] { scroll-margin-top:var(--toc-scroll-offset,6rem); }
   }
   .header-primary-group {
     display: flex;
-    flex: 0 0 auto;
+    flex:0 0 auto;
+    width:max-content;
+    max-width:100%;
     align-items: center;
     gap: 0;
   }
@@ -2520,7 +2523,7 @@ main [data-toc-target] { scroll-margin-top:var(--toc-scroll-offset,6rem); }
     min-width: 44px;
     min-height: 44px;
     justify-content: center;
-    padding-inline: clamp(1.125rem, 1.4vw, 1.375rem);
+    padding-inline: clamp(1rem,1.25vw,1.125rem);
     white-space: nowrap;
   }
   .header-primary-group > a + a::before {
@@ -2558,6 +2561,7 @@ main [data-toc-target] { scroll-margin-top:var(--toc-scroll-offset,6rem); }
 /* Utility-link placement stays stable; typography follows ordinary links. */
 a.sitemap-entry {
   display:inline-flex;
+  font-size:var(--text-small);
   align-items:center;
   min-height:44px;
   padding:.4rem .65rem;
@@ -2644,7 +2648,7 @@ body .shell.global-frame { --left-rail-width:clamp(18.75rem,20vw,20rem); display
   .sidebar nav a .nav-copy > span { font-size: var(--text-small); line-height: var(--leading-ui); white-space:normal; word-break:normal; overflow-wrap:anywhere; }
   .sidebar .nav-group-title { font-size: var(--text-caption); }
   .sidebar-tools { display:flex; flex-direction:column; gap:.25rem; padding-top:1rem; margin-top:1rem; border-top:1px solid var(--line); }
-  .sidebar-tools > a, .sidebar-tools > button { font-size: var(--text-caption); min-width:0; min-height:44px; padding:.5rem .2rem; overflow-wrap:anywhere; }
+  .sidebar-tools > a { font-size: var(--text-caption); min-width:0; min-height:44px; padding:.5rem .2rem; overflow-wrap:anywhere; }
 }
 @media (max-width:600px) {
   .content-frame > main { padding:.65rem; }

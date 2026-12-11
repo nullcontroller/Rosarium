@@ -7,7 +7,7 @@ const root=process.argv[2]||"dist";
 const walk=d=>fs.readdirSync(d,{withFileTypes:true}).flatMap(e=>e.isDirectory()?walk(path.join(d,e.name)):[path.join(d,e.name)]);
 const $=load(fs.readFileSync(path.join(root,"sitemap/index.html"),"utf8"));
 const guide=$("[data-architecture-guide]");assert.equal(guide.length,1);
-const expected=["/","/about/","/career/","/projects/","/cases/","/essays/","/garden-notes/","/obsolete/"];
+const expected=["/","/about/","/career/","/cases/","/projects/","/essays/","/garden-notes/","/obsolete/"];
 const links=guide.find("a[href]").map((_,el)=>$(el).attr("href")).get();
 assert.deepEqual(links,expected,"Portfolio sitemap must follow the shared navigation hierarchy");
 assert.equal(new Set(links).size,links.length,"Duplicate sitemap destination");
@@ -24,5 +24,15 @@ for(const file of walk(root).filter(f=>f.endsWith(".html"))){
  assert.equal(page('footer a[href="https://policies.google.com/technologies/partner-sites?hl=ja"]').length,1,file);
  assert.equal(page('.header-primary a[href="/sitemap/"]').length,0,file);
  assert.equal(page('[data-mobile-navigation]').length,0,`${file}: navigation stays in the left frame`);
+ const header=page('.header-primary-group > a'),sidebar=page('.sidebar .nav-group > .nav-item > a');
+ assert.deepEqual(header.map((_,a)=>page(a).attr('href')).get(),expected.filter(path=>path!=='/obsolete/'),file+': shared header order, excluding history');
+ assert.deepEqual(header.map((_,a)=>page(a).text().trim()).get(),sidebar.filter((_,a)=>page(a).attr('href')!=='/obsolete/').map((_,a)=>page(a).find('.nav-copy > span').text()).get(),file+': identical navigation labels');
+ assert.equal(header.filter('[href="/obsolete/"]').length,0);
+ assert.equal(sidebar.last().attr('href'),'/obsolete/',file+': history retained in sidebar');
+ assert.equal(page('[data-theme-toggle]').length,1,file+': one shared theme switch');
+ assert.equal(page('.header-actions > #theme[role="switch"][aria-checked="false"][aria-label]').length,1,file+': accessible switch');
+ assert.equal(page('#theme').prevAll('.global-search').length,1,file+': switch after search, allowing component scripts');
+ assert.equal(page('.sidebar [data-theme-toggle]').length,0,file);
+ assert(!page('.masthead,.sidebar').text().includes('配色切替'),file+': no legacy text button');
 }
 console.log("Portfolio sitemap and shared header/mobile/footer navigation verified.");

@@ -1,6 +1,5 @@
 ---
 import "../styles/global.css";
-import navigationStyles from "../styles/navigation-utilities.css?url";
 import "../styles/archive-colors.css";
 import "katex/dist/katex.min.css";
 import {
@@ -16,14 +15,13 @@ import {
   sections,
 } from "../lib/site";
 import { essayCategories, essayCategoryPath } from "../data/essay-categories.mjs";
-import { navigation, navigationGroups, navigationMatches, navigationItemForPath, readingCategories, designTopics, entryPrimaryPath } from "../lib/navigation";
+import { navigation, navigationGroups, navigationMatches, readingCategories, designTopics, entryPrimaryPath } from "../lib/navigation";
 import Breadcrumbs from "../components/Breadcrumbs.astro";
 import { buildBreadcrumbs, breadcrumbTitle } from "../lib/breadcrumbs.mjs";
 import { isDraftPreview } from "../lib/draft-preview.mjs";
 import { archiveTitle, archiveLifecycles, getArchiveGroup } from "../lib/archive";
 import { dxCategories } from "../lib/dx";
-const headerNavigation = ["", "career", "projects", "cases", "essays"].map((path) => navigationItemForPath(path)!);
-const retiredNavigation = { path: "about", title: "公開方針" };
+const headerNavigation = navigation.flat().filter(item => item.path !== "obsolete");
 import NavIcon from "../components/NavIcon.astro";
 import { pageEntityType } from "../lib/layout-policy.mjs";
 import { pageContents, pageOpening } from "../lib/page-contents.mjs";
@@ -187,7 +185,6 @@ const bingVerification = import.meta.env.PUBLIC_BING_SITE_VERIFICATION;
   <head>
     <link rel="preload" href={assetUrl("fonts/noto-sans-jp-400-600.woff2")} as="font" type="font/woff2" crossorigin />
     <link rel="preload" href={assetUrl("fonts/noto-serif-jp-600.woff2")} as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href={navigationStyles} />
     <meta name="analytics-content-type" content={analyticsPage.content_type} />
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width" />
@@ -280,11 +277,10 @@ const bingVerification = import.meta.env.PUBLIC_BING_SITE_VERIFICATION;
 
       <div class="header-links">
         <nav class="header-primary" aria-label="主要ページへのショートカット">
-          <button id="theme" class="navigation-theme" data-theme-toggle type="button" aria-label="配色を切り替える">配色切替</button>
           <div class="header-primary-group">
           {headerNavigation.map(item => (
             <a href={url(item.path)} aria-current={navigationMatches(item, section) ? "page" : undefined}>
-              {item.headerLabel ?? item.title}
+              {item.title}
             </a>
           ))}
           </div>
@@ -292,6 +288,10 @@ const bingVerification = import.meta.env.PUBLIC_BING_SITE_VERIFICATION;
         <div class="header-actions">
           <a class="sitemap-header-tool sitemap-entry" href={url("sitemap")}>サイトマップ</a>
           <GlobalSearch />
+          <button id="theme" class="theme-switch" data-theme-toggle type="button" role="switch" aria-label="ダークモードを使用" aria-checked="false" title="Light／Darkを切り替える">
+            <svg class="theme-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+            <svg class="theme-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.5 14A9 9 0 0 1 10 3.5 9 9 0 1 0 20.5 14Z"/></svg>
+          </button>
         </div>
       </div>
 
@@ -357,7 +357,7 @@ const bingVerification = import.meta.env.PUBLIC_BING_SITE_VERIFICATION;
                     </div>
                   ))}
                 </div>
-                {group.id === "records" && <div class="sidebar-tools"><a href={url("sitemap")}>サイトマップ</a><button type="button" data-theme-toggle aria-label="配色を切り替える">配色切替</button></div>}
+                {group.id === "records" && <div class="sidebar-tools"><a href={url("sitemap")}>サイトマップ</a></div>}
                 </Fragment>
               ))}
             </nav>
@@ -423,20 +423,23 @@ const bingVerification = import.meta.env.PUBLIC_BING_SITE_VERIFICATION;
         updateHeading();
       }
       const themeButtons = document.querySelectorAll("[data-theme-toggle]");
+      const systemTheme = matchMedia("(prefers-color-scheme: dark)");
+      const isDark = () => document.documentElement.dataset.theme === "dark" ||
+        (!document.documentElement.dataset.theme && systemTheme.matches);
+      const syncTheme = () => themeButtons.forEach(button => button.setAttribute("aria-checked", String(isDark())));
       try {
         const saved = localStorage.getItem("adf-theme");
         if (saved) document.documentElement.dataset.theme = saved;
       } catch {}
+      syncTheme();
+      systemTheme.addEventListener("change", syncTheme);
       themeButtons.forEach(theme => theme.addEventListener("click", () => {
-        const dark =
-          document.documentElement.dataset.theme === "dark" ||
-          (!document.documentElement.dataset.theme &&
-            matchMedia("(prefers-color-scheme: dark)").matches);
-        const next = dark ? "light" : "dark";
+        const next = isDark() ? "light" : "dark";
         document.documentElement.dataset.theme = next;
         try {
           localStorage.setItem("adf-theme", next);
         } catch {}
+        syncTheme();
       }));
     </script>
   </body>
