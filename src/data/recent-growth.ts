@@ -63,6 +63,23 @@ const informationArchitectureChanges = [
 ];
 const curatedRecentGrowth = [
   {
+    date: "2026-12-12",
+    type: "revised",
+    title: "ポートフォリオの閲覧構成を統一し、論考3本を再公開",
+    readerDetails: [],
+    topics: [{
+      title: "ポートフォリオの閲覧構成を統一し、論考3本を再公開",
+      summary: "庭と一覧、サイトマップ、日付表示、Bookの章目次、図表の接続線、ヘッダーを整えました。承認済みの論考3本を独立記事として再公開し、不要原稿4本を削除しました。",
+    }],
+    category: "Rosarium",
+    icon: "updates",
+    changes: [
+      "庭の導入、代表記事とGarden Notesの等幅配置、サイトマップ、日付表示と記事一覧、Bookの章目次を整理しました。",
+      "図表の接続線とラベル、ページの見出し・フレーム・余白、PCとスマートフォンのヘッダーを整えました。",
+      "AIの能力と活用能力、活用事例の共有、技術検証戦略に関する論考3本を独立記事として再公開し、承認済みの不要原稿4本を削除しました。",
+    ],
+  },
+  {
     date: "2026-12-11",
     type: "revised",
     title: "ポートフォリオとしてのRosariumを再構成",
