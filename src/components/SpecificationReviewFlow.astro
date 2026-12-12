@@ -15,7 +15,7 @@ const source = (layout: string, theme: string) => `${prefix}-${layout}-${theme}.
     {["light", "dark"].map(theme => {
       const src = source("narrow", theme);
       const dimensions = imageDimensions(src);
-      return <img class={`diagram-${theme}`} src={src} width={dimensions?.width} height={dimensions?.height} alt="仕様書とコードをAIが照合し、人間が根拠と修正内容を確認する。コードで決定できる場合と人間の設計・業務判断が必要な場合を分け、人間の最終修正へつなぐ。" loading="lazy" decoding="async" />;
+      return <a class={`diagram-${theme}`} href={src} aria-label="仕様書レビューのフローチャートを拡大表示"><img class={`diagram-${theme}`} src={src} width={dimensions?.width} height={dimensions?.height} alt="仕様書とコードをAIが照合し、人間が根拠と修正内容を確認する。コードで決定できる場合と人間の設計・業務判断が必要な場合を分け、人間の最終修正へつなぐ。" loading="lazy" decoding="async" /></a>;
     })}
   </div>
   <figcaption>仕様書の横断レビュー：AIの調査から人間の最終修正へ</figcaption>
