@@ -11,13 +11,18 @@ function Add-Record([string]$relative) {
   [pscustomobject]@{ path = $relative; sha256 = (Get-FileHash -LiteralPath $path -Algorithm SHA256).Hash.ToLowerInvariant(); bytes = (Get-Item -LiteralPath $path).Length }
 }
 $records += Add-Record 'brand/favicon-circle-source.png'
+$themeCss = Get-Content -LiteralPath (Join-Path $root "src/styles/global.css") -Raw
+$backgroundMatch = [regex]::Match($themeCss, '--brand-surface:\s*(#[0-9a-fA-F]{6})')
+if (-not $backgroundMatch.Success) { throw "Missing brand background token" }
+$shortcutBackground = [System.Drawing.ColorTranslator]::FromHtml($backgroundMatch.Groups[1].Value)
 $source = [System.Drawing.Image]::FromFile($sourcePath)
 try {
   foreach ($size in @(32, 96, 180, 512)) {
     $bitmap = [System.Drawing.Bitmap]::new($size, $size, [System.Drawing.Imaging.PixelFormat]::Format32bppArgb)
     $graphics = [System.Drawing.Graphics]::FromImage($bitmap)
     try {
-      $graphics.Clear([System.Drawing.Color]::Transparent)
+      $isShortcut = $size -in @(180, 512)
+      if ($isShortcut) { $graphics.Clear($shortcutBackground) } else { $graphics.Clear([System.Drawing.Color]::Transparent) }
       $graphics.InterpolationMode = [System.Drawing.Drawing2D.InterpolationMode]::HighQualityBicubic
       $graphics.PixelOffsetMode = [System.Drawing.Drawing2D.PixelOffsetMode]::HighQuality
       $graphics.CompositingQuality = [System.Drawing.Drawing2D.CompositingQuality]::HighQuality
@@ -71,6 +76,6 @@ foreach ($record in $old) {
     Remove-Item -LiteralPath (Join-Path $root $record.path)
   }
 }
-$provenance.processing = 'Browser favicons and Apple Touch Icon use the author-supplied circular artwork with original transparency; only resolution and format are converted. Header and OGP assets are unchanged. PNG URLs contain SHA-256 prefixes; explicit ICO URL uses its SHA-256 prefix as a cache version.'
+$provenance.processing = 'Author-supplied rose artwork is preserved. The 180px touch icon and 512px shortcut candidate are composited on an opaque, edge-to-edge background from --brand-surface; the 32px and 96px favicons and ICO retain their circular transparency. Header and OGP assets are unchanged. PNG URLs contain SHA-256 prefixes; explicit ICO URL uses its SHA-256 prefix as a cache version.'
 $provenance.files = $records
 $provenance | ConvertTo-Json -Depth 5 | Set-Content -LiteralPath $provenancePath -Encoding utf8

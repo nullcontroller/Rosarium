@@ -32,4 +32,4 @@ for (const path of fs.readdirSync("dist", {recursive:true}).filter(p => p.endsWi
     assert(html.includes("/" + brandAsset(icon)), `${path}: ${icon}`);
   assert(!/<link[^>]+rel="manifest"/.test(html), path);
 }
-console.log("Verified circular browser favicons and touch icon on every page; header and OGP assets preserved.");
+console.log("Verified browser favicons and opaque shortcut icon references on every page; header and OGP assets preserved.");

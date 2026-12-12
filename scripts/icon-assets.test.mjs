@@ -87,11 +87,16 @@ function rgbaPixels(png) {
   return {width,height,pixels};
 }
 
-test("every browser and home-screen icon uses circular artwork with transparent exterior", async () => {
+test("small favicons remain transparent and home-screen candidates are opaque to every edge", async () => {
   for (const name of ["favicon-32x32.png", "favicon-96.png", "favicon-512.png", "apple-touch-icon.png"]) {
     const {width,height,pixels}=rgbaPixels(await readFile("public/"+brandAsset("icons/"+name)));
     const alpha=(x,y)=>pixels[(y*width+x)*4+3];
-    for (const [x,y] of [[0,0],[width-1,0],[0,height-1],[width-1,height-1]]) assert.equal(alpha(x,y),0,name);
+    const shortcut = ["favicon-512.png", "apple-touch-icon.png"].includes(name);
+    for (const [x,y] of [[0,0],[width-1,0],[0,height-1],[width-1,height-1]]) {
+      assert.equal(alpha(x,y),shortcut?255:0,name);
+      if (shortcut) assert.deepEqual([...pixels.subarray((y*width+x)*4,(y*width+x)*4+4)],[73,48,68,255],name);
+    }
+    if (shortcut) for (let i=3; i<pixels.length; i+=4) assert.equal(pixels[i],255,name);
     assert(alpha(Math.floor(width/2),Math.floor(height/2))>240,name);
   }
 });

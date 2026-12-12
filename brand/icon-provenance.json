@@ -1,6 +1,6 @@
 {
   "source": "Author-supplied official Rosarium rose icon, 2026-12-11",
-  "processing": "Browser favicons and Apple Touch Icon use the author-supplied circular artwork with original transparency; only resolution and format are converted. Header and OGP assets are unchanged. PNG URLs contain SHA-256 prefixes; explicit ICO URL uses its SHA-256 prefix as a cache version.",
+  "processing": "Author-supplied rose artwork is preserved. The 180px touch icon and 512px shortcut candidate are composited on an opaque, edge-to-edge background from --brand-surface; the 32px and 96px favicons and ICO retain their circular transparency. Header and OGP assets are unchanged. PNG URLs contain SHA-256 prefixes; explicit ICO URL uses its SHA-256 prefix as a cache version.",
   "files": [
     {
       "path": "brand/site-icon-source.png",
@@ -53,14 +53,14 @@
       "bytes": 15959
     },
     {
-      "path": "public/icons/apple-touch-icon.c4e1c20ea645.png",
-      "sha256": "c4e1c20ea645858f2dc77f8531d9e16bfce666e620cba922ce5896b8428c2b1c",
-      "bytes": 48457
+      "path": "public/icons/apple-touch-icon.19a343ff9ebe.png",
+      "sha256": "19a343ff9ebe073ceed37cf335635c93d0bdb1bddee1a47ecdc6a2300be6ca8c",
+      "bytes": 47374
     },
     {
-      "path": "public/icons/favicon-512.8d86f5a919b5.png",
-      "sha256": "8d86f5a919b5093e7e0deca9350a3969b100a1c8bc1403a7ab42f67e771560fb",
-      "bytes": 342924
+      "path": "public/icons/favicon-512.b663000f33fc.png",
+      "sha256": "b663000f33fc034331465a58ac53d908c630400fc1f2f28e857ca49132df931b",
+      "bytes": 338885
     },
     {
       "path": "public/favicon.ico",
