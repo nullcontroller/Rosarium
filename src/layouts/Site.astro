@@ -23,6 +23,11 @@ import { isDraftPreview } from "../lib/draft-preview.mjs";
 import { archiveTitle, archiveLifecycles, getArchiveGroup } from "../lib/archive";
 import { dxCategories } from "../lib/dx";
 const headerNavigation = navigation.flat().filter(item => item.path !== "obsolete");
+const mobileHeaderRows = [["", "about"], ["essays", "cases", "projects"], ["career", "garden-notes"]].map(paths => paths.map(path => {
+  const item = headerNavigation.find(item => item.path === path);
+  if (!item) throw new Error(`Missing header destination: ${path}`);
+  return item;
+}));
 import NavIcon from "../components/NavIcon.astro";
 import { pageEntityType } from "../lib/layout-policy.mjs";
 import { pageContents, pageOpening } from "../lib/page-contents.mjs";
@@ -286,10 +291,15 @@ const bingVerification = import.meta.env.PUBLIC_BING_SITE_VERIFICATION;
             </a>
           ))}
           </div>
-          <a class="mobile-sitemap-entry sitemap-entry" href={url("sitemap")}>サイトマップ</a>
+          <div class="header-primary-mobile">
+            {mobileHeaderRows.map(row => (
+              <div class="header-primary-row" role="group" aria-label={row.map(item => item.title).join("・")}>
+                {row.map(item => <a href={url(item.path)} aria-current={navigationMatches(item, section) ? "page" : undefined}>{item.title}</a>)}
+              </div>
+            ))}
+          </div>
         </nav>
         <div class="header-actions">
-          <a class="sitemap-header-tool sitemap-entry" href={url("sitemap")}>サイトマップ</a>
           <button id="theme" class="theme-switch" data-theme-toggle type="button" role="switch" aria-label="ダークモードを使用" aria-checked="false" title="Light／Darkを切り替える">
             <svg class="theme-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
             <svg class="theme-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.5 14A9 9 0 0 1 10 3.5 9 9 0 1 0 20.5 14Z"/></svg>
@@ -360,7 +370,6 @@ const bingVerification = import.meta.env.PUBLIC_BING_SITE_VERIFICATION;
                     </div>
                   ))}
                 </div>
-                {group.id === "records" && <div class="sidebar-tools"><a href={url("sitemap")}>サイトマップ</a></div>}
                 </Fragment>
               ))}
             </nav>
