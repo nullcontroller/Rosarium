@@ -88,7 +88,7 @@ test("page opening keeps metadata compact and places shared mobile contents afte
   const $ = load(result.html);
   assert.equal($('.breadcrumb').length, 0);
   assert.match(result.breadcrumbHtml, /href="\/ai\/"/);
-  assert.equal($('.document-header').next().is('details.book-toc-mobile'), true);
+  assert.equal($('.document-header').next().is('[data-book-contents]'), true);
   assert.equal($('[data-page-heading-toc] a').attr('href'), '#a');
   assert.equal($('[data-page-heading-toc] a').text(), 'A & B');
   assert.equal($('a[aria-current="page"]').text(), 'Chapter');
@@ -107,16 +107,16 @@ test("expanded page contents expose Japanese heading links and exclude history",
 test("serial contents use issue labels while existing Books retain chapter labels", () => {
   const items = [{ title: "第1回", href: "/essays/first/" }];
   const serial = load(pageOpening("<header><h1>Series</h1></header>", [], { chapterCount: 6, tocLabel: "この連載の目次（全6回）", items }).html);
-  assert.equal(serial("summary").text(), "この連載の目次（全6回）");
+  assert.equal(serial("[data-book-contents] h2").text(), "この連載の目次（全6回）");
   const book = load(pageOpening("<header><h1>Book</h1></header>", [], { chapterCount: 11, items }).html);
-  assert.equal(book("summary").text(), "このBookの目次（全11章）");
+  assert.equal(book("[data-book-contents] h2").text(), "このBookの目次（全11章）");
 });
 
 test("a marked Book pitch precedes mobile contents and retained metadata", () => {
  const original='<article><header class="document-header"><h1>Book</h1><p class="lead" hidden data-pagefind-meta="summary">SEO summary</p><p class="meta">Last updated</p><p class="tags" data-pagefind-meta="tags">AI</p><p class="content-purpose">Read</p></header><p class="series-position-inline">12 chapters</p><div class="prose" data-book-introduction><p>Short pitch</p></div></article>';
  const result=pageOpening(original,[],{chapterCount:12,items:[{href:"/book/one/",title:"01. First"}]});
  const $=load(result.html);
- assert.equal($('[data-book-introduction]').next().attr('class'),'book-toc-mobile');
+ assert.equal($('.document-header').next().is('[data-book-contents]'),true);assert.equal($('[data-book-introduction]').text(),'Short pitch');assert.equal($('[data-book-contents]').closest('details').length,0);
  assert.equal($('.book-introduction-metadata .meta').length,1);
  assert.equal($('.book-introduction-metadata [data-pagefind-meta="tags"]').text(),'AI');
  assert.equal($('.document-header [data-pagefind-meta="summary"]').text(),'SEO summary');
@@ -179,4 +179,18 @@ test('Book creation and update dates remain directly below the title without dup
  assert.equal($('.book-introduction-metadata [data-article-dates]').length,0);
  assert.equal($('.content-created-at').length,1);assert.equal($('.content-last-updated').length,1);
  assert.equal($('.book-introduction-metadata .tags').length,1);
+});
+
+
+test('static and article openings share title, dates and overview order without editing words',()=>{
+ for(const header of ['page-heading','document-header']){
+  const source=`<header class="${header}"><p class="lead">Exact overview</p><div class="document-title-row"><h1>Exact title</h1></div><p class="meta" data-article-dates>Exact dates</p></header><div class="prose"><h2>Exact heading</h2><p>Exact body.</p></div>`;
+  const $=load(pageOpening(source,[],undefined,{dateHtml:'<p class="site-last-updated">Fallback date</p>'}).html);
+  assert.deepEqual($('[data-page-opening]').children().map((_,el)=>$(el).text()).get(),['Exact title','Exact dates','Exact overview']);
+  assert.equal($('.site-last-updated').length,0);assert.equal($('.prose').text(),'Exact headingExact body.');
+ }
+ const $=load(pageOpening('<header class="page-heading"><div><h1>Title</h1><p class="lead">Summary</p></div></header>',[],undefined,{dateHtml:'<p class="site-last-updated">Actual date</p>'}).html);
+ assert.equal($('[data-page-opening] > h1').next().text(),'Actual date');
+ assert.equal($('[data-page-opening] .lead').text(),'Summary');
+ const again=load(pageOpening($.html(),[],undefined,{dateHtml:'<p class="site-last-updated">Actual date</p>'}).html);assert.equal(again('.site-last-updated').length,1);
 });

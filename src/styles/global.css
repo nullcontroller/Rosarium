@@ -2398,16 +2398,7 @@ main [data-toc-target] { scroll-margin-top:var(--toc-scroll-offset,6rem); }
   :root { --page-top-spacing:2.5rem; --page-meta-gap:1rem; }
   .content-frame > main { padding-block-start:var(--page-top-spacing); }
   .page-prelude { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:.25rem 1rem; min-height:1.5em; font-size: var(--text-caption); line-height: var(--leading-heading); margin-bottom:var(--page-meta-gap); }
-  .page-prelude .site-last-updated { display:inline-flex; align-items:center; gap:.25em; margin:0; padding:0; margin-inline-start:auto; font-size:inherit; line-height:inherit; }
   .page-prelude .breadcrumb { margin:0; padding:0; font-size:inherit; line-height:inherit; }
-  .document-header { display:flex; flex-direction:column; }
-  .document-header > * { order:2; }
-  .document-header > .document-title-row { order:0; }
-  .document-header > .eyebrow { order:1; margin-block:0 .5rem; }
-  .page-heading > div { display:flex; flex-direction:column; }
-  .page-heading .page-title-with-status { order:0; }
-  .page-heading .eyebrow { order:1; margin-block:.25rem 0; }
-  .page-heading .lead { order:2; }
   .book-toc-mobile { margin-block:.75rem 1rem; }
 }
 @media screen and (min-width:1100px) {
@@ -2415,34 +2406,6 @@ main [data-toc-target] { scroll-margin-top:var(--toc-scroll-offset,6rem); }
 }
 @media screen and (max-width:760px) {
   :root { --page-top-spacing:2rem; }
-  .page-prelude .site-last-updated { margin-inline-start:0; text-align:start; }
-}
-
-/* Main gateways use the Cases Hero scale; article headers remain unchanged. */
-@media screen {
-  .page-heading.entrance-hero {
-    --entrance-title-size: var(--text-title);
-    --entrance-title-inset: .25rem;
-    --entrance-top-inset: .75rem;
-    --entrance-bottom-gap: 1.3rem;
-    --entrance-summary-width: 74rem;
-    padding-block-start: var(--entrance-top-inset);
-    row-gap: 0;
-    margin-bottom: var(--entrance-bottom-gap);
-  }
-  .page-heading.entrance-hero h1 {
-    font-size: var(--entrance-title-size);
-    margin-block: var(--entrance-title-inset);
-  }
-  .entrance-hero > .lead {
-    grid-column: 1 / -1;
-    max-inline-size: var(--entrance-summary-width);
-  }
-  .entrance-hero-actions { grid-column: 1 / -1; order: 3; }
-  .entrance-hero-actions > p { margin-block: .375rem 0; }
-}
-@media screen and (min-width:1100px) {
-  .page-heading.entrance-hero { --entrance-top-inset:0; }
 }
 
 /* Reading support surfaces share colors, keeping their existing sizes and borders. */
@@ -2562,7 +2525,7 @@ a.sitemap-entry:hover { text-decoration:underline; text-decoration-thickness:.12
 
 
 
-.page-heading { padding-block: .5rem 1.5rem; border-bottom: 1px solid var(--line); }
+.page-heading { border-bottom:1px solid var(--line); }
 .information-panel,
 .career-case,
 .document-list > .content-entry {
@@ -2697,3 +2660,17 @@ body:not(.reading-page) .career-case > :is(h2,h3,h4),
   .sidebar nav small { font-size:13px; font-weight:var(--weight-regular); line-height:1.6; margin-top:.25rem; }
   .sidebar .icon::before { width:20px; height:20px; }
 }
+
+/* Page roles share opening order, heading rhythm and panel headings. */
+.page-opening { display:flex; flex-direction:column; gap:.75rem; margin:0 0 1.5rem; padding:0 0 1.25rem; border-bottom:1px solid var(--line); }
+.page-opening > *, .page-opening .document-title-row { margin:0; order:initial; }
+.page-opening .site-last-updated { text-align:left; margin:0; }
+.page-opening h1 { font:var(--weight-semibold) var(--text-title)/var(--leading-heading) var(--font-heading); text-align:left; margin:0; }
+.page-opening .lead { font-size:var(--text-body); line-height:var(--leading-body); margin:0; }
+.content-frame h2:not(.content-title) { font-size:var(--text-heading); line-height:var(--leading-heading); margin-block:2rem .75rem; }
+.content-frame h3:not(.content-title) { font:var(--weight-semibold) var(--text-subheading)/var(--leading-heading) var(--font-body); margin-block:1.5rem .75rem; }
+.content-frame :is(.information-panel,.career-case) > :is(h2,h3,h4) { font:var(--weight-semibold) var(--text-subheading)/var(--leading-heading) var(--font-heading); text-align:center; margin-block:calc(-1 * var(--panel-padding)) .85rem; }
+.content-frame :is(.information-panel,.career-case) > :is(h2,h3,h4):not(:first-child) { margin-top:0; }
+[data-book-contents] > ol { list-style:none; padding:0; margin:0; }
+[data-book-contents] li { padding-block:.55rem; border-bottom:1px solid var(--line); }
+[data-book-contents] [aria-current="page"] { color:var(--ink); font-weight:var(--weight-semibold); }
