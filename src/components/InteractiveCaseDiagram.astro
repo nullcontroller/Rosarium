@@ -1,6 +1,7 @@
 ---
 import { caseDiagrams } from "../data/case-diagrams";
 import DiagramOperationGuide from "./DiagramOperationGuide.astro";
+import { layoutFlow } from "../lib/flow-layout.mjs";
 import { visualLabelTokens } from "../lib/visual-labels.mjs";
 import "../styles/case-diagrams.css";
 interface Props {
@@ -45,7 +46,7 @@ function wrap(text: string, count: number): string[] {
 }
 const layouts = ["mobile", "desktop"].map((name) => {
   const mobile = name === "mobile";
-  const geometry = model.layouts?.[name as "mobile" | "desktop"];
+  const geometry = model.edges?.length ? layoutFlow(model.nodes, model.edges, mobile ? 320 : 640, 8) : model.layouts?.[name as "mobile" | "desktop"];
   if (geometry)
     return {
       name,
@@ -134,7 +135,7 @@ const layouts = ["mobile", "desktop"].map((name) => {
         ? Math.max(...[...positions.values()].map((p) => p.y + p.h)) + 12
         : canvasHeight,
     edgeLabels: undefined as
-      Record<string, { path: string; x?: number; y?: number }> | undefined,
+      Record<string, { path: string; x?: number; y?: number; bridges?: {x: number; y: number}[] }> | undefined,
     path,
   };
 });
@@ -273,6 +274,7 @@ const preferVerticalLayout = layouts.some(layout => !layout.mobile && layout.can
                 : b.y - 8);
               return (
                 <g>
+                  {placement?.bridges?.map(point => <circle cx={point.x} cy={point.y} r="5" fill="var(--surface)" />)}
                   <path
                     class:list={[
                       "case-edge",
@@ -292,11 +294,7 @@ const preferVerticalLayout = layouts.some(layout => !layout.mobile && layout.can
                         layout.mobile
                           ? edge.mobileLabel || edge.label
                           : edge.label,
-                        layout.mobile && edge.mobileLabel
-                          ? 1
-                          : layout.mobile
-                            ? 8
-                            : 12,
+                        layout.mobile ? 6 : 12,
                       ).map((s, i) => (
                         <tspan
                           x={labelX}
@@ -361,7 +359,7 @@ const preferVerticalLayout = layouts.some(layout => !layout.mobile && layout.can
                   y={p.y + p.h - 10}
                   text-anchor="middle"
                 >
-                  {group?.title || kinds[node.kind]}
+                  {wrap(group?.title || kinds[node.kind], Math.max(3, Math.floor(p.w / 12))).map((line, i, lines) => <tspan x={p.x + p.w / 2} y={p.y + p.h - 10 - (lines.length - 1 - i) * 13}>{line}</tspan>)}
                 </text>
                 {showDetails && (
                   <text
@@ -390,6 +388,7 @@ const preferVerticalLayout = layouts.some(layout => !layout.mobile && layout.can
       )}
     </svg>
   ))}
+  {model.edges?.length && <p class="case-diagram-help">実線矢印：主処理・情報の受渡し／破線矢印：参照・補助。交差部の隙間は非接続を示します。</p>}
   {showDetails && (
     <>
       <div class="case-diagram-details" aria-label="各工程の説明">

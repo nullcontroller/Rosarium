@@ -2,7 +2,7 @@
   "/diagrams/ai-development-management/bottleneck-dark.svg": {
     "src": "/diagrams/editorial/native--ai-development-management--bottleneck-dark.svg",
     "width": 320,
-    "height": 920.0,
+    "height": 920,
     "routes": [
       "/cases/asset-management-app-a-architecture/development-management/"
     ]
@@ -10,7 +10,7 @@
   "/diagrams/ai-development-management/bottleneck-light.svg": {
     "src": "/diagrams/editorial/native--ai-development-management--bottleneck-light.svg",
     "width": 320,
-    "height": 920.0,
+    "height": 920,
     "routes": [
       "/cases/asset-management-app-a-architecture/development-management/"
     ]
@@ -18,461 +18,1067 @@
   "/diagrams/ai-math-connections/lm-policy-dark.svg": {
     "src": "/diagrams/editorial/native--ai-math-connections--lm-policy-dark.svg",
     "width": 320,
-    "height": 595.0
+    "height": 595
   },
   "/diagrams/ai-math-connections/lm-policy-light.svg": {
     "src": "/diagrams/editorial/native--ai-math-connections--lm-policy-light.svg",
     "width": 320,
-    "height": 595.0
+    "height": 595
   },
   "/diagrams/ai-math-connections/lm-scaling-dark.svg": {
     "src": "/diagrams/editorial/native--ai-math-connections--lm-scaling-dark.svg",
     "width": 320,
-    "height": 595.0
+    "height": 595
   },
   "/diagrams/ai-math-connections/lm-scaling-light.svg": {
     "src": "/diagrams/editorial/native--ai-math-connections--lm-scaling-light.svg",
     "width": 320,
-    "height": 595.0
+    "height": 595
   },
   "/diagrams/asset-management-app-a-architecture/development-cycle-dark.svg": {
     "src": "/diagrams/editorial/native--asset-management-app-a-architecture--development-cycle-dark.svg",
     "width": 320,
-    "height": 1147.0
+    "height": 1147
   },
   "/diagrams/asset-management-app-a-architecture/development-cycle-light.svg": {
     "src": "/diagrams/editorial/native--asset-management-app-a-architecture--development-cycle-light.svg",
     "width": 320,
-    "height": 1147.0
+    "height": 1147
   },
   "/diagrams/asset-management-app-a-architecture/monthly-backup-dark.svg": {
     "src": "/diagrams/editorial/native--asset-management-app-a-architecture--monthly-backup-dark.svg",
     "width": 320,
-    "height": 516.0
+    "height": 516
   },
   "/diagrams/asset-management-app-a-architecture/monthly-backup-light.svg": {
     "src": "/diagrams/editorial/native--asset-management-app-a-architecture--monthly-backup-light.svg",
     "width": 320,
-    "height": 516.0
+    "height": 516
   },
   "/diagrams/asset-management-app-a-architecture/monthly-input-dark.svg": {
     "src": "/diagrams/editorial/native--asset-management-app-a-architecture--monthly-input-dark.svg",
     "width": 320,
-    "height": 516.0
+    "height": 516
   },
   "/diagrams/asset-management-app-a-architecture/monthly-input-light.svg": {
     "src": "/diagrams/editorial/native--asset-management-app-a-architecture--monthly-input-light.svg",
     "width": 320,
-    "height": 516.0
+    "height": 516
   },
   "/diagrams/asset-management-app-a-architecture/scope-dark.svg": {
     "src": "/diagrams/editorial/native--asset-management-app-a-architecture--scope-dark.svg",
     "width": 320,
-    "height": 600.0
+    "height": 600
   },
   "/diagrams/asset-management-app-a-architecture/scope-light.svg": {
     "src": "/diagrams/editorial/native--asset-management-app-a-architecture--scope-light.svg",
     "width": 320,
-    "height": 600.0
+    "height": 600
   },
   "/diagrams/investigation/architecture-dark.svg": {
-    "src": "/diagrams/editorial/native--investigation--architecture-dark.svg",
+    "src": "/diagrams/connected/investigation--architecture-narrow-dark.svg",
     "width": 320,
-    "height": 742.0
+    "height": 1059,
+    "wideSrc": "/diagrams/connected/investigation--architecture-wide-dark.svg",
+    "wideWidth": 640,
+    "wideHeight": 1097
   },
   "/diagrams/investigation/architecture-light.svg": {
-    "src": "/diagrams/editorial/native--investigation--architecture-light.svg",
+    "src": "/diagrams/connected/investigation--architecture-narrow-light.svg",
     "width": 320,
-    "height": 742.0
+    "height": 1059,
+    "wideSrc": "/diagrams/connected/investigation--architecture-wide-light.svg",
+    "wideWidth": 640,
+    "wideHeight": 1097
   },
   "/diagrams/investigation/handoff-dark.svg": {
-    "src": "/diagrams/editorial/native--investigation--handoff-dark.svg",
+    "src": "/diagrams/connected/investigation--handoff-narrow-dark.svg",
     "width": 320,
-    "height": 884.0
+    "height": 1118,
+    "wideSrc": "/diagrams/connected/investigation--handoff-wide-dark.svg",
+    "wideWidth": 640,
+    "wideHeight": 1135
   },
   "/diagrams/investigation/handoff-light.svg": {
-    "src": "/diagrams/editorial/native--investigation--handoff-light.svg",
+    "src": "/diagrams/connected/investigation--handoff-narrow-light.svg",
     "width": 320,
-    "height": 884.0
+    "height": 1118,
+    "wideSrc": "/diagrams/connected/investigation--handoff-wide-light.svg",
+    "wideWidth": 640,
+    "wideHeight": 1135
   },
   "/diagrams/investigation/input-dark.svg": {
-    "src": "/diagrams/editorial/native--investigation--input-dark.svg",
+    "src": "/diagrams/connected/investigation--input-narrow-dark.svg",
     "width": 320,
-    "height": 844.0
+    "height": 1472,
+    "wideSrc": "/diagrams/connected/investigation--input-wide-dark.svg",
+    "wideWidth": 640,
+    "wideHeight": 1531
   },
   "/diagrams/investigation/input-light.svg": {
-    "src": "/diagrams/editorial/native--investigation--input-light.svg",
+    "src": "/diagrams/connected/investigation--input-narrow-light.svg",
     "width": 320,
-    "height": 844.0
+    "height": 1472,
+    "wideSrc": "/diagrams/connected/investigation--input-wide-light.svg",
+    "wideWidth": 640,
+    "wideHeight": 1531
   },
   "/diagrams/investigation/leak-investigation-dark.svg": {
-    "src": "/diagrams/editorial/native--investigation--leak-investigation-dark.svg",
+    "src": "/diagrams/connected/investigation--leak-investigation-narrow-dark.svg",
     "width": 320,
-    "height": 1004.0
+    "height": 1354,
+    "wideSrc": "/diagrams/connected/investigation--leak-investigation-wide-dark.svg",
+    "wideWidth": 640,
+    "wideHeight": 1371
   },
   "/diagrams/investigation/leak-investigation-light.svg": {
-    "src": "/diagrams/editorial/native--investigation--leak-investigation-light.svg",
+    "src": "/diagrams/connected/investigation--leak-investigation-narrow-light.svg",
     "width": 320,
-    "height": 1004.0
+    "height": 1354,
+    "wideSrc": "/diagrams/connected/investigation--leak-investigation-wide-light.svg",
+    "wideWidth": 640,
+    "wideHeight": 1371
   },
   "/diagrams/investigation/lock-paths-dark.svg": {
-    "src": "/diagrams/editorial/native--investigation--lock-paths-dark.svg",
+    "src": "/diagrams/connected/investigation--lock-paths-narrow-dark.svg",
     "width": 320,
-    "height": 822.0
+    "height": 1217,
+    "wideSrc": "/diagrams/connected/investigation--lock-paths-wide-dark.svg",
+    "wideWidth": 640,
+    "wideHeight": 1095
   },
   "/diagrams/investigation/lock-paths-light.svg": {
-    "src": "/diagrams/editorial/native--investigation--lock-paths-light.svg",
+    "src": "/diagrams/connected/investigation--lock-paths-narrow-light.svg",
     "width": 320,
-    "height": 822.0
+    "height": 1217,
+    "wideSrc": "/diagrams/connected/investigation--lock-paths-wide-light.svg",
+    "wideWidth": 640,
+    "wideHeight": 1095
   },
   "/diagrams/investigation/method-dark.svg": {
-    "src": "/diagrams/editorial/native--investigation--method-dark.svg",
-    "width": 320,
-    "height": 850.0
+    "src": "/diagrams/connected/investigation--method-narrow-dark.svg",
+    "width": 408,
+    "height": 1510,
+    "wideSrc": "/diagrams/connected/investigation--method-wide-dark.svg",
+    "wideWidth": 728,
+    "wideHeight": 1510
   },
   "/diagrams/investigation/method-light.svg": {
-    "src": "/diagrams/editorial/native--investigation--method-light.svg",
-    "width": 320,
-    "height": 850.0
+    "src": "/diagrams/connected/investigation--method-narrow-light.svg",
+    "width": 408,
+    "height": 1510,
+    "wideSrc": "/diagrams/connected/investigation--method-wide-light.svg",
+    "wideWidth": 728,
+    "wideHeight": 1510
   },
   "/diagrams/investigation/scope-comparison-dark.svg": {
-    "src": "/diagrams/editorial/native--investigation--scope-comparison-dark.svg",
+    "src": "/diagrams/connected/investigation--scope-comparison-narrow-dark.svg",
     "width": 320,
-    "height": 1028.0
+    "height": 1109,
+    "wideSrc": "/diagrams/connected/investigation--scope-comparison-wide-dark.svg",
+    "wideWidth": 640,
+    "wideHeight": 1151
   },
   "/diagrams/investigation/scope-comparison-light.svg": {
-    "src": "/diagrams/editorial/native--investigation--scope-comparison-light.svg",
+    "src": "/diagrams/connected/investigation--scope-comparison-narrow-light.svg",
     "width": 320,
-    "height": 1028.0
+    "height": 1109,
+    "wideSrc": "/diagrams/connected/investigation--scope-comparison-wide-light.svg",
+    "wideWidth": 640,
+    "wideHeight": 1151
   },
   "/diagrams/investigation/scope-dark.svg": {
-    "src": "/diagrams/editorial/native--investigation--scope-dark.svg",
+    "src": "/diagrams/connected/investigation--scope-narrow-dark.svg",
     "width": 320,
-    "height": 778.0
+    "height": 1137,
+    "wideSrc": "/diagrams/connected/investigation--scope-wide-dark.svg",
+    "wideWidth": 640,
+    "wideHeight": 1093
   },
   "/diagrams/investigation/scope-light.svg": {
-    "src": "/diagrams/editorial/native--investigation--scope-light.svg",
+    "src": "/diagrams/connected/investigation--scope-narrow-light.svg",
     "width": 320,
-    "height": 778.0
+    "height": 1137,
+    "wideSrc": "/diagrams/connected/investigation--scope-wide-light.svg",
+    "wideWidth": 640,
+    "wideHeight": 1093
   },
   "/diagrams/investigation/separate-problems-dark.svg": {
-    "src": "/diagrams/editorial/native--investigation--separate-problems-dark.svg",
+    "src": "/diagrams/connected/investigation--separate-problems-narrow-dark.svg",
     "width": 320,
-    "height": 990.0
+    "height": 1550,
+    "wideSrc": "/diagrams/connected/investigation--separate-problems-wide-dark.svg",
+    "wideWidth": 640,
+    "wideHeight": 1632
   },
   "/diagrams/investigation/separate-problems-light.svg": {
-    "src": "/diagrams/editorial/native--investigation--separate-problems-light.svg",
+    "src": "/diagrams/connected/investigation--separate-problems-narrow-light.svg",
     "width": 320,
-    "height": 990.0
+    "height": 1550,
+    "wideSrc": "/diagrams/connected/investigation--separate-problems-wide-light.svg",
+    "wideWidth": 640,
+    "wideHeight": 1632
   },
   "/diagrams/investigation/swimlanes-dark.svg": {
-    "src": "/diagrams/editorial/native--investigation--swimlanes-dark.svg",
+    "src": "/diagrams/connected/investigation--swimlanes-narrow-dark.svg",
     "width": 320,
-    "height": 590
+    "height": 1854,
+    "wideSrc": "/diagrams/connected/investigation--swimlanes-wide-dark.svg",
+    "wideWidth": 640,
+    "wideHeight": 1749
   },
   "/diagrams/investigation/swimlanes-light.svg": {
-    "src": "/diagrams/editorial/native--investigation--swimlanes-light.svg",
+    "src": "/diagrams/connected/investigation--swimlanes-narrow-light.svg",
     "width": 320,
-    "height": 590
+    "height": 1854,
+    "wideSrc": "/diagrams/connected/investigation--swimlanes-wide-light.svg",
+    "wideWidth": 640,
+    "wideHeight": 1749
   },
   "/diagrams/investigation/variable-management-dark.svg": {
-    "src": "/diagrams/editorial/native--investigation--variable-management-dark.svg",
+    "src": "/diagrams/connected/investigation--variable-management-narrow-dark.svg",
     "width": 320,
-    "height": 900.0
+    "height": 1198,
+    "wideSrc": "/diagrams/connected/investigation--variable-management-wide-dark.svg",
+    "wideWidth": 640,
+    "wideHeight": 1240
   },
   "/diagrams/investigation/variable-management-light.svg": {
-    "src": "/diagrams/editorial/native--investigation--variable-management-light.svg",
+    "src": "/diagrams/connected/investigation--variable-management-narrow-light.svg",
     "width": 320,
-    "height": 900.0
+    "height": 1198,
+    "wideSrc": "/diagrams/connected/investigation--variable-management-wide-light.svg",
+    "wideWidth": 640,
+    "wideHeight": 1240
   },
   "/diagrams/investigation/version-diff-dark.svg": {
-    "src": "/diagrams/editorial/native--investigation--version-diff-dark.svg",
+    "src": "/diagrams/connected/investigation--version-diff-narrow-dark.svg",
     "width": 320,
-    "height": 1052.0
+    "height": 1198,
+    "wideSrc": "/diagrams/connected/investigation--version-diff-wide-dark.svg",
+    "wideWidth": 640,
+    "wideHeight": 1240
   },
   "/diagrams/investigation/version-diff-light.svg": {
-    "src": "/diagrams/editorial/native--investigation--version-diff-light.svg",
+    "src": "/diagrams/connected/investigation--version-diff-narrow-light.svg",
     "width": 320,
-    "height": 1052.0
+    "height": 1198,
+    "wideSrc": "/diagrams/connected/investigation--version-diff-wide-light.svg",
+    "wideWidth": 640,
+    "wideHeight": 1240
   },
   "/diagrams/math-phase-four/computation-contract-dark.svg": {
     "src": "/diagrams/editorial/native--math-phase-four--computation-contract-dark.svg",
     "width": 320,
-    "height": 668.0
+    "height": 668
   },
   "/diagrams/math-phase-four/computation-contract-light.svg": {
     "src": "/diagrams/editorial/native--math-phase-four--computation-contract-light.svg",
     "width": 320,
-    "height": 668.0
+    "height": 668
   },
   "/diagrams/math-phase-four/interpretation-flow-dark.svg": {
     "src": "/diagrams/editorial/native--math-phase-four--interpretation-flow-dark.svg",
     "width": 320,
-    "height": 640.0
+    "height": 640
   },
   "/diagrams/math-phase-four/interpretation-flow-light.svg": {
     "src": "/diagrams/editorial/native--math-phase-four--interpretation-flow-light.svg",
     "width": 320,
-    "height": 640.0
+    "height": 640
   },
   "/diagrams/math-phase-four/patching-comparison-dark.svg": {
     "src": "/diagrams/editorial/native--math-phase-four--patching-comparison-dark.svg",
     "width": 320,
-    "height": 652.0
+    "height": 652
   },
   "/diagrams/math-phase-four/patching-comparison-light.svg": {
     "src": "/diagrams/editorial/native--math-phase-four--patching-comparison-light.svg",
     "width": 320,
-    "height": 652.0
+    "height": 652
   },
   "/diagrams/math-phase-four/proof-pipeline-dark.svg": {
     "src": "/diagrams/editorial/native--math-phase-four--proof-pipeline-dark.svg",
     "width": 320,
-    "height": 640.0
+    "height": 640
   },
   "/diagrams/math-phase-four/proof-pipeline-light.svg": {
     "src": "/diagrams/editorial/native--math-phase-four--proof-pipeline-light.svg",
     "width": 320,
-    "height": 640.0
+    "height": 640
   },
   "/diagrams/math-phase-four/proof-steps-dark.svg": {
     "src": "/diagrams/editorial/native--math-phase-four--proof-steps-dark.svg",
     "width": 320,
-    "height": 594.0
+    "height": 594
   },
   "/diagrams/math-phase-four/proof-steps-light.svg": {
     "src": "/diagrams/editorial/native--math-phase-four--proof-steps-light.svg",
     "width": 320,
-    "height": 594.0
+    "height": 594
   },
   "/diagrams/math-phase-four/state-composition-dark.svg": {
     "src": "/diagrams/editorial/native--math-phase-four--state-composition-dark.svg",
     "width": 320,
-    "height": 632.0
+    "height": 632
   },
   "/diagrams/math-phase-four/state-composition-light.svg": {
     "src": "/diagrams/editorial/native--math-phase-four--state-composition-light.svg",
     "width": 320,
-    "height": 632.0
+    "height": 632
   },
   "/diagrams/math-phase-one/attention-dark.svg": {
     "src": "/diagrams/editorial/native--math-phase-one--attention-dark.svg",
     "width": 320,
-    "height": 433.0
+    "height": 433
   },
   "/diagrams/math-phase-one/attention-light.svg": {
     "src": "/diagrams/editorial/native--math-phase-one--attention-light.svg",
     "width": 320,
-    "height": 433.0
+    "height": 433
   },
   "/diagrams/math-phase-one/efficiency-dark.svg": {
     "src": "/diagrams/editorial/native--math-phase-one--efficiency-dark.svg",
     "width": 320,
-    "height": 433.0
+    "height": 433
   },
   "/diagrams/math-phase-one/efficiency-light.svg": {
     "src": "/diagrams/editorial/native--math-phase-one--efficiency-light.svg",
     "width": 320,
-    "height": 433.0
+    "height": 433
   },
   "/diagrams/math-phase-one/guardrail-dark.svg": {
     "src": "/diagrams/editorial/native--math-phase-one--guardrail-dark.svg",
     "width": 320,
-    "height": 536.0
+    "height": 536
   },
   "/diagrams/math-phase-one/guardrail-light.svg": {
     "src": "/diagrams/editorial/native--math-phase-one--guardrail-light.svg",
     "width": 320,
-    "height": 536.0
+    "height": 536
   },
   "/diagrams/math-phase-one/loss-dark.svg": {
     "src": "/diagrams/editorial/native--math-phase-one--loss-dark.svg",
     "width": 320,
-    "height": 433.0
+    "height": 433
   },
   "/diagrams/math-phase-one/loss-light.svg": {
     "src": "/diagrams/editorial/native--math-phase-one--loss-light.svg",
     "width": 320,
-    "height": 433.0
+    "height": 433
   },
   "/diagrams/math-phase-one/search-dark.svg": {
     "src": "/diagrams/editorial/native--math-phase-one--search-dark.svg",
     "width": 320,
-    "height": 433.0
+    "height": 433
   },
   "/diagrams/math-phase-one/search-light.svg": {
     "src": "/diagrams/editorial/native--math-phase-one--search-light.svg",
     "width": 320,
-    "height": 433.0
+    "height": 433
   },
   "/diagrams/math-phase-one/truth-dark.svg": {
     "src": "/diagrams/editorial/native--math-phase-one--truth-dark.svg",
     "width": 320,
-    "height": 433.0
+    "height": 433
   },
   "/diagrams/math-phase-one/truth-light.svg": {
     "src": "/diagrams/editorial/native--math-phase-one--truth-light.svg",
     "width": 320,
-    "height": 433.0
+    "height": 433
   },
   "/diagrams/math-phase-three/diffusion-generation-dark.svg": {
     "src": "/diagrams/editorial/native--math-phase-three--diffusion-generation-dark.svg",
     "width": 320,
-    "height": 734.0
+    "height": 734
   },
   "/diagrams/math-phase-three/diffusion-generation-light.svg": {
     "src": "/diagrams/editorial/native--math-phase-three--diffusion-generation-light.svg",
     "width": 320,
-    "height": 734.0
+    "height": 734
   },
   "/diagrams/math-phase-three/diffusion-mask-dark.svg": {
     "src": "/diagrams/editorial/native--math-phase-three--diffusion-mask-dark.svg",
     "width": 320,
-    "height": 411.0
+    "height": 411
   },
   "/diagrams/math-phase-three/diffusion-mask-light.svg": {
     "src": "/diagrams/editorial/native--math-phase-three--diffusion-mask-light.svg",
     "width": 320,
-    "height": 411.0
+    "height": 411
   },
   "/diagrams/math-phase-three/icl-context-dark.svg": {
     "src": "/diagrams/editorial/native--math-phase-three--icl-context-dark.svg",
     "width": 320,
-    "height": 605.0
+    "height": 605
   },
   "/diagrams/math-phase-three/icl-context-light.svg": {
     "src": "/diagrams/editorial/native--math-phase-three--icl-context-light.svg",
     "width": 320,
-    "height": 605.0
+    "height": 605
   },
   "/diagrams/math-phase-three/icl-posterior-dark.svg": {
     "src": "/diagrams/editorial/native--math-phase-three--icl-posterior-dark.svg",
     "width": 320,
-    "height": 421.0
+    "height": 421
   },
   "/diagrams/math-phase-three/icl-posterior-light.svg": {
     "src": "/diagrams/editorial/native--math-phase-three--icl-posterior-light.svg",
     "width": 320,
-    "height": 421.0
+    "height": 421
   },
   "/diagrams/math-phase-three/moe-load-dark.svg": {
     "src": "/diagrams/editorial/native--math-phase-three--moe-load-dark.svg",
     "width": 320,
-    "height": 431.0
+    "height": 431
   },
   "/diagrams/math-phase-three/moe-load-light.svg": {
     "src": "/diagrams/editorial/native--math-phase-three--moe-load-light.svg",
     "width": 320,
-    "height": 431.0
+    "height": 431
   },
   "/diagrams/math-phase-three/moe-routing-dark.svg": {
     "src": "/diagrams/editorial/native--math-phase-three--moe-routing-dark.svg",
     "width": 320,
-    "height": 790.0
+    "height": 790
   },
   "/diagrams/math-phase-three/moe-routing-light.svg": {
     "src": "/diagrams/editorial/native--math-phase-three--moe-routing-light.svg",
     "width": 320,
-    "height": 790.0
+    "height": 790
   },
   "/diagrams/math-phase-three/ssm-memory-dark.svg": {
     "src": "/diagrams/editorial/native--math-phase-three--ssm-memory-dark.svg",
     "width": 320,
-    "height": 557.0
+    "height": 557
   },
   "/diagrams/math-phase-three/ssm-memory-light.svg": {
     "src": "/diagrams/editorial/native--math-phase-three--ssm-memory-light.svg",
     "width": 320,
-    "height": 557.0
+    "height": 557
   },
   "/diagrams/math-phase-three/ssm-structure-dark.svg": {
     "src": "/diagrams/editorial/native--math-phase-three--ssm-structure-dark.svg",
     "width": 320,
-    "height": 692.0
+    "height": 692
   },
   "/diagrams/math-phase-three/ssm-structure-light.svg": {
     "src": "/diagrams/editorial/native--math-phase-three--ssm-structure-light.svg",
     "width": 320,
-    "height": 692.0
+    "height": 692
   },
   "/diagrams/math-phase-two/policy-clip-dark.svg": {
     "src": "/diagrams/editorial/native--math-phase-two--policy-clip-dark.svg",
     "width": 320,
-    "height": 520.0
+    "height": 520
   },
   "/diagrams/math-phase-two/policy-clip-light.svg": {
     "src": "/diagrams/editorial/native--math-phase-two--policy-clip-light.svg",
     "width": 320,
-    "height": 520.0
+    "height": 520
   },
   "/diagrams/math-phase-two/policy-dark.svg": {
     "src": "/diagrams/editorial/native--math-phase-two--policy-dark.svg",
     "width": 320,
-    "height": 588.0
+    "height": 588
   },
   "/diagrams/math-phase-two/policy-light.svg": {
     "src": "/diagrams/editorial/native--math-phase-two--policy-light.svg",
     "width": 320,
-    "height": 588.0
+    "height": 588
   },
   "/diagrams/math-phase-two/preference-dark.svg": {
     "src": "/diagrams/editorial/native--math-phase-two--preference-dark.svg",
     "width": 320,
-    "height": 706.0
+    "height": 706
   },
   "/diagrams/math-phase-two/preference-light.svg": {
     "src": "/diagrams/editorial/native--math-phase-two--preference-light.svg",
     "width": 320,
-    "height": 706.0
+    "height": 706
   },
   "/diagrams/math-phase-two/rlvr-dark.svg": {
     "src": "/diagrams/editorial/native--math-phase-two--rlvr-dark.svg",
     "width": 320,
-    "height": 650.0
+    "height": 650
   },
   "/diagrams/math-phase-two/rlvr-light.svg": {
     "src": "/diagrams/editorial/native--math-phase-two--rlvr-light.svg",
     "width": 320,
-    "height": 650.0
+    "height": 650
   },
   "/diagrams/math-phase-two/scaling-dark.svg": {
     "src": "/diagrams/editorial/native--math-phase-two--scaling-dark.svg",
     "width": 320,
-    "height": 676.0
+    "height": 676
   },
   "/diagrams/math-phase-two/scaling-light.svg": {
     "src": "/diagrams/editorial/native--math-phase-two--scaling-light.svg",
     "width": 320,
-    "height": 676.0
+    "height": 676
   },
   "/diagrams/math-phase-two/speculation-dark.svg": {
     "src": "/diagrams/editorial/native--math-phase-two--speculation-dark.svg",
     "width": 320,
-    "height": 734.0
+    "height": 734
   },
   "/diagrams/math-phase-two/speculation-light.svg": {
     "src": "/diagrams/editorial/native--math-phase-two--speculation-light.svg",
     "width": 320,
-    "height": 734.0
+    "height": 734
   },
   "/diagrams/spec-reference/architecture-dark.svg": {
-    "src": "/diagrams/editorial/native--spec-reference--architecture-dark.svg",
+    "src": "/diagrams/connected/spec-reference--architecture-narrow-dark.svg",
     "width": 320,
-    "height": 924.0
+    "height": 1044,
+    "wideSrc": "/diagrams/connected/spec-reference--architecture-wide-dark.svg",
+    "wideWidth": 640,
+    "wideHeight": 958
   },
   "/diagrams/spec-reference/architecture-light.svg": {
-    "src": "/diagrams/editorial/native--spec-reference--architecture-light.svg",
+    "src": "/diagrams/connected/spec-reference--architecture-narrow-light.svg",
     "width": 320,
-    "height": 924.0
+    "height": 1044,
+    "wideSrc": "/diagrams/connected/spec-reference--architecture-wide-light.svg",
+    "wideWidth": 640,
+    "wideHeight": 958
   },
   "/diagrams/spec-reference/comparison-dark.svg": {
-    "src": "/diagrams/editorial/native--spec-reference--comparison-dark.svg",
-    "width": 320,
-    "height": 1205.0
+    "src": "/diagrams/connected/spec-reference--comparison-narrow-dark.svg",
+    "width": 408,
+    "height": 2155,
+    "wideSrc": "/diagrams/connected/spec-reference--comparison-wide-dark.svg",
+    "wideWidth": 728,
+    "wideHeight": 2214
   },
   "/diagrams/spec-reference/comparison-light.svg": {
-    "src": "/diagrams/editorial/native--spec-reference--comparison-light.svg",
+    "src": "/diagrams/connected/spec-reference--comparison-narrow-light.svg",
+    "width": 408,
+    "height": 2155,
+    "wideSrc": "/diagrams/connected/spec-reference--comparison-wide-light.svg",
+    "wideWidth": 728,
+    "wideHeight": 2214
+  },
+  "/diagrams/editorial/career-problem-solving-narrow-dark.svg": {
+    "src": "/diagrams/connected/editorial--career-problem-solving-narrow-dark.svg",
     "width": 320,
-    "height": 1205.0
+    "height": 1463,
+    "wideSrc": "/diagrams/connected/editorial--career-problem-solving-narrow-dark.svg",
+    "wideWidth": 320,
+    "wideHeight": 1463
+  },
+  "/diagrams/editorial/career-problem-solving-narrow-light.svg": {
+    "src": "/diagrams/connected/editorial--career-problem-solving-narrow-light.svg",
+    "width": 320,
+    "height": 1463,
+    "wideSrc": "/diagrams/connected/editorial--career-problem-solving-narrow-light.svg",
+    "wideWidth": 320,
+    "wideHeight": 1463
+  },
+  "/diagrams/editorial/career-problem-solving-wide-dark.svg": {
+    "src": "/diagrams/connected/editorial--career-problem-solving-narrow-dark.svg",
+    "width": 320,
+    "height": 1463,
+    "wideSrc": "/diagrams/connected/editorial--career-problem-solving-wide-dark.svg",
+    "wideWidth": 640,
+    "wideHeight": 1400
+  },
+  "/diagrams/editorial/career-problem-solving-wide-light.svg": {
+    "src": "/diagrams/connected/editorial--career-problem-solving-narrow-light.svg",
+    "width": 320,
+    "height": 1463,
+    "wideSrc": "/diagrams/connected/editorial--career-problem-solving-wide-light.svg",
+    "wideWidth": 640,
+    "wideHeight": 1400
+  },
+  "/diagrams/editorial/operational-reform-analysis-narrow-dark.svg": {
+    "src": "/diagrams/connected/editorial--operational-reform-analysis-narrow-dark.svg",
+    "width": 320,
+    "height": 1906,
+    "wideSrc": "/diagrams/connected/editorial--operational-reform-analysis-narrow-dark.svg",
+    "wideWidth": 320,
+    "wideHeight": 1906
+  },
+  "/diagrams/editorial/operational-reform-analysis-narrow-light.svg": {
+    "src": "/diagrams/connected/editorial--operational-reform-analysis-narrow-light.svg",
+    "width": 320,
+    "height": 1906,
+    "wideSrc": "/diagrams/connected/editorial--operational-reform-analysis-narrow-light.svg",
+    "wideWidth": 320,
+    "wideHeight": 1906
+  },
+  "/diagrams/editorial/operational-reform-analysis-wide-dark.svg": {
+    "src": "/diagrams/connected/editorial--operational-reform-analysis-narrow-dark.svg",
+    "width": 320,
+    "height": 1906,
+    "wideSrc": "/diagrams/connected/editorial--operational-reform-analysis-wide-dark.svg",
+    "wideWidth": 640,
+    "wideHeight": 1885
+  },
+  "/diagrams/editorial/operational-reform-analysis-wide-light.svg": {
+    "src": "/diagrams/connected/editorial--operational-reform-analysis-narrow-light.svg",
+    "width": 320,
+    "height": 1906,
+    "wideSrc": "/diagrams/connected/editorial--operational-reform-analysis-wide-light.svg",
+    "wideWidth": 640,
+    "wideHeight": 1885
+  },
+  "/diagrams/editorial/operational-reform-delegation-narrow-dark.svg": {
+    "src": "/diagrams/connected/editorial--operational-reform-delegation-narrow-dark.svg",
+    "width": 320,
+    "height": 1314,
+    "wideSrc": "/diagrams/connected/editorial--operational-reform-delegation-narrow-dark.svg",
+    "wideWidth": 320,
+    "wideHeight": 1314
+  },
+  "/diagrams/editorial/operational-reform-delegation-narrow-light.svg": {
+    "src": "/diagrams/connected/editorial--operational-reform-delegation-narrow-light.svg",
+    "width": 320,
+    "height": 1314,
+    "wideSrc": "/diagrams/connected/editorial--operational-reform-delegation-narrow-light.svg",
+    "wideWidth": 320,
+    "wideHeight": 1314
+  },
+  "/diagrams/editorial/operational-reform-delegation-wide-dark.svg": {
+    "src": "/diagrams/connected/editorial--operational-reform-delegation-narrow-dark.svg",
+    "width": 320,
+    "height": 1314,
+    "wideSrc": "/diagrams/connected/editorial--operational-reform-delegation-wide-dark.svg",
+    "wideWidth": 640,
+    "wideHeight": 1314
+  },
+  "/diagrams/editorial/operational-reform-delegation-wide-light.svg": {
+    "src": "/diagrams/connected/editorial--operational-reform-delegation-narrow-light.svg",
+    "width": 320,
+    "height": 1314,
+    "wideSrc": "/diagrams/connected/editorial--operational-reform-delegation-wide-light.svg",
+    "wideWidth": 640,
+    "wideHeight": 1314
+  },
+  "/diagrams/editorial/it-investment-knowledge-boundaries-narrow-dark.svg": {
+    "src": "/diagrams/connected/editorial--it-investment-knowledge-boundaries-narrow-dark.svg",
+    "width": 320,
+    "height": 1013,
+    "wideSrc": "/diagrams/connected/editorial--it-investment-knowledge-boundaries-narrow-dark.svg",
+    "wideWidth": 320,
+    "wideHeight": 1013
+  },
+  "/diagrams/editorial/it-investment-knowledge-boundaries-narrow-light.svg": {
+    "src": "/diagrams/connected/editorial--it-investment-knowledge-boundaries-narrow-light.svg",
+    "width": 320,
+    "height": 1013,
+    "wideSrc": "/diagrams/connected/editorial--it-investment-knowledge-boundaries-narrow-light.svg",
+    "wideWidth": 320,
+    "wideHeight": 1013
+  },
+  "/diagrams/editorial/it-investment-knowledge-boundaries-wide-dark.svg": {
+    "src": "/diagrams/connected/editorial--it-investment-knowledge-boundaries-narrow-dark.svg",
+    "width": 320,
+    "height": 1013,
+    "wideSrc": "/diagrams/connected/editorial--it-investment-knowledge-boundaries-wide-dark.svg",
+    "wideWidth": 640,
+    "wideHeight": 971
+  },
+  "/diagrams/editorial/it-investment-knowledge-boundaries-wide-light.svg": {
+    "src": "/diagrams/connected/editorial--it-investment-knowledge-boundaries-narrow-light.svg",
+    "width": 320,
+    "height": 1013,
+    "wideSrc": "/diagrams/connected/editorial--it-investment-knowledge-boundaries-wide-light.svg",
+    "wideWidth": 640,
+    "wideHeight": 971
+  },
+  "/diagrams/editorial/it-investment-boundary-narrow-dark.svg": {
+    "src": "/diagrams/connected/editorial--it-investment-boundary-narrow-dark.svg",
+    "width": 320,
+    "height": 827,
+    "wideSrc": "/diagrams/connected/editorial--it-investment-boundary-narrow-dark.svg",
+    "wideWidth": 320,
+    "wideHeight": 827
+  },
+  "/diagrams/editorial/it-investment-boundary-narrow-light.svg": {
+    "src": "/diagrams/connected/editorial--it-investment-boundary-narrow-light.svg",
+    "width": 320,
+    "height": 827,
+    "wideSrc": "/diagrams/connected/editorial--it-investment-boundary-narrow-light.svg",
+    "wideWidth": 320,
+    "wideHeight": 827
+  },
+  "/diagrams/editorial/it-investment-boundary-wide-dark.svg": {
+    "src": "/diagrams/connected/editorial--it-investment-boundary-narrow-dark.svg",
+    "width": 320,
+    "height": 827,
+    "wideSrc": "/diagrams/connected/editorial--it-investment-boundary-wide-dark.svg",
+    "wideWidth": 640,
+    "wideHeight": 659
+  },
+  "/diagrams/editorial/it-investment-boundary-wide-light.svg": {
+    "src": "/diagrams/connected/editorial--it-investment-boundary-narrow-light.svg",
+    "width": 320,
+    "height": 827,
+    "wideSrc": "/diagrams/connected/editorial--it-investment-boundary-wide-light.svg",
+    "wideWidth": 640,
+    "wideHeight": 659
+  },
+  "/diagrams/editorial/it-investment-cycle-narrow-dark.svg": {
+    "src": "/diagrams/connected/editorial--it-investment-cycle-narrow-dark.svg",
+    "width": 408,
+    "height": 2713,
+    "wideSrc": "/diagrams/connected/editorial--it-investment-cycle-narrow-dark.svg",
+    "wideWidth": 408,
+    "wideHeight": 2713
+  },
+  "/diagrams/editorial/it-investment-cycle-narrow-light.svg": {
+    "src": "/diagrams/connected/editorial--it-investment-cycle-narrow-light.svg",
+    "width": 408,
+    "height": 2713,
+    "wideSrc": "/diagrams/connected/editorial--it-investment-cycle-narrow-light.svg",
+    "wideWidth": 408,
+    "wideHeight": 2713
+  },
+  "/diagrams/editorial/it-investment-cycle-wide-dark.svg": {
+    "src": "/diagrams/connected/editorial--it-investment-cycle-narrow-dark.svg",
+    "width": 408,
+    "height": 2713,
+    "wideSrc": "/diagrams/connected/editorial--it-investment-cycle-wide-dark.svg",
+    "wideWidth": 728,
+    "wideHeight": 2713
+  },
+  "/diagrams/editorial/it-investment-cycle-wide-light.svg": {
+    "src": "/diagrams/connected/editorial--it-investment-cycle-narrow-light.svg",
+    "width": 408,
+    "height": 2713,
+    "wideSrc": "/diagrams/connected/editorial--it-investment-cycle-wide-light.svg",
+    "wideWidth": 728,
+    "wideHeight": 2713
+  },
+  "/diagrams/editorial/operational-reform-knowledge-narrow-dark.svg": {
+    "src": "/diagrams/connected/editorial--operational-reform-knowledge-narrow-dark.svg",
+    "width": 408,
+    "height": 1222,
+    "wideSrc": "/diagrams/connected/editorial--operational-reform-knowledge-narrow-dark.svg",
+    "wideWidth": 408,
+    "wideHeight": 1222
+  },
+  "/diagrams/editorial/operational-reform-knowledge-narrow-light.svg": {
+    "src": "/diagrams/connected/editorial--operational-reform-knowledge-narrow-light.svg",
+    "width": 408,
+    "height": 1222,
+    "wideSrc": "/diagrams/connected/editorial--operational-reform-knowledge-narrow-light.svg",
+    "wideWidth": 408,
+    "wideHeight": 1222
+  },
+  "/diagrams/editorial/operational-reform-knowledge-wide-dark.svg": {
+    "src": "/diagrams/connected/editorial--operational-reform-knowledge-narrow-dark.svg",
+    "width": 408,
+    "height": 1222,
+    "wideSrc": "/diagrams/connected/editorial--operational-reform-knowledge-wide-dark.svg",
+    "wideWidth": 728,
+    "wideHeight": 1201
+  },
+  "/diagrams/editorial/operational-reform-knowledge-wide-light.svg": {
+    "src": "/diagrams/connected/editorial--operational-reform-knowledge-narrow-light.svg",
+    "width": 408,
+    "height": 1222,
+    "wideSrc": "/diagrams/connected/editorial--operational-reform-knowledge-wide-light.svg",
+    "wideWidth": 728,
+    "wideHeight": 1201
+  },
+  "/diagrams/editorial/operational-reform-redesign-narrow-dark.svg": {
+    "src": "/diagrams/connected/editorial--operational-reform-redesign-narrow-dark.svg",
+    "width": 320,
+    "height": 1101,
+    "wideSrc": "/diagrams/connected/editorial--operational-reform-redesign-narrow-dark.svg",
+    "wideWidth": 320,
+    "wideHeight": 1101
+  },
+  "/diagrams/editorial/operational-reform-redesign-narrow-light.svg": {
+    "src": "/diagrams/connected/editorial--operational-reform-redesign-narrow-light.svg",
+    "width": 320,
+    "height": 1101,
+    "wideSrc": "/diagrams/connected/editorial--operational-reform-redesign-narrow-light.svg",
+    "wideWidth": 320,
+    "wideHeight": 1101
+  },
+  "/diagrams/editorial/operational-reform-redesign-wide-dark.svg": {
+    "src": "/diagrams/connected/editorial--operational-reform-redesign-narrow-dark.svg",
+    "width": 320,
+    "height": 1101,
+    "wideSrc": "/diagrams/connected/editorial--operational-reform-redesign-wide-dark.svg",
+    "wideWidth": 640,
+    "wideHeight": 1080
+  },
+  "/diagrams/editorial/operational-reform-redesign-wide-light.svg": {
+    "src": "/diagrams/connected/editorial--operational-reform-redesign-narrow-light.svg",
+    "width": 320,
+    "height": 1101,
+    "wideSrc": "/diagrams/connected/editorial--operational-reform-redesign-wide-light.svg",
+    "wideWidth": 640,
+    "wideHeight": 1080
+  },
+  "/diagrams/editorial/operational-reform-evaluation-narrow-dark.svg": {
+    "src": "/diagrams/connected/editorial--operational-reform-evaluation-narrow-dark.svg",
+    "width": 320,
+    "height": 954,
+    "wideSrc": "/diagrams/connected/editorial--operational-reform-evaluation-narrow-dark.svg",
+    "wideWidth": 320,
+    "wideHeight": 954
+  },
+  "/diagrams/editorial/operational-reform-evaluation-narrow-light.svg": {
+    "src": "/diagrams/connected/editorial--operational-reform-evaluation-narrow-light.svg",
+    "width": 320,
+    "height": 954,
+    "wideSrc": "/diagrams/connected/editorial--operational-reform-evaluation-narrow-light.svg",
+    "wideWidth": 320,
+    "wideHeight": 954
+  },
+  "/diagrams/editorial/operational-reform-evaluation-wide-dark.svg": {
+    "src": "/diagrams/connected/editorial--operational-reform-evaluation-narrow-dark.svg",
+    "width": 320,
+    "height": 954,
+    "wideSrc": "/diagrams/connected/editorial--operational-reform-evaluation-wide-dark.svg",
+    "wideWidth": 640,
+    "wideHeight": 872
+  },
+  "/diagrams/editorial/operational-reform-evaluation-wide-light.svg": {
+    "src": "/diagrams/connected/editorial--operational-reform-evaluation-narrow-light.svg",
+    "width": 320,
+    "height": 954,
+    "wideSrc": "/diagrams/connected/editorial--operational-reform-evaluation-wide-light.svg",
+    "wideWidth": 640,
+    "wideHeight": 872
+  },
+  "/diagrams/editorial/scope-roles-narrow-dark.svg": {
+    "src": "/diagrams/connected/editorial--scope-roles-narrow-dark.svg",
+    "width": 320,
+    "height": 724,
+    "wideSrc": "/diagrams/connected/editorial--scope-roles-narrow-dark.svg",
+    "wideWidth": 320,
+    "wideHeight": 724
+  },
+  "/diagrams/editorial/scope-roles-narrow-light.svg": {
+    "src": "/diagrams/connected/editorial--scope-roles-narrow-light.svg",
+    "width": 320,
+    "height": 724,
+    "wideSrc": "/diagrams/connected/editorial--scope-roles-narrow-light.svg",
+    "wideWidth": 320,
+    "wideHeight": 724
+  },
+  "/diagrams/editorial/scope-roles-wide-dark.svg": {
+    "src": "/diagrams/connected/editorial--scope-roles-narrow-dark.svg",
+    "width": 320,
+    "height": 724,
+    "wideSrc": "/diagrams/connected/editorial--scope-roles-wide-dark.svg",
+    "wideWidth": 640,
+    "wideHeight": 640
+  },
+  "/diagrams/editorial/scope-roles-wide-light.svg": {
+    "src": "/diagrams/connected/editorial--scope-roles-narrow-light.svg",
+    "width": 320,
+    "height": 724,
+    "wideSrc": "/diagrams/connected/editorial--scope-roles-wide-light.svg",
+    "wideWidth": 640,
+    "wideHeight": 640
+  },
+  "/diagrams/editorial/scope-capacity-narrow-dark.svg": {
+    "src": "/diagrams/connected/editorial--scope-capacity-narrow-dark.svg",
+    "width": 320,
+    "height": 666,
+    "wideSrc": "/diagrams/connected/editorial--scope-capacity-narrow-dark.svg",
+    "wideWidth": 320,
+    "wideHeight": 666
+  },
+  "/diagrams/editorial/scope-capacity-narrow-light.svg": {
+    "src": "/diagrams/connected/editorial--scope-capacity-narrow-light.svg",
+    "width": 320,
+    "height": 666,
+    "wideSrc": "/diagrams/connected/editorial--scope-capacity-narrow-light.svg",
+    "wideWidth": 320,
+    "wideHeight": 666
+  },
+  "/diagrams/editorial/scope-capacity-wide-dark.svg": {
+    "src": "/diagrams/connected/editorial--scope-capacity-narrow-dark.svg",
+    "width": 320,
+    "height": 666,
+    "wideSrc": "/diagrams/connected/editorial--scope-capacity-wide-dark.svg",
+    "wideWidth": 640,
+    "wideHeight": 600
+  },
+  "/diagrams/editorial/scope-capacity-wide-light.svg": {
+    "src": "/diagrams/connected/editorial--scope-capacity-narrow-light.svg",
+    "width": 320,
+    "height": 666,
+    "wideSrc": "/diagrams/connected/editorial--scope-capacity-wide-light.svg",
+    "wideWidth": 640,
+    "wideHeight": 600
+  },
+  "/diagrams/editorial/ecrs-handoff-narrow-dark.svg": {
+    "src": "/diagrams/connected/editorial--ecrs-handoff-narrow-dark.svg",
+    "width": 320,
+    "height": 1015,
+    "wideSrc": "/diagrams/connected/editorial--ecrs-handoff-narrow-dark.svg",
+    "wideWidth": 320,
+    "wideHeight": 1015
+  },
+  "/diagrams/editorial/ecrs-handoff-narrow-light.svg": {
+    "src": "/diagrams/connected/editorial--ecrs-handoff-narrow-light.svg",
+    "width": 320,
+    "height": 1015,
+    "wideSrc": "/diagrams/connected/editorial--ecrs-handoff-narrow-light.svg",
+    "wideWidth": 320,
+    "wideHeight": 1015
+  },
+  "/diagrams/editorial/ecrs-handoff-wide-dark.svg": {
+    "src": "/diagrams/connected/editorial--ecrs-handoff-narrow-dark.svg",
+    "width": 320,
+    "height": 1015,
+    "wideSrc": "/diagrams/connected/editorial--ecrs-handoff-wide-dark.svg",
+    "wideWidth": 640,
+    "wideHeight": 996
+  },
+  "/diagrams/editorial/ecrs-handoff-wide-light.svg": {
+    "src": "/diagrams/connected/editorial--ecrs-handoff-narrow-light.svg",
+    "width": 320,
+    "height": 1015,
+    "wideSrc": "/diagrams/connected/editorial--ecrs-handoff-wide-light.svg",
+    "wideWidth": 640,
+    "wideHeight": 996
+  },
+  "/assets/personal-asset-dx/portfolio-06-responsibilities.webp": {
+    "src": "/diagrams/connected/personal-asset--responsibilities-narrow-light.svg",
+    "width": 320,
+    "height": 1319,
+    "wideSrc": "/diagrams/connected/personal-asset--responsibilities-wide-light.svg",
+    "wideWidth": 640,
+    "wideHeight": 1293,
+    "darkWideSrc": "/diagrams/connected/personal-asset--responsibilities-wide-dark.svg",
+    "darkSrc": "/diagrams/connected/personal-asset--responsibilities-narrow-dark.svg"
+  },
+  "/diagrams/editorial/career-expertise-narrow-dark.svg": {
+    "src": "/diagrams/connected/editorial--career-expertise-narrow-dark.svg",
+    "width": 320,
+    "height": 901,
+    "wideSrc": "/diagrams/connected/editorial--career-expertise-narrow-dark.svg",
+    "wideWidth": 320,
+    "wideHeight": 901
+  },
+  "/diagrams/editorial/career-expertise-narrow-light.svg": {
+    "src": "/diagrams/connected/editorial--career-expertise-narrow-light.svg",
+    "width": 320,
+    "height": 901,
+    "wideSrc": "/diagrams/connected/editorial--career-expertise-narrow-light.svg",
+    "wideWidth": 320,
+    "wideHeight": 901
+  },
+  "/diagrams/editorial/career-expertise-wide-dark.svg": {
+    "src": "/diagrams/connected/editorial--career-expertise-narrow-dark.svg",
+    "width": 320,
+    "height": 901,
+    "wideSrc": "/diagrams/connected/editorial--career-expertise-wide-dark.svg",
+    "wideWidth": 640,
+    "wideHeight": 901
+  },
+  "/diagrams/editorial/career-expertise-wide-light.svg": {
+    "src": "/diagrams/connected/editorial--career-expertise-narrow-light.svg",
+    "width": 320,
+    "height": 901,
+    "wideSrc": "/diagrams/connected/editorial--career-expertise-wide-light.svg",
+    "wideWidth": 640,
+    "wideHeight": 901
+  },
+  "/diagrams/editorial/it-investment-internalization-narrow-dark.svg": {
+    "src": "/diagrams/connected/editorial--it-investment-internalization-narrow-dark.svg",
+    "width": 320,
+    "height": 779,
+    "wideSrc": "/diagrams/connected/editorial--it-investment-internalization-narrow-dark.svg",
+    "wideWidth": 320,
+    "wideHeight": 779
+  },
+  "/diagrams/editorial/it-investment-internalization-narrow-light.svg": {
+    "src": "/diagrams/connected/editorial--it-investment-internalization-narrow-light.svg",
+    "width": 320,
+    "height": 779,
+    "wideSrc": "/diagrams/connected/editorial--it-investment-internalization-narrow-light.svg",
+    "wideWidth": 320,
+    "wideHeight": 779
+  },
+  "/diagrams/editorial/it-investment-internalization-wide-dark.svg": {
+    "src": "/diagrams/connected/editorial--it-investment-internalization-narrow-dark.svg",
+    "width": 320,
+    "height": 779,
+    "wideSrc": "/diagrams/connected/editorial--it-investment-internalization-wide-dark.svg",
+    "wideWidth": 640,
+    "wideHeight": 676
+  },
+  "/diagrams/editorial/it-investment-internalization-wide-light.svg": {
+    "src": "/diagrams/connected/editorial--it-investment-internalization-narrow-light.svg",
+    "width": 320,
+    "height": 779,
+    "wideSrc": "/diagrams/connected/editorial--it-investment-internalization-wide-light.svg",
+    "wideWidth": 640,
+    "wideHeight": 676
+  },
+  "/diagrams/editorial/it-investment-capability-narrow-dark.svg": {
+    "src": "/diagrams/connected/editorial--it-investment-capability-narrow-dark.svg",
+    "width": 320,
+    "height": 1080,
+    "wideSrc": "/diagrams/connected/editorial--it-investment-capability-narrow-dark.svg",
+    "wideWidth": 320,
+    "wideHeight": 1080
+  },
+  "/diagrams/editorial/it-investment-capability-narrow-light.svg": {
+    "src": "/diagrams/connected/editorial--it-investment-capability-narrow-light.svg",
+    "width": 320,
+    "height": 1080,
+    "wideSrc": "/diagrams/connected/editorial--it-investment-capability-narrow-light.svg",
+    "wideWidth": 320,
+    "wideHeight": 1080
+  },
+  "/diagrams/editorial/it-investment-capability-wide-dark.svg": {
+    "src": "/diagrams/connected/editorial--it-investment-capability-narrow-dark.svg",
+    "width": 320,
+    "height": 1080,
+    "wideSrc": "/diagrams/connected/editorial--it-investment-capability-wide-dark.svg",
+    "wideWidth": 640,
+    "wideHeight": 1080
+  },
+  "/diagrams/editorial/it-investment-capability-wide-light.svg": {
+    "src": "/diagrams/connected/editorial--it-investment-capability-narrow-light.svg",
+    "width": 320,
+    "height": 1080,
+    "wideSrc": "/diagrams/connected/editorial--it-investment-capability-wide-light.svg",
+    "wideWidth": 640,
+    "wideHeight": 1080
+  },
+  "/diagrams/editorial/it-investment-models-narrow-dark.svg": {
+    "src": "/diagrams/connected/editorial--it-investment-models-narrow-dark.svg",
+    "width": 320,
+    "height": 1841,
+    "wideSrc": "/diagrams/connected/editorial--it-investment-models-narrow-dark.svg",
+    "wideWidth": 320,
+    "wideHeight": 1841
+  },
+  "/diagrams/editorial/it-investment-models-narrow-light.svg": {
+    "src": "/diagrams/connected/editorial--it-investment-models-narrow-light.svg",
+    "width": 320,
+    "height": 1841,
+    "wideSrc": "/diagrams/connected/editorial--it-investment-models-narrow-light.svg",
+    "wideWidth": 320,
+    "wideHeight": 1841
+  },
+  "/diagrams/editorial/it-investment-models-wide-dark.svg": {
+    "src": "/diagrams/connected/editorial--it-investment-models-narrow-dark.svg",
+    "width": 320,
+    "height": 1841,
+    "wideSrc": "/diagrams/connected/editorial--it-investment-models-wide-dark.svg",
+    "wideWidth": 640,
+    "wideHeight": 1817
+  },
+  "/diagrams/editorial/it-investment-models-wide-light.svg": {
+    "src": "/diagrams/connected/editorial--it-investment-models-narrow-light.svg",
+    "width": 320,
+    "height": 1841,
+    "wideSrc": "/diagrams/connected/editorial--it-investment-models-wide-light.svg",
+    "wideWidth": 640,
+    "wideHeight": 1817
   }
 }

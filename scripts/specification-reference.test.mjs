@@ -63,6 +63,10 @@ test("the review workflow is a static accessible diagram and retains human decis
  const text=manuscript(),component=fs.readFileSync("src/components/SpecificationReviewFlow.astro","utf8");
  assert(text.includes('<div data-specification-workflow></div>'));
  assert(!/```[^\n]*\nWord仕様書/.test(text));
- for(const phrase of ['<svg','<title','<desc','aria-labelledby','AI｜調査・候補の提示','人間｜確認・判断・最終修正','配色']) {if(phrase!=='配色')assert(component.includes(phrase));}
- assert(component.includes('[data-theme="dark"]'));assert(!component.includes('<script'));
+ assert(component.includes('diagram-light') || component.includes('diagram-'));assert(component.includes('imageDimensions'));assert(!component.includes('<script'));
+ const models=JSON.parse(fs.readFileSync("src/data/flow-connections.json","utf8")),workflow=models.find(m=>m.key==="spec-reference/workflow");
+ for(const phrase of ["コードだけで修正内容を決められるか","人間自身が最終修正","設計意図・業務上の判断を人間が行う"])assert(workflow.nodes.some(n=>n.label.replaceAll("\n","").includes(phrase)));
+ assert.deepEqual(workflow.edges.filter(e=>e.from==="decide").map(e=>e.label),["コードで決定可能","コードだけでは決定不可"]);
+ for(const theme of ["light","dark"])for(const layout of ["wide","narrow"]){const svg=fs.readFileSync(`public/diagrams/connected/spec-reference--workflow-${layout}-${theme}.svg`,"utf8");for(const text of ["<svg","<title","<desc","aria-labelledby","marker-end"])assert(svg.includes(text));}
+
 });
