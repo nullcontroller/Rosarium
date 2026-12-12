@@ -3,16 +3,41 @@ import path from "node:path";
 import assert from "node:assert/strict";
 import {load} from "cheerio";
 import {domainLabels,domainResponsibilities} from "../src/data/knowledge-domains.mjs";
+import YAML from 'yaml';
+import {compatibilityFor} from '../src/data/compatibility-urls.mjs';
+import {essayCategories,essayCategoryFor,essayCategoryPath} from '../src/data/essay-categories.mjs';
+import {compareCreationDate} from '../src/lib/creation-date.mjs';
 const root=process.argv[2]||"dist";
 const walk=d=>fs.readdirSync(d,{withFileTypes:true}).flatMap(e=>e.isDirectory()?walk(path.join(d,e.name)):[path.join(d,e.name)]);
 const $=load(fs.readFileSync(path.join(root,"sitemap/index.html"),"utf8"));
 const guide=$("[data-architecture-guide]");assert.equal(guide.length,1);
 const expected=["/","/about/","/career/","/cases/","/projects/","/essays/","/obsolete/"];
 const links=guide.find("a[href]").map((_,el)=>$(el).attr("href")).get();
-assert.deepEqual(links,expected,"Portfolio sitemap must follow the shared navigation hierarchy");
-assert.equal(new Set(links).size,links.length,"Duplicate sitemap destination");
+const sections=guide.find('[data-sitemap-section]');
+assert.deepEqual(sections.map((_,el)=>$(el).attr('data-sitemap-section')).get(),['about','career','cases','projects','essays/strategy-and-design','essays/work-and-ai','garden-notes','obsolete']);
+const itemLinks=sections.find('ul a[href]').map((_,el)=>$(el).attr('href')).get();
+assert.equal(new Set(itemLinks).size,itemLinks.length,'No duplicated catalogue entries');
+for(const section of sections.toArray()) {
+ const group=$(section),count=group.find('li').length;
+ assert(group.find('h2').text().includes(`（${count}件）`),'Section count matches rendered links');
+ assert.equal(group.find('time,.content-summary,details').length,0,'Compact catalogue, without dates or summaries');
+}
+assert.equal(guide.find('[data-sitemap-section="garden-notes"] li').length,1);
+assert.equal($('[data-toc],.toc').length,0,'No dedicated sitemap table of contents');
 assert.equal(guide.find("details,button,[data-sitemap-expand],[data-sitemap-collapse]").length,0,"No new catalogue UI");
 assert.equal(guide.find('a[href="/reference/"],a[href="/retired/"],a[href="/ai/"]').length,0,"Abolished indexes must not return");
+const sourceEntries=walk('src/content').filter(file=>file.endsWith('.md')).map(file=>({id:path.relative('src/content',file).replaceAll('\\','/').replace(/\.md$/,''),data:YAML.parse(fs.readFileSync(file,'utf8').match(/^---\r?\n([\s\S]*?)\r?\n---/)[1])}));
+const covers=sourceEntries.filter(entry=>entry.data.status!=='draft'&&entry.data.public!==false&&entry.data.lifecycle!=='retired'&&!compatibilityFor(entry.id)&&(!entry.data.series||entry.data.order===0)).sort(compareCreationDate);
+const cases=covers.filter(entry=>entry.id.startsWith('cases/')&&!entry.id.startsWith('cases/asset-management-app-a-architecture'));
+const groups=[['cases',cases.filter(entry=>(entry.data.lifecycle??'active')==='active')],['projects',covers.filter(entry=>entry.id.startsWith('cases/asset-management-app-a-architecture'))],...essayCategories.map(category=>[essayCategoryPath(category),covers.filter(entry=>essayCategoryFor(entry)?.slug===category.slug)]),['obsolete',cases.filter(entry=>entry.data.lifecycle==='obsolete')]];
+for(const [key,entries] of groups){
+ const actual=guide.find(`[data-sitemap-section="${key}"] li a`);
+ assert.deepEqual(actual.map((_,a)=>$(a).attr('href')).get(),entries.map(entry=>'/'+entry.id+'/'),key+': all public covers, in creation-date order');
+ assert.deepEqual(actual.map((_,a)=>$(a).text().trim()).get(),entries.map(entry=>entry.data.title),key+': full formal titles');
+}
+const listed=groups.flatMap(([,entries])=>entries.map(entry=>entry.id));
+assert.equal(new Set(listed).size,listed.length,'Every article belongs to one catalogue group');
+assert.deepEqual([...listed].sort(),covers.filter(entry=>entry.id.startsWith('cases/')||essayCategoryFor(entry)).map(entry=>entry.id).sort(),'No public case or essay cover omitted');
 for(const file of walk(root).filter(f=>f.endsWith(".html"))){
  const page=load(fs.readFileSync(file,"utf8"));if(!page("main").length)continue;
  assert.equal(page('header a[href="/sitemap/"]').length,0,file);
