@@ -26,7 +26,7 @@ for (const location of locations) {
   assert.ok(fs.existsSync(file), `Sitemap route has no HTML: ${route || "/"}`);
   const $ = load(fs.readFileSync(file, "utf8"));
   assert.equal($(".header-secondary").length, 0, `Redundant header history navigation: ${route || "/"}`);
-  if (!route) for (const surface of ['.sidebar nav']) assert.equal($(`${surface} a[href="/garden-notes/"]`).length, 1, "Garden Notes history must remain reachable from the shared Home navigation");
+  if (!route) assert.equal($('[aria-labelledby="home-garden-notes"] a[href="/garden-notes/"]').length, 1, "Garden Notes history remains reachable from the Home updates frame");
   const lastUpdated = $('meta[name="last-updated"]').attr("content") ?? "";
   const visibleLastUpdated =
     $(".site-last-updated time, .document-header .content-last-updated time, .book-introduction-metadata .content-last-updated time")

@@ -3,8 +3,11 @@ import { getCollection } from "astro:content";
 import Site from "../layouts/Site.astro";
 import PageHeader from "../components/PageHeader.astro";
 import ContentLink from "../components/ContentLink.astro";
+import GrowthEntry from "../components/GrowthEntry.astro";
+import { recentGrowth } from "../data/recent-growth";
 import { publishedEntry } from "../lib/site";
 const all = await getCollection("pages", publishedEntry);
+const latestGrowth = [...recentGrowth].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 3);
 const summary = "立林裕太朗の考えと実践を紹介する技術ポートフォリオです。要件整理、既存システムの調査・改善、AIの業務適用と品質保証に取り組んできました。";
 const representatives = ["cases/customer-support-ai-dx", "cases/asset-management-app-a-architecture", "essays/it-strategy-and-not-building"].flatMap(id => all.filter(entry => entry.id === id && entry.data.lifecycle === "active"));
 ---
@@ -28,9 +31,16 @@ const representatives = ["cases/customer-support-ai-dx", "cases/asset-management
     </div>
     <p>経歴・資格・専門性と今後の志向は<a href="/career/">著者について</a>で紹介します。</p>
   </section>
-  <section aria-labelledby="home-evidence">
+  <div class="home-evidence-layout">
+  <section class="information-panel" aria-labelledby="home-evidence">
     <h2 id="home-evidence">代表的な実践と設計判断</h2>
     <div class="document-list">{representatives.map(entry => <ContentLink entry={entry} heading="h3" />)}</div>
   </section>
+  <section class="information-panel" aria-labelledby="home-garden-notes">
+    <h2 id="home-garden-notes">Garden Notes</h2>
+    <div class="growth-list">{latestGrowth.map(entry => <GrowthEntry entry={entry} compact />)}</div>
+    <p><a href="/garden-notes/">全履歴を見る</a></p>
+  </section>
+  </div>
   <p><a class="sitemap-entry" href="/sitemap/">サイトマップ</a></p>
 </Site>

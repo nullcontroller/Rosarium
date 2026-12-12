@@ -23,7 +23,7 @@ import { isDraftPreview } from "../lib/draft-preview.mjs";
 import { archiveTitle, archiveLifecycles, getArchiveGroup } from "../lib/archive";
 import { dxCategories } from "../lib/dx";
 const headerNavigation = navigation.flat().filter(item => item.path !== "obsolete");
-const mobileHeaderRows = [["", "about"], ["essays", "cases", "projects"], ["career", "garden-notes"]].map(paths => paths.map(path => {
+const mobileHeaderRows = [["", "about"], ["essays", "cases", "projects"], ["career"]].map(paths => paths.map(path => {
   const item = headerNavigation.find(item => item.path === path);
   if (!item) throw new Error(`Missing header destination: ${path}`);
   return item;

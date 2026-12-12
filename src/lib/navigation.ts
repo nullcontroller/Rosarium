@@ -72,7 +72,6 @@ export const navigationGroups: readonly { id: string; label: string; items: read
     {path:"projects",title:"個人開発",summary:"要求分析から開発・運用まで",icon:iconForPath("cases")},
   ] },
   { id: "thoughts", label: "思想", items: [{path:"essays",title:"論考",summary:"IT戦略・業務改革・設計思想",icon:iconForPath("essays")}] },
-  { id: "records", label: "記録", items: [{path:"garden-notes",title:"Garden Notes",summary:"主要な公開変更履歴",icon:iconForPath("updates")}] },
   { id: "history", label: "過去の実績", items: [{path:"obsolete",title:"Obsolete",summary:"過去の技術環境での実践経験",icon:iconForPath("obsolete")}] },
 ];
 export const navigation: readonly (readonly NavigationItem[])[] = navigationGroups.map(group => group.items);

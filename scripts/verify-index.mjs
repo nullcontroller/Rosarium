@@ -1,3 +1,4 @@
+import { recentGrowth, growthChangeText } from "../src/data/recent-growth.ts";
 import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
@@ -72,7 +73,7 @@ assert.equal(page('obsolete')('section[aria-labelledby="obsolete-cases"]').attr(
 const essays=page('essays');
 assert.equal(essays('main [data-content-id]').length,0,'Essay entrance contains category links only');
 for(const category of essayCategories)assert.equal(essays(`main a[href="/${essayCategoryPath(category)}/"]`).length,1);
-assert.equal(page('')('main .growth-entry').length,0,'Home must not contain full history');
+assert.equal(page('')('main .growth-entry:not([data-growth-compact="true"])').length,0,'Home must not contain full history');
 assert.equal(page('')('main [data-content-id]').length,3,'Home limits representative content');
 assert.equal(page('')('main [data-content-id][data-lifecycle="obsolete"]').length,0,'Home representatives must be current');
 assert(!fs.existsSync(path.join(root,'cases/design-studies/index.html')),'Abolished virtual index remains');
@@ -83,7 +84,7 @@ console.log(`Portfolio acceptance: ${sources.length} retained sources, role inde
 const destinations=['','cases','projects','essays','career','obsolete','about','garden-notes'];
 for(const id of destinations){
  const $=page(id);
- for(const destination of destinations){
+ for(const destination of destinations.filter(destination=>destination!=="garden-notes")){
   const href=destination?`/${destination}/`:'/';
   assert($(`.sidebar a[href="${href}"]`).length, `${id}: missing sidebar destination ${href}`);
   assert($(`.sidebar a[href="${href}"]`).length, `${id}: missing mobile destination ${href}`);
@@ -93,9 +94,9 @@ assert.equal(page('career')('h1').text(),'著者について');
 assert.equal(page('')('main #home-destinations, main nav[aria-labelledby="home-destinations"]').length,0,'Home must reuse shared navigation instead of duplicating a menu below the content');
 for(const id of ['何をする人か','技術的バックグラウンド'])assert.equal(page('career')(`[id="${id}"]`).length,1,`Preserved Career anchor ${id}`);
 
-const groupIds=['rosarium','profile','works','thoughts','records','history'];
-const groupLinks=[['/','/about/'],['/career/'],['/cases/','/projects/'],['/essays/'],['/garden-notes/'],['/obsolete/']];
-const groupLabels=['Rosarium','プロフィール','実績','思想','記録','過去の実績'];
+const groupIds=['rosarium','profile','works','thoughts','history'];
+const groupLinks=[['/','/about/'],['/career/'],['/cases/','/projects/'],['/essays/'],['/obsolete/']];
+const groupLabels=['Rosarium','プロフィール','実績','思想','過去の実績'];
 for(const id of destinations){const $=page(id);for(const surface of ['.sidebar nav']){
  const groups=$(`${surface} > .nav-group`);assert.deepEqual(groups.map((_,el)=>$(el).attr('data-nav-group')).get(),groupIds,`${id}: navigation hierarchy`);
  groups.each((index,el)=>assert.deepEqual($(el).find('a').map((_,link)=>$(link).attr('href')).get(),groupLinks[index],`${id}: grouped destinations`));
@@ -108,3 +109,17 @@ assert.equal(page('')('meta[http-equiv="refresh"]').length,0,'Home remains the d
 
 for(const id of destinations){const $=page(id);assert.equal($('.global-frame > .sidebar').length,1,id);assert.equal($('.global-frame > .content-frame > main').length,1,id);assert.equal($('[data-mobile-navigation]').length,0,'Top-expanding menu must not return');}
 for(const id of ['home-thoughts','home-capabilities','home-aspirations']){const $=page('');assert.equal($(`section.information-panel[aria-labelledby="${id}"]`).length,1,'Each portfolio question has its own frame');}
+
+const home = page('');
+const notes = home('[aria-labelledby="home-garden-notes"]');
+assert.equal(notes.length, 1, 'Home Garden Notes frame');
+assert.equal(notes.find('a[href="/garden-notes/"]').text(), '全履歴を見る');
+const latest = [...recentGrowth].sort((a,b)=>b.date.localeCompare(a.date)).slice(0,3);
+const preview = notes.find('[data-growth-entry]');
+assert.equal(preview.length, 3, 'Show exactly three official records');
+preview.each((i, el) => {
+ assert.equal(home(el).find('time').attr('datetime'), latest[i].date);
+ assert.equal(home(el).find('h3').text(), latest[i].title);
+ assert.equal(home(el).find('p.content-summary').text(), latest[i].summaryChanges?.[0] ?? growthChangeText(latest[i].changes[0]));
+ assert.equal(home(el).find('details').length, 0, 'Keep Home summaries compact');
+});

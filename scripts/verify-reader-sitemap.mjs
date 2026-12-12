@@ -7,7 +7,7 @@ const root=process.argv[2]||"dist";
 const walk=d=>fs.readdirSync(d,{withFileTypes:true}).flatMap(e=>e.isDirectory()?walk(path.join(d,e.name)):[path.join(d,e.name)]);
 const $=load(fs.readFileSync(path.join(root,"sitemap/index.html"),"utf8"));
 const guide=$("[data-architecture-guide]");assert.equal(guide.length,1);
-const expected=["/","/about/","/career/","/cases/","/projects/","/essays/","/garden-notes/","/obsolete/"];
+const expected=["/","/about/","/career/","/cases/","/projects/","/essays/","/obsolete/"];
 const links=guide.find("a[href]").map((_,el)=>$(el).attr("href")).get();
 assert.deepEqual(links,expected,"Portfolio sitemap must follow the shared navigation hierarchy");
 assert.equal(new Set(links).size,links.length,"Duplicate sitemap destination");
@@ -16,6 +16,7 @@ assert.equal(guide.find('a[href="/reference/"],a[href="/retired/"],a[href="/ai/"
 for(const file of walk(root).filter(f=>f.endsWith(".html"))){
  const page=load(fs.readFileSync(file,"utf8"));if(!page("main").length)continue;
  assert.equal(page('header a[href="/sitemap/"]').length,0,file);
+ assert.equal(page('header a[href="/garden-notes/"], .sidebar a[href="/garden-notes/"], .sidebar [data-nav-group="records"]').length,0,file);
  assert.equal(page('footer a[href="/sitemap/"]').length,0,file);
  assert.equal(page('.sidebar a[href="/sitemap/"]').length,0,file);
  const homePage = file === path.join(root, 'index.html');
@@ -26,7 +27,7 @@ for(const file of walk(root).filter(f=>f.endsWith(".html"))){
  assert.equal(page('footer a[href="https://policies.google.com/technologies/partner-sites?hl=ja"]').length,1,file);
  assert.equal(page('.header-primary-group a[href="/sitemap/"]').length,0,file);
  const mobileRows = page('.header-primary-mobile > .header-primary-row');
- assert.deepEqual(mobileRows.map((_,row)=>[page(row).find('a').map((_,a)=>page(a).attr('href')).get()]).get(), [['/','/about/'],['/essays/','/cases/','/projects/'],['/career/','/garden-notes/']],file+': explicit mobile rows');
+ assert.deepEqual(mobileRows.map((_,row)=>[page(row).find('a').map((_,a)=>page(a).attr('href')).get()]).get(), [['/','/about/'],['/essays/','/cases/','/projects/'],['/career/']],file+': explicit mobile rows');
  for(const row of mobileRows.toArray()) for(const a of page(row).find('a').toArray()) {
   const desktop = page('.header-primary-group > a').toArray().find(link=>page(link).attr('href')===page(a).attr('href'));
   assert(desktop,file); assert.equal(page(a).text(),page(desktop).text(),file); assert.equal(page(a).attr('aria-current'),page(desktop).attr('aria-current'),file);
