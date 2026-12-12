@@ -1,6 +1,6 @@
 {
   "source": "Author-supplied official Rosarium rose icon, 2026-12-11",
-  "processing": "Author original and transparent source preserved; author-requested full-bleed image edit fills exterior white corners with deep rose-purple; browser/header icons use opaque full-bleed artwork; OGP bytes preserved; public PNG filenames use 12 SHA-256 characters; ICO preserves favicon PNG pixels.",
+  "processing": "Browser favicons use the author-supplied circular artwork with original transparency; only resolution and format are converted. Header, Apple Touch Icon and OGP assets are unchanged. PNG URLs contain SHA-256 prefixes; explicit ICO URL uses its SHA-256 prefix as a cache version.",
   "files": [
     {
       "path": "brand/site-icon-source.png",
@@ -16,11 +16,6 @@
       "path": "public/icons/brand-mark-96.67763db0f4ed.png",
       "sha256": "67763db0f4ed7745dab4da32d06acc863da403b5c159d5c3b6beaa5fe4162aaf",
       "bytes": 23432
-    },
-    {
-      "path": "public/icons/favicon-32x32.cd9e7b3bd311.png",
-      "sha256": "cd9e7b3bd3111995f59e4fe8d90cea3ebde7cbabe491e5dc6dc97b955611665d",
-      "bytes": 3320
     },
     {
       "path": "public/icons/apple-touch-icon.f61351712071.png",
@@ -43,14 +38,34 @@
       "bytes": 163566
     },
     {
-      "path": "public/favicon.ico",
-      "sha256": "06cb39da4b3d2338b67f8cc4ad4f209a9f0f352e9a4cea4b43a9a30325df287a",
-      "bytes": 4286
-    },
-    {
       "path": "brand/site-icon-fullbleed.png",
       "sha256": "59fdd59322726701cbc1276c3d6b35743256fc0abecd5cad0391b74d640fd20e",
       "bytes": 2224203
+    },
+    {
+      "path": "brand/favicon-circle-source.png",
+      "sha256": "287edc0cd2d69bcbc738f5309af40027e8a49836d61e8b7507916f3f176666db",
+      "bytes": 1892098
+    },
+    {
+      "path": "public/icons/favicon-32x32.ea9162bfea80.png",
+      "sha256": "ea9162bfea80901871775422624b914468a8f35559254d0e0aa26cfa97127b45",
+      "bytes": 2450
+    },
+    {
+      "path": "public/icons/favicon-96.0fbef0aaaac6.png",
+      "sha256": "0fbef0aaaac685ef8b3cf0db91c6e47232970b2bf852b33cee651b2c99571573",
+      "bytes": 15959
+    },
+    {
+      "path": "public/icons/favicon-512.8d86f5a919b5.png",
+      "sha256": "8d86f5a919b5093e7e0deca9350a3969b100a1c8bc1403a7ab42f67e771560fb",
+      "bytes": 342924
+    },
+    {
+      "path": "public/favicon.ico",
+      "sha256": "d4780fa8dffeb572274963a9492a35ca22eadbc82a7a6fb455beb4c7be5fcd95",
+      "bytes": 4286
     }
   ]
 }

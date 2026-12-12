@@ -151,3 +151,8 @@ foreach ($old in $previousPublicFiles) {
 }
 $provenance.files = $records
 $provenance | ConvertTo-Json -Depth 5 | Set-Content -LiteralPath $provenancePath -Encoding utf8
+
+# Preserve the independently approved browser favicon artwork.
+if (Test-Path -LiteralPath (Join-Path $brandDir "favicon-circle-source.png")) {
+  & (Join-Path $PSScriptRoot "generate-favicon.ps1")
+}
