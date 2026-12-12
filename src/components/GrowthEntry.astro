@@ -43,18 +43,18 @@ const publicationLinks = compact ? articleLinks.filter(link => !titleLinks.has(l
       </span>
       <span>{entry.category}</span>
     </p>
-    {!entry.topics && <h3 class="content-title">{entry.title}</h3>}
-    {entry.topics && <ul class="growth-topics" role="list" data-growth-topics>
+    {(!entry.topics || compact) && <h3 class="content-title">{entry.title}</h3>}
+    {entry.topics && !compact && <ul class="growth-topics" role="list" data-growth-topics>
       {entry.topics.map(topic => <li data-growth-topic>
         <h3 class="content-title">{topic.links?.length === 1 && (!compact || topic.links[0].path !== "") ? <a href={url(topic.links[0].path)}>{topic.title}</a> : topic.title}</h3>
         {topic.links && topic.links.length > 1 && <p class="growth-topic-links">{topic.links.map(link => <a href={url(link.path)}>{link.title}</a>)}</p>}
         {compact ? <p class="content-summary">{topic.summary}</p> : (topic.details?.length ? <ul class="content-summary">{topic.details.map(text => <li>{text}</li>)}</ul> : <p class="content-summary">{topic.summary}</p>)}
       </li>)}
     </ul>}
-    <ul class="growth-changes content-summary" role="list" hidden={!!entry.topics}>
+    {compact ? <p class="content-summary">{entry.summaryChanges?.[0] ?? growthChangeText(entry.changes[0])}</p> : <ul class="growth-changes content-summary" role="list" hidden={!!entry.topics}>
       {!entry.topics && summaries.map(text => <li>{text}</li>)}
-    </ul>
-    {publicationLinks.length > 0 && <details class="growth-details" data-pagefind-ignore>
+    </ul>}
+    {!compact && publicationLinks.length > 0 && <details class="growth-details" data-pagefind-ignore>
       <summary>新規公開</summary>
       <ul class="growth-publications" data-growth-publications>{publicationLinks.map(({href,title}) => <li><a href={href}>{title}</a></li>)}</ul>
     </details>}
