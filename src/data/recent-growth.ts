@@ -63,6 +63,17 @@ const informationArchitectureChanges = [
 ];
 const curatedRecentGrowth = [
   {
+    date: "2026-12-13",
+    type: "revised",
+    title: "ホーム画面用の薔薇アイコンの表示を改善",
+    category: "Rosarium",
+    icon: "updates",
+    changes: [
+      "ブランドアイコンを新しい薔薇の画像へ統一し、Androidのホーム画面で白い背景を付けずに表示できるよう、ブラウザ表示を維持する最小限のアイコン情報を追加しました。",
+      "Service Workerやオフライン機能は追加せず、通常のブラウザ閲覧を維持しています。",
+    ],
+  },
+  {
     date: "2026-12-12",
     type: "revised",
     title: "ポートフォリオの閲覧構成を統一し、論考3本を再公開",
