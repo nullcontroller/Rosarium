@@ -144,7 +144,7 @@ const bookNavigation = series.length
           {d.summary}
         </p>
       )}
-      <p class="meta">
+      <p class="meta" data-article-dates>
         <span hidden data-pagefind-meta="status">公開</span>
         {publicationState && <span hidden={publicationState === "公開"}>状態：{publicationState}</span>}
         <ContentHistory createdAt={d.created_at} lastUpdated={d.last_updated} />

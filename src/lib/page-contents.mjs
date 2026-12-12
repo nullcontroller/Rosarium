@@ -101,7 +101,7 @@ export function pageOpening(html, headings = [], bookNavigation, { expanded = fa
   const introduction = $('[data-book-introduction]').first();
   if (introduction.length) {
     const metadata = $('<div class="book-introduction-metadata"></div>');
-    $('.document-header > .meta, .document-header > .tags, .document-header > .content-purpose, .series-position-inline').appendTo(metadata);
+    $('.document-header > .meta:not([data-article-dates]), .document-header > .tags, .document-header > .content-purpose, .series-position-inline').appendTo(metadata);
     introduction.after(metadata);
   }
   const opening = introduction.length ? introduction : $('.page-heading,.document-header,.hero,.document-title-row').first();

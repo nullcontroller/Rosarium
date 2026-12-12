@@ -171,3 +171,12 @@ test("month contents expose real links initially and skip nonexistent or empty t
  assert.equal($('[id="day"]').length,1);
  assert.equal(load(pageOpening('<h1>Short</h1>',[{depth:2,slug:'missing',text:'Missing'}]).html)('details').length,0);
 });
+
+test('Book creation and update dates remain directly below the title without duplicate metadata',()=>{
+ const original='<article><header class="document-header"><h1>Book</h1><p class="meta" data-article-dates><span class="content-created-at">Created</span><span class="content-last-updated">Updated</span></p><p class="tags">AI</p></header><div class="prose" data-book-introduction><p>Pitch</p></div></article>';
+ const $=load(pageOpening(original,[],{chapterCount:1,items:[{href:'/book/one/',title:'01. One'}]}).html);
+ assert.equal($('.document-header [data-article-dates]').length,1);
+ assert.equal($('.book-introduction-metadata [data-article-dates]').length,0);
+ assert.equal($('.content-created-at').length,1);assert.equal($('.content-last-updated').length,1);
+ assert.equal($('.book-introduction-metadata .tags').length,1);
+});
