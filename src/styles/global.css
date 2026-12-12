@@ -2618,7 +2618,6 @@ body .shell.global-frame { --left-rail-width:clamp(18.75rem,20vw,20rem); display
 .content-frame { display:grid; grid-template-columns:minmax(0,1fr); column-gap:var(--frame-gap); align-items:start; background:var(--surface); }
 .content-frame > main { width:100%; max-width:none; margin:0; padding:clamp(.65rem,2vw,2rem); background:transparent; }
 .reading-page .content-frame > main, .home-page .content-frame > main { background:transparent; }
-.reading-page .prose { max-width:56rem; margin-inline:auto; }
 .document-list > .information-panel { margin:0; }
 .document-list > .information-panel h3 { margin:0 0 .75rem; font-size: var(--text-card); }
 @media (max-width:1199px) {
@@ -2685,7 +2684,7 @@ body:not(.reading-page) .career-case > :is(h2,h3,h4),
 .content-frame [data-case-contents] > h2 { text-align:center; }
 .reading-page .content-frame :is(h1,h2,h3,h4,h5,h6),
 .content-title { text-align:left; }
-.reading-page .content-frame [data-case-contents] > h2 { text-align:center; }
+.reading-page .content-frame :is(.information-panel,.career-case) > :is(h2,h3,h4) { text-align:center; }
 [data-case-contents="chapters"] > ol { list-style:none; padding-inline-start:1.25rem; }
 
 /* Home reuses the shared panels; only their arrangement changes. */
