@@ -27,7 +27,7 @@ for(const file of walk(root).filter(f=>f.endsWith(".html"))){
  assert.equal(page('footer a[href="https://policies.google.com/technologies/partner-sites?hl=ja"]').length,1,file);
  assert.equal(page('.header-primary-group a[href="/sitemap/"]').length,0,file);
  const mobileRows = page('.header-primary-mobile > .header-primary-row');
- assert.deepEqual(mobileRows.map((_,row)=>[page(row).find('a').map((_,a)=>page(a).attr('href')).get()]).get(), [['/','/about/'],['/essays/','/cases/','/projects/'],['/career/']],file+': explicit mobile rows');
+ assert.deepEqual(mobileRows.map((_,row)=>[page(row).find('a').map((_,a)=>page(a).attr('href')).get()]).get(), [['/','/about/','/career/'],['/essays/','/cases/','/projects/']],file+': explicit mobile rows');
  for(const row of mobileRows.toArray()) for(const a of page(row).find('a').toArray()) {
   const desktop = page('.header-primary-group > a').toArray().find(link=>page(link).attr('href')===page(a).attr('href'));
   assert(desktop,file); assert.equal(page(a).text(),page(desktop).text(),file); assert.equal(page(a).attr('aria-current'),page(desktop).attr('aria-current'),file);
