@@ -4,6 +4,7 @@ import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import { createHash } from "node:crypto";
+import { inflateSync } from "node:zlib";
 
 const pngSize = (buffer) => [buffer.readUInt32BE(16), buffer.readUInt32BE(20)];
 
@@ -56,7 +57,41 @@ test("circular favicon retains transparent corners, visible rose and independent
   assert(ico[4158] & 128, "legacy transparency mask preserves exterior corner");
   assert.equal(brandAsset("favicon.ico"), `favicon.ico?v=${createHash("sha256").update(ico).digest("hex").slice(0, 12)}`);
   const before = JSON.parse((await import("node:child_process")).execFileSync("git", ["show", "b4dbff27:brand/icon-provenance.json"], {encoding:"utf8"}));
-  for (const record of before.files.filter(r => /brand-mark-96|apple-touch-icon|public\/og\//.test(r.path))) {
+  for (const record of before.files.filter(r => /brand-mark-96|public\/og\//.test(r.path))) {
     assert.equal(createHash("sha256").update(await readFile(record.path)).digest("hex"), record.sha256, record.path);
+  }
+});
+
+
+// Decode the generated RGBA PNGs to verify actual transparency, not filenames.
+function rgbaPixels(png) {
+  assert.equal(png[24], 8);
+  assert.equal(png[25], 6);
+  const [width, height] = pngSize(png), chunks = [];
+  for (let offset = 8; offset < png.length;) {
+    const length = png.readUInt32BE(offset);
+    if (png.toString("ascii", offset + 4, offset + 8) === "IDAT") chunks.push(png.subarray(offset + 8, offset + 8 + length));
+    offset += length + 12;
+  }
+  const raw = inflateSync(Buffer.concat(chunks)), stride = width * 4, pixels = Buffer.alloc(stride * height);
+  const paeth = (a,b,c) => { const p=a+b-c, pa=Math.abs(p-a), pb=Math.abs(p-b), pc=Math.abs(p-c); return pa<=pb && pa<=pc?a:pb<=pc?b:c; };
+  for (let y=0; y<height; y++) {
+    const filter=raw[y*(stride+1)];
+    assert(filter<=4);
+    for (let x=0; x<stride; x++) {
+      const i=y*stride+x, a=x>=4?pixels[i-4]:0, b=y?pixels[i-stride]:0, c=y && x>=4?pixels[i-stride-4]:0;
+      const predictor=[0,a,b,Math.floor((a+b)/2),paeth(a,b,c)][filter];
+      pixels[i]=(raw[y*(stride+1)+x+1]+predictor)&255;
+    }
+  }
+  return {width,height,pixels};
+}
+
+test("every browser and home-screen icon uses circular artwork with transparent exterior", async () => {
+  for (const name of ["favicon-32x32.png", "favicon-96.png", "favicon-512.png", "apple-touch-icon.png"]) {
+    const {width,height,pixels}=rgbaPixels(await readFile("public/"+brandAsset("icons/"+name)));
+    const alpha=(x,y)=>pixels[(y*width+x)*4+3];
+    for (const [x,y] of [[0,0],[width-1,0],[0,height-1],[width-1,height-1]]) assert.equal(alpha(x,y),0,name);
+    assert(alpha(Math.floor(width/2),Math.floor(height/2))>240,name);
   }
 });

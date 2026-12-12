@@ -4,8 +4,8 @@ $root = Split-Path -Parent $PSScriptRoot
 $sourcePath = Join-Path $root 'brand/favicon-circle-source.png'
 $provenancePath = Join-Path $root 'brand/icon-provenance.json'
 $provenance = Get-Content -LiteralPath $provenancePath -Raw | ConvertFrom-Json
-$old = @($provenance.files | Where-Object { $_.path -match '^public/icons/favicon-' })
-$records = @($provenance.files | Where-Object { $_.path -notmatch '^public/icons/favicon-|^public/favicon.ico$|^brand/favicon-circle-source.png$' })
+$old = @($provenance.files | Where-Object { $_.path -match '^public/icons/(favicon-|apple-touch-icon\.)' })
+$records = @($provenance.files | Where-Object { $_.path -notmatch '^public/icons/(favicon-|apple-touch-icon\.)|^public/favicon.ico$|^brand/favicon-circle-source.png$' })
 function Add-Record([string]$relative) {
   $path = Join-Path $root $relative
   [pscustomobject]@{ path = $relative; sha256 = (Get-FileHash -LiteralPath $path -Algorithm SHA256).Hash.ToLowerInvariant(); bytes = (Get-Item -LiteralPath $path).Length }
@@ -13,7 +13,7 @@ function Add-Record([string]$relative) {
 $records += Add-Record 'brand/favicon-circle-source.png'
 $source = [System.Drawing.Image]::FromFile($sourcePath)
 try {
-  foreach ($size in @(32, 96, 512)) {
+  foreach ($size in @(32, 96, 180, 512)) {
     $bitmap = [System.Drawing.Bitmap]::new($size, $size, [System.Drawing.Imaging.PixelFormat]::Format32bppArgb)
     $graphics = [System.Drawing.Graphics]::FromImage($bitmap)
     try {
@@ -28,7 +28,7 @@ try {
         $bytes = $stream.ToArray()
       } finally { $stream.Dispose() }
       $hash = [System.Convert]::ToHexString([System.Security.Cryptography.SHA256]::HashData($bytes)).ToLowerInvariant()
-      $name = if ($size -eq 32) { 'favicon-32x32' } else { "favicon-$size" }
+      $name = if ($size -eq 32) { 'favicon-32x32' } elseif ($size -eq 180) { 'apple-touch-icon' } else { "favicon-$size" }
       $relative = "public/icons/$name.$($hash.Substring(0, 12)).png"
       [System.IO.File]::WriteAllBytes((Join-Path $root $relative), $bytes)
       $records += Add-Record $relative
@@ -67,10 +67,10 @@ try {
 } finally { $bitmap.Dispose(); $writer.Dispose(); $stream.Dispose() }
 $records += Add-Record 'public/favicon.ico'
 foreach ($record in $old) {
-  if ($record.path -notin $records.path -and $record.path -match '^public/icons/favicon-[a-z0-9.-]+\.png$') {
+  if ($record.path -notin $records.path -and $record.path -match '^public/icons/(favicon-[a-z0-9.-]+|apple-touch-icon\.[a-f0-9]{12})\.png$') {
     Remove-Item -LiteralPath (Join-Path $root $record.path)
   }
 }
-$provenance.processing = 'Browser favicons use the author-supplied circular artwork with original transparency; only resolution and format are converted. Header, Apple Touch Icon and OGP assets are unchanged. PNG URLs contain SHA-256 prefixes; explicit ICO URL uses its SHA-256 prefix as a cache version.'
+$provenance.processing = 'Browser favicons and Apple Touch Icon use the author-supplied circular artwork with original transparency; only resolution and format are converted. Header and OGP assets are unchanged. PNG URLs contain SHA-256 prefixes; explicit ICO URL uses its SHA-256 prefix as a cache version.'
 $provenance.files = $records
 $provenance | ConvertTo-Json -Depth 5 | Set-Content -LiteralPath $provenancePath -Encoding utf8
