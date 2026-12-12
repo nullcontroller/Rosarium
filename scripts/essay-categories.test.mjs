@@ -17,7 +17,7 @@ test('all retained essay entrances belong to exactly one reading purpose; chapte
 test('essay categories and Obsolete have real breadcrumb parents without changing article URLs',()=>{
  const labels={essays:'論考',obsolete:'Obsolete',...Object.fromEntries(essayCategories.map(c=>[essayCategoryPath(c),c.title]))};
  const trail=entry=>buildBreadcrumbs({pathname:`/${entry.id}/`,title:entry.data.title,entries:sources,labels,primaryPath:e=>e.data.lifecycle==='obsolete'?'obsolete':'essays',archiveGroup:e=>e.data.lifecycle==='obsolete'?'obsolete-cases':undefined,designStudyIds:[]});
- const article=sources.find(e=>e.id==='essays/ai-operation-management-improvement');
- assert.deepEqual(trail(article).map(x=>x.path),['','essays','essays/work-and-ai','essays/ai-essence',article.id]);
+ const article=sources.find(e=>e.id==='essays/ai-capability-and-organization');
+ assert.deepEqual(trail(article).map(x=>x.path),['','essays','essays/work-and-ai',article.id]);
  const old=sources.find(e=>e.id==='cases/system-understanding');assert.deepEqual(trail(old).map(x=>x.path),['','obsolete',old.id]);
 });
