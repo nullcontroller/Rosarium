@@ -38,7 +38,7 @@ const oldAnchors: Record<string, string> = { customer: "customer", search: "rag"
                   <p class="support-action">{node.label}</p>
                   <p class="support-description">{node.description}</p>
                 </div>
-                {index < panel.nodeIds.length - 1 && <span class="support-connector" aria-hidden="true">↓</span>}
+                {index < panel.nodeIds.length - 1 && <span class="support-connector">{explanation.connections![nodeId + ":" + panel.nodeIds[index + 1]]}<span aria-hidden="true"> ↓</span></span>}
               </li>;
             })}
           </ol>
@@ -58,7 +58,7 @@ const oldAnchors: Record<string, string> = { customer: "customer", search: "rag"
                         <p class="support-action">{node.label}</p>
                         <p class="support-description">{node.description}</p>
                       </div>
-                      {index < branch.nodeIds.length - 1 && <span class="support-connector" aria-hidden="true">↓</span>}
+                      {index < branch.nodeIds.length - 1 && <span class="support-connector">{explanation.connections![nodeId + ":" + branch.nodeIds[index + 1]]}<span aria-hidden="true"> ↓</span></span>}
                     </li>;
                   })}
                 </ol>
@@ -80,11 +80,11 @@ const oldAnchors: Record<string, string> = { customer: "customer", search: "rag"
         <div class="support-step support-question">
           <p class="support-action">{check.question}</p>
           <dl class="support-branches">
-            <div><dt>はい</dt><dd>{check.yes}</dd></div>
-            <div><dt>いいえ</dt><dd>{check.no}</dd></div>
+            <div><dt>{check.yesCondition}</dt><dd>{check.yes}</dd></div>
+            <div><dt>{check.noCondition}</dt><dd>{check.no}</dd></div>
           </dl>
         </div>
-        {index < explanation.checks!.length - 1 && <span class="support-connector" aria-hidden="true">はい ↓</span>}
+        {index < explanation.checks!.length - 1 && <span class="support-connector">{check.yesCondition}<span aria-hidden="true"> ↓</span></span>}
       </li>)}
     </ol>
   )}
