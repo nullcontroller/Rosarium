@@ -2,13 +2,19 @@ import fs from "node:fs";
 import path from "node:path";
 import assert from "node:assert/strict";
 import { load } from "cheerio";
+import { brandAsset } from "../src/lib/brand-assets.mjs";
 const root = process.argv[2] || "dist";
+// Approved exception: icon-only manifest, not an app/worker restoration.
+assert.deepEqual(JSON.parse(fs.readFileSync(path.join(root, "site.webmanifest"), "utf8")), {
+  name: "Rosarium",
+  display: "browser",
+  icons: [{ src: "/" + brandAsset("icons/favicon-512.png"), sizes: "512x512", type: "image/png", purpose: "maskable" }],
+});
 for (const name of [
   "bookmarks.json",
   "bookmarks/index.html",
   "sw.js",
   "sw-staging.js",
-  "site.webmanifest",
   "manifest.webmanifest",
   "icons/icon-192.png",
   "icons/icon-512.png",
@@ -31,11 +37,15 @@ for (const file of walk(root)) {
     const $ = load(fs.readFileSync(file, "utf8"));
     assert.equal(
       $(
-        'link[rel="manifest"],meta[name="apple-mobile-web-app-capable"],meta[name="apple-mobile-web-app-title"],meta[name="application-name"],[data-page-reload],[data-pwa-status]',
+        'meta[name="apple-mobile-web-app-capable"],meta[name="apple-mobile-web-app-title"],meta[name="application-name"],[data-page-reload],[data-pwa-status]',
       ).length,
       0,
       file,
     );
+    if ($('link[rel="icon"]').length) {
+      assert.equal($('link[rel="manifest"]').length, 1, file);
+      assert.equal($('link[rel="manifest"]').attr("href"), "/site.webmanifest", file);
+    }
     for (const script of $("script:not([src])").toArray())
       assert(
         !/serviceWorker\s*\.\s*register\s*\(/.test($(script).text()),
@@ -66,5 +76,5 @@ if (root === "dist-review")
 console.log(
   "Browser-only audit: " +
     pages +
-    " HTML; no app manifest, worker, install/update control or PWA-only icons.",
+    " HTML; browser-only icon manifest, no worker, install/update control or retired PWA assets.",
 );

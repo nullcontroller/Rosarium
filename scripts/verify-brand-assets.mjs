@@ -31,7 +31,7 @@ for (const path of fs.readdirSync("dist", {recursive:true}).filter(p => p.endsWi
   if (!html.includes('rel="icon"')) continue;
   for (const icon of ["icons/apple-touch-icon.png", "favicon.ico", "icons/favicon-32x32.png", "icons/favicon-96.png", "icons/favicon-512.png"])
     assert(html.includes("/" + brandAsset(icon)), `${path}: ${icon}`);
-  assert(!/<link[^>]+rel="manifest"/.test(html), path);
+  assert.equal((html.match(/<link[^>]+rel="manifest"/g) || []).length, 1, path);
   for(const record of obsolete.files.filter(r=>/^public\/(icons|og)\//.test(r.path)))
     assert(!html.includes("/"+record.path.slice(7)),`${path}: obsolete icon ${record.path}`);
 }
