@@ -2689,7 +2689,7 @@ body:not(.reading-page) .career-case > :is(h2,h3,h4),
 /* Home reuses the shared panels; only their arrangement changes. */
 .home-evidence-layout { display:grid; grid-template-columns:minmax(0,1fr); gap:var(--frame-gap); align-items:stretch; margin-block:1.75rem; }
 .home-evidence-layout > .information-panel { margin:0; }
-@media (min-width:1200px) {
+@media (min-width:761px) {
   .home-evidence-layout { grid-template-columns:repeat(2,minmax(0,1fr)); grid-template-rows:auto 1fr auto; row-gap:0; }
   .home-evidence-layout > .information-panel { display:grid; grid-template-rows:subgrid; grid-row:span 3; }
 }
