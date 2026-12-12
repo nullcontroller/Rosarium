@@ -33,7 +33,8 @@ for (const location of locations) {
       .first()
       .attr("datetime") ?? "";
   assert.match(lastUpdated, /^\d{4}-\d{2}-\d{2}$/, `Missing last_updated: ${route || "/"}`);
-  if (!$('meta[name="robots"]').attr("content")?.includes("noindex")) assert.equal(visibleLastUpdated, lastUpdated, `Visible last_updated mismatch: ${route || "/"}`);
+  if (!route) assert.equal(visibleLastUpdated, "", "Home omits the page-level date while retaining metadata");
+  else if (!$('meta[name="robots"]').attr("content")?.includes("noindex")) assert.equal(visibleLastUpdated, lastUpdated, `Visible last_updated mismatch: ${route}`);
 
   const links = new Set();
   $("a[href]").each((_, element) => {

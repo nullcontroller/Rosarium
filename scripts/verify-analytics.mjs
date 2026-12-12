@@ -52,7 +52,7 @@ for (const file of pages) {
   assert(parameters.content_domain);
   if (representativeTypes.has(pagePath)) {
     assert.equal(parameters.content_type, representativeTypes.get(pagePath), `${file}: representative content type`);
-    assert.equal(parameters.page_title, $("h1").first().text().trim(), `${file}: stable content title`);
+    assert.equal(parameters.page_title, pagePath === "/" ? $("title").text() : $("h1").first().text().trim(), `${file}: stable content title (Home retains its brand metadata)`);
     representativeTypes.delete(pagePath);
   }
   if (pagePath === "/essays/rethink-work-before-ai/") {
