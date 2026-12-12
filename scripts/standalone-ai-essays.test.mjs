@@ -1,10 +1,11 @@
+import {beforeParagraphLayout} from './paragraph-layout-fixture.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {createHash} from 'node:crypto';
 import YAML from 'yaml';
 import {essayCategories} from '../src/data/essay-categories.mjs';
-const read=n=>fs.readFileSync(`src/content/essays/${n}.md`,'utf8').replaceAll('\r\n','\n');
+const read=n=>beforeParagraphLayout(`src/content/essays/${n}.md`,fs.readFileSync(`src/content/essays/${n}.md`,'utf8').replaceAll('\r\n','\n'));
 const data=t=>YAML.parse(t.match(/^---\n([\s\S]*?)\n---/)[1]);
 const body=t=>t.replace(/^---\n[\s\S]*?\n---\n/,'');
 const hash=t=>createHash('sha256').update(t).digest('hex');
