@@ -1538,6 +1538,8 @@ blockquote {
   margin-top: 0.2rem;
 }
 .content-entry .content-title {
+  padding-bottom: 0;
+  border-bottom: 0;
   font-family: var(--font-body);
   font-size: var(--text-card);
   line-height: var(--leading-ui);
