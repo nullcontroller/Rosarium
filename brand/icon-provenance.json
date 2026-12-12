@@ -1,71 +1,66 @@
 {
-  "source": "Author-supplied official Rosarium rose icon, 2026-12-11",
-  "processing": "Author-supplied rose artwork is preserved. The 180px touch icon and 512px shortcut candidate are composited on an opaque, edge-to-edge background from --brand-surface; the 32px and 96px favicons and ICO retain their circular transparency. Header and OGP assets are unchanged. PNG URLs contain SHA-256 prefixes; explicit ICO URL uses its SHA-256 prefix as a cache version.",
+  "source": "Author-supplied official Rosarium rose icon (JPEG bytes in a .png attachment), 2026-12-12; original SHA-256 7e8a5c90af375306742b5774997ed455c9aec242898f78b9389efa421c52456f",
+  "processing": "Only edge-connected black exterior pixels in the original are filled with the original purple background RGB(55,0,31). Flower and gold pixels are preserved. All header, PNG favicons, touch icon and ICO derivatives are fully opaque. No border or white canvas is added. Only the existing OGP icon rectangle (865,148,250,250) is replaced; all other OGP pixels are unchanged. PNG URLs use SHA-256 prefixes; ICO URL uses a hash version.",
   "files": [
     {
+      "path": "brand/site-icon-original.jpg",
+      "sha256": "7e8a5c90af375306742b5774997ed455c9aec242898f78b9389efa421c52456f",
+      "bytes": 123343
+    },
+    {
       "path": "brand/site-icon-source.png",
-      "sha256": "eea054ebd561844b1459e5c4a9c03c32daa799de67c49bcefda94d14217c2b51",
-      "bytes": 2818968
-    },
-    {
-      "path": "brand/site-icon-transparent.png",
-      "sha256": "32805f304ac0105a29eb0f05c37fa21137a29871939a262edb559fd959013155",
-      "bytes": 3378515
-    },
-    {
-      "path": "public/icons/brand-mark-96.67763db0f4ed.png",
-      "sha256": "67763db0f4ed7745dab4da32d06acc863da403b5c159d5c3b6beaa5fe4162aaf",
-      "bytes": 23432
-    },
-    {
-      "path": "public/og/site.17e4f658a091.png",
-      "sha256": "17e4f658a0915761e480251cbc425cf3d38757f421e6662e3eea449ccef566fd",
-      "bytes": 163380
-    },
-    {
-      "path": "public/og/career.dbbe1adea91c.png",
-      "sha256": "dbbe1adea91c055d05af5d091ffe0d7f953c425f99de3ba1c72dcc932aa9dc38",
-      "bytes": 162804
-    },
-    {
-      "path": "public/og/ai-design.26645f4ff465.png",
-      "sha256": "26645f4ff465f7baec2c60f98caf9da53afd148de71afb1633fb691d7bc150ee",
-      "bytes": 163566
+      "sha256": "7b94b57fa213f8d239e9418a3221ff1679205a2c71275acafcb96c1ba76d507e",
+      "bytes": 1632109
     },
     {
       "path": "brand/site-icon-fullbleed.png",
-      "sha256": "59fdd59322726701cbc1276c3d6b35743256fc0abecd5cad0391b74d640fd20e",
-      "bytes": 2224203
+      "sha256": "828c4c4d80a483df5b4af2808eb78ab1c226c62cded578a5615e0ffc0af78321",
+      "bytes": 1650120
     },
     {
-      "path": "brand/favicon-circle-source.png",
-      "sha256": "287edc0cd2d69bcbc738f5309af40027e8a49836d61e8b7507916f3f176666db",
-      "bytes": 1892098
+      "path": "public/icons/favicon-32x32.764a63c32c2c.png",
+      "sha256": "764a63c32c2cb0b9736f199982c66d40b892ab4e5fc40170f086dfaa000d43af",
+      "bytes": 2243
     },
     {
-      "path": "public/icons/favicon-32x32.ea9162bfea80.png",
-      "sha256": "ea9162bfea80901871775422624b914468a8f35559254d0e0aa26cfa97127b45",
-      "bytes": 2450
+      "path": "public/icons/favicon-96.9beb98e24a93.png",
+      "sha256": "9beb98e24a937d8396250b90f25094e6339552455c5211c4cf50b6df1713037b",
+      "bytes": 14875
     },
     {
-      "path": "public/icons/favicon-96.0fbef0aaaac6.png",
-      "sha256": "0fbef0aaaac685ef8b3cf0db91c6e47232970b2bf852b33cee651b2c99571573",
-      "bytes": 15959
+      "path": "public/icons/brand-mark-96.9beb98e24a93.png",
+      "sha256": "9beb98e24a937d8396250b90f25094e6339552455c5211c4cf50b6df1713037b",
+      "bytes": 14875
     },
     {
-      "path": "public/icons/apple-touch-icon.19a343ff9ebe.png",
-      "sha256": "19a343ff9ebe073ceed37cf335635c93d0bdb1bddee1a47ecdc6a2300be6ca8c",
-      "bytes": 47374
+      "path": "public/icons/apple-touch-icon.f2000d48cd22.png",
+      "sha256": "f2000d48cd22fd65dfa757a5b15b88baa1b56388bd48531e78fe89b7c49c9b6c",
+      "bytes": 46855
     },
     {
-      "path": "public/icons/favicon-512.b663000f33fc.png",
-      "sha256": "b663000f33fc034331465a58ac53d908c630400fc1f2f28e857ca49132df931b",
-      "bytes": 338885
+      "path": "public/icons/favicon-512.a495202c2b50.png",
+      "sha256": "a495202c2b501f953e3168bf94162441a4741842e2e9c9139b10a82e371d987e",
+      "bytes": 320998
     },
     {
       "path": "public/favicon.ico",
-      "sha256": "d4780fa8dffeb572274963a9492a35ca22eadbc82a7a6fb455beb4c7be5fcd95",
+      "sha256": "8dea14110046172ee2d91bc051fc165436feb1b5b4c26d6000038171a59690d9",
       "bytes": 4286
+    },
+    {
+      "path": "public/og/site.dff6301677fa.png",
+      "sha256": "dff6301677fad23a02ea8802909005296d3b52ca2e2f38b01c7b7fce11e526de",
+      "bytes": 112283
+    },
+    {
+      "path": "public/og/career.a63ae4a358f2.png",
+      "sha256": "a63ae4a358f216200696fd695eb166634b6a8fa2f4579f0194dac4e9255cead6",
+      "bytes": 111726
+    },
+    {
+      "path": "public/og/ai-design.932273db5550.png",
+      "sha256": "932273db5550c41f5f56c81fe3b8e61623be6ed31a602bb21272c9ded74b7834",
+      "bytes": 112478
     }
   ]
 }

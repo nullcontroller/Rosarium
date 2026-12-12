@@ -11,12 +11,13 @@ $brandDir = Join-Path $root "brand"
 $iconDir = Join-Path $root "public/icons"
 $ogDir = Join-Path $root "public/og"
 New-Item -ItemType Directory -Force -Path $brandDir, $iconDir, $ogDir | Out-Null
-$sourceAsset = Join-Path $brandDir "site-icon-source.png"
+$sourceAsset = Join-Path $brandDir "site-icon-original.jpg"
 $resolvedSource = (Resolve-Path -LiteralPath $Source).Path
 if ($resolvedSource -ne $sourceAsset) {
   Copy-Item -LiteralPath $resolvedSource -Destination $sourceAsset -Force
 }
-$renderAsset = $sourceAsset
+$renderAsset = Join-Path $brandDir "site-icon-fullbleed.png"
+& (Join-Path $PSScriptRoot "generate-favicon.ps1")
 if ($TransparentSource) {
   $renderAsset = (Resolve-Path -LiteralPath $TransparentSource).Path
 }
@@ -152,7 +153,5 @@ foreach ($old in $previousPublicFiles) {
 $provenance.files = $records
 $provenance | ConvertTo-Json -Depth 5 | Set-Content -LiteralPath $provenancePath -Encoding utf8
 
-# Preserve the independently approved browser favicon artwork.
-if (Test-Path -LiteralPath (Join-Path $brandDir "favicon-circle-source.png")) {
-  & (Join-Path $PSScriptRoot "generate-favicon.ps1")
-}
+# Keep all browser and header icons on the same approved source.
+& (Join-Path $PSScriptRoot "generate-favicon.ps1")

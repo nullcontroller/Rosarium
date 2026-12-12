@@ -25,11 +25,14 @@ const home = fs.readFileSync("dist/index.html", "utf8");
 for (const path of ["icons/brand-mark-96.png", "icons/favicon-32x32.png", "icons/apple-touch-icon.png", "icons/favicon-96.png", "icons/favicon-512.png", "favicon.ico"])
   assert(home.includes("/" + brandAsset(path)), path);
 assert(!home.includes('/favicon.svg'));
+const obsolete = JSON.parse((await import("node:child_process")).execFileSync("git",["show","5234e410:brand/icon-provenance.json"],{encoding:"utf8"}));
 for (const path of fs.readdirSync("dist", {recursive:true}).filter(p => p.endsWith(".html"))) {
   const html = fs.readFileSync("dist/" + path, "utf8");
   if (!html.includes('rel="icon"')) continue;
   for (const icon of ["icons/apple-touch-icon.png", "favicon.ico", "icons/favicon-32x32.png", "icons/favicon-96.png", "icons/favicon-512.png"])
     assert(html.includes("/" + brandAsset(icon)), `${path}: ${icon}`);
   assert(!/<link[^>]+rel="manifest"/.test(html), path);
+  for(const record of obsolete.files.filter(r=>/^public\/(icons|og)\//.test(r.path)))
+    assert(!html.includes("/"+record.path.slice(7)),`${path}: obsolete icon ${record.path}`);
 }
-console.log("Verified browser favicons and opaque shortcut icon references on every page; header and OGP assets preserved.");
+console.log("Verified browser favicons and opaque shortcut icon references on every page; new header icon and OGP icon replacements verified.");
