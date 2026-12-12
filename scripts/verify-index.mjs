@@ -65,8 +65,7 @@ for(const [role,id,lifecycle] of [['cases','current-cases','active'],['obsolete'
  const cases=page(role);
  const group=cases('section').filter((_,node)=>cases(node).attr('aria-labelledby')===id);
  assert.equal(group.length,1,id);
- if(role==='obsolete')assert(group.hasClass('information-panel'),id);
- else assert(!group.hasClass('information-panel'),'Current cases use individual common card frames, without an enclosing panel');
+ assert(!group.hasClass('information-panel'),'Case collections use individual common card frames, without a nested enclosing panel');
  const cards=group.find('[data-content-id]');assert(cards.length>0,id);
  for(const card of cards.toArray())assert.equal(cases(card).attr('data-lifecycle'),lifecycle,id);
 }
@@ -114,7 +113,7 @@ for(const id of destinations){const $=page(id);for(const surface of ['.sidebar n
  const first=groups.first().find('a').first();assert.equal(first.find('.nav-copy > span').text() || first.text().trim(),'庭');
  assert.equal(groups.last().find('a').attr('href'),'/obsolete/');
 }}
-assert.equal(page('')('h1').text(),'Rosarium');
+assert.equal(page('')('h1').text(),'庭');
 assert.equal(page('')('meta[http-equiv="refresh"]').length,0,'Home remains the default page');
 
 for(const id of destinations){const $=page(id);assert.equal($('.global-frame > .sidebar').length,1,id);assert.equal($('.global-frame > .content-frame > main').length,1,id);assert.equal($('[data-mobile-navigation]').length,0,'Top-expanding menu must not return');}

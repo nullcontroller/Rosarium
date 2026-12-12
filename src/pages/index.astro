@@ -11,8 +11,8 @@ const latestGrowth = [...recentGrowth].sort((a, b) => b.date.localeCompare(a.dat
 const summary = "立林裕太朗の考えと実践を紹介する技術ポートフォリオです。要件整理、既存システムの調査・改善、AIの業務適用と品質保証に取り組んできました。";
 const representatives = ["cases/customer-support-ai-dx", "cases/asset-management-app-a-architecture", "essays/it-strategy-and-not-building"].flatMap(id => all.filter(entry => entry.id === id && entry.data.lifecycle === "active"));
 ---
-<Site title="Home" section="" toc="never" summary={summary}>
-  <PageHeader title="Rosarium" summary={summary} />
+<Site title="Home" analyticsTitle="庭" section="" toc="never" summary={summary}>
+  <PageHeader title="庭" summary={summary} />
   <section aria-labelledby="home-profile">
     <h2 id="home-profile">私の考えと、取り組む仕事</h2>
     <div class="document-list">

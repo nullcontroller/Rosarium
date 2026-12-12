@@ -23,8 +23,7 @@ const sections = [
 ];
 ---
 <Site title="サイトマップ" section="sitemap">
-  <PageHeader title="サイトマップ" />
-  <p>関心のある分野から、著者情報・事例・論考を探せます。Bookは表題ページから各章を確認できます。</p>
+  <PageHeader title="サイトマップ" summary="関心のある分野から、著者情報・事例・論考を探せます。Bookは表題ページから各章を確認できます。" />
   <nav class="sitemap-grid" data-architecture-guide aria-label="サイト全体の構成と掲載記事">
     {sections.map(section => (
       <section class="information-panel" data-sitemap-section={section.path}>

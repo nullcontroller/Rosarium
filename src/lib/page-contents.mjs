@@ -72,15 +72,15 @@ export function pageContents(html, { headings = [], mode = "auto", includeEntrie
 }
 
 /** Place shared reading controls after the title; metadata occupies one prelude. */
-export function pageOpening(html, headings = [], bookNavigation, { expanded = false, mobileDepth = 3, caseOverview = false } = {}) {
+export function pageOpening(html, headings = [], bookNavigation, { expanded = false, mobileDepth = 3, caseOverview = false, dateHtml = "" } = {}) {
   const $ = load(html, {}, false);
   const breadcrumb = $(".breadcrumb").first();
   const breadcrumbHtml = breadcrumb.length ? $.html(breadcrumb) : "";
   breadcrumb.remove();
   const controls = [];
   if (!caseOverview && bookNavigation?.items.length) {
-    const detail = $('<details class="book-toc-mobile"><summary></summary><ol></ol></details>');
-    detail.find('summary').text(bookNavigation.tocLabel ?? ('このBookの目次（全' + bookNavigation.chapterCount + '章）'));
+    const detail = $('<section class="information-panel" data-book-contents><h2></h2><ol></ol></section>');
+    detail.find('h2').text(bookNavigation.tocLabel ?? ('このBookの目次（全' + bookNavigation.chapterCount + '章）'));
     for (const item of bookNavigation.items) {
       const li = $('<li></li>').toggleClass('current', !!item.current);
       const link = $('<a></a>').attr('href', item.href).text(item.title);
@@ -125,7 +125,9 @@ export function pageOpening(html, headings = [], bookNavigation, { expanded = fa
       else $('h1').first().after(frame);
     }
   }
-  if (opening.length) opening.after(...controls);
+  const controlsOpening = $('.page-heading,.document-header,.hero,.document-title-row').first();
+  if (controlsOpening.length) controlsOpening.after(...controls);
+  else if (opening.length) opening.after(...controls);
   else if (controls.length) $('h1').first().after(...controls);
   // Opt in only at portfolio entrances. Wrap already-rendered semantic groups,
   // preserving heading ids, interactive controls, order and the existing TOC.
@@ -144,5 +146,20 @@ export function pageOpening(html, headings = [], bookNavigation, { expanded = fa
     }
     host.removeAttr('data-section-panels');
   });
+  const header = $('.page-heading,.document-header,.hero').first();
+  if (header.length) {
+    const title = header.find('.document-title-row,.page-title-with-status').first();
+    const titleBlock = title.length ? title : header.find('h1').first();
+    const dates = header.find('[data-article-dates],.site-last-updated').first();
+    const visibleDates = dates.length ? dates : $(dateHtml);
+    const overview = header.find('.lead').removeAttr('hidden');
+    titleBlock.remove(); visibleDates.remove(); overview.remove();
+    const icon = header.children('.icon').first();
+    if (icon.length && !titleBlock.is('h1')) titleBlock.prepend(icon);
+    const attributes = header.children('.eyebrow,.meta').remove();
+    header.find('div').filter((_,el)=>!$(el).text().trim()&&!$(el).children().length).remove();
+    const remaining = header.contents().remove();
+    header.addClass('page-opening').attr('data-page-opening','').append(titleBlock,visibleDates,attributes,overview,remaining);
+  }
   return {html: $.html(), breadcrumbHtml};
 }

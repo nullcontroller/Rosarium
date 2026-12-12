@@ -40,6 +40,17 @@ assert.equal(new Set(listed).size,listed.length,'Every article belongs to one ca
 assert.deepEqual([...listed].sort(),covers.filter(entry=>entry.id.startsWith('cases/')||essayCategoryFor(entry)).map(entry=>entry.id).sort(),'No public case or essay cover omitted');
 for(const file of walk(root).filter(f=>f.endsWith(".html"))){
  const page=load(fs.readFileSync(file,"utf8"));if(!page("main").length)continue;
+ const opening=page('main [data-page-opening]');
+ assert.equal(opening.length,1,file+': one common page opening');
+ assert.equal(opening.find('h1').length,1,file+': title in shared opening');
+ assert.equal(opening.find('.lead').length,1,file+': original overview in shared opening');
+ assert.equal(page('.page-prelude .site-last-updated').length,0,file+': dates follow the title');
+ const date=opening.find('[data-article-dates],.site-last-updated');
+ assert(date.length<=1,file+': no duplicate date information');
+ if(date.length){const html=opening.html();assert(html.indexOf('<h1')<html.indexOf(page.html(date))&&html.indexOf(page.html(date))<html.indexOf(page.html(opening.find('.lead').first())),file+': title, dates, overview order');}
+ assert.equal(page('[data-book-contents]').closest('details').length,0,file+': chapters always expanded');
+ for(const frame of page('[data-book-contents]').toArray())assert(page(frame).find('h2,ol a[href]').length>1,file+': real chapter heading and links');
+
  assert.equal(page('header a[href="/sitemap/"]').length,0,file);
  assert.equal(page('header a[href="/garden-notes/"], .sidebar a[href="/garden-notes/"], .sidebar [data-nav-group="records"]').length,0,file);
  assert.equal(page('footer a[href="/sitemap/"]').length,0,file);
