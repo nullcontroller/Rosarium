@@ -1,6 +1,6 @@
 figure.diagram.editorial-figure{border:0;padding:0;background:none;box-shadow:none;overflow:visible;margin:1.35em 0;text-align:start;container-type:inline-size}figure.editorial-figure figcaption{margin-top:.45em;color:var(--muted);font-size:.92em;line-height:1.6}figure.editorial-figure>.editorial-narrow{display:none}@container(max-width:520px){figure.editorial-figure>.editorial-wide{display:none}figure.editorial-figure>.editorial-narrow{display:block}}
 
 
-[data-editorial-reviewed] .document-header h1{font-size:clamp(1.7rem,3.2vw,2.25rem);text-wrap:wrap}.editorial-value-table table{display:table;table-layout:fixed;width:100%;max-width:30rem}.editorial-value-table th,.editorial-value-table td{min-width:0;padding:.5rem .4rem;white-space:normal;overflow-wrap:normal}
+.editorial-value-table table{display:table;table-layout:fixed;width:100%;max-width:30rem}.editorial-value-table th,.editorial-value-table td{min-width:0;padding:.5rem .4rem;white-space:normal;overflow-wrap:normal}
 
 .editorial-definition-table table{display:table;table-layout:fixed;width:100%}.editorial-definition-table th:first-child{width:28%}.editorial-definition-table :is(th,td){white-space:normal;overflow-wrap:anywhere}

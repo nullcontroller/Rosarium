@@ -2255,7 +2255,6 @@ article[data-lifecycle="retired"],
 
 .book-list-entry + .book-list-entry { margin-top: 2.5rem; }
 
-/* Garden uses the shared typography with its own introductory rhythm. */
 .home-introduction { padding-block:.5rem 1rem; margin-bottom:1.75rem; }
 .home-introduction h1 { margin-block: 0.25rem; }
 .home-introduction p { margin-block: 0.5rem; }
@@ -2624,8 +2623,8 @@ small, .meta, .document-footer, .site-footer, figcaption, .figure-note { font-si
 .page-heading h1 { color:var(--ink); }
 .content-frame h2 { border-bottom:2px solid var(--line); padding-bottom:.5rem; }
 .content-frame :is(h3,h4):not(.content-title) { color:var(--accent); border-inline-start:3px solid var(--line); padding-inline:.65rem; }
-.content-frame .information-panel > :is(h2,h3,h4),
-.content-frame .career-case > :is(h2,h3,h4) {
+.content-frame .information-panel > :is(h2,h3,h4):not(.content-title),
+.content-frame .career-case > :is(h2,h3,h4):not(.content-title) {
   color:var(--bg);
   background:var(--accent);
   border:0;
@@ -2634,16 +2633,16 @@ small, .meta, .document-footer, .site-footer, figcaption, .figure-note { font-si
   padding:.65rem var(--panel-padding);
   text-align:left;
 }
-.information-panel > :is(h2,h3,h4):first-child,
-.career-case > :is(h2,h3,h4):first-child { margin-top:calc(-1 * var(--panel-padding)); border-radius:.25rem .25rem 0 0; }
-.information-panel > :is(h2,h3,h4) a,
-.career-case > :is(h2,h3,h4) a { color:inherit; }
-body:not(.reading-page) .information-panel > :is(h2,h3,h4),
-body:not(.reading-page) .career-case > :is(h2,h3,h4),
+.information-panel > :is(h2,h3,h4):not(.content-title):first-child,
+.career-case > :is(h2,h3,h4):not(.content-title):first-child { margin-top:calc(-1 * var(--panel-padding)); border-radius:.25rem .25rem 0 0; }
+.information-panel > :is(h2,h3,h4):not(.content-title) a,
+.career-case > :is(h2,h3,h4):not(.content-title) a { color:inherit; }
+body:not(.reading-page) .information-panel > :is(h2,h3,h4):not(.content-title),
+body:not(.reading-page) .career-case > :is(h2,h3,h4):not(.content-title),
 .content-frame [data-case-contents] > h2 { text-align:center; }
 .reading-page .content-frame :is(h1,h2,h3,h4,h5,h6),
 .content-title { text-align:left; }
-.reading-page .content-frame :is(.information-panel,.career-case) > :is(h2,h3,h4) { text-align:center; }
+.reading-page .content-frame :is(.information-panel,.career-case) > :is(h2,h3,h4):not(.content-title) { text-align:center; }
 [data-case-contents="chapters"] > ol { list-style:none; padding-inline-start:1.25rem; }
 
 /* Home reuses the shared panels; only their arrangement changes. */
@@ -2668,8 +2667,8 @@ body:not(.reading-page) .career-case > :is(h2,h3,h4),
 .page-opening .lead { font-size:var(--text-body); line-height:var(--leading-body); margin:0; }
 .content-frame h2:not(.content-title) { font-size:var(--text-heading); line-height:var(--leading-heading); margin-block:2rem .75rem; }
 .content-frame h3:not(.content-title) { font:var(--weight-semibold) var(--text-subheading)/var(--leading-heading) var(--font-body); margin-block:1.5rem .75rem; }
-.content-frame :is(.information-panel,.career-case) > :is(h2,h3,h4) { font:var(--weight-semibold) var(--text-subheading)/var(--leading-heading) var(--font-heading); text-align:center; margin-block:calc(-1 * var(--panel-padding)) .85rem; }
-.content-frame :is(.information-panel,.career-case) > :is(h2,h3,h4):not(:first-child) { margin-top:0; }
+.content-frame :is(.information-panel,.career-case) > :is(h2,h3,h4):not(.content-title) { font:var(--weight-semibold) var(--text-subheading)/var(--leading-heading) var(--font-heading); text-align:center; margin-block:calc(-1 * var(--panel-padding)) .85rem; }
+.content-frame :is(.information-panel,.career-case) > :is(h2,h3,h4):not(.content-title):not(:first-child) { margin-top:0; }
 [data-book-contents] > ol { list-style:none; padding:0; margin:0; }
 [data-book-contents] li { padding-block:.55rem; border-bottom:1px solid var(--line); }
 [data-book-contents] [aria-current="page"] { color:var(--ink); font-weight:var(--weight-semibold); }
