@@ -40,10 +40,12 @@ assert.equal(new Set(listed).size,listed.length,'Every article belongs to one ca
 assert.deepEqual([...listed].sort(),covers.filter(entry=>entry.id.startsWith('cases/')||essayCategoryFor(entry)).map(entry=>entry.id).sort(),'No public case or essay cover omitted');
 for(const file of walk(root).filter(f=>f.endsWith(".html"))){
  const page=load(fs.readFileSync(file,"utf8"));if(!page("main").length)continue;
- const opening=page('main [data-page-opening]');
+ const home=file===path.join(root,'index.html');
+ if(home){assert.equal(page('main > .home-introduction h1').text(),'考え、設計し、価値につなげる。');assert.equal(page('main > .home-introduction p').length,2);assert.equal(page('main .site-last-updated,main .breadcrumb,main [data-page-heading-toc]').length,0);}
+ const opening=page(home?'main > .home-introduction':'main [data-page-opening]');
  assert.equal(opening.length,1,file+': one common page opening');
  assert.equal(opening.find('h1').length,1,file+': title in shared opening');
- assert.equal(opening.find('.lead').length,1,file+': original overview in shared opening');
+ if(!home)assert.equal(opening.find('.lead').length,1,file+': original overview in shared opening');
  assert.equal(page('.page-prelude .site-last-updated').length,0,file+': dates follow the title');
  const date=opening.find('[data-article-dates],.site-last-updated');
  assert(date.length<=1,file+': no duplicate date information');

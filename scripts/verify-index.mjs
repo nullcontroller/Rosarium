@@ -113,7 +113,7 @@ for(const id of destinations){const $=page(id);for(const surface of ['.sidebar n
  const first=groups.first().find('a').first();assert.equal(first.find('.nav-copy > span').text() || first.text().trim(),'庭');
  assert.equal(groups.last().find('a').attr('href'),'/obsolete/');
 }}
-assert.equal(page('')('h1').text(),'庭');
+assert.equal(page('')('h1').text(),'考え、設計し、価値につなげる。');
 assert.equal(page('')('meta[http-equiv="refresh"]').length,0,'Home remains the default page');
 
 for(const id of destinations){const $=page(id);assert.equal($('.global-frame > .sidebar').length,1,id);assert.equal($('.global-frame > .content-frame > main').length,1,id);assert.equal($('[data-mobile-navigation]').length,0,'Top-expanding menu must not return');}

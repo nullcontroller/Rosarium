@@ -2255,11 +2255,10 @@ article[data-lifecycle="retired"],
 
 .book-list-entry + .book-list-entry { margin-top: 2.5rem; }
 
-/* Keep the Garden introduction short so readers see content updates first. */
-.home-introduction .document-title-row { margin-bottom: 0.75rem; }
+/* Garden uses the shared typography with its own introductory rhythm. */
+.home-introduction { padding-block:.5rem 1rem; margin-bottom:1.75rem; }
 .home-introduction h1 { margin-block: 0.25rem; }
 .home-introduction p { margin-block: 0.5rem; }
-.home-page .home-introduction + .home-section { margin-top: 1rem; }
 
 /* Garden Notes: the changes, rather than the heading, carry the emphasis. */
 .home-page #recent-growth-heading,
