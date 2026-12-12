@@ -15,15 +15,22 @@ assert.equal(guide.find("details,button,[data-sitemap-expand],[data-sitemap-coll
 assert.equal(guide.find('a[href="/reference/"],a[href="/retired/"],a[href="/ai/"]').length,0,"Abolished indexes must not return");
 for(const file of walk(root).filter(f=>f.endsWith(".html"))){
  const page=load(fs.readFileSync(file,"utf8"));if(!page("main").length)continue;
- assert.equal(page('header .header-actions > a[href="/sitemap/"]').length,1,file);
+ assert.equal(page('header a[href="/sitemap/"]').length,0,file);
  assert.equal(page('footer a[href="/sitemap/"]').length,0,file);
- assert.equal(page('.sidebar-tools a[href="/sitemap/"]').length,1,file);
+ assert.equal(page('.sidebar a[href="/sitemap/"]').length,0,file);
+ const homePage = file === path.join(root, 'index.html');
+ assert.equal(page('main > p:last-child > a.sitemap-entry[href="/sitemap/"]').length, homePage ? 1 : 0, file);
  assert.equal(page('footer > p').length,1,file);
  assert.equal(page('footer > p.meta').length,1,file);
  assert(page('footer').text().includes('Google Analytics'),file);
  assert.equal(page('footer a[href="https://policies.google.com/technologies/partner-sites?hl=ja"]').length,1,file);
  assert.equal(page('.header-primary-group a[href="/sitemap/"]').length,0,file);
- assert.equal(page('.header-primary > .mobile-sitemap-entry[href="/sitemap/"]').length,1,file);
+ const mobileRows = page('.header-primary-mobile > .header-primary-row');
+ assert.deepEqual(mobileRows.map((_,row)=>[page(row).find('a').map((_,a)=>page(a).attr('href')).get()]).get(), [['/','/about/'],['/essays/','/cases/','/projects/'],['/career/','/garden-notes/']],file+': explicit mobile rows');
+ for(const row of mobileRows.toArray()) for(const a of page(row).find('a').toArray()) {
+  const desktop = page('.header-primary-group > a').toArray().find(link=>page(link).attr('href')===page(a).attr('href'));
+  assert(desktop,file); assert.equal(page(a).text(),page(desktop).text(),file); assert.equal(page(a).attr('aria-current'),page(desktop).attr('aria-current'),file);
+ }
  assert.equal(page('[data-mobile-navigation]').length,0,`${file}: navigation stays in the left frame`);
  const header=page('.header-primary-group > a'),sidebar=page('.sidebar .nav-group > .nav-item > a');
  assert.deepEqual(header.map((_,a)=>page(a).attr('href')).get(),expected.filter(path=>path!=='/obsolete/'),file+': shared header order, excluding history');
