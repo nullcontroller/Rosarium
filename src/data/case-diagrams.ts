@@ -2,11 +2,12 @@
 export type CaseNodeKind =
   "human" | "ai" | "knowledge" | "system" | "decision" | "feedback";
 export interface SupportExplanation {
+  connections?: Record<string, string>;
   format: "flow" | "comparison" | "table" | "decision";
   panels?: { title: string; nodeIds: string[]; outcomes?: { condition: string; result: string }[]; branches?: { from: string; condition: string; nodeIds: string[] }[] }[];
   columns?: string[];
   records?: string[][];
-  checks?: { question: string; yes: string; no: string }[];
+  checks?: { question: string; yes: string; no: string; yesCondition: string; noCondition: string }[];
   outcomes?: { condition: string; result: string }[];
   note: string;
   scope: string;
@@ -30,7 +31,7 @@ export interface CaseDiagramModel {
       width: number;
       height: number;
       nodes: Record<string, { x: number; y: number; w: number; h: number }>;
-      edges: Record<string, { path: string; x?: number; y?: number }>;
+      edges: Record<string, { path: string; x?: number; y?: number; bridges?: {x: number; y: number}[] }>;
     }
   >;
   rows?: string[][];
@@ -139,103 +140,103 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
     "edges": [
         {
             "to": "investigate",
-            "label": "",
+            "label": "仕様書を参照",
             "dashed": false,
             "from": "docs"
         },
         {
             "to": "investigate",
-            "label": "",
+            "label": "実装を照合",
             "dashed": false,
             "from": "code"
         },
         {
             "to": "investigate",
-            "label": "",
+            "label": "関連根拠を参照",
             "dashed": false,
             "from": "context"
         },
         {
             "to": "issue",
-            "label": "",
+            "label": "問題候補を提示",
             "dashed": false,
             "from": "investigate"
         },
         {
             "to": "evidence",
-            "label": "",
+            "label": "関連根拠を提示",
             "dashed": false,
             "from": "investigate"
         },
         {
             "to": "proposal",
-            "label": "",
+            "label": "修正候補を提示",
             "dashed": false,
             "from": "investigate"
         },
         {
             "to": "validation",
-            "label": "",
+            "label": "指摘内容を確認",
             "dashed": false,
             "from": "issue"
         },
         {
             "to": "validation",
-            "label": "",
+            "label": "根拠を確認",
             "dashed": false,
             "from": "evidence"
         },
         {
             "to": "validation",
-            "label": "",
+            "label": "修正案を確認",
             "dashed": false,
             "from": "proposal"
         },
         {
             "to": "compare",
-            "label": "",
+            "label": "確認済み案を比較",
             "dashed": false,
             "from": "validation"
         },
         {
             "to": "change",
-            "label": "",
+            "label": "変更が必要",
             "dashed": false,
             "from": "compare"
         },
         {
             "to": "retain",
-            "label": "",
+            "label": "変更は不要",
             "dashed": false,
             "from": "compare"
         },
         {
             "to": "research",
-            "label": "",
+            "label": "判断根拠が不足",
             "dashed": false,
             "from": "compare"
         },
         {
             "to": "decision",
-            "label": "",
+            "label": "変更案の採否判断",
             "dashed": false,
             "from": "change"
         },
         {
             "to": "decision",
-            "label": "",
+            "label": "現状維持の判断",
             "dashed": false,
             "from": "retain"
         },
         {
             "to": "investigate",
-            "label": "",
-            "dashed": true,
+            "label": "不足根拠を再調査",
+            "dashed": false,
             "from": "research"
         },
         {
             "to": "reflect",
-            "label": "",
+            "label": "採用内容を反映",
             "dashed": false,
             "from": "decision"
         }
@@ -575,22 +576,22 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
       {
         from: "start",
         to: "before",
-        label: "",
+        label: "開始条件に対応",
       },
       {
         from: "before",
         to: "core",
-        label: "",
+        label: "共通処理を呼出す",
       },
       {
         from: "core",
         to: "branch",
-        label: "",
+        label: "処理条件を確認",
       },
       {
         from: "branch",
         to: "output",
-        label: "",
+        label: "分岐後の結果",
       },
     ],
   },
@@ -645,27 +646,27 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
     edges: [
       {
         to: "encrypt",
-        label: "",
+        label: "平文を暗号化",
         from: "input",
       },
       {
         to: "store",
-        label: "",
+        label: "暗号化済みの値",
         from: "encrypt",
       },
       {
         to: "read",
-        label: "",
+        label: "保存値を読出す",
         from: "store",
       },
       {
         to: "decrypt",
-        label: "",
+        label: "取得した暗号文",
         from: "read",
       },
       {
         to: "use",
-        label: "",
+        label: "復号した値",
         from: "decrypt",
       },
     ],
@@ -728,27 +729,27 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
       {
         from: "plain",
         to: "encrypt",
-        label: "",
+        label: "平文を渡す",
       },
       {
         from: "encrypt",
         to: "store",
-        label: "",
+        label: "暗号化に成功",
       },
       {
         from: "store",
         to: "read",
-        label: "",
+        label: "保存値を参照",
       },
       {
         from: "read",
         to: "decrypt",
-        label: "",
+        label: "読出しに成功",
       },
       {
         from: "decrypt",
         to: "use",
-        label: "",
+        label: "復号に成功",
       },
     ],
   },
@@ -797,22 +798,22 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
       {
         from: "registry",
         to: "password",
-        label: "重要度：高",
+        label: "重要度：高（資格情報）",
       },
       {
         from: "registry",
         to: "ui",
-        label: "重要度：低",
+        label: "重要度：低（表示設定）",
       },
       {
         from: "password",
         to: "stop",
-        label: "",
+        label: "安全に利用不可",
       },
       {
         from: "ui",
         to: "reset",
-        label: "",
+        label: "初期値で復旧可",
       },
     ],
   },
@@ -873,22 +874,22 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
       {
         from: "startup",
         to: "read",
-        label: "",
+        label: "起動時に読出す",
       },
       {
         from: "setting",
         to: "encrypt",
-        label: "",
+        label: "設定値を暗号化",
       },
       {
         from: "read",
         to: "decrypt",
-        label: "",
+        label: "取得した暗号文",
       },
       {
         from: "decrypt",
         to: "external",
-        label: "",
+        label: "復号した値",
       },
     ],
   },
@@ -937,22 +938,22 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
       {
         from: "premise",
         to: "options",
-        label: "",
+        label: "制約から案を比較",
       },
       {
         from: "options",
         to: "compare",
-        label: "",
+        label: "復旧案を評価",
       },
       {
         from: "compare",
         to: "choice",
-        label: "",
+        label: "停止方式を選択",
       },
       {
         from: "choice",
         to: "approve",
-        label: "",
+        label: "方針をレビュー",
       },
     ],
   },
@@ -1001,22 +1002,22 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
       {
         from: "policy",
         to: "search",
-        label: "",
+        label: "方針からコード探索",
       },
       {
         from: "search",
         to: "check",
-        label: "",
+        label: "候補箇所を確認",
       },
       {
         from: "check",
         to: "scope",
-        label: "",
+        label: "実影響を確認",
       },
       {
         from: "scope",
         to: "implement",
-        label: "",
+        label: "変更箇所を確定",
       },
     ],
   },
@@ -1077,27 +1078,27 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
       {
         from: "candidate",
         to: "check",
-        label: "",
+        label: "実処理を確認",
       },
       {
         from: "check",
         to: "problem",
-        label: "問題あり",
+        label: "運用上の問題あり",
       },
       {
         from: "check",
         to: "safe",
-        label: "問題なし",
+        label: "運用上の問題なし",
       },
       {
         from: "problem",
         to: "include",
-        label: "",
+        label: "今回の変更に含む",
       },
       {
         from: "safe",
         to: "exclude",
-        label: "",
+        label: "今回の変更から除外",
       },
     ],
   },
@@ -1139,17 +1140,17 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
       {
         from: "inputs",
         to: "document",
-        label: "",
+        label: "検討結果を整理",
       },
       {
         from: "document",
         to: "excel",
-        label: "",
+        label: "Excel仕様書化",
       },
       {
         from: "excel",
         to: "review",
-        label: "",
+        label: "コードと整合確認",
       },
     ],
   },
@@ -1212,27 +1213,27 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
       {
         from: "code",
         to: "structure",
-        label: "情報を確認",
+        label: "コード情報を確認",
       },
       {
         from: "structure",
         to: "verify",
-        label: "",
+        label: "実装と照合",
       },
       {
         from: "verify",
         to: "excel",
-        label: "必要なら修正",
+        label: "照合・必要な修正を反映",
       },
       {
         from: "excel",
         to: "review",
-        label: "",
+        label: "仕様の整合確認",
       },
       {
         from: "review",
         to: "approve",
-        label: "",
+        label: "審議へ提出",
       },
     ],
   },
@@ -1294,22 +1295,22 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
       {
         from: "whole",
         to: "function",
-        label: "",
+        label: "対象関数を選択",
       },
       {
         from: "function",
         to: "generate",
-        label: "",
+        label: "修正内容を指示",
       },
       {
         from: "generate",
         to: "review",
-        label: "",
+        label: "生成コードを確認",
       },
       {
         from: "review",
         to: "retry",
-        label: "問題あり",
+        label: "修正が必要",
       },
       {
         from: "review",
@@ -1319,8 +1320,8 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
       {
         from: "retry",
         to: "generate",
-        label: "再生成",
-        dashed: true,
+        label: "修正して再生成",
+        dashed: false,
       },
     ],
   },
@@ -1410,19 +1411,19 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
       {
         from: "premise",
         to: "investigate",
-        label: "",
+        label: "方針に沿って調査",
         dashed: false,
       },
       {
         from: "investigate",
         to: "review",
-        label: "",
+        label: "調査結果をレビュー",
         dashed: false,
       },
       {
         from: "review",
         to: "correct",
-        label: "",
+        label: "認識差分を照合",
         dashed: false,
       },
       {
@@ -1440,19 +1441,19 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
       {
         from: "review",
         to: "approve",
-        label: "参照",
+        label: "承認済み仕様を参照",
         dashed: true,
       },
       {
         from: "correct",
         to: "approve",
-        label: "参照",
+        label: "承認済み仕様と照合",
         dashed: true,
       },
       {
         from: "implement",
         to: "existing",
-        label: "補助",
+        label: "既存の動作を確認",
         dashed: true,
       },
     ],
@@ -1671,17 +1672,17 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
       {
         from: "ui",
         to: "call",
-        label: "",
+        label: "操作から呼出し",
       },
       {
         from: "call",
         to: "process",
-        label: "",
+        label: "対象処理を実行",
       },
       {
         from: "process",
         to: "result",
-        label: "",
+        label: "実行結果を照合",
       },
     ],
   },
@@ -1730,22 +1731,22 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
       {
         from: "facts",
         to: "human",
-        label: "俯瞰",
+        label: "図で構造を整理",
       },
       {
         from: "facts",
         to: "ai",
-        label: "検索",
+        label: "文書へ構造化",
       },
       {
         from: "human",
         to: "judge",
-        label: "",
+        label: "変更影響を確認",
       },
       {
         from: "ai",
         to: "qa",
-        label: "",
+        label: "根拠文書を検索",
       },
     ],
   },
@@ -1791,6 +1792,7 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
       }
     ],
     "explanation": {
+      connections: {"customer:questions":"問い合わせ内容を受け取る","questions:target":"追加回答から対象を確認","target:search":"機種・版・利用環境で絞込み","search:answer":"適合する根拠文書を取得","answer:decision":"回答案と根拠を判定"},
       "format": "flow",
       "panels": [
         {
@@ -1903,6 +1905,7 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
       }
     ],
     "explanation": {
+      connections: {"before-customer:before-questions":"問い合わせを受け付ける","before-questions:before-search":"確認した条件で資料を検索","before-search:before-judge":"資料の適合性を確認","before-judge:before-answer":"確認した根拠で回答","after-customer:after-questions":"不足情報を確認","after-questions:after-search":"機種・利用条件から検索","after-search:after-judge":"根拠と条件から可否判定","after-handoff:after-investigate":"確認済み情報から調査を再開","after-investigate:after-human-answer":"専門調査の結果を回答"},
       "format": "comparison",
       "panels": [
         {
@@ -2046,6 +2049,7 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
     }
   ],
   "explanation": {
+      connections: {"test:failure":"対象外文書の取得を確認","failure:cause":"製品・版・環境との不適合を分析","cause:decision":"属性と原本の管理を再設計"},
     "format": "flow",
     "panels": [
       {
@@ -2138,17 +2142,17 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
     "explanation": {
       "format": "decision",
       "checks": [
-        {
+        { yesCondition: "必要な情報が充足", noCondition: "必要な情報が不足",
           "question": "必要な情報がそろっていますか？",
           "yes": "回答根拠を確認する。",
           "no": "確認した情報と未確認項目を保持し、担当者へ引き継ぐ。"
         },
-        {
+        { yesCondition: "適合する回答根拠あり", noCondition: "適合する回答根拠なし",
           "question": "判定A：対象条件に適合する回答根拠がありますか？",
           "yes": "回答項目の許可と適用条件を確認する。",
           "no": "検索条件と根拠不足の理由を保持し、担当者へ引き継ぐ。"
         },
-        {
+        { yesCondition: "自動回答条件を充足", noCondition: "条件不一致・専門判断が必要",
           "question": "判定B：自動回答が許可され、適用条件を満たし、専門判断が不要ですか？",
           "yes": "根拠に沿う回答だけを顧客へ提示する。",
           "no": "回答案を確定せず、回答不可・条件不一致・専門判断が必要な理由を担当者へ渡す。"
@@ -2204,6 +2208,7 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
     }
   ],
   "explanation": {
+      connections: {"source:curation":"原本文書を取り込む","curation:approval":"節と属性候補をレビュー","approval:index":"承認した情報だけを反映","index:qa":"対象条件で絞り込み・検索"},
     "format": "flow",
     "panels": [
       {
@@ -2288,6 +2293,7 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
       }
     ],
     "explanation": {
+      connections: {"target:filter":"機種・版・環境を検索条件へ","filter:retrieve":"適用できる文書に限定","retrieve:evidence":"取得文書を根拠として渡す"},
       "format": "flow",
       "panels": [
         {
@@ -2346,6 +2352,7 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
       }
     ],
     "explanation": {
+      connections: {"input:collect":"問い合わせと追加情報を受け取る","collect:stop":"自動回答の条件を満たさない","stop:transfer":"停止理由・確認済み情報を保持","transfer:resume":"未確認事項と根拠を引き継ぐ","resume:reply":"専門調査の結果を回答"},
       "format": "flow",
       "panels": [
         {
@@ -2423,32 +2430,32 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
       {
         from: "legacy",
         to: "investigate",
-        label: "",
+        label: "現行実装を調査",
       },
       {
         from: "investigate",
         to: "restore",
-        label: "人が照合",
+        label: "コードと動作を照合",
       },
       {
         from: "restore",
         to: "human",
-        label: "可視化",
+        label: "処理と関係を図示",
       },
       {
         from: "restore",
         to: "knowledge",
-        label: "構造化",
+        label: "確認済み仕様を文書化",
       },
       {
         from: "human",
         to: "reuse",
-        label: "判断材料",
+        label: "変更影響を確認",
       },
       {
         from: "knowledge",
         to: "reuse",
-        label: "検索・参照",
+        label: "回答根拠を検索",
       },
     ],
   },
@@ -2533,42 +2540,42 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
     edges: [
       {
         to: "spec",
-        label: "",
+        label: "仕様検討を依頼",
         from: "human",
       },
       {
         to: "code",
-        label: "",
+        label: "コード調査を依頼",
         from: "human",
       },
       {
         to: "docs",
-        label: "",
+        label: "過去背景を確認",
         from: "human",
       },
       {
         to: "artifacts",
-        label: "",
+        label: "検討した条件",
         from: "spec",
       },
       {
         to: "artifacts",
-        label: "",
+        label: "コード上の事実",
         from: "code",
       },
       {
         to: "artifacts",
-        label: "",
+        label: "過去の経緯",
         from: "docs",
       },
       {
         to: "review",
-        label: "",
+        label: "結果と根拠を照合",
         from: "artifacts",
       },
       {
         to: "implement",
-        label: "",
+        label: "承認済み仕様で実装",
         from: "review",
       },
     ],

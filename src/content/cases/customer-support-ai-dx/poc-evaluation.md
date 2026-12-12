@@ -5,6 +5,7 @@ title: 04. 第1回PoC：初期方式の評価
 kind: case
 section: cases
 status: published
+created_at: "2026-09-28"
 last_updated: "2026-11-24"
 entry_points: [ai, dx]
 primaryCategory: continuous-value

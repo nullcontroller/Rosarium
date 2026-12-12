@@ -1,3 +1,5 @@
+import { recentGrowth, growthChangeText } from "../src/data/recent-growth.ts";
+import { compareCreationDate } from '../src/lib/creation-date.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
@@ -24,6 +26,24 @@ for(const entry of sources.filter(e=>e.data.public!==false&&['published','stable
 }
 if(process.env.ROSARIUM_CASE_CONTENTS_AUDIT)fs.writeFileSync(process.env.ROSARIUM_CASE_CONTENTS_AUDIT,JSON.stringify(caseContentsAudit,null,2));
 console.log(`Case contents: all ${caseContentsAudit.length} published case entrances verified`);
+const visibleBooks=sources.filter(entry=>entry.data.public!==false&&entry.data.status!=='draft'&&entry.data.lifecycle!=='retired'&&!compatibilityFor(entry.id)&&entry.data.series&&entry.data.order===0&&entry.data.publication_format!=='series');
+let verifiedChapters=0;
+for(const cover of visibleBooks){
+ const chapters=sources.filter(entry=>entry.data.series===cover.data.series&&entry.data.order>0&&entry.data.public!==false&&entry.data.status!=='draft'&&entry.data.lifecycle!=='retired'&&!compatibilityFor(entry.id)).sort((a,b)=>a.data.order-b.data.order);
+ const $=page(cover.id),frame=$('main [data-book-contents],main [data-case-contents="chapters"]');
+ assert.equal(frame.length,1,cover.id+': one full chapter frame on the cover');assert.equal(frame.find('h2').text(),`全${chapters.length}章の構成`);assert.equal(frame.closest('details').length,0);
+ assert.deepEqual(frame.find('a[href]').map((_,a)=>$(a).attr('href')).get(),chapters.map(entry=>'/'+entry.id+'/'));
+ assert.deepEqual(frame.find('a[href]').map((_,a)=>$(a).text()).get(),chapters.map(entry=>entry.data.title));
+ for(const [index,entry]of chapters.entries()){
+  const chapter=page(entry.id);assert.equal(chapter('main [data-book-contents],main [data-case-contents="chapters"]').length,0,entry.id+': no full chapter frame on details');
+  assert.equal(chapter('[data-book-return] a').attr('href'),'/'+cover.id+'/',entry.id+': cover return link');
+  assert.deepEqual(chapter('nav.pagination a[href]').map((_,a)=>chapter(a).attr('href')).get(),['/'+(chapters[index-1]??cover).id+'/',...(chapters[index+1]?['/'+chapters[index+1].id+'/']:[])],entry.id+': previous and next chapters unchanged');
+  for(const a of chapter('[data-page-heading-toc] a').toArray())assert(chapter(a).attr('href').startsWith('#'),entry.id+': local chapter contents only');
+  verifiedChapters++;
+ }
+}
+console.log(`Book contents: ${visibleBooks.length} covers and ${verifiedChapters} detail pages verified`);
+
 const sitemap=fs.readFileSync(path.join(root,'sitemap.xml'),'utf8');
 for(const entry of sources){
  if(entry.data.public===false||entry.data.status==='draft')continue;
@@ -56,14 +76,14 @@ for(const role of ['cases','obsolete','projects',...essayCategories.map(essayCat
  const links=$('main [data-content-id]').map((_,el)=>$(el).attr('data-content-id')).get();
  assert.equal(new Set(links).size,links.length,`${role}: duplicate content`);
  assert.deepEqual([...links].sort(),expected.map(e=>e.id).sort(),`${role}: missing or misplaced content`);
+ assert.deepEqual(links,expected.sort(compareCreationDate).map(e=>e.id),`${role}: creation date descending, then stable ID`);
 }
 const career=page('career');assert.equal(career('[data-career-case]').length,4);assert.equal(career('[data-career-case] a[href^="/cases/"]').length,4);assert(career('a[href*="linkedin.com"]').length);
 for(const [role,id,lifecycle] of [['cases','current-cases','active'],['obsolete','obsolete-cases','obsolete']]){
  const cases=page(role);
  const group=cases('section').filter((_,node)=>cases(node).attr('aria-labelledby')===id);
  assert.equal(group.length,1,id);
- if(role==='obsolete')assert(group.hasClass('information-panel'),id);
- else assert(!group.hasClass('information-panel'),'Current cases use individual common card frames, without an enclosing panel');
+ assert(!group.hasClass('information-panel'),'Case collections use individual common card frames, without a nested enclosing panel');
  const cards=group.find('[data-content-id]');assert(cards.length>0,id);
  for(const card of cards.toArray())assert.equal(cases(card).attr('data-lifecycle'),lifecycle,id);
 }
@@ -72,7 +92,7 @@ assert.equal(page('obsolete')('section[aria-labelledby="obsolete-cases"]').attr(
 const essays=page('essays');
 assert.equal(essays('main [data-content-id]').length,0,'Essay entrance contains category links only');
 for(const category of essayCategories)assert.equal(essays(`main a[href="/${essayCategoryPath(category)}/"]`).length,1);
-assert.equal(page('')('main .growth-entry').length,0,'Home must not contain full history');
+assert.equal(page('')('main .growth-entry:not([data-growth-compact="true"])').length,0,'Home must not contain full history');
 assert.equal(page('')('main [data-content-id]').length,3,'Home limits representative content');
 assert.equal(page('')('main [data-content-id][data-lifecycle="obsolete"]').length,0,'Home representatives must be current');
 assert(!fs.existsSync(path.join(root,'cases/design-studies/index.html')),'Abolished virtual index remains');
@@ -83,19 +103,27 @@ console.log(`Portfolio acceptance: ${sources.length} retained sources, role inde
 const destinations=['','cases','projects','essays','career','obsolete','about','garden-notes'];
 for(const id of destinations){
  const $=page(id);
- for(const destination of destinations){
+ for(const destination of destinations.filter(destination=>destination!=="garden-notes")){
   const href=destination?`/${destination}/`:'/';
   assert($(`.sidebar a[href="${href}"]`).length, `${id}: missing sidebar destination ${href}`);
   assert($(`.sidebar a[href="${href}"]`).length, `${id}: missing mobile destination ${href}`);
  }
 }
 assert.equal(page('career')('h1').text(),'著者について');
+const projectListing = page('projects');
+assert(!projectListing('main').text().includes('この開発で担ったこと'), 'Personal project responsibility is inside its case card');
+projectListing('main .content-entry').each((_, card) => {
+ assert.deepEqual(projectListing(card).find('dt').map((_, dt) => projectListing(dt).text()).get(), ['担当・設計判断', '成果・評価']);
+ assert.equal(projectListing(card).find('.content-title').next('.content-summary').length, 1);
+ assert.equal(projectListing(card).find('.content-created-at time').length, 1);
+ assert.equal(projectListing(card).find('.content-last-updated time').length, 1);
+});
 assert.equal(page('')('main #home-destinations, main nav[aria-labelledby="home-destinations"]').length,0,'Home must reuse shared navigation instead of duplicating a menu below the content');
 for(const id of ['何をする人か','技術的バックグラウンド'])assert.equal(page('career')(`[id="${id}"]`).length,1,`Preserved Career anchor ${id}`);
 
-const groupIds=['rosarium','profile','works','thoughts','records','history'];
-const groupLinks=[['/','/about/'],['/career/'],['/cases/','/projects/'],['/essays/'],['/garden-notes/'],['/obsolete/']];
-const groupLabels=['Rosarium','プロフィール','実績','思想','記録','過去の実績'];
+const groupIds=['rosarium','profile','works','thoughts','history'];
+const groupLinks=[['/','/about/'],['/career/'],['/cases/','/projects/'],['/essays/'],['/obsolete/']];
+const groupLabels=['Rosarium','プロフィール','実績','思想','過去の実績'];
 for(const id of destinations){const $=page(id);for(const surface of ['.sidebar nav']){
  const groups=$(`${surface} > .nav-group`);assert.deepEqual(groups.map((_,el)=>$(el).attr('data-nav-group')).get(),groupIds,`${id}: navigation hierarchy`);
  groups.each((index,el)=>assert.deepEqual($(el).find('a').map((_,link)=>$(link).attr('href')).get(),groupLinks[index],`${id}: grouped destinations`));
@@ -103,8 +131,22 @@ for(const id of destinations){const $=page(id);for(const surface of ['.sidebar n
  const first=groups.first().find('a').first();assert.equal(first.find('.nav-copy > span').text() || first.text().trim(),'庭');
  assert.equal(groups.last().find('a').attr('href'),'/obsolete/');
 }}
-assert.equal(page('')('h1').text(),'Rosarium');
+assert.equal(page('')('h1').text(),'考え、設計し、価値につなげる。');
 assert.equal(page('')('meta[http-equiv="refresh"]').length,0,'Home remains the default page');
 
 for(const id of destinations){const $=page(id);assert.equal($('.global-frame > .sidebar').length,1,id);assert.equal($('.global-frame > .content-frame > main').length,1,id);assert.equal($('[data-mobile-navigation]').length,0,'Top-expanding menu must not return');}
 for(const id of ['home-thoughts','home-capabilities','home-aspirations']){const $=page('');assert.equal($(`section.information-panel[aria-labelledby="${id}"]`).length,1,'Each portfolio question has its own frame');}
+
+const home = page('');
+const notes = home('[aria-labelledby="home-garden-notes"]');
+assert.equal(notes.length, 1, 'Home Garden Notes frame');
+assert.equal(notes.find('a[href="/garden-notes/"]').text(), '全履歴を見る');
+const latest = [...recentGrowth].sort((a,b)=>b.date.localeCompare(a.date)).slice(0,3);
+const preview = notes.find('[data-growth-entry]');
+assert.equal(preview.length, 3, 'Show exactly three official records');
+preview.each((i, el) => {
+ assert.equal(home(el).find('time').attr('datetime'), latest[i].date);
+ assert.equal(home(el).find('h3').text(), latest[i].title);
+ assert.equal(home(el).find('p.content-summary').text(), latest[i].summaryChanges?.[0] ?? growthChangeText(latest[i].changes[0]));
+ assert.equal(home(el).find('details').length, 0, 'Keep Home summaries compact');
+});

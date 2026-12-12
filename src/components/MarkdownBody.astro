@@ -76,9 +76,32 @@ $("img").each((_, element) => {
   }
   const imageSource = image.attr("src") || "";
   const sourceKey = (siteBase && imageSource.startsWith(siteBase + "/") ? imageSource.slice(siteBase.length) : imageSource).replace(/^\/Rosarium\//, "/");
-  const variant = (responsiveDiagrams as Record<string, { src: string; width: number; height: number; routes?: string[] }>)[sourceKey];
+  const variant = (responsiveDiagrams as Record<string, { src: string; width: number; height: number; routes?: string[]; wideSrc?: string; wideWidth?: number; wideHeight?: number; darkWideSrc?: string; darkSrc?: string }>)[sourceKey];
   const currentRoute = siteBase && Astro.url.pathname.startsWith(siteBase + "/") ? Astro.url.pathname.slice(siteBase.length) : Astro.url.pathname;
   const item = image.parent().is("a") ? image.parent() : image;
+  if (variant?.wideSrc) {
+    image.attr({ src: `${base}${variant.wideSrc}`, width: String(variant.wideWidth), height: String(variant.wideHeight) });
+    if (item.is("a")) item.attr("href", `${base}${variant.wideSrc}`);
+    if (variant.darkWideSrc && item.parent().is("figure")) {
+      const cloneForTheme = (src: string, theme: string) => {
+        const clone = item.clone().addClass(`diagram-${theme}`);
+        const inner = clone.is("img") ? clone : clone.find("img");
+        inner.addClass(`diagram-${theme}`).attr("src", `${base}${src}`);
+        if (clone.is("a")) clone.attr("href", `${base}${src}`);
+        return clone;
+      };
+      const wide = $('<div class="editorial-wide"></div>').append(cloneForTheme(variant.wideSrc, "light")).append(cloneForTheme(variant.darkWideSrc, "dark"));
+      const narrow = wide.clone().removeClass("editorial-wide").addClass("editorial-narrow");
+      narrow.find("img").attr({ width: String(variant.width), height: String(variant.height) });
+      narrow.find("img.diagram-light").attr("src", `${base}${variant.src}`);
+      narrow.find("img.diagram-dark").attr("src", `${base}${variant.darkSrc}`);
+      narrow.find("a.diagram-light").attr("href", `${base}${variant.src}`);
+      narrow.find("a.diagram-dark").attr("href", `${base}${variant.darkSrc}`);
+      item.closest("figure").addClass("editorial-figure").attr("data-editorial-reflow", "");
+      item.replaceWith(wide); wide.after(narrow);
+      return;
+    }
+  }
   if (variant && (!variant.routes || variant.routes.includes(currentRoute)) && item.parent().is("figure")) {
     const narrow = item.clone();
     const narrowImage = narrow.is("img") ? narrow : narrow.find("img");

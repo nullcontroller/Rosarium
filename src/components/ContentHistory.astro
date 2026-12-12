@@ -1,6 +1,7 @@
 ---
 import { formatDateJa } from "../lib/site";
-interface Props { lastUpdated: string; }
-const { lastUpdated } = Astro.props;
+interface Props { lastUpdated: string; createdAt?: string; }
+const { lastUpdated, createdAt } = Astro.props;
 ---
+{createdAt && <span class="content-created-at">初回作成：<time datetime={createdAt}>{formatDateJa(createdAt)}</time></span>}
 <span class="content-last-updated">最終更新：<time datetime={lastUpdated}>{formatDateJa(lastUpdated)}</time></span>

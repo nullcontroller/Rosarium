@@ -5,17 +5,28 @@ import PageHeader from "../../components/PageHeader.astro";
 import ContentLink from "../../components/ContentLink.astro";
 import { publishedEntry } from "../../lib/site";
 import { essayCategories } from "../../data/essay-categories.mjs";
+import { compareEssayOrder } from "../../lib/creation-date.mjs";
 export function getStaticPaths() {
   return essayCategories.map(category => ({ params: { category: category.slug }, props: { category } }));
 }
 const { category } = Astro.props;
 const all = await getCollection("pages", publishedEntry);
-const entries = category.ids.flatMap(id => all.filter(entry => entry.id === id));
+const entries = category.ids.flatMap(id => all.filter(entry => entry.id === id)).filter(entry => !entry.data.series || entry.data.order === 0).sort(compareEssayOrder);
+const groups = [
+  { id: "series-essays", title: "連載", entries: entries.filter(entry => entry.data.series) },
+  { id: "standalone-essays", title: "単独論考", entries: entries.filter(entry => !entry.data.series) },
+].filter(group => group.entries.length > 0);
+const seriesCount = (entry: (typeof all)[number]) => all.filter(chapter => chapter.data.series === entry.data.series && (chapter.data.order ?? 0) > 0).length;
 ---
 <Site title={category.title} section="essays" summary={category.summary}>
   <PageHeader title={category.title} summary={category.summary} />
-  <div class="document-list">
-    {entries.map(entry => <ContentLink entry={entry} heading="h2" />)}
-  </div>
+  {groups.map(group => (
+    <section aria-labelledby={group.id} data-essay-group={group.id}>
+      <h2 id={group.id}>{group.title}</h2>
+      <div class="document-list">
+        {group.entries.map(entry => <ContentLink entry={entry} heading="h3" seriesCount={entry.data.series ? seriesCount(entry) : undefined} />)}
+      </div>
+    </section>
+  ))}
   <p><a href="/essays/">論考のテーマを選び直す</a></p>
 </Site>

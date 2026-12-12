@@ -4,13 +4,18 @@ import Site from "../layouts/Site.astro";
 import PageHeader from "../components/PageHeader.astro";
 import ContentLink from "../components/ContentLink.astro";
 import { publishedEntry } from "../lib/site";
+import { compareCreationDate } from "../lib/creation-date.mjs";
 const entries = (await getCollection("pages", publishedEntry))
   .filter(
     (entry) =>
       entry.id.startsWith("cases/asset-management-app-a-architecture") &&
       (!entry.data.series || entry.data.order === 0),
   )
-  .sort((a, b) => (a.data.order ?? 0) - (b.data.order ?? 0));
+  .sort(compareCreationDate);
+const projectEvidence = {
+  designSummary: "資産管理の手入力と保守負担を抑えるため、要求・対象外の範囲、価格取得の時点、収支の入力分担、金融取引を行わない境界を定めました。技術選定、AIを使った開発管理、レビュー、継続運用まで担当しています。",
+  result: "追加費用を抑えた情報取得と定例収支の再利用を組み合わせ、必要な管理・計算を継続できる構成にしました。方式の理由と品質保証は、事例の詳細章で確認できます。",
+};
 ---
 
 <Site
@@ -24,12 +29,7 @@ const entries = (await getCollection("pages", publishedEntry))
   />
   <div class="document-list">
     {entries.map((entry) => (
-      <ContentLink entry={entry} heading="h2" />
+      <ContentLink entry={entry} heading="h2" evidence={{ challenge: entry.data.summary, ...projectEvidence }} />
     ))}
   </div>
-  <section class="information-panel">
-    <h2>この開発で担ったこと</h2>
-    <p>資産管理の手入力と保守負担を抑えるため、要求・対象外の範囲、価格取得の時点、収支の入力分担、金融取引を行わない境界を定めました。技術選定、AIを使った開発管理、レビュー、継続運用まで担当しています。</p>
-    <p>追加費用を抑えた情報取得と定例収支の再利用を組み合わせ、必要な管理・計算を継続できる構成にしました。方式の理由と品質保証は、上記事例の詳細章で確認できます。</p>
-  </section>
 </Site>

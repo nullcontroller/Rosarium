@@ -1,4 +1,5 @@
 ---
+import nativeDiagrams from "../data/editorial-native-diagrams.json";
 import { hasVisualCodeForArticle } from "../lib/visual-code-presentations.mjs";
 import { isInlineIllustrationAdopted } from "../lib/visual-image-decisions.mjs";
 import { compatibilityFor } from "../data/compatibility-urls.mjs";
@@ -90,6 +91,7 @@ const entryPoints = domainReferences(entry);
 const bookNavigation = series.length
   ? {
       title: d.series_title || series[0].data.title,
+      isCover: seriesIntroduction?.id === entry.id,
       chapterCount,
       tocLabel: isSerial ? `この連載の目次（全${chapterCount}回）` : undefined,
       items: series.map((item) => ({
@@ -122,7 +124,7 @@ const bookNavigation = series.length
   bookNavigation={bookNavigation}
   caseOverview={caseOverview}
 >
-  {(content.body.includes('editorial-figure') || content.body.includes('/diagrams/')) && <link slot="head" rel="stylesheet" href={`${base}/diagrams/editorial/figures.css`} />}
+  {(content.body.includes('editorial-figure') || content.body.includes('/diagrams/') || Object.keys(nativeDiagrams).some(source => content.body.includes(source))) && <link slot="head" rel="stylesheet" href={`${base}/diagrams/editorial/figures.css`} />}
   {hasVisualCodeForArticle(entry.id) && <link slot="head" rel="stylesheet" href={`${base}/diagrams/editorial/visual-flows.css`} />}
 
   {d.status === "draft" && <p class="meta" role="note">レビュー用初稿：内容・公開可否は所有者の確認前です。</p>}
@@ -144,10 +146,10 @@ const bookNavigation = series.length
           {d.summary}
         </p>
       )}
-      <p class="meta">
+      <p class="meta" data-article-dates>
         <span hidden data-pagefind-meta="status">公開</span>
         {publicationState && <span hidden={publicationState === "公開"}>状態：{publicationState}</span>}
-        <ContentHistory lastUpdated={d.last_updated} />
+        <ContentHistory createdAt={d.created_at} lastUpdated={d.last_updated} />
         <span hidden data-pagefind-meta="last_updated">{d.last_updated}</span>
         {d.published_at && <span hidden data-pagefind-meta="published_at">{d.published_at}</span>}
       </p>
@@ -205,6 +207,9 @@ const bookNavigation = series.length
       <ul>{evidenceLinks.map(item => <li><a href={url(item.id)}>{item.data.title}</a></li>)}</ul>
     </section>}
   </article>
+  {!isSerial && seriesIntroduction && seriesIntroduction.id !== entry.id && (
+    <p class="reading-path" data-book-return><a href={url(seriesIntroduction.id)}>表題ページへ戻る</a></p>
+  )}
   {readingSequence.length > 0 && (
     <nav
       class="pagination"
@@ -236,8 +241,3 @@ const bookNavigation = series.length
     window.addEventListener("hashchange", followLegacyPocFragment);
   </script>}
 </Site>
-
-<style>
-  .document-header > .eyebrow { order: 0; }
-  .document-header > .document-title-row { order: 1; }
-</style>

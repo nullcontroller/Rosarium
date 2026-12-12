@@ -84,14 +84,14 @@ test("long single-chapter and h3-only articles retain useful sections without in
 });
 
 test("page opening keeps metadata compact and places shared mobile contents after the title", () => {
-  const result = pageOpening('<nav class="breadcrumb"><a href="/ai/">AI</a></nav><article><header class="document-header"><h1>Title</h1></header><h2 id="a">Section</h2></article>', [{depth:2,slug:'a',text:'A & B'}], {title:'Book',chapterCount:1,items:[{href:'/chapter/',title:'Chapter',current:true}]});
+  const result = pageOpening('<nav class="breadcrumb"><a href="/ai/">AI</a></nav><article><header class="document-header"><h1>Title</h1></header><h2 id="a">Section</h2></article>', [{depth:2,slug:'a',text:'A & B'}], {title:'Book',isCover:false,chapterCount:1,items:[{href:'/chapter/',title:'Chapter',current:true}]});
   const $ = load(result.html);
   assert.equal($('.breadcrumb').length, 0);
   assert.match(result.breadcrumbHtml, /href="\/ai\/"/);
-  assert.equal($('.document-header').next().is('details.book-toc-mobile'), true);
+  assert.equal($('.document-header').next().is('[data-page-heading-toc]'), true);assert.equal($('[data-book-contents]').length,0);
   assert.equal($('[data-page-heading-toc] a').attr('href'), '#a');
   assert.equal($('[data-page-heading-toc] a').text(), 'A & B');
-  assert.equal($('a[aria-current="page"]').text(), 'Chapter');
+  assert.equal($('a[aria-current="page"]').length, 0);
   assert.equal($('h1').text(), 'Title');
   assert.equal($('[data-page-heading-toc]').is('[open]'), false);
 });
@@ -106,17 +106,17 @@ test("expanded page contents expose Japanese heading links and exclude history",
 
 test("serial contents use issue labels while existing Books retain chapter labels", () => {
   const items = [{ title: "第1回", href: "/essays/first/" }];
-  const serial = load(pageOpening("<header><h1>Series</h1></header>", [], { chapterCount: 6, tocLabel: "この連載の目次（全6回）", items }).html);
-  assert.equal(serial("summary").text(), "この連載の目次（全6回）");
-  const book = load(pageOpening("<header><h1>Book</h1></header>", [], { chapterCount: 11, items }).html);
-  assert.equal(book("summary").text(), "このBookの目次（全11章）");
+  const serial = load(pageOpening("<header><h1>Series</h1></header>", [], { isCover: true, chapterCount: 6, tocLabel: "この連載の目次（全6回）", items }).html);
+  assert.equal(serial("[data-book-contents] h2").text(), "この連載の目次（全6回）");
+  const book = load(pageOpening("<header><h1>Book</h1></header>", [], { isCover: true, chapterCount: 11, items }).html);
+  assert.equal(book("[data-book-contents] h2").text(), "全11章の構成");
 });
 
 test("a marked Book pitch precedes mobile contents and retained metadata", () => {
  const original='<article><header class="document-header"><h1>Book</h1><p class="lead" hidden data-pagefind-meta="summary">SEO summary</p><p class="meta">Last updated</p><p class="tags" data-pagefind-meta="tags">AI</p><p class="content-purpose">Read</p></header><p class="series-position-inline">12 chapters</p><div class="prose" data-book-introduction><p>Short pitch</p></div></article>';
- const result=pageOpening(original,[],{chapterCount:12,items:[{href:"/book/one/",title:"01. First"}]});
+ const result=pageOpening(original,[],{isCover:true,chapterCount:12,items:[{href:"/book/one/",title:"01. First"}]});
  const $=load(result.html);
- assert.equal($('[data-book-introduction]').next().attr('class'),'book-toc-mobile');
+ assert.equal($('.document-header').next().is('[data-book-contents]'),true);assert.equal($('[data-book-introduction]').text(),'Short pitch');assert.equal($('[data-book-contents]').closest('details').length,0);
  assert.equal($('.book-introduction-metadata .meta').length,1);
  assert.equal($('.book-introduction-metadata [data-pagefind-meta="tags"]').text(),'AI');
  assert.equal($('.document-header [data-pagefind-meta="summary"]').text(),'SEO summary');
@@ -170,4 +170,38 @@ test("month contents expose real links initially and skip nonexistent or empty t
  assert.deepEqual($('details a').map((_,el)=>$(el).attr('href')).get(),['#notes-2026-12','#notes-2026-11']);
  assert.equal($('[id="day"]').length,1);
  assert.equal(load(pageOpening('<h1>Short</h1>',[{depth:2,slug:'missing',text:'Missing'}]).html)('details').length,0);
+});
+
+test('Book creation and update dates remain directly below the title without duplicate metadata',()=>{
+ const original='<article><header class="document-header"><h1>Book</h1><p class="meta" data-article-dates><span class="content-created-at">Created</span><span class="content-last-updated">Updated</span></p><p class="tags">AI</p></header><div class="prose" data-book-introduction><p>Pitch</p></div></article>';
+ const $=load(pageOpening(original,[],{chapterCount:1,items:[{href:'/book/one/',title:'01. One'}]}).html);
+ assert.equal($('.document-header [data-article-dates]').length,1);
+ assert.equal($('.book-introduction-metadata [data-article-dates]').length,0);
+ assert.equal($('.content-created-at').length,1);assert.equal($('.content-last-updated').length,1);
+ assert.equal($('.book-introduction-metadata .tags').length,1);
+});
+
+
+test('static and article openings share title, dates and overview order without editing words',()=>{
+ for(const header of ['page-heading','document-header']){
+  const source=`<header class="${header}"><p class="lead">Exact overview</p><div class="document-title-row"><h1>Exact title</h1></div><p class="meta" data-article-dates>Exact dates</p></header><div class="prose"><h2>Exact heading</h2><p>Exact body.</p></div>`;
+  const $=load(pageOpening(source,[],undefined,{dateHtml:'<p class="site-last-updated">Fallback date</p>'}).html);
+  assert.deepEqual($('[data-page-opening]').children().map((_,el)=>$(el).text()).get(),['Exact title','Exact dates','Exact overview']);
+  assert.equal($('.site-last-updated').length,0);assert.equal($('.prose').text(),'Exact headingExact body.');
+ }
+ const $=load(pageOpening('<header class="page-heading"><div><h1>Title</h1><p class="lead">Summary</p></div></header>',[],undefined,{dateHtml:'<p class="site-last-updated">Actual date</p>'}).html);
+ assert.equal($('[data-page-opening] > h1').next().text(),'Actual date');
+ assert.equal($('[data-page-opening] .lead').text(),'Summary');
+ const again=load(pageOpening($.html(),[],undefined,{dateHtml:'<p class="site-last-updated">Actual date</p>'}).html);assert.equal(again('.site-last-updated').length,1);
+});
+
+
+test('Book covers alone show the complete chapter frame; detail pages retain only local contents',()=>{
+ const source='<header class="document-header"><h1>Exact title</h1><p class="lead">Exact overview</p></header><div class="prose"><h2 id="scope">Scope</h2><p>Exact body</p></div>';
+ const items=[{href:'/book/',title:'全体構成',current:true},{href:'/book/one/',title:'01. One',current:false},{href:'/book/two/',title:'02. Two',current:false}];
+ const cover=load(pageOpening(source,[],{isCover:true,chapterCount:2,items}).html);
+ assert.equal(cover('[data-book-contents] h2').text(),'全2章の構成');assert.equal(cover('[data-book-contents]').closest('details').length,0);
+ assert.deepEqual(cover('[data-book-contents] a').map((_,a)=>cover(a).attr('href')).get(),['/book/one/','/book/two/']);
+ const chapter=load(pageOpening(source,[{depth:2,slug:'scope',text:'Scope'}],{isCover:false,chapterCount:2,items:items.map(item=>({...item,current:item.href==='/book/one/'}))}).html);
+ assert.equal(chapter('[data-book-contents],[data-case-contents]').length,0);assert.deepEqual(chapter('[data-page-heading-toc] a').map((_,a)=>chapter(a).attr('href')).get(),['#scope']);assert.equal(chapter('.prose').text(),'ScopeExact body');
 });

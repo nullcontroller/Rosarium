@@ -6,6 +6,7 @@ title: 生成AI / RAGによる顧客サポートDX
 kind: case
 section: cases
 status: published
+created_at: "2026-09-28"
 last_updated: "2026-12-10"
 entry_points:
   - ai

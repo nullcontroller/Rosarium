@@ -1,0 +1,2039 @@
+[
+  {
+    "key": "investigation/architecture",
+    "title": "構成と担当範囲（概念図）",
+    "sources": [
+      "/diagrams/investigation/architecture"
+    ],
+    "nodes": [
+      {
+        "id": "n0",
+        "label": "A｜上位アプリケーション"
+      },
+      {
+        "id": "n1",
+        "label": "B｜通信インターフェース\n私の主担当・コード確認可能"
+      },
+      {
+        "id": "n2",
+        "label": "C｜デバイス通信処理\n担当者による内部評価・修正"
+      },
+      {
+        "id": "n3",
+        "label": "OSS｜通信ライブラリ"
+      }
+    ],
+    "edges": [
+      {
+        "from": "n0",
+        "to": "n1",
+        "label": "上位から呼出し",
+        "dashed": false
+      },
+      {
+        "from": "n1",
+        "to": "n2",
+        "label": "通信処理を呼出し",
+        "dashed": false
+      },
+      {
+        "from": "n2",
+        "to": "n3",
+        "label": "通信ライブラリを利用",
+        "dashed": false
+      }
+    ],
+    "notes": [
+      "呼出し",
+      "更新を含むCをBへ組込み評価",
+      "複数の境界をまたいで障害を調査"
+    ]
+  },
+  {
+    "key": "investigation/swimlanes",
+    "title": "三段階の調査スイムレーン",
+    "sources": [
+      "/diagrams/investigation/swimlanes"
+    ],
+    "nodes": [
+      {
+        "id": "n0",
+        "label": "第1段階｜私\nBを調査\n根拠を確認\n証拠・候補を\n引継ぐ",
+        "rank": 0
+      },
+      {
+        "id": "n1",
+        "label": "第1段階｜C担当者・委託先\n証拠・原因候補を受領\n追加確認を引き継ぐ",
+        "rank": 1
+      },
+      {
+        "id": "n2",
+        "label": "第2段階｜私（不関与）\n追加調査\n修正作業に\n関与しない\n報告を待つ",
+        "rank": 2
+      },
+      {
+        "id": "n3",
+        "label": "第2段階｜C担当者・委託先\n共同：原因特定・修正\nOSS更新と既存実装の\n不整合を調査・対応\n結果：クラッシュ解消",
+        "rank": 2
+      },
+      {
+        "id": "n4",
+        "label": "第3段階｜私\n私が再調査\n履歴と差分\nコード確認\n修正案提案\n効果確認依頼",
+        "rank": 3
+      },
+      {
+        "id": "n5",
+        "label": "第3段階｜担当者側\n担当者側：発生箇所を確認\n修正・実環境で効果確認\n結果：残存リーク解消",
+        "rank": 4
+      }
+    ],
+    "edges": [
+      {
+        "from": "n0",
+        "to": "n1",
+        "label": "証拠と候補を引継ぐ",
+        "dashed": false
+      },
+      {
+        "from": "n4",
+        "to": "n5",
+        "label": "修正と効果確認を依頼",
+        "dashed": false
+      }
+    ],
+    "notes": [
+      "私",
+      "C担当者",
+      "委託先",
+      "第1段階｜初期調査・引継ぎ",
+      "第2段階｜引継ぎ後の約2週間",
+      "第3段階｜残存リークを別課題にする",
+      "私の残存リーク対応の稼働工数は2人日",
+      "共同欄の個別作業分担は未確定",
+      "約2週間を私の工数へ算入しない",
+      "縦方向は順序を示し、期間に比例しない"
+    ]
+  },
+  {
+    "key": "investigation/variable-management",
+    "title": "変数管理方式の変化（概念図）",
+    "sources": [
+      "/diagrams/investigation/variable-management"
+    ],
+    "nodes": [
+      {
+        "id": "n0",
+        "label": "更新前のOSS\n共有される変数\nCは独自の管理方式でカスタマイズ"
+      },
+      {
+        "id": "n1",
+        "label": "更新後のOSS\n処理内のローカル変数へ変更\nメモリ解放処理も変更\nCには従来の管理を前提とした実装"
+      },
+      {
+        "id": "n2",
+        "label": "不整合：新しい解放処理と旧管理\n報告：不正なアドレスを解放する状態\n結果：対象クラッシュ"
+      },
+      {
+        "id": "n3",
+        "label": "C担当者・委託先が修正\n更新後の変数の扱いに実装を合わせる\n結果：クラッシュ解消"
+      }
+    ],
+    "edges": [
+      {
+        "from": "n0",
+        "to": "n1",
+        "label": "OSS更新で管理が変化",
+        "dashed": false
+      },
+      {
+        "from": "n1",
+        "to": "n2",
+        "label": "旧管理と解放が不整合",
+        "dashed": false
+      },
+      {
+        "from": "n2",
+        "to": "n3",
+        "label": "更新後の管理へ修正",
+        "dashed": false
+      }
+    ],
+    "notes": [
+      "対象：クラッシュの解消"
+    ]
+  },
+  {
+    "key": "investigation/separate-problems",
+    "title": "問題と修正結果を分ける",
+    "sources": [
+      "/diagrams/investigation/separate-problems"
+    ],
+    "nodes": [
+      {
+        "id": "n0",
+        "label": "対象：更新後のクラッシュ"
+      },
+      {
+        "id": "n1",
+        "label": "Bのロック解放漏れを修正\n結果：クラッシュは残った"
+      },
+      {
+        "id": "n2",
+        "label": "Cの先行リークを確認・修正\n結果：今回の直接原因として未確認"
+      },
+      {
+        "id": "n3",
+        "label": "C担当側が互換性問題を特定・修正\n結果：対象クラッシュが解消"
+      },
+      {
+        "id": "n4",
+        "label": "残存リークを調査\n前の修正で全体解決とはしない"
+      },
+      {
+        "id": "n5",
+        "label": "私の候補提示＋担当者の修正・検証\n結果：残存メモリリークを解消"
+      }
+    ],
+    "edges": [
+      {
+        "from": "n0",
+        "to": "n1",
+        "label": "ロックの不備を調査"
+      },
+      {
+        "from": "n1",
+        "to": "n2",
+        "label": "残るクラッシュを調査"
+      },
+      {
+        "from": "n2",
+        "to": "n3",
+        "label": "互換性問題を修正"
+      },
+      {
+        "from": "n3",
+        "to": "n4",
+        "label": "残存リークを別途調査"
+      },
+      {
+        "from": "n4",
+        "to": "n5",
+        "label": "候補提示と修正・検証"
+      }
+    ],
+    "notes": [
+      "ここからは別の現象を調査"
+    ]
+  },
+  {
+    "key": "investigation/lock-paths",
+    "title": "終了経路の比較（概念図）",
+    "sources": [
+      "/diagrams/investigation/lock-paths"
+    ],
+    "nodes": [
+      {
+        "id": "n0",
+        "label": "ロックを取得"
+      },
+      {
+        "id": "n1",
+        "label": "異常終了経路"
+      },
+      {
+        "id": "n2",
+        "label": "正常終了経路"
+      },
+      {
+        "id": "n3",
+        "label": "所有権を解放\n（既存処理）"
+      },
+      {
+        "id": "n4",
+        "label": "所有権解放が欠落\n【確認した不備】"
+      },
+      {
+        "id": "n5",
+        "label": "同期オブジェクト\nを破棄"
+      },
+      {
+        "id": "n6",
+        "label": "同期オブジェクト\nを破棄"
+      },
+      {
+        "id": "n7",
+        "label": "修正は実施 → 対象クラッシュは残存\n不備の存在と直接原因は別"
+      }
+    ],
+    "edges": [
+      {
+        "from": "n0",
+        "to": "n1",
+        "label": "異常終了の場合",
+        "dashed": false
+      },
+      {
+        "from": "n0",
+        "to": "n2",
+        "label": "正常終了の場合",
+        "dashed": false
+      },
+      {
+        "from": "n1",
+        "to": "n3",
+        "label": "既存の解放処理",
+        "dashed": false
+      },
+      {
+        "from": "n2",
+        "to": "n4",
+        "label": "所有権解放が欠落",
+        "dashed": false
+      },
+      {
+        "from": "n3",
+        "to": "n5",
+        "label": "解放後に破棄",
+        "dashed": false
+      },
+      {
+        "from": "n4",
+        "to": "n6",
+        "label": "解放せずに破棄",
+        "dashed": false
+      }
+    ],
+    "notes": [
+      "修正案：正常経路でも",
+      "所有権を解放してから破棄する"
+    ]
+  },
+  {
+    "key": "investigation/input",
+    "title": "情報と依頼作業の見直し",
+    "sources": [
+      "/diagrams/investigation/input"
+    ],
+    "nodes": [
+      {
+        "id": "n0",
+        "label": "私：背景と調査結果を要約して渡す"
+      },
+      {
+        "id": "n1",
+        "label": "AI：一般的な方針を提示\n次のコード箇所は未特定"
+      },
+      {
+        "id": "n2",
+        "label": "私：要約の情報欠落を疑う\n元の調査結果を追加"
+      },
+      {
+        "id": "n3",
+        "label": "AI：調査の選択肢と手順を提示\n方針だけでは箇所を選べない"
+      },
+      {
+        "id": "n4",
+        "label": "私：横断検索へ依頼を切替\n質問に答えながら探索を継続"
+      },
+      {
+        "id": "n5",
+        "label": "AI：不具合候補を提示\n私：該当コードを確認"
+      }
+    ],
+    "edges": [
+      {
+        "from": "n0",
+        "to": "n1",
+        "label": "背景と調査結果を提供",
+        "dashed": false
+      },
+      {
+        "from": "n1",
+        "to": "n2",
+        "label": "一般的な回答を評価",
+        "dashed": false
+      },
+      {
+        "from": "n2",
+        "to": "n3",
+        "label": "元の調査結果を追加",
+        "dashed": false
+      },
+      {
+        "from": "n3",
+        "to": "n4",
+        "label": "方針だけでは箇所未特定",
+        "dashed": false
+      },
+      {
+        "from": "n4",
+        "to": "n5",
+        "label": "関連コードを横断探索",
+        "dashed": false
+      }
+    ],
+    "notes": []
+  },
+  {
+    "key": "investigation/scope",
+    "title": "初期調査範囲の選択",
+    "sources": [
+      "/diagrams/investigation/scope"
+    ],
+    "nodes": [
+      {
+        "id": "observed",
+        "label": "観測：Cの更新後にクラッシュ"
+      },
+      {
+        "id": "n0",
+        "label": "Bから調査\n自分でコードを確認\nAIの指摘を評価可能\n【採用】"
+      },
+      {
+        "id": "n1",
+        "label": "Cを直接調査\n内部知識が不足\n独力の評価に制約\n【当初は見送り】"
+      },
+      {
+        "id": "n2",
+        "label": "Bの不備と\n引継ぐ証拠を調査"
+      },
+      {
+        "id": "n3",
+        "label": "証拠を得た段階でCへ移行\nC直接調査を全面否定しない"
+      }
+    ],
+    "edges": [
+      {
+        "from": "observed",
+        "to": "n0",
+        "label": "評価可能なBを採用",
+        "dashed": false
+      },
+      {
+        "from": "observed",
+        "to": "n1",
+        "label": "C直接調査は当初見送り",
+        "dashed": true
+      },
+      {
+        "from": "n0",
+        "to": "n2",
+        "label": "不備と証拠を確認",
+        "dashed": false
+      },
+      {
+        "from": "n2",
+        "to": "n3",
+        "label": "証拠をC側へ引継ぐ",
+        "dashed": false
+      },
+      {
+        "from": "n1",
+        "to": "n3",
+        "label": "比較した初期選択肢",
+        "dashed": true
+      }
+    ],
+    "notes": []
+  },
+  {
+    "key": "investigation/scope-comparison",
+    "title": "初期調査と再調査の範囲",
+    "sources": [
+      "/diagrams/investigation/scope-comparison"
+    ],
+    "nodes": [
+      {
+        "id": "n0",
+        "label": "初期調査\n対象：更新後の組合せでクラッシュ\n責任箇所・原因の範囲が広く未確定\n私：自分で評価できるBを先に調査\n結果：証拠と候補をC側へ引継ぐ"
+      },
+      {
+        "id": "n1",
+        "label": "引継ぎ後：私が不関与の約2週間\nC担当者・委託先の調査と修正\nクラッシュ解消後も別のリーク残存"
+      },
+      {
+        "id": "n2",
+        "label": "残存リークの再調査\n既知：対象処理・履歴・正常／異常版\n私：履歴全文と両版のコードを渡す\n判断：評価できる差分へ対象を限定\nC全体を一から再調査したのではない"
+      }
+    ],
+    "edges": [
+      {
+        "from": "n0",
+        "to": "n1",
+        "label": "証拠と候補を引継ぐ",
+        "dashed": false
+      },
+      {
+        "from": "n1",
+        "to": "n2",
+        "label": "残存リークを再調査",
+        "dashed": false
+      }
+    ],
+    "notes": [
+      "範囲の縮小を精度や工数の優位性へ換算しない"
+    ]
+  },
+  {
+    "key": "investigation/version-diff",
+    "title": "正常版・異常版から候補を調べる",
+    "sources": [
+      "/diagrams/investigation/version-diff"
+    ],
+    "nodes": [
+      {
+        "id": "n0",
+        "label": "正常条件のOSS版\n今回のリークなし\n比較用コードを渡す"
+      },
+      {
+        "id": "n1",
+        "label": "異常条件のOSS版\n今回のリークあり\n比較用コードを渡す"
+      },
+      {
+        "id": "n2",
+        "label": "AI：両版の差分を調査\n更新に関係する原因候補を提示\n差分の存在だけで原因としない"
+      },
+      {
+        "id": "n3",
+        "label": "私：複数候補の関連性を評価\nOSS更新・対象処理との対応を優先\n実際のコードを読み修正案を提案"
+      },
+      {
+        "id": "n4",
+        "label": "担当者側：発生箇所を確認\n修正と実環境での効果検証\n著者の環境では効果確認できない"
+      }
+    ],
+    "edges": [
+      {
+        "from": "n0",
+        "to": "n2",
+        "label": "正常条件のコードを提供",
+        "dashed": false
+      },
+      {
+        "from": "n1",
+        "to": "n2",
+        "label": "異常条件のコードを提供",
+        "dashed": false
+      },
+      {
+        "from": "n2",
+        "to": "n3",
+        "label": "差分候補を人間が評価",
+        "dashed": false
+      },
+      {
+        "from": "n3",
+        "to": "n4",
+        "label": "根拠付きで確認を依頼",
+        "dashed": false
+      }
+    ],
+    "notes": [
+      "正常版の全機能を保証しない",
+      "内部の差分・バージョン番号は非掲載"
+    ]
+  },
+  {
+    "key": "investigation/leak-investigation",
+    "title": "残存リークの仮説検証",
+    "sources": [
+      "/diagrams/investigation/leak-investigation"
+    ],
+    "nodes": [
+      {
+        "id": "n0",
+        "label": "私：蓄積された履歴を渡す\n関連コードを自分でも確認"
+      },
+      {
+        "id": "n1",
+        "label": "私：問題のある版と前回版を指定\nAI：差分から二つの案を提示"
+      },
+      {
+        "id": "n2",
+        "label": "候補1\n関係が薄いと判断\n今回の対象に不採用"
+      },
+      {
+        "id": "n3",
+        "label": "候補2\n関連処理と整合\nコードを直接確認"
+      },
+      {
+        "id": "n4",
+        "label": "私：根拠付きで\n修正・効果確認依頼"
+      },
+      {
+        "id": "n5",
+        "label": "担当者：問題確認・修正・検証\n残存リークの解決"
+      }
+    ],
+    "edges": [
+      {
+        "from": "n0",
+        "to": "n1",
+        "label": "履歴と両版を指定",
+        "dashed": false
+      },
+      {
+        "from": "n1",
+        "to": "n2",
+        "label": "対象との関連が薄い",
+        "dashed": false
+      },
+      {
+        "from": "n1",
+        "to": "n3",
+        "label": "対象の処理と整合",
+        "dashed": false
+      },
+      {
+        "from": "n3",
+        "to": "n4",
+        "label": "コードを確認し採用",
+        "dashed": false
+      },
+      {
+        "from": "n4",
+        "to": "n5",
+        "label": "修正と効果確認を依頼",
+        "dashed": false
+      }
+    ],
+    "notes": [
+      "候補のAI提示と、人間による採用は別"
+    ]
+  },
+  {
+    "key": "investigation/method",
+    "title": "結果から調査方針へ戻る",
+    "sources": [
+      "/diagrams/investigation/method"
+    ],
+    "nodes": [
+      {
+        "id": "n0",
+        "label": "観測事実を集める"
+      },
+      {
+        "id": "n1",
+        "label": "仮説と未確認事項を置く"
+      },
+      {
+        "id": "n2",
+        "label": "評価できる範囲と手段を選ぶ"
+      },
+      {
+        "id": "n3",
+        "label": "AI探索・コード確認・動的証拠"
+      },
+      {
+        "id": "n4",
+        "label": "結果と仮説を照合する"
+      },
+      {
+        "id": "n5",
+        "label": "担当者と修正・検証を連携\n根拠と責任範囲を引き継ぐ"
+      }
+    ],
+    "edges": [
+      {
+        "from": "n0",
+        "to": "n1",
+        "label": "観測から仮説を設定",
+        "dashed": false
+      },
+      {
+        "from": "n1",
+        "to": "n2",
+        "label": "確認可能な範囲を選択",
+        "dashed": false
+      },
+      {
+        "from": "n2",
+        "to": "n3",
+        "label": "調査を実行",
+        "dashed": false
+      },
+      {
+        "from": "n3",
+        "to": "n4",
+        "label": "結果と仮説を比較",
+        "dashed": false
+      },
+      {
+        "from": "n4",
+        "to": "n1",
+        "label": "仮説・範囲を再検討",
+        "dashed": false
+      },
+      {
+        "from": "n4",
+        "to": "n5",
+        "label": "根拠付きで修正を依頼",
+        "dashed": false
+      }
+    ],
+    "notes": []
+  },
+  {
+    "key": "investigation/handoff",
+    "title": "証拠と候補の引継ぎ",
+    "sources": [
+      "/diagrams/investigation/handoff"
+    ],
+    "nodes": [
+      {
+        "id": "n0",
+        "label": "観測された証拠\n例外・呼出し履歴\n不正な変数状態"
+      },
+      {
+        "id": "n1",
+        "label": "原因の候補\nAIが提示する説明\nその時点では未確定"
+      },
+      {
+        "id": "n2",
+        "label": "私：Cの開発環境へ文脈を渡す\n既知の結果・残る現象・次の問い"
+      },
+      {
+        "id": "n3",
+        "label": "AI：関連コードを調べ候補を提示\n私：根拠と未確認事項を整理"
+      },
+      {
+        "id": "n4",
+        "label": "C担当者：追加確認・修正判断\n実装と実環境での効果検証"
+      }
+    ],
+    "edges": [
+      {
+        "from": "n0",
+        "to": "n2",
+        "label": "実行時の証拠を共有",
+        "dashed": false
+      },
+      {
+        "from": "n1",
+        "to": "n2",
+        "label": "未確定の候補を共有",
+        "dashed": false
+      },
+      {
+        "from": "n2",
+        "to": "n3",
+        "label": "関連コードを調査",
+        "dashed": false
+      },
+      {
+        "from": "n3",
+        "to": "n4",
+        "label": "根拠と未確認を引継ぐ",
+        "dashed": false
+      }
+    ],
+    "notes": [
+      "候補の提示 ≠ 採用する修正の決定"
+    ]
+  },
+  {
+    "key": "spec-reference/architecture",
+    "title": "採用したレビュー方式（概念図）",
+    "sources": [
+      "/diagrams/spec-reference/architecture"
+    ],
+    "nodes": [
+      {
+        "id": "n0",
+        "label": "私｜レビュー対象を準備"
+      },
+      {
+        "id": "n1",
+        "label": "業務上のリポジトリ\nMD\nMD\nMD\nファイル単位のMarkdown"
+      },
+      {
+        "id": "n2",
+        "label": "生成AI｜横断レビュー\n必要な記述と現在のコードを照合"
+      },
+      {
+        "id": "n3",
+        "label": "指摘事項・根拠・修正候補"
+      },
+      {
+        "id": "n4",
+        "label": "私｜根拠とコードを確認\n修正するか現状維持かを判断"
+      }
+    ],
+    "edges": [
+      {
+        "from": "n0",
+        "to": "n1",
+        "label": "仕様書を配置",
+        "dashed": false
+      },
+      {
+        "from": "n2",
+        "to": "n1",
+        "label": "対象文書を参照",
+        "dashed": true
+      },
+      {
+        "from": "n2",
+        "to": "n3",
+        "label": "問題・根拠・候補を提示",
+        "dashed": false
+      },
+      {
+        "from": "n3",
+        "to": "n4",
+        "label": "人間が採否を確認",
+        "dashed": false
+      }
+    ],
+    "notes": [
+      "配置",
+      "文書参照",
+      "文書を参照できることは網羅性の保証ではない"
+    ]
+  },
+  {
+    "key": "editorial/career-problem-solving",
+    "title": "著者の技術判断とAIの作業支援",
+    "sources": [
+      "/diagrams/editorial/career-problem-solving-wide"
+    ],
+    "nodes": [
+      {
+        "id": "n0",
+        "label": "調査",
+        "rank": 0
+      },
+      {
+        "id": "n1",
+        "label": "要件整理",
+        "rank": 1
+      },
+      {
+        "id": "n2",
+        "label": "設計・実装",
+        "rank": 2
+      },
+      {
+        "id": "n3",
+        "label": "検証",
+        "rank": 3
+      },
+      {
+        "id": "n4",
+        "label": "人間：根拠確認・技術判断\n調査結果の\n妥当性確認\n要求・制約の\n判断\n設計方式の\n選択\n成果物の\n採否判断",
+        "rank": 4
+      },
+      {
+        "id": "n5",
+        "label": "AI：探索・分析・作業支援\nコード・資料の\n探索\n情報整理・分析\n仮説・候補の提示\n実装支援\n検証の支援",
+        "rank": 4
+      }
+    ],
+    "edges": [
+      {
+        "from": "n0",
+        "to": "n1",
+        "label": "調査結果から要求を整理",
+        "dashed": false
+      },
+      {
+        "from": "n1",
+        "to": "n2",
+        "label": "要求から実現方法を選択",
+        "dashed": false
+      },
+      {
+        "from": "n2",
+        "to": "n3",
+        "label": "成果物を検証",
+        "dashed": false
+      }
+    ],
+    "notes": [
+      "各工程を横断する役割"
+    ]
+  },
+  {
+    "key": "editorial/operational-reform-analysis",
+    "title": "申請業務の境界とタスクの構造",
+    "sources": [
+      "/diagrams/editorial/operational-reform-analysis-wide"
+    ],
+    "nodes": [
+      {
+        "id": "n0",
+        "label": "供給者\n申請者\n規程管理者",
+        "rank": 0
+      },
+      {
+        "id": "n1",
+        "label": "入力\n申請・規程",
+        "rank": 1
+      },
+      {
+        "id": "n2",
+        "label": "処理\n受付・確認",
+        "rank": 2
+      },
+      {
+        "id": "n3",
+        "label": "出力\n決定・記録",
+        "rank": 3
+      },
+      {
+        "id": "n4",
+        "label": "利用者\n申請者・後続",
+        "rank": 4
+      },
+      {
+        "id": "n5",
+        "label": "目標：必要な判断を完了",
+        "rank": 5
+      },
+      {
+        "id": "n6",
+        "label": "内容を確認",
+        "rank": 6
+      },
+      {
+        "id": "n7",
+        "label": "根拠を照合",
+        "rank": 6
+      },
+      {
+        "id": "n8",
+        "label": "権限者が判断",
+        "rank": 6
+      }
+    ],
+    "edges": [
+      {
+        "from": "n0",
+        "to": "n1",
+        "label": "申請・規程を提供",
+        "dashed": false
+      },
+      {
+        "from": "n1",
+        "to": "n2",
+        "label": "入力を受付・確認",
+        "dashed": false
+      },
+      {
+        "from": "n2",
+        "to": "n3",
+        "label": "決定・記録を出力",
+        "dashed": false
+      },
+      {
+        "from": "n3",
+        "to": "n4",
+        "label": "申請者・後続へ通知",
+        "dashed": false
+      },
+      {
+        "from": "n5",
+        "to": "n6",
+        "label": "内容確認へ分解",
+        "dashed": true
+      },
+      {
+        "from": "n5",
+        "to": "n7",
+        "label": "根拠照合へ分解",
+        "dashed": true
+      },
+      {
+        "from": "n5",
+        "to": "n8",
+        "label": "権限者の判断へ分解",
+        "dashed": true
+      }
+    ],
+    "notes": [
+      "SIPOCは境界、IPOは入力・処理・出力を見る",
+      "HTAの実行計画：確認 → 照合 → 判断／不備時は確認へ"
+    ]
+  },
+  {
+    "key": "editorial/operational-reform-delegation",
+    "title": "候補の生成と、承認・実行の境界",
+    "sources": [
+      "/diagrams/editorial/operational-reform-delegation-wide"
+    ],
+    "nodes": [
+      {
+        "id": "n0",
+        "label": "権限内の申請\n有効な規程"
+      },
+      {
+        "id": "n1",
+        "label": "AIの候補\n未承認"
+      },
+      {
+        "id": "n2",
+        "label": "人間の確認\n承認"
+      },
+      {
+        "id": "n3",
+        "label": "根拠不足・例外なら停止"
+      },
+      {
+        "id": "n4",
+        "label": "正式記録へ反映"
+      }
+    ],
+    "edges": [
+      {
+        "from": "n0",
+        "to": "n1",
+        "label": "申請と有効な規程を参照",
+        "dashed": false
+      },
+      {
+        "from": "n1",
+        "to": "n2",
+        "label": "確認可能な回答候補",
+        "dashed": false
+      },
+      {
+        "from": "n1",
+        "to": "n3",
+        "label": "根拠不足・例外",
+        "dashed": false
+      },
+      {
+        "from": "n3",
+        "to": "n2",
+        "label": "停止内容を人間が確認",
+        "dashed": false
+      },
+      {
+        "from": "n2",
+        "to": "n4",
+        "label": "承認済みの結果のみ",
+        "dashed": false
+      }
+    ],
+    "notes": [
+      "人間が責任を持つ",
+      "AIに承認を移さない"
+    ]
+  },
+  {
+    "key": "editorial/it-investment-knowledge-boundaries",
+    "title": "企業の境界と業務知識の境界",
+    "sources": [
+      "/diagrams/editorial/it-investment-knowledge-boundaries-wide"
+    ],
+    "nodes": [
+      {
+        "id": "n0",
+        "label": "共有できる企業共通の知識\n文化・規則・共通基盤"
+      },
+      {
+        "id": "n1",
+        "label": "現業部門A\n固有の業務知識\n目的・判断・制約"
+      },
+      {
+        "id": "n2",
+        "label": "社内FDE\n部門ごとに分析"
+      },
+      {
+        "id": "n3",
+        "label": "現業部門B\n固有の業務知識\n目的・判断・制約"
+      }
+    ],
+    "edges": [
+      {
+        "from": "n0",
+        "to": "n1",
+        "label": "共通の規則を参照",
+        "dashed": true
+      },
+      {
+        "from": "n0",
+        "to": "n2",
+        "label": "共通の規則を参照",
+        "dashed": true
+      },
+      {
+        "from": "n0",
+        "to": "n3",
+        "label": "共通の規則を参照",
+        "dashed": true
+      },
+      {
+        "from": "n2",
+        "to": "n1",
+        "label": "部門Aの業務を分析",
+        "dashed": false
+      },
+      {
+        "from": "n2",
+        "to": "n3",
+        "label": "部門Bの業務を分析",
+        "dashed": false
+      }
+    ],
+    "notes": [
+      "企業の境界",
+      "企業内の所属と、業務を理解することは別"
+    ]
+  },
+  {
+    "key": "editorial/it-investment-boundary",
+    "title": "現業主体と横断的専門支援",
+    "sources": [
+      "/diagrams/editorial/it-investment-boundary-wide"
+    ],
+    "nodes": [
+      {
+        "id": "n0",
+        "label": "経営・IT戦略\n投資方針・全社最適・承認",
+        "rank": 0
+      },
+      {
+        "id": "n1",
+        "label": "現業部門A\n課題・構想・要求\n判断能力を育成・成果評価",
+        "rank": 1
+      },
+      {
+        "id": "n2",
+        "label": "現業部門B\n課題・構想・要求\n判断能力を育成・成果評価",
+        "rank": 1
+      },
+      {
+        "id": "n3",
+        "label": "横断的な専門支援（社内・社外）\nFDE・アーキテクト・専門家／AIは作業支援\n共通基盤・レビュー・知識移転",
+        "rank": 0
+      }
+    ],
+    "edges": [
+      {
+        "from": "n0",
+        "to": "n1",
+        "label": "投資方針・承認条件",
+        "dashed": false
+      },
+      {
+        "from": "n0",
+        "to": "n2",
+        "label": "投資方針・承認条件",
+        "dashed": false
+      },
+      {
+        "from": "n3",
+        "to": "n1",
+        "label": "専門支援・レビュー",
+        "dashed": false
+      },
+      {
+        "from": "n3",
+        "to": "n2",
+        "label": "専門支援・レビュー",
+        "dashed": false
+      }
+    ],
+    "notes": []
+  },
+  {
+    "key": "editorial/it-investment-cycle",
+    "title": "業務改革の習慣の転換",
+    "sources": [
+      "/diagrams/editorial/it-investment-cycle-wide"
+    ],
+    "nodes": [
+      {
+        "id": "n0",
+        "label": "従来の依存型\n現業担当者\n専門家へ改善を依頼",
+        "rank": 0
+      },
+      {
+        "id": "n1",
+        "label": "専門家が分析・構想\n設計を支援",
+        "rank": 1
+      },
+      {
+        "id": "n2",
+        "label": "システムを導入",
+        "rank": 2
+      },
+      {
+        "id": "n3",
+        "label": "次の改善も\n専門家へ依頼",
+        "rank": 3
+      },
+      {
+        "id": "n4",
+        "label": "目指す現業主体型\n現業担当者\n自ら業務を分析",
+        "rank": 4
+      },
+      {
+        "id": "n5",
+        "label": "改善方法を構想",
+        "rank": 5
+      },
+      {
+        "id": "n6",
+        "label": "専門家・AIが補完",
+        "rank": 6
+      },
+      {
+        "id": "n7",
+        "label": "実装・成果評価",
+        "rank": 7
+      },
+      {
+        "id": "n8",
+        "label": "業務知識と\n判断根拠を蓄積",
+        "rank": 8
+      },
+      {
+        "id": "n9",
+        "label": "現業が次の改善を構想",
+        "rank": 9
+      }
+    ],
+    "edges": [
+      {
+        "from": "n0",
+        "to": "n1",
+        "label": "分析・構想を依頼",
+        "dashed": false
+      },
+      {
+        "from": "n1",
+        "to": "n2",
+        "label": "システムを導入",
+        "dashed": false
+      },
+      {
+        "from": "n2",
+        "to": "n3",
+        "label": "次の改善が発生",
+        "dashed": false
+      },
+      {
+        "from": "n4",
+        "to": "n5",
+        "label": "業務分析から構想",
+        "dashed": false
+      },
+      {
+        "from": "n5",
+        "to": "n6",
+        "label": "専門性とAIで補完",
+        "dashed": false
+      },
+      {
+        "from": "n6",
+        "to": "n7",
+        "label": "実装と成果評価",
+        "dashed": false
+      },
+      {
+        "from": "n7",
+        "to": "n8",
+        "label": "知識・判断根拠を蓄積",
+        "dashed": false
+      },
+      {
+        "from": "n8",
+        "to": "n9",
+        "label": "蓄積を次の構想へ",
+        "dashed": false
+      },
+      {
+        "from": "n3",
+        "to": "n0",
+        "label": "再び専門家へ依頼",
+        "dashed": false
+      },
+      {
+        "from": "n9",
+        "to": "n4",
+        "label": "現業が次の業務分析",
+        "dashed": false
+      }
+    ],
+    "notes": [
+      "従来の依存型",
+      "目指す現業主体型",
+      "依頼先だけを変えても",
+      "改革の主体は変わらない",
+      "責任分担と行動様式を比較する概念モデル"
+    ]
+  },
+  {
+    "key": "editorial/operational-reform-knowledge",
+    "title": "業務知識の正本と二つの利用経路",
+    "sources": [
+      "/diagrams/editorial/operational-reform-knowledge-wide"
+    ],
+    "nodes": [
+      {
+        "id": "n0",
+        "label": "規程・判断記録の正本\n版・有効期間・権限"
+      },
+      {
+        "id": "n1",
+        "label": "人間が根拠を確認\n判断と知識継承"
+      },
+      {
+        "id": "n2",
+        "label": "権限に沿って検索\nAIへ文脈を組立て"
+      },
+      {
+        "id": "n3",
+        "label": "候補生成・根拠の照合"
+      }
+    ],
+    "edges": [
+      {
+        "from": "n0",
+        "to": "n1",
+        "label": "人間が原本を参照",
+        "dashed": true
+      },
+      {
+        "from": "n0",
+        "to": "n2",
+        "label": "権限に沿って検索",
+        "dashed": true
+      },
+      {
+        "from": "n2",
+        "to": "n3",
+        "label": "必要な文脈で候補生成",
+        "dashed": false
+      },
+      {
+        "from": "n3",
+        "to": "n1",
+        "label": "回答の根拠を人間が照合",
+        "dashed": false
+      },
+      {
+        "from": "n1",
+        "to": "n0",
+        "label": "人間が確認して更新",
+        "dashed": false
+      }
+    ],
+    "notes": [
+      "正本は人間が管理・更新する／AI出力を自動で正本にしない"
+    ]
+  },
+  {
+    "key": "editorial/operational-reform-redesign",
+    "title": "申請業務の現状と改善案",
+    "sources": [
+      "/diagrams/editorial/operational-reform-redesign-wide"
+    ],
+    "nodes": [
+      {
+        "id": "n0",
+        "label": "申請を受付"
+      },
+      {
+        "id": "n1",
+        "label": "不足を繰返し照会"
+      },
+      {
+        "id": "n2",
+        "label": "権限者が承認"
+      },
+      {
+        "id": "n3",
+        "label": "提出時の\nルール確認"
+      },
+      {
+        "id": "n4",
+        "label": "AIが整理\n根拠候補"
+      },
+      {
+        "id": "n5",
+        "label": "人間が確認\n承認"
+      },
+      {
+        "id": "n6",
+        "label": "正式な\n記録"
+      }
+    ],
+    "edges": [
+      {
+        "from": "n0",
+        "to": "n1",
+        "label": "不足事項を照会",
+        "dashed": false
+      },
+      {
+        "from": "n1",
+        "to": "n2",
+        "label": "確認後に承認",
+        "dashed": false
+      },
+      {
+        "from": "n3",
+        "to": "n4",
+        "label": "確認済み入力を整理",
+        "dashed": false
+      },
+      {
+        "from": "n4",
+        "to": "n5",
+        "label": "根拠候補を人間が確認",
+        "dashed": false
+      },
+      {
+        "from": "n5",
+        "to": "n6",
+        "label": "承認結果を記録",
+        "dashed": false
+      }
+    ],
+    "notes": [
+      "As-Is：現在の業務を事実で捉える",
+      "ECRS：不要・重複・順序・複雑さを見直す",
+      "To-Be：役割と情報の流れを再設計",
+      "例外は人へ／重複台帳は必要性を確かめて統合"
+    ]
+  },
+  {
+    "key": "editorial/operational-reform-evaluation",
+    "title": "出力品質・利用・業務成果を分ける",
+    "sources": [
+      "/diagrams/editorial/operational-reform-evaluation-wide"
+    ],
+    "nodes": [
+      {
+        "id": "n0",
+        "label": "業務目的と導入前の基準"
+      },
+      {
+        "id": "n1",
+        "label": "出力品質\n根拠・欠落・誤り"
+      },
+      {
+        "id": "n2",
+        "label": "現業での利用\n確認・修正・停止"
+      },
+      {
+        "id": "n3",
+        "label": "業務全体の成果\n完了・待ち・手戻り"
+      },
+      {
+        "id": "n4",
+        "label": "比較して、次の改善を決める"
+      }
+    ],
+    "edges": [
+      {
+        "from": "n0",
+        "to": "n1",
+        "label": "導入前の品質と比較",
+        "dashed": false
+      },
+      {
+        "from": "n0",
+        "to": "n2",
+        "label": "導入前の利用と比較",
+        "dashed": false
+      },
+      {
+        "from": "n0",
+        "to": "n3",
+        "label": "導入前の業務成果と比較",
+        "dashed": false
+      },
+      {
+        "from": "n2",
+        "to": "n4",
+        "label": "評価を改善判断へ",
+        "dashed": false
+      }
+    ],
+    "notes": []
+  },
+  {
+    "key": "editorial/scope-roles",
+    "title": "資産管理に必要な役割を分ける",
+    "sources": [
+      "/diagrams/editorial/scope-roles-wide"
+    ],
+    "nodes": [
+      {
+        "id": "purpose",
+        "label": "資産状況を把握する"
+      },
+      {
+        "id": "n0",
+        "label": "自作：資産管理アプリA\n相場終了後の価格を自動取得\n日常的な資産評価\n必要な切り口で評価額を把握"
+      },
+      {
+        "id": "n1",
+        "label": "既製の資産管理サービス\n即時性が必要な価格確認\n必要なときに別途利用"
+      }
+    ],
+    "edges": [
+      {
+        "from": "purpose",
+        "to": "n0",
+        "label": "日常の評価を自作で管理",
+        "dashed": false
+      },
+      {
+        "from": "purpose",
+        "to": "n1",
+        "label": "即時の価格を必要時に確認",
+        "dashed": false
+      }
+    ],
+    "notes": []
+  },
+  {
+    "key": "editorial/scope-capacity",
+    "title": "開発と保守の条件から採用範囲を定める",
+    "sources": [
+      "/diagrams/editorial/scope-capacity-wide"
+    ],
+    "nodes": [
+      {
+        "id": "n0",
+        "label": "初期開発で確かめる\n開発の実現可能性\n実装・動作・初期検証"
+      },
+      {
+        "id": "n1",
+        "label": "利用中も確保し続ける\n継続的な保守能力\n時間・人・知識・検証・復旧・予算"
+      },
+      {
+        "id": "n2",
+        "label": "採用する範囲\n価値・品質を満たし\n維持責任を引き受けられる範囲"
+      }
+    ],
+    "edges": [
+      {
+        "from": "n0",
+        "to": "n2",
+        "label": "実現可能性を確認",
+        "dashed": false
+      },
+      {
+        "from": "n1",
+        "to": "n2",
+        "label": "継続保守の条件を確認",
+        "dashed": false
+      }
+    ],
+    "notes": []
+  },
+  {
+    "key": "spec-reference/comparison",
+    "title": "三つの参照方式（模式図）",
+    "sources": [
+      "/diagrams/spec-reference/comparison"
+    ],
+    "nodes": [
+      {
+        "id": "a",
+        "label": "方式1｜個別提供【不採用】\nMD / MD / MD",
+        "rank": 0
+      },
+      {
+        "id": "ai1",
+        "label": "生成AI\nファイルを個別に渡す",
+        "rank": 1
+      },
+      {
+        "id": "b",
+        "label": "方式2｜Python統合【不採用】\nMD / MD / MD",
+        "rank": 2
+      },
+      {
+        "id": "python",
+        "label": "Pythonによる統合",
+        "rank": 3
+      },
+      {
+        "id": "long",
+        "label": "長大なMarkdown文書",
+        "rank": 4
+      },
+      {
+        "id": "ai2",
+        "label": "生成AI",
+        "rank": 5
+      },
+      {
+        "id": "c",
+        "label": "方式3｜リポジトリ参照【採用】\nリポジトリ\nMD / MD / MD",
+        "rank": 6
+      },
+      {
+        "id": "ai3",
+        "label": "生成AI",
+        "rank": 7
+      }
+    ],
+    "edges": [
+      {
+        "from": "a",
+        "to": "ai1",
+        "label": "ファイルを個別に提供"
+      },
+      {
+        "from": "b",
+        "to": "python",
+        "label": "各ファイルを読込み"
+      },
+      {
+        "from": "python",
+        "to": "long",
+        "label": "単一文書へ統合"
+      },
+      {
+        "from": "long",
+        "to": "ai2",
+        "label": "統合した文書を提供"
+      },
+      {
+        "from": "ai3",
+        "to": "c",
+        "label": "必要な文書を参照",
+        "dashed": true
+      }
+    ],
+    "notes": [
+      "課題：多数のファイルの提供に手間",
+      "課題：単一文書が長くなりすぎる"
+    ]
+  },
+  {
+    "key": "editorial/ecrs-handoff",
+    "title": "確認の担当とタイミングの比較",
+    "sources": [
+      "/diagrams/editorial/ecrs-handoff-wide"
+    ],
+    "nodes": [
+      {
+        "id": "a",
+        "label": "現在の手順\n人間｜入力"
+      },
+      {
+        "id": "b",
+        "label": "AI｜確認"
+      },
+      {
+        "id": "c",
+        "label": "人間｜再確認"
+      },
+      {
+        "id": "d",
+        "label": "システム｜登録"
+      },
+      {
+        "id": "x",
+        "label": "組み替え後\nシステム｜情報を取得"
+      },
+      {
+        "id": "y",
+        "label": "AI｜整理"
+      },
+      {
+        "id": "z",
+        "label": "人間｜例外だけ確認"
+      }
+    ],
+    "edges": [
+      {
+        "from": "a",
+        "to": "b",
+        "label": "入力内容を確認"
+      },
+      {
+        "from": "b",
+        "to": "c",
+        "label": "確認結果を再確認"
+      },
+      {
+        "from": "c",
+        "to": "d",
+        "label": "確認済み情報を登録"
+      },
+      {
+        "from": "x",
+        "to": "y",
+        "label": "取得情報を整理"
+      },
+      {
+        "from": "y",
+        "to": "z",
+        "label": "例外を人間へ提示"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "key": "personal-asset/responsibilities",
+    "title": "計算・考察・意思決定の責務を分ける",
+    "sources": [
+      "/assets/personal-asset-dx/portfolio-06-responsibilities.webp"
+    ],
+    "nodes": [
+      {
+        "id": "system",
+        "label": "資産管理システム\n取得・保存・金融計算・整合性検証"
+      },
+      {
+        "id": "report",
+        "label": "Markdownレポート\n分析用の情報を構造化"
+      },
+      {
+        "id": "share",
+        "label": "利用者が共有範囲を確認し、手動で提供"
+      },
+      {
+        "id": "ai",
+        "label": "外部AI\n分析・評価・考察を支援"
+      },
+      {
+        "id": "human",
+        "label": "人間\n根拠を検証し、判断・決断する"
+      }
+    ],
+    "edges": [
+      {
+        "from": "system",
+        "to": "report",
+        "label": "Markdown出力"
+      },
+      {
+        "from": "report",
+        "to": "share",
+        "label": "共有する情報を確認"
+      },
+      {
+        "from": "share",
+        "to": "ai",
+        "label": "利用者が手動で提供"
+      },
+      {
+        "from": "ai",
+        "to": "human",
+        "label": "分析・評価・考察を提示"
+      }
+    ],
+    "notes": [
+      "生成AIの分析機能をシステムへ直接内蔵しない"
+    ]
+  },
+  {
+    "key": "spec-reference/workflow",
+    "title": "仕様書の横断レビュー：AIの調査から人間の最終修正へ",
+    "sources": [],
+    "nodes": [
+      {
+        "id": "prepare",
+        "label": "人間｜Word仕様書 → Markdown化"
+      },
+      {
+        "id": "repository",
+        "label": "人間｜リポジトリへ配置\nAIが参照できる状態にする"
+      },
+      {
+        "id": "sources",
+        "label": "参照元：リポジトリ内の仕様書\n参照元：現在のコード"
+      },
+      {
+        "id": "investigate",
+        "label": "AI｜Copilotによる横断レビュー\n仕様書とコードを照合"
+      },
+      {
+        "id": "candidates",
+        "label": "AI｜問題候補・根拠・修正候補を提示"
+      },
+      {
+        "id": "verify",
+        "label": "人間が検出結果とコードを確認"
+      },
+      {
+        "id": "decide",
+        "label": "コードだけで修正内容を決められるか"
+      },
+      {
+        "id": "code",
+        "label": "コードを基準に修正内容を決める"
+      },
+      {
+        "id": "judgment",
+        "label": "設計意図・業務上の判断を人間が行う"
+      },
+      {
+        "id": "correct",
+        "label": "人間自身が最終修正\n変更前後・整合性を確認"
+      },
+      {
+        "id": "reflect",
+        "label": "仕様書へ反映"
+      }
+    ],
+    "edges": [
+      {
+        "from": "prepare",
+        "to": "repository",
+        "label": "変換した文書を配置"
+      },
+      {
+        "from": "repository",
+        "to": "sources",
+        "label": "レビュー対象を参照可能に"
+      },
+      {
+        "from": "sources",
+        "to": "investigate",
+        "label": "仕様書と実装を照合"
+      },
+      {
+        "from": "investigate",
+        "to": "candidates",
+        "label": "問題と根拠を整理"
+      },
+      {
+        "from": "candidates",
+        "to": "verify",
+        "label": "候補と根拠を提示"
+      },
+      {
+        "from": "verify",
+        "to": "decide",
+        "label": "確認した内容を判定"
+      },
+      {
+        "from": "decide",
+        "to": "code",
+        "label": "コードで決定可能"
+      },
+      {
+        "from": "decide",
+        "to": "judgment",
+        "label": "コードだけでは決定不可"
+      },
+      {
+        "from": "code",
+        "to": "correct",
+        "label": "実装に沿って修正"
+      },
+      {
+        "from": "judgment",
+        "to": "correct",
+        "label": "人間が判断して修正"
+      },
+      {
+        "from": "correct",
+        "to": "reflect",
+        "label": "確認済み修正を反映"
+      }
+    ],
+    "notes": [
+      "AIは候補を提示し、人間が確認・判断・最終修正を行う"
+    ]
+  },
+  {
+    "key": "editorial/career-expertise",
+    "title": "現在の専門性から今後のキャリアへ",
+    "sources": [
+      "/diagrams/editorial/career-expertise-wide"
+    ],
+    "nodes": [
+      {
+        "id": "current",
+        "label": "現在の専門性\n既存システムの\n理解・保守・改善\n要件定義・\nシステム設計\nAIの業務適用"
+      },
+      {
+        "id": "judgment",
+        "label": "技術的な判断力\n調査・設計・検証・改善"
+      },
+      {
+        "id": "future",
+        "label": "今後目指す方向\nITストラテジスト\nシステムアーキテクト"
+      }
+    ],
+    "edges": [
+      {
+        "from": "current",
+        "to": "judgment",
+        "label": "専門性を横断して判断"
+      },
+      {
+        "from": "judgment",
+        "to": "future",
+        "label": "今後目指す専門領域"
+      }
+    ],
+    "notes": [
+      "現在の専門性",
+      "今後目指す方向"
+    ]
+  },
+  {
+    "key": "editorial/it-investment-internalization",
+    "title": "三つの内製化は異なる投資目的",
+    "sources": [
+      "/diagrams/editorial/it-investment-internalization-wide"
+    ],
+    "nodes": [
+      {
+        "id": "n0",
+        "label": "投資の目的を分ける"
+      },
+      {
+        "id": "n1",
+        "label": "実装能力\n自社で作る・変更する"
+      },
+      {
+        "id": "n2",
+        "label": "専門人材\n社内に専門性を配置"
+      },
+      {
+        "id": "n3",
+        "label": "判断能力\n現業で構想・評価する"
+      }
+    ],
+    "edges": [
+      {
+        "from": "n0",
+        "to": "n1",
+        "label": "実装能力への投資"
+      },
+      {
+        "from": "n0",
+        "to": "n2",
+        "label": "専門人材への投資"
+      },
+      {
+        "from": "n0",
+        "to": "n3",
+        "label": "判断能力への投資"
+      }
+    ],
+    "notes": [
+      "三つを組み合わせる",
+      "所属の変更だけでは、現業への定着を保証できない"
+    ]
+  },
+  {
+    "key": "editorial/it-investment-capability",
+    "title": "現業知識から改革を判断する力へ",
+    "sources": [
+      "/diagrams/editorial/it-investment-capability-wide"
+    ],
+    "nodes": [
+      {
+        "id": "n0",
+        "label": "投資判断・成果評価"
+      },
+      {
+        "id": "n1",
+        "label": "要求定義・要件定義"
+      },
+      {
+        "id": "n2",
+        "label": "課題設定・業務設計"
+      },
+      {
+        "id": "n3",
+        "label": "現業の知識・経験"
+      }
+    ],
+    "edges": [
+      {
+        "from": "n1",
+        "to": "n0",
+        "label": "要求から投資を評価"
+      },
+      {
+        "from": "n2",
+        "to": "n1",
+        "label": "課題を要求へ具体化"
+      },
+      {
+        "from": "n3",
+        "to": "n2",
+        "label": "現業知識から課題を捉える"
+      }
+    ],
+    "notes": [
+      "全体を支える",
+      "教育",
+      "実践",
+      "専門家レビュー"
+    ]
+  },
+  {
+    "key": "editorial/it-investment-models",
+    "title": "三つの組織モデルと判断能力の蓄積先",
+    "sources": [
+      "/diagrams/editorial/it-investment-models-wide"
+    ],
+    "nodes": [
+      {
+        "id": "n0",
+        "label": "A 社外FDE主体\n専門家：課題・分析・要求\n専門家：技術・設計・実装\n現業：成果の確認・評価",
+        "rank": 0
+      },
+      {
+        "id": "n1",
+        "label": "判断能力の蓄積先\n判断根拠を自社へ\n移転できるか確認",
+        "rank": 1
+      },
+      {
+        "id": "n2",
+        "label": "B 社内FDE主体\n専門家：課題・分析・要求\n専門家：技術・設計・実装\n現業：成果の確認・評価",
+        "rank": 2
+      },
+      {
+        "id": "n3",
+        "label": "判断能力の蓄積先\n専門部門だけでなく\n現業にも残るか確認",
+        "rank": 3
+      },
+      {
+        "id": "n4",
+        "label": "C 現業主体・専門家補完\n現業：課題・分析・要求\n現業：成果の確認・評価\n専門家：技術・設計・実装",
+        "rank": 4
+      },
+      {
+        "id": "n5",
+        "label": "判断能力の蓄積先\n現業の人材と\n共有記録へ残す",
+        "rank": 5
+      }
+    ],
+    "edges": [
+      {
+        "from": "n0",
+        "to": "n1",
+        "label": "判断根拠の移転を確認"
+      },
+      {
+        "from": "n2",
+        "to": "n3",
+        "label": "現業へ残るか確認"
+      },
+      {
+        "from": "n4",
+        "to": "n5",
+        "label": "現業と共有記録へ蓄積"
+      }
+    ],
+    "notes": [
+      "A 社外FDE主体",
+      "判断能力の蓄積先",
+      "B 社内FDE主体",
+      "判断能力の蓄積先",
+      "C 現業主体・専門家補完",
+      "判断能力の蓄積先",
+      "全モデルで企業の権限に沿って承認する",
+      "固定した職種分類・優劣の順位ではない"
+    ]
+  }
+]

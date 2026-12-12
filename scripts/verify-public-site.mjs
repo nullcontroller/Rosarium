@@ -82,7 +82,7 @@ for (const file of walk("dist").filter((p) => p.endsWith(".html") && !p.endsWith
   );
 }
 const homepage = load(fs.readFileSync("dist/index.html", "utf8"));
-assert.equal(homepage("h1").text(), "Rosarium");
+assert.equal(homepage("h1").text(), "考え、設計し、価値につなげる。");
 const career = load(fs.readFileSync("dist/career/index.html", "utf8"));
 for (const text of [
   "プロフィール",

@@ -4,28 +4,31 @@ import { iconForEntry } from "../lib/icons";
 import type { CollectionEntry } from "astro:content";
 import { formatDateJa, url } from "../lib/site";
 import Icon from "./Icon.astro";
+import ContentHistory from "./ContentHistory.astro";
 import { getArchiveGroup } from "../lib/archive";
 interface Props {
   entry: CollectionEntry<"pages">;
   heading?: "h2" | "h3" | "p";
   current?: boolean;
+  seriesCount?: number;
   showIcon?: boolean;
   evidence?: { challenge: string; designSummary: string; result: string };
 }
-const { entry, heading: Heading = "h2", current = false, showIcon = true, evidence } = Astro.props;
+const { entry, heading: Heading = "h2", current = false, showIcon = true, evidence, seriesCount } = Astro.props;
 const d = entry.data;
-const format = publicationType(entry);
+const format = !d.publication_format && d.kind === "case" && d.series && d.order === 0 ? "Book" : publicationType(entry);
 const category = contentDisplayCategory(entry);
 ---
 
 <div class:list={["content-entry", showIcon && "icon-entry"]} data-content-id={entry.id} data-lifecycle={d.lifecycle} data-archive-kind={getArchiveGroup(entry)}>
   {showIcon && <Icon name={iconForEntry(entry)} size="list" />}
   <div>
+    {seriesCount !== undefined && <p class="growth-meta" data-essay-series><span class="update-badge">連載</span><strong>全{seriesCount}回</strong></p>}
     {(<p class="meta content-entry-meta">
       <span data-content-category>{category}</span>
-      {(format === "Book" || format === "連載") && <span>{format}</span>}
+      {seriesCount === undefined && (format === "Book" || format === "連載") && <span>{format}</span>}
       {d.status === "draft" && d.published_at && <span data-publication-planned>公開予定：{formatDateJa(d.published_at)}</span>}
-      最終更新：{formatDateJa(d.last_updated)}
+      <span class="content-entry-dates"><ContentHistory createdAt={d.created_at} lastUpdated={d.last_updated} /></span>
     </p>)}
     <Heading class="content-title">
       <a href={url(entry.id)} aria-current={current ? "page" : undefined}>

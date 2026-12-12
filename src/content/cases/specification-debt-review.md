@@ -6,6 +6,7 @@ kind: case
 section: cases
 status: published
 lifecycle: active
+created_at: "2026-10-07"
 last_updated: "2026-12-04"
 updated_at: "2026-11-26"
 update_type: revised

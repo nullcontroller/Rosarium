@@ -1,20 +1,51 @@
 ---
+import { getCollection } from "astro:content";
 import Site from "../layouts/Site.astro";
 import PageHeader from "../components/PageHeader.astro";
-import { navigation } from "../lib/navigation";
-import { url } from "../lib/site";
+import Icon from "../components/Icon.astro";
+import { navigationGroups } from "../lib/navigation";
+import { publicEntry, url } from "../lib/site";
+import { compareCreationDate } from "../lib/creation-date.mjs";
+import { iconForEntry, iconForPath } from "../lib/icons";
+import { essayCategories, essayCategoryFor, essayCategoryPath } from "../data/essay-categories.mjs";
+const entries = (await getCollection("pages", publicEntry))
+  .filter(entry => !entry.data.series || entry.data.order === 0).sort(compareCreationDate);
+const linksFor = (items: typeof entries) => items.map(entry => ({ path:entry.id, title:entry.data.title, icon:iconForEntry(entry) }));
+const cases = entries.filter(entry => entry.id.startsWith("cases/") && !entry.id.startsWith("cases/asset-management-app-a-architecture"));
+const sections = [
+  { title:"Rosarium", path:"about", links:navigationGroups.find(group => group.id === "rosarium")!.items },
+  { title:"プロフィール", path:"career", links:navigationGroups.find(group => group.id === "profile")!.items },
+  { title:"開発事例", path:"cases", links:linksFor(cases.filter(entry => entry.data.lifecycle === "active")) },
+  { title:"個人開発", path:"projects", links:linksFor(entries.filter(entry => entry.id.startsWith("cases/asset-management-app-a-architecture"))) },
+  ...essayCategories.map(category => ({title:category.title, path:essayCategoryPath(category), links:linksFor(entries.filter(entry => essayCategoryFor(entry)?.slug === category.slug))})),
+  { title:"Garden Notes", path:"garden-notes", links:[{path:"garden-notes",title:"Garden Notes",icon:iconForPath("updates")}] },
+  { title:"Obsolete", path:"obsolete", links:linksFor(cases.filter(entry => entry.data.lifecycle === "obsolete")) },
+];
 ---
-
 <Site title="サイトマップ" section="sitemap">
-  <PageHeader title="サイトマップ" />
-  <p>著者の思想、実務・開発経験、今後の方向性を確認するための入口です。</p>
-  <nav data-architecture-guide aria-label="閲覧先">
-    <ul>
-      {navigation.flat().map((item) => (
-        <li>
-          <a href={url(item.path)}>{item.title}</a> — {item.summary}
-        </li>
-      ))}
-    </ul>
+  <PageHeader title="サイトマップ" summary="関心のある分野から、著者情報・事例・論考を探せます。Bookは表題ページから各章を確認できます。" />
+  <nav class="sitemap-grid" data-architecture-guide aria-label="サイト全体の構成と掲載記事">
+    {sections.map(section => (
+      <section class="information-panel" data-sitemap-section={section.path}>
+        <h2><a href={url(section.path)}><Icon name={iconForPath(section.path)} size="section" />{section.title} <span class="meta">（{section.links.length}件）</span></a></h2>
+        <ul>
+          {section.links.map(link => <li><a href={url(link.path)}><Icon name={link.icon} size="list" /><span>{link.title}</span></a></li>)}
+        </ul>
+      </section>
+    ))}
   </nav>
 </Site>
+<style>
+  .sitemap-grid { display:grid; grid-template-columns:minmax(0,1fr); gap:var(--frame-gap); margin-block:1.75rem; align-items:stretch; }
+  .sitemap-grid > section { margin:0; }
+  .sitemap-grid h2 a { display:flex; justify-content:center; align-items:center; flex-wrap:wrap; gap:.35em; }
+  .sitemap-grid h2 .meta { color:inherit; white-space:nowrap; }
+  .sitemap-grid ul { list-style:none; margin:0; padding:0; }
+  .sitemap-grid li + li { margin-top:.65rem; }
+  .sitemap-grid li a { display:flex; align-items:baseline; gap:.6rem; padding-block:.25rem; line-height:1.8; text-align:left; }
+  .sitemap-grid li a > span:last-child { min-width:0; overflow-wrap:anywhere; }
+  @media(min-width:761px) {
+    .sitemap-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+    .sitemap-grid > section { display:grid; grid-template-rows:auto 1fr; }
+  }
+</style>

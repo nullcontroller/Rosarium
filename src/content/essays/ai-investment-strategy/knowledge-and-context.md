@@ -13,6 +13,7 @@ secondaryCategories: [selection-retirement]
 entry_points: [ai, dx]
 tags: [IT投資戦略, 業務改革, 組織能力]
 published_at: "2026-12-06"
+created_at: "2026-12-06"
 last_updated: "2026-12-06"
 series: ai-investment-strategy
 series_title: "AI時代のIT投資戦略 ― 企業が蓄積すべきは技術ではなく判断力である"

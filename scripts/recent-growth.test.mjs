@@ -7,7 +7,7 @@ import { recentGrowth, growthChangeText, growthChangeTargets, growthPublishedTar
 import { originalHistory, contentExists, changeText, changeTargets } from './renewal-test-helpers.mjs';
 const previous=originalHistory();
 const priorDay=date=>previous.find(row=>row.date===date);
-const retainedTargets=(date,action)=>priorDay(date).changes.filter(c=>!action||c.action===action).flatMap(changeTargets).filter(contentExists);
+const retainedTargets=(date,action)=>priorDay(date).changes.filter(c=>!action||c.action===action).flatMap(changeTargets).filter(id=>contentExists(id)&&YAML.parse(fs.readFileSync(`src/content/${id}.md`,"utf8").split("---")[1]).public!==false);
 const entry = changes => ({ date: "2026-10-06", type: "integrated", title: "Integration", changes, category: "Rosarium" });
 test("recorded revisions reject stale dates and unpublished targets", () => {
   const records = [entry([{ action: "revised", text: "revision", contentIds: ["cases/example"] }])];
@@ -129,7 +129,7 @@ test("topic destinations are optional and category updates can link both affecte
   validateRecentGrowth([{...entry([]),topics:[{title:"Shared UI",summary:"Display improved"}]}]);
   const topics=recentGrowth.find(item=>item.date==="2026-11-25").topics;
   assert.equal(recentGrowth.find(item=>item.date==="2026-11-27").topics.find(topic=>topic.title==="オフライン閲覧と記事のブックマークに対応").links,undefined);
-  assert.deepEqual(topics.flatMap(topic=>(topic.links??[]).map(link=>link.path)),["essays/ai-essence","cases/customer-support-ai-dx","sitemap","career"]);
+  assert.deepEqual(topics.flatMap(topic=>(topic.links??[]).map(link=>link.path)),["cases/customer-support-ai-dx","sitemap","career"]);
   assert.throws(()=>validateRecentGrowth([{...entry([]),topics:[{title:"title",summary:"summary",links:[{path:"ai",title:"AI"},{path:"ai",title:"AI"}]}]}]));
 });
 

@@ -5,6 +5,7 @@ title: 10. 第2回PoC：改善方式の評価
 kind: case
 section: cases
 status: published
+created_at: "2026-10-19"
 last_updated: "2026-11-25"
 entry_points: [ai, dx]
 primaryCategory: continuous-value
