@@ -68,6 +68,11 @@ const curatedRecentGrowth = [
     title: "ホーム画面用の薔薇アイコンの表示を改善",
     category: "Rosarium",
     icon: "updates",
+    readerDetails: [],
+    topics: [{
+      title: "ホーム画面用の薔薇アイコンの表示を改善",
+      summary: "新しい薔薇アイコンと最小限のアイコン情報により、Androidのホーム画面での白背景を解消しました。通常のブラウザ閲覧を維持しています。",
+    }],
     changes: [
       "ブランドアイコンを新しい薔薇の画像へ統一し、Androidのホーム画面で白い背景を付けずに表示できるよう、ブラウザ表示を維持する最小限のアイコン情報を追加しました。",
       "Service Workerやオフライン機能は追加せず、通常のブラウザ閲覧を維持しています。",
