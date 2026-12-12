@@ -10,6 +10,7 @@ public: true
 primaryCategory: business-transformation
 entry_points: [ai, dx]
 tags: [AI活用, 業務設計, 組織設計, 判断]
+created_at: "2026-11-24"
 last_updated: "2026-12-12"
 published_at: "2026-11-25"
 ---

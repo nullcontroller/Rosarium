@@ -10,6 +10,7 @@ public: true
 primaryCategory: value-design
 entry_points: [ai, dx]
 tags: [AI活用, 費用対効果, 検証, 技術進化]
+created_at: "2026-11-24"
 last_updated: "2026-12-12"
 published_at: "2026-11-25"
 ---

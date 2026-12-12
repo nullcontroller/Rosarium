@@ -64,6 +64,7 @@ const pages = defineCollection({
       lifecycle: z.enum(["active", "obsolete", "retired"]).default("active"),
       lifecycle_reason: z.string().trim().min(1).optional(),
       last_updated: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
+      created_at: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional(),
       order: z.number().int().nonnegative().optional(),
       tags: z.array(z.string()).default([]),
       entry_points: z
@@ -180,6 +181,7 @@ const career = defineCollection({
     layer: z.literal("career"),
     status: z.enum(["draft", "published", "stable"]),
     last_updated: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
+    created_at: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional(),
     published_at: z.string().nullable().optional(),
     source: z.object({
       type: z.literal("repository"),

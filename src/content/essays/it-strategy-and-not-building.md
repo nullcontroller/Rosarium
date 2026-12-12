@@ -11,6 +11,7 @@ secondaryCategories: [value-design, system-transformation]
 featuredInCategory: true
 published_at: "2026-10-03"
 updated_at: "2026-10-08"
+created_at: "2026-10-03"
 last_updated: "2026-12-10"
 entry_points: ["ai", "dx"]
 tags: ["IT戦略", "システム企画", "ライフサイクル"]

@@ -4,6 +4,7 @@ import { iconForEntry } from "../lib/icons";
 import type { CollectionEntry } from "astro:content";
 import { formatDateJa, url } from "../lib/site";
 import Icon from "./Icon.astro";
+import ContentHistory from "./ContentHistory.astro";
 import { getArchiveGroup } from "../lib/archive";
 interface Props {
   entry: CollectionEntry<"pages">;
@@ -25,7 +26,7 @@ const category = contentDisplayCategory(entry);
       <span data-content-category>{category}</span>
       {(format === "Book" || format === "連載") && <span>{format}</span>}
       {d.status === "draft" && d.published_at && <span data-publication-planned>公開予定：{formatDateJa(d.published_at)}</span>}
-      最終更新：{formatDateJa(d.last_updated)}
+      <span class="content-entry-dates"><ContentHistory createdAt={d.created_at} lastUpdated={d.last_updated} /></span>
     </p>)}
     <Heading class="content-title">
       <a href={url(entry.id)} aria-current={current ? "page" : undefined}>

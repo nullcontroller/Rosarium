@@ -6,6 +6,7 @@ kind: case
 section: cases
 status: published
 published_at: "2026-11-26"
+created_at: "2026-11-25"
 last_updated: "2026-12-04"
 entry_points:
   - ai

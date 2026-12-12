@@ -5,6 +5,7 @@ title: 03. コード探索と人間の確認で、変更箇所と実現方法を
 kind: case
 section: cases
 status: published
+created_at: "2026-09-21"
 last_updated: "2026-10-04"
 tags:
   - ソフトウェア設計

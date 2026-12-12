@@ -5,6 +5,7 @@ title: 09. メタデータ管理方式の設計
 kind: case
 section: cases
 status: published
+created_at: "2026-09-28"
 last_updated: "2026-11-25"
 entry_points: [ai, dx]
 primaryCategory: business-transformation

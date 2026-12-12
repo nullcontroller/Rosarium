@@ -5,6 +5,7 @@ title: "02. 業務要求と方式選定"
 kind: case
 section: cases
 status: published
+created_at: "2026-09-28"
 last_updated: "2026-11-27"
 entry_points: [ai, dx]
 primaryCategory: business-transformation

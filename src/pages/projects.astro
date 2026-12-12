@@ -4,13 +4,14 @@ import Site from "../layouts/Site.astro";
 import PageHeader from "../components/PageHeader.astro";
 import ContentLink from "../components/ContentLink.astro";
 import { publishedEntry } from "../lib/site";
+import { compareCreationDate } from "../lib/creation-date.mjs";
 const entries = (await getCollection("pages", publishedEntry))
   .filter(
     (entry) =>
       entry.id.startsWith("cases/asset-management-app-a-architecture") &&
       (!entry.data.series || entry.data.order === 0),
   )
-  .sort((a, b) => (a.data.order ?? 0) - (b.data.order ?? 0));
+  .sort(compareCreationDate);
 ---
 
 <Site

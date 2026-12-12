@@ -11,6 +11,7 @@ secondaryCategories: [selection-retirement]
 featuredInCategory: true
 published_at: "2026-10-03"
 updated_at: "2026-10-08"
+created_at: "2026-10-03"
 last_updated: "2026-10-08"
 entry_points: ["dx"]
 tags: ["レガシーモダナイゼーション", "ライフサイクル", "変更容易性"]

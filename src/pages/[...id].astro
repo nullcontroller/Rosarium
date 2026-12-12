@@ -147,7 +147,7 @@ const bookNavigation = series.length
       <p class="meta">
         <span hidden data-pagefind-meta="status">公開</span>
         {publicationState && <span hidden={publicationState === "公開"}>状態：{publicationState}</span>}
-        <ContentHistory lastUpdated={d.last_updated} />
+        <ContentHistory createdAt={d.created_at} lastUpdated={d.last_updated} />
         <span hidden data-pagefind-meta="last_updated">{d.last_updated}</span>
         {d.published_at && <span hidden data-pagefind-meta="published_at">{d.published_at}</span>}
       </p>
