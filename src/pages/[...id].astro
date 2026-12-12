@@ -91,6 +91,7 @@ const entryPoints = domainReferences(entry);
 const bookNavigation = series.length
   ? {
       title: d.series_title || series[0].data.title,
+      isCover: seriesIntroduction?.id === entry.id,
       chapterCount,
       tocLabel: isSerial ? `この連載の目次（全${chapterCount}回）` : undefined,
       items: series.map((item) => ({
@@ -206,6 +207,9 @@ const bookNavigation = series.length
       <ul>{evidenceLinks.map(item => <li><a href={url(item.id)}>{item.data.title}</a></li>)}</ul>
     </section>}
   </article>
+  {!isSerial && seriesIntroduction && seriesIntroduction.id !== entry.id && (
+    <p class="reading-path" data-book-return><a href={url(seriesIntroduction.id)}>表題ページへ戻る</a></p>
+  )}
   {readingSequence.length > 0 && (
     <nav
       class="pagination"

@@ -78,10 +78,10 @@ export function pageOpening(html, headings = [], bookNavigation, { expanded = fa
   const breadcrumbHtml = breadcrumb.length ? $.html(breadcrumb) : "";
   breadcrumb.remove();
   const controls = [];
-  if (!caseOverview && bookNavigation?.items.length) {
+  if (!caseOverview && bookNavigation?.items.length && (bookNavigation.isCover || bookNavigation.tocLabel)) {
     const detail = $('<section class="information-panel" data-book-contents><h2></h2><ol></ol></section>');
-    detail.find('h2').text(bookNavigation.tocLabel ?? ('このBookの目次（全' + bookNavigation.chapterCount + '章）'));
-    for (const item of bookNavigation.items) {
+    detail.find('h2').text(bookNavigation.tocLabel ?? ('全' + bookNavigation.chapterCount + '章の構成'));
+    for (const item of bookNavigation.items.filter(item => !bookNavigation.isCover || !item.current)) {
       const li = $('<li></li>').toggleClass('current', !!item.current);
       const link = $('<a></a>').attr('href', item.href).text(item.title);
       if (item.current) link.attr('aria-current', 'page');

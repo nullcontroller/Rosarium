@@ -26,6 +26,24 @@ for(const entry of sources.filter(e=>e.data.public!==false&&['published','stable
 }
 if(process.env.ROSARIUM_CASE_CONTENTS_AUDIT)fs.writeFileSync(process.env.ROSARIUM_CASE_CONTENTS_AUDIT,JSON.stringify(caseContentsAudit,null,2));
 console.log(`Case contents: all ${caseContentsAudit.length} published case entrances verified`);
+const visibleBooks=sources.filter(entry=>entry.data.public!==false&&entry.data.status!=='draft'&&entry.data.lifecycle!=='retired'&&!compatibilityFor(entry.id)&&entry.data.series&&entry.data.order===0&&entry.data.publication_format!=='series');
+let verifiedChapters=0;
+for(const cover of visibleBooks){
+ const chapters=sources.filter(entry=>entry.data.series===cover.data.series&&entry.data.order>0&&entry.data.public!==false&&entry.data.status!=='draft'&&entry.data.lifecycle!=='retired'&&!compatibilityFor(entry.id)).sort((a,b)=>a.data.order-b.data.order);
+ const $=page(cover.id),frame=$('main [data-book-contents],main [data-case-contents="chapters"]');
+ assert.equal(frame.length,1,cover.id+': one full chapter frame on the cover');assert.equal(frame.find('h2').text(),`全${chapters.length}章の構成`);assert.equal(frame.closest('details').length,0);
+ assert.deepEqual(frame.find('a[href]').map((_,a)=>$(a).attr('href')).get(),chapters.map(entry=>'/'+entry.id+'/'));
+ assert.deepEqual(frame.find('a[href]').map((_,a)=>$(a).text()).get(),chapters.map(entry=>entry.data.title));
+ for(const [index,entry]of chapters.entries()){
+  const chapter=page(entry.id);assert.equal(chapter('main [data-book-contents],main [data-case-contents="chapters"]').length,0,entry.id+': no full chapter frame on details');
+  assert.equal(chapter('[data-book-return] a').attr('href'),'/'+cover.id+'/',entry.id+': cover return link');
+  assert.deepEqual(chapter('nav.pagination a[href]').map((_,a)=>chapter(a).attr('href')).get(),['/'+(chapters[index-1]??cover).id+'/',...(chapters[index+1]?['/'+chapters[index+1].id+'/']:[])],entry.id+': previous and next chapters unchanged');
+  for(const a of chapter('[data-page-heading-toc] a').toArray())assert(chapter(a).attr('href').startsWith('#'),entry.id+': local chapter contents only');
+  verifiedChapters++;
+ }
+}
+console.log(`Book contents: ${visibleBooks.length} covers and ${verifiedChapters} detail pages verified`);
+
 const sitemap=fs.readFileSync(path.join(root,'sitemap.xml'),'utf8');
 for(const entry of sources){
  if(entry.data.public===false||entry.data.status==='draft')continue;
