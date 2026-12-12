@@ -17,12 +17,13 @@ test('approved retired duplicates are removed while retained source publication 
  for(const id of ['essays/ai-case-sharing-and-judgment','essays/ai-capability-and-organization']) assert.equal(data(read(id)).published_at,data(before(id)).published_at);
 });
 
-test("unique knowledge is integrated into the existing argument rather than appended",()=>{
- const third=read("essays/ai-case-sharing-and-judgment"),sixth=read("essays/ai-capability-and-organization");
+test("the historical integration remains in Git after the author restored supplied standalone originals",()=>{
+ const snapshot=id=>execFileSync("git",["show",`f22b65fb:src/content/${id}.md`],{encoding:"utf8"});
+ const third=snapshot("essays/ai-case-sharing-and-judgment"),sixth=snapshot("essays/ai-capability-and-organization");
  for(const phrase of ["約1時間の社内共有会","情報環境","承認者、許容誤差","品質、時間、コスト、レビュー負荷、例外率","今後の評価方法としての提案"])assert(third.includes(phrase),phrase);
  for(const phrase of ["異なる周期","判断能力の不足を隠し","少数の担当者へ集中する可能性","仮説である","ECRS"])assert(sixth.includes(phrase),phrase);
  assert(third.indexOf("約1時間の社内共有会")<third.indexOf("## 1."));assert(sixth.indexOf("少数の担当者")<sixth.indexOf("## 5."));
- for(const id of ["essays/ai-case-sharing-and-judgment","essays/ai-capability-and-organization"]){assert.equal(data(read(id)).published_at,data(before(id)).published_at);assert.equal(data(read(id)).last_updated,"2026-11-26");}
+ for(const id of ["essays/ai-case-sharing-and-judgment","essays/ai-capability-and-organization"]){assert.equal(data(read(id)).published_at,data(before(id)).published_at);assert.equal(data(read(id)).last_updated,"2026-12-12");}
 });
 test('deleted duplicate URLs have no dedicated redirect; formal history text remains',()=>{
  for(const id of ids) assert.equal(compatibilityFor(id),undefined);

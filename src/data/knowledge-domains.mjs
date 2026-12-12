@@ -103,13 +103,9 @@ export const domainAssignments = {
     "primary": "ai",
     "reason": "旧・退役記事として現状を保全。現役の専門領域へ移行せず、品質監査の処遇判断を待つ。"
   },
-  "essays/ai-adoption-success-and-value": {
-    "primary": "dx",
-    "reason": "操作・運用・改善、知的協働、知識共有、総工数、事業価値と組織設計を考える連載としてDXに一体で掲載。"
-  },
   "essays/ai-capability-and-organization": {
     "primary": "dx",
-    "reason": "操作・運用・改善、知的協働、知識共有、総工数、事業価値と組織設計を考える連載としてDXに一体で掲載。"
+    "reason": "AIの能力と組織の活用能力を区別し、情報・権限・責任・教育を含む業務再設計を論じる独立論考。"
   },
   "essays/ai-career-market": {
     "primary": "ai",
@@ -117,23 +113,11 @@ export const domainAssignments = {
   },
   "essays/ai-case-sharing-and-judgment": {
     "primary": "dx",
-    "reason": "操作・運用・改善、知的協働、知識共有、総工数、事業価値と組織設計を考える連載としてDXに一体で掲載。"
-  },
-  "essays/ai-essence": {
-    "primary": "dx",
-    "reason": "操作・運用・改善、知的協働、知識共有、総工数、事業価値と組織設計を考える連載としてDXに一体で掲載。"
-  },
-  "essays/ai-intellectual-collaboration": {
-    "primary": "dx",
-    "reason": "操作・運用・改善、知的協働、知識共有、総工数、事業価値と組織設計を考える連載としてDXに一体で掲載。"
+    "reason": "成功した作業手順と再利用できる判断知識を区別し、事例共有の適用条件と評価を論じる独立論考。"
   },
   "essays/ai-investment-value-cost-evolution": {
     "primary": "planning",
     "reason": "基準となる既存手段、増分便益、総費用と撤退条件から投資を判断する。"
-  },
-  "essays/ai-operation-management-improvement": {
-    "primary": "dx",
-    "reason": "操作・運用・改善、知的協働、知識共有、総工数、事業価値と組織設計を考える連載としてDXに一体で掲載。"
   },
   "essays/ai-roles-beyond-fde": {
     "primary": "ai",
@@ -144,8 +128,8 @@ export const domainAssignments = {
     "reason": "個人の操作と継続的な業務運用の能力差を考える。統合候補の判断は別途保留。"
   },
   "essays/ai-verification-cost-and-learning": {
-    "primary": "dx",
-    "reason": "操作・運用・改善、知的協働、知識共有、総工数、事業価値と組織設計を考える連載としてDXに一体で掲載。"
+    "primary": "planning",
+    "reason": "技術検証へ配分する資源、機会費用、学習価値と中止条件から、採用前の投資判断を考える独立論考。"
   },
   "essays/dx-and-value": {
     "primary": "dx",

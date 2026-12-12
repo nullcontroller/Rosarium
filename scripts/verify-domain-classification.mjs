@@ -39,7 +39,8 @@ for(const entry of entries) {
 }
 const ai = report.filter(row=>row.current && row.owner==="ai").map(row=>row.id).sort();
 assert.deepEqual(ai,[],"Standalone AI mathematics and internal-model explanations were author-abolished");
-for(const row of report.filter(row=>row.id==="essays/ai-essence" || ["ai-operation-management-improvement","ai-intellectual-collaboration","ai-case-sharing-and-judgment","ai-verification-cost-and-learning","ai-adoption-success-and-value","ai-capability-and-organization"].some(slug=>row.id===`essays/${slug}`))) assert.equal(row.owner,"dx");
+for(const row of report.filter(row=>row.id==="essays/ai-essence" || ["ai-operation-management-improvement","ai-intellectual-collaboration","ai-case-sharing-and-judgment","ai-adoption-success-and-value","ai-capability-and-organization"].some(slug=>row.id===`essays/${slug}`))) assert.equal(row.owner,"dx");
+assert.equal(report.find(row=>row.id==="essays/ai-verification-cost-and-learning").owner,"planning");
 for(const id of ["essays/what-is-ai","essays/cognitive-surrender"]) assert(!fs.existsSync(path.join(root,id,"index.html")));
 if(process.env.ROSARIUM_DOMAIN_REPORT) fs.writeFileSync(process.env.ROSARIUM_DOMAIN_REPORT,JSON.stringify(report,null,2));
 console.log(`Domain audit: ${report.length} manuscripts; all active public articles reachable from their primary domains; ${ai.length} AI foundations; series ownership, search and breadcrumbs agree.`);

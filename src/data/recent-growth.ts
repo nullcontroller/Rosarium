@@ -100,7 +100,6 @@ const curatedRecentGrowth = [
         contentIds: [
           "cases/customer-support-ai-dx",
           "cases/asset-management-app-a-architecture",
-          "essays/ai-intellectual-collaboration",
           "essays/it-strategy-and-not-building",
           "foundations/ai-business-design/evaluating-business-efficiency",
         ],
@@ -470,13 +469,7 @@ const curatedRecentGrowth = [
       },
       {
         "title": "企画判断の解説と既存論考を統合・整理",
-        "summary": "企画判断の詳細を既存の解説へ集約し、AI活用能力と知識共有の論考を連載へ統合しました。学習過程を記録した旧論考は退役記事として保全しました。",
-        "links": [
-          {
-            "path": "essays/ai-essence",
-            "title": "AI活用の本質を問う"
-          }
-        ]
+        "summary": "企画判断の詳細を既存の解説へ集約し、AI活用能力と知識共有の論考を連載へ統合しました。学習過程を記録した旧論考は退役記事として保全しました。"
       },
       {
         "title": "仕様書レビューの実務事例を改訂",
@@ -528,8 +521,7 @@ const curatedRecentGrowth = [
         "text": "承認済み統合元の固有知見を適切な節へ移管し、連載目次を更新",
         "contentIds": [
           "essays/ai-case-sharing-and-judgment",
-          "essays/ai-capability-and-organization",
-          "essays/ai-essence"
+          "essays/ai-capability-and-organization"
         ]
       },
       {
@@ -585,13 +577,7 @@ const curatedRecentGrowth = [
     "topics": [
       {
         "title": "連載「AI活用の本質を問う」全6回を公開",
-        "summary": "AIの操作・運用・改善から、知的協働、判断知識、総工数、事業成果、組織設計までを考察しました。",
-        "links": [
-          {
-            "path": "essays/ai-essence",
-            "title": "AI活用の本質を問う"
-          }
-        ]
+        "summary": "AIの操作・運用・改善から、知的協働、判断知識、総工数、事業成果、組織設計までを考察しました。"
       },
       {
         "title": "仮想設計の発展ケーススタディ全6記事を公開",
@@ -659,12 +645,8 @@ const curatedRecentGrowth = [
         "action": "published",
         "text": "新規公開。連載『AI活用の本質を問う』のシリーズ目次と全6回を公開",
         "contentIds": [
-          "essays/ai-essence",
-          "essays/ai-operation-management-improvement",
-          "essays/ai-intellectual-collaboration",
           "essays/ai-case-sharing-and-judgment",
           "essays/ai-verification-cost-and-learning",
-          "essays/ai-adoption-success-and-value",
           "essays/ai-capability-and-organization"
         ]
       },
