@@ -2562,7 +2562,6 @@ a.sitemap-entry:hover { text-decoration:underline; text-decoration-thickness:.12
 
 
 
-/* Editorial openings use whitespace; cards retain a neutral shared surface. */
 .page-heading { padding-block: .5rem 1.5rem; border-bottom: 1px solid var(--line); }
 .information-panel,
 .career-case,
@@ -2596,7 +2595,6 @@ a.sitemap-entry:hover { text-decoration:underline; text-decoration-thickness:.12
 .case-group-obsolete { background: var(--archive-bg); }
 .case-group + .case-group { margin-top: 2.5rem; }
 
-/* Shared navigation hierarchy uses one set of visual groups on both surfaces. */
 .nav-group + .nav-group { margin-top:1rem; padding-top:.75rem; border-top:1px solid var(--line); }
 .nav-group-title { color:var(--brand-ink); background:var(--brand-surface); padding:.45rem .2rem; border-radius:.2rem; font-size: var(--text-caption); font-weight: var(--weight-semibold); letter-spacing:.035em; line-height: var(--leading-ui); margin:0 0 .35rem; }
 .nav-group[data-nav-group="history"] { margin-top:2.25rem; padding-top:1rem; }
@@ -2608,7 +2606,6 @@ a.sitemap-entry:hover { text-decoration:underline; text-decoration-thickness:.12
 .book-toc-mobile > summary::-webkit-details-marker { display:none; }
 
 
-/* Shared menu and reading frames, with a mobile disclosure below. */
 body .shell.global-frame { --left-rail-width:clamp(18.75rem,20vw,20rem); display:grid; grid-template-columns:var(--left-rail-width) minmax(0,1fr); gap:var(--frame-gap); padding:var(--frame-gutter) 0; align-items:start; width:var(--frame-max); margin-inline:auto; }
 .global-frame > .sidebar, .content-frame { min-width:0; border:1px solid var(--line); border-radius:.35rem; }
 .global-frame > .sidebar { display:block; width:100%; min-width:0; padding:1rem .65rem; }
@@ -2693,4 +2690,10 @@ body:not(.reading-page) .career-case > :is(h2,h3,h4),
 @media (min-width:761px) {
   .home-evidence-layout { grid-template-columns:repeat(2,minmax(0,1fr)); grid-template-rows:auto 1fr auto; row-gap:0; }
   .home-evidence-layout > .information-panel { display:grid; grid-template-rows:subgrid; grid-row:span 3; }
+}
+@media (min-width:761px) {
+  .sidebar .nav-group-title { font-size:15px; font-weight:var(--weight-semibold); }
+  .sidebar nav a .nav-copy > span { font-size:16px; font-weight:var(--weight-medium); }
+  .sidebar nav small { font-size:13px; font-weight:var(--weight-regular); line-height:1.6; margin-top:.25rem; }
+  .sidebar .icon::before { width:20px; height:20px; }
 }
