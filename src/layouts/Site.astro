@@ -87,8 +87,8 @@ const {
 const toc = requestedToc ?? (ogType !== "article" && ["about", "cases", "projects", "essays", "obsolete", "sitemap"].includes(section ?? "") ? "never" : "auto");
 const effectiveLastUpdated = lastUpdated ?? staticLastUpdatedForPath(Astro.url.pathname);
 const dateHtml = !noindex && showLastUpdated ? `<p class="site-last-updated meta" data-last-updated="${effectiveLastUpdated}">最終更新：<time datetime="${effectiveLastUpdated}">${formatDateJa(effectiveLastUpdated)}</time></p>` : "";
-const contents = pageContents(await Astro.slots.render("default"), { headings, mode: toc, includeEntries: pageEntityType({ ogType, section }) === "CollectionPage" });
-const pageHeadings = contents.headings;
+const contents = pageContents(await Astro.slots.render("default"), { headings, mode: toc === "never" ? "auto" : toc, includeEntries: pageEntityType({ ogType, section }) === "CollectionPage" });
+const pageHeadings = toc === "never" ? [] : contents.headings;
 const opening = pageOpening(contents.html, pageHeadings, bookNavigation, { expanded: expandPageToc, mobileDepth: pageTocDepth, caseOverview, dateHtml });
 const breadcrumbEntries = await getCollection("pages", entry => publishedEntry(entry) || isDraftPreview(entry, process.env.ROSARIUM_DRAFT_PREVIEW));
 const breadcrumbLabels = Object.fromEntries([
@@ -382,7 +382,7 @@ const bingVerification = import.meta.env.PUBLIC_BING_SITE_VERIFICATION;
         tabindex="-1"
         data-pagefind-ignore={!internalSearch ? true : undefined}
         data-toc-policy={toc}
-        data-toc-reason={contents.reason}
+        data-toc-reason={toc === "never" ? "explicit-exclusion" : contents.reason}
       >
         {breadcrumbs.length > 0 && <div class="page-prelude"><Breadcrumbs items={breadcrumbs} /></div>}
         <Fragment set:html={opening.html} />
