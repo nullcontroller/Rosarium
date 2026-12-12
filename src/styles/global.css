@@ -1062,7 +1062,8 @@ blockquote {
     font-size: var(--text-heading);
   margin: 0.5rem 0;
 }
-.document-list h2 a {
+.document-list h2 a,
+[data-essay-group] .content-title a {
   color: var(--accent);
   text-decoration-line: underline;
   text-underline-offset: 0.25em;
