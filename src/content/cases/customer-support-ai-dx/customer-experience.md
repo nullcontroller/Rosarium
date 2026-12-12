@@ -5,6 +5,7 @@ title: "06. 自己解決と有人対応をつなぐ顧客体験設計"
 kind: case
 section: cases
 status: published
+created_at: "2026-09-28"
 last_updated: "2026-11-27"
 entry_points: [ai, dx]
 primaryCategory: business-transformation

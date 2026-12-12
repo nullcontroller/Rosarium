@@ -4,6 +4,7 @@ seo_title: "著者について | 立林裕太朗のソフトウェア開発・�
 summary: "立林裕太朗の専門性、技術的バックグラウンド、代表実績と担当範囲、今後のキャリアを紹介します。詳細な経歴・資格・スキルセットはLinkedInにまとめています。"
 layer: career
 status: stable
+created_at: "2026-09-22"
 last_updated: "2026-12-10"
 source:
   type: repository

@@ -5,6 +5,7 @@ title: 06. 全体像を共有しながら、コード生成と単体テストを
 kind: case
 section: cases
 status: published
+created_at: "2026-09-21"
 last_updated: "2026-09-28"
 tags:
   - ソフトウェア設計

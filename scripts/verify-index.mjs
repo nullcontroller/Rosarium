@@ -1,4 +1,5 @@
 import { recentGrowth, growthChangeText } from "../src/data/recent-growth.ts";
+import { compareCreationDate } from '../src/lib/creation-date.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
@@ -57,6 +58,7 @@ for(const role of ['cases','obsolete','projects',...essayCategories.map(essayCat
  const links=$('main [data-content-id]').map((_,el)=>$(el).attr('data-content-id')).get();
  assert.equal(new Set(links).size,links.length,`${role}: duplicate content`);
  assert.deepEqual([...links].sort(),expected.map(e=>e.id).sort(),`${role}: missing or misplaced content`);
+ assert.deepEqual(links,expected.sort(compareCreationDate).map(e=>e.id),`${role}: creation date descending, then stable ID`);
 }
 const career=page('career');assert.equal(career('[data-career-case]').length,4);assert.equal(career('[data-career-case] a[href^="/cases/"]').length,4);assert(career('a[href*="linkedin.com"]').length);
 for(const [role,id,lifecycle] of [['cases','current-cases','active'],['obsolete','obsolete-cases','obsolete']]){

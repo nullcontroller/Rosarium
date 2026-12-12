@@ -11,6 +11,7 @@ status: "published"
 public: true
 lifecycle: "active"
 published_at: "2026-11-28"
+created_at: "2026-11-28"
 last_updated: "2026-12-10"
 entry_points: ["ai"]
 tags: ["個人開発", "DX", "IT戦略・企画", "業務再設計", "ECRS", "システム方式設計", "運用設計"]

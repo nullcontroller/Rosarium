@@ -5,6 +5,7 @@ title: 01. 暗号方式の変更で見直すべき異常系を特定する
 kind: case
 section: cases
 status: published
+created_at: "2026-09-21"
 last_updated: "2026-10-04"
 tags:
   - ソフトウェア設計

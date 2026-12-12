@@ -5,6 +5,7 @@ title: "02. 安全停止と責務範囲を定める異常系設計"
 kind: case
 section: cases
 status: published
+created_at: "2026-09-21"
 last_updated: "2026-11-27"
 tags:
   - ソフトウェア設計

@@ -5,6 +5,7 @@ title: 04. 分散した検討結果を、レビュー可能な仕様書へ集約
 kind: case
 section: cases
 status: published
+created_at: "2026-09-21"
 last_updated: "2026-09-28"
 tags:
   - ソフトウェア設計

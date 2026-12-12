@@ -6,6 +6,7 @@ title: 複数AIを使い分けるレガシー保守
 kind: case
 section: cases
 status: published
+created_at: "2026-09-21"
 last_updated: "2026-11-27"
 entry_points:
   - ai

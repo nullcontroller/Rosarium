@@ -9,6 +9,7 @@ import {
 import { iconForEntry } from "../lib/icons";
 import { formatDateJa, url } from "../lib/site";
 import Icon from "./Icon.astro";
+import ContentHistory from "./ContentHistory.astro";
 interface Props {
   entry: Entry;
   heading?: "h2" | "h3" | "p";
@@ -38,7 +39,7 @@ const caseStudy = caseStudies.find((study) => study.book === entry.id);
       <span data-content-category>{category}</span>
       {(publicationType(entry) === "Book" || publicationType(entry) === "連載") && <span>{publicationType(entry)}</span>}
       {d.status === "draft" && d.published_at && <span data-publication-planned>公開予定：{formatDateJa(d.published_at)}</span>}
-      最終更新：{formatDateJa(d.last_updated)}
+      <span class="content-entry-dates"><ContentHistory createdAt={d.created_at} lastUpdated={d.last_updated} /></span>
     </p>
   </div>
 </div>

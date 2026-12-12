@@ -7,6 +7,7 @@ kind: essay
 publication_format: essay
 status: published
 published_at: "2026-10-16"
+created_at: "2026-10-16"
 last_updated: "2026-10-16"
 update_type: revised
 update_note: "余力の使途を決める問いを軸に、業務追加と価値の区別、責任ある再配分と評価の論旨を明確化"

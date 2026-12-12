@@ -10,6 +10,7 @@ public: true
 primaryCategory: continuous-value
 entry_points: [ai, dx]
 tags: [AI活用, 知識共有, 判断, 検証]
+created_at: "2026-11-24"
 last_updated: "2026-12-12"
 published_at: "2026-11-25"
 ---

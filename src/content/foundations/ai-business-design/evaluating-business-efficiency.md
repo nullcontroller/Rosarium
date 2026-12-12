@@ -5,6 +5,7 @@ title: AI導入は効率化とは限らない
 kind: essay
 section: foundations
 status: published
+created_at: "2026-09-21"
 last_updated: "2026-12-10"
 entry_points:
   - ai

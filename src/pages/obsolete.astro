@@ -5,7 +5,8 @@ import PageHeader from "../components/PageHeader.astro";
 import ContentLink from "../components/ContentLink.astro";
 import { caseStudies } from "../lib/navigation";
 import { publishedEntry } from "../lib/site";
-const entries = (await getCollection("pages", publishedEntry)).filter(entry => entry.id.startsWith("cases/") && entry.data.lifecycle === "obsolete" && (!entry.data.series || entry.data.order === 0));
+import { compareCreationDate } from "../lib/creation-date.mjs";
+const entries = (await getCollection("pages", publishedEntry)).filter(entry => entry.id.startsWith("cases/") && entry.data.lifecycle === "obsolete" && (!entry.data.series || entry.data.order === 0)).sort(compareCreationDate);
 const summary = "過去の技術環境や制約のもとで取り組んだ実践経験です。当時の要求分析・設計判断・改善の経験を、現在の技術選定とは区別して紹介します。";
 ---
 <Site title="Obsolete" section="obsolete" summary={summary} searchLifecycle="obsolete">

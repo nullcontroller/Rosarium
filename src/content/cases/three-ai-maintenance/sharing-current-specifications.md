@@ -5,6 +5,7 @@ title: 05. 確認した現行仕様をAI間で渡し、仕様書へ反映する
 kind: case
 section: cases
 status: published
+created_at: "2026-09-21"
 last_updated: "2026-10-04"
 tags:
   - ソフトウェア設計

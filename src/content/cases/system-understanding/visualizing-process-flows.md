@@ -7,6 +7,7 @@ section: cases
 status: published
 lifecycle: obsolete
 lifecycle_reason: "旧AI環境下のレガシーシステム理解事例の一章です。当時はGPT-4のみを利用しており、コードベース全体を十分に参照できない制約がありました。現在の推奨手順ではなく、当時の設計判断の記録として残しています。"
+created_at: "2026-09-21"
 last_updated: "2026-10-04"
 tags: &a1
   - ai

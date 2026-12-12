@@ -7,6 +7,7 @@ kind: essay
 section: essays
 status: published
 lifecycle: active
+created_at: "2026-09-21"
 last_updated: "2026-09-28"
 tags:
   - レビュー
