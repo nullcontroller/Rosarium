@@ -93,6 +93,14 @@ for(const id of destinations){
  }
 }
 assert.equal(page('career')('h1').text(),'著者について');
+const projectListing = page('projects');
+assert(!projectListing('main').text().includes('この開発で担ったこと'), 'Personal project responsibility is inside its case card');
+projectListing('main .content-entry').each((_, card) => {
+ assert.deepEqual(projectListing(card).find('dt').map((_, dt) => projectListing(dt).text()).get(), ['担当・設計判断', '成果・評価']);
+ assert.equal(projectListing(card).find('.content-title').next('.content-summary').length, 1);
+ assert.equal(projectListing(card).find('.content-created-at time').length, 1);
+ assert.equal(projectListing(card).find('.content-last-updated time').length, 1);
+});
 assert.equal(page('')('main #home-destinations, main nav[aria-labelledby="home-destinations"]').length,0,'Home must reuse shared navigation instead of duplicating a menu below the content');
 for(const id of ['何をする人か','技術的バックグラウンド'])assert.equal(page('career')(`[id="${id}"]`).length,1,`Preserved Career anchor ${id}`);
 

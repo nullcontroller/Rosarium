@@ -15,7 +15,7 @@ interface Props {
 }
 const { entry, heading: Heading = "h2", current = false, showIcon = true, evidence } = Astro.props;
 const d = entry.data;
-const format = publicationType(entry);
+const format = !d.publication_format && d.kind === "case" && d.series && d.order === 0 ? "Book" : publicationType(entry);
 const category = contentDisplayCategory(entry);
 ---
 
