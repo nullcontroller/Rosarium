@@ -325,17 +325,17 @@
     {
       "file": "src/content/cases/customer-support-ai-dx/poc-effect-evaluation.md",
       "before_sha256": "1ad17866a5a69f300862dd83915c28805fe63a7d192bbade82712b991444c7f9",
-      "after_sha256": "50e819527db840d12104fa898dc1c4193fd373aec363e86a3b014b5abf5e7c02"
+      "after_sha256": "f64a858182d20960a9f90223f9c1fb8ace4be8d233069b56902f1a056e5afa50"
     },
     {
       "file": "src/content/cases/customer-support-ai-dx/poc-evaluation.md",
       "before_sha256": "3176e1532f1765331e2bda5954fedb49796c3e70993f2223e9d73b4b6a271c0f",
-      "after_sha256": "5a5816c87fd0b5ce1b4e4e326427badada8c24d0d89c73d0d6a51d943046dc3e"
+      "after_sha256": "a96f86b378e452f40347f7eda026d052b254d91899a687a5d5b518ce8e78f6b5"
     },
     {
       "file": "src/content/cases/customer-support-ai-dx/poc-metadata-improvement.md",
       "before_sha256": "3b691bff56940ad50011bd7fdc3fc331d8c51df6d7012c2afe5d1f90ce2bc192",
-      "after_sha256": "f7f7ebe00aa76ad4f08c8894248b5ea9f15acd4e40105cdc85de3e8a58eb813c"
+      "after_sha256": "c2455e4da6a946eb2bf102285eed74ea7902c7387a3cc58df1273f6f1f5e0f7d"
     },
     {
       "file": "src/content/cases/customer-support-ai-dx/responsibility-boundary.md",
