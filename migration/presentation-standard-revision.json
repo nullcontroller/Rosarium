@@ -770,7 +770,7 @@
     {
       "file": "src/data/table-captions.json",
       "before_sha256": null,
-      "after_sha256": "237fdc47a86b4bdc9d53494c45ebcda0ab67d6a59bf55e4211966aa7c73fdb20"
+      "after_sha256": "7dce5828392899a188c03e1746055497f318e87c95f99d4f121b4926cd212855"
     },
     {
       "file": "src/data/visual-code-presentations.json",
@@ -800,7 +800,7 @@
     {
       "file": "src/pages/[...id].astro",
       "before_sha256": "2dfef40ca31b3c3a7dac08bd118ccb51f18e24bbd0ad85ea317a32d873da86ca",
-      "after_sha256": "a6a1ff641f649261e9bc8c98c2a48894c97344662969099652581c82a5d141c6"
+      "after_sha256": "624d745d738aaf7349b6c327218c611e1399f48713352e86de67e21c51490e4c"
     },
     {
       "file": "src/styles/case-diagrams.css",
@@ -816,6 +816,11 @@
       "file": "src/lib/site.ts",
       "before_sha256": "f4f3c9f6487d309571ace81d6a002363f6293c7162b0d09ec33f0220f95ce1e6",
       "after_sha256": "6d1c89b501b6b57ae8458b543154a9011bbf20447d0bcdc2fd18847f1e621bcb"
+    },
+    {
+      "file": "src/components/ContentLink.astro",
+      "before_sha256": "92901c92023ed29dbf393bb23f875881140f82bc4ca460e4778fe3ce84677bae",
+      "after_sha256": "caaac9dbc238a8f8e6b154245dcf92b1a2645e7c609f90740947d697b475e36f"
     }
   ],
   "finalProseReplacements": [
@@ -933,5 +938,6 @@
   "customerSupportEditorialDateCorrection": {
     "authorization": "Author explicitly assigns the complete customer support revision to 2026-12-13. Date correction only; no new Garden Notes event; created_at, first publication and all other articles are unchanged.",
     "baseline": "4498b12fd85c842828aac124921ecba6a070eaf8"
-  }
+  },
+  "investmentRestorationTableTitles": "Only eight draft table titles and the existing publication_status condition for historical review drafts are added. Public page content and all existing table captions remain unchanged."
 }

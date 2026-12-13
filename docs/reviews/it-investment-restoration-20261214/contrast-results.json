@@ -1,0 +1,45 @@
+{
+  "phase": "contrast",
+  "pages": [
+    {
+      "route": "/essays/ai-investment-and-organizational-judgment/",
+      "device": "pc",
+      "theme": "light",
+      "measured": 596,
+      "minimum": 4.676598329526029,
+      "failures": 0,
+      "themeRetained": true
+    },
+    {
+      "route": "/essays/ai-investment-and-organizational-judgment/",
+      "device": "pc",
+      "theme": "dark",
+      "measured": 596,
+      "minimum": 4.814213801590729,
+      "failures": 0,
+      "themeRetained": true
+    },
+    {
+      "route": "/essays/ai-investment-and-organizational-judgment/",
+      "device": "mobile",
+      "theme": "light",
+      "measured": 573,
+      "minimum": 5.981210744509412,
+      "failures": 0,
+      "themeRetained": true
+    },
+    {
+      "route": "/essays/ai-investment-and-organizational-judgment/",
+      "device": "mobile",
+      "theme": "dark",
+      "measured": 573,
+      "minimum": 7.536291302216035,
+      "failures": 0,
+      "themeRetained": true
+    }
+  ],
+  "failures": [],
+  "unknown": [],
+  "states": [],
+  "errors": []
+}

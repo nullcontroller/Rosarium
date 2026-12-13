@@ -1,0 +1,911 @@
+{
+  "pages": [
+    {
+      "device": "pc",
+      "width": 1440,
+      "theme": "light",
+      "h1": "AI時代のIT投資戦略 ― 判断力を企業の資産にする",
+      "robots": "noindex, follow",
+      "overflow": false,
+      "duplicateIds": [],
+      "missing": [],
+      "figures": [
+        {
+          "width": 640,
+          "height": 1220.15625,
+          "delta": 0,
+          "caption": "業務改革の主体と、判断根拠を次の改革へ戻す流れ（概念図）",
+          "captionAlign": "center",
+          "broken": false
+        },
+        {
+          "width": 832,
+          "height": 520.15625,
+          "delta": 0,
+          "caption": "技術的な寿命・経済的な寿命と投資回収（概念図）",
+          "captionAlign": "center",
+          "broken": false
+        },
+        {
+          "width": 640,
+          "height": 398.15625,
+          "delta": 0,
+          "caption": "三つの内製化と、それぞれの投資目的",
+          "captionAlign": "center",
+          "broken": false
+        },
+        {
+          "width": 640,
+          "height": 550.15625,
+          "delta": 0,
+          "caption": "企業共通の知識と、部門固有の業務知識",
+          "captionAlign": "center",
+          "broken": false
+        },
+        {
+          "width": 640,
+          "height": 852.15625,
+          "delta": 0,
+          "caption": "申請業務の目的・境界・作業を分析する（概念図）",
+          "captionAlign": "center",
+          "broken": false
+        },
+        {
+          "width": 640,
+          "height": 482.15625,
+          "delta": 0,
+          "caption": "確認の担当とタイミングを組み替える例。適用には業務条件の確認が必要です。",
+          "captionAlign": "center",
+          "broken": false
+        },
+        {
+          "width": 640,
+          "height": 566.15625,
+          "delta": 0,
+          "caption": "申請業務の現状と見直し案（概念図）",
+          "captionAlign": "center",
+          "broken": false
+        },
+        {
+          "width": 640,
+          "height": 634.15625,
+          "delta": 0,
+          "caption": "人間・AI・既存システムの責務分担（概念図）",
+          "captionAlign": "center",
+          "broken": false
+        },
+        {
+          "width": 640,
+          "height": 624.15625,
+          "delta": 0,
+          "caption": "規程・判断記録の正本と、利用・更新の関係（概念図）",
+          "captionAlign": "center",
+          "broken": false
+        },
+        {
+          "width": 640,
+          "height": 450.15625,
+          "delta": 0,
+          "caption": "出力品質・業務への適合・業務成果の評価",
+          "captionAlign": "center",
+          "broken": false
+        },
+        {
+          "width": 640,
+          "height": 1084.15625,
+          "delta": 0,
+          "caption": "三つの組織モデルと、判断能力が蓄積する場所（概念図）",
+          "captionAlign": "center",
+          "broken": false
+        },
+        {
+          "width": 640,
+          "height": 450.15625,
+          "delta": 0,
+          "caption": "現業・専門家・経営の責務と協働（概念図）",
+          "captionAlign": "center",
+          "broken": false
+        },
+        {
+          "width": 640,
+          "height": 550.15625,
+          "delta": 0,
+          "caption": "改革の実践・評価・学習を通じた能力の継承",
+          "captionAlign": "center",
+          "broken": false
+        }
+      ],
+      "tables": [
+        {
+          "caption": "表1　現業主体の業務改革で重視する観点",
+          "align": "center"
+        },
+        {
+          "caption": "表2　業務を分析する視点と申請業務への適用",
+          "align": "center"
+        },
+        {
+          "caption": "表3　業務を人間・AI・システムへ割り当てる判断基準",
+          "align": "center"
+        },
+        {
+          "caption": "表4　仮想の申請業務で検証する品質と成果",
+          "align": "center"
+        },
+        {
+          "caption": "表5　三つの組織モデルを評価する観点",
+          "align": "center"
+        },
+        {
+          "caption": "表6　システム投資と組織能力投資の違い",
+          "align": "center"
+        },
+        {
+          "caption": "表7　組織能力を高める投資対象",
+          "align": "center"
+        },
+        {
+          "caption": "表8　業務改革の支援者への投資と評価対象",
+          "align": "center"
+        }
+      ],
+      "interactive": 0
+    },
+    {
+      "device": "pc",
+      "width": 1440,
+      "theme": "dark",
+      "h1": "AI時代のIT投資戦略 ― 判断力を企業の資産にする",
+      "robots": "noindex, follow",
+      "overflow": false,
+      "duplicateIds": [],
+      "missing": [],
+      "figures": [
+        {
+          "width": 640,
+          "height": 1220.15625,
+          "delta": 0,
+          "caption": "業務改革の主体と、判断根拠を次の改革へ戻す流れ（概念図）",
+          "captionAlign": "center",
+          "broken": false
+        },
+        {
+          "width": 832,
+          "height": 520.15625,
+          "delta": 0,
+          "caption": "技術的な寿命・経済的な寿命と投資回収（概念図）",
+          "captionAlign": "center",
+          "broken": false
+        },
+        {
+          "width": 640,
+          "height": 398.15625,
+          "delta": 0,
+          "caption": "三つの内製化と、それぞれの投資目的",
+          "captionAlign": "center",
+          "broken": false
+        },
+        {
+          "width": 640,
+          "height": 550.15625,
+          "delta": 0,
+          "caption": "企業共通の知識と、部門固有の業務知識",
+          "captionAlign": "center",
+          "broken": false
+        },
+        {
+          "width": 640,
+          "height": 852.15625,
+          "delta": 0,
+          "caption": "申請業務の目的・境界・作業を分析する（概念図）",
+          "captionAlign": "center",
+          "broken": false
+        },
+        {
+          "width": 640,
+          "height": 482.15625,
+          "delta": 0,
+          "caption": "確認の担当とタイミングを組み替える例。適用には業務条件の確認が必要です。",
+          "captionAlign": "center",
+          "broken": false
+        },
+        {
+          "width": 640,
+          "height": 566.15625,
+          "delta": 0,
+          "caption": "申請業務の現状と見直し案（概念図）",
+          "captionAlign": "center",
+          "broken": false
+        },
+        {
+          "width": 640,
+          "height": 634.15625,
+          "delta": 0,
+          "caption": "人間・AI・既存システムの責務分担（概念図）",
+          "captionAlign": "center",
+          "broken": false
+        },
+        {
+          "width": 640,
+          "height": 624.15625,
+          "delta": 0,
+          "caption": "規程・判断記録の正本と、利用・更新の関係（概念図）",
+          "captionAlign": "center",
+          "broken": false
+        },
+        {
+          "width": 640,
+          "height": 450.15625,
+          "delta": 0,
+          "caption": "出力品質・業務への適合・業務成果の評価",
+          "captionAlign": "center",
+          "broken": false
+        },
+        {
+          "width": 640,
+          "height": 1084.15625,
+          "delta": 0,
+          "caption": "三つの組織モデルと、判断能力が蓄積する場所（概念図）",
+          "captionAlign": "center",
+          "broken": false
+        },
+        {
+          "width": 640,
+          "height": 450.15625,
+          "delta": 0,
+          "caption": "現業・専門家・経営の責務と協働（概念図）",
+          "captionAlign": "center",
+          "broken": false
+        },
+        {
+          "width": 640,
+          "height": 550.15625,
+          "delta": 0,
+          "caption": "改革の実践・評価・学習を通じた能力の継承",
+          "captionAlign": "center",
+          "broken": false
+        }
+      ],
+      "tables": [
+        {
+          "caption": "表1　現業主体の業務改革で重視する観点",
+          "align": "center"
+        },
+        {
+          "caption": "表2　業務を分析する視点と申請業務への適用",
+          "align": "center"
+        },
+        {
+          "caption": "表3　業務を人間・AI・システムへ割り当てる判断基準",
+          "align": "center"
+        },
+        {
+          "caption": "表4　仮想の申請業務で検証する品質と成果",
+          "align": "center"
+        },
+        {
+          "caption": "表5　三つの組織モデルを評価する観点",
+          "align": "center"
+        },
+        {
+          "caption": "表6　システム投資と組織能力投資の違い",
+          "align": "center"
+        },
+        {
+          "caption": "表7　組織能力を高める投資対象",
+          "align": "center"
+        },
+        {
+          "caption": "表8　業務改革の支援者への投資と評価対象",
+          "align": "center"
+        }
+      ],
+      "interactive": 0
+    },
+    {
+      "device": "mobile",
+      "width": 390,
+      "theme": "light",
+      "h1": "AI時代のIT投資戦略 ― 判断力を企業の資産にする",
+      "robots": "noindex, follow",
+      "overflow": false,
+      "duplicateIds": [],
+      "missing": [],
+      "figures": [
+        {
+          "width": 358,
+          "height": 1351.703125,
+          "delta": 0,
+          "caption": "業務改革の主体と、判断根拠を次の改革へ戻す流れ（概念図）",
+          "captionAlign": "center",
+          "broken": false
+        },
+        {
+          "width": 358,
+          "height": 770.15625,
+          "delta": 0,
+          "caption": "技術的な寿命・経済的な寿命と投資回収（概念図）",
+          "captionAlign": "center",
+          "broken": false
+        },
+        {
+          "width": 358,
+          "height": 566.15625,
+          "delta": 0,
+          "caption": "三つの内製化と、それぞれの投資目的",
+          "captionAlign": "center",
+          "broken": false
+        },
+        {
+          "width": 358,
+          "height": 622.15625,
+          "delta": 0,
+          "caption": "企業共通の知識と、部門固有の業務知識",
+          "captionAlign": "center",
+          "broken": false
+        },
+        {
+          "width": 358,
+          "height": 1046.15625,
+          "delta": 0,
+          "caption": "申請業務の目的・境界・作業を分析する（概念図）",
+          "captionAlign": "center",
+          "broken": false
+        },
+        {
+          "width": 358,
+          "height": 563.703125,
+          "delta": 0,
+          "caption": "確認の担当とタイミングを組み替える例。適用には業務条件の確認が必要です。",
+          "captionAlign": "center",
+          "broken": false
+        },
+        {
+          "width": 358,
+          "height": 620.15625,
+          "delta": 0,
+          "caption": "申請業務の現状と見直し案（概念図）",
+          "captionAlign": "center",
+          "broken": false
+        },
+        {
+          "width": 358,
+          "height": 714.15625,
+          "delta": 0,
+          "caption": "人間・AI・既存システムの責務分担（概念図）",
+          "captionAlign": "center",
+          "broken": false
+        },
+        {
+          "width": 358,
+          "height": 733.703125,
+          "delta": 0,
+          "caption": "規程・判断記録の正本と、利用・更新の関係（概念図）",
+          "captionAlign": "center",
+          "broken": false
+        },
+        {
+          "width": 358,
+          "height": 656.15625,
+          "delta": 0,
+          "caption": "出力品質・業務への適合・業務成果の評価",
+          "captionAlign": "center",
+          "broken": false
+        },
+        {
+          "width": 358,
+          "height": 1059.703125,
+          "delta": 0,
+          "caption": "三つの組織モデルと、判断能力が蓄積する場所（概念図）",
+          "captionAlign": "center",
+          "broken": false
+        },
+        {
+          "width": 358,
+          "height": 568.15625,
+          "delta": 0,
+          "caption": "現業・専門家・経営の責務と協働（概念図）",
+          "captionAlign": "center",
+          "broken": false
+        },
+        {
+          "width": 358,
+          "height": 602.15625,
+          "delta": 0,
+          "caption": "改革の実践・評価・学習を通じた能力の継承",
+          "captionAlign": "center",
+          "broken": false
+        }
+      ],
+      "tables": [
+        {
+          "caption": "表1　現業主体の業務改革で重視する観点",
+          "align": "center"
+        },
+        {
+          "caption": "表2　業務を分析する視点と申請業務への適用",
+          "align": "center"
+        },
+        {
+          "caption": "表3　業務を人間・AI・システムへ割り当てる判断基準",
+          "align": "center"
+        },
+        {
+          "caption": "表4　仮想の申請業務で検証する品質と成果",
+          "align": "center"
+        },
+        {
+          "caption": "表5　三つの組織モデルを評価する観点",
+          "align": "center"
+        },
+        {
+          "caption": "表6　システム投資と組織能力投資の違い",
+          "align": "center"
+        },
+        {
+          "caption": "表7　組織能力を高める投資対象",
+          "align": "center"
+        },
+        {
+          "caption": "表8　業務改革の支援者への投資と評価対象",
+          "align": "center"
+        }
+      ],
+      "interactive": 0
+    },
+    {
+      "device": "mobile",
+      "width": 390,
+      "theme": "dark",
+      "h1": "AI時代のIT投資戦略 ― 判断力を企業の資産にする",
+      "robots": "noindex, follow",
+      "overflow": false,
+      "duplicateIds": [],
+      "missing": [],
+      "figures": [
+        {
+          "width": 358,
+          "height": 1351.703125,
+          "delta": 0,
+          "caption": "業務改革の主体と、判断根拠を次の改革へ戻す流れ（概念図）",
+          "captionAlign": "center",
+          "broken": false
+        },
+        {
+          "width": 358,
+          "height": 770.15625,
+          "delta": 0,
+          "caption": "技術的な寿命・経済的な寿命と投資回収（概念図）",
+          "captionAlign": "center",
+          "broken": false
+        },
+        {
+          "width": 358,
+          "height": 566.15625,
+          "delta": 0,
+          "caption": "三つの内製化と、それぞれの投資目的",
+          "captionAlign": "center",
+          "broken": false
+        },
+        {
+          "width": 358,
+          "height": 622.15625,
+          "delta": 0,
+          "caption": "企業共通の知識と、部門固有の業務知識",
+          "captionAlign": "center",
+          "broken": false
+        },
+        {
+          "width": 358,
+          "height": 1046.15625,
+          "delta": 0,
+          "caption": "申請業務の目的・境界・作業を分析する（概念図）",
+          "captionAlign": "center",
+          "broken": false
+        },
+        {
+          "width": 358,
+          "height": 563.703125,
+          "delta": 0,
+          "caption": "確認の担当とタイミングを組み替える例。適用には業務条件の確認が必要です。",
+          "captionAlign": "center",
+          "broken": false
+        },
+        {
+          "width": 358,
+          "height": 620.15625,
+          "delta": 0,
+          "caption": "申請業務の現状と見直し案（概念図）",
+          "captionAlign": "center",
+          "broken": false
+        },
+        {
+          "width": 358,
+          "height": 714.15625,
+          "delta": 0,
+          "caption": "人間・AI・既存システムの責務分担（概念図）",
+          "captionAlign": "center",
+          "broken": false
+        },
+        {
+          "width": 358,
+          "height": 733.703125,
+          "delta": 0,
+          "caption": "規程・判断記録の正本と、利用・更新の関係（概念図）",
+          "captionAlign": "center",
+          "broken": false
+        },
+        {
+          "width": 358,
+          "height": 656.15625,
+          "delta": 0,
+          "caption": "出力品質・業務への適合・業務成果の評価",
+          "captionAlign": "center",
+          "broken": false
+        },
+        {
+          "width": 358,
+          "height": 1059.703125,
+          "delta": 0,
+          "caption": "三つの組織モデルと、判断能力が蓄積する場所（概念図）",
+          "captionAlign": "center",
+          "broken": false
+        },
+        {
+          "width": 358,
+          "height": 568.15625,
+          "delta": 0,
+          "caption": "現業・専門家・経営の責務と協働（概念図）",
+          "captionAlign": "center",
+          "broken": false
+        },
+        {
+          "width": 358,
+          "height": 602.15625,
+          "delta": 0,
+          "caption": "改革の実践・評価・学習を通じた能力の継承",
+          "captionAlign": "center",
+          "broken": false
+        }
+      ],
+      "tables": [
+        {
+          "caption": "表1　現業主体の業務改革で重視する観点",
+          "align": "center"
+        },
+        {
+          "caption": "表2　業務を分析する視点と申請業務への適用",
+          "align": "center"
+        },
+        {
+          "caption": "表3　業務を人間・AI・システムへ割り当てる判断基準",
+          "align": "center"
+        },
+        {
+          "caption": "表4　仮想の申請業務で検証する品質と成果",
+          "align": "center"
+        },
+        {
+          "caption": "表5　三つの組織モデルを評価する観点",
+          "align": "center"
+        },
+        {
+          "caption": "表6　システム投資と組織能力投資の違い",
+          "align": "center"
+        },
+        {
+          "caption": "表7　組織能力を高める投資対象",
+          "align": "center"
+        },
+        {
+          "caption": "表8　業務改革の支援者への投資と評価対象",
+          "align": "center"
+        }
+      ],
+      "interactive": 0
+    },
+    {
+      "device": "narrow",
+      "width": 320,
+      "theme": "light",
+      "h1": "AI時代のIT投資戦略 ― 判断力を企業の資産にする",
+      "robots": "noindex, follow",
+      "overflow": false,
+      "duplicateIds": [],
+      "missing": [],
+      "figures": [
+        {
+          "width": 288,
+          "height": 1221.890625,
+          "delta": 0,
+          "caption": "業務改革の主体と、判断根拠を次の改革へ戻す流れ（概念図）",
+          "captionAlign": "center",
+          "broken": false
+        },
+        {
+          "width": 288,
+          "height": 793.703125,
+          "delta": 0,
+          "caption": "技術的な寿命・経済的な寿命と投資回収（概念図）",
+          "captionAlign": "center",
+          "broken": false
+        },
+        {
+          "width": 288,
+          "height": 512.546875,
+          "delta": 0,
+          "caption": "三つの内製化と、それぞれの投資目的",
+          "captionAlign": "center",
+          "broken": false
+        },
+        {
+          "width": 288,
+          "height": 562.953125,
+          "delta": 0,
+          "caption": "企業共通の知識と、部門固有の業務知識",
+          "captionAlign": "center",
+          "broken": false
+        },
+        {
+          "width": 288,
+          "height": 968.09375,
+          "delta": 0,
+          "caption": "申請業務の目的・境界・作業を分析する（概念図）",
+          "captionAlign": "center",
+          "broken": false
+        },
+        {
+          "width": 288,
+          "height": 512.703125,
+          "delta": 0,
+          "caption": "確認の担当とタイミングを組み替える例。適用には業務条件の確認が必要です。",
+          "captionAlign": "center",
+          "broken": false
+        },
+        {
+          "width": 288,
+          "height": 561.15625,
+          "delta": 0,
+          "caption": "申請業務の現状と見直し案（概念図）",
+          "captionAlign": "center",
+          "broken": false
+        },
+        {
+          "width": 288,
+          "height": 669.296875,
+          "delta": 0,
+          "caption": "人間・AI・既存システムの責務分担（概念図）",
+          "captionAlign": "center",
+          "broken": false
+        },
+        {
+          "width": 288,
+          "height": 665.703125,
+          "delta": 0,
+          "caption": "規程・判断記録の正本と、利用・更新の関係（概念図）",
+          "captionAlign": "center",
+          "broken": false
+        },
+        {
+          "width": 288,
+          "height": 593.546875,
+          "delta": 0,
+          "caption": "出力品質・業務への適合・業務成果の評価",
+          "captionAlign": "center",
+          "broken": false
+        },
+        {
+          "width": 288,
+          "height": 959.09375,
+          "delta": 0,
+          "caption": "三つの組織モデルと、判断能力が蓄積する場所（概念図）",
+          "captionAlign": "center",
+          "broken": false
+        },
+        {
+          "width": 288,
+          "height": 537.890625,
+          "delta": 0,
+          "caption": "現業・専門家・経営の責務と協働（概念図）",
+          "captionAlign": "center",
+          "broken": false
+        },
+        {
+          "width": 288,
+          "height": 568.5,
+          "delta": 0,
+          "caption": "改革の実践・評価・学習を通じた能力の継承",
+          "captionAlign": "center",
+          "broken": false
+        }
+      ],
+      "tables": [
+        {
+          "caption": "表1　現業主体の業務改革で重視する観点",
+          "align": "center"
+        },
+        {
+          "caption": "表2　業務を分析する視点と申請業務への適用",
+          "align": "center"
+        },
+        {
+          "caption": "表3　業務を人間・AI・システムへ割り当てる判断基準",
+          "align": "center"
+        },
+        {
+          "caption": "表4　仮想の申請業務で検証する品質と成果",
+          "align": "center"
+        },
+        {
+          "caption": "表5　三つの組織モデルを評価する観点",
+          "align": "center"
+        },
+        {
+          "caption": "表6　システム投資と組織能力投資の違い",
+          "align": "center"
+        },
+        {
+          "caption": "表7　組織能力を高める投資対象",
+          "align": "center"
+        },
+        {
+          "caption": "表8　業務改革の支援者への投資と評価対象",
+          "align": "center"
+        }
+      ],
+      "interactive": 0
+    },
+    {
+      "device": "narrow",
+      "width": 320,
+      "theme": "dark",
+      "h1": "AI時代のIT投資戦略 ― 判断力を企業の資産にする",
+      "robots": "noindex, follow",
+      "overflow": false,
+      "duplicateIds": [],
+      "missing": [],
+      "figures": [
+        {
+          "width": 288,
+          "height": 1221.890625,
+          "delta": 0,
+          "caption": "業務改革の主体と、判断根拠を次の改革へ戻す流れ（概念図）",
+          "captionAlign": "center",
+          "broken": false
+        },
+        {
+          "width": 288,
+          "height": 793.703125,
+          "delta": 0,
+          "caption": "技術的な寿命・経済的な寿命と投資回収（概念図）",
+          "captionAlign": "center",
+          "broken": false
+        },
+        {
+          "width": 288,
+          "height": 512.546875,
+          "delta": 0,
+          "caption": "三つの内製化と、それぞれの投資目的",
+          "captionAlign": "center",
+          "broken": false
+        },
+        {
+          "width": 288,
+          "height": 562.953125,
+          "delta": 0,
+          "caption": "企業共通の知識と、部門固有の業務知識",
+          "captionAlign": "center",
+          "broken": false
+        },
+        {
+          "width": 288,
+          "height": 968.09375,
+          "delta": 0,
+          "caption": "申請業務の目的・境界・作業を分析する（概念図）",
+          "captionAlign": "center",
+          "broken": false
+        },
+        {
+          "width": 288,
+          "height": 512.703125,
+          "delta": 0,
+          "caption": "確認の担当とタイミングを組み替える例。適用には業務条件の確認が必要です。",
+          "captionAlign": "center",
+          "broken": false
+        },
+        {
+          "width": 288,
+          "height": 561.15625,
+          "delta": 0,
+          "caption": "申請業務の現状と見直し案（概念図）",
+          "captionAlign": "center",
+          "broken": false
+        },
+        {
+          "width": 288,
+          "height": 669.296875,
+          "delta": 0,
+          "caption": "人間・AI・既存システムの責務分担（概念図）",
+          "captionAlign": "center",
+          "broken": false
+        },
+        {
+          "width": 288,
+          "height": 665.703125,
+          "delta": 0,
+          "caption": "規程・判断記録の正本と、利用・更新の関係（概念図）",
+          "captionAlign": "center",
+          "broken": false
+        },
+        {
+          "width": 288,
+          "height": 593.546875,
+          "delta": 0,
+          "caption": "出力品質・業務への適合・業務成果の評価",
+          "captionAlign": "center",
+          "broken": false
+        },
+        {
+          "width": 288,
+          "height": 959.09375,
+          "delta": 0,
+          "caption": "三つの組織モデルと、判断能力が蓄積する場所（概念図）",
+          "captionAlign": "center",
+          "broken": false
+        },
+        {
+          "width": 288,
+          "height": 537.890625,
+          "delta": 0,
+          "caption": "現業・専門家・経営の責務と協働（概念図）",
+          "captionAlign": "center",
+          "broken": false
+        },
+        {
+          "width": 288,
+          "height": 568.5,
+          "delta": 0,
+          "caption": "改革の実践・評価・学習を通じた能力の継承",
+          "captionAlign": "center",
+          "broken": false
+        }
+      ],
+      "tables": [
+        {
+          "caption": "表1　現業主体の業務改革で重視する観点",
+          "align": "center"
+        },
+        {
+          "caption": "表2　業務を分析する視点と申請業務への適用",
+          "align": "center"
+        },
+        {
+          "caption": "表3　業務を人間・AI・システムへ割り当てる判断基準",
+          "align": "center"
+        },
+        {
+          "caption": "表4　仮想の申請業務で検証する品質と成果",
+          "align": "center"
+        },
+        {
+          "caption": "表5　三つの組織モデルを評価する観点",
+          "align": "center"
+        },
+        {
+          "caption": "表6　システム投資と組織能力投資の違い",
+          "align": "center"
+        },
+        {
+          "caption": "表7　組織能力を高める投資対象",
+          "align": "center"
+        },
+        {
+          "caption": "表8　業務改革の支援者への投資と評価対象",
+          "align": "center"
+        }
+      ],
+      "interactive": 0
+    }
+  ],
+  "errors": []
+}

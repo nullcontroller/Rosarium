@@ -27,7 +27,7 @@ const category = contentDisplayCategory(entry);
     {(<p class="meta content-entry-meta">
       <span data-content-category>{category}</span>
       {seriesCount === undefined && (format === "Book" || format === "連載") && <span>{format}</span>}
-      {d.status === "draft" && d.published_at && <span data-publication-planned>公開予定：{formatDateJa(d.published_at)}</span>}
+      {d.status === "draft" && d.publication_status !== "published" && d.published_at && <span data-publication-planned>公開予定：{formatDateJa(d.published_at)}</span>}
       <span class="content-entry-dates"><ContentHistory createdAt={d.created_at} lastUpdated={d.last_updated} /></span>
     </p>)}
     <Heading class="content-title">

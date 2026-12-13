@@ -158,7 +158,7 @@ const bookNavigation = series.length
           {d.development_period && <span>開発期間：{d.development_period}（実作業工数ではありません）</span>}
         </p>
       )}
-      {d.status === "draft" && d.published_at && <p class="meta" data-publication-planned>公開予定：<time datetime={d.published_at}>{formatDateJa(d.published_at)}</time></p>}
+      {d.status === "draft" && d.publication_status !== "published" && d.published_at && <p class="meta" data-publication-planned>公開予定：<time datetime={d.published_at}>{formatDateJa(d.published_at)}</time></p>}
       {(d.publication_format || d.layer === "publication") && (
         <span hidden data-pagefind-meta="publication">{timing.value}</span>
       )}

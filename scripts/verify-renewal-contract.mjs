@@ -1,3 +1,4 @@
+import {investmentRestoration,verifyInvestmentRestoration} from './investment-restoration-fixture.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
@@ -11,7 +12,8 @@ const removed = execFileSync('git', ['diff', '--diff-filter=D', '--name-only', '
 assert.equal(removed.length, 93);
 const sourceFiles = fs.readdirSync('src/content', { recursive: true }).filter(file => file.endsWith('.md'));
 // The former twelfth legacy-analysis chapter is now part of the final chapter.
-assert.equal(sourceFiles.length, 76);
+assert.equal(sourceFiles.length, 77);
+verifyInvestmentRestoration();
 const read = file => fs.readFileSync(path.join(root, file), 'utf8');
 const sitemap = load(read('sitemap.xml'), { xml: true });
 const rss = load(read('rss.xml'), { xml: true });
@@ -26,8 +28,12 @@ const fragments = fs.readdirSync(path.join(root, 'pagefind/fragment')).map(file 
 });
 for (const file of removed) {
   const id = file.slice('src/content/'.length, -3), href = `/${id}/`;
-  assert(!fs.existsSync(file), file);
-  assert(!fs.existsSync(path.join(root, id, 'index.html')), href);
+  if (file === investmentRestoration.file) {
+    assert.equal(root === "dist-review" ? fs.existsSync(path.join(root, id, "index.html")) : !fs.existsSync(path.join(root, id, "index.html")), true, href);
+  } else {
+    assert(!fs.existsSync(file), file);
+    assert(!fs.existsSync(path.join(root, id, "index.html")), href);
+  }
   assert(!publishedRoutes.has(href), href);
   assert(!fragments.some(fragment => fragment.url === href), href);
 }
@@ -38,4 +44,4 @@ for (const id of ['', 'cases', 'projects', 'essays', 'career', 'about', 'garden-
   assert.equal($('a[href="/reference/"],a[href^="/reference/glossary"],[data-reference-search]').length, 0, id);
 }
 assert(fs.existsSync(path.join(root, '404.html')));
-console.log('Renewal contract: 76 sources; all 93 checkpoint removals absent from HTML, feeds and search; shared 404 and portfolio destinations retained.');
+console.log('Renewal contract: 77 sources; one specifically authorized draft restoration; all 93 checkpoint removals remain absent from public HTML, feeds and search; other deleted sources remain absent.');

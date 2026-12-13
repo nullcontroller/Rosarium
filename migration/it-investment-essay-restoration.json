@@ -1,0 +1,359 @@
+{
+  "baseline": "1f9585abe1ed2fc96cbbbf551863f013b0225992",
+  "id": "essays/ai-investment-and-organizational-judgment",
+  "file": "src/content/essays/ai-investment-and-organizational-judgment.md",
+  "sourceCommit": "4ccaf28e1b419d14363c11f91837285547154683^",
+  "sourceSha256": "4c3a92da555aa751ac8c55d3e4f45bdf49a00bfd536218580cf8a556ef8cb050",
+  "draftSha256": "2b000d37ac6aa544f3cdeb6f0557d65c191f8a11cabd052e70ef3e382b759a24",
+  "authorization": "Author requested restoration of this same essay identity and ECRS integration for independent review only. ECRS retirement and production publication still require explicit approval.",
+  "assets": [
+    {
+      "path": "/diagrams/editorial/ecrs-handoff-narrow-dark.svg",
+      "sha256": "dd1e85847ea15215df741b0dca438d8b7968b6764457feeb0788ce73166cc9e9"
+    },
+    {
+      "path": "/diagrams/editorial/ecrs-handoff-narrow-light.svg",
+      "sha256": "369ca9ab865950983ed6b8307a2de5f939764c5ae72db1e5c97b707444f94893"
+    },
+    {
+      "path": "/diagrams/editorial/ecrs-handoff-wide-dark.svg",
+      "sha256": "29df992be1d20544853b4acea1bb1f9b1d5644eeb60c2cb723141d7041c6ae77"
+    },
+    {
+      "path": "/diagrams/editorial/ecrs-handoff-wide-light.svg",
+      "sha256": "dc3ae94444d96bd752cfe89959d518bf6dd772a4d8e888a7fce5c48721a65d5b"
+    },
+    {
+      "path": "/diagrams/editorial/it-investment-boundary-narrow-dark.svg",
+      "sha256": "f44542bda049ed7b2c341f6665105e1f0cf7327742f8afb6b779ac51479ac0e5"
+    },
+    {
+      "path": "/diagrams/editorial/it-investment-boundary-narrow-light.svg",
+      "sha256": "8857299f7f25e3f780ddd28eb3f4739490467ea6883220193de66105859f921f"
+    },
+    {
+      "path": "/diagrams/editorial/it-investment-boundary-wide-dark.svg",
+      "sha256": "14f87a4c5656a3d836d81c6a89f057ba4c831d05ee433dbaff2a7b2b1a121a2c"
+    },
+    {
+      "path": "/diagrams/editorial/it-investment-boundary-wide-light.svg",
+      "sha256": "df4f401acea55ce177f1e004fc4f75c1199498b714b8a9b9600f3b1401c025a9"
+    },
+    {
+      "path": "/diagrams/editorial/it-investment-capability-narrow-dark.svg",
+      "sha256": "ae839922c7eb7d76f5a90c440baf0b561250c311c0d400e6933df3d518e30e7a"
+    },
+    {
+      "path": "/diagrams/editorial/it-investment-capability-narrow-light.svg",
+      "sha256": "e42413b607d4a1d62d84ddb11ea349ac12d001a50b73bf216e5c9ad5aa009008"
+    },
+    {
+      "path": "/diagrams/editorial/it-investment-capability-wide-dark.svg",
+      "sha256": "d97936945f6b9e435a0358d4aafb7ea6054bdac9e19618a023b56b997525b4ac"
+    },
+    {
+      "path": "/diagrams/editorial/it-investment-capability-wide-light.svg",
+      "sha256": "ddbb2ba7c14ff6c5f32fc4308ca4665fcb572ffc711973151683c764b5ff65b9"
+    },
+    {
+      "path": "/diagrams/editorial/it-investment-cycle-narrow-dark.svg",
+      "sha256": "7eb11394ce0bd8a2095aa24e14dff8f8ce916f894b02b8fdbd21f944a59ef0e9"
+    },
+    {
+      "path": "/diagrams/editorial/it-investment-cycle-narrow-light.svg",
+      "sha256": "d42a76929348f227ae6bfba36a017289296d1670d4909f251282fc819450b473"
+    },
+    {
+      "path": "/diagrams/editorial/it-investment-cycle-wide-dark.svg",
+      "sha256": "2eb24dc05f78b67fc5049177dcd98d3262c506e17d01be8240aa41e1de0c371f"
+    },
+    {
+      "path": "/diagrams/editorial/it-investment-cycle-wide-light.svg",
+      "sha256": "54ea468652dc3726fe9243578ec90638f02cd9b0a0bc8c4501acc71925f9ef87"
+    },
+    {
+      "path": "/diagrams/editorial/it-investment-internalization-narrow-dark.svg",
+      "sha256": "3268744cee919ae001dd0058398ef36907f04f6038f4e690618268e7a2cd11eb"
+    },
+    {
+      "path": "/diagrams/editorial/it-investment-internalization-narrow-light.svg",
+      "sha256": "ed04246fb73795184688a82bb6662a9982880d8ab6bcaf01f9e4fd06c62f9edf"
+    },
+    {
+      "path": "/diagrams/editorial/it-investment-internalization-wide-dark.svg",
+      "sha256": "636814486ccb15327a1d815e9bf4797d67b35f2f8954d605cf3efecb8d9b7458"
+    },
+    {
+      "path": "/diagrams/editorial/it-investment-internalization-wide-light.svg",
+      "sha256": "167bf5ea38e7ae7db8dee2ec8af8edeaadb5b04cb43287144c2f122d6628c700"
+    },
+    {
+      "path": "/diagrams/editorial/it-investment-knowledge-boundaries-narrow-dark.svg",
+      "sha256": "2bbd096a04c1e93e70270d0b0dbd884e3888cac19f2d7c3ba93770e24732fea1"
+    },
+    {
+      "path": "/diagrams/editorial/it-investment-knowledge-boundaries-narrow-light.svg",
+      "sha256": "4c498a02c9c4853dc319798939e73d7bd49230555ba1958125bf0392b279d39e"
+    },
+    {
+      "path": "/diagrams/editorial/it-investment-knowledge-boundaries-wide-dark.svg",
+      "sha256": "8e7a87e067ee7ed7fee73c81ea292d2a7b393d94f2e6ca2244422b5c8824e374"
+    },
+    {
+      "path": "/diagrams/editorial/it-investment-knowledge-boundaries-wide-light.svg",
+      "sha256": "45c7d588467903065b8b8419da132608a8ce16564e6b69f5d71147245f45e17e"
+    },
+    {
+      "path": "/diagrams/editorial/it-investment-lifetime-narrow-dark.svg",
+      "sha256": "cbe1befcbbca878eda3d10eb0e0f94d4ffd0ac3202f06b967f1d89c9763409d7"
+    },
+    {
+      "path": "/diagrams/editorial/it-investment-lifetime-narrow-light.svg",
+      "sha256": "2964d8766db33e86f6742adfa20a1ab386a75c4418be020bf9ffca0c8aa8beef"
+    },
+    {
+      "path": "/diagrams/editorial/it-investment-lifetime-wide-dark.svg",
+      "sha256": "644bd3fc7ff381a1f72c2136d4d87cc1bf9e4a723a033b8583564deb8373a837"
+    },
+    {
+      "path": "/diagrams/editorial/it-investment-lifetime-wide-light.svg",
+      "sha256": "8b7af1fbe63f061dd8beda8b078eefc129fa37cf50d0dceabc2c7c34cffd1683"
+    },
+    {
+      "path": "/diagrams/editorial/it-investment-models-narrow-dark.svg",
+      "sha256": "5144a20799e5bb476165ffe62fab38dffea1672e17943bf76c6b755f8f8e647f"
+    },
+    {
+      "path": "/diagrams/editorial/it-investment-models-narrow-light.svg",
+      "sha256": "f980de0298eacc38b6672c8df0f32cce6fd65b4ea6df1ef660d1a1874f613438"
+    },
+    {
+      "path": "/diagrams/editorial/it-investment-models-wide-dark.svg",
+      "sha256": "3bd6cfc8f42f77cd7c5c321bc342c9aea2b8d0df1217a9ec404c6652faaf14ce"
+    },
+    {
+      "path": "/diagrams/editorial/it-investment-models-wide-light.svg",
+      "sha256": "951b90fc0c4e99741bdddcbe55975582350fb8da0be8564675de1a2a4fdf4582"
+    },
+    {
+      "path": "/diagrams/editorial/operational-reform-analysis-narrow-dark.svg",
+      "sha256": "7faaca9b8b821cf6809c33cc8d441cf511729e95618882fd30f0e2b8ea06d312"
+    },
+    {
+      "path": "/diagrams/editorial/operational-reform-analysis-narrow-light.svg",
+      "sha256": "e8fd53110973204827cc7896df19011b16aeccac6b8667d0a029600c7b4bbdd5"
+    },
+    {
+      "path": "/diagrams/editorial/operational-reform-analysis-wide-dark.svg",
+      "sha256": "164ef2bf225e8e50854e955866505cb1b65aae4a1b3b3a435d5e672da21ba82c"
+    },
+    {
+      "path": "/diagrams/editorial/operational-reform-analysis-wide-light.svg",
+      "sha256": "351dd08b4089aad1778b024dbbce4ee5a8d3a96bda4b5112a254f1e65b9f0030"
+    },
+    {
+      "path": "/diagrams/editorial/operational-reform-delegation-narrow-dark.svg",
+      "sha256": "a33c0184ffa9dc3bfe6de968163450b6fef1a70fdc2016604dd7148a13b8c96f"
+    },
+    {
+      "path": "/diagrams/editorial/operational-reform-delegation-narrow-light.svg",
+      "sha256": "a4d61201138e11c301bc9924b458a74e3a2c689fcc1798b26cad87e470381f3b"
+    },
+    {
+      "path": "/diagrams/editorial/operational-reform-delegation-wide-dark.svg",
+      "sha256": "a2eaa72bdf9f38867a9f9f9d2e77f976fd06c238752b0d876a969db58fd8a931"
+    },
+    {
+      "path": "/diagrams/editorial/operational-reform-delegation-wide-light.svg",
+      "sha256": "b7e547a1963e09d02ede0d432f56af1661f132c2eee23eb010d6ff19cc478785"
+    },
+    {
+      "path": "/diagrams/editorial/operational-reform-evaluation-narrow-dark.svg",
+      "sha256": "39393615b4e7c567cf70cb7187ac3bb0184e9599e4a1945735b4d89983dd17d6"
+    },
+    {
+      "path": "/diagrams/editorial/operational-reform-evaluation-narrow-light.svg",
+      "sha256": "b779ea10ccf59e05362d96d8ec139d48594b44b19c2b8b3b52988a5a383ed37c"
+    },
+    {
+      "path": "/diagrams/editorial/operational-reform-evaluation-wide-dark.svg",
+      "sha256": "2f21cdd406fc658a2cf3df83d46a555514f45f4af11b7054592ddd2210591103"
+    },
+    {
+      "path": "/diagrams/editorial/operational-reform-evaluation-wide-light.svg",
+      "sha256": "b381d87139bc6564047d394fc230641d036a78604c8567297089c52614974a84"
+    },
+    {
+      "path": "/diagrams/editorial/operational-reform-knowledge-narrow-dark.svg",
+      "sha256": "e831c7e24bdac311269c0120150b46f32a6ed2b3b2f3ba57c17ade7d5feb8ebc"
+    },
+    {
+      "path": "/diagrams/editorial/operational-reform-knowledge-narrow-light.svg",
+      "sha256": "844624a39323dbe2a73cef05cc6660d2449845e4b608dc13313d07ae95fc6be1"
+    },
+    {
+      "path": "/diagrams/editorial/operational-reform-knowledge-wide-dark.svg",
+      "sha256": "6f566cb5af45741f06e5b12c7f23a579922a11d04082c40f6056dc2d999d89c4"
+    },
+    {
+      "path": "/diagrams/editorial/operational-reform-knowledge-wide-light.svg",
+      "sha256": "f6d27718cab5445c098ba60900292df9167828cff10133caead98f51097b3384"
+    },
+    {
+      "path": "/diagrams/editorial/operational-reform-redesign-narrow-dark.svg",
+      "sha256": "58c4a11e6c0a9869284667bdee3f8d1831409169bf210a1c28d90c504e31aad9"
+    },
+    {
+      "path": "/diagrams/editorial/operational-reform-redesign-narrow-light.svg",
+      "sha256": "3ab7d74c55533cff573b487271c45abd82825e20d1ff05a23e6a823dc0c0fb46"
+    },
+    {
+      "path": "/diagrams/editorial/operational-reform-redesign-wide-dark.svg",
+      "sha256": "49bd2e6dd01f4537a98eb3b653d138f3a6b9e6557e71e158ab8c28a22e776bd8"
+    },
+    {
+      "path": "/diagrams/editorial/operational-reform-redesign-wide-light.svg",
+      "sha256": "121dd65a789add182958467d756faefd579685410aa355b54669f4fc5b2291a5"
+    }
+  ],
+  "protectedFiles": {
+    "src/content/essays/rethink-work-before-ai.md": "1a83befeedb621feac7e428b9ac1191a59cafeba1094dc3478b3c333b9b1aa0c",
+    "src/content/essays/ai-investment-strategy.md": "23f8c72af7e027457a09caeb0cfb90b1ae249df613dca828df55cb2754f78ad6",
+    "src/content/essays/ai-investment-strategy/business-analysis.md": "e64bec3cfe5ea0beb8f8e60642c7388d99152cb77114ce739b543a6c4bda373f",
+    "src/content/essays/ai-investment-strategy/conclusion.md": "419d4b8c1f63da647e325ee15a667035168ca989d4173bb3479d10d9c6a0f130",
+    "src/content/essays/ai-investment-strategy/delegation-and-responsibility.md": "48a6dd04b2c4fd471231c1c0a9821d70e22a24c8097f059ca5b687eb3be58c17",
+    "src/content/essays/ai-investment-strategy/fde-and-capabilities.md": "689b53eeaca3416815e2be049794f0f5818ca3427c36c771829264a0d80e18bf",
+    "src/content/essays/ai-investment-strategy/governance-and-risks.md": "4382fa8937e7bbdb7fa452e13490171cb40318051359738fe8dddbedf726f533",
+    "src/content/essays/ai-investment-strategy/investment-lifetime.md": "1d4f3fc0c12260896bdcc2f0dc8efdad4c892d1924d86d5f6c04359d31c37faf",
+    "src/content/essays/ai-investment-strategy/knowledge-and-context.md": "22f3e94314477a412c8853db4e5c02272579439775b6f26c5692d2c560d4b342",
+    "src/content/essays/ai-investment-strategy/learning-and-inheritance.md": "19fabaca50572c067cedc9ecd2436b27453e281eb530f3d4180c1afb1ba9f674",
+    "src/content/essays/ai-investment-strategy/organization-models.md": "ad3beadf6c764f0bfb946662c28a3a7b2afe2edcd397f328266c22a455ee9872",
+    "src/content/essays/ai-investment-strategy/references.md": "d8a96ba84ef886b340c7a2701454f1af36431fb0d070e157372840dc9a15bb28",
+    "src/content/essays/ai-investment-strategy/resource-allocation.md": "5eb3884315ebd3300855c6ead2fd1d7015cba766191353d5eca73cbd6cc9fab7",
+    "src/content/essays/ai-investment-strategy/to-be-and-requirements.md": "ed7e91b4c815cd6ef859a8f516fa6fda0016eebe0f230d64402d3f749fdad4d9",
+    "src/content/essays/ai-investment-strategy/validation-and-outcomes.md": "5e79f967830ad7a3bd40d969632c52f117240629d4b97de70a40fc82db6f7a3a",
+    "src/data/recent-growth.ts": "6cc137ffdae475b2d4822cfe741c9887773bc22e04ae76b576e8500c13e5d0d8"
+  },
+  "pendingRetirement": "essays/rethink-work-before-ai",
+  "publicationStatus": "draft-review-only",
+  "oldExplicitAnchors": [
+    "aiの進化によって投資すべき能力が変わる",
+    "ai技術の陳腐化と投資回収",
+    "fdeへの投資によって企業に何が残るのか",
+    "fdeを活用することとfdeに依存することは違う",
+    "it投資の判断チェック",
+    "it投資戦略との接続",
+    "tcoは作った後まで含める",
+    "to-be業務を要求と実現条件に分ける",
+    "システムへの投資と組織能力への投資",
+    "人材育成と評価制度を改革の実践へ結び付ける",
+    "人材育成を成立させる組織設計",
+    "人間aiシステムの役割を選び直す",
+    "依頼先ではなく改革の主体を変える",
+    "依頼先ではなく業務改革の習慣を変える",
+    "判断能力の属人化",
+    "参考資料と本稿の位置づけ",
+    "同じ会社でも業務分析は省略できない",
+    "委任する作業と残る責任を設計する",
+    "小さく試し結果から設計へ戻る",
+    "技術的専門性の不足",
+    "既存業務への固執",
+    "業務知識をaiと組織の両方で使える形にする",
+    "現業と横断的専門支援を組み合わせる",
+    "現業を理解する社員をストラテジストへ育成する",
+    "現業主体と横断的専門支援を両立する",
+    "現業主体にもあるリスクを抑える",
+    "現業主体の改革にも弱点がある",
+    "現業担当者から改革を構想するストラテジストへ",
+    "現業担当者の業務改革チェック",
+    "現状を目的に応じた見方で分析する",
+    "社内fdeを設置すれば解決するのか",
+    "精度利用業務成果を分けて評価する",
+    "自動化の前に残す仕事を選ぶ",
+    "要件定義書を得ることと要件定義能力を得ることは違う",
+    "部門単位の局所最適"
+  ],
+  "preservedHeadingAnchors": [
+    "第ⅰ部なぜ業務改革の習慣を変えるのか",
+    "技術の寿命と総コストから投資回収を考える",
+    "動く期間と維持する合理性がある期間を分ける",
+    "総コストは作った後まで含める",
+    "fdeへの投資と三つの内製化",
+    "内製化するものを三つに分ける",
+    "社内fdeでも越える必要がある業務知識の境界",
+    "企業固有の知識を再利用できる利点",
+    "第ⅱ部現業担当者はどう改革を構想するか",
+    "目的境界タスクから現状を理解する",
+    "不要な仕事を見直しto-beと要件を具体化する",
+    "人間aiシステムへ何を任せるか",
+    "業務知識とコンテキストを更新継承できる形にする",
+    "小さく検証し出力ではなく業務成果まで評価する",
+    "第ⅲ部企業は改革を継続する何へ投資するか",
+    "三つの組織モデルを判断能力が残る場所から比較する",
+    "現業の自律性と横断的専門支援統制を両立する",
+    "現業主体にもあるリスクを組織で抑える",
+    "育成評価知識継承を日常の改革へ結び付ける",
+    "システムと組織能力へ経営資源を配分する",
+    "支援者の配置も費用と残る能力で評価する",
+    "it投資と業務改革の判断チェック",
+    "目的と業務の見直し",
+    "実現方式と責任",
+    "費用成果継承",
+    "まとめ",
+    "ai時代に変えるべきは業務改革の習慣である",
+    "参考資料",
+    "ecrsで残す仕事を見極める",
+    "eliminate--まず消せないか",
+    "combine--まとめられないか",
+    "rearrange--業務の順序や責任を変えられないか",
+    "simplify--aiを使う前に単純化できないか",
+    "その後で何を自動化するかを考える",
+    "aiが向いている仕事既存ソフトウェアが向いている仕事",
+    "aiはdxの一部でしかない",
+    "it戦略とは技術を増やすことではなく選択すること",
+    "何でもai化しない"
+  ],
+  "addedAnchorAliases": [
+    {
+      "id": "第ⅱ部現業担当者はどう改革を構想するか",
+      "target": "## 第Ⅱ部：現業担当者が業務改革を構想する"
+    },
+    {
+      "id": "it投資と業務改革の判断チェック",
+      "target": "### システムと組織能力へ、経営資源を配分する"
+    },
+    {
+      "id": "目的と業務の見直し",
+      "target": "## 第Ⅱ部：現業担当者が業務改革を構想する"
+    },
+    {
+      "id": "実現方式と責任",
+      "target": "### 人間・AI・システムへ、何を任せるか"
+    },
+    {
+      "id": "費用成果継承",
+      "target": "### システムと組織能力へ、経営資源を配分する"
+    },
+    {
+      "id": "ai時代に変えるべきは業務改革の習慣である",
+      "target": "### 判断力を企業の資産として育てる"
+    },
+    {
+      "id": "ecrsで残す仕事を見極める",
+      "target": "#### 残す業務をECRSで見直す"
+    },
+    {
+      "id": "aiはdxの一部でしかない",
+      "target": "### 判断力を企業の資産として育てる"
+    },
+    {
+      "id": "it戦略とは技術を増やすことではなく選択すること",
+      "target": "### 判断力を企業の資産として育てる"
+    },
+    {
+      "id": "何でもai化しない",
+      "target": "#### 残す業務をECRSで見直す"
+    }
+  ],
+  "reviewDatePresentation": "Already-published historical essays keep their first publication date; the existing publication_status metadata prevents labelling that past date as a future publication plan."
+}
