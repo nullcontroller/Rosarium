@@ -265,7 +265,7 @@
     {
       "file": "src/content/career/overview.md",
       "before_sha256": "ca8e345ae11e69f288c9abac4d9c896e956423c2078c425107183c773fa09368",
-      "after_sha256": "49d6c9aa36acb6eb76d828551df444373fdde536fbdc558fb45d6e6f8142ad08"
+      "after_sha256": "1767dc1b071a7fe5de4b2a5261cc47b52da169c869eff3e47a4e57a2081de4bf"
     },
     {
       "file": "src/content/cases/ai-technical-investigation.md",
@@ -305,7 +305,7 @@
     {
       "file": "src/content/cases/customer-support-ai-dx.md",
       "before_sha256": "ac7c112df58f05e897a580aa393fd38f500acd604c5c9ca8a0395caa29ce4e5d",
-      "after_sha256": "a7495f691971e41838b85508f1843f3f8fe394f637883049e1c69b9d04d814ce"
+      "after_sha256": "1fdcf7a63cf050c2a2b02abe71b59bdbc8d8bb62451d37b700bee6eae33503ba"
     },
     {
       "file": "src/content/cases/customer-support-ai-dx/customer-experience.md",
@@ -345,7 +345,7 @@
     {
       "file": "src/content/cases/customer-support-ai-dx/poc-metadata-improvement.md",
       "before_sha256": "5886c728239380e81d360861447d20f14841a3e80033e397905d9fe5c1ec93ab",
-      "after_sha256": "841ae4237f89da9a05555cfb3d2ece7a5003e64acf3ef0fd6b1fa0f67672c9e9"
+      "after_sha256": "3b691bff56940ad50011bd7fdc3fc331d8c51df6d7012c2afe5d1f90ce2bc192"
     },
     {
       "file": "src/content/cases/customer-support-ai-dx/responsibility-boundary.md",
@@ -488,9 +488,14 @@
       "after_sha256": "2dfef40ca31b3c3a7dac08bd118ccb51f18e24bbd0ad85ea317a32d873da86ca"
     },
     {
+      "file": "src/pages/index.astro",
+      "before_sha256": "e0798197043e8934d97466504419d5289e93b9917d59502a34d3efd9f334a9a5",
+      "after_sha256": "b7239fe08a3fde64ae7c036d40f59f5e03c9b8da961d1819b10d6562893f21c2"
+    },
+    {
       "file": "src/styles/case-diagrams.css",
       "before_sha256": "3406060cca822f4341fbef32e6b991b189851ca39f3525fd6e56a0ec01c500a7",
-      "after_sha256": "ddf9bf8ee484d3fc255a12cb5c166c2f1df3416deeee459eecae98003c7eb936"
+      "after_sha256": "fa311007a9d62179e6092d7e148eb5e0f48d85280fcba3d6e33f2cd16569576c"
     },
     {
       "file": "src/styles/global.css",

@@ -37,7 +37,7 @@ order: 9
 <figure class="poc-results" aria-label="第1回と第2回PoCの評価結果の比較">
 <dl class="case-outcome">
 <div><dt>第1回PoC</dt><dd><strong class="case-metric-value">72％</strong>目標未達</dd></div>
-<div><dt>原因分析・設計改善</dt><dd class="poc-change"><span class="poc-arrow" aria-hidden="true"></span><span>メタデータによる<br />検索対象制御<br /><strong>目標：80％以上</strong></span><span class="poc-arrow" aria-hidden="true"></span></dd></div>
+<div><dt>原因分析・設計改善</dt><dd class="poc-change"><span class="poc-arrow" aria-hidden="true"></span><span><span class="poc-change-line">メタデータによる検索対象制御</span><strong class="poc-change-line">目標：80％以上</strong></span><span class="poc-arrow" aria-hidden="true"></span></dd></div>
 <div><dt>第2回PoC</dt><dd><strong class="case-metric-value">96％</strong>改善方式の有効性を確認</dd></div>
 </dl>
 <p><strong class="case-metric-value">＋24<small>ポイント</small></strong></p>

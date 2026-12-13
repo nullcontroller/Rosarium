@@ -186,3 +186,5 @@ figure:has(img[src^="/diagrams/connected/"]) { max-width: 40rem; margin-inline: 
 .poc-change { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: .25rem; }
 .poc-arrow::before { content: var(--poc-arrow, "→"); color: var(--accent); font-size: 1.5rem; }
 @media (max-width: 760px) { .poc-results { --poc-arrow: "↓"; } .poc-change { grid-template-columns: minmax(0, 1fr); } }
+
+.poc-change-line { display: block; }
