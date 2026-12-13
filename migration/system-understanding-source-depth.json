@@ -1,0 +1,139 @@
+{
+  "baseline": "56e8af345890ede4cfc51a2053d5c556c42031f7",
+  "entries": [
+    {
+      "file": "src/content/cases/system-understanding/system-understanding-problems.md",
+      "source_file": "C:\\デスクトップ\\db491398459cbc\\175772.md",
+      "source_sha256": "31e89ac29e8bc97fa2cf90665a5f7cd6ac7a694e57f4cc9886e4e5ccde3595c4",
+      "source_evidence": "社員の調査時間",
+      "before_sha256": "9db0b7987341b0be11c4bac78a97a40bd89e04179915937e1946806b785ea498",
+      "after_sha256": "876e65a92bd5aeb008dd1c1aa0691e96e2df39ddd6de4e55317b79f786273f2e",
+      "before_body_characters": 892,
+      "after_body_characters": 1156,
+      "added_heading": "## 理解の不足を、調査・回答・判断のコストとして捉える"
+    },
+    {
+      "file": "src/content/cases/system-understanding/qa-case-study.md",
+      "source_file": "C:\\デスクトップ\\db491398459cbc\\4f03c8.md",
+      "source_sha256": "3298a347882060c8564f7b4c1798e41b37ab09b9829fb5d373fa793bba8a1fbf",
+      "source_evidence": "構造",
+      "before_sha256": "35d91230eaa6ef151a1f05d15edd2db8e1b66c7996cabecc65627a06ce883bc8",
+      "after_sha256": "e450a897918393e712bb72a6475bfe8ff8de4b49b89b3185a48b02a683a4950b",
+      "before_body_characters": 519,
+      "after_body_characters": 806,
+      "added_heading": "## 抽出するのは、構造・振る舞い・責任の三つ"
+    },
+    {
+      "file": "src/content/cases/system-understanding/project-structure.md",
+      "source_file": "C:\\デスクトップ\\db491398459cbc\\147cdb.md",
+      "source_sha256": "a6c5e80aab6906e2d664b5996f006d328aa546b0e1fe5fe296227995c7d3f9fa",
+      "source_evidence": "更新が容易",
+      "before_sha256": "a464e0be0ac45f42d42005b52d0d2900d759dd977041529ea0aa251126026fad",
+      "after_sha256": "69a404192c2143a424d4abbbfa4b49cc4d1c085c1763aa7c8d0b805ca617d9c7",
+      "before_body_characters": 654,
+      "after_body_characters": 949,
+      "added_heading": "## 地図の更新を、次の調査の起点へ戻す"
+    },
+    {
+      "file": "src/content/cases/system-understanding/recovering-code-structure.md",
+      "source_file": "C:\\デスクトップ\\db491398459cbc\\a02dc3.md",
+      "source_sha256": "d49481a5940197dcd30751fc637a770fc20a0de8fd8e2a72d429369fdd7fda4f",
+      "source_evidence": "デバッグ",
+      "before_sha256": "e7c8f04ce2ff6048f21444a115c000e0241277510c22bb190512726d6070ff9b",
+      "after_sha256": "2d10d73fbc60037afa5e051ab9afe458703d953c5258c54dc88ba88ace7dac78",
+      "before_body_characters": 718,
+      "after_body_characters": 1107,
+      "added_heading": "## 静的な役割整理と、デバッグ実行の照合を組み合わせる"
+    },
+    {
+      "file": "src/content/cases/system-understanding/visualizing-process-flows.md",
+      "source_file": "C:\\デスクトップ\\db491398459cbc\\cf471a.md",
+      "source_sha256": "4447213ee203979e9c5937c41dafc39274cad5f6edb4cf513f90175fb5be8b7a",
+      "source_evidence": "PlantUML",
+      "before_sha256": "2a66ef6aaec4aac941078ae265245da9ea1d0d2676b068d775cd8e3e8913de75",
+      "after_sha256": "bd9acc945afc57af63891645ba9fe01b6d85be41015d3e2dc672287dcd1f33e3",
+      "before_body_characters": 674,
+      "after_body_characters": 958,
+      "added_heading": "## PlantUMLへ落とすまでの順序を決める"
+    },
+    {
+      "file": "src/content/cases/system-understanding/human-and-ai-knowledge.md",
+      "source_file": "C:\\デスクトップ\\db491398459cbc\\720ca8.md",
+      "source_sha256": "06b687e752c0c33c5b4b99f3da4cadcdc1877f10a4145becd594b4a2361078f8",
+      "source_evidence": "意味単位で分割しにくい",
+      "before_sha256": "491aec4e37102c11c5bb0aa085b5ec895409b17c9bcd596f480e40bf9d37bd7a",
+      "after_sha256": "c9fc7191229ff862ca46b863cc75c07835b89c470e98dfa5ff8e78b89805695e",
+      "before_body_characters": 859,
+      "after_body_characters": 1178,
+      "added_heading": "## PlantUMLとMarkdownに、異なる取得単位を持たせる"
+    },
+    {
+      "file": "src/content/cases/system-understanding/connecting-ui-and-internals.md",
+      "source_file": "C:\\デスクトップ\\db491398459cbc\\7da717.md",
+      "source_sha256": "d8b47e63b47effe0a4c462737ebb7b099a94df0d3839ccdeab2f5e2ec1481309",
+      "source_evidence": "処理から操作を逆引きできる",
+      "before_sha256": "ff926916337bdacf4da5bed86d13749c4221f0d3e101d34998ec322343ffed35",
+      "after_sha256": "b504788deaba86e9d0b3319578cd23d41687353ab365d6996a86a92b3e263e9e",
+      "before_body_characters": 487,
+      "after_body_characters": 776,
+      "added_heading": "## 操作と処理を、双方向にたどれる対応関係として残す"
+    },
+    {
+      "file": "src/content/cases/system-understanding/rag-implementation.md",
+      "source_file": "C:\\デスクトップ\\db491398459cbc\\cd6a40.md",
+      "source_sha256": "fe177dde735b2985f853fe0a06785423f6992e984231b2ec6628f06052d4c83a",
+      "source_evidence": "1トピック1ファイル",
+      "before_sha256": "aa46546889c044add7d64539fb2d82ea15060aaca572e6ce884e6c1f6391f694",
+      "after_sha256": "8864f49278954119ff785e9cc59d031579ee467aa7128fd32a281cc43bbd1b2a",
+      "before_body_characters": 909,
+      "after_body_characters": 1260,
+      "added_heading": "## 初期の問題と、見直した情報の構造を対応付ける"
+    },
+    {
+      "file": "src/content/cases/system-understanding/qa-evaluation.md",
+      "source_file": "C:\\デスクトップ\\db491398459cbc\\1d444f.md",
+      "source_sha256": "9079b2fb21a672149a8df25581f82f10c836b6f6933539b68619b10fee607966",
+      "source_evidence": "誤情報を含む質問",
+      "before_sha256": "302437a995ef601301a8356948f83b5e155489ac93adc56dabba40db77e612f9",
+      "after_sha256": "ab22fa66a260c7b6042f0628da7670f31f7b55ff0fb781f9f874b431153b39a6",
+      "before_body_characters": 802,
+      "after_body_characters": 1103,
+      "added_heading": "## 回答できる能力と、誤った前提を受け入れない能力を分ける"
+    },
+    {
+      "file": "src/content/cases/system-understanding/rag-improvement.md",
+      "source_file": "C:\\デスクトップ\\db491398459cbc\\28501b.md",
+      "source_sha256": "3767c7243d998bc39660bfdaea7edfedba8c87bbf5de11afbad834da3adb7ef3",
+      "source_evidence": "不完全データの削除",
+      "before_sha256": "f7ad37c10aaa8016df318063bc2d772146cb6ab496a6f591627e5f263de302b7",
+      "after_sha256": "3780fbf69299a721eeac8b191cf89b0cfbec772f650289ff2ceda39e1e9b99e8",
+      "before_body_characters": 449,
+      "after_body_characters": 714,
+      "added_heading": "## 四つの修正を、再評価へつなげる"
+    },
+    {
+      "file": "src/content/cases/system-understanding/qa-operations.md",
+      "source_file": "C:\\デスクトップ\\db491398459cbc\\6dcbe1.md",
+      "source_sha256": "8c7062f574d22a447d3488362218583a82d9762ce174402504e33123b9a7e7dd",
+      "source_evidence": "当時使用したプロンプト集",
+      "before_sha256": "83ab93bddfb49c2ff16faa4ec9c8acd7ff3ecc3bc755583d9ce80a3ee2313879",
+      "after_sha256": "3539990b4bad8c06eaaf619d64f3a368d0fc0e96cb5a815ba8023bf5d46fb9e4",
+      "before_body_characters": 601,
+      "after_body_characters": 896,
+      "added_heading": "## 更新対象を、Knowledgeだけに限定しない"
+    },
+    {
+      "file": "src/content/cases/system-understanding/qa-case-study-revisited.md",
+      "source_file": "C:\\デスクトップ\\db491398459cbc\\a490bc.md",
+      "source_sha256": "139291e7a7e19c7d6fb33a4763c1bb5c3a0bec4241d15523573a0f41821a5175",
+      "source_evidence": "半日足らずで対応方針を確定",
+      "before_sha256": "2122c251d7947bc0196ffe1350189811fe5521d1fd076a85d54dbe10cd0941a8",
+      "after_sha256": "850ef6c4316003d657fbf8f33fa6718bc615e85f69dc8e1965c0e3733dfcd718",
+      "before_body_characters": 959,
+      "after_body_characters": 1261,
+      "added_heading": "## 調査・候補生成・妥当性確認を分担する"
+    }
+  ],
+  "protected_book": "cases/three-ai-maintenance",
+  "fact_confirmation": "社員工数25％削減・委託費半減を目標とし、その大半を達成：著者確認済み"
+}

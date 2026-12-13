@@ -1,3 +1,4 @@
+import {beforeSystemDepth} from './system-depth-fixture.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -35,5 +36,5 @@ test('every authorized timeline change is hash-verified and the virtual Book run
  for(const f of ['src/content/cases/design-studies.md','src/data/design-studies.mjs','src/data/design-study-diagrams.ts','src/content/cases/design-studies/metadata-batch.md'])assert(!fs.existsSync(f),f);
  const source=read('src/pages/[...id].astro');assert(!/data-related-design|data-source-case|designStudyGroups/.test(source));
  const allowed=new Set(timelineRevision.entries.filter(e=>e.file.startsWith('src/content')).map(e=>e.file));
- for(const file of execFileSync('git',['ls-tree','-r','--name-only',timelineRevision.baseline,'--','src/content'],{encoding:'utf8'}).trim().split('\n'))if(file.endsWith('.md')&&!allowed.has(file))assert.equal(read(file),execFileSync('git',['show',timelineRevision.baseline+':'+file],{encoding:'utf8'}).replaceAll('\r\n','\n'),file+': unrelated manuscript changed');
+ for(const file of execFileSync('git',['ls-tree','-r','--name-only',timelineRevision.baseline,'--','src/content'],{encoding:'utf8'}).trim().split('\n'))if(file.endsWith('.md')&&!allowed.has(file))assert.equal(beforeSystemDepth(file,read(file)),execFileSync('git',['show',timelineRevision.baseline+':'+file],{encoding:'utf8'}).replaceAll('\r\n','\n'),file+': unrelated manuscript changed');
 });
