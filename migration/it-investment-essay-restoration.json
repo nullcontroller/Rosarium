@@ -221,7 +221,7 @@
     "src/content/essays/ai-investment-strategy.md": "23f8c72af7e027457a09caeb0cfb90b1ae249df613dca828df55cb2754f78ad6",
     "src/content/essays/ai-investment-strategy/business-analysis.md": "e64bec3cfe5ea0beb8f8e60642c7388d99152cb77114ce739b543a6c4bda373f",
     "src/content/essays/ai-investment-strategy/conclusion.md": "419d4b8c1f63da647e325ee15a667035168ca989d4173bb3479d10d9c6a0f130",
-    "src/content/essays/ai-investment-strategy/delegation-and-responsibility.md": "48a6dd04b2c4fd471231c1c0a9821d70e22a24c8097f059ca5b687eb3be58c17",
+    "src/content/essays/ai-investment-strategy/delegation-and-responsibility.md": "260cec392f5dc77b82cf28b026c4794d16a89fd2b0c2363fd995ce7db0d0b4d0",
     "src/content/essays/ai-investment-strategy/fde-and-capabilities.md": "689b53eeaca3416815e2be049794f0f5818ca3427c36c771829264a0d80e18bf",
     "src/content/essays/ai-investment-strategy/governance-and-risks.md": "4382fa8937e7bbdb7fa452e13490171cb40318051359738fe8dddbedf726f533",
     "src/content/essays/ai-investment-strategy/investment-lifetime.md": "1d4f3fc0c12260896bdcc2f0dc8efdad4c892d1924d86d5f6c04359d31c37faf",
@@ -355,5 +355,6 @@
       "target": "#### 残す業務をECRSで見直す"
     }
   ],
-  "reviewDatePresentation": "Already-published historical essays keep their first publication date; the existing publication_status metadata prevents labelling that past date as a future publication plan."
+  "reviewDatePresentation": "Already-published historical essays keep their first publication date; the existing publication_status metadata prevents labelling that past date as a future publication plan.",
+  "textHashNormalization": "UTF-8 text, CRLF normalized to LF; compared to the immutable baseline Git objects. No other whitespace normalization."
 }

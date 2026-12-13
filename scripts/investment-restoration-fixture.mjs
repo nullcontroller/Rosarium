@@ -17,7 +17,7 @@ export function verifyInvestmentRestoration(){
  assert.equal(d.published_at,'2026-12-06');assert.equal(d.created_at,'2026-12-06');
  const original=execFileSync('git',['show',m.sourceCommit+':'+m.file],{encoding:'utf8'}).replaceAll('\r\n','\n');
  assert.equal(hash(original),m.sourceSha256,'Restoration must use the same historical identity');
- for(const [file,sha] of Object.entries(m.protectedFiles))assert.equal(hash(fs.readFileSync(file)),sha,file);
- for(const asset of m.assets)assert.equal(hash(fs.readFileSync('public'+asset.path)),asset.sha256,asset.path);
+ for(const [file,sha] of Object.entries(m.protectedFiles))assert.equal(hash(fs.readFileSync(file,'utf8').replaceAll('\r\n','\n')),sha,file);
+ for(const asset of m.assets)assert.equal(hash(fs.readFileSync('public'+asset.path,'utf8').replaceAll('\r\n','\n')),asset.sha256,asset.path);
  return m;
 }

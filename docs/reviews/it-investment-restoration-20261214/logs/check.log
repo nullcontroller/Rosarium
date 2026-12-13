@@ -2,10 +2,10 @@
 > check
 > astro check && node scripts/verify-content.mjs && node scripts/verify-content-health.mjs && node scripts/verify-prose-layout.mjs && node scripts/verify-content-ids.mjs
 
-07:25:53 [content] Syncing content
-07:25:53 [content] Synced content
-07:25:53 [types] Generated 1.08s
-07:25:53 [check] Getting diagnostics for Astro files in D:\99.Codexdata\.codex\worktrees\legacy-zenn-restore\Rosarium...
+07:34:10 [content] Syncing content
+07:34:10 [content] Synced content
+07:34:10 [types] Generated 592ms
+07:34:10 [check] Getting diagnostics for Astro files in D:\99.Codexdata\.codex\worktrees\legacy-zenn-restore\Rosarium...
 [96mdocs/approved-ui-release-20261209/validate.mjs[0m:[93m1[0m:[93m26[0m - [93mwarning[0m[90m ts(6133): [0m'path' is declared but its value is never read.
 
 [7m1[0m import fs from 'node:fs';import path from 'node:path';import assert from 'node:assert/strict';import {load} from 'cheerio';import {execFileSync} from 'node:child_process';import {stripTypeScriptTypes} from 'node:module';import {recentGrowth} from '../../src/data/recent-growth.ts';
