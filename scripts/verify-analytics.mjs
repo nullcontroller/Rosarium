@@ -60,7 +60,7 @@ for (const file of pages) {
     assert.equal(parameters.content_domain, "dx");
     assert.equal(parameters.article_slug, "essays/rethink-work-before-ai");
   }
-  if (pagePath.startsWith("/cases/system-understanding/")) assert.equal(parameters.obsolete_status, "obsolete");
+  assert(!Object.hasOwn(parameters, "obsolete_status"), "Obsolete-only analytics metadata is abolished");
   for (const overrides of [{ navigator: { webdriver: true } }, { navigator: { userAgent: "Googlebot/2.1" } }, { location: { hostname: "localhost" } }, { location: { hostname: "nullcontroller.tail8bbb3b.ts.net" } }, { location: { search: "?analytics=off" } }, { disabled: true }, { storage: { "rosarium.analytics.disabled": "1" } }]) {
     const excluded = runAnalytics(script, overrides);
     assert.equal(excluded.loaders.length, 0, `${file}: excluded clients do not load GA4`);

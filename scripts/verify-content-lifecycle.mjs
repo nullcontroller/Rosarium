@@ -33,7 +33,7 @@ const retiredIndex=archiveTop;
 const historical = fs.readdirSync("src/content", { recursive: true })
   .filter((file) => file.endsWith(".md"))
   .map((file) => ({ id: file.replaceAll("\\", "/").replace(/\.md$/, ""), data: YAML.parse(fs.readFileSync(`src/content/${file}`, "utf8").match(/^---\r?\n([\s\S]*?)\r?\n---/)[1]) }))
-  .filter((entry) => publishedEntry(entry) && !entry.data.source?.chapter_slug && ["obsolete", "retired"].includes(entry.data.lifecycle));
+  .filter((entry) => publishedEntry(entry) && !entry.data.source?.chapter_slug && entry.data.lifecycle === "retired");
 for(const entry of historical) {
   assert(fs.existsSync(`dist/${entry.id}/index.html`), `Retained historical experience missing: ${entry.id}`);
   assert(entry.data.lifecycle_reason?.trim(), `Historical context must remain explained: ${entry.id}`);
@@ -54,7 +54,7 @@ for (const record of report.entries) {
   const data = YAML.parse(match[1]);
   // Integration changes lifecycle metadata, not the immutable recovered body or appendix.
   verifyRecoveredBody(raw.slice(match[0].length), record, integratedEntries.has(record.destination) && record.local_appendix ? record.local_appendix.date : data.last_updated);
-  const lifecycle = integratedEntries.has(record.destination) ? "RETIRED" : record.lifecycle;
+  const lifecycle = integratedEntries.has(record.destination) ? "RETIRED" : record.lifecycle === "OBSOLETE" ? "ACTIVE" : record.lifecycle;
   assert.equal(data.lifecycle, lifecycle.toLowerCase());
   if (record.original_published_at) assert.equal(data.published_at, record.original_published_at);
   else if (data.publication_date_basis === "fallback") {

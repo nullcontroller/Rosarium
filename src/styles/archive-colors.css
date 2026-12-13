@@ -1,27 +1,10 @@
 /* Historical context is conveyed by labels and icons on the common neutral surfaces. */
 :root {
-  --archive-obsolete-accent: var(--muted);
-  --archive-obsolete-ink: var(--ink);
-  --archive-obsolete-muted: var(--muted);
-  --archive-obsolete-bg: var(--soft);
-  --archive-obsolete-line: var(--muted);
   --archive-retired-accent: var(--muted);
   --archive-retired-ink: var(--ink);
   --archive-retired-muted: var(--muted);
   --archive-retired-bg: var(--soft);
   --archive-retired-line: var(--muted);
-  --archive-obsolete-cases-accent: var(--muted);
-  --archive-obsolete-cases-ink: var(--ink);
-  --archive-obsolete-cases-muted: var(--muted);
-  --archive-obsolete-cases-bg: var(--soft);
-  --archive-obsolete-cases-line: var(--muted);
-}
-[data-archive-kind="obsolete"] {
-  --archive-accent: var(--archive-obsolete-accent);
-  --archive-ink: var(--archive-obsolete-ink);
-  --archive-muted: var(--archive-obsolete-muted);
-  --archive-bg: var(--archive-obsolete-bg);
-  --archive-line: var(--archive-obsolete-line);
 }
 [data-archive-kind="retired"] {
   --archive-accent: var(--archive-retired-accent);
@@ -30,21 +13,14 @@
   --archive-bg: var(--archive-retired-bg);
   --archive-line: var(--archive-retired-line);
 }
-[data-archive-kind="obsolete-cases"] {
-  --archive-accent: var(--archive-obsolete-cases-accent);
-  --archive-ink: var(--archive-obsolete-cases-ink);
-  --archive-muted: var(--archive-obsolete-cases-muted);
-  --archive-bg: var(--archive-obsolete-cases-bg);
-  --archive-line: var(--archive-obsolete-cases-line);
-}
 [data-archive-kind] {
-  --obsolete-bg: var(--archive-bg);
-  --obsolete-badge: var(--archive-bg);
-  --obsolete-ink: var(--archive-ink);
-  --obsolete-muted: var(--archive-muted);
-  --obsolete-line: var(--archive-line);
-  --obsolete-link: var(--archive-accent);
-  --obsolete-hover: var(--archive-ink);
+  --retired-bg: var(--archive-bg);
+  --retired-badge: var(--archive-bg);
+  --retired-ink: var(--archive-ink);
+  --retired-muted: var(--archive-muted);
+  --retired-line: var(--archive-line);
+  --retired-link: var(--archive-accent);
+  --retired-hover: var(--archive-ink);
   color: var(--archive-ink);
 }
 [data-archive-kind] :is(h1, summary, .archive-status) { color: var(--archive-accent); }

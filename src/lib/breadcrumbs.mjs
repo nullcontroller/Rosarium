@@ -29,7 +29,7 @@ export function buildBreadcrumbs({ pathname, title, entries, labels, primaryPath
   const entry = byId.get(route);
   if (entry) {
     const archive = archiveGroup(entry);
-    if (archive) { add(labels.obsolete && primaryPath(entry) === "obsolete" ? "obsolete" : "cases"); }
+    if (archive) { add("cases"); }
     else {
       addArea(primaryPath(entry));
       const category = essayCategoryFor(entry);

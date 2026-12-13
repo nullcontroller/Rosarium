@@ -14,10 +14,10 @@ test('all retained essay entrances belong to exactly one reading purpose; chapte
  for(const entry of essays){const category=essayCategoryFor(entry);assert(category,entry.id);if(entry.data.series){const cover=roots.find(e=>e.data.series===entry.data.series);assert.equal(category,essayCategoryFor(cover),entry.id);}}
  assert.equal(essayCategoryFor({id:'cases/system-understanding',data:{}}),undefined);
 });
-test('essay categories and Obsolete have real breadcrumb parents without changing article URLs',()=>{
- const labels={essays:'論考',obsolete:'Obsolete',...Object.fromEntries(essayCategories.map(c=>[essayCategoryPath(c),c.title]))};
- const trail=entry=>buildBreadcrumbs({pathname:`/${entry.id}/`,title:entry.data.title,entries:sources,labels,primaryPath:e=>e.data.lifecycle==='obsolete'?'obsolete':'essays',archiveGroup:e=>e.data.lifecycle==='obsolete'?'obsolete-cases':undefined,designStudyIds:[]});
+test('essay categories and development cases have real breadcrumb parents without changing article URLs',()=>{
+ const labels={essays:'論考',cases:'開発事例',...Object.fromEntries(essayCategories.map(c=>[essayCategoryPath(c),c.title]))};
+ const trail=entry=>buildBreadcrumbs({pathname:`/${entry.id}/`,title:entry.data.title,entries:sources,labels,primaryPath:e=>e.id.startsWith('cases/')?'cases':'essays',archiveGroup:()=>undefined,designStudyIds:[]});
  const article=sources.find(e=>e.id==='essays/ai-capability-and-organization');
  assert.deepEqual(trail(article).map(x=>x.path),['','essays','essays/work-and-ai',article.id]);
- const old=sources.find(e=>e.id==='cases/system-understanding');assert.deepEqual(trail(old).map(x=>x.path),['','obsolete',old.id]);
+ const old=sources.find(e=>e.id==='cases/system-understanding');assert.deepEqual(trail(old).map(x=>x.path),['','cases',old.id]);
 });

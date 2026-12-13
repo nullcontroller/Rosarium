@@ -15,11 +15,10 @@ const cases = entries.filter(entry => entry.id.startsWith("cases/") && !entry.id
 const sections = [
   { title:"Rosarium", path:"about", links:navigationGroups.find(group => group.id === "rosarium")!.items },
   { title:"プロフィール", path:"career", links:navigationGroups.find(group => group.id === "profile")!.items },
-  { title:"開発事例", path:"cases", links:linksFor(cases.filter(entry => entry.data.lifecycle === "active")) },
+  { title:"開発事例", path:"cases", links:linksFor(cases) },
   { title:"個人開発", path:"projects", links:linksFor(entries.filter(entry => entry.id.startsWith("cases/asset-management-app-a-architecture"))) },
   ...essayCategories.map(category => ({title:category.title, path:essayCategoryPath(category), links:linksFor(entries.filter(entry => essayCategoryFor(entry)?.slug === category.slug))})),
   { title:"Garden Notes", path:"garden-notes", links:[{path:"garden-notes",title:"Garden Notes",icon:iconForPath("updates")}] },
-  { title:"Obsolete", path:"obsolete", links:linksFor(cases.filter(entry => entry.data.lifecycle === "obsolete")) },
 ];
 ---
 <Site title="サイトマップ" section="sitemap">

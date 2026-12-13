@@ -22,7 +22,7 @@ import { buildBreadcrumbs, breadcrumbTitle } from "../lib/breadcrumbs.mjs";
 import { isDraftPreview } from "../lib/draft-preview.mjs";
 import { archiveTitle, archiveLifecycles, getArchiveGroup } from "../lib/archive";
 import { dxCategories } from "../lib/dx";
-const headerNavigation = navigation.flat().filter(item => item.path !== "obsolete");
+const headerNavigation = navigation.flat();
 const mobileHeaderRows = [["", "about", "career"], ["cases", "essays", "projects"]].map(paths => paths.map(path => {
   const item = headerNavigation.find(item => item.path === path);
   if (!item) throw new Error(`Missing header destination: ${path}`);
@@ -47,7 +47,7 @@ interface Props {
   headings?: { depth: number; slug: string; text: string }[];
   noindex?: boolean;
   internalSearch?: boolean;
-  searchLifecycle?: "active" | "obsolete" | "retired";
+  searchLifecycle?: "active" | "retired";
   publishedAt?: string | null;
   lastUpdated?: string;
   showLastUpdated?: boolean;
@@ -85,7 +85,7 @@ const {
   caseOverview = false,
   pageTocDepth = 3,
 } = Astro.props;
-const toc = requestedToc ?? (ogType !== "article" && ["about", "cases", "projects", "essays", "obsolete", "sitemap"].includes(section ?? "") ? "never" : "auto");
+const toc = requestedToc ?? (ogType !== "article" && ["about", "cases", "projects", "essays", "sitemap"].includes(section ?? "") ? "never" : "auto");
 const effectiveLastUpdated = lastUpdated ?? staticLastUpdatedForPath(Astro.url.pathname);
 const dateHtml = !noindex && showLastUpdated ? `<p class="site-last-updated meta" data-last-updated="${effectiveLastUpdated}">最終更新：<time datetime="${effectiveLastUpdated}">${formatDateJa(effectiveLastUpdated)}</time></p>` : "";
 const contents = pageContents(await Astro.slots.render("default"), { headings, mode: toc === "never" ? "auto" : toc, includeEntries: pageEntityType({ ogType, section }) === "CollectionPage" });

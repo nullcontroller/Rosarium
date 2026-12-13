@@ -13,10 +13,10 @@ test('the existing evidence registry classifies precisely two project cases and 
 test('all 84 manuscripts retain classification and dates; only hash-verified author-approved Zenn restoration is excepted',()=>{
  const paths=git('ls-tree','-r','--name-only',base,'--','src/content').trim().split('\n').filter(p=>p.endsWith('.md'));assert.equal(paths.length,84);
  for(const p of paths)assert.equal(beforeLegacyRestoration(p,fs.existsSync(p)?read(p):''),git('show',base+':'+p).replaceAll('\r\n','\n'),p);
- const d=YAML.parse(read('src/content/cases/system-understanding.md').split('---')[1]);assert.equal(d.lifecycle,'obsolete');
+ const d=YAML.parse(read('src/content/cases/system-understanding.md').split('---')[1]);assert.equal(d.lifecycle,'active');
  const personal=paths.filter(p=>fs.existsSync(p)).filter(p=>YAML.parse(read(p).split('---')[1]).case_context==='personal'&&YAML.parse(read(p).split('---')[1]).order===0);assert.deepEqual(personal,['src/content/cases/asset-management-app-a-architecture.md']);
 });
 test('related design links are restricted to the original covers and reuse the existing relationship registry',()=>{
  const raw=read('src/pages/[...id].astro');assert.match(raw,/designStudyGroups.find\(group => group.caseId === entry.id\)/);assert.match(raw,/designStudyGroups.find\(group => group.indexId === entry.id\)/);assert.match(raw,/data-related-design/);assert.match(raw,/data-source-case/);
- for(const p of ['src/data/design-studies.mjs','src/data/design-study-diagrams.ts','src/pages/obsolete.astro','src/pages/projects.astro','src/layouts/Site.astro','src/styles/global.css','package.json','package-lock.json'])assert.equal(beforeLegacyRestoration(p,read(p)),git('show',base+':'+p).replaceAll('\r\n','\n'),p);
+ for(const p of ['src/data/design-studies.mjs','src/data/design-study-diagrams.ts','src/pages/obsolete.astro','src/pages/projects.astro','src/layouts/Site.astro','src/styles/global.css','package.json','package-lock.json'])assert.equal(beforeLegacyRestoration(p,fs.existsSync(p)?read(p):''),git('show',base+':'+p).replaceAll('\r\n','\n'),p);
 });

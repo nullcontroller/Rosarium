@@ -39,7 +39,7 @@ for (const file of removed) {
   assert(!fragments.some(fragment => fragment.url === href), href);
 }
 for (const id of ['reference', 'reference/glossary', 'retired', 'planning', 'dx', 'ai', 'system-design']) assert(!fs.existsSync(path.join(root, id, 'index.html')), id);
-for (const id of ['', 'cases', 'projects', 'essays', 'career', 'about', 'garden-notes', 'obsolete', 'essays/strategy-and-design', 'essays/work-and-ai']) {
+for (const id of ['', 'cases', 'projects', 'essays', 'career', 'about', 'garden-notes', 'essays/strategy-and-design', 'essays/work-and-ai']) {
   const $ = load(fs.readFileSync(path.join(root, id, 'index.html'), 'utf8'));
   assert.equal($('h1').length, 1, id);
   assert.equal($('a[href="/reference/"],a[href^="/reference/glossary"],[data-reference-search]').length, 0, id);

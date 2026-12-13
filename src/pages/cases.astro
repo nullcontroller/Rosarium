@@ -14,7 +14,6 @@ const entries = (await getCollection("pages", publishedEntry))
       (!entry.data.series || entry.data.order === 0),
   )
   .sort(compareCreationDate);
-// Case Type and Lifecycle are independent: retain the old-environment note on project evidence.
 const groups = [
   { id: "project-cases", title: "プロジェクト実績", type: "project" },
   { id: "contribution-cases", title: "実務改善事例", type: "contribution" },
@@ -39,5 +38,4 @@ const groups = [
       </div>
     </section>
   ))}
-  <p id="obsolete-cases"><a href="/obsolete/">過去の技術環境での実践経験（Obsolete）を見る</a></p>
 </Site>

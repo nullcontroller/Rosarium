@@ -28,10 +28,6 @@ const caseStudy = caseStudies.find((study) => study.book === entry.id);
     <Heading class="content-title">
       <a href={url(entry.id)}>{d.title}</a>
     </Heading>
-    {d.lifecycle === "obsolete" && caseStudy && (
-      <p class="case-reference-note"><span>OBSOLETE</span> {caseStudy.referenceNote}</p>
-    )}
-    {d.lifecycle === "obsolete" && !caseStudy && <p class="case-reference-note"><span>OBSOLETE</span> 当時の前提に基づく参考記事</p>}
     <p class="content-summary">{d.summary}</p>
 
     <p class="meta publication-date">

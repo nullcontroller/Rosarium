@@ -23,7 +23,7 @@ const contrast=(a,b)=>{const x=luminance(a),y=luminance(b);return (Math.max(x,y)
 const rows=[];
 for(const mode of ['light','dark']){
  const values=palette(mode),surface=resolve(values,'--surface');
- for(const kind of ['obsolete','retired','obsolete-cases']){
+ for(const kind of ['retired']){
   const color=role=>resolve(values,`--archive-${kind}-${role}`);
   for(const bg of [surface,color('bg')]){
    for(const role of ['accent','ink','muted','line']){

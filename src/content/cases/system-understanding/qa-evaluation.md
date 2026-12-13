@@ -5,8 +5,7 @@ title: 09. 正しさ・出典・回答拒否から、QAの利用可否を評価�
 kind: case
 section: cases
 status: published
-lifecycle: obsolete
-lifecycle_reason: "旧AI環境下のレガシーシステム理解事例の一章です。当時はGPT-4のみを利用しており、コードベース全体を十分に参照できない制約がありました。現在の推奨手順ではなく、当時の設計判断の記録として残しています。"
+lifecycle: active
 created_at: "2026-09-21"
 last_updated: "2026-10-04"
 tags: &a1
@@ -32,7 +31,7 @@ source:
     title: 第9章 QAシステムの評価設計 ― 信頼可能な品質の定義
     free: false
 series: system-understanding
-series_title: 理解しにくいレガシーシステムを、変更判断できる状態へ変える
+series_title: ブラックボックス化したレガシーシステムの仕様を明文化する
 order: 9
 ---
 ## 誤った回答が、変更や設定の根拠にならないか

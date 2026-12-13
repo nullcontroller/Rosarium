@@ -73,7 +73,6 @@ export const navigationGroups: readonly { id: string; label: string; items: read
     {path:"projects",title:"個人開発",summary:"要求分析から開発・運用まで",icon:iconForPath("cases")},
   ] },
   { id: "thoughts", label: "思想", items: [{path:"essays",title:"論考",summary:"IT戦略・業務改革・設計思想",icon:iconForPath("essays")}] },
-  { id: "history", label: "過去の実績", items: [{path:"obsolete",title:"Obsolete",summary:"過去の技術環境での実践経験",icon:iconForPath("obsolete")}] },
 ];
 export const navigation: readonly (readonly NavigationItem[])[] = navigationGroups.map(group => group.items);
 export const designTopics = [
@@ -127,7 +126,7 @@ export const layerPath = (layer: string) =>
     career: "career",
     reference: "reference",
   })[layer] || "about";
-export const entryPrimaryPath = (entry: Entry) => entry.id.startsWith("cases/asset-management-app-a-architecture") ? "projects" : entry.id.startsWith("cases/") ? entry.data.lifecycle === "obsolete" ? "obsolete" : "cases" : "essays";
+export const entryPrimaryPath = (entry: Entry) => entry.id.startsWith("cases/asset-management-app-a-architecture") ? "projects" : entry.id.startsWith("cases/") ? "cases" : "essays";
 export const publicationType = (e: Entry) =>
   !e.data.publication_format && e.data.kind === "case" ? "Case" :
   ({ article: "Article", book: "Book", series: "連載", essay: "Essay" })[
@@ -196,7 +195,6 @@ export const relatedPublications = (all: Entry[], topic?: string) =>
   (topicPublications[topic || ""] || [])
     .map((id) => all.find((e) => e.id === id))
     .filter((e): e is Entry => !!e && isPublication(e));
-// OBSOLETE retains reference value but is no longer the recommended configuration.
 // RETIRED has ended its role and is excluded from normal discovery paths.
 type CaseStudy = {
   book: string;
@@ -235,12 +233,12 @@ const caseStudyEntries: CaseStudy[] = [
   {
     book: "cases/system-understanding",
     caseType: "project",
-    referenceNote: "旧AI環境を前提とした参考事例",
+    referenceNote: "実務実績",
     topics: ["QA / RAG", "ナレッジ再構築"],
     challenge:
       "仕様書だけでは内部仕様を追えず、知識が長期担当者に依存していた。",
     designSummary:
-      "コード・UI・実動作を突き合わせて仕様を復元し、人とAIがそれぞれ使いやすい形に整理した。",
+      "全体構造から詳細へ分析し、ユースケースに沿ってコード・UI・実動作を照合して現行仕様を明文化した。",
     result:
       "問い合わせ対応、仕様確認、変更判断に再利用できる状態へ変えた。",
     chapters: [

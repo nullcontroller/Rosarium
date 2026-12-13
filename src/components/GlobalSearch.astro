@@ -33,8 +33,7 @@ import Icon from "./Icon.astro";
     <div class="global-search-results-panel" hidden>
       <fieldset class="search-lifecycle-controls">
         <legend>検索対象</legend>
-        <label><input type="checkbox" value="active" checked />現役</label>
-        <label><input type="checkbox" value="obsolete" checked />旧記事</label>
+        <label><input type="checkbox" value="active" checked />公開記事</label>
         <label><input type="checkbox" value="retired" />退役記事</label>
       </fieldset>
       <div class="global-search-result-tools">
@@ -185,7 +184,7 @@ import Icon from "./Icon.astro";
         icon.setAttribute("aria-hidden", "true");
         const copy = textElement("span", "", "global-search-result-copy");
         if (lifecycle !== "active") {
-          copy.append(textElement("span", lifecycle === "obsolete" ? "OBSOLETE · 現在の推奨ではない参考記事" : "RETIRED · 過去の記録", "search-lifecycle-badge"));
+          copy.append(textElement("span", "RETIRED · 過去の記録", "search-lifecycle-badge"));
         }
         copy.append(
           textElement("strong", result.meta.title || "無題"),

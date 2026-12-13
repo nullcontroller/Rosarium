@@ -2188,93 +2188,97 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
     }
   },
   "system-understanding": {
-    title: "理解しにくいシステムを、変更判断に使える知識へ",
-    description:
-      "コード・UI・処理関係を調べ、復元した仕様を人間が確認し、人向け資料とAI向けKnowledgeへ分けて再利用します。",
-    nodes: [
-      {
-        id: "legacy",
-        label: "現行仕様が分からない",
-        kind: "system",
-        description:
-          "約20年前に開発された多機能なシステムで、長年の利用者がおり単純には廃止できませんでした。仕様書はUI説明中心で古く、問い合わせのたびに実機確認が必要でした。知識が長期担当者へ偏る状態を、仕様情報の不足として捉えました。",
-      },
-      {
-        id: "investigate",
-        label: "コード・動作を調査",
-        kind: "ai",
-        description:
-          "ソースコードを起点に、UI、実動作、既存文書、担当者の知識を組み合わせて調べました。GPTにはコードの説明や構造の仮説を出させ、人が実コードと実行結果を照合しました。AIのもっともらしい説明を、そのまま仕様として確定しませんでした。",
-      },
-      {
-        id: "restore",
-        label: "現行仕様を復元",
-        kind: "decision",
-        description:
-          "処理・分岐・入出力・依存関係をコードから復元し、現行の動作として確認しました。全面刷新を先に進めるのではなく、廃止できないシステムを理解・変更判断できる状態へ戻すことを優先しました。",
-      },
-      {
-        id: "human",
-        label: "人向けの図",
-        kind: "human",
-        description:
-          "処理フローや要素間の関係を、人が俯瞰できる図と説明へ整理しました。文章だけでは組み立てにくい全体像を見える形にし、仕様確認や変更影響の調査に使いました。",
-      },
-      {
-        id: "knowledge",
-        label: "AI向けの文書",
-        kind: "knowledge",
-        description:
-          "確認した仕様の条件・例外・詳細を、検索しやすい文書中心のKnowledgeへ整理しました。人向けの図と表現は分けますが、情報の土台は同じです。利用者の操作に関する質問からも関連情報を探せる構成にしました。",
-      },
-      {
-        id: "reuse",
-        label: "QA・変更判断へ",
-        kind: "feedback",
-        description:
-          "調査結果を一回限りにせず、仕様確認・QA・継続保守へ再利用しました。AIは関連情報や判断材料を提供しますが、変更の採否は人が現在の状況を踏まえて決めます。理解を蓄積し、次の変更判断に使える状態を目指しました。",
-      },
+  "title": "全体から詳細へ分析し、確認した仕様を統合する",
+  "description": "全体構造を俯瞰し、詳細部分とユースケースの分析を進めます。生成AIによる説明を人間がコード・動作と照合し、現行仕様として明文化して変更判断の材料へまとめます。",
+  "nodes": [
+    {
+      "id": "overview",
+      "label": "全体構造を俯瞰",
+      "kind": "human",
+      "description": "フォルダ・ファイル・クラスの役割を整理し、どこから調べるかを決める地図を作りました。名前から得た仮説は、実コードで確かめました。"
+    },
+    {
+      "id": "detail",
+      "label": "詳細の役割を分析",
+      "kind": "system",
+      "description": "主要なクラスやモジュールの役割、メソッド、依存関係を調べ、全体の位置関係に処理の意味を加えました。"
+    },
+    {
+      "id": "usecase",
+      "label": "操作から処理を追う",
+      "kind": "human",
+      "description": "ユースケースを起点に、UI操作、呼出し、条件分岐、処理結果の対応を確認しました。起動方法による差分と共通処理も分けました。"
+    },
+    {
+      "id": "verify",
+      "label": "コードと動作を照合",
+      "kind": "decision",
+      "description": "生成AIが整理した説明や構造の仮説を、実コードとデバッグ実行の結果で人間が照合しました。AIの説明だけで仕様を確定しませんでした。"
+    },
+    {
+      "id": "specification",
+      "label": "現行仕様を明文化",
+      "kind": "knowledge",
+      "description": "確認した要素の役割、処理順序、条件、依存関係を、現行仕様として整理しました。人向けの図と検索用文書は、同じ仕様情報を異なる表現で扱いました。"
+    },
+    {
+      "id": "decision",
+      "label": "変更判断の材料へ",
+      "kind": "human",
+      "description": "仕様確認やQAで参照できる情報として残しました。変更の採否は、現在の状況を踏まえて人間が判断します。保守コスト削減やブラックボックスの完全解消を検証したという意味ではありません。"
+    }
+  ],
+  "rows": [
+    [
+      "overview"
     ],
-    rows: [
-      ["legacy"],
-      ["investigate"],
-      ["restore"],
-      ["human", "knowledge"],
-      ["reuse"],
+    [
+      "detail",
+      "usecase"
     ],
-    edges: [
-      {
-        from: "legacy",
-        to: "investigate",
-        label: "現行実装を調査",
-      },
-      {
-        from: "investigate",
-        to: "restore",
-        label: "コードと動作を照合",
-      },
-      {
-        from: "restore",
-        to: "human",
-        label: "処理と関係を図示",
-      },
-      {
-        from: "restore",
-        to: "knowledge",
-        label: "確認済み仕様を文書化",
-      },
-      {
-        from: "human",
-        to: "reuse",
-        label: "変更影響を確認",
-      },
-      {
-        from: "knowledge",
-        to: "reuse",
-        label: "回答根拠を検索",
-      },
+    [
+      "verify"
     ],
-  },
+    [
+      "specification"
+    ],
+    [
+      "decision"
+    ]
+  ],
+  "edges": [
+    {
+      "from": "overview",
+      "to": "detail",
+      "label": "調査する要素を特定"
+    },
+    {
+      "from": "overview",
+      "to": "usecase",
+      "label": "確認する操作を選ぶ"
+    },
+    {
+      "from": "detail",
+      "to": "verify",
+      "label": "役割と依存関係を照合"
+    },
+    {
+      "from": "usecase",
+      "to": "verify",
+      "label": "操作と実行結果を照合"
+    },
+    {
+      "from": "verify",
+      "to": "specification",
+      "label": "確認した仕様を整理"
+    },
+    {
+      "from": "specification",
+      "to": "decision",
+      "label": "構造と根拠を参照"
+    }
+  ]
+},
   "three-ai-maintenance": {
   "title": "3つのAIを使い、仕様承認後に実装する",
   "description": "GPTによる制約条件・要件案の整理、GitHub Copilotによるコード調査、Microsoft 365 CopilotによるExcel仕様書化を組み合わせます。組織による仕様承認を経て、コード修正と単体テストへ進みます。",

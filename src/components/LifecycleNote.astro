@@ -2,20 +2,17 @@
 import Icon from "./Icon.astro";
 import { archiveLifecycles } from "../lib/archive";
 interface Props {
-  lifecycle: "active" | "obsolete" | "retired";
+  lifecycle: "active" | "retired";
   reason?: string;
-  show?: boolean;
-  consolidated?: boolean;
-  noteId?: string;
-  archiveKind?: "obsolete" | "obsolete-cases" | "retired";
+  archiveKind?: "retired";
 }
-const { lifecycle, reason, archiveKind, show = true, consolidated = false, noteId } = Astro.props;
+const { lifecycle, reason, archiveKind } = Astro.props;
 const group = archiveLifecycles.find(group => group.id === (archiveKind ?? lifecycle));
 ---
-{show && lifecycle !== "active" && (
-  <aside id={noteId} class="content-lifecycle-note" data-lifecycle={lifecycle} data-archive-kind={group!.id} aria-label={`${group!.title}の位置づけ`}>
+{lifecycle === "retired" && (
+  <aside class="content-lifecycle-note" data-lifecycle={lifecycle} data-archive-kind={group!.id} aria-label={`${group!.title}の位置づけ`}>
     <p class="archive-status"><span class="archive-state-icon"><Icon name={group!.icon} size="meta" /></span><strong>{group!.title}</strong></p>
     <p>{reason}</p>
-    {!consolidated && <p>{lifecycle === "obsolete" ? "当時の前提や判断を示す記録として掲載しています。" : "現在の推奨内容としてではなく、過去の記録として公開しています。"}</p>}
+    <p>現在の推奨内容としてではなく、過去の記録として公開しています。</p>
   </aside>
 )}

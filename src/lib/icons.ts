@@ -43,7 +43,6 @@ export const sectionIcons: Record<string, IconName> = {
   practices: "practices",
   reference: "reference",
   retired: "archive",
-  obsolete: "archive",
   updates: "updates",
   search: "search",
 };

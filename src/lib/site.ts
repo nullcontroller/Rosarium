@@ -85,7 +85,6 @@ export const staticPageLastUpdated: Record<string, string> = {
   "": "2026-12-13",
   sitemap: "2026-12-10",
   projects: "2026-12-10",
-  obsolete: "2026-12-10",
   "essays/strategy-and-design": "2026-12-12",
   "essays/work-and-ai": "2026-12-12",
   ai: "2026-12-09",

@@ -1,0 +1,200 @@
+{
+  "baseline": "f54fc9d39669e89793b942e0cc90795b9eb71d1e",
+  "authorization": "Author explicitly abolished Obsolete publication classification and authorized system-understanding cover/title/diagram revision; staging only. Chapter prose, IDs, URLs, Category, Tags and creation/publication dates remain unchanged.",
+  "entries": [
+    {
+      "file": "src/components/ArchiveList.astro",
+      "before_sha256": "fa9d7451fddf44342890cf1c89c2399f121e2cf01702cd367fcef59e3078d9c1",
+      "after_sha256": "b58aebfef31c447b08ced31db12dd8bae7d925468d7f940154576c29310c7aff"
+    },
+    {
+      "file": "src/components/ContentLink.astro",
+      "before_sha256": "10f23bde2369d3912fcb0179f87a1de95b4bc9c0ff1e478818997cb613d05153",
+      "after_sha256": "6e0853a3ed6b48cdcb1d8e56c6ec6891b91bb6d2fc68122e51c088bff6d2e320"
+    },
+    {
+      "file": "src/components/GlobalSearch.astro",
+      "before_sha256": "8c109a3cfd931886c03bf9af296f9b49be152ccf55dbb288ab20ff3eb855084d",
+      "after_sha256": "bd5960af18a53e31d3d30bbbbb67458bc295f08c93690b7947ac8b815eeb284f"
+    },
+    {
+      "file": "src/components/GrowthEntry.astro",
+      "before_sha256": "e215ac83de5b5dc47d37a8b36767285fc1218ef54f7796e6c1e07983a75cb2f3",
+      "after_sha256": "1d7cc7ad54361756eafa87c51b451c35979052e4eba52ca22c740852b6bcac36"
+    },
+    {
+      "file": "src/components/LifecycleNote.astro",
+      "before_sha256": "aeb193fc2f0d80303d504b21dfb0ab7d24085f27cda13598e2401e6f908cd585",
+      "after_sha256": "566f440787730f4314e85865601b6332dfa0f1b44472fb4c3233d91be9264e48"
+    },
+    {
+      "file": "src/components/PublicationLink.astro",
+      "before_sha256": "fc492b107e4398835c9575339f2a08ac1bc0146d595ae4bbb79ef11f8f62a7b0",
+      "after_sha256": "8010d12b16a9d9148acf04fb9e7f6bce3adab04c18bf9580c4db1db648c28273"
+    },
+    {
+      "file": "src/content.config.ts",
+      "before_sha256": "6e02011dc1ccf205a93bb5469eea1e5311a38c6f8b2393563c411b8a09a8fa78",
+      "after_sha256": "f27af66d48795d52c5bf46f10f6113e061707f94c77e8ecf80532be4e979fed3"
+    },
+    {
+      "file": "src/content/cases/system-understanding.md",
+      "before_sha256": "44a5574431aed6cd0e2ad00fa254cb94d0b40fa8fa6dc0bb6275fe2be80fd4f9",
+      "after_sha256": "0daf7a53424b030900d32daf60ed0ff74d6236860ee85658b69485c154282ccc"
+    },
+    {
+      "file": "src/content/cases/system-understanding/connecting-ui-and-internals.md",
+      "before_sha256": "48ccc11962e95d332fd2cd9c19453dfedc5614fd5e7bcc94f170ee6a8b34fa76",
+      "after_sha256": "ff926916337bdacf4da5bed86d13749c4221f0d3e101d34998ec322343ffed35"
+    },
+    {
+      "file": "src/content/cases/system-understanding/human-and-ai-knowledge.md",
+      "before_sha256": "df21c15972418aa4061812138ac3649a5ad0a540706ac744e6cda32e8641b67f",
+      "after_sha256": "491aec4e37102c11c5bb0aa085b5ec895409b17c9bcd596f480e40bf9d37bd7a"
+    },
+    {
+      "file": "src/content/cases/system-understanding/project-structure.md",
+      "before_sha256": "f705d42ff7f07a18a572365f5e34f8e3c32e69f87e595e4e728caa1fb6bd3112",
+      "after_sha256": "a464e0be0ac45f42d42005b52d0d2900d759dd977041529ea0aa251126026fad"
+    },
+    {
+      "file": "src/content/cases/system-understanding/qa-case-study-revisited.md",
+      "before_sha256": "43b438fa2288719e0d0c7f0672e9e5f5f79829dc95b9eb878b01ebeba0cd2599",
+      "after_sha256": "2122c251d7947bc0196ffe1350189811fe5521d1fd076a85d54dbe10cd0941a8"
+    },
+    {
+      "file": "src/content/cases/system-understanding/qa-case-study.md",
+      "before_sha256": "bc859bb6f1db57a63d61d435e1722f2aee2e5e81ab8ba644af145b730a56d3dd",
+      "after_sha256": "35d91230eaa6ef151a1f05d15edd2db8e1b66c7996cabecc65627a06ce883bc8"
+    },
+    {
+      "file": "src/content/cases/system-understanding/qa-evaluation.md",
+      "before_sha256": "50f98dc6fa9cbad966c2e05f663d6445b9e9c77ba8bf27ae2eda5bee1486c4b0",
+      "after_sha256": "302437a995ef601301a8356948f83b5e155489ac93adc56dabba40db77e612f9"
+    },
+    {
+      "file": "src/content/cases/system-understanding/qa-operations.md",
+      "before_sha256": "aa83d471d537260bee8dfaf9c879adfb121286731e55be476d2f58e28771c394",
+      "after_sha256": "83ab93bddfb49c2ff16faa4ec9c8acd7ff3ecc3bc755583d9ce80a3ee2313879"
+    },
+    {
+      "file": "src/content/cases/system-understanding/rag-implementation.md",
+      "before_sha256": "dd9567c2b33eda4be34abce966dbd2f5c35de04ee5db115d0f5f6eb616a4073b",
+      "after_sha256": "aa46546889c044add7d64539fb2d82ea15060aaca572e6ce884e6c1f6391f694"
+    },
+    {
+      "file": "src/content/cases/system-understanding/rag-improvement.md",
+      "before_sha256": "9428a6fa3f7433e06195d4bfd6e13b98fb77dcdd43e00fd7bb293c0a4e47a0d6",
+      "after_sha256": "f7ad37c10aaa8016df318063bc2d772146cb6ab496a6f591627e5f263de302b7"
+    },
+    {
+      "file": "src/content/cases/system-understanding/recovering-code-structure.md",
+      "before_sha256": "5a2f9b33182482a7b92b63dd25eff02a12ce92fe24d48bdae36d128ee28ffa7d",
+      "after_sha256": "e7c8f04ce2ff6048f21444a115c000e0241277510c22bb190512726d6070ff9b"
+    },
+    {
+      "file": "src/content/cases/system-understanding/system-understanding-problems.md",
+      "before_sha256": "8d7538250c3ea218cdb7a3747b75745620cf7945721ab6cd3817c8a2b9f18dce",
+      "after_sha256": "9db0b7987341b0be11c4bac78a97a40bd89e04179915937e1946806b785ea498"
+    },
+    {
+      "file": "src/content/cases/system-understanding/visualizing-process-flows.md",
+      "before_sha256": "ea14d9fec02515da846ab7c72f45bcd4e945fa23bf03490070f47bbba149a1a8",
+      "after_sha256": "2a66ef6aaec4aac941078ae265245da9ea1d0d2676b068d775cd8e3e8913de75"
+    },
+    {
+      "file": "src/data/case-diagrams.ts",
+      "before_sha256": "3d69f7b9ec89662584ea47b3d77fd0378b95787d9ca9eebe47375f69e70ea1e2",
+      "after_sha256": "e106dc9ac9594d34f2947c668e5b6e8b22af09b1d2e9caa98414811caa1f432d"
+    },
+    {
+      "file": "src/layouts/Site.astro",
+      "before_sha256": "f2cb6fc34f2ee01de0cd547f5283f60f106a986fbecb5e3c6ded40cd844b052b",
+      "after_sha256": "7dcd8aa8b71d608a9b55bab6f88a43ed6c530c35f8bd8603bc81a2401f6c274a"
+    },
+    {
+      "file": "src/lib/analytics.ts",
+      "before_sha256": "11a7c5b78b69eba712f3cb78e58cd5cb9cd765b87f65d1b2744772c0df09249d",
+      "after_sha256": "1097f2c5e2e0b05042538ce61077cc9ed0fb08a14c16bcf1ac24585b52863ccb"
+    },
+    {
+      "file": "src/lib/archive.ts",
+      "before_sha256": "6d4bf35abf4d8060bf8dbd1ae6fa2fa71a8dda8ae6363cd2be5795f97a7dab3f",
+      "after_sha256": "50fa6ac0ff693894ff00d0dcbdbb0487fb894f826aaa7125249af9bd09860070"
+    },
+    {
+      "file": "src/lib/breadcrumbs.mjs",
+      "before_sha256": "eefe4e9bdbad3201ed6e32c33d9f138b7ac800d933a384d85aa84b1509831bfd",
+      "after_sha256": "f7f8cae6ab881000924b6b9c8570d8106dafed4daa94a4ca52e51f40cf33c438"
+    },
+    {
+      "file": "src/lib/icons.ts",
+      "before_sha256": "07b06f8829cbc8e4c5eb34dd49a26963c4d64b35453bdf1f2cd2f4164828c6ea",
+      "after_sha256": "61f40d76d10ea57146bae59686b31cae9831745db993fb381af0b663877791d7"
+    },
+    {
+      "file": "src/lib/layout-policy.mjs",
+      "before_sha256": "04c8b4435dfda683287bb387066f77e550e7fefd82a1447f2ea1095e2b94d4c5",
+      "after_sha256": "142d2a400dca43d9f56a5804dc22b5c437f7c96532139b202c04c298bce0a4bb"
+    },
+    {
+      "file": "src/lib/lifecycle-presentation.mjs",
+      "before_sha256": "44fcf67875067ad732f6b9f3e748c3442ff84dc1940c247ffac24c3118207dbe",
+      "after_sha256": null
+    },
+    {
+      "file": "src/lib/navigation.ts",
+      "before_sha256": "cc85ba0412adc62b16204920fe04de272cd6a7480b54c5623cfd54f21df0c089",
+      "after_sha256": "ebe09d7f9c97fcbae418e3405f3ed172ed65dd26a1823b12f1abff259e2bb3b0"
+    },
+    {
+      "file": "src/lib/public-routes.ts",
+      "before_sha256": "c36c9358671a287ab98b8509ebadfb3454c0231535994586490cc72414439fb6",
+      "after_sha256": "bdf5f900e9b534a15b11121056dabe7253bc9530252c6043df0ce93c287ba31d"
+    },
+    {
+      "file": "src/lib/search-lifecycle.ts",
+      "before_sha256": "ba3ac75c81cc85ae5c4e5b0cd18e96990b6d53d308bfe6df56866607ed0633c9",
+      "after_sha256": "02f6d1912b9c485024a8a3c6b86f43f00e8510324770a5b3b0c190adccd2b1ff"
+    },
+    {
+      "file": "src/lib/site.ts",
+      "before_sha256": "9ab7f5f7e5162d274e6f1f6d894d2e3d227d9d9a21c9621ee09efcf0584b555a",
+      "after_sha256": "8dbdf57d10448b7f0dbe020a8b5f1bd39596884b2673ce72df35b497aab41d8c"
+    },
+    {
+      "file": "src/pages/[...id].astro",
+      "before_sha256": "308c2030c3402606f465bcb0e36a84531a7fa129122f72fb0abc20407148792d",
+      "after_sha256": "4eadbd4e0c4a121c9514fdf93fc48d444ee9e5338fd3a5eab889f387285c6556"
+    },
+    {
+      "file": "src/pages/cases.astro",
+      "before_sha256": "2aa4fe575bb79a95690e7926cc32e4845f4aa6ee9b325134d2acd3109bef02e2",
+      "after_sha256": "0dfc89c3eb00c1c7838faad83aaf2754ded599b57b7ce502c4c731a20c6c0304"
+    },
+    {
+      "file": "src/pages/obsolete.astro",
+      "before_sha256": "619a3324fb5fe08d8ef65974c28f4a766d9a980ac63f90450d0c9862dd015d77",
+      "after_sha256": null
+    },
+    {
+      "file": "src/pages/sitemap.astro",
+      "before_sha256": "de7b360adafad1218d7bcdcc03260a360f7e2b265c5c199d52e2da153a602b91",
+      "after_sha256": "7b76d95ea383c6f536cae982351014a6879d8dae7aaa9e2b7b1eb211aa0dad9c"
+    },
+    {
+      "file": "src/styles/archive-colors.css",
+      "before_sha256": "97b4af22be2b9074718d52b34b82fade5d1ba0ce4aec1e1f3bae3a72dbe06708",
+      "after_sha256": "4d302a5320b40dc93de5e06683b9149576708a163c7fa52b681f4701369b869c"
+    },
+    {
+      "file": "src/styles/global.css",
+      "before_sha256": "934dd4393c62b5b6769ea45d8fb67523ae0ce46828e09d01c204e4114651cd83",
+      "after_sha256": "1a55449cfae546310c706fd1e80605acdcbb62d112da90de970ca9f3f01abd40"
+    }
+  ],
+  "model": {
+    "id": "system-understanding",
+    "after_sha256": "4eac7e9626d8a35acaedacfa62137d6676e2f3cf4421de4005dea05ee907fd9d"
+  }
+}

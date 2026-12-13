@@ -11,10 +11,10 @@ const root=process.argv[2]||"dist";
 const walk=d=>fs.readdirSync(d,{withFileTypes:true}).flatMap(e=>e.isDirectory()?walk(path.join(d,e.name)):[path.join(d,e.name)]);
 const $=load(fs.readFileSync(path.join(root,"sitemap/index.html"),"utf8"));
 const guide=$("[data-architecture-guide]");assert.equal(guide.length,1);
-const expected=["/","/about/","/career/","/cases/","/projects/","/essays/","/obsolete/"];
+const expected=["/","/about/","/career/","/cases/","/projects/","/essays/"];
 const links=guide.find("a[href]").map((_,el)=>$(el).attr("href")).get();
 const sections=guide.find('[data-sitemap-section]');
-assert.deepEqual(sections.map((_,el)=>$(el).attr('data-sitemap-section')).get(),['about','career','cases','projects','essays/strategy-and-design','essays/work-and-ai','garden-notes','obsolete']);
+assert.deepEqual(sections.map((_,el)=>$(el).attr('data-sitemap-section')).get(),['about','career','cases','projects','essays/strategy-and-design','essays/work-and-ai','garden-notes']);
 const itemLinks=sections.find('ul a[href]').map((_,el)=>$(el).attr('href')).get();
 assert.equal(new Set(itemLinks).size,itemLinks.length,'No duplicated catalogue entries');
 for(const section of sections.toArray()) {
@@ -29,7 +29,7 @@ assert.equal(guide.find('a[href="/reference/"],a[href="/retired/"],a[href="/ai/"
 const sourceEntries=walk('src/content').filter(file=>file.endsWith('.md')).map(file=>({id:path.relative('src/content',file).replaceAll('\\','/').replace(/\.md$/,''),data:YAML.parse(fs.readFileSync(file,'utf8').match(/^---\r?\n([\s\S]*?)\r?\n---/)[1])}));
 const covers=sourceEntries.filter(entry=>entry.data.status!=='draft'&&entry.data.public!==false&&entry.data.lifecycle!=='retired'&&!compatibilityFor(entry.id)&&(!entry.data.series||entry.data.order===0)).sort(compareCreationDate);
 const cases=covers.filter(entry=>entry.id.startsWith('cases/')&&!entry.id.startsWith('cases/asset-management-app-a-architecture'));
-const groups=[['cases',cases.filter(entry=>(entry.data.lifecycle??'active')==='active')],['projects',covers.filter(entry=>entry.id.startsWith('cases/asset-management-app-a-architecture'))],...essayCategories.map(category=>[essayCategoryPath(category),covers.filter(entry=>essayCategoryFor(entry)?.slug===category.slug)]),['obsolete',cases.filter(entry=>entry.data.lifecycle==='obsolete')]];
+const groups=[['cases',cases.filter(entry=>(entry.data.lifecycle??'active')==='active')],['projects',covers.filter(entry=>entry.id.startsWith('cases/asset-management-app-a-architecture'))],...essayCategories.map(category=>[essayCategoryPath(category),covers.filter(entry=>essayCategoryFor(entry)?.slug===category.slug)])];
 for(const [key,entries] of groups){
  const actual=guide.find(`[data-sitemap-section="${key}"] li a`);
  assert.deepEqual(actual.map((_,a)=>$(a).attr('href')).get(),entries.map(entry=>'/'+entry.id+'/'),key+': all public covers, in creation-date order');
@@ -75,7 +75,8 @@ for(const file of walk(root).filter(f=>f.endsWith(".html"))){
  assert.deepEqual(header.map((_,a)=>page(a).attr('href')).get(),expected.filter(path=>path!=='/obsolete/'),file+': shared header order, excluding history');
  assert.deepEqual(header.map((_,a)=>page(a).text().trim()).get(),sidebar.filter((_,a)=>page(a).attr('href')!=='/obsolete/').map((_,a)=>page(a).find('.nav-copy > span').text()).get(),file+': identical navigation labels');
  assert.equal(header.filter('[href="/obsolete/"]').length,0);
- assert.equal(sidebar.last().attr('href'),'/obsolete/',file+': history retained in sidebar');
+ assert.equal(sidebar.last().attr('href'),'/essays/',file+': final sidebar group is thoughts');
+ assert.equal(page('a[href="/obsolete/"],.sidebar [data-nav-group="history"]').length,0,file+': obsolete entrance removed');
  assert.equal(page('[data-theme-toggle]').length,1,file+': one shared theme switch');
  assert.equal(page('.header-actions > #theme[role="switch"][aria-checked="false"][aria-label]').length,1,file+': accessible switch');
  assert.equal(page('#theme').nextAll('.global-search').length,1,file+': switch precedes search');

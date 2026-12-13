@@ -5,8 +5,7 @@ title: 04. コードから仕様と依存関係を復元する
 kind: case
 section: cases
 status: published
-lifecycle: obsolete
-lifecycle_reason: "旧AI環境下のレガシーシステム理解事例の一章です。当時はGPT-4のみを利用しており、コードベース全体を十分に参照できない制約がありました。現在の推奨手順ではなく、当時の設計判断の記録として残しています。"
+lifecycle: active
 created_at: "2026-09-21"
 last_updated: "2026-10-04"
 tags: &a1
@@ -32,7 +31,7 @@ source:
     title: 第4章 ソースコードから構造を復元する ― 役割と関係の特定
     free: false
 series: system-understanding
-series_title: 理解しにくいレガシーシステムを、変更判断できる状態へ変える
+series_title: ブラックボックス化したレガシーシステムの仕様を明文化する
 order: 4
 ---
 ## ファイルの所在から、機能の役割へ進む

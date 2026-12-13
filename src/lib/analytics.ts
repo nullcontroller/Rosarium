@@ -1,5 +1,4 @@
 import type { CollectionEntry } from "astro:content";
-import { caseStudies } from "./navigation";
 import { primaryDomain } from "../data/knowledge-domains.mjs";
 
 export function analyticsMetadata(pathname: string, title: string, entry?: CollectionEntry<"pages">) {
@@ -22,7 +21,6 @@ export function analyticsMetadata(pathname: string, title: string, entry?: Colle
       : root === "system-design" ? "system-design"
       : root === "ai" ? "ai"
       : root === "ai-design" || root === "ai-mathematics" || root === "ai-theory" ? "theme" : "index";
-  const study = caseStudies.find((study) => slug === study.book || slug.startsWith(`${study.book}/`));
   return {
     page_title: data?.title ?? (title === "Home" ? "Rosarium" : title),
     page_path: pathname,
@@ -35,6 +33,5 @@ export function analyticsMetadata(pathname: string, title: string, entry?: Colle
         root === "dx" ? slug.split("/")[1] ?? "dx" :
         root === "ai-design" ? slug.split("/")[1] ?? "ai-design" : root || "home"),
     ...(entry ? { article_slug: entry.id } : {}),
-    ...(study ? { obsolete_status: data?.lifecycle ?? "active" } : {}),
   };
 }

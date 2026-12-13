@@ -61,7 +61,7 @@ const pages = defineCollection({
       section,
       status: z.enum(["draft", "published", "stable", "archived"]),
       // Publication state and content lifecycle are separate: RETIRED remains readable.
-      lifecycle: z.enum(["active", "obsolete", "retired"]).default("active"),
+      lifecycle: z.enum(["active", "retired"]).default("active"),
       lifecycle_reason: z.string().trim().min(1).optional(),
       last_updated: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
       created_at: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional(),
