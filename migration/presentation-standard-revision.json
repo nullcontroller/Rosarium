@@ -540,7 +540,7 @@
     {
       "file": "src/content/cases/customer-support-ai-dx.md",
       "before_sha256": "1fdcf7a63cf050c2a2b02abe71b59bdbc8d8bb62451d37b700bee6eae33503ba",
-      "after_sha256": "a86592343796dcb2f6d51c6c54b81bd4b08dc788a8dd3571971069c1f846f13a"
+      "after_sha256": "4ca4a7eba0eb67e2cd0d416cea34f2af75872125b915e3f146ee0ee536cb5c21"
     },
     {
       "file": "src/content/cases/customer-support-ai-dx/customer-experience.md",
@@ -922,7 +922,16 @@
         "file": "src/content/cases/asset-management-app-a-architecture/cashflow-and-input.md",
         "before": "last_updated: \"2026-12-10\"",
         "after": "last_updated: \"2026-12-13\""
+      },
+      {
+        "file": "src/content/cases/customer-support-ai-dx.md",
+        "before": "last_updated: \"2026-12-14\"",
+        "after": "last_updated: \"2026-12-13\""
       }
     ]
+  },
+  "customerSupportEditorialDateCorrection": {
+    "authorization": "Author explicitly assigns the complete customer support revision to 2026-12-13. Date correction only; no new Garden Notes event; created_at, first publication and all other articles are unchanged.",
+    "baseline": "4498b12fd85c842828aac124921ecba6a070eaf8"
   }
 }
