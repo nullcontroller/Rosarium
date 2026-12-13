@@ -1,3 +1,4 @@
+import { designStudyIds } from "../data/design-studies.mjs";
 import { publicationDate as resolvePublicationDate } from "./publication-date";
 import type { CollectionEntry } from "astro:content";
 import { label } from "./site";
@@ -335,6 +336,7 @@ export const navigationItemForPath = (path: string) =>
 
 // Reader-facing types use explicit evidence registries, never titles or kind: case alone.
 export const contentType = (entry: Entry) => {
+  if (designStudyIds.includes(entry.id)) return "仮想設計";
   if (caseContext(entry, caseStudies) === "personal") return "個人開発事例";
   if (entry.id === "software-engineering/engineering-judgment-in-ai-code-review") return "実務事例";
   if (caseStudies.some(study => entry.id === study.book || entry.id.startsWith(study.book + "/"))) return "実務事例";

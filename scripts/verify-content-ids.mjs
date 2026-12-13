@@ -4,6 +4,7 @@ import path from "node:path";
 import { execFileSync } from "node:child_process";
 import { pathToFileURL } from "node:url";
 import YAML from "yaml";
+import { designStudyIds } from "../src/data/design-studies.mjs";
 export const ID_ADOPTION_BASE = "6601fae08297128671aa214d1ef46a29b1ec040f";
 const git = (...args) =>
   execFileSync("git", args, { encoding: "utf8", maxBuffer: 32 * 1024 * 1024 });
@@ -131,7 +132,8 @@ export function verifyContentIds() {
   const errors = identityViolations(
     current,
     [...protectedEntries.values()],
-    [...reserved.values()],
+    // The author restored these same seven identities, not unrelated deleted IDs.
+    [...reserved.values()].filter(entry => entry.collection !== "pages" || !designStudyIds.includes(entry.id)),
   );
   const config = fs.readFileSync("src/content.config.ts", "utf8"),
     old = git("show", ID_ADOPTION_BASE + ":src/content.config.ts");
@@ -147,7 +149,7 @@ export function verifyContentIds() {
     );
   if (errors.length) throw new Error(errors.join("\n"));
   console.log(
-    `Content ID guard: ${current.length} current identities; ${protectedEntries.size} ever-public identities protected; ${reserved.size} historical deleted identities reserved; no duplicate, rename or reuse.`,
+    `Content ID guard: ${current.length} current identities; ${protectedEntries.size} ever-public identities protected; ${reserved.size} historical deleted identities reserved; ${designStudyIds.length} author-approved original identities restored; no unauthorized duplicate, rename or reuse.`,
   );
 }
 if (

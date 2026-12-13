@@ -1,3 +1,4 @@
+import { designStudyIds } from "../src/data/design-studies.mjs";
 import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
@@ -10,7 +11,7 @@ const root = process.argv[2] ?? 'dist';
 const removed = execFileSync('git', ['diff', '--diff-filter=D', '--name-only', '4ccaf28^', '4ccaf28', '--', 'src/content'], { encoding: 'utf8' }).trim().split('\n');
 assert.equal(removed.length, 93);
 const sourceFiles = fs.readdirSync('src/content', { recursive: true }).filter(file => file.endsWith('.md'));
-assert.equal(sourceFiles.length, 77);
+assert.equal(sourceFiles.length, 84);
 const read = file => fs.readFileSync(path.join(root, file), 'utf8');
 const sitemap = load(read('sitemap.xml'), { xml: true });
 const rss = load(read('rss.xml'), { xml: true });
@@ -25,16 +26,23 @@ const fragments = fs.readdirSync(path.join(root, 'pagefind/fragment')).map(file 
 });
 for (const file of removed) {
   const id = file.slice('src/content/'.length, -3), href = `/${id}/`;
+  if (designStudyIds.includes(id)) {
+    assert(fs.existsSync(file), file);
+    assert(fs.existsSync(path.join(root, id, "index.html")), href);
+    assert(publishedRoutes.has(href), href);
+    assert(fragments.some(fragment => fragment.url === href), href);
+    continue;
+  }
   assert(!fs.existsSync(file), file);
   assert(!fs.existsSync(path.join(root, id, 'index.html')), href);
   assert(!publishedRoutes.has(href), href);
   assert(!fragments.some(fragment => fragment.url === href), href);
 }
-for (const id of ['reference', 'reference/glossary', 'retired', 'planning', 'dx', 'ai', 'system-design', 'cases/design-studies']) assert(!fs.existsSync(path.join(root, id, 'index.html')), id);
+for (const id of ['reference', 'reference/glossary', 'retired', 'planning', 'dx', 'ai', 'system-design']) assert(!fs.existsSync(path.join(root, id, 'index.html')), id);
 for (const id of ['', 'cases', 'projects', 'essays', 'career', 'about', 'garden-notes', 'obsolete', 'essays/strategy-and-design', 'essays/work-and-ai']) {
   const $ = load(fs.readFileSync(path.join(root, id, 'index.html'), 'utf8'));
   assert.equal($('h1').length, 1, id);
   assert.equal($('a[href="/reference/"],a[href^="/reference/glossary"],[data-reference-search]').length, 0, id);
 }
 assert(fs.existsSync(path.join(root, '404.html')));
-console.log('Renewal contract: 77 sources including the selected latest asset DX chapter; 93 approved removals absent from HTML, feeds and search; shared 404 and portfolio destinations retained.');
+console.log('Renewal contract: 84 sources including seven author-approved restored identities; other 86 of the 93 checkpoint removals absent from HTML, feeds and search; shared 404 and portfolio destinations retained.');

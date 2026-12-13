@@ -483,6 +483,7 @@ const curatedRecentGrowth = [
           "cases/customer-support-ai-dx/executive-summary",
           "cases/customer-support-ai-dx/human-handoff",
           "cases/customer-support-ai-dx/why-ai",
+          "cases/design-studies/document-lifecycle",
           "cases/three-ai-maintenance/results-and-reflections",
           "cases/three-ai-maintenance/structuring-failure-handling"
         ]
@@ -692,7 +693,19 @@ const curatedRecentGrowth = [
           "essays/ai-capability-and-organization"
         ]
       },
-      "新規公開。実務経験を起点とする発展ケーススタディの一覧1ページと仮想設計6記事を公開",
+      {
+        "action": "published",
+        "text": "新規公開。実務経験を起点とする発展ケーススタディの一覧1ページと仮想設計6記事を公開",
+        "contentIds": [
+          "cases/design-studies",
+          "cases/design-studies/inquiry-analysis",
+          "cases/design-studies/metadata-batch",
+          "cases/design-studies/qualification-testing",
+          "cases/design-studies/data-migration",
+          "cases/design-studies/rag-security",
+          "cases/design-studies/document-lifecycle"
+        ]
+      },
       {
         "action": "revised",
         "text": "改訂。顧客サポートDXの目次と関連する5章に、実務実績と区別した発展ケースへの導線を追加",

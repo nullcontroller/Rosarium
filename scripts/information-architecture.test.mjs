@@ -22,4 +22,4 @@ test('five AI domains cover all 17 current articles exactly once and preserve pr
  for(const id of ids)assert.equal(primaryDomain({id,data:{}}),'ai');
  const learning=aiKnowledgeGroups[1].ids;assert(learning.indexOf('foundations/policy-gradient-learning')<learning.indexOf('foundations/preference-learning-dpo'));assert(learning.indexOf('foundations/preference-learning-dpo')<learning.indexOf('foundations/verifiable-reward-reasoning'));
 });
-test('old technical domain and virtual-study indexes are not recreated',()=>{for(const id of ['planning','dx','ai','system-design','reference','retired'])assert(!fs.existsSync('src/pages/'+id+'.astro'));assert(!fs.existsSync('src/data/design-studies.mjs'));});
+test('old technical domain indexes stay removed; restored studies use the common Book route',()=>{for(const id of ['planning','dx','ai','system-design','reference','retired'])assert(!fs.existsSync('src/pages/'+id+'.astro'));assert(fs.existsSync('src/data/design-studies.mjs'));assert(!fs.existsSync('src/pages/cases/design-studies.astro'));});

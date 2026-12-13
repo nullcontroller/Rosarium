@@ -1,3 +1,4 @@
+import { designStudyIds } from "../src/data/design-studies.mjs";
 import { recentGrowth, growthChangeText } from "../src/data/recent-growth.ts";
 import { compareCreationDate } from '../src/lib/creation-date.mjs';
 import fs from 'node:fs';
@@ -76,7 +77,7 @@ for(const role of ['cases','obsolete','projects',...essayCategories.map(essayCat
  const links=$('main [data-content-id]').map((_,el)=>$(el).attr('data-content-id')).get();
  assert.equal(new Set(links).size,links.length,`${role}: duplicate content`);
  assert.deepEqual([...links].sort(),expected.map(e=>e.id).sort(),`${role}: missing or misplaced content`);
- assert.deepEqual(links,expected.sort(compareCreationDate).map(e=>e.id),`${role}: creation date descending, then stable ID`);
+ assert.deepEqual(links,(role==='cases' ? [ ...expected.filter(e=>!designStudyIds.includes(e.id)).sort(compareCreationDate), ...expected.filter(e=>designStudyIds.includes(e.id)).sort(compareCreationDate)] : expected.sort(compareCreationDate)).map(e=>e.id),`${role}: creation date descending, then stable ID`);
 }
 const career=page('career');assert.equal(career('[data-career-case]').length,4);assert.equal(career('[data-career-case] a[href^="/cases/"]').length,4);assert(career('a[href*="linkedin.com"]').length);
 for(const [role,id,lifecycle] of [['cases','current-cases','active'],['obsolete','obsolete-cases','obsolete']]){
@@ -95,7 +96,8 @@ for(const category of essayCategories)assert.equal(essays(`main a[href="/${essay
 assert.equal(page('')('main .growth-entry:not([data-growth-compact="true"])').length,0,'Home must not contain full history');
 assert.equal(page('')('main [data-content-id]').length,3,'Home limits representative content');
 assert.equal(page('')('main [data-content-id][data-lifecycle="obsolete"]').length,0,'Home representatives must be current');
-assert(!fs.existsSync(path.join(root,'cases/design-studies/index.html')),'Abolished virtual index remains');
+assert.equal(page('cases')('section[aria-labelledby=virtual-cases] [data-content-id]').length,1,'Separate virtual Book cover');
+assert.equal(page('cases/design-studies')('main [data-case-contents] > ol > li').length,6,'All six virtual design chapters');
 assert.equal(page('cases/customer-support-ai-dx')('main [data-case-contents] > ol > li').length,11,'Show all 11 real-work chapters without a self-link');
 for(const file of walk(root).filter(f=>f.endsWith('.html')&&!f.endsWith('google57af630fc0ce16af.html'))){const $=load(fs.readFileSync(file,'utf8'));if($('meta[http-equiv=refresh]').length)continue;assert.equal($('h1').length,1,file);assert.equal($('header.masthead > a.brand').length,1,file);assert.equal($('.katex-error,adf-directive').length,0,file);assert.equal($('.header-primary').length,1,file);assert.equal($('.global-search').length,1,file);assert.equal($('#theme').length,1,file);}
 console.log(`Portfolio acceptance: ${sources.length} retained sources, role indexes, Career evidence, chapters and shared UI verified.`);
