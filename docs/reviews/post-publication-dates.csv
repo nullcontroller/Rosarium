@@ -1,0 +1,77 @@
+file,before_final_polish,published_ee5249c8,current,prior_body_changed,decision
+src/content/career/overview.md,2026-12-13,2026-12-13,2026-12-13,True,date consistent or no prose change
+src/content/cases/ai-technical-investigation/background.md,2026-11-26,2026-11-26,2026-11-26,True,meaning-preserving prose/caption polish; existing date retained under guide
+src/content/cases/ai-technical-investigation/crash-resolution.md,2026-12-04,2026-12-04,2026-12-04,True,meaning-preserving prose/caption polish; existing date retained under guide
+src/content/cases/ai-technical-investigation/findings-and-evaluation.md,2026-12-13,2026-12-13,2026-12-13,True,date consistent or no prose change
+src/content/cases/ai-technical-investigation/initial-investigation.md,2026-12-13,2026-12-13,2026-12-13,True,date consistent or no prose change
+src/content/cases/ai-technical-investigation/investigation-input.md,2026-12-13,2026-12-13,2026-12-13,True,date consistent or no prose change
+src/content/cases/ai-technical-investigation/investigation-scope.md,2026-12-13,2026-12-13,2026-12-13,True,date consistent or no prose change
+src/content/cases/ai-technical-investigation/memory-leak-investigation.md,2026-12-13,2026-12-13,2026-12-13,True,date consistent or no prose change
+src/content/cases/ai-technical-investigation/reusable-method.md,2026-12-04,2026-12-04,2026-12-04,True,meaning-preserving prose/caption polish; existing date retained under guide
+src/content/cases/ai-technical-investigation/shared-library-investigation.md,2026-11-26,2026-11-26,2026-11-26,True,meaning-preserving prose/caption polish; existing date retained under guide
+src/content/cases/ai-technical-investigation.md,2026-12-13,2026-12-13,2026-12-13,True,date consistent or no prose change
+src/content/cases/asset-management-app-a-architecture/architecture.md,2026-12-10,2026-12-10,2026-12-10,False,date consistent or no prose change
+src/content/cases/asset-management-app-a-architecture/backup-and-recovery.md,2026-12-10,2026-12-10,2026-12-10,False,date consistent or no prose change
+src/content/cases/asset-management-app-a-architecture/business-requirements.md,2026-12-10,2026-12-10,2026-12-13,True,author-confirmed Dec 13 revision date corrected
+src/content/cases/asset-management-app-a-architecture/cashflow-and-input.md,2026-12-10,2026-12-10,2026-12-10,True,meaning-preserving prose/caption polish; existing date retained under guide
+src/content/cases/asset-management-app-a-architecture/development-management.md,2026-12-10,2026-12-10,2026-12-10,True,meaning-preserving prose/caption polish; existing date retained under guide
+src/content/cases/asset-management-app-a-architecture/market-data.md,2026-12-10,2026-12-10,2026-12-10,True,meaning-preserving prose/caption polish; existing date retained under guide
+src/content/cases/asset-management-app-a-architecture/requirements.md,2026-12-10,2026-12-10,2026-12-10,True,meaning-preserving prose/caption polish; existing date retained under guide
+src/content/cases/asset-management-app-a-architecture/review-and-quality.md,2026-12-10,2026-12-10,2026-12-10,False,date consistent or no prose change
+src/content/cases/asset-management-app-a-architecture.md,2026-12-13,2026-12-13,2026-12-13,False,date consistent or no prose change
+src/content/cases/customer-support-ai-dx/customer-experience.md,2026-12-13,2026-12-13,2026-12-13,False,date consistent or no prose change
+src/content/cases/customer-support-ai-dx/design-principles.md,2026-12-13,2026-12-13,2026-12-13,True,date consistent or no prose change
+src/content/cases/customer-support-ai-dx/executive-summary.md,2026-12-13,2026-12-13,2026-12-13,False,date consistent or no prose change
+src/content/cases/customer-support-ai-dx/human-handoff.md,2026-12-13,2026-12-13,2026-12-13,True,date consistent or no prose change
+src/content/cases/customer-support-ai-dx/knowledge-design.md,2026-12-13,2026-12-13,2026-12-13,True,date consistent or no prose change
+src/content/cases/customer-support-ai-dx/poc-effect-evaluation.md,2026-12-13,2026-12-13,2026-12-13,True,date consistent or no prose change
+src/content/cases/customer-support-ai-dx/poc-evaluation.md,2026-12-13,2026-12-13,2026-12-13,True,date consistent or no prose change
+src/content/cases/customer-support-ai-dx/poc-metadata-improvement.md,2026-12-13,2026-12-13,2026-12-13,False,date consistent or no prose change
+src/content/cases/customer-support-ai-dx/responsibility-boundary.md,2026-12-13,2026-12-13,2026-12-13,False,date consistent or no prose change
+src/content/cases/customer-support-ai-dx/stopping-conditions.md,2026-12-13,2026-12-13,2026-12-13,False,date consistent or no prose change
+src/content/cases/customer-support-ai-dx/why-ai.md,2026-12-13,2026-12-13,2026-12-13,True,date consistent or no prose change
+src/content/cases/customer-support-ai-dx.md,2026-12-13,2026-12-13,2026-12-14,True,current local revision
+src/content/cases/specification-debt-review.md,2026-12-13,2026-12-13,2026-12-13,True,date consistent or no prose change
+src/content/cases/system-understanding/connecting-ui-and-internals.md,2026-12-13,2026-12-13,2026-12-13,False,date consistent or no prose change
+src/content/cases/system-understanding/human-and-ai-knowledge.md,2026-12-13,2026-12-13,2026-12-13,True,date consistent or no prose change
+src/content/cases/system-understanding/project-structure.md,2026-12-13,2026-12-13,2026-12-13,False,date consistent or no prose change
+src/content/cases/system-understanding/qa-case-study.md,2026-12-13,2026-12-13,2026-12-13,False,date consistent or no prose change
+src/content/cases/system-understanding/qa-evaluation.md,2026-12-13,2026-12-13,2026-12-13,True,date consistent or no prose change
+src/content/cases/system-understanding/qa-operations.md,2026-12-13,2026-12-13,2026-12-13,True,date consistent or no prose change
+src/content/cases/system-understanding/rag-implementation.md,2026-12-13,2026-12-13,2026-12-13,False,date consistent or no prose change
+src/content/cases/system-understanding/rag-improvement.md,2026-12-13,2026-12-13,2026-12-13,False,date consistent or no prose change
+src/content/cases/system-understanding/recovering-code-structure.md,2026-12-13,2026-12-13,2026-12-13,True,date consistent or no prose change
+src/content/cases/system-understanding/system-understanding-problems.md,2026-12-13,2026-12-13,2026-12-13,False,date consistent or no prose change
+src/content/cases/system-understanding/visualizing-process-flows.md,2026-12-13,2026-12-13,2026-12-13,False,date consistent or no prose change
+src/content/cases/system-understanding.md,2026-12-13,2026-12-13,2026-12-13,True,date consistent or no prose change
+src/content/cases/three-ai-maintenance/code-generation-and-unit-tests.md,2026-09-28,2026-09-28,2026-09-28,False,date consistent or no prose change
+src/content/cases/three-ai-maintenance/cryptography-and-failure-modes.md,2026-10-04,2026-10-04,2026-10-04,False,date consistent or no prose change
+src/content/cases/three-ai-maintenance/implementation-design.md,2026-10-04,2026-10-04,2026-10-04,False,date consistent or no prose change
+src/content/cases/three-ai-maintenance/results-and-reflections.md,2026-12-13,2026-12-13,2026-12-14,True,current local revision
+src/content/cases/three-ai-maintenance/reviewable-specifications.md,2026-09-28,2026-09-28,2026-09-28,False,date consistent or no prose change
+src/content/cases/three-ai-maintenance/sharing-current-specifications.md,2026-10-04,2026-10-04,2026-10-04,False,date consistent or no prose change
+src/content/cases/three-ai-maintenance/structuring-failure-handling.md,2026-11-27,2026-11-27,2026-11-27,False,date consistent or no prose change
+src/content/cases/three-ai-maintenance.md,2026-12-13,2026-12-13,2026-12-13,True,date consistent or no prose change
+src/content/essays/ai-capability-and-organization.md,2026-12-12,2026-12-12,2026-12-12,False,date consistent or no prose change
+src/content/essays/ai-case-sharing-and-judgment.md,2026-12-12,2026-12-12,2026-12-12,False,date consistent or no prose change
+src/content/essays/ai-investment-strategy/business-analysis.md,2026-12-06,2026-12-06,2026-12-06,False,date consistent or no prose change
+src/content/essays/ai-investment-strategy/conclusion.md,2026-12-06,2026-12-06,2026-12-06,False,date consistent or no prose change
+src/content/essays/ai-investment-strategy/delegation-and-responsibility.md,2026-12-13,2026-12-13,2026-12-13,False,date consistent or no prose change
+src/content/essays/ai-investment-strategy/fde-and-capabilities.md,2026-12-13,2026-12-13,2026-12-13,False,date consistent or no prose change
+src/content/essays/ai-investment-strategy/governance-and-risks.md,2026-12-13,2026-12-13,2026-12-13,True,date consistent or no prose change
+src/content/essays/ai-investment-strategy/investment-lifetime.md,2026-12-06,2026-12-06,2026-12-06,False,date consistent or no prose change
+src/content/essays/ai-investment-strategy/knowledge-and-context.md,2026-12-13,2026-12-13,2026-12-13,False,date consistent or no prose change
+src/content/essays/ai-investment-strategy/learning-and-inheritance.md,2026-12-06,2026-12-06,2026-12-06,False,date consistent or no prose change
+src/content/essays/ai-investment-strategy/organization-models.md,2026-12-06,2026-12-06,2026-12-06,False,date consistent or no prose change
+src/content/essays/ai-investment-strategy/references.md,2026-12-06,2026-12-06,2026-12-06,False,date consistent or no prose change
+src/content/essays/ai-investment-strategy/resource-allocation.md,2026-12-06,2026-12-06,2026-12-06,False,date consistent or no prose change
+src/content/essays/ai-investment-strategy/to-be-and-requirements.md,2026-12-06,2026-12-06,2026-12-06,True,meaning-preserving prose/caption polish; existing date retained under guide
+src/content/essays/ai-investment-strategy/validation-and-outcomes.md,2026-12-06,2026-12-06,2026-12-06,False,date consistent or no prose change
+src/content/essays/ai-investment-strategy.md,2026-12-06,2026-12-06,2026-12-06,False,date consistent or no prose change
+src/content/essays/ai-verification-cost-and-learning.md,2026-12-12,2026-12-12,2026-12-12,True,meaning-preserving prose/caption polish; existing date retained under guide
+src/content/essays/from-ai-efficiency-to-value.md,2026-10-16,2026-10-16,2026-10-16,True,meaning-preserving prose/caption polish; existing date retained under guide
+src/content/essays/it-strategy-and-not-building.md,2026-12-10,2026-12-10,2026-12-10,False,date consistent or no prose change
+src/content/essays/legacy-change-and-retirement.md,2026-10-08,2026-10-08,2026-10-08,False,date consistent or no prose change
+src/content/essays/rethink-work-before-ai.md,2026-12-04,2026-12-04,2026-12-04,False,date consistent or no prose change
+src/content/essays/trust-in-ai-generated-content.md,2026-09-28,2026-09-28,2026-09-28,False,date consistent or no prose change
+src/content/foundations/ai-business-design/evaluating-business-efficiency.md,2026-12-10,2026-12-10,2026-12-10,False,date consistent or no prose change

@@ -10,7 +10,7 @@ status: "published"
 public: true
 lifecycle: "active"
 created_at: "2026-12-10"
-last_updated: "2026-12-10"
+last_updated: "2026-12-13"
 entry_points: ["ai"]
 tags: ["個人開発", "DX", "IT戦略・企画", "業務再設計", "ECRS", "システム方式設計", "運用設計"]
 series: "asset-management-app-a-architecture"
