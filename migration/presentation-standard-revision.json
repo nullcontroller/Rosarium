@@ -810,7 +810,7 @@
     {
       "file": "src/styles/global.css",
       "before_sha256": "ece9cd0196ea8ab5c753f6a9ccc67071441e05dfb77b51f005cc2cd968355648",
-      "after_sha256": "7974c508f58e9b362503a4e95d6ba43e76d862849c29355109269d2a6e5c1647"
+      "after_sha256": "7172d055a98024c1c31df90696b60548e60d79ac00260f96d5dbf8085720da83"
     },
     {
       "file": "src/lib/site.ts",
