@@ -32,21 +32,15 @@ test('absorbing-mask illustration encodes the unchanged probabilities in bar wid
 });
 import {caseDiagrams} from '../src/data/case-diagrams.ts';
 
-test('vertical maintenance flow preserves all stages and reference paths at readable widths',()=>{
+test('maintenance flow places separate policy and specification approvals before implementation',()=>{
  const model=caseDiagrams['maintenance-delivery-flow'];
- assert.deepEqual(model.nodes.map(n=>n.id),['premise','investigate','review','correct','implement','approve','existing']);
- assert.deepEqual(model.edges.map(e=>`${e.from}:${e.to}`),['premise:investigate','investigate:review','review:correct','correct:implement','correct:review','review:approve','correct:approve','implement:existing']);
- const layout=model.layouts.mobile;
- assert.equal(layout.width,320);
- for(const node of Object.values(layout.nodes))assert(node.x>=0&&node.y>=0&&node.x+node.w<=layout.width&&node.y+node.h<=layout.height);
- const stages=['premise','investigate','review','correct','implement'];
- for(const [i,id] of stages.entries()){
-  assert(layout.nodes[id].w>=176);
-  if(i)assert(layout.nodes[id].y>layout.nodes[stages[i-1]].y+layout.nodes[stages[i-1]].h);
-  const node=model.nodes.find(n=>n.id===id);
-  assert.equal((node.mobileLabel||node.label).replace(/[\n・]/g,''),node.label.replace(/・/g,''),'Retain the complete stage names');
- }
- for(const e of model.edges)assert(layout.edges[`${e.from}:${e.to}`].path);
- assert.equal(model.edges.find(e=>e.from==='correct'&&e.to==='implement').label,'差分なし');
- assert.equal(model.edges.find(e=>e.from==='correct'&&e.to==='review').label,'差分あり');
+ assert.deepEqual(model.nodes.map(n=>n.id),['premise','policy','policyApproval','investigate','document','review','correct','approve','implement','test']);
+ const incoming=id=>model.edges.filter(e=>e.to===id);
+ assert.deepEqual(incoming('implement').map(e=>e.from),['approve']);
+ assert.deepEqual(incoming('test').map(e=>e.from),['implement']);
+ assert(model.edges.some(e=>e.from==='policy'&&e.to==='policyApproval'));
+ assert(model.edges.some(e=>e.from==='policyApproval'&&e.to==='investigate'));
+ assert(model.edges.some(e=>e.from==='correct'&&e.to==='review'));
+ assert(!model.edges.some(e=>e.from==='review'&&e.to==='implement'));
+ assert(!model.edges.some(e=>e.dashed));
 });

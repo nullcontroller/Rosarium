@@ -1,0 +1,108 @@
+{
+  "baseline": "ddc1487242ba4227ca310c409ed3a247ad02c903",
+  "authorization": "Author factual correction and independent review correction request, 2026-12-13; no chapter prose changes; staging only",
+  "config_summary_sha256": "d00b95e7609e1118d126cda5eb0f0d94a7487bf659595afbf5fa49a33403bda8",
+  "entries": [
+    {
+      "file": "src/content/cases/three-ai-maintenance.md",
+      "before_sha256": "49478688b410b1c11d2f8ef4b553167b6547a992c8419efbe2545e57b13695c4",
+      "after_sha256": "f9a1819ad7fda17fb2c5f9f351337d821faa91570f1bd956c5926cd81f14e9f2"
+    },
+    {
+      "file": "src/data/case-diagrams.ts",
+      "before_sha256": "7daba0b899b8b798ad8326ca2348278aa71c09b667fc9ae8092c8022086ad4ac",
+      "after_sha256": "3d69f7b9ec89662584ea47b3d77fd0378b95787d9ca9eebe47375f69e70ea1e2"
+    },
+    {
+      "file": "src/lib/navigation.ts",
+      "before_sha256": "c93ea9b731184005a497b6baf51596bf904a24f3640ff9efc7ae69d9594f80b1",
+      "after_sha256": "cc85ba0412adc62b16204920fe04de272cd6a7480b54c5623cfd54f21df0c089"
+    }
+  ],
+  "diagrams": [
+    {
+      "id": "maintenance-password-flow",
+      "changed": false,
+      "after_sha256": "c84ada1609379b35c4476c641ba984e8b00cdf64dced6c77089f3bfa49bbe170",
+      "source": "corresponding chapter original",
+      "status": "review_pending"
+    },
+    {
+      "id": "maintenance-error-points",
+      "changed": false,
+      "after_sha256": "2e47d246625b1f924c56353049ecb58cf42336bbf76b14b9819d5f4c5d62201b",
+      "source": "corresponding chapter original",
+      "status": "review_pending"
+    },
+    {
+      "id": "maintenance-data-criticality",
+      "changed": true,
+      "after_sha256": "966d4de7a2976f9e78c3225ad2e712ac888278812dc53198b233c7cfa051ed40",
+      "source": "corresponding chapter original",
+      "status": "review_pending"
+    },
+    {
+      "id": "maintenance-call-timings",
+      "changed": false,
+      "after_sha256": "f276b90d592f3131fecde857fee1e443a71ad121afe0258d9106ebb9fc8ed275",
+      "source": "corresponding chapter original",
+      "status": "review_pending"
+    },
+    {
+      "id": "maintenance-policy-choice",
+      "changed": true,
+      "after_sha256": "97d40239189f6133b69d34412f3ff0fb333fbc77e1808caf751dff0a5b4a7641",
+      "source": "corresponding chapter original",
+      "status": "review_pending"
+    },
+    {
+      "id": "maintenance-code-investigation",
+      "changed": false,
+      "after_sha256": "df13dd06f0971a9488162597ffb0d603af07a2dfee540f1ccc8f769f5829831b",
+      "source": "corresponding chapter original",
+      "status": "review_pending"
+    },
+    {
+      "id": "maintenance-change-scope",
+      "changed": false,
+      "after_sha256": "853d06d154e153d7ab88579cbe858341b539f1d0c4c50065a84f638f1b460109",
+      "source": "corresponding chapter original",
+      "status": "review_pending"
+    },
+    {
+      "id": "maintenance-specification-review",
+      "changed": false,
+      "after_sha256": "476874e6d9c21f6820e26c39daee2414845794da000d7c8e1947ccba336d2f0c",
+      "source": "corresponding chapter original",
+      "status": "review_pending"
+    },
+    {
+      "id": "maintenance-reviewed-handoff",
+      "changed": true,
+      "after_sha256": "540be97ad02157c4ad0b55491f1e4ba677d6c1740423d344045c64c9e39dd03b",
+      "source": "chapters 5 and 7",
+      "status": "review_pending"
+    },
+    {
+      "id": "maintenance-implementation-cycle",
+      "changed": true,
+      "after_sha256": "785bfb77a7767c3f993a0d0516b1039b061bc536fbacf974ec94ee21da862db0",
+      "source": "corresponding chapter original",
+      "status": "review_pending"
+    },
+    {
+      "id": "maintenance-delivery-flow",
+      "changed": true,
+      "after_sha256": "d88a0a812afdee12babcad3ea826525ac89963c43d38d36e5335d8b6dd87c9d9",
+      "source": "chapters 2-7",
+      "status": "review_pending"
+    },
+    {
+      "id": "three-ai-maintenance",
+      "changed": true,
+      "after_sha256": "5909d717b2be7000d45ddd0dd53ce9f7f3ad1649988d9a450e7374920098ee6e",
+      "source": "config.yaml and chapters 2-6",
+      "status": "review_pending"
+    }
+  ]
+}

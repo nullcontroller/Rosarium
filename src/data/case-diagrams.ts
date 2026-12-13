@@ -754,69 +754,76 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
     ],
   },
   "maintenance-data-criticality": {
-    title: "保存場所が同じでも、影響で扱いを分ける",
-    description: "資格情報とUI設定では復旧の条件が異なります。",
-    nodes: [
-      {
-        id: "registry",
-        label: "レジストリ情報",
-        kind: "knowledge",
-        description:
-          "レジストリには資格情報とUIの設定など、用途の異なる値があります。同じ保存場所でも影響は同じではないため、値が使われる先を基準に対応を分けました。",
-      },
-      {
-        id: "password",
-        label: "暗号化パスワード",
-        kind: "knowledge",
-        description:
-          "暗号化パスワードは外部システムとの連携に使います。不正な値を推測で補って進めることはできないため、安全性を優先して停止・復旧方法を検討しました。",
-      },
-      {
-        id: "ui",
-        label: "UIの表示位置",
-        kind: "system",
-        description:
-          "UIの表示位置は、資格情報とは業務への影響が異なります。低影響の値では初期値へ戻せる場合があることを踏まえ、一律の復旧処理にはしませんでした。",
-      },
-      {
-        id: "stop",
-        label: "異常時は処理停止",
-        kind: "decision",
-        description:
-          "資格情報の正常性を確認できない場合は処理を止めます。利用者には再インストールを案内し、OSやユーザープロファイルまでアプリケーションで修復する範囲には広げませんでした。",
-      },
-      {
-        id: "reset",
-        label: "初期値へ復帰可能",
-        kind: "feedback",
-        description:
-          "UIの表示位置は初期値へ戻す選択ができる場合があります。同じ対応を資格情報へ適用せず、用途と影響を見て復旧の条件を判断しました。",
-      },
+  "title": "保存場所が同じでも、影響で扱いを分ける",
+  "description": "資格情報とUI設定では復旧の条件が異なります。",
+  "nodes": [
+    {
+      "id": "registry",
+      "label": "レジストリ情報",
+      "kind": "knowledge",
+      "description": "レジストリには資格情報とUIの設定など、用途の異なる値があります。同じ保存場所でも影響は同じではないため、値が使われる先を基準に対応を分けました。"
+    },
+    {
+      "id": "password",
+      "label": "暗号化パスワード",
+      "kind": "knowledge",
+      "description": "暗号化パスワードは外部システムとの連携に使います。不正な値を推測で補って進めることはできないため、安全性を優先して停止・復旧方法を検討しました。"
+    },
+    {
+      "id": "ui",
+      "label": "UIの表示位置",
+      "kind": "system",
+      "description": "例えば、UIの表示位置など、失われてもシステムの主要機能に影響しない情報については、暗号化パスワードと同じ理由で処理を停止する必要はない。"
+    },
+    {
+      "id": "stop",
+      "label": "異常時は処理停止",
+      "kind": "decision",
+      "description": "資格情報の正常性を確認できない場合は処理を止めます。利用者には再インストールを案内し、OSやユーザープロファイルまでアプリケーションで修復する範囲には広げませんでした。"
+    },
+    {
+      "id": "reset",
+      "label": "主要機能への影響は小さい",
+      "kind": "feedback",
+      "description": "保存情報の重要度と後続処理への影響に応じて、異常時の扱いを分けることとした。"
+    }
+  ],
+  "rows": [
+    [
+      "registry"
     ],
-    rows: [["registry"], ["password", "ui"], ["stop", "reset"]],
-    edges: [
-      {
-        from: "registry",
-        to: "password",
-        label: "重要度：高（資格情報）",
-      },
-      {
-        from: "registry",
-        to: "ui",
-        label: "重要度：低（表示設定）",
-      },
-      {
-        from: "password",
-        to: "stop",
-        label: "安全に利用不可",
-      },
-      {
-        from: "ui",
-        to: "reset",
-        label: "初期値で復旧可",
-      },
+    [
+      "password",
+      "ui"
     ],
-  },
+    [
+      "stop",
+      "reset"
+    ]
+  ],
+  "edges": [
+    {
+      "from": "registry",
+      "to": "password",
+      "label": "重要度：高（資格情報）"
+    },
+    {
+      "from": "registry",
+      "to": "ui",
+      "label": "重要度：低（表示設定）"
+    },
+    {
+      "from": "password",
+      "to": "stop",
+      "label": "安全に利用不可"
+    },
+    {
+      "from": "ui",
+      "to": "reset",
+      "label": "主要機能への影響が小さい"
+    }
+  ]
+},
   "maintenance-call-timings": {
     title: "呼出し箇所だけでなく、利用するタイミングを見る",
     description: "起動・機能実行・設定変更を区別して調べます。",
@@ -894,69 +901,80 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
     ],
   },
   "maintenance-policy-choice": {
-    title: "安全性と保守の制約から、方針を決める",
-    description: "AIは比較材料を整理し、採否と承認は人間が担います。",
-    nodes: [
-      {
-        id: "premise",
-        label: "人が前提を決める",
-        kind: "human",
-        description:
-          "発生頻度、工数、安全性、正常動作への影響、保守性、アプリケーションの責務を前提として整理しました。暗号方式の変更が目的であり、正常処理の全面刷新には広げない基準を先に置きました。",
-      },
-      {
-        id: "options",
-        label: "選択肢を整理",
-        kind: "ai",
-        description:
-          "GPTで異常時の復旧方法や停止条件の選択肢を検討しました。コードの影響や過去背景は別のAIが参照できる情報も確認し、一つの回答だけでは仕様を決めませんでした。",
-      },
-      {
-        id: "compare",
-        label: "安全性・工数を比較",
-        kind: "decision",
-        description:
-          "個別の自動修復を増やす案と、安全に停止させる案を比較しました。低頻度の異常に対して修復処理を増やすと、検証・保守の対象も増えることを考慮しました。",
-      },
-      {
-        id: "choice",
-        label: "人が方針を決める",
-        kind: "human",
-        description:
-          "人が安全性・工数・保守性を比較し、不正な資格情報で処理を進めない方針を選びました。AIは比較材料を整理する役割であり、採否をAIの回答へ委ねませんでした。",
-      },
-      {
-        id: "approve",
-        label: "上司・組織が確認",
-        kind: "decision",
-        description:
-          "上司のレビューを受け、組織の設計方針として確認しました。その方針を前提に、正常動作を維持しながら必要な停止処理をコードのどこへ入れるか調べました。",
-      },
+  "title": "安全性と保守の制約から、方針を決める",
+  "description": "AIは比較材料を整理し、採否と承認は人間が担います。",
+  "nodes": [
+    {
+      "id": "premise",
+      "label": "人が前提を決める",
+      "kind": "human",
+      "description": "発生頻度、工数、安全性、正常動作への影響、保守性、アプリケーションの責務を前提として整理しました。暗号方式の変更が目的であり、正常処理の全面刷新には広げない基準を先に置きました。"
+    },
+    {
+      "id": "options",
+      "label": "選択肢を整理",
+      "kind": "ai",
+      "description": "これらの前提をGPTへ与え、設計上の選択肢とトレードオフを整理した。"
+    },
+    {
+      "id": "compare",
+      "label": "安全性・工数を比較",
+      "kind": "decision",
+      "description": "個別の自動修復を増やす案と、安全に停止させる案を比較しました。低頻度の異常に対して修復処理を増やすと、検証・保守の対象も増えることを考慮しました。"
+    },
+    {
+      "id": "choice",
+      "label": "人が方針を決める",
+      "kind": "human",
+      "description": "人が安全性・工数・保守性を比較し、不正な資格情報で処理を進めない方針を選びました。AIは比較材料を整理する役割であり、採否をAIの回答へ委ねませんでした。"
+    },
+    {
+      "id": "approve",
+      "label": "上司・組織が確認",
+      "kind": "decision",
+      "description": "上司のレビューを受け、組織の設計方針として確認しました。その方針を前提に、正常動作を維持しながら必要な停止処理をコードのどこへ入れるか調べました。"
+    }
+  ],
+  "rows": [
+    [
+      "premise"
     ],
-    rows: [["premise"], ["options"], ["compare"], ["choice"], ["approve"]],
-    edges: [
-      {
-        from: "premise",
-        to: "options",
-        label: "制約から案を比較",
-      },
-      {
-        from: "options",
-        to: "compare",
-        label: "復旧案を評価",
-      },
-      {
-        from: "compare",
-        to: "choice",
-        label: "停止方式を選択",
-      },
-      {
-        from: "choice",
-        to: "approve",
-        label: "方針をレビュー",
-      },
+    [
+      "options"
     ],
-  },
+    [
+      "compare"
+    ],
+    [
+      "choice"
+    ],
+    [
+      "approve"
+    ]
+  ],
+  "edges": [
+    {
+      "from": "premise",
+      "to": "options",
+      "label": "制約から案を比較"
+    },
+    {
+      "from": "options",
+      "to": "compare",
+      "label": "復旧案を評価"
+    },
+    {
+      "from": "compare",
+      "to": "choice",
+      "label": "停止方式を選択"
+    },
+    {
+      "from": "choice",
+      "to": "approve",
+      "label": "方針をレビュー"
+    }
+  ]
+},
   "maintenance-code-investigation": {
     title: "方針を、最小限の変更箇所へ落とす",
     description: "コード候補と実運用の条件を照合します。",
@@ -1155,485 +1173,283 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
     ],
   },
   "maintenance-reviewed-handoff": {
-    title: "確認した仕様を、次のAIへ渡す",
-    description: "コード・処理構造・Excelを、人間レビューの境界でつなぎます。",
-    nodes: [
-      {
-        id: "code",
-        label: "コード調査",
-        kind: "ai",
-        description:
-          "Excel仕様書の認識違いを確認するため、GitHub Copilotで現行コードの情報を取り出しました。次のAIへ渡すプロンプトも人が確認し、未確認の回答を自動で連結しませんでした。",
-      },
-      {
-        id: "structure",
-        label: "処理を図に整理",
-        kind: "ai",
-        description:
-          "GPTで呼出し順序、分岐、入出力、エラー後の停止位置を処理構造として整理しました。表の各行を全体のどこへ位置付けるか、確認できるようにするためです。",
-      },
-      {
-        id: "verify",
-        label: "人がコードと照合",
-        kind: "human",
-        description:
-          "生成した処理構造を人が実コードと照合し、誤りがあれば修正しました。コードを参照できないAIの説明を、コード上の事実として確定しないための確認です。",
-      },
-      {
-        id: "excel",
-        label: "Excelへ反映",
-        kind: "ai",
-        description:
-          "確認した処理構造をMicrosoft 365 Copilotへ渡し、Excel仕様書へ反映しました。読出し・復号のタイミング、分岐、停止位置、外部連携の条件を修正しました。",
-      },
-      {
-        id: "review",
-        label: "人が再確認",
-        kind: "human",
-        description:
-          "修正後の仕様書を、コード・処理構造・設計方針と再度照合しました。AI間で形式を変えることと、人が仕様の正しさを確認することを分けました。",
-      },
-      {
-        id: "approve",
-        label: "組織で仕様承認",
-        kind: "decision",
-        description:
-          "仕様書を組織のサブ審議へ提出し、承認を受けました。AIの出力を組織の決定と混同せず、レビュー・承認を経た仕様を実装と単体テストの前提にしました。",
-      },
-    ],
-    rows: [
-      ["code"],
-      ["structure"],
-      ["verify"],
-      ["excel"],
-      ["review"],
-      ["approve"],
-    ],
-    edges: [
-      {
-        from: "code",
-        to: "structure",
-        label: "コード情報を確認",
-      },
-      {
-        from: "structure",
-        to: "verify",
-        label: "実装と照合",
-      },
-      {
-        from: "verify",
-        to: "excel",
-        label: "照合・必要な修正を反映",
-      },
-      {
-        from: "excel",
-        to: "review",
-        label: "仕様の整合確認",
-      },
-      {
-        from: "review",
-        to: "approve",
-        label: "審議へ提出",
-      },
-    ],
-  },
-  "maintenance-implementation-cycle": {
-    title: "関数ごとに、生成・レビュー・試験を進める",
-    description: "問題があれば修正案を見直し、再確認してから次へ進みます。",
-    nodes: [
-      {
-        id: "whole",
-        label: "全体像を共有",
-        kind: "knowledge",
-        description:
-          "承認済み仕様と、処理全体の構造・関数間の関係・必要なUI情報をGitHub Copilotへ共有しました。関数だけを切り出すと入力の前提や後続への影響が抜けやすいためです。",
-      },
-      {
-        id: "function",
-        label: "対象関数を確認",
-        kind: "human",
-        description:
-          "対象関数の役割と追加するエラー条件を確認しました。正常動作を維持し、関係のない名前変更や依存関係の変更へ広げない基準を置きました。",
-      },
-      {
-        id: "generate",
-        label: "修正案を生成",
-        kind: "ai",
-        description:
-          "GitHub Copilotで関数単位の修正案を生成しました。承認済み仕様を前提に必要な異常系対応へ絞り、生成できたことだけで採用を決めませんでした。",
-      },
-      {
-        id: "review",
-        label: "レビュー・試験",
-        kind: "human",
-        description:
-          "人がコードをレビューし、ビルドと単体テストで確認しました。APIの成功・失敗、レジストリ値がない場合、既存の正常動作を見て、期待結果も仕様から人が確かめました。",
-      },
-      {
-        id: "retry",
-        label: "修正・再試験",
-        kind: "feedback",
-        description:
-          "問題があれば修正案を見直し、再生成したコードもレビュー・ビルド・単体テストで確認しました。修正後の確認を省略せず、既存動作への影響と修正範囲を確かめました。",
-      },
-      {
-        id: "next",
-        label: "次の関数へ",
-        kind: "system",
-        description:
-          "確認した関数から次の対象関数へ進めました。対象が残っていれば同じ確認を繰り返し、生成したコードの採否と期待結果の判断は人に残しました。",
-      },
-    ],
-    rows: [
-      ["whole"],
-      ["function"],
-      ["generate"],
-      ["review"],
-      ["retry", "next"],
-    ],
-    edges: [
-      {
-        from: "whole",
-        to: "function",
-        label: "対象関数を選択",
-      },
-      {
-        from: "function",
-        to: "generate",
-        label: "修正内容を指示",
-      },
-      {
-        from: "generate",
-        to: "review",
-        label: "生成コードを確認",
-      },
-      {
-        from: "review",
-        to: "retry",
-        label: "修正が必要",
-      },
-      {
-        from: "review",
-        to: "next",
-        label: "問題なし",
-      },
-      {
-        from: "retry",
-        to: "generate",
-        label: "修正して再生成",
-        dashed: false,
-      },
-    ],
-  },
-  "maintenance-delivery-flow": {
-    title: "保守の調査から実装までを、人間の責任でつなぐ",
-    description:
-      "主フローは前提設定、コード探索、人間の仕様レビュー、認識差分の確認、実装・試験の順に進みます。差分があれば仕様レビューへ戻り、差分がなければ実装へ進みます。参照情報は判断・実装時の確認材料です。",
-    nodes: [
-      {
-        id: "premise",
-        label: "前提設定・論点整理",
-        mobileLabel: "前提設定\n論点整理",
-        kind: "human",
-        description:
-          "人が正常系への影響、安全性、工数、保守性、責務の範囲を前提として整理しました。GPTで選択肢や論点を検討し、コードや過去資料も必要に応じて確認しました。",
-      },
-      {
-        id: "investigate",
-        label: "コード探索・実現案整理",
-        mobileLabel: "コード探索\n実現案整理",
-        kind: "ai",
-        description:
-          "GitHub Copilotで関連コードと呼出し関係、変更影響の候補を調べました。人が前後の処理や運用条件を照合し、今回必要な変更箇所と実現方法を絞りました。",
-      },
-      {
-        id: "review",
-        label: "人間が仕様レビュー",
-        mobileLabel: "人間が\n仕様レビュー",
-        kind: "human",
-        description:
-          "コード上の事実、処理構造、Excel仕様書の整合を人がレビューしました。表が整っていることだけで正しいとは扱わず、承認した方針と正常動作への影響を確認しました。",
-      },
-      {
-        id: "correct",
-        label: "認識差分を確認",
-        kind: "decision",
-        description:
-          "コード・処理構造・仕様書の認識差分を確認しました。差分があれば調査と文書反映をやり直し、人の仕様レビューへ戻しました。差分がなければ承認済み仕様を前提に実装へ進みました。",
-      },
-      {
-        id: "implement",
-        label: "コード生成・レビュー・試験",
-        mobileLabel: "コード生成\nレビュー・試験",
-        kind: "system",
-        description:
-          "GitHub Copilotで関数単位の修正案を生成し、人がレビュー・ビルド・単体テストを行いました。正常動作と変更範囲を確認し、問題があれば修正と再確認を行いました。",
-      },
-      {
-        id: "approve",
-        label: "審議・承認済み仕様",
-        mobileLabel: "審議・\n承認済み\n仕様",
-        kind: "knowledge",
-        description:
-          "組織の審議・承認を経た仕様を、レビューと実装の前提として参照しました。AI間で情報を整理・受け渡す工程とは別に、組織として仕様を確定する工程を置きました。",
-      },
-      {
-        id: "existing",
-        label: "既存システム・工程",
-        mobileLabel: "既存\nシステム\n工程",
-        kind: "knowledge",
-        description:
-          "既存動作と処理全体、関数間の関係を実装時の確認材料にしました。関数単体の生成に閉じず、入力の前提と後続処理への影響も人が確認しました。",
-      },
-    ],
-    rows: [
-      ["premise"],
-      ["investigate"],
-      ["review"],
-      ["correct"],
-      ["implement"],
-    ],
-    groups: [
-      {
-        title: "工程",
-        ids: ["premise", "investigate", "review", "implement"],
-      },
-      {
-        title: "判断",
-        ids: ["correct"],
-      },
-      {
-        title: "参照情報",
-        ids: ["approve", "existing"],
-      },
-    ],
-    edges: [
-      {
-        from: "premise",
-        to: "investigate",
-        label: "方針に沿って調査",
-        dashed: false,
-      },
-      {
-        from: "investigate",
-        to: "review",
-        label: "調査結果をレビュー",
-        dashed: false,
-      },
-      {
-        from: "review",
-        to: "correct",
-        label: "認識差分を照合",
-        dashed: false,
-      },
-      {
-        from: "correct",
-        to: "implement",
-        label: "差分なし",
-        dashed: false,
-      },
-      {
-        from: "correct",
-        to: "review",
-        label: "差分あり",
-        dashed: false,
-      },
-      {
-        from: "review",
-        to: "approve",
-        label: "承認済み仕様を参照",
-        dashed: true,
-      },
-      {
-        from: "correct",
-        to: "approve",
-        label: "承認済み仕様と照合",
-        dashed: true,
-      },
-      {
-        from: "implement",
-        to: "existing",
-        label: "既存の動作を確認",
-        dashed: true,
-      },
-    ],
-    layouts: {
-      desktop: {
-        width: 1064,
-        height: 398,
-        nodes: {
-          premise: {
-            x: 16,
-            y: 104,
-            w: 152,
-            h: 112,
-          },
-          investigate: {
-            x: 236,
-            y: 104,
-            w: 152,
-            h: 112,
-          },
-          review: {
-            x: 456,
-            y: 104,
-            w: 152,
-            h: 112,
-          },
-          correct: {
-            x: 676,
-            y: 104,
-            w: 152,
-            h: 112,
-          },
-          implement: {
-            x: 896,
-            y: 104,
-            w: 152,
-            h: 112,
-          },
-          approve: {
-            x: 456,
-            y: 290,
-            w: 372,
-            h: 88,
-          },
-          existing: {
-            x: 896,
-            y: 290,
-            w: 152,
-            h: 88,
-          },
-        },
-        edges: {
-          "premise:investigate": {
-            path: "M168 160.0H236",
-            x: 202,
-            y: 148,
-          },
-          "investigate:review": {
-            path: "M388 160.0H456",
-            x: 422,
-            y: 148,
-          },
-          "review:correct": {
-            path: "M608 160.0H676",
-            x: 642,
-            y: 148,
-          },
-          "correct:implement": {
-            path: "M828 160.0H896",
-            x: 862,
-            y: 148,
-          },
-          "correct:review": {
-            path: "M752 104V52Q752 40 740 40H544Q532 40 532 52V104",
-            x: 642,
-            y: 30,
-          },
-          "review:approve": {
-            path: "M532 216V264H520V290",
-            x: 506,
-            y: 252,
-          },
-          "correct:approve": {
-            path: "M752 216V290",
-            x: 776,
-            y: 258,
-          },
-          "implement:existing": {
-            path: "M972 216V290",
-            x: 998,
-            y: 258,
-          },
-        },
-      },
-      mobile: {
-        "width": 320,
-        "height": 644,
-        "nodes": {
-          "premise": {
-            "x": 112,
-            "y": 20,
-            "w": 184,
-            "h": 92
-          },
-          "investigate": {
-            "x": 112,
-            "y": 148,
-            "w": 184,
-            "h": 92
-          },
-          "review": {
-            "x": 112,
-            "y": 276,
-            "w": 184,
-            "h": 92
-          },
-          "correct": {
-            "x": 112,
-            "y": 404,
-            "w": 184,
-            "h": 92
-          },
-          "implement": {
-            "x": 112,
-            "y": 532,
-            "w": 184,
-            "h": 92
-          },
-          "approve": {
-            "x": 8,
-            "y": 302,
-            "w": 88,
-            "h": 110
-          },
-          "existing": {
-            "x": 8,
-            "y": 532,
-            "w": 88,
-            "h": 92
-          }
-        },
-        "edges": {
-          "premise:investigate": {
-            "path": "M204 112V148"
-          },
-          "investigate:review": {
-            "path": "M204 240V276"
-          },
-          "review:correct": {
-            "path": "M204 368V404"
-          },
-          "correct:implement": {
-            "path": "M204 496V532",
-            "x": 264,
-            "y": 522
-          },
-          "correct:review": {
-            "path": "M296 450H312V322H296",
-            "x": 264,
-            "y": 392
-          },
-          "review:approve": {
-            "path": "M112 322H96",
-            "x": 52,
-            "y": 292
-          },
-          "correct:approve": {
-            "path": "M112 450H104V390H96",
-            "x": 52,
-            "y": 442
-          },
-          "implement:existing": {
-            "path": "M112 578H96",
-            "x": 52,
-            "y": 522
-          }
-        }
-      },
+  "title": "プロンプトをそのまま渡し、生成されたPlantUMLを検証する",
+  "description": "中間プロンプトはそのままGPTへ渡し、生成されたPlantUMLを人間が実コードと照合します。確認済みの内容をExcel仕様書へ反映し、レビューとサブ審議を経ます。",
+  "nodes": [
+    {
+      "id": "code",
+      "label": "現在の仕様を調査・整理",
+      "kind": "ai",
+      "description": "GitHub Copilotには、処理やモジュール、関数間の呼出し関係、レジストリの保存・読出し箇所、暗号化・復号APIの呼出し位置、正常系と異常系の分岐、エラー発生後の停止位置、外部システムとの連携位置をコードから整理させた。"
     },
-  },
+    {
+      "id": "prompt",
+      "label": "PlantUML生成用プロンプトを作成",
+      "kind": "ai",
+      "description": "最初に、GitHub Copilotへ関連するコードを参照させ、現在の処理構造を整理するためのプロンプトを作成させた。"
+    },
+    {
+      "id": "unchanged",
+      "label": "プロンプトをそのままGPTへ渡す",
+      "kind": "ai",
+      "description": "例えば、GitHub Copilotに作成させたPlantUML生成用のプロンプトは、そのまま次の工程で利用した。"
+    },
+    {
+      "id": "structure",
+      "label": "GPTがPlantUMLを生成",
+      "kind": "ai",
+      "description": "次に、GitHub Copilotが作成したプロンプトをGPTへ渡し、現在の仕様をPlantUMLとして表現した。"
+    },
+    {
+      "id": "verify",
+      "label": "人間が実コードと照合",
+      "kind": "human",
+      "description": "GPTが生成したPlantUMLについては、自分が実際のコードと照合した。"
+    },
+    {
+      "id": "deliver",
+      "label": "確認済みPlantUMLを渡す",
+      "kind": "knowledge",
+      "description": "確認済みのPlantUMLをMicrosoft 365 Copilotへ渡し、Excel仕様書を修正させた。"
+    },
+    {
+      "id": "excel",
+      "label": "Excel仕様書へ反映",
+      "kind": "ai",
+      "description": "Microsoft 365 Copilotには、PlantUMLを基に、処理順序、レジストリ読出しと復号のタイミング、関数間の呼出し関係、正常系と異常系の分岐条件、エラー発生後の停止位置、外部システムとの連携条件などをExcelへ反映させた。"
+    },
+    {
+      "id": "review",
+      "label": "人間が仕様書をレビュー",
+      "kind": "human",
+      "description": "修正後のExcelは再度自分でレビューし、コード、PlantUML、設計方針との整合性を確認した。"
+    },
+    {
+      "id": "approve",
+      "label": "サブ審議で仕様承認",
+      "kind": "decision",
+      "description": "Excelの修正と自分によるレビューを終えた後、最終成果物についてサブ審議を実施した。\nその結果、作成した仕様について承認を得た。"
+    }
+  ],
+  "edges": [
+    {
+      "from": "code",
+      "to": "prompt",
+      "label": "コード上の現在仕様を整理"
+    },
+    {
+      "from": "prompt",
+      "to": "unchanged",
+      "label": "生成用プロンプトを作成"
+    },
+    {
+      "from": "unchanged",
+      "to": "structure",
+      "label": "プロンプトをそのまま入力"
+    },
+    {
+      "from": "structure",
+      "to": "verify",
+      "label": "生成PlantUMLを照合"
+    },
+    {
+      "from": "verify",
+      "to": "deliver",
+      "label": "実コードと確認済み"
+    },
+    {
+      "from": "deliver",
+      "to": "excel",
+      "label": "Microsoft 365 Copilotへ渡す"
+    },
+    {
+      "from": "excel",
+      "to": "review",
+      "label": "修正後のExcelを確認"
+    },
+    {
+      "from": "review",
+      "to": "approve",
+      "label": "最終成果物を審議"
+    }
+  ]
+},
+  "maintenance-implementation-cycle": {
+  "title": "関数ごとに、生成・レビュー・試験を進める",
+  "description": "問題があれば修正案を見直し、再確認してから次へ進みます。",
+  "nodes": [
+    {
+      "id": "whole",
+      "label": "全体像を共有",
+      "kind": "knowledge",
+      "description": "承認済み仕様と、処理全体の構造・関数間の関係・必要なUI情報をGitHub Copilotへ共有しました。関数だけを切り出すと入力の前提や後続への影響が抜けやすいためです。"
+    },
+    {
+      "id": "function",
+      "label": "対象関数を確認",
+      "kind": "human",
+      "description": "対象関数の役割と追加するエラー条件を確認しました。正常動作を維持し、関係のない名前変更や依存関係の変更へ広げない基準を置きました。"
+    },
+    {
+      "id": "generate",
+      "label": "修正案を生成",
+      "kind": "ai",
+      "description": "GitHub Copilotで関数単位の修正案を生成しました。承認済み仕様を前提に必要な異常系対応へ絞り、生成できたことだけで採用を決めませんでした。"
+    },
+    {
+      "id": "review",
+      "label": "レビュー・試験",
+      "kind": "human",
+      "description": "コードレビュー後は、変更した関数ごとに単体テストを実施した。"
+    },
+    {
+      "id": "next",
+      "label": "次の関数へ",
+      "kind": "system",
+      "description": "確認した関数から次の対象関数へ進めました。対象が残っていれば同じ確認を繰り返し、生成したコードの採否と期待結果の判断は人に残しました。"
+    }
+  ],
+  "edges": [
+    {
+      "from": "whole",
+      "to": "function",
+      "label": "対象関数を選択"
+    },
+    {
+      "from": "function",
+      "to": "generate",
+      "label": "修正内容を指示"
+    },
+    {
+      "from": "generate",
+      "to": "review",
+      "label": "生成コードを確認"
+    },
+    {
+      "from": "review",
+      "to": "next",
+      "label": "関数ごとの確認を終える"
+    }
+  ]
+},
+  "maintenance-delivery-flow": {
+  "title": "方針承認と仕様承認を経て、実装・単体テストへ進む",
+  "description": "上司レビューによる設計方針の承認と、サブ審議による最終仕様の承認を区別します。現行仕様との照合と必要な仕様書修正を行い、仕様承認後に関数単位の実装へ進みます。",
+  "nodes": [
+    {
+      "id": "premise",
+      "label": "前提設定・論点整理",
+      "kind": "human",
+      "description": "そこでまず、人間側で今回の保守における前提を定めた。"
+    },
+    {
+      "id": "policy",
+      "label": "設計方針の検討",
+      "kind": "ai",
+      "description": "これらの前提をGPTへ与え、設計上の選択肢とトレードオフを整理した。"
+    },
+    {
+      "id": "policyApproval",
+      "label": "上司レビュー・方針承認",
+      "kind": "decision",
+      "description": "GPTとの対話によって選択肢とトレードオフを整理した後、上司へ方針レビューを行った。"
+    },
+    {
+      "id": "investigate",
+      "label": "コード調査・実現方法の具体化",
+      "kind": "ai",
+      "description": "そこでGitHub Copilotを利用し、既存コードを参照しながら実現方法を具体化した。"
+    },
+    {
+      "id": "document",
+      "label": "Excel仕様書作成",
+      "kind": "ai",
+      "description": "そこでMicrosoft 365 Copilotを利用し、これまでに整理した内容を既存のExcel仕様書形式へ反映した。"
+    },
+    {
+      "id": "review",
+      "label": "現行仕様との照合・レビュー",
+      "kind": "human",
+      "description": "さらに、この誤りをコードと照合する過程で、自分自身も現行仕様を一部誤って理解していたことが分かった。"
+    },
+    {
+      "id": "correct",
+      "label": "必要に応じた仕様書修正",
+      "kind": "ai",
+      "description": "確認済みのPlantUMLをMicrosoft 365 Copilotへ渡し、Excel仕様書を修正させた。\n修正後のExcelは再度自分でレビューし、コード、PlantUML、設計方針との整合性を確認した。"
+    },
+    {
+      "id": "approve",
+      "label": "サブ審議・仕様承認",
+      "kind": "decision",
+      "description": "Excelの修正と自分によるレビューを終えた後、最終成果物についてサブ審議を実施した。\nその結果、作成した仕様について承認を得た。"
+    },
+    {
+      "id": "implement",
+      "label": "関数単位のコード修正",
+      "kind": "ai",
+      "description": "第5章で仕様が承認された後、実装と単体テストへ移行した。\n全体像を共有した後、変更対象となる関数を一つずつGitHub Copilotへ提示し、修正案を生成させた。"
+    },
+    {
+      "id": "test",
+      "label": "コードレビュー・単体テスト",
+      "kind": "human",
+      "description": "GitHub Copilotが生成したコードは、そのまま採用しなかった。\nコードレビュー後は、変更した関数ごとに単体テストを実施した。"
+    }
+  ],
+  "edges": [
+    {
+      "from": "premise",
+      "to": "policy",
+      "label": "前提から選択肢を整理"
+    },
+    {
+      "from": "policy",
+      "to": "policyApproval",
+      "label": "判断理由もレビュー"
+    },
+    {
+      "from": "policyApproval",
+      "to": "investigate",
+      "label": "承認された方針を具体化"
+    },
+    {
+      "from": "investigate",
+      "to": "document",
+      "label": "検討結果を仕様書化"
+    },
+    {
+      "from": "document",
+      "to": "review",
+      "label": "実コードと仕様を照合"
+    },
+    {
+      "from": "review",
+      "to": "correct",
+      "label": "認識の相違あり"
+    },
+    {
+      "from": "correct",
+      "to": "review",
+      "label": "修正後の仕様書を再確認"
+    },
+    {
+      "from": "review",
+      "to": "approve",
+      "label": "整合を確認し審議へ"
+    },
+    {
+      "from": "approve",
+      "to": "implement",
+      "label": "仕様承認後に実装開始"
+    },
+    {
+      "from": "implement",
+      "to": "test",
+      "label": "変更した関数を確認"
+    }
+  ]
+},
   "legacy-ui-internals": {
     title: "UIから処理と結果をつないで調べる",
     description: "操作、呼出し、内部処理、結果の関係を復元します。",
@@ -2460,274 +2276,83 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
     ],
   },
   "three-ai-maintenance": {
-    title: "人が判断し、AIが調査を手伝う流れ",
-    intro: "どこでAIを使い、どこで人が判断するかを示しています。",
-    description:
-      "人が調べることを決め、AIを使って仕様・コード・過去の資料を調べます。調査した内容をまとめ、人が確認して直し、最後は人が決めて実装を進めます。",
-    nodes: [
-      {
-        id: "human",
-        label: "調べることを決める",
-        kind: "human",
-        description:
-          "人が問い合わせや変更の課題を整理し、何を調べるか決めました。コード・仕様の検討・過去背景など、必要な情報へどのAIがアクセスできるかを基準に使い分けました。",
-      },
-      {
-        id: "spec",
-        label: "仕様を調べる",
-        kind: "ai",
-        description:
-          "GPTで制約、要件、異常時の選択肢を整理しました。仕様の検討では他のAIから得たコード上の事実や過去背景も必要に応じて合わせ、一つのAIの回答だけで方針を決めませんでした。",
-      },
-      {
-        id: "code",
-        label: "コードを調べる",
-        kind: "ai",
-        description:
-          "GitHub Copilotで関連コード、呼出し関係、変更影響を調べました。AIが挙げた候補は人が実際の処理と運用条件を確認し、今回の変更へ含めるかを判断しました。",
-      },
-      {
-        id: "docs",
-        label: "過去資料を調べる",
-        kind: "ai",
-        description:
-          "Microsoft 365 Copilotで過去資料やOffice文書・メールの背景を確認しました。コードだけでは分からない経緯を補い、検討結果をExcel仕様書へ集約する際にも利用しました。",
-      },
-      {
-        id: "artifacts",
-        label: "調査結果をまとめる",
-        kind: "knowledge",
-        description:
-          "仕様の検討、コード調査、過去背景を組み合わせ、レビューできる形へ整理しました。複数AIの結果を人が確認して次へ渡し、誤った前提がそのまま連鎖しないようにしました。",
-      },
-      {
-        id: "review",
-        label: "人が確認して直す",
-        kind: "human",
-        description:
-          "人がコード・処理構造・仕様書の整合を確認し、必要なら修正しました。AIの回答が食い違った場合は、その問いに必要な情報を参照できるAIの材料を重視し、採否は人が決めました。",
-      },
-      {
-        id: "implement",
-        label: "人が決めて進める",
-        kind: "human",
-        description:
-          "人のレビューと組織の承認を経た仕様を基に、実装・確認・単体テストを進めました。AIへ判断責任を移さず、コード調査だけでなく仕様検討や過去背景の確認まで支援範囲を広げました。",
-      },
-    ],
-    groups: [
-      {
-        title: "人",
-        ids: ["human"],
-      },
-      {
-        title: "AIが手伝う",
-        ids: ["spec", "code", "docs"],
-      },
-      {
-        title: "まとめ",
-        ids: ["artifacts"],
-      },
-      {
-        title: "人が確認",
-        ids: ["review"],
-      },
-      {
-        title: "人が最終判断",
-        ids: ["implement"],
-      },
-    ],
-    edges: [
-      {
-        to: "spec",
-        label: "仕様検討を依頼",
-        from: "human",
-      },
-      {
-        to: "code",
-        label: "コード調査を依頼",
-        from: "human",
-      },
-      {
-        to: "docs",
-        label: "過去背景を確認",
-        from: "human",
-      },
-      {
-        to: "artifacts",
-        label: "検討した条件",
-        from: "spec",
-      },
-      {
-        to: "artifacts",
-        label: "コード上の事実",
-        from: "code",
-      },
-      {
-        to: "artifacts",
-        label: "過去の経緯",
-        from: "docs",
-      },
-      {
-        to: "review",
-        label: "結果と根拠を照合",
-        from: "artifacts",
-      },
-      {
-        to: "implement",
-        label: "承認済み仕様で実装",
-        from: "review",
-      },
-    ],
-    layouts: {
-      desktop: {
-        width: 1080,
-        height: 452,
-        nodes: {
-          human: {
-            x: 12,
-            y: 172,
-            w: 176,
-            h: 108,
-          },
-          spec: {
-            x: 232,
-            y: 12,
-            w: 176,
-            h: 108,
-          },
-          code: {
-            x: 232,
-            y: 172,
-            w: 176,
-            h: 108,
-          },
-          docs: {
-            x: 232,
-            y: 332,
-            w: 176,
-            h: 108,
-          },
-          artifacts: {
-            x: 452,
-            y: 172,
-            w: 176,
-            h: 108,
-          },
-          review: {
-            x: 672,
-            y: 172,
-            w: 176,
-            h: 108,
-          },
-          implement: {
-            x: 892,
-            y: 172,
-            w: 176,
-            h: 108,
-          },
-        },
-        edges: {
-          "human:spec": {
-            path: "M188 226.0H210.0V66.0H232",
-          },
-          "human:code": {
-            path: "M188 226.0H210.0V226.0H232",
-          },
-          "human:docs": {
-            path: "M188 226.0H210.0V386.0H232",
-          },
-          "spec:artifacts": {
-            path: "M408 66.0H430.0V226.0H452",
-          },
-          "code:artifacts": {
-            path: "M408 226.0H430.0V226.0H452",
-          },
-          "docs:artifacts": {
-            path: "M408 386.0H430.0V226.0H452",
-          },
-          "artifacts:review": {
-            path: "M628 226.0H650.0V226.0H672",
-          },
-          "review:implement": {
-            path: "M848 226.0H870.0V226.0H892",
-          },
-        },
-      },
-      mobile: {
-        width: 320,
-        height: 638,
-        nodes: {
-          human: {
-            x: 30,
-            y: 8,
-            w: 260,
-            h: 92,
-          },
-          artifacts: {
-            x: 30,
-            y: 282,
-            w: 260,
-            h: 92,
-          },
-          review: {
-            x: 30,
-            y: 408,
-            w: 260,
-            h: 92,
-          },
-          implement: {
-            x: 30,
-            y: 534,
-            w: 260,
-            h: 92,
-          },
-          spec: {
-            x: 8,
-            y: 146,
-            w: 96,
-            h: 94,
-          },
-          code: {
-            x: 112,
-            y: 146,
-            w: 96,
-            h: 94,
-          },
-          docs: {
-            x: 216,
-            y: 146,
-            w: 96,
-            h: 94,
-          },
-        },
-        edges: {
-          "human:spec": {
-            path: "M160.0 100V123.0H56.0V146",
-          },
-          "human:code": {
-            path: "M160.0 100V123.0H160.0V146",
-          },
-          "human:docs": {
-            path: "M160.0 100V123.0H264.0V146",
-          },
-          "spec:artifacts": {
-            path: "M56.0 240V261.0H160.0V282",
-          },
-          "code:artifacts": {
-            path: "M160.0 240V261.0H160.0V282",
-          },
-          "docs:artifacts": {
-            path: "M264.0 240V261.0H160.0V282",
-          },
-          "artifacts:review": {
-            path: "M160.0 374V391.0H160.0V408",
-          },
-          "review:implement": {
-            path: "M160.0 500V517.0H160.0V534",
-          },
-        },
-      },
+  "title": "3つのAIを使い、仕様承認後に実装する",
+  "description": "GPTによる制約条件・要件案の整理、GitHub Copilotによるコード調査、Microsoft 365 CopilotによるExcel仕様書化を組み合わせます。組織による仕様承認を経て、コード修正と単体テストへ進みます。",
+  "nodes": [
+    {
+      "id": "premise",
+      "label": "前提・設計方針を整理",
+      "kind": "human",
+      "description": "そこでまず、人間側で今回の保守における前提を定めた。\nこれらの前提をGPTへ与え、設計上の選択肢とトレードオフを整理した。"
     },
-  },
+    {
+      "id": "policyApproval",
+      "label": "上司が設計方針を承認",
+      "kind": "decision",
+      "description": "GPTとの対話によって選択肢とトレードオフを整理した後、上司へ方針レビューを行った。"
+    },
+    {
+      "id": "code",
+      "label": "コード調査・実現方法の具体化",
+      "kind": "ai",
+      "description": "そこでGitHub Copilotを利用し、既存コードを参照しながら実現方法を具体化した。"
+    },
+    {
+      "id": "excel",
+      "label": "Excel仕様書の作成・修正",
+      "kind": "ai",
+      "description": "そこでMicrosoft 365 Copilotを利用し、これまでに整理した内容を既存のExcel仕様書形式へ反映した。\n確認済みのPlantUMLをMicrosoft 365 Copilotへ渡し、Excel仕様書を修正させた。"
+    },
+    {
+      "id": "review",
+      "label": "人間がコード・仕様を照合",
+      "kind": "human",
+      "description": "修正後のExcelは再度自分でレビューし、コード、PlantUML、設計方針との整合性を確認した。"
+    },
+    {
+      "id": "approve",
+      "label": "サブ審議で仕様承認",
+      "kind": "decision",
+      "description": "Excelの修正と自分によるレビューを終えた後、最終成果物についてサブ審議を実施した。\nその結果、作成した仕様について承認を得た。"
+    },
+    {
+      "id": "implement",
+      "label": "コード修正・単体テスト",
+      "kind": "human",
+      "description": "第5章で仕様が承認された後、実装と単体テストへ移行した。\nコードレビュー後は、変更した関数ごとに単体テストを実施した。"
+    }
+  ],
+  "edges": [
+    {
+      "from": "premise",
+      "to": "policyApproval",
+      "label": "選択肢と判断理由を確認"
+    },
+    {
+      "from": "policyApproval",
+      "to": "code",
+      "label": "承認方針をコードへ具体化"
+    },
+    {
+      "from": "code",
+      "to": "excel",
+      "label": "検討結果を仕様書化"
+    },
+    {
+      "from": "excel",
+      "to": "review",
+      "label": "コードと仕様の整合確認"
+    },
+    {
+      "from": "review",
+      "to": "approve",
+      "label": "最終仕様を審議"
+    },
+    {
+      "from": "approve",
+      "to": "implement",
+      "label": "仕様承認後に実装・試験"
+    }
+  ]
+},
 };

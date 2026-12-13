@@ -260,10 +260,10 @@ const caseStudyEntries: CaseStudy[] = [
     referenceNote: "実務実績",
     topics: ["AIオーケストレーション", "既存ソフトウェア開発・改善"],
     challenge:
-      "コード、過去資料、仕様検討に必要な情報が分散し、一つのAIだけでは保守判断に必要な情報が揃わなかった。",
+      "暗号方式の変更に伴い、暗号APIとレジストリの異常系、後続処理への影響、責務範囲を整理する必要があった。",
     designSummary:
-      "コードはGitHub Copilot、過去資料はMicrosoft 365 Copilot、仕様検討はGPTを中心に使い分け、人が確認して結果をつないだ。",
-    result: "要件整理から単体テストまで内製し、外部委託を不要にした。当初想定の開発期間と比べ約7割短縮。各AI単体の効果を切り分けた値ではない。",
+      "GPTで制約条件と要件案を整理し、GitHub Copilotでコードを調査、Microsoft 365 CopilotでExcel仕様書化した。人間がレビューし、仕様承認後に実装した。",
+    result: "要件整理から単体テストまで内製し、外部委託を不要にした。当初想定の開発期間と比べ約7割短縮。",
     chapters: [
       "cases/three-ai-maintenance/cryptography-and-failure-modes",
       "cases/three-ai-maintenance/structuring-failure-handling",

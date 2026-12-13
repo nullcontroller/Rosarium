@@ -1,8 +1,9 @@
+import {approvedFactualModel} from './legacy-restoration-fixture.mjs';
 import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';import {execFileSync} from 'node:child_process';import ts from 'typescript';import {load} from 'cheerio';import {caseDiagrams} from '../src/data/case-diagrams.ts';import {layoutFlow} from '../src/lib/flow-layout.mjs';
 const old=ts.transpileModule(execFileSync('git',['show','c5877d83:src/data/case-diagrams.ts'],{encoding:'utf8'}),{compilerOptions:{module:ts.ModuleKind.ESNext}}).outputText;
 const baseline=(await import('data:text/javascript;base64,'+Buffer.from(old).toString('base64'))).caseDiagrams;
 test('connection improvements retain every interactive node, explanation and directed relation',()=>{
- for(const[id,model]of Object.entries(caseDiagrams)){assert.deepEqual(model.nodes,baseline[id].nodes,id);
+ for(const[id,model]of Object.entries(caseDiagrams)){if(approvedFactualModel(id,model))continue;assert.deepEqual(model.nodes,baseline[id].nodes,id);
   const explanation=m=>m.explanation?{...m.explanation,connections:undefined,checks:m.explanation.checks?.map(({yesCondition,noCondition,...check})=>check)}:undefined;assert.deepEqual(explanation(model),explanation(baseline[id]),id+': explanation facts');assert.deepEqual((model.edges||[]).map(e=>[e.from,e.to]),(baseline[id].edges||[]).map(e=>[e.from,e.to]),id);
   for(const e of model.edges||[]){assert(e.label.trim().length>2,id);assert(!/^(?:連携|処理|データ|はい|いいえ|Yes|No|参照|補助)$/.test(e.label),id);}
  }
@@ -35,5 +36,5 @@ test('support arrows name the existing handoff and decision branches use concret
   for(const check of ex.checks||[])assert(check.yesCondition&&check.noCondition);
  }
  assert.equal(caseDiagrams['maintenance-documentation-debt'].edges.find(e=>e.from==='research').dashed,false);
- assert.equal(caseDiagrams['maintenance-implementation-cycle'].edges.find(e=>e.from==='retry').dashed,false);
+ assert(!caseDiagrams['maintenance-implementation-cycle'].nodes.some(n=>n.id==='retry'),'No unrecorded retry stage');
 });
