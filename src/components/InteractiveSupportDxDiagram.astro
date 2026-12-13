@@ -25,7 +25,7 @@ const oldAnchors: Record<string, string> = { customer: "customer", search: "rag"
     </table>
   )}
   {explanation.panels && (
-    <div class:list={["support-panels", explanation.format === "comparison" && "support-comparison"]}>
+    <div class:list={["support-panels", explanation.format === "comparison" && "support-comparison", explanation.format === "flow" && "support-flow"]}>
       {explanation.panels.map(panel => (
         <section class="support-panel" aria-label={panel.title}>
           <p class="support-panel-title">{panel.title}</p>

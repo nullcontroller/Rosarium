@@ -225,6 +225,7 @@
 .support-cell-label { display: none; }
 @container (min-width: 38rem) {
   .support-explanation .support-comparison { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .support-explanation .support-flow { grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); align-items: start; }
   .support-explanation .support-outcomes, .support-explanation .support-branches { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @container (max-width: 40rem) {
