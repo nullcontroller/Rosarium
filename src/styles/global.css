@@ -2597,9 +2597,9 @@ body .shell.global-frame { --left-rail-width:clamp(18.75rem,20vw,20rem); display
   .masthead .theme-switch { position:relative; inset:auto; }
   .masthead .header-primary { display:flex; grid-column:1 / -1; grid-row:2; flex-wrap:wrap; justify-content:center; gap:0; width:100%; border-top:1px solid var(--brand-line); }
   .masthead .header-primary-group { display:none; }
-  .masthead .header-primary-mobile { display:grid; width:100%; gap:4px; }
-  .header-primary-row { display:flex; justify-content:center; height:44px; gap:0; }
-  .masthead .header-primary a { color:var(--brand-ink); height:44px; padding:0 .5rem; }
+  .masthead .header-primary-mobile { display:grid; width:100%; grid-template-columns:repeat(3,minmax(max-content,1fr)); gap:4px 0; }
+  .header-primary-row { display:grid; grid-column:1/-1; grid-template-columns:subgrid; }
+  .masthead .header-primary a { color:var(--brand-ink); height:44px; padding:0 .375rem; justify-content:center; white-space:nowrap; }
   .masthead .header-primary a[aria-current] { background:transparent; box-shadow:none; text-decoration:underline var(--brand-gold) 2px; text-underline-offset:.3em; }
   .masthead .global-search { position:static; }
   .masthead .global-search[data-open] .global-search-panel { position:absolute; top:100%; }
