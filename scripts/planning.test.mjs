@@ -35,7 +35,9 @@ test("historical pre-timeline: planning references preserve existing classificat
   assert(requirements.includes("750件／月のうち600件／月以上"));
   assert(contentHistory("cases/customer-support-ai-dx", {}).some(event => event.date === "2026-10-12"));
   assert(contentHistory("cases/customer-support-ai-dx", {}).some(event => event.date === "2026-11-25"));
-  assert.equal(contentHistory("cases/customer-support-ai-dx", {}).at(-1).date, "2026-12-10");
+  assert(contentHistory("cases/customer-support-ai-dx", {}).some(event => event.date === "2026-12-10"));
+  assert.equal(contentHistory("cases/customer-support-ai-dx", {}).at(-1).date, "2026-12-13");
+  assert(contentHistory("cases/customer-support-ai-dx", {}).at(-1).text.includes("実務上の事実と成果"));
 });
 
 test("historical pre-timeline: planning publication and Career aspirations retain distinct histories", () => {

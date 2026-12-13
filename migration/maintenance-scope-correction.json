@@ -156,6 +156,56 @@
       "file": "src/content/career/overview.md",
       "before": "<dt>評価条件・制約</dt><dd>従来手法との工数削減率は未評価です。約3時間は移行などの準備を含む全工程の所要時間ではありません。</dd>\n",
       "after": "<dt>評価条件・制約</dt><dd>約3時間はレビュー・修正の所要時間で、文書移行などの準備は別工程です。従来手法との工数比較は行っていません。</dd>\n"
+    },
+    {
+      "file": "src/content/cases/three-ai-maintenance/results-and-reflections.md",
+      "before": "外部委託先には評価工程のみを担当させた。社内で実施した単体テスト評価と、外部委託先が担当する評価工程を分けた。",
+      "after": "外部委託先には評価工程のみを担当させた。"
+    },
+    {
+      "file": "src/content/cases/three-ai-maintenance/results-and-reflections.md",
+      "before": "要件定義から実装・単体テスト評価までを内製し、外部委託の範囲を評価工程のみに限定した。\n\n内製を支えたAIの役割は、次のように整理できる。",
+      "after": "工程ごとに得られた効果を整理する。"
+    },
+    {
+      "file": "src/content/cases/three-ai-maintenance/results-and-reflections.md",
+      "before": "| 要件検討 | GPTとの対話により、前提から制約条件と要件案を早期に整理 |",
+      "after": "| 要件検討 | 前提から制約条件と要件案を早期に整理 |"
+    },
+    {
+      "file": "src/content/cases/three-ai-maintenance/results-and-reflections.md",
+      "before": "| コード調査 | GitHub Copilotを意味検索として利用し、関連箇所を探索 |",
+      "after": "| コード調査 | 意味に基づいて関連箇所を探索 |"
+    },
+    {
+      "file": "src/content/cases/three-ai-maintenance/results-and-reflections.md",
+      "before": "| 仕様化 | Microsoft 365 Copilotで検討内容をExcel仕様書へ反映 |",
+      "after": "| 仕様化 | 検討内容を既存のExcel仕様書へ反映 |"
+    },
+    {
+      "file": "src/content/cases/three-ai-maintenance/results-and-reflections.md",
+      "before": "| 実装 | GitHub Copilotを活用し、関数単位で実装コードとUTコードを作成 |",
+      "after": "| 実装 | 変更対象を関数単位に限定し、実装コードとUTコードを作成 |"
+    },
+    {
+      "file": "src/content/cases/three-ai-maintenance/results-and-reflections.md",
+      "before": "| 試験 | 人間が生成コードをレビューし、単体テストを実施して結果を評価 |\n| 委託範囲 | 外部委託先は評価工程のみを担当 |\n\n要件定義を**8人日**で実施し、要件定義から単体テスト評価までを内製した。外",
+      "after": "| 試験 | 人間が生成コードをレビューし、単体テストを実施して結果を評価 |\n\n要件定義を**8人日**で実施し、要件定義から単体テスト評価までを内製した。外"
+    },
+    {
+      "file": "src/content/cases/three-ai-maintenance/results-and-reflections.md",
+      "before": " 試験 | 人間が生成コードをレビューし、単体テストを実施して結果を評価 |\n\n要件定義を**8人日**で実施し、要件定義から単体テスト評価までを内製した。外部委託の範囲は評価工程のみに限定した。\n\n### 3つのAIを役割分担させた\n\n今回の取り組みでは、三つのAIへ同じ質問を",
+      "after": " 試験 | 人間が生成コードをレビューし、単体テストを実施して結果を評価 |\n\n### 3つのAIを役割分担させた\n\n今回の取り組みでは、三つのAIへ同じ質問を"
+    },
+    {
+      "file": "src/content/cases/three-ai-maintenance/results-and-reflections.md",
+      "before": "重要なのは、AI同士を単純に並べたことではない。\n\n> それぞれのAIが得意とする情報形式へ成果物を変換しながら、次の工程へ受け渡した\n\nことにある。",
+      "after": "各AIが扱いやすい情報形式へ成果物を変換し、次の工程へ受け渡した。"
+    },
+    {
+      "file": "src/content/cases/three-ai-maintenance/results-and-reflections.md",
+      "before": "異常系を整理し、レガシーシステムの安全性と保守性を高める完全化保守を行った。\n\nその結果、要件定義から仕様化、実装コードとUTコードの作成、単体テストの実施・評価までを内製し、外部委託先には評価工程のみを担当させた。\n\n要件定義は**8人日**で実施した。\n\nこの成果は、AIにシステム設計や実装を丸投げしたことで得られたものではない。\n\n",
+      "after": "異常系を整理し、レガシーシステムの安全性と保守性を高める完全化保守を行った。\n\nこの成果は、AIにシステム設計や実装を丸投げしたことで得られたものではない。\n\n"
     }
   ]
 }

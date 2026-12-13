@@ -1718,7 +1718,7 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
       "id": "system-requirements",
       "label": "システム要件を定義",
       "kind": "human",
-      "description": "業務要件を受付・条件取得・根拠検索・回答・停止・有人引継ぎの必要な振る舞いへ具体化しました。改善後の検索方式が完成していた段階ではありません。"
+      "description": "初期のシステム要件として、受付・条件取得・根拠検索・回答・停止・有人引継ぎの振る舞いを定めました。"
     },
     {
       "id": "first",
@@ -1754,7 +1754,7 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
       "id": "operations",
       "label": "運用保守設計",
       "kind": "human",
-      "description": "候補生成、確認・承認、差分更新と整合した反映を設計しました。運用開始の実績とは区別します。"
+      "description": "候補生成、確認・承認、差分更新と整合した反映を設計・実装しました。実運用は未実施です。"
     }
   ],
   "explanation": {
@@ -1875,7 +1875,7 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
       "id": "test",
       "label": "検索品質を評価する",
       "kind": "feedback",
-      "description": "第04章と同じ第1回PoCで、検索対象の絞込み前の方式を評価しました。"
+      "description": "第1回PoCで、検索対象の絞込み前の方式を評価しました。"
     },
     {
       "id": "failure",

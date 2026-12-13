@@ -31,7 +31,7 @@ test('current chronology and author-confirmed results do not inherit fictional s
 });
 test('cover diagram follows the approved problem-solving sequence, with concrete connection labels',()=>{
  const model=caseDiagrams['support-executive-summary'];assert.deepEqual(model.nodes.map(n=>n.id),['requirements','system-requirements','first','missed','analysis','metadata','second','operations']);assert.equal(model.explanation.format,'flow');assert.equal(model.explanation.panels.length,3);
- for(const label of Object.values(model.explanation.connections))assert(label.length>3);assert(model.nodes.find(n=>n.id==='operations').description.includes('運用開始の実績とは区別'));
+ for(const label of Object.values(model.explanation.connections))assert(label.length>3);assert(model.nodes.find(n=>n.id==='operations').description.includes('設計・実装'));assert(model.nodes.find(n=>n.id==='operations').description.includes('実運用は未実施'));
 });
 test('every authorized timeline change is hash-verified and the virtual Book runtime stays removed',()=>{
  for(const e of timelineRevision.entries){if(e.after_sha256===null)assert(!fs.existsSync(e.file),e.file);else assert.equal(timelineHash(read(e.file)),e.after_sha256,e.file);}

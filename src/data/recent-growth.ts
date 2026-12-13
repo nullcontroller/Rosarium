@@ -65,11 +65,16 @@ const curatedRecentGrowth = [
   {
     date: "2026-12-13",
     type: "revised",
-    title: "仮想設計事例を再公開し、開発事例を再編",
+    title: "実務事例の説明・図表・閲覧導線を再整備",
     category: "Rosarium",
     icon: "updates",
     readerDetails: [],
+    summaryChanges: ["実務事例の事実・担当範囲・成果説明を統一し、図表とBookの閲覧導線を改善しました。仮想設計BookとObsoleteの公開分類を廃止しました。"],
     topics: [{
+      title: "実務事例の説明・図表・閲覧導線を再整備",
+      summary: "顧客サポートDXの業務分析・PoC・検索設計と、レガシー分析・保守の担当範囲・成果を整理しました。全公開ページの文章、静的な図解、表と章末導線を統一し、Light／Darkの視認性を改善しました。仮想設計BookとObsoleteの公開分類を廃止しました。",
+      links: [{ path: "cases", title: "開発事例" }],
+    },{
       title: "仮想設計事例を再公開し、開発事例を再編",
       summary: "実務経験を起点とした仮想設計6事例とBook表紙1ページを再公開しました。開発事例をプロジェクト実績と実務改善事例に再編し、顧客サポートDXと関連設計ケーススタディの相互導線を整えました。",
       links: [
@@ -88,6 +93,8 @@ const curatedRecentGrowth = [
       summary: "3列×2行の等幅セルと角丸の選択表示へ変更し、下段の最終的な並びを「開発事例・論考・個人開発」に整えました。",
     }],
     changes: [
+      { action: "revised", text: "実務上の事実と成果に基づき、主要Bookの文章・図表・閲覧導線を再整備しました。", contentIds: ["cases/customer-support-ai-dx", "cases/system-understanding", "cases/three-ai-maintenance", "cases/ai-technical-investigation", "cases/asset-management-app-a-architecture"] },
+      "独立した仮想設計BookとObsoleteの公開分類を廃止しました。実務事例は通常の開発事例として維持しています。",
       "実務経験を起点とした仮想設計6事例と、入口となるBook表紙1ページを再公開しました。実際の開発・導入実績とは区別し、既存の原稿・設計判断・URL・日付を保持しています。",
       "開発事例をプロジェクト実績2件と実務改善事例3件に再編し、個人開発1件は既存の別ページに維持しました。",
       "顧客サポートDXと関連する仮想設計Bookの相互リンクとパンくずを整備しました。",
