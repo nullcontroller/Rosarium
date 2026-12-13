@@ -1,0 +1,121 @@
+{
+  "baseline": "fe2d8b3630f35f75faefdbcd3885cbc28850e954",
+  "authorization": "Author correction: requirements through unit test evaluation in-house; external evaluation only; original text exceptions bounded to listed replacements.",
+  "replacements": [
+    {
+      "file": "src/content/cases/three-ai-maintenance.md",
+      "before": "summary: \"要件整理から単体テストまで内製し、外部委託を不要にした保守事例です。要件定義を8人日で実施しました。8人日はプロジェクト全体の工数ではありません。複数AIの調査支援と、人間の仕様・異常系の判断をつなぎました。\"",
+      "after": "summary: \"複数AIを活用し、要件定義から実装・単体テスト評価までを内製した保守事例です。要件定義を8人日で実施し、外部委託の範囲を評価工程のみに限定しました。\""
+    },
+    {
+      "file": "src/content/cases/three-ai-maintenance.md",
+      "before": "- GPT：制約条件と要件案の整理、PlantUML作成\n- GitHub Copilot：コード調査、実現方法の具体化、コード修正\n- Microsoft 365 Copilot：検討結果のExcel仕様書化",
+      "after": "- GPT：制約条件の整理、要件検討、設計方針の検討、PlantUML作成\n- GitHub Copilot：ソースコード調査、実装設計、実装コード生成、UTコード生成\n- Microsoft 365 Copilot：Excel仕様書の作成"
+    },
+    {
+      "file": "src/content/cases/three-ai-maintenance.md",
+      "before": "サブ審議で承認を得た後、関数単位で実装と単体テストを進めた。",
+      "after": "人間が設計判断と成果物のレビューを行い、サブ審議で仕様承認を得た後、関数単位で実装と単体テストを進めた。単体テストの実施と結果の評価までを内製し、外部委託先には評価工程のみを担当させた。"
+    },
+    {
+      "file": "src/content/cases/three-ai-maintenance.md",
+      "before": "## 要件定義8人日と、単体テストまでの内製化",
+      "after": "## 要件定義8人日と、単体テスト評価までの内製化"
+    },
+    {
+      "file": "src/content/cases/three-ai-maintenance.md",
+      "before": "<strong>要件整理から単体テストまで</strong>",
+      "after": "<strong>要件定義から実装・単体テスト評価まで</strong>"
+    },
+    {
+      "file": "src/content/cases/three-ai-maintenance.md",
+      "before": "<div><dt>外部委託</dt><dd><strong>不要にした</strong></dd></div>",
+      "after": "<div><dt>単体テストの実施・評価</dt><dd><strong>完了</strong></dd></div>\n<div><dt>外部委託の範囲</dt><dd><strong>評価工程のみ</strong></dd></div>"
+    },
+    {
+      "file": "src/content/cases/three-ai-maintenance.md",
+      "before": "その結果、開発工数の兼ね合いから従来委託していた外部委託を不要とし、\n要件定義を8人日で実施した。8人日は要件定義の工数であり、プロジェクト全体の工数ではない。",
+      "after": "要件定義を**8人日**で実施し、AIを活用して実装コードとUTコードを作成した。要件定義から単体テストの実施・評価までを内製し、外部委託の範囲を評価工程のみに限定した。8人日は要件定義に要した工数である。"
+    },
+    {
+      "file": "src/content/cases/three-ai-maintenance/code-generation-and-unit-tests.md",
+      "before": "summary: \"承認済み仕様を基に、GitHub Copilotへ処理全体の構造や関数間の関係、必要なUI情報を共有した。関数だけを切り出すと、入力の前提や後続処理への影響が抜けやすい。ただし、情報を渡したことをもってAIが全体を完全に理解したと\"",
+      "after": "summary: \"GitHub Copilotを活用して関数単位の実装コードとUTコードを作成した。人間が生成コードをレビューし、単体テストを実施して結果を評価した。\""
+    },
+    {
+      "file": "src/content/cases/three-ai-maintenance/code-generation-and-unit-tests.md",
+      "before": "必要に応じて、GitHub Copilotにはテスト観点やテストコードの候補も生成させた。",
+      "after": "GitHub Copilotを活用し、実装コードに加えてUTコードも作成した。人間が生成されたコードをレビューし、単体テストの実施と結果の評価までを内製で完了した。外部委託先には、内製の単体テスト評価とは別の評価工程のみを担当させた。"
+    },
+    {
+      "file": "src/content/cases/three-ai-maintenance/results-and-reflections.md",
+      "before": "### 外部委託を不要とした\n\n従来、この種の保守開発では、委託先へ実装を依頼していた。\n\n今回は、要件整理、実現方法の具体化、仕様書作成、コード修正、単体テストまでを、複数AIを利用しながら自社内で進めた。\n\nその結果、従来必要だった外部委託を行わずに対応できた。\n\n削減できたのは、実装費だけではない。\n\n| 削減した工程 | 内容 |\n|---|---|\n| 見積り | 委託先への見積り依頼と内容確認 |\n| 調整 | 開発スケジュールや実施内容の調整 |\n| 受入れ | 委託先成果物のレビュー |\n| 情報伝達 | 実装上の事情や設計意図を委託先へ説明する作業 |\n\n特にレガシーシステムでは、仕様書だけでは表現しきれない実装上の事情や運用条件が存在する。\n\n今回は、設計意図を持つ担当者が、GitHub Copilotによるコード探索から実装、単体テストまで連続して扱った。\n\nそのため、工程を外部へ受け渡す際に生じる説明や認識合わせのコストも抑えることができた。\n\n",
+      "after": "### 外部委託の範囲を評価工程に限定した\n\n今回は、制約条件の整理、要件定義、ソースコード調査、実装設計、Excel仕様書の作成、仕様レビュー・承認、実装コードとUTコードの生成、単体テストの実施と結果評価までを、複数AIを活用しながら内製した。\n\n外部委託先には評価工程のみを担当させた。社内で実施した単体テスト評価と、外部委託先が担当する評価工程を分けた。\n\n| 工程 | 担当範囲 |\n|---|---|\n| 要件定義・設計・実装 | 内製 |\n| 単体テストの実施・結果評価 | 内製 |\n| 評価工程 | 外部委託 |\n\n"
+    },
+    {
+      "file": "src/content/cases/three-ai-maintenance/results-and-reflections.md",
+      "before": "要件整理から単体テストまで内製し、外部委託を不要にした。",
+      "after": "要件定義から実装・単体テスト評価までを内製し、外部委託の範囲を評価工程のみに限定した。"
+    },
+    {
+      "file": "src/content/cases/three-ai-maintenance/results-and-reflections.md",
+      "before": "当初想定との期間比較は基準が明確でないため、短縮率として評価しない。\n\n内製を支えたAIの役割は、次のように整理できる。",
+      "after": "内製を支えたAIの役割は、次のように整理できる。"
+    },
+    {
+      "file": "src/content/cases/three-ai-maintenance/results-and-reflections.md",
+      "before": "| 実装 | 変更対象を関数単位に限定してコード生成 |\n| 試験 | 関数ごとにレビューと単体テストを実施 |\n| 委託工程 | 見積り、説明、受入れ、差戻しを削減 |",
+      "after": "| 実装 | GitHub Copilotを活用し、関数単位で実装コードとUTコードを作成 |\n| 試験 | 人間が生成コードをレビューし、単体テストを実施して結果を評価 |\n| 委託範囲 | 外部委託先は評価工程のみを担当 |"
+    },
+    {
+      "file": "src/content/cases/three-ai-maintenance/results-and-reflections.md",
+      "before": "確認できた成果は、要件定義を8人日で実施し、要件整理から単体テストまで内製して、外部委託を不要にしたことである。代替となる短縮率や費用削減額は示さない。",
+      "after": "要件定義を**8人日**で実施し、要件定義から単体テスト評価までを内製した。外部委託の範囲は評価工程のみに限定した。"
+    },
+    {
+      "file": "src/content/cases/three-ai-maintenance/results-and-reflections.md",
+      "before": "| GitHub Copilot | コードを意味から探索する、実現方法を具体化する、コード修正とレビューを支援する |",
+      "after": "| GitHub Copilot | ソースコード調査、実装設計、実装コード生成、UTコード生成 |"
+    },
+    {
+      "file": "src/content/cases/three-ai-maintenance/results-and-reflections.md",
+      "before": "| GPT | 前提から制約条件を展開する、要件案や設計上の論点を整理する、PlantUMLを生成する |",
+      "after": "| GPT | 制約条件の整理、要件検討、設計方針の検討、PlantUML生成 |"
+    },
+    {
+      "file": "src/content/cases/three-ai-maintenance/results-and-reflections.md",
+      "before": "| 人間 | 前提と優先順位を定める、AIの出力を検証する、要件・責務範囲・実装方法・品質を判断する |",
+      "after": "| 人間 | 設計判断、成果物のレビュー、仕様承認、単体テストの実施と結果評価 |"
+    },
+    {
+      "file": "src/content/cases/three-ai-maintenance/results-and-reflections.md",
+      "before": "その結果、外部委託を行わず、要件整理から仕様化、コード修正、単体テストまでを内製で実施できた。",
+      "after": "その結果、要件定義から仕様化、実装コードとUTコードの作成、単体テストの実施・評価までを内製し、外部委託先には評価工程のみを担当させた。"
+    },
+    {
+      "file": "src/content/cases/three-ai-maintenance/results-and-reflections.md",
+      "before": "それぞれの強みを利用して要件整理から単体テストまでを内製した",
+      "after": "それぞれの強みを利用して要件定義から単体テスト評価までを内製した"
+    },
+    {
+      "file": "src/content/career/overview.md",
+      "before": "要件定義8人日。要件整理から単体テストまで内製し、外部委託不要。",
+      "after": "要件定義8人日。要件定義から単体テスト評価まで内製し、外部委託は評価工程のみ。"
+    },
+    {
+      "file": "src/content/career/overview.md",
+      "before": "要件整理から設計・実装・単体テストまで内製し、外部委託を不要にしました。",
+      "after": "複数AIを活用して実装コードとUTコードを作成し、人間がレビュー・承認・単体テスト評価を行いました。外部委託は評価工程のみに限定しました。"
+    },
+    {
+      "file": "src/content/cases/three-ai-maintenance/results-and-reflections.md",
+      "before": "ことも、今回の工数削減を支えた要因である。",
+      "after": "ことも、今回の内製化を支えた要因である。"
+    },
+    {
+      "file": "src/content/cases/three-ai-maintenance/results-and-reflections.md",
+      "before": "summary: \"今回の変更では、異常条件と停止位置、再インストールの案内、OS側の問題との責務分界を整理し、正常系への変更を限定した。コード上の事実、処理構造、Excel仕様書を合わせ、承認済み仕様に基づく修正と単体テストまで実施した。\"",
+      "after": "summary: \"要件定義8人日。複数AIを活用して実装コードとUTコードを作成し、要件定義から単体テスト評価までを内製した。外部委託先は評価工程のみを担当した。\""
+    }
+  ]
+}

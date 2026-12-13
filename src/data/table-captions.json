@@ -1,0 +1,145 @@
+{
+  "/cases/ai-technical-investigation/": [
+    "障害調査で確認した成果と評価範囲"
+  ],
+  "/cases/specification-debt-review/": [
+    "仕様書とコードを照合する方式の比較"
+  ],
+  "/essays/ai-capability-and-organization/": [
+    "AIの能力と組織の活用能力",
+    "AI活用で見直す五つの設計対象"
+  ],
+  "/essays/ai-case-sharing-and-judgment/": [
+    "AI活用事例を共有するための記録項目"
+  ],
+  "/essays/ai-investment-strategy/": [
+    "現業主体の業務改革で重視する観点"
+  ],
+  "/essays/ai-verification-cost-and-learning/": [
+    "従来方式とAI活用時の作業工程",
+    "AIを試す目的と検証終了の判断項目"
+  ],
+  "/essays/from-ai-efficiency-to-value/": [
+    "工数短縮で生まれた時間の使途と成果",
+    "個人の改善を組織の判断につなぐ役割分担",
+    "作業効率と時間の使途を評価する指標"
+  ],
+  "/essays/it-strategy-and-not-building/": [
+    "内製・既製品・作らない場合の判断基準",
+    "情報環境に応じた三つのAIの使い分け"
+  ],
+  "/essays/trust-in-ai-generated-content/": [
+    "業務文書と公開コンテンツの読まれ方"
+  ],
+  "/cases/ai-technical-investigation/findings-and-evaluation/": [
+    "障害の対象別に確認した結果",
+    "著者・生成AI・関係担当者の担当範囲"
+  ],
+  "/cases/ai-technical-investigation/investigation-input/": [
+    "AIへの調査依頼を見直した過程"
+  ],
+  "/cases/ai-technical-investigation/reusable-method/": [
+    "AIへの調査指示に含めた情報"
+  ],
+  "/cases/ai-technical-investigation/shared-library-investigation/": [
+    "別のコードベースへ引き継いだ調査情報"
+  ],
+  "/cases/asset-management-app-a-architecture/business-requirements/": [
+    "個人資産管理の業務要件"
+  ],
+  "/cases/asset-management-app-a-architecture/review-and-quality/": [
+    "資産管理システムの導入前後の管理作業"
+  ],
+  "/cases/customer-support-ai-dx/customer-experience/": [
+    "QAチャットを支える主体と機能"
+  ],
+  "/cases/customer-support-ai-dx/human-handoff/": [
+    "有人対応へ引き継ぐ情報と判断の再開位置"
+  ],
+  "/cases/customer-support-ai-dx/knowledge-design/": [
+    "QAシステムとRAG管理基盤の責務分担",
+    "メタデータ候補の生成と人間の承認",
+    "RAG管理機能の実装範囲と運用状況"
+  ],
+  "/cases/customer-support-ai-dx/poc-effect-evaluation/": [
+    "意味的な関連性と業務上の適合性"
+  ],
+  "/cases/customer-support-ai-dx/poc-evaluation/": [
+    "問い合わせ対応を改善する方式の比較",
+    "第1回PoCで確認した機能"
+  ],
+  "/cases/customer-support-ai-dx/poc-metadata-improvement/": [
+    "第1回・第2回PoCの検索方式と評価結果"
+  ],
+  "/cases/customer-support-ai-dx/responsibility-boundary/": [
+    "業務要求とQAチャットの機能要件",
+    "初期構想におけるAI・QAシステム・人間の分担",
+    "QAチャットの品質要求と確認範囲"
+  ],
+  "/cases/customer-support-ai-dx/stopping-conditions/": [
+    "文書と節で管理する情報",
+    "検索対象と自動回答可否の判定条件",
+    "自動回答の停止理由と引継ぎ情報"
+  ],
+  "/cases/customer-support-ai-dx/why-ai/": [
+    "業務要求に対応する機能と技術方式",
+    "問い合わせの分類別件数と月間工数"
+  ],
+  "/cases/system-understanding/human-and-ai-knowledge/": [
+    "人間とAIが参照する仕様情報"
+  ],
+  "/cases/system-understanding/qa-evaluation/": [
+    "QAチャットの検証に利用した質問群"
+  ],
+  "/cases/three-ai-maintenance/code-generation-and-unit-tests/": [
+    "関数単位の単体テストの確認内容"
+  ],
+  "/cases/three-ai-maintenance/implementation-design/": [
+    "AIの指摘を検討する際の確認観点",
+    "暗号処理の異常系と実現方法"
+  ],
+  "/cases/three-ai-maintenance/results-and-reflections/": [
+    "委託範囲を限定した開発工程",
+    "工程ごとのAI活用による効果",
+    "三つのAIと人間の役割分担",
+    "AI出力のリスクと確認方法",
+    "AI間で受け渡す成果物の形式と用途"
+  ],
+  "/cases/three-ai-maintenance/reviewable-specifications/": [
+    "仕様書作成に利用した情報源",
+    "Excel仕様書の記載内容",
+    "Excel仕様書のレビュー観点",
+    "Excel仕様書の誤りから確認した処理構造",
+    "仕様書レビューで確認した内容",
+    "現在仕様の説明に必要な情報",
+    "現在仕様を整理し図と仕様書へ反映する役割"
+  ],
+  "/cases/three-ai-maintenance/sharing-current-specifications/": [
+    "AI間で成果物を受け渡す工程の役割"
+  ],
+  "/cases/three-ai-maintenance/structuring-failure-handling/": [
+    "異常系の設計で定めた前提",
+    "上司レビューで確定した設計方針"
+  ],
+  "/essays/ai-investment-strategy/business-analysis/": [
+    "業務を分析する視点と申請業務への適用"
+  ],
+  "/essays/ai-investment-strategy/delegation-and-responsibility/": [
+    "業務を人間・AI・システムへ割り当てる判断基準"
+  ],
+  "/essays/ai-investment-strategy/organization-models/": [
+    "三つの組織モデルを評価する観点"
+  ],
+  "/essays/ai-investment-strategy/resource-allocation/": [
+    "システム投資と組織能力投資の違い",
+    "組織能力を高める投資対象",
+    "業務改革の支援者への投資と評価対象"
+  ],
+  "/essays/ai-investment-strategy/validation-and-outcomes/": [
+    "仮想の申請業務で検証する品質と成果"
+  ],
+  "/foundations/ai-business-design/evaluating-business-efficiency/": [
+    "業務効率化を評価する工数と経過時間",
+    "AI生成と検証を含む仮の作業時間"
+  ]
+}

@@ -1,4 +1,7 @@
 ---
+import tableTitles from "../data/table-captions.json";
+import { formatArticleTables } from "../lib/table-presentation.mjs";
+import { caseDiagrams } from "../data/case-diagrams";
 import graphDiagrams from "../data/editorial-responsive-diagrams.json";
 import nativeDiagrams from "../data/editorial-native-diagrams.json";
 const responsiveDiagrams = { ...graphDiagrams, ...nativeDiagrams };
@@ -107,6 +110,7 @@ $("img").each((_, element) => {
     item.parent().after($("<div class=\"editorial-narrow\"></div>").append(narrow));
   }
 });
+formatArticleTables($, Astro.url.pathname, tableTitles, caseDiagrams);
 const nodes = $.root().contents().toArray();
 ---
 
@@ -117,9 +121,9 @@ const nodes = $.root().contents().toArray();
   return el.is("[data-specification-workflow]") ? (
     <SpecificationReviewFlow />
   ) : el.is("[data-support-dx-diagram]") ? (
-    <SupportDxDiagram />
+    <SupportDxDiagram tableTitle={el.attr("data-table-caption")} />
   ) : el.is("[data-case-diagram]") && el.attr("data-case-diagram")!.startsWith("support-") ? (
-    <SupportDxDiagram id={el.attr("data-case-diagram")!} />
+    <SupportDxDiagram id={el.attr("data-case-diagram")!} tableTitle={el.attr("data-table-caption")} />
   ) : el.is("[data-case-diagram]") ? (
     <CaseDiagram id={el.attr("data-case-diagram")!} />
   ) : Block ? (

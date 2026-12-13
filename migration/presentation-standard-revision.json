@@ -5,7 +5,7 @@
     {
       "file": "docs/authoring-guide.md",
       "before_sha256": "57cffa6ec17d62558410592bd11152e40ac3c8b28f10e2e63fbc79c2b54a7cd4",
-      "after_sha256": "56ada4fe24c9732d8ce2d680a2a2f9131fe3080ea2233710fd01fb64420bc62f"
+      "after_sha256": "e2985d50537769dd1665474b2cbe6d3ef99979d7ec178dad3211f6a05d96ca38"
     },
     {
       "file": "docs/visual-editorial/design-standard.md",
@@ -290,7 +290,17 @@
     {
       "file": "src/components/MarkdownBody.astro",
       "before_sha256": "bfd565c0a387562ac2db0c5aa048c87413fd0c47cde20cb044b3929fe468dbaa",
-      "after_sha256": "e9d9cd7a297f0e103314772bb5a8e7a8871c834f2a33e18a029b7e41bd49fcbf"
+      "after_sha256": "9ff5f84ab4130776b54a6906d3119531b1b8f8c50815cb79cd743b1b1d4852e1"
+    },
+    {
+      "file": "src/components/SupportDxDiagram.astro",
+      "before_sha256": "aef9ec1b8dcd51759165f61d0fa3dc3dfaadd9f3f363cd50d1ac6caf44d2b1be",
+      "after_sha256": "03d3d43b96730936edf6593fe15f20ed71024a328dc09b7b12c04a9948df1e91"
+    },
+    {
+      "file": "src/content/career/overview.md",
+      "before_sha256": "1c2ea6ae645ba5f6b159363a323a9e1f22474f7a83ee4db826d5aeab05ef9213",
+      "after_sha256": "d670e6db42c087f29f93a9fc794cf02f3b87f262ce59089387b6d6ce0d7f8e33"
     },
     {
       "file": "src/content/cases/ai-technical-investigation.md",
@@ -341,6 +351,11 @@
       "file": "src/content/cases/asset-management-app-a-architecture/business-requirements.md",
       "before_sha256": "7d2f3ba645f48cca4a9863069278d886abd952515cf2690c98abd537661292fd",
       "after_sha256": "92fdbc76a649714267633ec67bf6267464eb180e08cd1693dd24c9e3b9e91ba4"
+    },
+    {
+      "file": "src/content/cases/asset-management-app-a-architecture/cashflow-and-input.md",
+      "before_sha256": "168b45f8a002cb27536aabda15b40caf4c58f2388902bdf483c2058f57faef20",
+      "after_sha256": "7f7a639c9e0467eb6de849281c2e443d059aed708edc207ee173b3e741e29198"
     },
     {
       "file": "src/content/cases/asset-management-app-a-architecture/market-data.md",
@@ -473,9 +488,24 @@
       "after_sha256": "b7d6571fd8989cacc53e49ae2238f8dbdbb1fac00e83083416e4ee76bcb9014c"
     },
     {
+      "file": "src/content/cases/three-ai-maintenance.md",
+      "before_sha256": "9f8304d4d10f882f42f3a62e69e1d466ffc5daa641b81c0d128993720e514f2f",
+      "after_sha256": "0105026fc8b12f1872afca806dcc436c1dbaab4557fc401a4f28c6f1c47daaa5"
+    },
+    {
+      "file": "src/content/cases/three-ai-maintenance/code-generation-and-unit-tests.md",
+      "before_sha256": "232ed8a1a33873f705473995edcbaf483e9fb0e4812c9ee29a2fc501291ee5ce",
+      "after_sha256": "4e1d5c0c22854ed8f43009adc5ed9160e063c00b90584d1a95a5e1a890ba0df4"
+    },
+    {
       "file": "src/content/cases/three-ai-maintenance/cryptography-and-failure-modes.md",
       "before_sha256": "b2500afd11bf71049a67a1290c0e51125d065e38f507de33195403b4867ea6a6",
       "after_sha256": "541ef4c07c24ab3c1dd9e85b88da5509251eca136287948f1aed4c536549a744"
+    },
+    {
+      "file": "src/content/cases/three-ai-maintenance/results-and-reflections.md",
+      "before_sha256": "89117c01650afb8735dc888b8ae7ec2180345a9c8bca08e87d6231f435af9cf9",
+      "after_sha256": "830b0d5928edd1226c2a5ed8d8098ecfb57ffd24ca72a95a7b1933eecb366ea9"
     },
     {
       "file": "src/content/essays/ai-investment-strategy.md",
@@ -535,7 +565,7 @@
     {
       "file": "src/data/case-diagrams.ts",
       "before_sha256": "bc94baca54718233d372d00efbbd866252eb163ef7e91dba6e70da226541712b",
-      "after_sha256": "4971c790b34a5dd8e45e02ed8298f6bc12f2b2e51bc0c0b1cb96a02231f8182e"
+      "after_sha256": "9ab212464045c3fffef51009b191235f2cea2599c724760edfc9e6899bb4e257"
     },
     {
       "file": "src/data/editorial-native-diagrams.json",
@@ -543,9 +573,24 @@
       "after_sha256": "7b073128e83f0cd17240aa8a447719b8326b345de46e88a3cb067ce9925141d8"
     },
     {
+      "file": "src/data/table-captions.json",
+      "before_sha256": null,
+      "after_sha256": "237fdc47a86b4bdc9d53494c45ebcda0ab67d6a59bf55e4211966aa7c73fdb20"
+    },
+    {
       "file": "src/data/visual-code-presentations.json",
       "before_sha256": "cfd0b3c101ddab32248d42f2f50d6c626dcb2b991423fc288af753ffcd4faf1d",
       "after_sha256": null
+    },
+    {
+      "file": "src/lib/navigation.ts",
+      "before_sha256": "484f32c99ecd8d499d436aee74ece7e28f3731fbde9c54093591acfee01248f4",
+      "after_sha256": "b4c0761c18a0dd5a6c27079387be968d76348c4c65ed8d0df0525b8e49d81c36"
+    },
+    {
+      "file": "src/lib/table-presentation.mjs",
+      "before_sha256": null,
+      "after_sha256": "662cda678b0b2f268d12787dd3830ea9a51a723aadca8e4077de2b0e9c99b547"
     },
     {
       "file": "src/lib/visual-code-presentations.mjs",
@@ -555,7 +600,17 @@
     {
       "file": "src/pages/[...id].astro",
       "before_sha256": "2dfef40ca31b3c3a7dac08bd118ccb51f18e24bbd0ad85ea317a32d873da86ca",
-      "after_sha256": "381934c309ecece2b086b5002e78d241e286fcb6aa47ec4ec2c2943b2cae0028"
+      "after_sha256": "a6a1ff641f649261e9bc8c98c2a48894c97344662969099652581c82a5d141c6"
+    },
+    {
+      "file": "src/styles/case-diagrams.css",
+      "before_sha256": "fa311007a9d62179e6092d7e148eb5e0f48d85280fcba3d6e33f2cd16569576c",
+      "after_sha256": "da0b5f1ad2ed55466bc2599cf077f7c3f418be538fa1dc26d366722516a2850c"
+    },
+    {
+      "file": "src/styles/global.css",
+      "before_sha256": "ece9cd0196ea8ab5c753f6a9ccc67071441e05dfb77b51f005cc2cd968355648",
+      "after_sha256": "967e5b2e82af2f9fb0e6bbf68bfa8cdff9b9dd0cda338ac30bb65d0c3e684371"
     }
   ]
 }

@@ -34,7 +34,7 @@ import {caseDiagrams} from '../src/data/case-diagrams.ts';
 
 test('maintenance flow places separate policy and specification approvals before implementation',()=>{
  const model=caseDiagrams['maintenance-delivery-flow'];
- assert.deepEqual(model.nodes.map(n=>n.id),['premise','policy','policyApproval','investigate','document','review','correct','approve','implement','test']);
+ assert.deepEqual(model.nodes.map(n=>n.id),['premise','policy','policyApproval','investigate','document','review','correct','approve','implement','test','externalEvaluation']);
  const incoming=id=>model.edges.filter(e=>e.to===id);
  assert.deepEqual(incoming('implement').map(e=>e.from),['approve']);
  assert.deepEqual(incoming('test').map(e=>e.from),['implement']);
@@ -42,5 +42,5 @@ test('maintenance flow places separate policy and specification approvals before
  assert(model.edges.some(e=>e.from==='policyApproval'&&e.to==='investigate'));
  assert(model.edges.some(e=>e.from==='correct'&&e.to==='review'));
  assert(!model.edges.some(e=>e.from==='review'&&e.to==='implement'));
- assert(!model.edges.some(e=>e.dashed));
+ assert.deepEqual(model.edges.filter(e=>e.dashed).map(e=>[e.from,e.to]),[['test','externalEvaluation']]);assert(model.nodes.find(n=>n.id==='implement').label.includes('UTコード'));assert(model.nodes.find(n=>n.id==='test').label.includes('結果評価'));assert(model.groups.find(g=>g.ids.includes('externalEvaluation')).title==='外部委託');
 });

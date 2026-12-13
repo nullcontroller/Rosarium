@@ -214,15 +214,29 @@ li code {
   background: var(--soft);
   padding: 0.1em 0.3em;
 }
-table {
-  display: block;
+/* Tables and figures share centered, content-sized presentation. */
+.table-scroll {
+  width: fit-content;
+  max-width: 100%;
   overflow-x: auto;
+  margin: 1.7rem auto;
+}
+table {
   border-collapse: collapse;
+  width: auto;
   max-width: 100%;
   font-size: var(--text-small);
   line-height: 1.7;
-  margin: 1.7rem 0;
+  margin: 0 auto;
 }
+caption {
+  caption-side: top;
+  text-align: center;
+  color: var(--ink);
+  font-weight: var(--weight-semibold);
+  padding: 0 0 .65rem;
+}
+td[data-numeric] { text-align: right; font-variant-numeric: tabular-nums; }
 th,
 td {
   padding: 0.7rem 0.85rem;
@@ -1095,8 +1109,8 @@ blockquote {
   color: var(--ink);
 }
 .pagination {
-  display: flex;
-  justify-content: space-between;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 2rem;
   margin-top: 3rem;
   border-top: 1px solid var(--line);
@@ -2618,5 +2632,7 @@ body:not(.reading-page) .career-case > :is(h2,h3,h4):not(.content-title),
 [data-book-contents] li { padding-block:.55rem; border-bottom:1px solid var(--line); }
 [data-book-contents] [aria-current="page"] { color:var(--ink); font-weight:var(--weight-semibold); }
 
-.pagination [data-reading-next] { flex: 1.25; }
+.pagination [data-reading-previous] { grid-column: 1; }
+.pagination [data-reading-next] { grid-column: 2; }
+.pagination > div { overflow-wrap: anywhere; }
 .pagination [data-reading-next] > p { color: var(--accent); font-weight: var(--weight-semibold); }

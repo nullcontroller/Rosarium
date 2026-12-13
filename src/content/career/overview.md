@@ -86,8 +86,8 @@ publication_date_basis: fallback
 <p class="career-domain">専門領域：保守設計・内製化</p>
 <h3 id="career-maintenance" class="content-title"><a href="/cases/three-ai-maintenance/">レガシーソフトウェアの保守・改修</a></h3>
 <dl>
-<dt>主要成果</dt><dd class="career-result"><strong>要件定義8人日。要件整理から単体テストまで内製し、外部委託不要。</strong></dd>
-<dt>担当内容</dt><dd>要件整理から設計・実装・単体テストまで内製し、外部委託を不要にしました。</dd>
+<dt>主要成果</dt><dd class="career-result"><strong>要件定義8人日。要件定義から単体テスト評価まで内製し、外部委託は評価工程のみ。</strong></dd>
+<dt>担当内容</dt><dd>複数AIを活用して実装コードとUTコードを作成し、人間がレビュー・承認・単体テスト評価を行いました。外部委託は評価工程のみに限定しました。</dd>
 <dt>評価条件・制約</dt><dd>8人日は要件定義の工数であり、プロジェクト全体の工数ではありません。</dd>
 </dl>
 </section>

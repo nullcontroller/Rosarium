@@ -1276,7 +1276,7 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
 },
   "maintenance-implementation-cycle": {
   "title": "関数ごとに、生成・レビュー・試験を進める",
-  "description": "問題があれば修正案を見直し、再確認してから次へ進みます。",
+  "description": "実装コードとUTコードを生成し、人間がレビュー・単体テスト実施・結果評価を担当した。",
   "nodes": [
     {
       "id": "whole",
@@ -1292,15 +1292,15 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
     },
     {
       "id": "generate",
-      "label": "修正案を生成",
+      "label": "実装・UTコード生成",
       "kind": "ai",
-      "description": "GitHub Copilotで関数単位の修正案を生成しました。承認済み仕様を前提に必要な異常系対応へ絞り、生成できたことだけで採用を決めませんでした。"
+      "description": "GitHub Copilotを活用し、関数単位で実装コードとUTコードを作成した。"
     },
     {
       "id": "review",
-      "label": "レビュー・試験",
+      "label": "レビュー・単体テスト評価",
       "kind": "human",
-      "description": "コードレビュー後は、変更した関数ごとに単体テストを実施した。"
+      "description": "人間がコードをレビューし、単体テストを実施して結果を評価した。"
     },
     {
       "id": "next",
@@ -1330,11 +1330,28 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
       "to": "next",
       "label": "関数ごとの確認を終える"
     }
+  ],
+  "groups": [
+    {
+      "title": "内製：GitHub Copilot",
+      "ids": [
+        "generate"
+      ]
+    },
+    {
+      "title": "内製：人間",
+      "ids": [
+        "whole",
+        "function",
+        "review",
+        "next"
+      ]
+    }
   ]
 },
   "maintenance-delivery-flow": {
-  "title": "方針承認と仕様承認を経て、実装・単体テストへ進む",
-  "description": "上司レビューによる設計方針の承認と、サブ審議による最終仕様の承認を区別します。現行仕様との照合と必要な仕様書修正を行い、仕様承認後に関数単位の実装へ進みます。",
+  "title": "要件定義から単体テスト評価まで内製し、評価工程を委託",
+  "description": "要件定義8人日。GPTで制約条件・要件・方針を検討し、GitHub Copilotでコード調査と実装・UTコード生成、Microsoft 365 CopilotでExcel仕様書作成を行った。人間が設計判断、レビュー、承認、単体テストの実施・結果評価を担い、外部委託は評価工程のみに限定した。",
   "nodes": [
     {
       "id": "premise",
@@ -1386,15 +1403,21 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
     },
     {
       "id": "implement",
-      "label": "関数単位のコード修正",
+      "label": "実装・UTコード生成",
       "kind": "ai",
-      "description": "第5章で仕様が承認された後、実装と単体テストへ移行した。\n全体像を共有した後、変更対象となる関数を一つずつGitHub Copilotへ提示し、修正案を生成させた。"
+      "description": "仕様承認後、GitHub Copilotを活用して実装コードとUTコードを作成した。"
     },
     {
       "id": "test",
-      "label": "コードレビュー・単体テスト",
+      "label": "単体テスト実施・結果評価",
       "kind": "human",
-      "description": "GitHub Copilotが生成したコードは、そのまま採用しなかった。\nコードレビュー後は、変更した関数ごとに単体テストを実施した。"
+      "description": "人間がコードをレビューし、単体テストの実施と結果の評価を完了した。"
+    },
+    {
+      "id": "externalEvaluation",
+      "label": "評価工程のみを外部委託",
+      "kind": "feedback",
+      "description": "外部委託先は評価工程のみを担当した。内製した単体テスト評価とは別の工程である。"
     }
   ],
   "edges": [
@@ -1447,6 +1470,50 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
       "from": "implement",
       "to": "test",
       "label": "変更した関数を確認"
+    },
+    {
+      "from": "test",
+      "to": "externalEvaluation",
+      "label": "委託範囲を限定",
+      "dashed": true
+    }
+  ],
+  "groups": [
+    {
+      "title": "内製：GPT",
+      "ids": [
+        "premise",
+        "policy"
+      ]
+    },
+    {
+      "title": "内製：GitHub Copilot",
+      "ids": [
+        "investigate",
+        "implement"
+      ]
+    },
+    {
+      "title": "内製：Microsoft 365 Copilot",
+      "ids": [
+        "document",
+        "correct"
+      ]
+    },
+    {
+      "title": "内製：人間",
+      "ids": [
+        "policyApproval",
+        "review",
+        "approve",
+        "test"
+      ]
+    },
+    {
+      "title": "外部委託",
+      "ids": [
+        "externalEvaluation"
+      ]
     }
   ]
 },
@@ -2245,8 +2312,8 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
   ]
 },
   "three-ai-maintenance": {
-  "title": "3つのAIを使い、仕様承認後に実装する",
-  "description": "GPTによる制約条件・要件案の整理、GitHub Copilotによるコード調査、Microsoft 365 CopilotによるExcel仕様書化を組み合わせます。組織による仕様承認を経て、コード修正と単体テストへ進みます。",
+  "title": "要件定義から単体テスト評価まで内製し、評価工程を委託",
+  "description": "要件定義8人日。GPTで制約条件・要件・方針を検討し、GitHub Copilotでコード調査と実装・UTコード生成、Microsoft 365 CopilotでExcel仕様書作成を行った。人間が設計判断、レビュー、承認、単体テストの実施・結果評価を担い、外部委託は評価工程のみに限定した。",
   "nodes": [
     {
       "id": "premise",
@@ -2286,9 +2353,21 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
     },
     {
       "id": "implement",
-      "label": "コード修正・単体テスト",
+      "label": "実装・UTコード生成",
+      "kind": "ai",
+      "description": "仕様承認後、GitHub Copilotを活用して実装コードとUTコードを作成した。"
+    },
+    {
+      "id": "test",
+      "label": "単体テスト実施・結果評価",
       "kind": "human",
-      "description": "第5章で仕様が承認された後、実装と単体テストへ移行した。\nコードレビュー後は、変更した関数ごとに単体テストを実施した。"
+      "description": "人間がコードをレビューし、単体テストの実施と結果の評価を完了した。"
+    },
+    {
+      "id": "externalEvaluation",
+      "label": "評価工程のみを外部委託",
+      "kind": "feedback",
+      "description": "外部委託先は評価工程のみを担当した。内製した単体テスト評価とは別の工程である。"
     }
   ],
   "edges": [
@@ -2321,6 +2400,53 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
       "from": "approve",
       "to": "implement",
       "label": "仕様承認後に実装・試験"
+    },
+    {
+      "from": "implement",
+      "to": "test",
+      "label": "人間が生成コードを確認"
+    },
+    {
+      "from": "test",
+      "to": "externalEvaluation",
+      "label": "委託範囲を限定",
+      "dashed": true
+    }
+  ],
+  "groups": [
+    {
+      "title": "内製：GPT",
+      "ids": [
+        "premise"
+      ]
+    },
+    {
+      "title": "内製：GitHub Copilot",
+      "ids": [
+        "code",
+        "implement"
+      ]
+    },
+    {
+      "title": "内製：Microsoft 365 Copilot",
+      "ids": [
+        "excel"
+      ]
+    },
+    {
+      "title": "内製：人間",
+      "ids": [
+        "policyApproval",
+        "review",
+        "approve",
+        "test"
+      ]
+    },
+    {
+      "title": "外部委託",
+      "ids": [
+        "externalEvaluation"
+      ]
     }
   ]
 },

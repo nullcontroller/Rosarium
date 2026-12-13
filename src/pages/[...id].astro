@@ -210,13 +210,11 @@ const bookNavigation = series.length
       class="pagination"
       aria-label={series.length ? "前後の章" : "AI理論の前後ページ"}
     >
-      {previous ? (
-        <div>
+      {previous && (
+        <div data-reading-previous>
           <p>{isSerial ? "前回" : "前の章"}</p>
           <ContentLink entry={previous} heading="p" />
         </div>
-      ) : (
-        <span />
       )}
       {next && (
         <div data-reading-next>

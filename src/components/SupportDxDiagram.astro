@@ -1,8 +1,9 @@
 ---
+import { isTableQuantity } from "../lib/table-presentation.mjs";
 import { caseDiagrams } from "../data/case-diagrams";
 import "../styles/case-diagrams.css";
-interface Props { id?: string; }
-const { id = "support-overview" } = Astro.props;
+interface Props { id?: string; tableTitle?: string; }
+const { id = "support-overview", tableTitle } = Astro.props;
 const model = caseDiagrams[id];
 const explanation = model?.explanation;
 if (!explanation) throw new Error(`Unknown support explanation: ${id}`);
@@ -14,14 +15,15 @@ const oldAnchors: Record<string, string> = { customer: "customer", search: "rag"
 
 <figure class="case-diagram support-explanation" id={prefix} data-explanation-id={id}
   aria-labelledby={`${prefix}-title`}>
-  <figcaption id={`${prefix}-title`}>{model.title}</figcaption>
+  {explanation.format !== "table" && <figcaption id={`${prefix}-title`}>{model.title}</figcaption>}
   <p class="support-purpose">{model.description}</p>
   {explanation.format === "table" && (
-    <table class="support-table" aria-labelledby={`${prefix}-title`}>
+    <div class="table-scroll" tabindex="0" role="region" aria-label={tableTitle || model.title}><table class="support-table" aria-labelledby={`${prefix}-title`}>
+      <caption id={`${prefix}-title`}>{tableTitle || model.title}</caption>
       <thead><tr>{explanation.columns!.map(column => <th scope="col">{column}</th>)}</tr></thead>
       <tbody>{explanation.records!.map(record => <tr>{record.map((cell, index) => index === 0 ?
-        <th scope="row">{cell}</th> : <td><span class="support-cell-label" aria-hidden="true">{explanation.columns![index]}</span>{cell}</td>)}</tr>)}</tbody>
-    </table>
+        <th scope="row">{cell}</th> : <td data-numeric={isTableQuantity(cell) ? "true" : undefined}><span class="support-cell-label" aria-hidden="true">{explanation.columns![index]}</span>{cell}</td>)}</tr>)}</tbody>
+    </table></div>
   )}
   {explanation.panels && (
     <div class:list={["support-panels", explanation.format === "comparison" && "support-comparison", explanation.format === "flow" && "support-flow"]}>
