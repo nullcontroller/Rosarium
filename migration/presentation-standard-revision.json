@@ -180,12 +180,12 @@
     {
       "file": "public/diagrams/expression/maintenance-scope-narrow-dark.svg",
       "before_sha256": null,
-      "after_sha256": "18eb7dd7a03902a6953e17faebaad962d611c37a211f726e1d91cb65f8fe72b9"
+      "after_sha256": "05f856923d1da8aa43b00585e618661c2251f0564ae540c6dc0a1dab671a6a41"
     },
     {
       "file": "public/diagrams/expression/maintenance-scope-narrow-light.svg",
       "before_sha256": null,
-      "after_sha256": "006de33e45a31d862e4043a34b1df202c7edbdca0cc6a5d1f2aa073195df201c"
+      "after_sha256": "5a45b31b893eaf20e011fe6227263e824b7b3140663310b27349dc5cd61d9921"
     },
     {
       "file": "public/diagrams/expression/maintenance-scope-wide-dark.svg",
@@ -425,7 +425,7 @@
     {
       "file": "scripts/generate-expression-views.mjs",
       "before_sha256": null,
-      "after_sha256": "dd54826ab0041bcfe4a2d2eac7b2293cd62be4a866ee8a2a4785deb567c1d2e8"
+      "after_sha256": "299c8a464f796c705a3015d99f793f738a80f8add5fb57d746eafc2b01a0cb07"
     },
     {
       "file": "scripts/generate-legacy-analysis-views.mjs",
