@@ -1,3 +1,4 @@
+import {compatibilityFor} from "../src/data/compatibility-urls.mjs";
 import YAML from "yaml";
 import fs from "node:fs";
 import path from "node:path";
@@ -16,6 +17,12 @@ for (const name of ["zenn", "wiki"]) {
     fs.readFileSync("migration/" + name + "-migration-manifest.yaml", "utf8"),
   );
   for (const e of manifest.entries) {
+    if (!fs.existsSync(e.destination_file)) {
+      const id = e.destination_file.replace(/^src\/content\//, "").replace(/\.md$/, "");
+      assert(compatibilityFor(id), "Removed import needs an explicit merged destination: " + id);
+      assert(fs.existsSync(path.join(root, id, "index.html")), "Missing compatibility page: " + id);
+      continue; // The generated redirect and target fragment are checked below and by generateCompatibility.
+    }
     const original = fs.readFileSync(e.destination_file, "utf8");
     const metadata = YAML.parse(original.match(/^---\r?\n([\s\S]*?)\r?\n---/)[1]);
     if (metadata.status === "draft" || metadata.public === false) continue;
