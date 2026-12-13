@@ -31,14 +31,14 @@ for(const theme of ['light','dark']){
    const entries=['要素の役割','処理の呼出し','現行仕様との対応'];entries.forEach((v,i)=>text(bx+18,by+62+i*32,'？ '+v,bw-28,16,c.ink,'start'));
    text(W/2,narrow?286:221,['問い合わせに答えにくい','変更の影響範囲を判断しにくい'],W-24,16);
   }else if(key==='before-after'){
-   H=narrow?386:242;const w=narrow?296:300;const panels=[['分析前',['全体の所在が見えない','役割や呼出しを追えない','変更判断の材料が不足']],['分析後：確認した範囲',['構造と役割を整理','操作と処理を対応付け','仕様を判断材料へ利用']]];
+   H=narrow?386:242;const w=narrow?296:300;const panels=[['分析前',['全体の所在が見えない','役割や呼出しを追えない','変更判断の材料が不足']],['分析後：確認した範囲',['構造と役割を整理','ユースケースと処理を対応付け','仕様を判断材料へ利用']]];
    panels.forEach(([label,lines],i)=>{const x=narrow?12:12+i*316,y=narrow?12+i*182:12;rect(x,y,w,166,i?c.soft:c.raised,!i);text(x+w/2,y+28,label,w-20);lines.forEach((line,j)=>text(x+14,y+65+j*30,line,w-24,16,c.ink,'start'));});
    if(!narrow)text(W/2,214,'全経路の解明・不明点ゼロを意味しない',W-24,14,c.muted);
   }else if(key==='top-down'){
    H=310;const labels=['システム全体','主要な構成要素','クラス・ファイル','関数・詳細処理'];labels.forEach((label,i)=>{const inset=12+i*(narrow?16:42),y=12+i*65;rect(inset,y,W-2*inset,282-i*65,i%2?c.soft:c.raised);text(W/2,y+31,label,W-2*inset-16);});
   }else if(key==='use-case'){
    H=320;const left=narrow?12:18,w=narrow?132:176,gap=narrow?32:34;
-   box(left,12,w,54,'利用者の操作',c.soft);box(left+w+gap,12,w,54,'処理結果',c.soft);
+   box(left,12,w,54,'ユースケース',c.soft);box(left+w+gap,12,w,54,'処理結果',c.soft);
    const by=105;rect(12,by,W-24,H-by-18,c.bg);text(W/2,by+25,'内部構造（模式）',W-32,14,c.muted);
    const a={x:28,y:by+48,w:narrow?110:172,h:72},b={x:narrow?182:424,y:by+48,w:narrow?110:172,h:72};
    box(a.x,a.y,a.w,a.h,'関連クラス',c.soft);box(b.x,b.y,b.w,b.h,'対象の関数',c.soft);path(`M${left+w/2} 67V${a.y-5}`);path(`M${a.x+a.w+2} ${a.y+36}H${b.x-5}`);path(`M${b.x+b.w/2} ${b.y-3}V82H${left+w+gap+w/2}V70`);
@@ -46,7 +46,7 @@ for(const theme of ['light','dark']){
    box(28,by+146,W-56,48,'別の構成要素（強調した経路の対象外）',c.raised,true);
   }else if(key==='two-views'){
    H=narrow?382:268;const pw=narrow?296:300;
-   for(let i=0;i<2;i++){const x=narrow?12:12+i*316,y=narrow?12+i*174:12;rect(x,y,pw,158,i?c.soft:c.raised);text(x+pw/2,y+28,i?'動的な振る舞い':'静的な構造',pw-16);if(!i){box(x+12,y+48,110,68,'クラス・ファイル');box(x+174,y+48,110,68,'役割・依存関係');path(`M${x+124} ${y+82}H${x+169}`);}else{text(x+pw/2,y+66,['操作 → 呼出し','条件分岐 → 結果'],pw-24,16);}}
+   for(let i=0;i<2;i++){const x=narrow?12:12+i*316,y=narrow?12+i*174:12;rect(x,y,pw,158,i?c.soft:c.raised);text(x+pw/2,y+28,i?'ユースケース分析':'構造分析',pw-16);if(!i){box(x+12,y+48,110,68,'クラス・ファイル');box(x+174,y+48,110,68,'役割・依存関係');path(`M${x+124} ${y+82}H${x+169}`);}else{text(x+pw/2,y+66,['操作 → 呼出し','条件分岐 → 結果'],pw-24,16);}}
    text(W/2,narrow?373:216,'同じ対象を照合して、仕様として整理する',W-24,14,c.muted);
   }else if(key==='specification'){
    H=narrow?340:284;const w=narrow?88:184,gap=narrow?16:24,xs=[12,12+w+gap,12+2*(w+gap)];
@@ -55,7 +55,7 @@ for(const theme of ['light','dark']){
    path(`M${W/2} 127V105`,true);
   }else if(key==='change-decision'){
    H=narrow?390:292;const w=narrow?132:180,ax=narrow?12:16,bx=narrow?176:440;
-   box(ax,16,w,62,'構造と役割',c.raised);box(bx,16,w,62,'操作と処理',c.raised);box((W-160)/2,112,160,66,'明文化した仕様',c.soft);path(`M${ax+w/2} 80V96H${W/2}V108`);path(`M${bx+w/2} 80V96H${W/2}V108`);
+   box(ax,16,w,62,'構造と役割',c.raised);box(bx,16,w,62,'ユースケースと処理',c.raised);box((W-160)/2,112,160,66,'明文化した仕様',c.soft);path(`M${ax+w/2} 80V96H${W/2}V108`);path(`M${bx+w/2} 80V96H${W/2}V108`);
    box((W-240)/2,210,240,58,'人間による変更方針の判断',c.soft);path(`M${W/2} 180V206`);
    if(narrow)text(W/2,310,['確認済み：半日足らずで方針決定','期待：次の調査・判断へ再利用'],W-24,14);else{text(168,287,'確認済み：半日足らずで方針決定',300,14);text(487,287,'期待：後の調査へ再利用',285,14);}
   }

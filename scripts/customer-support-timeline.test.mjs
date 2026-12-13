@@ -1,3 +1,4 @@
+import {beforeStaticRevision} from './static-revision-fixture.mjs';
 import {beforeSystemDepth} from './system-depth-fixture.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -8,7 +9,7 @@ import {timelineRevision,timelineHash} from './timeline-revision-fixture.mjs';
 import {compatibilityFor} from '../src/data/compatibility-urls.mjs';
 import {caseDiagrams} from '../src/data/case-diagrams.ts';
 const root='src/content/cases/customer-support-ai-dx';
-const read=file=>fs.readFileSync(file,'utf8').replaceAll('\r\n','\n');
+const read=file=>beforeStaticRevision(file,fs.existsSync(file)?fs.readFileSync(file,'utf8').replaceAll('\r\n','\n'):'');
 const meta=s=>YAML.parse(s.match(/^---\n([\s\S]*?)\n---/)[1]);
 const body=s=>s.replace(/^---\n[\s\S]*?\n---\n/,'').replace(/<a id="[^"]+" aria-hidden="true"><\/a>/g,'');
 const chapters=['executive-summary','why-ai','responsibility-boundary','customer-experience','human-handoff','poc-evaluation','poc-effect-evaluation','stopping-conditions','poc-metadata-improvement','knowledge-design','design-principles'];

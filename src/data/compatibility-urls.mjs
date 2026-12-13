@@ -1,5 +1,11 @@
 export const compatibilityUrls = [
   {
+    from: "/cases/system-understanding/qa-case-study-revisited/",
+    to: "/cases/system-understanding/qa-operations/#明文化した仕様の活用",
+    disposition: "統合",
+    fragments: {},
+  },
+  {
     from: "/cases/asset-management-app-a-architecture/architecture/",
     to: "/cases/asset-management-app-a-architecture/business-requirements/#投資判断のために何を実現したいか",
     disposition: "簡素化",

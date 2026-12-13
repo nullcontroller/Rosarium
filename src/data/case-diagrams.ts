@@ -1451,12 +1451,12 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
   ]
 },
   "legacy-ui-internals": {
-    title: "UIから処理と結果をつないで調べる",
-    description: "操作、呼出し、内部処理、結果の関係を復元します。",
+    title: "ユースケースごとの内部処理を分析する",
+    description: "ユースケースを起点に、関連する構成要素、呼出し、条件分岐、処理結果を確認します。",
     nodes: [
       {
         id: "ui",
-        label: "UI操作",
+        label: "ユースケース",
         kind: "human",
         description:
           "利用者が画面で行う操作と、表示される内容を確認しました。内部のクラス名だけでは利用者の質問に答えにくいため、画面から見た動作を調査の起点にしました。",
@@ -2154,11 +2154,11 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
   },
   "system-understanding": {
   "title": "全体から詳細へ分析し、確認した仕様を統合する",
-  "description": "全体構造を俯瞰し、詳細部分とユースケースの分析を進めます。生成AIによる説明を人間がコード・動作と照合し、現行仕様として明文化して変更判断の材料へまとめます。",
+  "description": "構造分析で全体から詳細へ役割を把握し、ユースケース分析で内部の振る舞いを追います。生成AIによる説明を人間がコード・動作と照合し、現行仕様として明文化して変更判断の材料へまとめます。",
   "nodes": [
     {
       "id": "overview",
-      "label": "全体構造を俯瞰",
+      "label": "構造分析：全体を俯瞰",
       "kind": "human",
       "description": "フォルダ・ファイル・クラスの役割を整理し、どこから調べるかを決める地図を作りました。名前から得た仮説は、実コードで確かめました。"
     },
@@ -2170,7 +2170,7 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
     },
     {
       "id": "usecase",
-      "label": "操作から処理を追う",
+      "label": "ユースケース分析",
       "kind": "human",
       "description": "ユースケースを起点に、UI操作、呼出し、条件分岐、処理結果の対応を確認しました。起動方法による差分と共通処理も分けました。"
     },

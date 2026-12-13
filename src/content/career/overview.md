@@ -5,7 +5,7 @@ summary: "立林裕太朗の専門性、技術的バックグラウンド、代�
 layer: career
 status: stable
 created_at: "2026-09-22"
-last_updated: "2026-12-10"
+last_updated: "2026-12-13"
 source:
   type: repository
   url: https://github.com/nullcontroller/Rosarium/blob/master/src/content/career/overview.md
@@ -86,7 +86,7 @@ publication_date_basis: fallback
 <p class="career-domain">専門領域：保守設計・内製化</p>
 <h3 id="career-maintenance" class="content-title"><a href="/cases/three-ai-maintenance/">レガシーソフトウェアの保守・改修</a></h3>
 <dl>
-<dt>主要成果</dt><dd class="career-result"><strong>開発期間約7割短縮。</strong></dd>
+<dt>主要成果</dt><dd class="career-result"><strong>要件定義8人日。要件整理から単体テストまで内製し、外部委託不要。</strong></dd>
 <dt>担当内容</dt><dd>要件整理から設計・実装・単体テストまで内製し、外部委託を不要にしました。</dd>
 <dt>評価条件・制約</dt><dd>当初想定期間との比較です。AI単独の効果ではありません。</dd>
 </dl>

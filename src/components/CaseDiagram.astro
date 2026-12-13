@@ -1,6 +1,5 @@
 ---
 import { caseDiagrams } from "../data/case-diagrams";
-import DiagramOperationGuide from "./DiagramOperationGuide.astro";
 import { layoutFlow } from "../lib/flow-layout.mjs";
 import { visualLabelTokens } from "../lib/visual-labels.mjs";
 import "../styles/case-diagrams.css";
@@ -11,12 +10,11 @@ const { id } = Astro.props;
 const model = caseDiagrams[id];
 if (!model) throw new Error(`Unknown case diagram: ${id}`);
 const prefix = `case-${id}`;
-const compactInteractive =
+const compactLayout =
   id === "system-understanding" ||
   id === "three-ai-maintenance" ||
   id.startsWith("legacy-") ||
   id.startsWith("maintenance-");
-const showDetails = true;
 const kinds = {
   human: "人間",
   ai: "AI支援",
@@ -65,7 +63,7 @@ const layouts = ["mobile", "desktop"].map((name) => {
   const rows = (model.rows || []).flatMap((row) =>
     mobile && row.length > 2 ? [row.slice(0, 2), row.slice(2)] : [row],
   );
-  const vertical = mobile || (!compactInteractive && rows.length > 5);
+  const vertical = mobile || (!compactLayout && rows.length > 5);
   const height = mobile ? 72 : 84;
   const width = 140;
   const positions = new Map<
@@ -98,7 +96,7 @@ const layouts = ["mobile", "desktop"].map((name) => {
           : 28 + r * 160,
         y: vertical
           ? 18 + r * (mobile ? 124 : 144)
-          : (compactInteractive ? 32 : 30) + c * (compactInteractive ? 144 : 124),
+          : (compactLayout ? 32 : 30) + c * (compactLayout ? 144 : 124),
         w: mobile && row.length === 1 ? 140 : width,
         h: height,
       }),
@@ -116,14 +114,14 @@ const layouts = ["mobile", "desktop"].map((name) => {
       if (b.y === a.y) return `M${a.x + a.w} ${a.y + a.h / 2}H${b.x}`;
       return `M${a.x} ${a.y + a.h / 2}H6V${b.y + b.h / 2}H${b.x}`;
     }
-    if (compactInteractive && b.x === a.x && b.y > a.y) {
+    if (compactLayout && b.x === a.x && b.y > a.y) {
       return `M${a.x + a.w / 2} ${a.y + a.h}V${b.y}`;
     }
     if (b.x > a.x) {
       const mid = (a.x + a.w + b.x) / 2;
       return `M${a.x + a.w} ${a.y + a.h / 2}H${mid}V${b.y + b.h / 2}H${b.x}`;
     }
-    if (compactInteractive)
+    if (compactLayout)
       return `M${a.x + a.w / 2} ${a.y}V8H${b.x + b.w / 2}V${b.y}`;
     return `M${a.x + a.w / 2} ${a.y + a.h}V390H${b.x + b.w / 2}V${b.y + b.h}`;
   };
@@ -136,7 +134,7 @@ const layouts = ["mobile", "desktop"].map((name) => {
     positions,
     canvasWidth,
     canvasHeight:
-      compactInteractive && !model.messages
+      compactLayout && !model.messages
         ? Math.max(...[...positions.values()].map((p) => p.y + p.h)) + 12
         : canvasHeight,
     edgeLabels: undefined as
@@ -150,20 +148,17 @@ const preferVerticalLayout = layouts.some(layout => !layout.mobile && layout.can
 <figure
   class="case-diagram"
   id={prefix}
-  data-case-flow={showDetails ? "" : undefined}
-  data-compact-interactive={compactInteractive ? "" : undefined}
   data-structured-flow={model.layouts ? "" : undefined}
   data-wide-flow={preferVerticalLayout ? "" : undefined}
 >
   <figcaption>{model.title}</figcaption>
-  <DiagramOperationGuide />
   {model.intro && <p class="case-diagram-help">{model.intro}</p>}
   {layouts.map((layout) => (
     <svg
       style={`--diagram-display-width: ${layout.canvasWidth}px`}
       class={`case-layout-${layout.name}`}
       viewBox={`0 0 ${layout.canvasWidth} ${layout.canvasHeight}`}
-      role="group"
+      role="img"
       aria-labelledby={`${prefix}-${layout.name}-title ${prefix}-${layout.name}-desc`}
     >
       <title id={`${prefix}-${layout.name}-title`}>{model.title}</title>
@@ -196,33 +191,14 @@ const preferVerticalLayout = layouts.some(layout => !layout.mobile && layout.can
                   y1="70"
                   y2={layout.canvasHeight - 10}
                 />
-                <a
-                  href={
-                    showDetails ? `#${prefix}-detail-${node.id}` : undefined
-                  }
+                <g
                   data-node={node.id}
                   data-kind={node.kind}
-                  aria-label={
-                    showDetails ? `${node.label}の役割を読む` : node.label
-                  }
+                  aria-label={node.label}
                 >
                   <rect x={x - 36} y="8" width="72" height="60" rx="7" />
-                  <text
-                    class="case-action-mark"
-                    x={x + 24}
-                    y="24"
-                    aria-hidden="true"
-                  >
-                    ＋
-                  </text>
-                  <text
-                    class="case-selected-mark"
-                    x={x + 24}
-                    y="24"
-                    aria-hidden="true"
-                  >
-                    ✓
-                  </text>
+
+
                   <text class="case-node-label" text-anchor="middle">
                     {wrap(node.label, 4).map((s, i) => (
                       <tspan x={x} y={29 + i * 18}>
@@ -230,7 +206,7 @@ const preferVerticalLayout = layouts.some(layout => !layout.mobile && layout.can
                       </tspan>
                     ))}
                   </text>
-                </a>
+                </g>
               </g>
             );
           })}
@@ -326,15 +302,10 @@ const preferVerticalLayout = layouts.some(layout => !layout.mobile && layout.can
             );
             const group = model.groups?.find((g) => g.ids.includes(node.id));
             return (
-              <a
-                href={showDetails ? `#${prefix}-detail-${node.id}` : undefined}
+              <g
                 data-node={node.id}
                 data-kind={node.kind}
-                aria-label={
-                  showDetails
-                    ? `${node.diagramLabel || node.label}：${kinds[node.kind]}。説明を読む`
-                    : `${node.diagramLabel || node.label}：${kinds[node.kind]}`
-                }
+                aria-label={`${node.diagramLabel || node.label}：${kinds[node.kind]}`}
               >
                 <rect
                   x={p.x}
@@ -367,27 +338,9 @@ const preferVerticalLayout = layouts.some(layout => !layout.mobile && layout.can
                 >
                   {wrap(group?.title || kinds[node.kind], Math.max(3, Math.floor((p.w - 8) / 14))).map((line, i, lines) => <tspan x={p.x + p.w / 2} y={p.y + p.h - 12 - (lines.length - 1 - i) * 18}>{line}</tspan>)}
                 </text>
-                {showDetails && (
-                  <text
-                    class="case-action-mark"
-                    x={p.x + p.w - 5}
-                    y={p.y + 9}
-                    text-anchor="end"
-                    aria-hidden="true"
-                  >
-                    ＋
-                  </text>
-                )}
-                <text
-                  class="case-selected-mark"
-                  x={p.x + p.w - 5}
-                  y={p.y + 9}
-                  text-anchor="end"
-                  aria-hidden="true"
-                >
-                  ✓
-                </text>
-              </a>
+
+
+              </g>
             );
           })}
         </>
@@ -395,31 +348,5 @@ const preferVerticalLayout = layouts.some(layout => !layout.mobile && layout.can
     </svg>
   ))}
   {model.edges?.length && <p class="case-diagram-help">実線矢印：主処理・情報の受渡し／破線矢印：参照・補助。交差部の隙間は非接続を示します。</p>}
-  {showDetails && (
-    <>
-      <div class="case-diagram-details" aria-label="各工程の説明">
-        <section data-diagram-empty>
-          <h3>詳しい説明</h3>
-          <p>気になる項目を選ぶと、その役割や判断理由を確認できます。</p>
-        </section>
-        {model.nodes.map((node) => (
-          <section id={`${prefix}-detail-${node.id}`} data-detail={node.id}>
-            <h3>{node.label}</h3>
-            <p>{node.description}</p>
-          </section>
-        ))}
-      </div>
-      <p
-        class="case-diagram-announcement"
-        role="status"
-        aria-live="polite"
-        aria-atomic="true"
-      ></p>
-    </>
-  )}
+  <p class="case-diagram-help">{model.description}</p>
 </figure>
-<script>
-  import { enhanceCaseDiagrams } from "../lib/interactive-diagrams";
-  enhanceCaseDiagrams();
-  document.addEventListener("astro:page-load", enhanceCaseDiagrams);
-</script>

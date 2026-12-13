@@ -1,3 +1,4 @@
+import {beforeStaticRevision} from './static-revision-fixture.mjs';
 import {beforeCustomerRevision} from './customer-revision-fixture.mjs';
 import {beforeDesignRevision,readBeforeDesignRevision} from './design-revision-fixture.mjs';
 import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';import {execFileSync} from 'node:child_process';import YAML from 'yaml';
@@ -5,7 +6,7 @@ import {restoration,verifyLegacyRestoration,splitSource,beforeFactualCorrection}
 const read=p=>fs.readFileSync(p,'utf8').replaceAll('\r\n','\n');
 test('all seven Zenn chapters match exactly after reversing only documented image and heading syntax changes',()=>{
  assert.equal(restoration.entries.length,7);
- for(const record of restoration.entries){const source=read(record.file);verifyLegacyRestoration(record.file,source);assert.equal(YAML.parse(splitSource(source).frontmatter).title,record.title);assert.throws(()=>verifyLegacyRestoration(record.file,source+'unapproved text'));}
+ for(const record of restoration.entries){const source=beforeStaticRevision(record.file,read(record.file));verifyLegacyRestoration(record.file,source);assert.equal(YAML.parse(splitSource(source).frontmatter).title,record.title);assert.throws(()=>verifyLegacyRestoration(record.file,source+'unapproved text'));}
 });
 test('restoration preserves every other metadata field, all eleven diagrams and all unrelated manuscripts',()=>{
  let count=0;

@@ -237,7 +237,7 @@ const caseStudyEntries: CaseStudy[] = [
     challenge:
       "仕様書だけでは内部仕様を追えず、知識が長期担当者に依存していた。",
     designSummary:
-      "全体構造から詳細へ分析し、ユースケースに沿ってコード・UI・実動作を照合して現行仕様を明文化した。",
+      "構造分析とユースケース分析で、構成要素・内部処理・実動作を照合し、現行仕様を明文化した。",
     result:
       "問い合わせ対応、仕様確認、変更判断に再利用できる状態へ変えた。",
     chapters: [
@@ -260,7 +260,7 @@ const caseStudyEntries: CaseStudy[] = [
       "暗号方式の変更に伴い、暗号APIとレジストリの異常系、後続処理への影響、責務範囲を整理する必要があった。",
     designSummary:
       "GPTで制約条件と要件案を整理し、GitHub Copilotでコードを調査、Microsoft 365 CopilotでExcel仕様書化した。人間がレビューし、仕様承認後に実装した。",
-    result: "要件整理から単体テストまで内製し、外部委託を不要にした。当初想定の開発期間と比べ約7割短縮。",
+    result: "要件定義を8人日で実施し、要件整理から単体テストまで内製して外部委託を不要にした。8人日は要件定義の工数。",
     chapters: [
       "cases/three-ai-maintenance/cryptography-and-failure-modes",
       "cases/three-ai-maintenance/structuring-failure-handling",

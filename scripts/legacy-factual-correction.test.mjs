@@ -1,6 +1,7 @@
+import {beforeStaticRevision} from './static-revision-fixture.mjs';
 import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';import {execFileSync} from 'node:child_process';
 import {caseDiagrams} from '../src/data/case-diagrams.ts';import {factualCorrection,digest,splitSource,approvedFactualModel,beforeFactualCorrection} from './legacy-restoration-fixture.mjs';
-const read=p=>fs.readFileSync(p,'utf8').replaceAll('\r\n','\n');
+const read=p=>beforeStaticRevision(p,fs.readFileSync(p,'utf8').replaceAll('\r\n','\n'));
 test('the seven approved Zenn chapters and their metadata remain byte-identical to the reviewed restoration',()=>{
  const paths=execFileSync('git',['ls-tree','-r','--name-only',factualCorrection.baseline,'--','src/content/cases/three-ai-maintenance'],{encoding:'utf8'}).trim().split('\n');assert.equal(paths.length,7);
  for(const p of paths)assert.equal(read(p),execFileSync('git',['show',factualCorrection.baseline+':'+p],{encoding:'utf8'}).replaceAll('\r\n','\n'),p);

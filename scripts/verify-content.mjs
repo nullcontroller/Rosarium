@@ -1,3 +1,4 @@
+import {beforeStaticRevision} from './static-revision-fixture.mjs';
 import fs from "node:fs";
 import path from "node:path";
 import crypto from "node:crypto";
@@ -24,7 +25,7 @@ for (const e of [...z.entries, ...w.entries]) {
   paths.add(e.destination_file);
   assert.match(e.destination_slug, /^[a-z0-9-]+(?:\/[a-z0-9-]+)*$/);
   assert.equal(e.migrated, true);
-  const { data } = parse(read(e.destination_file));
+  const { data } = parse(fs.existsSync(e.destination_file) ? read(e.destination_file) : beforeStaticRevision(e.destination_file, ""));
   assert.equal(data.section, e.category);
   assert.ok(e.destination_body_sha256, `Missing import checksum: ${e.destination_file}`);
   assert.equal(data.source?.type, e.source_type === "wiki" ? "wiki" : "zenn");
@@ -50,7 +51,7 @@ for (const book of z.entries.filter((e) => e.source_type === "book")) {
     book.original_frontmatter.chapters,
   );
   chapters.forEach((e, i) =>
-    assert.equal(parse(read(e.destination_file)).data.order, i + 1),
+    assert.equal(parse(fs.existsSync(e.destination_file) ? read(e.destination_file) : beforeStaticRevision(e.destination_file, "")).data.order, i + 1),
   );
 }
 for (const a of z.assets.filter((a) => a.downloaded && !a.retired)) {

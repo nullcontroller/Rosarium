@@ -1,0 +1,181 @@
+{
+  "baseline": "84c657665bd3be96ee159956b55b79abd78ce59c",
+  "entries": [
+    {
+      "file": "docs/authoring-guide.md",
+      "before_sha256": "df8a694e434ee88c6a45923dd7151592dc5596b96ff23ad4692a47483d7dcef3",
+      "after_sha256": "ff9c146f8d86b32c8087c919ff7950e645945810d1774a01cf418cf9cb24b25d"
+    },
+    {
+      "file": "public/diagrams/legacy-analysis/before-after-narrow-dark.svg",
+      "before_sha256": "675378980a89229b34d9bd1024ef34de876e5985fc12de8cad50841f4322d1e7",
+      "after_sha256": "072a4d032b35092a45bbecb7c35ab4e3e2b0b70e3f81ea375ce17a8a9204724f"
+    },
+    {
+      "file": "public/diagrams/legacy-analysis/before-after-narrow-light.svg",
+      "before_sha256": "3f98675bf621e5dee62359d6df402dba99521f344c0f6d4981f85d83dac268fb",
+      "after_sha256": "d695b73b76dd1d21df80e639bdf6c0836cabfbdee79a286fb40be7df03e99faa"
+    },
+    {
+      "file": "public/diagrams/legacy-analysis/before-after-wide-dark.svg",
+      "before_sha256": "e1563dce42a2d67ff7c23ed7b74fc69ff2a4416fe07af7e1b429e1284367c9d0",
+      "after_sha256": "41f4cd02c9d330e6e13e7ef9635f3e9838e9f4f637f7c70583c32e03b6f4def3"
+    },
+    {
+      "file": "public/diagrams/legacy-analysis/before-after-wide-light.svg",
+      "before_sha256": "8acf0922ff4b8d89cf5096d389ddc62b45c5e13546f9f81cd9b70e70b255bc69",
+      "after_sha256": "6f15d799273fa80f5d69e8f3768d3a8b5b82170233f6b1b173f8207dd408684c"
+    },
+    {
+      "file": "public/diagrams/legacy-analysis/change-decision-narrow-dark.svg",
+      "before_sha256": "e0b71d012fb314844a4cf093538c329a982c09dfe36da8dbe6b1a07287f32a10",
+      "after_sha256": "aadba4072efd1ddb1e5bbdb8b99f46f1d6a0acd1ad0fa7973ce98eb56bb2a364"
+    },
+    {
+      "file": "public/diagrams/legacy-analysis/change-decision-narrow-light.svg",
+      "before_sha256": "7fd5adbc598dddb24437eafaaec65d9aeb4d249949ad4afbfe4fada9bd9a15fd",
+      "after_sha256": "a55f7e5d042bd993eafd56ee63dacc8f07fbca7ae84185fd018c1391dcad09b7"
+    },
+    {
+      "file": "public/diagrams/legacy-analysis/change-decision-wide-dark.svg",
+      "before_sha256": "e55f026c9b0f40905fd2086cc55c6b878e7b9a3f3cd25db0dd1c2d4a14338963",
+      "after_sha256": "41a0f4969e095e56b0d8d1ded1971527914c0e4bb2351d7d2d51ce35596ac6cc"
+    },
+    {
+      "file": "public/diagrams/legacy-analysis/change-decision-wide-light.svg",
+      "before_sha256": "882a36673bf6f4b7237f95a8e459eb4f5398a0bf8cefb9cd1304de67eb40073a",
+      "after_sha256": "2891b71f4d36a03e83b73de38b37216c40d35ca4146c3b180575ac57f6c094be"
+    },
+    {
+      "file": "public/diagrams/legacy-analysis/two-views-narrow-dark.svg",
+      "before_sha256": "83caad93817879bb3d46632ba5ef586b122e948bfd6ce7b30fd6e69e5bcd6abf",
+      "after_sha256": "2d3329ffc2147987728140967cb05b32ff694a520158b2160b1c2b495b93ae2b"
+    },
+    {
+      "file": "public/diagrams/legacy-analysis/two-views-narrow-light.svg",
+      "before_sha256": "12b113272f6c4f9957e1c091dedabb910db18353c9f9d942df6637f0296f5f85",
+      "after_sha256": "480a744bf4bc4f2b61b0370957b695204ce776744e429efa492c30777a981c6f"
+    },
+    {
+      "file": "public/diagrams/legacy-analysis/two-views-wide-dark.svg",
+      "before_sha256": "5f94e6e87439df938182db2d63d70ef7c37d3feca084d74ae78fa235ed0d4b76",
+      "after_sha256": "84d3d5d360422e24a27108dd34eaee7d6aab9006ec3caba75be59cc9fc17e538"
+    },
+    {
+      "file": "public/diagrams/legacy-analysis/two-views-wide-light.svg",
+      "before_sha256": "b5f985f01ca5c338f74947e277f2a9dc5893ed2ea7f414a9e8073db3f952d6c8",
+      "after_sha256": "6c19ff01b6d216a041e40ee8934719d571eb0d609b35fd261b2215d403b68424"
+    },
+    {
+      "file": "public/diagrams/legacy-analysis/use-case-narrow-dark.svg",
+      "before_sha256": "37f734161f69337175de50b8304305992c5d0a2d39d844118ea7cd0bd10b4fb7",
+      "after_sha256": "85c7159e2f119e1df1e039f4fd1562d2e76fa7bf9cc1c5b334ddd78fbd582d10"
+    },
+    {
+      "file": "public/diagrams/legacy-analysis/use-case-narrow-light.svg",
+      "before_sha256": "55a9307865f1b2223645a5079e79d7af9b275863d0ce6e4a7ddb03236bf7074e",
+      "after_sha256": "aa3e69b54f054881aa69900cee687fb81cd5ff439dd5a4b042e21d822885d740"
+    },
+    {
+      "file": "public/diagrams/legacy-analysis/use-case-wide-dark.svg",
+      "before_sha256": "b46dff845adbb8397345d2d288e3483fa31a498a7d24628c8ef46c293ea7447a",
+      "after_sha256": "520dabd3a60b2171349bde1fbd885a019a68b46228ee9a2a9c7bd0ddecb4aafc"
+    },
+    {
+      "file": "public/diagrams/legacy-analysis/use-case-wide-light.svg",
+      "before_sha256": "dfbbd382ca6adc61314f86e2605d64bd20ce53a0a459c22519ae0aa7834f1dc5",
+      "after_sha256": "e9189fa5be24239397a67490646ecfdc2a539a693a11f3db4c0f45e54f6f419e"
+    },
+    {
+      "file": "scripts/generate-legacy-analysis-views.mjs",
+      "before_sha256": "0654fb9f633b891dfa319c731e097dcda4e34b7a4daf4c0dbba921895de6ff08",
+      "after_sha256": "fb511cf44ad8935aabc7c0e2a9f9ad6d652f5bc11c9c6f73d5e2095d957faa1a"
+    },
+    {
+      "file": "src/components/DiagramOperationGuide.astro",
+      "before_sha256": "16c68bc500e6cf8975671a44bca86dca2ff2cafc48627123baee7fc6e3027f8d",
+      "after_sha256": null
+    },
+    {
+      "file": "src/components/InteractiveCaseDiagram.astro",
+      "before_sha256": "75298b06773fc3f80ab17a90b584b55c5745b61f14e31721dcc6fe96a30444e1",
+      "after_sha256": null
+    },
+    {
+      "file": "src/components/InteractiveSupportDxDiagram.astro",
+      "before_sha256": "f48b05df9388004913f34179de58f18ee6a37c929eeeafcd0e22a4d56dda8198",
+      "after_sha256": null
+    },
+    {
+      "file": "src/components/MarkdownBody.astro",
+      "before_sha256": "dc15aabd178e32c18863d3e0355eddfde0a20e6bf08da05d52f3a09061af2571",
+      "after_sha256": "bfd565c0a387562ac2db0c5aa048c87413fd0c47cde20cb044b3929fe468dbaa"
+    },
+    {
+      "file": "src/content/career/overview.md",
+      "before_sha256": "587b6aa0219e48d78afe0ada9422fbb4f1ae5d493fac20222fa7b8fe78e14cc7",
+      "after_sha256": "ca8e345ae11e69f288c9abac4d9c896e956423c2078c425107183c773fa09368"
+    },
+    {
+      "file": "src/content/cases/system-understanding.md",
+      "before_sha256": "31ef7fbc76087c022104bda264f0a1b4eb2d7d837bdc81184767dc79416f16b1",
+      "after_sha256": "9a20e6d0cc92196f228ade497d4c8eb20a530c41defe5d12ed565140dc37a195"
+    },
+    {
+      "file": "src/content/cases/system-understanding/connecting-ui-and-internals.md",
+      "before_sha256": "7d4a66aa6272af96e2fc50eb5bea84102ad89f2568fb1e9abbac2d3ddffa7d83",
+      "after_sha256": "65177fe90ae43c4566a4aa1f564c60b6f49509fc5914a7e0a2221afe14c5b9d4"
+    },
+    {
+      "file": "src/content/cases/system-understanding/qa-case-study-revisited.md",
+      "before_sha256": "9f99e7f9a855794d93d4e15e9d8a2bf7ddd1c59252d9a038a60d2a31af16e137",
+      "after_sha256": null
+    },
+    {
+      "file": "src/content/cases/system-understanding/qa-operations.md",
+      "before_sha256": "3539990b4bad8c06eaaf619d64f3a368d0fc0e96cb5a815ba8023bf5d46fb9e4",
+      "after_sha256": "799efcd27a557bba2316ace6dfc42605efb60f286957c2db35d7421dd311ade9"
+    },
+    {
+      "file": "src/content/cases/three-ai-maintenance.md",
+      "before_sha256": "f9a1819ad7fda17fb2c5f9f351337d821faa91570f1bd956c5926cd81f14e9f2",
+      "after_sha256": "099f12bcda33e7f49a73e37bac8735365011601e12c520da51b83825e99f5e04"
+    },
+    {
+      "file": "src/content/cases/three-ai-maintenance/results-and-reflections.md",
+      "before_sha256": "a94bbf07dd86b21bb22e28c8cadb4f2ab1e1657dec880dae61971f8fd91cc3b8",
+      "after_sha256": "78011ac8d8aa11eb8e3cef5e8aa9627ba985ed58366f95aef9a647fd6bd6b8d5"
+    },
+    {
+      "file": "src/data/case-diagrams.ts",
+      "before_sha256": "48a623d91a204ff14cc5ab2aad2b9dc18acd2cbdc4ce1ceb00baca876badb698",
+      "after_sha256": "e5ef9e4bb14b17e66f82f5e5c7685c90f8cdcedb477baca69e0fe89640aeff93"
+    },
+    {
+      "file": "src/data/compatibility-urls.mjs",
+      "before_sha256": "c119c32024824db46be29544b65ecfce79cdd6e9deddc6965503e9d141ca434c",
+      "after_sha256": "4ac3b00ef031fac2c2d3c96f64142eed627c76f201721bb142e9d6741b1a91fd"
+    },
+    {
+      "file": "src/lib/interactive-diagrams.ts",
+      "before_sha256": "bf3c177b7376570fc62da2c7ef2e87b76272ae9b4af2e46084333426e80d3df7",
+      "after_sha256": null
+    },
+    {
+      "file": "src/lib/navigation.ts",
+      "before_sha256": "278fea9c2dee2fc1f4cb0357735cc097709fbd580c4f52e5efaa37846dc4e49a",
+      "after_sha256": "b8010602e217ba4a9472cf37565ffaad4731d2dd13489ad2cfcb0e1f3a825f84"
+    },
+    {
+      "file": "src/styles/case-diagrams.css",
+      "before_sha256": "0d23e397580791353907e694979d47ad697c400695e1268884e4ba1445668a33",
+      "after_sha256": "3406060cca822f4341fbef32e6b991b189851ca39f3525fd6e56a0ec01c500a7"
+    }
+  ],
+  "author_corrections": [
+    "全図解のクリック説明廃止",
+    "第7章をユースケース分析へ統一",
+    "第12章を最終章へ統合",
+    "要件定義8人日・内製化・外部委託不要へ成果訂正（Zenn保持の限定例外）"
+  ]
+}
