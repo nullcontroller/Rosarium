@@ -1,5 +1,5 @@
 ---
-title: 文書から節へ構造を変えるRAGデータ移行の設計
+title: "第3章　既存データを新しいシステムへ移行する"
 summary: 切替2か月前にマニュアルを節へ分けて事前移行し、製品担当者とCS担当者が確認します。その間の改訂を切替直前に追加する移行計画を考えます。
 layer: publication
 publication_format: book
@@ -7,18 +7,16 @@ kind: case
 section: cases
 status: published
 public: true
-last_updated: "2026-11-25"
+last_updated: "2026-12-13"
 published_at: "2026-11-25"
 entry_points: [ai, dx]
 primaryCategory: system-transformation
 tags: [仮想設計, データ移行, RAG, 受入れ]
 created_at: "2026-11-23"
 series: design-studies
-series_title: 実務から広げるシステム設計ケーススタディ
-order: 4
+series_title: 顧客サポートDXの発展設計 ― 業務分析からシステム運用まで
+order: 3
 ---
-
-実務経験をもとに、追加の条件を設定して検討した仮想設計ケーススタディです。
 
 <a id="このテーマを考えた理由" aria-hidden="true"></a>
 <a id="設計課題" aria-hidden="true"></a>
@@ -30,7 +28,7 @@ order: 4
 
 確認している間も、現行システムではマニュアルが改訂されます。最初に移したデータのまま切り替えれば、その更新が抜けます。そこで、2か月前に大部分を事前移行し、切替直前に更新分を追加する計画にします。
 
-RAGは文書を検索してAIの回答根拠にする方式です。移す際は本文を節へ分け、製品・版・利用環境を対応付けます。
+移す際は本文を節へ分け、製品・版・利用環境を対応付けます。
 
 この後追いの処理が差分移行です。文書のコピーだけでなく、人の確認にかかる時間も計画へ含めます。
 
@@ -139,4 +137,4 @@ AIが候補を作れても、製品担当者のレビューとCSの事前利用�
 
 移行は、文書のコピーが終われば完了する仕事ではありません。節への変換を先に進め、人の確認時間を確保し、その間の改訂も取り込みます。データの対応、検索結果、CSの業務継続を確認してから、切替を判断します。
 
-起点となる[実務Bookの有人引継ぎ](/cases/customer-support-ai-dx/human-handoff/)と、変換処理を扱う[大量登録バッチ](/cases/design-studies/metadata-batch/)も参照できます。
+[第2章](/cases/design-studies/rag-security/)の公開範囲に加え、移行では本文・属性・版の対応を確認します。[第4章](/cases/design-studies/qualification-testing/)で、回答・停止・有人引継ぎと性能の評価条件を整理します。

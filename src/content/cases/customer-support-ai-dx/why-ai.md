@@ -1,12 +1,12 @@
 ---
-summary: "検索高速化では変わらない全件有人の業務構造を捉え、顧客の自己解決と専門対応への集中という価値からAI適用を考える。"
+summary: "月400時間の問い合わせ対応を、どの範囲で顧客の自己解決へ移すか。業務量と対応の違いから要求を整理し、AI以外の選択肢も含めて方式を検討します。"
 layer: publication
 title: "02. 業務要求と方式選定"
 kind: case
 section: cases
 status: published
 created_at: "2026-09-28"
-last_updated: "2026-11-27"
+last_updated: "2026-12-13"
 entry_points: [ai, dx]
 primaryCategory: business-transformation
 secondaryCategories: []
@@ -20,8 +20,9 @@ series_title: 生成AI / RAGによる顧客サポートDX
 order: 2
 ---
 
-**検索を速くするだけでなく、定型問い合わせを顧客の自己解決へ移す方式を採用しました。**
-担当者が行っていた追加確認と根拠選択を機能へ分解し、資料を正式な回答に使うかの判断へ、人間の力を集中させます。
+担当者が資料を探す時間だけを短くしても、すべての問い合わせに人が入る業務は変わりません。そこで、追加確認と資料の選択をシステムへ分担し、定型問い合わせを顧客が自分で解決できる方式を選びました。個別の判断が必要な対応には人間を残します。
+
+<a id="summary-検索高速化では変わらない全件有人の業務構造を捉え顧客の自己解決と専門対応への集中という価値からai適用を考えるlayer-publicationtitle-02-業務要求と方式選定kind-casesection-casesstatus-publishedcreated_at-2026-09-28last_updated-2026-11-27entry_points-ai-dxprimarycategory-business-transformationsecondarycategories-tags-applied-ai-dx-業務設計-顧客価値published_at-2026-09-28sourcetype-repositoryurl-httpsgithubcomnullcontrollerrosariumseries-customer-support-ai-dxseries_title-生成ai--ragによる顧客サポートdxorder-2" aria-hidden="true"></a>
 
 ## 現行業務と与えられた要求
 
@@ -118,10 +119,9 @@ order: 2
 一方、生成AIの内部知識だけで製品固有の回答を確定することはできません。
 回答根拠は、既存の製品仕様書、FAQ、確認済みの障害情報から取得する必要があります。
 
-そこでRAGを組み合わせます。ルールや選択式フォームでも解決できる範囲は残します。対話方式の採用が妥当かは、同じ問い合わせ条件で、情報取得の正確さ、離脱、保守負荷を比較して判断する必要があります。
+そこで、検索した製品文書を根拠として生成AIに回答させる方式、RAGを組み合わせます。ルールや選択式フォームでも解決できる範囲は残します。対話方式の採用が妥当かは、同じ問い合わせ条件で、情報取得の正確さ、離脱、保守負荷を比較して判断する必要があります。
 
 生成AIとRAGは目的ではなく、業務変化を実現するために選ぶ手段です。
 AIを使わなくても安全かつ十分に価値を出せる処理は、明示的なルールや人間の担当範囲へ割り当てます。
-この順序は、RosariumのAI適用判断と同じです。
 
 次章では、この比較を「AIに任せる処理」「QAシステムが条件に従って判定する処理」「人間が責任を持つ判断」へ分解します。

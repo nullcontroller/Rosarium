@@ -11,7 +11,7 @@ const root = process.argv[2] ?? 'dist';
 const removed = execFileSync('git', ['diff', '--diff-filter=D', '--name-only', '4ccaf28^', '4ccaf28', '--', 'src/content'], { encoding: 'utf8' }).trim().split('\n');
 assert.equal(removed.length, 93);
 const sourceFiles = fs.readdirSync('src/content', { recursive: true }).filter(file => file.endsWith('.md'));
-assert.equal(sourceFiles.length, 84);
+assert.equal(sourceFiles.length, 83);
 const read = file => fs.readFileSync(path.join(root, file), 'utf8');
 const sitemap = load(read('sitemap.xml'), { xml: true });
 const rss = load(read('rss.xml'), { xml: true });
@@ -45,4 +45,4 @@ for (const id of ['', 'cases', 'projects', 'essays', 'career', 'about', 'garden-
   assert.equal($('a[href="/reference/"],a[href^="/reference/glossary"],[data-reference-search]').length, 0, id);
 }
 assert(fs.existsSync(path.join(root, '404.html')));
-console.log('Renewal contract: 84 sources including seven author-approved restored identities; other 86 of the 93 checkpoint removals absent from HTML, feeds and search; shared 404 and portfolio destinations retained.');
+console.log('Renewal contract: 83 sources including six retained author-approved restored identities; other 87 of the 93 checkpoint removals absent from HTML, feeds and search; shared 404 and portfolio destinations retained.');

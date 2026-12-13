@@ -1,12 +1,12 @@
 ---
-summary: "問い合わせの性質を分け、対話と根拠検索はAIへ、資料の適用可否や回答候補の採否は人間へ残す初期の責任分担を整理します。"
+summary: "定型の案内は自動回答し、個別判断や調査は人間へ残す構想です。新しいQAシステム、既存の製品情報システム、AIと担当者の役割を分けます。"
 layer: publication
 title: 03. 何をAIに任せ、何を人間に残したか
 kind: case
 section: cases
 status: published
 created_at: "2026-09-28"
-last_updated: "2026-11-24"
+last_updated: "2026-12-13"
 entry_points: [ai, dx]
 primaryCategory: business-transformation
 secondaryCategories: [system-transformation]
@@ -20,13 +20,15 @@ series_title: 生成AI / RAGによる顧客サポートDX
 order: 3
 ---
 
-**定型問い合わせはAIで自動回答し、専門判断・個別調査は人間が担当する。** この分担を初期要件とし、顧客向けWeb QAを新規開発する構想を立てます。
+顧客が手順を知りたい場合と、その手順を自分の業務へ適用してよいか判断したい場合では、必要な対応が異なります。定型の案内は自動回答し、個別判断・調査は人間が担うよう、顧客が直接質問できるWeb QAを新規開発する構想を立てました。
 
 初期構想には、自動回答できない問い合わせを担当者へ引き継ぐ方針があります。ただし、方針を決めることと、システムが正しく振り分けられることは別です。初期システムの判定不足は[第07章](/cases/customer-support-ai-dx/poc-effect-evaluation/)で評価します。
 
+<a id="summary-問い合わせの性質を分け対話と根拠検索はaiへ資料の適用可否や回答候補の採否は人間へ残す初期の責任分担を整理しますlayer-publicationtitle-03-何をaiに任せ何を人間に残したかkind-casesection-casesstatus-publishedcreated_at-2026-09-28last_updated-2026-11-24entry_points-ai-dxprimarycategory-business-transformationsecondarycategories-system-transformationtags-applied-ai-hitl-責任境界-業務設計published_at-2026-09-28sourcetype-repositoryurl-httpsgithubcomnullcontrollerrosariumseries-customer-support-ai-dxseries_title-生成ai--ragによる顧客サポートdxorder-3" aria-hidden="true"></a>
+
 ## システムの全体構成
 
-顧客がWeb QAへ問い合わせ、生成AIが不足情報を追加質問します。ベクトル検索で関連文書を取得し、その文書を根拠にRAGで回答を生成します。定型問い合わせは自動回答し、自動回答できない場合は収集した情報とともに担当者へ引き継ぐ構想です。
+顧客がWeb QAへ問い合わせ、生成AIが不足情報を追加質問します。質問と意味の近い文書を探すベクトル検索を使い、取得した製品文書を根拠として回答を生成します。定型問い合わせは自動回答し、自動回答できない場合は収集した情報とともに担当者へ引き継ぐ構想です。
 
 ## システム要件と機能分担
 
@@ -78,7 +80,7 @@ order: 3
 
 全件をAIへ任せる方式では、人間が担うべき専門判断まで自動回答の対象になります。一方、すべての回答を人間が作成・承認する方式では、定型問い合わせを顧客自身で解決できる業務へ移せません。
 
-初期構想では、定型回答を自動化しつつ、専門判断と個別調査は人間へ残す分担を選びます。責任分担の一般的な考え方はAIと人間の責任境界で整理しています。
+初期構想では、定型回答を自動化しつつ、専門判断と個別調査は人間へ残す分担を選びます。
 
 ## 委任レベルを変える
 

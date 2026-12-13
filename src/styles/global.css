@@ -12,7 +12,7 @@
   font-display: swap;
   src: url("/fonts/noto-serif-jp-600.woff2") format("woff2");
 }
-/* Rose, petal and gold tones share one palette across portfolio and reading pages. */
+/* Brand tokens. */
 :root {
   --font-body: "Noto Sans JP", "Yu Gothic", "Hiragino Kaku Gothic ProN", sans-serif;
   --font-heading: "Noto Serif JP", "Yu Mincho", "Hiragino Mincho ProN", serif;
@@ -326,6 +326,7 @@ blockquote {
 @media (prefers-reduced-motion:reduce) { .theme-switch::before,.theme-switch svg { transition:none; } }
 .theme-switch:focus-visible { outline-color:var(--brand-gold); }
 .header-actions .global-search-field { height:2.75rem; }
+.global-search-field input::placeholder { color:var(--muted); opacity:1; }
 .header-actions .global-search-field input { height:100%; padding-block:0; line-height:var(--leading-ui); }
 .global-search {
   position: relative;
@@ -704,6 +705,7 @@ blockquote {
   height: 1.25rem;
 }
 .icon-section {
+  color: inherit;
   width: 2.45rem;
   height: 2.45rem;
 }
@@ -2613,7 +2615,7 @@ body .shell.global-frame { --left-rail-width:clamp(18.75rem,20vw,20rem); display
 .header-primary a { position:relative; }
 .header-primary a[data-nav-divider]::before { content:""; position:absolute; inset-inline-start:0; top:50%; height:1rem; border-inline-start:1px solid var(--brand-line); transform:translateY(-50%); pointer-events:none; }
 
-/* Shared text roles; content and navigation labels are unchanged. */
+/* Shared text roles. */
 strong, b, th { font-weight: var(--weight-semibold); }
 h3, h4 { font-family: var(--font-body); font-weight: var(--weight-semibold); }
 small, .meta, .document-footer, .site-footer, figcaption, .figure-note { font-size: var(--text-caption); }

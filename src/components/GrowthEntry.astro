@@ -3,6 +3,7 @@ import { getCollection, getEntry } from "astro:content";
 import { activeEntry, publicEntry, publishedEntry, url } from "../lib/site";
 import type { RecentGrowthItem } from "../data/recent-growth";
 import {
+  recentGrowth,
   recentGrowthDateLabel,
   recentGrowthLabels,
   growthChangeTargets,
@@ -15,12 +16,19 @@ import { newPublications } from "../lib/new-publications.mjs";
 interface Props { entry: RecentGrowthItem; compact?: boolean; }
 const { entry, compact = false } = Astro.props;
 const cases = new Set<string>();
-const articleLinks = newPublications(entry.date, (await getCollection("pages")).filter(content => activeEntry(content) && publicEntry(content)))
+const historyPages = await getCollection("pages");
+const historyPageById = new Map(historyPages.map(content => [content.id, content]));
+const articleLinks = newPublications(entry.date, historyPages.filter(content => activeEntry(content) && publicEntry(content)))
   .map(content => ({ href: url(content.id), title: content.data.title }));
 for (const id of new Set(entry.changes.flatMap(growthChangeTargets))) {
   const content = id.startsWith("career/")
     ? await getEntry("career", id.slice("career/".length))
-    : await getEntry("pages", id);
+    : historyPageById.get(id);
+  if (!content && entry.date < recentGrowth[0].date) {
+    // Formal past events survive content removal; only current publications receive links.
+    if (id.startsWith("cases/")) cases.add(id);
+    continue;
+  }
   if (!content || !publishedEntry(content)) throw new Error("History target is not published: " + id);
   if ("kind" in content.data && (content.data.kind === "case" || content.data.layer === "case" || content.data.section === "cases")) cases.add(id);
 }

@@ -141,8 +141,8 @@ assert.equal(
   1,
   "Legacy lifecycle essay has a DX entry point; AI case links remain discovery paths",
 );
-assert.equal(aiAndDx.length, 43, "Author-selected two standalone essays remain public; four rejected originals are removed");
-assert.equal(files.length, 84, "Renewal sources plus the author-selected latest asset DX requirements chapter");
+assert.equal(aiAndDx.length, 42, "Author-selected two standalone essays remain public; four rejected originals are removed");
+assert.equal(files.length, 83, "Renewal sources plus the author-selected latest asset DX requirements chapter");
 const bookPages = files.filter(file => file.includes("essays/ai-investment-strategy"));
 assert.equal(bookPages.length, 14);
 for (const file of bookPages) { const {data} = parse(file); assert.equal(data.status, "published"); assert.equal(data.public, true); assert.equal(data.publication_format, "book"); assert.equal(data.series, "ai-investment-strategy"); }

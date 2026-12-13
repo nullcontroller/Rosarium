@@ -1,0 +1,3 @@
+import fs from 'node:fs';import assert from 'node:assert/strict';import{execFileSync}from'node:child_process';import{createHash}from'node:crypto';
+export const customerRevision=JSON.parse(fs.readFileSync(new URL('../migration/customer-support-recruiting.json',import.meta.url),'utf8'));const hash=s=>createHash('sha256').update(s).digest('hex');
+export function beforeCustomerRevision(file,source){const record=customerRevision.entries.find(e=>e.file===file);if(!record)return source;assert.equal(hash(source),record.after_sha256,file+': approved customer-support draft changed');const previous=execFileSync('git',['show',customerRevision.baseline+':'+file],{encoding:'utf8'}).replaceAll('\r\n','\n');assert.equal(hash(previous),record.before_sha256);return previous;}

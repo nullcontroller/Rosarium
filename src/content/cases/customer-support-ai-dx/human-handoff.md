@@ -1,12 +1,12 @@
 ---
-summary: "会話履歴、機種、環境、エラー、確認済み事項、検索結果、参照文書を失わず、AIから人間へ対応を継続する設計を示す。"
+summary: "顧客へ同じ説明を求め直さず、担当者が未解決事項から調査を続けるための引継ぎを設計します。必要な情報、受付確認、担当者の判断を分けます。"
 layer: publication
 title: "05. 有人対応への引継ぎと責務分担"
 kind: case
 section: cases
 status: published
 created_at: "2026-09-28"
-last_updated: "2026-11-27"
+last_updated: "2026-12-13"
 entry_points: [ai, dx]
 primaryCategory: business-transformation
 secondaryCategories: []
@@ -20,7 +20,9 @@ series_title: 生成AI / RAGによる顧客サポートDX
 order: 5
 ---
 
-初期構想では、自動回答できない問い合わせを人間へ引き継ぎ、収集した情報から対応を続ける経路を設けます。本章は引継ぎ時に必要な情報と担当者の役割を示します。振り分け判定そのものの評価と強化は第07・09章で扱います。
+AIとの対話が終わった後、顧客が担当者へ同じ説明をやり直すのでは、業務の負担が残ります。初期構想では、確認済みの情報と未解決事項を渡し、担当者が調査を続けられる経路を設計します。引継ぎの情報と担当者の役割を本章で、振り分け判定の評価と強化を第07・09章で扱います。
+
+<a id="summary-会話履歴機種環境エラー確認済み事項検索結果参照文書を失わずaiから人間へ対応を継続する設計を示すlayer-publicationtitle-05-有人対応への引継ぎと責務分担kind-casesection-casesstatus-publishedcreated_at-2026-09-28last_updated-2026-11-27entry_points-ai-dxprimarycategory-business-transformationsecondarycategories-tags-hitl-human-handoff-ux-workflowpublished_at-2026-09-28sourcetype-repositoryurl-httpsgithubcomnullcontrollerrosariumseries-customer-support-ai-dxseries_title-生成ai--ragによる顧客サポートdxorder-5" aria-hidden="true"></a>
 
 ## 一次調査を引き継ぎ、専門対応へつなぐ
 
@@ -42,7 +44,7 @@ AIが回答できないときに有人窓口を案内するだけでは、顧客
 
 ## 引継ぎ情報と対応の再開位置
 
-引継ぎ内容を会話ログの添付にせず、担当者が次の判断を始められる構造へします。
+引継ぎ内容は、会話ログを添付するだけでなく、担当者が次に何を確認すべきか分かる形にします。
 
 引継ぎ情報はAIが作る要約だけでは成立しません。
 機種ID、文書ID、版、停止理由のような構造化項目はシステムが保持し、要約はそれらを読む補助として生成します。

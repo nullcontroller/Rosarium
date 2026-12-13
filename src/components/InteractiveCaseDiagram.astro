@@ -62,7 +62,7 @@ const layouts = ["mobile", "desktop"].map((name) => {
     mobile && row.length > 2 ? [row.slice(0, 2), row.slice(2)] : [row],
   );
   const vertical = mobile || (!compactInteractive && rows.length > 5);
-  const height = mobile ? 88 : 108;
+  const height = mobile ? 72 : 84;
   const width = 140;
   const positions = new Map<
     string,
@@ -74,9 +74,9 @@ const layouts = ["mobile", "desktop"].map((name) => {
       ? 620
       : Math.max(620, rows.length * 160 + 28);
   const canvasHeight = model.messages
-    ? 100 + model.messages.length * (mobile ? 96 : 68)
+    ? 100 + model.messages.length * (mobile ? 72 : 52)
     : vertical
-      ? rows.length * (mobile ? 124 : 144) + 18
+      ? rows.length * (mobile ? 104 : 112) + 18
       : 400;
   rows.forEach((row, r) =>
     row.forEach((node, c) =>
@@ -136,7 +136,7 @@ const layouts = ["mobile", "desktop"].map((name) => {
         ? Math.max(...[...positions.values()].map((p) => p.y + p.h)) + 12
         : canvasHeight,
     edgeLabels: undefined as
-      Record<string, { path: string; x?: number; y?: number; bridges?: {x: number; y: number}[] }> | undefined,
+      Record<string, { path: string; x?: number; y?: number; bridges?: {x: number; y: number}[]; labelBudget?: number }> | undefined,
     path,
   };
 });
@@ -156,6 +156,7 @@ const preferVerticalLayout = layouts.some(layout => !layout.mobile && layout.can
   {model.intro && <p class="case-diagram-help">{model.intro}</p>}
   {layouts.map((layout) => (
     <svg
+      style={`--diagram-display-width: ${layout.canvasWidth}px`}
       class={`case-layout-${layout.name}`}
       viewBox={`0 0 ${layout.canvasWidth} ${layout.canvasHeight}`}
       role="group"
@@ -236,7 +237,7 @@ const preferVerticalLayout = layouts.some(layout => !layout.mobile && layout.can
                 40 + (a * (layout.canvasWidth - 80)) / (model.nodes.length - 1),
               x2 =
                 40 + (b * (layout.canvasWidth - 80)) / (model.nodes.length - 1);
-            const y = 100 + index * (layout.mobile ? 96 : 68);
+            const y = 100 + index * (layout.mobile ? 72 : 52);
             return (
               <g>
                 <path
@@ -295,7 +296,7 @@ const preferVerticalLayout = layouts.some(layout => !layout.mobile && layout.can
                         layout.mobile
                           ? edge.mobileLabel || edge.label
                           : edge.label,
-                        layout.mobile ? 6 : 12,
+                        placement && 'labelBudget' in placement ? placement.labelBudget ?? (layout.mobile ? 5 : 12) : (layout.mobile ? 5 : 12),
                       ).map((s, i) => (
                         <tspan
                           x={labelX}
@@ -349,7 +350,7 @@ const preferVerticalLayout = layouts.some(layout => !layout.mobile && layout.can
                 )}
                 <text class="case-node-label" text-anchor="middle">
                   {lines.map((s, i) => (
-                    <tspan x={p.x + p.w / 2} y={p.y + 26 + i * 18}>
+                    <tspan x={p.x + p.w / 2} y={p.y + 20 + i * 18}>
                       {s}
                     </tspan>
                   ))}

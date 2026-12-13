@@ -1,3 +1,4 @@
+import {beforeDesignRevision} from './design-revision-fixture.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -10,12 +11,12 @@ const read=p=>fs.readFileSync(p,'utf8').replaceAll('\r\n','\n');
 const parse=raw=>{const m=raw.match(/^---\n([\s\S]*?)\n---\n/);return {data:YAML.parse(m[1]),body:raw.slice(m[0].length)};};
 const moduleFrom=async raw=>import('data:text/javascript;base64,'+Buffer.from(ts.transpileModule(raw,{compilerOptions:{module:ts.ModuleKind.ESNext}}).outputText).toString('base64'));
 test('restore precisely the approved cover and six original virtual cases, preserving every body byte and original metadata',()=>{
- assert.equal(designStudies.length,6);assert.equal(designStudyIds.length,7);assert.equal(new Set(designStudyIds).size,7);
+ assert.equal(designStudies.length,5);assert.equal(designStudyIds.length,6);assert.equal(new Set(designStudyIds).size,6);
  const order=[designStudyCoverId,...designStudies.map(s=>s.id)];
  for(const [i,id] of order.entries()){
-  const file=`src/content/${id}.md`,old=parse(git('show',`${designStudyRestorationSource}:${file}`)),current=parse(read(file));
+  const file=`src/content/${id}.md`,old=parse(git('show',`${designStudyRestorationSource}:${file}`)),current=parse(beforeDesignRevision(file,read(file)));
   assert.equal(current.body,old.body,id);
-  assert.equal(current.data.publication_format,'book');assert.equal(current.data.series,'design-studies');assert.equal(current.data.order,i);
+  assert.equal(current.data.publication_format,'book');assert.equal(current.data.series,'design-studies');assert.equal(parse(read(file)).data.order,i);
   assert.equal(current.data.created_at,i===0?'2026-11-25':'2026-11-23');
   const {created_at,series,series_title,order,publication_format,...retained}=current.data;
   const {publication_format:oldFormat,...original}=old.data;
@@ -25,10 +26,10 @@ test('restore precisely the approved cover and six original virtual cases, prese
 });
 test('six restored interactive models retain their original nodes, connections, labels and descriptions',async()=>{
  const file='src/data/design-study-diagrams.ts',raw=read(file);
- assert.equal(raw,git('show',`${designStudyRestorationSource}:${file}`).replaceAll('\r\n','\n'));
+ assert.equal(beforeDesignRevision(file,raw),git('show',`${designStudyRestorationSource}:${file}`).replaceAll('\r\n','\n'));
  const {designStudyDiagrams}=await moduleFrom(raw);
  const used=designStudyIds.flatMap(id=>[...read(`src/content/${id}.md`).matchAll(/data-case-diagram="([^"]+)"/g)].map(m=>m[1]));
- assert.equal(used.length,6);assert.deepEqual([...used].sort(),Object.keys(designStudyDiagrams).sort());
+ assert.equal(used.length,4);assert.deepEqual([...used].sort(),Object.keys(designStudyDiagrams).sort());
  for(const [id,model] of Object.entries(designStudyDiagrams)){
   const ids=new Set(model.nodes.map(n=>n.id));assert.equal(ids.size,model.nodes.length,id);
   for(const edge of model.edges){assert(ids.has(edge.from),id);assert(ids.has(edge.to),id);}

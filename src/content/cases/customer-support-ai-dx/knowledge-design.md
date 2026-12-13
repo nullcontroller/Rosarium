@@ -1,12 +1,12 @@
 ---
-summary: "検索品質を支えるRAG管理システムを新規設計・構築。既存の製品情報システム、RAG管理システム、顧客向けQAシステムの責務とデータの流れを分けます。"
+summary: "原本文書と、顧客に回答するQAの間に、資料を検索用に整備するRAG管理システムを新規設計・構築しました。役割分担と検索対象を限定する方式を示します。"
 layer: publication
 title: 08. RAG管理システムのアーキテクチャ
 kind: case
 section: cases
 status: published
 created_at: "2026-09-28"
-last_updated: "2026-11-25"
+last_updated: "2026-12-13"
 entry_points: [ai, dx]
 primaryCategory: system-transformation
 secondaryCategories: []
@@ -29,11 +29,17 @@ order: 8
 <a id="最低限の登録では対象条件をそろえられない" aria-hidden="true"></a>
 <a id="検索対象の適格性と回答許可を分ける" aria-hidden="true"></a>
 
-## 08.1 なぜRAG管理システムを新規構築したのか
+例えば、USB接続の質問へ無線LAN用の手順を返してしまえば、同じ製品のマニュアルでも問題は解決できません。この例は説明用であり、実際に発生した問い合わせを示すものではありません。検索前に適用条件を確かめられるよう、資料を整備する仕組みを設計しました。
 
-第1回PoC（第07章）で見つかった別機種文書の誤検索に対し、検索対象に適合する属性を付けるだけでなく、その属性と原本文書を対応付けて管理する基盤が必要と判断しました。文書の重複・旧版・適用範囲を整理し、検索用データへ反映する責務を持たせるためです。
+<a id="summary-検索品質を支えるrag管理システムを新規設計構築既存の製品情報システムrag管理システム顧客向けqaシステムの責務とデータの流れを分けますlayer-publicationtitle-08-rag管理システムのアーキテクチャkind-casesection-casesstatus-publishedcreated_at-2026-09-28last_updated-2026-11-25entry_points-ai-dxprimarycategory-system-transformationsecondarycategories-tags-rag-knowledge-architecture-context-groundingpublished_at-2026-09-28sourcetype-repositoryurl-httpsgithubcomnullcontrollerrosariumseries-customer-support-ai-dxseries_title-生成ai--ragによる顧客サポートdxorder-8" aria-hidden="true"></a>
+
+## 08.1 検索へ渡す資料を管理する仕組みを作る
+
+第1回PoC（第07章）で見つかった別機種文書の誤検索に対し、製品・版数・利用環境を示す属性情報（メタデータ）を付け、その情報を原本文書と対応付けて管理する仕組みが必要と判断しました。文書の重複・旧版・適用範囲を整理し、検索用データへ反映する責務を持たせるためです。
 
 既存の製品情報システムは原本を管理します。顧客向けQAは対話と回答を担います。両者の間に、原本をRAG向けに整備する**RAG管理システムを新規設計・構築**しました。管理製品は特定せず、公開できる責務と情報の流れを説明します。
+
+<a id="081-なぜrag管理システムを新規構築したのか" aria-hidden="true"></a>
 
 ## 08.2 三つのシステムの責務を分ける
 
@@ -68,5 +74,3 @@ order: 8
 <div data-case-diagram="support-knowledge-design"></div>
 
 検索対象の適格性と回答許可判定は別です。文書が見つかっても、専門判断が必要な案件へ自動回答は許可しません。管理する属性の粒度と確認・承認は[第09章](/cases/customer-support-ai-dx/stopping-conditions/)で、改善後のPoCは[第10章](/cases/customer-support-ai-dx/poc-metadata-improvement/)で扱います。
-
-参照資料の役割は指示・参照資料・回答根拠の区別とナレッジ設計でも整理しています。

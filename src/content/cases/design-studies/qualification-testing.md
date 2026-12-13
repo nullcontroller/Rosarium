@@ -1,5 +1,5 @@
 ---
-title: RAGシステムの品質をどうテストするか
+title: "第4章　システムの品質を評価し、利用可能な条件を定める"
 summary: USBの操作案内、専門判断が必要な質問、根拠のない障害を使い、自動回答と有人引継ぎを確かめます。夜間の自動テスト、翌朝の確認、50人同時利用の性能評価を設計します。
 layer: publication
 publication_format: book
@@ -7,18 +7,16 @@ kind: case
 section: cases
 status: published
 public: true
-last_updated: "2026-11-25"
+last_updated: "2026-12-13"
 published_at: "2026-11-25"
 entry_points: [ai, dx]
 primaryCategory: continuous-value
 tags: [仮想設計, システムテスト, RAG, 性能評価]
 created_at: "2026-11-23"
 series: design-studies
-series_title: 実務から広げるシステム設計ケーススタディ
-order: 3
+series_title: 顧客サポートDXの発展設計 ― 業務分析からシステム運用まで
+order: 4
 ---
-
-実務経験をもとに、追加の条件を設定して検討した仮想設計ケーススタディです。
 
 <a id="このテーマを考えた理由" aria-hidden="true"></a>
 <a id="設計課題" aria-hidden="true"></a>
@@ -28,7 +26,7 @@ order: 3
 
 例えば、USB接続の質問にはUSBの手順を返せても、稼働中のネットワーク変更を無条件に勧めてしまうQAシステムでは困ります。マニュアルにない障害へ、もっともらしい原因を答えることも止めなければなりません。
 
-RAGは、文書を検索し、その根拠を使ってAIが回答する方式です。本ケースでは三つの問い合わせを実際に入力する想定で、次を確かめます。
+本ケースでは三つの問い合わせを実際に入力する想定で、次を確かめます。
 
 - 答えてよい問い合わせに、根拠に沿って正しく回答できるか。
 - 答えてはいけない問い合わせを止め、CS担当者へ引き継げるか。
@@ -145,4 +143,4 @@ Q01の環境はUSB、Q02・Q03は無線LANです。Q02で関連する手順が�
 
 回答の正しさと回答してよいかを分け、属性・経路の自動照合とCSの業務レビューを組み合わせます。回答停止と引継ぎ受付は個別に確認し、担当者が対応を続けられることまで確かめます。性能は想定する検索データ量に近い条件で評価します。
 
-関連する[実務BookのPoC評価](/cases/customer-support-ai-dx/poc-metadata-improvement/)も参照できます。[データ移行](/cases/design-studies/data-migration/)では、同じ確認を切替前の受入れへ接続します。
+[第3章の移行](/cases/design-studies/data-migration/)では、切替前の受入れにもこの確認を用います。[第5章](/cases/design-studies/document-lifecycle/)は、文書の変更後も品質を保つための更新・承認を扱います。

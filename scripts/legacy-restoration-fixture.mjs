@@ -1,3 +1,5 @@
+import {beforeCustomerRevision} from './customer-revision-fixture.mjs';
+import {beforeDesignRevision} from './design-revision-fixture.mjs';
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
@@ -20,13 +22,15 @@ export function verifyLegacyRestoration(file,source){
 }
 // Historical guards still protect all other sources. Only exactly verified restored files use their pre-restoration baseline.
 export function beforeLegacyRestoration(file,source){
- source=beforeFactualCorrection(file,source);
+ source=beforeFactualCorrection(file,beforeDesignRevision(file,beforeCustomerRevision(file,source)));
  const record=verifyLegacyRestoration(file,source);if(!record)return source;
  const original=execFileSync('git',['show',restoration.baseline+':'+file],{encoding:'utf8'}).replaceAll('\r\n','\n');
  assert.equal(digest(original),record.before_sha256,file+': baseline changed');return original;
 }
 
 export function beforeFactualCorrection(file,source){
+ // Reverse only the authorized shared icon contrast fix for historical equality guards.
+ if(file==='src/styles/global.css')source=source.replace('.global-search-field input::placeholder { color:var(--muted); opacity:1; }\n','').replace('/* Brand tokens. */','/* Rose, petal and gold tones share one palette across portfolio and reading pages. */').replace('.icon-section {\n  color: inherit;\n','.icon-section {\n').replace('/* Shared text roles. */','/* Shared text roles; content and navigation labels are unchanged. */');
  const record=factualCorrection.entries.find(e=>e.file===file);if(!record)return source;
  assert.equal(digest(source),record.after_sha256,file+': approved factual correction changed');
  const previous=execFileSync('git',['show',factualCorrection.baseline+':'+file],{encoding:'utf8'}).replaceAll('\r\n','\n');

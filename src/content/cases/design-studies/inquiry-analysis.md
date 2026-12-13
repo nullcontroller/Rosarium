@@ -1,5 +1,5 @@
 ---
-title: 問い合わせ履歴から自動化対象と業務要件を決める
+title: "第1章　問い合わせ業務を分析し、システムの要求を定める"
 summary: 問い合わせ履歴をCS担当者と読み直し、操作案内だけで済む質問と、人の判断が必要な質問を分けます。自動化する件数から月100時間の削減見込みを計算する仮想ケースです。
 layer: publication
 publication_format: book
@@ -7,18 +7,16 @@ kind: case
 section: cases
 status: published
 public: true
-last_updated: "2026-11-25"
+last_updated: "2026-12-13"
 published_at: "2026-11-25"
 entry_points: [ai, dx]
 primaryCategory: value-design
 tags: [仮想設計, 業務要件, 問い合わせ分析, 効果試算]
 created_at: "2026-11-23"
 series: design-studies
-series_title: 実務から広げるシステム設計ケーススタディ
+series_title: 顧客サポートDXの発展設計 ― 業務分析からシステム運用まで
 order: 1
 ---
-
-実務経験をもとに、追加の条件を設定して検討した仮想設計ケーススタディです。
 
 <a id="このテーマを考えた理由" aria-hidden="true"></a>
 <a id="設計課題" aria-hidden="true"></a>
@@ -122,3 +120,5 @@ order: 1
 ## まとめ
 
 自動化対象は、質問の多さよりも「どんな判断をして解決したか」から決めます。曖昧な履歴をCSと確認し、分類した件数を工数へ換算することで、任せられる範囲と目標達成に必要な量を区別できます。
+
+自動化対象を選ぶ観点を、[第2章の情報境界の設計](/cases/design-studies/rag-security/)へつなげます。回答根拠があることに加え、顧客へ公開してよい情報かを検討します。

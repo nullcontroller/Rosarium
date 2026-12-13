@@ -1,0 +1,344 @@
+{
+  "baseline": "3e1fdc1881c377dabbdfe0c6cf84d0c9b8b2781a",
+  "authorization": "Author-approved recruiting-oriented revision of the cover and all 11 chapters; staging only",
+  "author_confirmed": [
+    "The remaining 4% in PoC 2 was conservative escalation, not incorrect automated answers.",
+    "The case designed new QA and RAG management, not modification of an existing support system."
+  ],
+  "entries": [
+    {
+      "file": "src/content/cases/customer-support-ai-dx/executive-summary.md",
+      "before_sha256": "0d6ee9dd040c68a9444cda0b8b94d4caffd25a6f9112d3613cbf38206f584df9",
+      "after_sha256": "7a328d32d4e161ab2e4390b5c2f3a6a91807baed58ffaa57507b947fa960ef83",
+      "before_characters": 1948,
+      "after_characters": 2580,
+      "edits": [
+        [
+          "## 担当範囲と事例の主題\n\n",
+          "顧客が製品の使い方を尋ねるたびに、担当者が条件を確認し、資料を探して回答する。この業務から、定型的な問い合わせを顧客自身で解決できる範囲へ移す取り組みです。\n\n## 私が具体化した要件と設計\n\n"
+        ],
+        [
+          "システムアーキテクトとして、要件、機能分担、処理方式、責任境界、評価条件を具体化しました。",
+          "システムアーキテクトとして、必要な機能、システムの構成、AIと担当者の役割、検証する条件を具体化しました。"
+        ],
+        [
+          "関連する根拠を探す | ベクトル検索で",
+          "関連する根拠を探す | ベクトル検索で"
+        ]
+      ],
+      "retained_fragments": [
+        {
+          "from": "summary-企画部門からの業務改善提案を受けシステムアーキテクトとして初期要件と機能分担を整理し第1回pocからrag管理基盤の構築第2回pocへ進む流れを示しますlayer-publicationtitle-01-顧客サポートの課題と設計範囲kind-casesection-casesstatus-publishedcreated_at-2026-09-28last_updated-2026-11-27entry_points-ai-dxprimarycategory-business-transformationsecondarycategories-tags-applied-ai-dx-rag-hitl-system-architecturepublished_at-2026-09-28sourcetype-repositoryurl-httpsgithubcomnullcontrollerrosariumseries-customer-support-ai-dxseries_title-生成ai--ragによる顧客サポートdxorder-1",
+          "to": "私が具体化した要件と設計"
+        },
+        {
+          "from": "担当範囲と事例の主題",
+          "to": "何を設計したケースか"
+        }
+      ]
+    },
+    {
+      "file": "src/content/cases/customer-support-ai-dx/why-ai.md",
+      "before_sha256": "103df14a5f320246e8a58e3d0a479735c05852efde4d2334ec1e7b515b685ec6",
+      "after_sha256": "eac3e4822fbce8c7253c5ea2df25e8f62324b9bb837d46b467319bab9d453c82",
+      "before_characters": 4263,
+      "after_characters": 4766,
+      "edits": [
+        [
+          "**検索を速くするだけでなく、定型問い合わせを顧客の自己解決へ移す方式を採用しました。**\n担当者が行っていた追加確認と根拠選択を機能へ分解し、資料を正式な回答に使うかの判断へ、人間の力を集中させます。",
+          "担当者が資料を探す時間だけを短くしても、すべての問い合わせに人が入る業務は変わりません。そこで、追加確認と資料の選択をシステムへ分担し、定型問い合わせを顧客が自分で解決できる方式を選びました。個別の判断が必要な対応には人間を残します。"
+        ],
+        [
+          "そこでRAGを組み合わせます。",
+          "そこで、検索した製品文書を根拠として生成AIに回答させる方式、RAGを組み合わせます。"
+        ],
+        [
+          "この順序は、RosariumのAI適用判断と同じです。\n",
+          ""
+        ]
+      ],
+      "retained_fragments": [
+        {
+          "from": "summary-検索高速化では変わらない全件有人の業務構造を捉え顧客の自己解決と専門対応への集中という価値からai適用を考えるlayer-publicationtitle-02-業務要求と方式選定kind-casesection-casesstatus-publishedcreated_at-2026-09-28last_updated-2026-11-27entry_points-ai-dxprimarycategory-business-transformationsecondarycategories-tags-applied-ai-dx-業務設計-顧客価値published_at-2026-09-28sourcetype-repositoryurl-httpsgithubcomnullcontrollerrosariumseries-customer-support-ai-dxseries_title-生成ai--ragによる顧客サポートdxorder-2",
+          "to": "現行業務と与えられた要求"
+        }
+      ]
+    },
+    {
+      "file": "src/content/cases/customer-support-ai-dx/responsibility-boundary.md",
+      "before_sha256": "d1cba48baf4ed9ef5b99dd600cff650120b368d2a7252cd99b8c0e1e018b7144",
+      "after_sha256": "40862439151bfdadb4c83ad3819aceee07caf29569db1db3dca7383f77a89d4a",
+      "before_characters": 2830,
+      "after_characters": 3355,
+      "edits": [
+        [
+          "**定型問い合わせはAIで自動回答し、専門判断・個別調査は人間が担当する。** この分担を初期要件とし、顧客向けWeb QAを新規開発する構想を立てます。",
+          "顧客が手順を知りたい場合と、その手順を自分の業務へ適用してよいか判断したい場合では、必要な対応が異なります。定型の案内は自動回答し、個別判断・調査は人間が担うよう、顧客が直接質問できるWeb QAを新規開発する構想を立てました。"
+        ],
+        [
+          "ベクトル検索で関連文書を取得し、その文書を根拠にRAGで回答を生成します。",
+          "質問と意味の近い文書を探すベクトル検索を使い、取得した製品文書を根拠として回答を生成します。"
+        ],
+        [
+          "初期構想では、定型回答を自動化しつつ、専門判断と個別調査は人間へ残す分担を選びます。責任分担の一般的な考え方はAIと人間の責任境界で整理しています。",
+          "初期構想では、定型回答を自動化しつつ、専門判断と個別調査は人間へ残す分担を選びます。"
+        ]
+      ],
+      "retained_fragments": [
+        {
+          "from": "summary-問い合わせの性質を分け対話と根拠検索はaiへ資料の適用可否や回答候補の採否は人間へ残す初期の責任分担を整理しますlayer-publicationtitle-03-何をaiに任せ何を人間に残したかkind-casesection-casesstatus-publishedcreated_at-2026-09-28last_updated-2026-11-24entry_points-ai-dxprimarycategory-business-transformationsecondarycategories-system-transformationtags-applied-ai-hitl-責任境界-業務設計published_at-2026-09-28sourcetype-repositoryurl-httpsgithubcomnullcontrollerrosariumseries-customer-support-ai-dxseries_title-生成ai--ragによる顧客サポートdxorder-3",
+          "to": "システムの全体構成"
+        }
+      ]
+    },
+    {
+      "file": "src/content/cases/customer-support-ai-dx/poc-evaluation.md",
+      "before_sha256": "bf354459b23a5e707a922e9cbfac7cab3763c2cd82824560325267553d788e50",
+      "after_sha256": "99ce29c64b161c5fbc2eacf82d2c5482afaab18db2e35fc32047964952195c40",
+      "before_characters": 1159,
+      "after_characters": 1822,
+      "edits": [
+        [
+          "## 第1回PoCで絞込み前の方式を評価する\n\n",
+          "例えば、同じ症状が書かれていても、別の製品向けの手順では顧客を案内できません。関連する文書を見つける機能と、その文書で正しく答えられることを分けて検証しました。\n\n## 第1回PoCで初期方式を検証する\n\n"
+        ],
+        [
+          "逆質問、ベクトル検索、RAGによる根拠付き回答生成を組み合わせた初期方式を評価しました。",
+          "追加質問で条件を集め、意味の近い製品文書を検索し、その根拠で回答する初期方式を、PoC（試作による方式の検証）で評価しました。"
+        ]
+      ],
+      "retained_fragments": [
+        {
+          "from": "summary-メタデータによる検索対象の絞込みを導入する前の方式を第1回pocで評価し回答正答率72を確認しました適用条件が異なる文書の誤検索を課題として整理しますlayer-publicationtitle-04-第1回poc初期方式の評価kind-casesection-casesstatus-publishedcreated_at-2026-09-28last_updated-2026-11-24entry_points-ai-dxprimarycategory-continuous-valuesecondarycategories-system-transformationtags-poc-ai-evaluation-rag-検索品質published_at-2026-09-28sourcetype-repositoryurl-httpsgithubcomnullcontrollerrosariumseries-customer-support-ai-dxseries_title-生成ai--ragによる顧客サポートdxorder-4",
+          "to": "第1回pocで初期方式を検証する"
+        },
+        {
+          "from": "第1回pocで絞込み前の方式を評価する",
+          "to": "機能の動作と検索品質を分けて捉える"
+        }
+      ]
+    },
+    {
+      "file": "src/content/cases/customer-support-ai-dx/human-handoff.md",
+      "before_sha256": "5815b2a405b0107af182440de96c7d64df50f53f2f6596eb98f38cbddd8af3a7",
+      "after_sha256": "78080c08a3d562a7aedf2672bfc2686dbd3257623a9e7d3f6fb1933f73517eec",
+      "before_characters": 2381,
+      "after_characters": 2902,
+      "edits": [
+        [
+          "初期構想では、自動回答できない問い合わせを人間へ引き継ぎ、収集した情報から対応を続ける経路を設けます。本章は引継ぎ時に必要な情報と担当者の役割を示します。振り分け判定そのものの評価と強化は第07・09章で扱います。",
+          "AIとの対話が終わった後、顧客が担当者へ同じ説明をやり直すのでは、業務の負担が残ります。初期構想では、確認済みの情報と未解決事項を渡し、担当者が調査を続けられる経路を設計します。引継ぎの情報と担当者の役割を本章で、振り分け判定の評価と強化を第07・09章で扱います。"
+        ],
+        [
+          "引継ぎ内容を会話ログの添付にせず、担当者が次の判断を始められる構造へします。",
+          "引継ぎ内容は、会話ログを添付するだけでなく、担当者が次に何を確認すべきか分かる形にします。"
+        ]
+      ],
+      "retained_fragments": [
+        {
+          "from": "summary-会話履歴機種環境エラー確認済み事項検索結果参照文書を失わずaiから人間へ対応を継続する設計を示すlayer-publicationtitle-05-有人対応への引継ぎと責務分担kind-casesection-casesstatus-publishedcreated_at-2026-09-28last_updated-2026-11-27entry_points-ai-dxprimarycategory-business-transformationsecondarycategories-tags-hitl-human-handoff-ux-workflowpublished_at-2026-09-28sourcetype-repositoryurl-httpsgithubcomnullcontrollerrosariumseries-customer-support-ai-dxseries_title-生成ai--ragによる顧客サポートdxorder-5",
+          "to": "一次調査を引き継ぎ専門対応へつなぐ"
+        }
+      ]
+    },
+    {
+      "file": "src/content/cases/customer-support-ai-dx/customer-experience.md",
+      "before_sha256": "f604ed42def418281caf719f4177ed7a49cb63afe2fa47751766c9a711a83d54",
+      "after_sha256": "28d44779eefbe87ad084a85a7650fd8c7f5c3b2245f0400bfe529c06c63675af",
+      "before_characters": 1589,
+      "after_characters": 2110,
+      "edits": [
+        [
+          "顧客が問い合わせを始め、回答または有人対応へ進む利用体験を設計します。初期構想で目指す利用体験を示し、回答と有人対応を振り分ける判定は後続の章で評価します。",
+          "「印刷しても紙が出ない」と困っている顧客に、最初から原因の分類を選ばせることはできません。普段の言葉で質問を始め、回答か担当者への引継ぎへ進める入口を設計します。本章は初期構想の利用体験を扱い、振り分け判定の評価は後続章へ分けます。"
+        ],
+        [
+          "顧客の利用体験は、業務の流れを顧客自身が使える形へ具体化することで設計します。",
+          "顧客が迷わず次へ進めるよう、業務の流れを画面と対話へ落とし込みます。"
+        ]
+      ],
+      "retained_fragments": [
+        {
+          "from": "summary-利用者に製品分類や専門用語を理解させず自然な言葉と段階的な追加質問で解決へ導く画面と対話の設計を整理するlayer-publicationtitle-06-自己解決と有人対応をつなぐ顧客体験設計kind-casesection-casesstatus-publishedcreated_at-2026-09-28last_updated-2026-11-27entry_points-ai-dxprimarycategory-business-transformationsecondarycategories-tags-ux-ui-natural-language-interface-顧客体験published_at-2026-09-28sourcetype-repositoryurl-httpsgithubcomnullcontrollerrosariumseries-customer-support-ai-dxseries_title-生成ai--ragによる顧客サポートdxorder-6",
+          "to": "内部分類を利用者へ押し付けない"
+        }
+      ]
+    },
+    {
+      "file": "src/content/cases/customer-support-ai-dx/poc-effect-evaluation.md",
+      "before_sha256": "644e848831f4346247c1e604fbf85d20774269ce15bb20c9af2a9fd82c2f3481",
+      "after_sha256": "3a88544305757eb032a11a6fc63443453c876b3e090ecfde5871eece06a9421f",
+      "before_characters": 1910,
+      "after_characters": 2616,
+      "edits": [
+        [
+          "## 07.1 第1回PoCで72％を確認した\n\n",
+          "質問に似た文書が見つかっても、対象の製品や接続方法が違えば回答には使えません。第1回PoCの結果を受け、AIへの指示だけでなく、検索へ渡す資料の管理を見直しました。\n\n## 07.1 第1回PoCで確認した問題\n\n"
+        ],
+        [
+          "意味的な関連性と業務上の適合性が異なる",
+          "質問に似ていることと、顧客に使えることは異なる"
+        ]
+      ],
+      "retained_fragments": [
+        {
+          "from": "summary-第1回pocで回答正答率72を確認意味的には近くても製品版数利用環境が異なる文書を取得する問題を検索用データの管理方式から見直しますlayer-publicationtitle-07-第1回pocの課題分析kind-casesection-casesstatus-publishedcreated_at-2026-10-19last_updated-2026-11-24entry_points-ai-dxprimarycategory-continuous-valuesecondarycategories-system-transformationtags-poc-ai-evaluation-rag-業務成立性published_at-2026-10-19sourcetype-repositoryurl-httpsgithubcomnullcontrollerrosariumseries-customer-support-ai-dxseries_title-生成ai--ragによる顧客サポートdxorder-7",
+          "to": "071-第1回pocで確認した問題"
+        },
+        {
+          "from": "071-第1回pocで72を確認した",
+          "to": "072-質問に似ていることと顧客に使えることは異なる"
+        },
+        {
+          "from": "072-意味的な関連性と業務上の適合性が異なる",
+          "to": "073-プロンプト調整からデータ管理の課題へ捉え直す"
+        }
+      ]
+    },
+    {
+      "file": "src/content/cases/customer-support-ai-dx/knowledge-design.md",
+      "before_sha256": "5e6b0bf79b3fa61d5dd33eec8813220f8954260a494b4398876dc451bb1314cc",
+      "after_sha256": "6386e4cb02a331f218bc1b83c7c8bf7f9d8c1d6c2af9f75353b3c69144c66172",
+      "before_characters": 2630,
+      "after_characters": 3293,
+      "edits": [
+        [
+          "## 08.1 なぜRAG管理システムを新規構築したのか\n\n",
+          "例えば、USB接続の質問へ無線LAN用の手順を返してしまえば、同じ製品のマニュアルでも問題は解決できません。この例は説明用であり、実際に発生した問い合わせを示すものではありません。検索前に適用条件を確かめられるよう、資料を整備する仕組みを設計しました。\n\n## 08.1 検索へ渡す資料を管理する仕組みを作る\n\n"
+        ],
+        [
+          "検索対象に適合する属性を付けるだけでなく、その属性と原本文書を対応付けて管理する基盤が必要と判断しました。",
+          "製品・版数・利用環境を示す属性情報（メタデータ）を付け、その情報を原本文書と対応付けて管理する仕組みが必要と判断しました。"
+        ],
+        [
+          "参照資料の役割は指示・参照資料・回答根拠の区別とナレッジ設計でも整理しています。\n",
+          ""
+        ]
+      ],
+      "retained_fragments": [
+        {
+          "from": "summary-検索品質を支えるrag管理システムを新規設計構築既存の製品情報システムrag管理システム顧客向けqaシステムの責務とデータの流れを分けますlayer-publicationtitle-08-rag管理システムのアーキテクチャkind-casesection-casesstatus-publishedcreated_at-2026-09-28last_updated-2026-11-25entry_points-ai-dxprimarycategory-system-transformationsecondarycategories-tags-rag-knowledge-architecture-context-groundingpublished_at-2026-09-28sourcetype-repositoryurl-httpsgithubcomnullcontrollerrosariumseries-customer-support-ai-dxseries_title-生成ai--ragによる顧客サポートdxorder-8",
+          "to": "081-検索へ渡す資料を管理する仕組みを作る"
+        },
+        {
+          "from": "081-なぜrag管理システムを新規構築したのか",
+          "to": "082-三つのシステムの責務を分ける"
+        }
+      ]
+    },
+    {
+      "file": "src/content/cases/customer-support-ai-dx/stopping-conditions.md",
+      "before_sha256": "c0aac64975e80bba824dc7861ba94fe5565a9605ab8b1069a6c88945079a813e",
+      "after_sha256": "80dcada8177aecc80a65f192e5fa1fa978a7bae0f6dec4b143a3ad5eb157ba21",
+      "before_characters": 3063,
+      "after_characters": 3793,
+      "edits": [
+        [
+          "## 09.1 文書単位と節単位を分ける\n\n",
+          "一冊のマニュアルには、異なる接続方法や版数向けの説明が含まれます。文書全体へ同じ条件を付けるだけでは、問い合わせに使えない節まで検索へ入るおそれがあります。そこで、原本文書の情報と、節ごとに使える条件を分けて管理します。\n\n## 09.1 文書全体の情報と、節ごとの適用条件を分ける\n\n"
+        ],
+        [
+          "検索対象の適格性と回答許可判定を分ける",
+          "検索に使える文書か、回答してよい案件かを分ける"
+        ],
+        [
+          "有人対応は正常な処理経路の一つです。受渡しと調査再開の詳細は[第05章](/cases/customer-support-ai-dx/human-handoff/)を、処理の責任分界は責任境界と状態遷移を参照してください。",
+          "有人対応は正常な処理経路の一つです。受渡しと調査再開の詳細は[第05章](/cases/customer-support-ai-dx/human-handoff/)で説明します。"
+        ]
+      ],
+      "retained_fragments": [
+        {
+          "from": "summary-文書と節の適用条件を管理し生成aiのメタデータ候補を担当者がレビュー修正承認する方式を設計検索対象の適格性と回答許可を分けますlayer-publicationtitle-09-メタデータ管理方式の設計kind-casesection-casesstatus-publishedcreated_at-2026-09-28last_updated-2026-11-25entry_points-ai-dxprimarycategory-business-transformationsecondarycategories-system-transformationtags-fail-safe-hitl-責任境界-ai-governancepublished_at-2026-09-28sourcetype-repositoryurl-httpsgithubcomnullcontrollerrosariumseries-customer-support-ai-dxseries_title-生成ai--ragによる顧客サポートdxorder-9",
+          "to": "091-文書全体の情報と節ごとの適用条件を分ける"
+        },
+        {
+          "from": "091-文書単位と節単位を分ける",
+          "to": "092-生成aiは候補を作り人間が採否を確認する"
+        },
+        {
+          "from": "094-検索対象の適格性と回答許可判定を分ける",
+          "to": "095-停止理由と引継ぎ情報を保持する"
+        }
+      ]
+    },
+    {
+      "file": "src/content/cases/customer-support-ai-dx/poc-metadata-improvement.md",
+      "before_sha256": "99b6d659fed19ebd9a970a4d1d859b535420a929f05f72f72728fe67dcd7054a",
+      "after_sha256": "257c0a7e300cbbe8f95b0af91ce9aaa9b220d3dc2208be893a087c4703100970",
+      "before_characters": 2319,
+      "after_characters": 2968,
+      "edits": [
+        [
+          "## 10.1 RAG管理システムを経て検索方式を改善する\n\n",
+          "資料の管理と検索条件を見直した後、問い合わせに正しく対応できるかを第2回PoCで確かめました。回答品質の確認結果と、顧客が自己解決した場合の工数試算は別に示します。\n\n## 10.1 検索する資料の範囲を限定して再評価する\n\n"
+        ],
+        [
+          "保守的に有人対応へエスカレーションしたケース",
+          "安全側に判断して有人対応へ回したケース"
+        ]
+      ],
+      "retained_fragments": [
+        {
+          "from": "summary-rag管理システムとメタデータによる検索対象制御を導入し第2回pocで回答正答率96と目標達成を確認残る4は自動回答できる案件を保守的に有人へ回したケースですlayer-publicationtitle-10-第2回poc改善方式の評価kind-casesection-casesstatus-publishedcreated_at-2026-10-19last_updated-2026-11-25entry_points-ai-dxprimarycategory-continuous-valuesecondarycategories-system-transformationtags-poc-ai-evaluation-rag-業務成立性published_at-2026-10-19sourcetype-repositoryurl-httpsgithubcomnullcontrollerrosariumseries-customer-support-ai-dxseries_title-生成ai--ragによる顧客サポートdxorder-10",
+          "to": "101-検索する資料の範囲を限定して再評価する"
+        },
+        {
+          "from": "101-rag管理システムを経て検索方式を改善する",
+          "to": "102-回答正答率は72から96へ"
+        }
+      ]
+    },
+    {
+      "file": "src/content/cases/customer-support-ai-dx/design-principles.md",
+      "before_sha256": "613463d1fb4510aa375426af884239a77484e930b4515b8849fd64c124516ff9",
+      "after_sha256": "be28b094f4e9658f4f10c2e5130a4f6011d8219e8029f136fe482a3dcc53d847",
+      "before_characters": 2412,
+      "after_characters": 3033,
+      "edits": [
+        [
+          "## 11.1 意味の近さと適用条件を分ける\n\n",
+          "この事例で重視したのは、AIが文章を作れることよりも、その顧客へ案内できる根拠を選び、人が判断すべき案件を残すことでした。二度のPoCを通じた設計判断を振り返ります。\n\n## 11.1 文書の似ている度合いだけで判断しない\n\n"
+        ],
+        [
+          "検索条件を設定しても、原本と属性の対応が崩れていれば適合する根拠を選べません。",
+          "検索条件を設けても、原本文書と、その文書を使える製品・版数・環境の対応が崩れていれば、正しい根拠を選べません。"
+        ],
+        [
+          "詳しい評価の考え方はQAチャットの品質評価設計、情報境界は生成AIセキュリティと脅威モデリングへ接続します。\n",
+          ""
+        ]
+      ],
+      "retained_fragments": [
+        {
+          "from": "summary-第1回pocの課題をrag管理システムの設計へつなぎ第2回pocで目標を達成した事例からデータ管理と人間による判断の役割を整理しますlayer-publicationtitle-11-検索対象制御と回答許可の設計判断kind-casesection-casesstatus-publishedcreated_at-2026-09-28last_updated-2026-11-27entry_points-ai-dxprimarycategory-business-transformationsecondarycategories-tags-applied-ai-dx-design-principles-system-architecturepublished_at-2026-09-28sourcetype-repositoryurl-httpsgithubcomnullcontrollerrosariumseries-customer-support-ai-dxseries_title-生成ai--ragによる顧客サポートdxorder-11",
+          "to": "111-文書の似ている度合いだけで判断しない"
+        },
+        {
+          "from": "111-意味の近さと適用条件を分ける",
+          "to": "112-検索品質をデータ管理基盤から支える"
+        }
+      ]
+    },
+    {
+      "file": "src/content/cases/customer-support-ai-dx.md",
+      "before_sha256": "7cfcf218f196075d2ea7a1ab4a3842b97153c4e34bf234e793c73010279e3c21",
+      "after_sha256": "492545cf010f6b9432d2836594519c87e9fae775e26e56f9eafd54ca5c2af85f",
+      "before_characters": 2121,
+      "after_characters": 2756,
+      "retained_fragments": [
+        {
+          "from": "業務課題と制約",
+          "to": "業務課題とプロジェクトの目的"
+        },
+        {
+          "from": "このbookで検討する設計判断",
+          "to": "重要な設計判断"
+        },
+        {
+          "from": "pocの確認結果と業務効果の試算",
+          "to": "pocで確認した結果と業務効果の試算"
+        }
+      ]
+    }
+  ]
+}

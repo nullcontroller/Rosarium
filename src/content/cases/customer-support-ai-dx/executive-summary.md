@@ -1,12 +1,12 @@
 ---
-summary: "企画部門からの業務改善提案を受け、システムアーキテクトとして初期要件と機能分担を整理し、第1回PoCからRAG管理基盤の構築・第2回PoCへ進む流れを示します。"
+summary: "専用の問い合わせ支援システムがなかったCS業務で、著者が具体化した要件、AIと人間の分担、設計とPoCの進め方を示します。"
 layer: publication
 title: "01. 顧客サポートの課題と設計範囲"
 kind: case
 section: cases
 status: published
 created_at: "2026-09-28"
-last_updated: "2026-11-27"
+last_updated: "2026-12-13"
 entry_points: [ai, dx]
 primaryCategory: business-transformation
 secondaryCategories: []
@@ -20,9 +20,13 @@ series_title: 生成AI / RAGによる顧客サポートDX
 order: 1
 ---
 
-## 担当範囲と事例の主題
+顧客が製品の使い方を尋ねるたびに、担当者が条件を確認し、資料を探して回答する。この業務から、定型的な問い合わせを顧客自身で解決できる範囲へ移す取り組みです。
 
-企画部門から業務改善の提案を受け、システムアーキテクトとして、要件、機能分担、処理方式、責任境界、評価条件を具体化しました。本書は実務に基づく再構成であり、業務・設計・開発・PoC・改善・再評価に携わった経験を扱います。数値の位置付けは[Book紹介](/cases/customer-support-ai-dx/)にまとめます。
+<a id="summary-企画部門からの業務改善提案を受けシステムアーキテクトとして初期要件と機能分担を整理し第1回pocからrag管理基盤の構築第2回pocへ進む流れを示しますlayer-publicationtitle-01-顧客サポートの課題と設計範囲kind-casesection-casesstatus-publishedcreated_at-2026-09-28last_updated-2026-11-27entry_points-ai-dxprimarycategory-business-transformationsecondarycategories-tags-applied-ai-dx-rag-hitl-system-architecturepublished_at-2026-09-28sourcetype-repositoryurl-httpsgithubcomnullcontrollerrosariumseries-customer-support-ai-dxseries_title-生成ai--ragによる顧客サポートdxorder-1" aria-hidden="true"></a>
+
+## 私が具体化した要件と設計
+
+企画部門から業務改善の提案を受け、システムアーキテクトとして、必要な機能、システムの構成、AIと担当者の役割、検証する条件を具体化しました。本書は実務に基づく再構成であり、業務・設計・開発・PoC・改善・再評価に携わった経験を扱います。数値の位置付けは[Book紹介](/cases/customer-support-ai-dx/)にまとめます。
 
 現行は、専用の問い合わせ支援システムがなく、担当者が仕様書・FAQ・障害情報を調べ、顧客への追加確認と回答を行う業務です。
 不足情報の追加確認と、対象に適合する回答根拠の判断に人間が介在するため、顧客だけでは定型問い合わせを完結できません。
@@ -37,6 +41,8 @@ order: 1
 既存の製品資料は、QAが回答に使う参照資料として整備します。
 
 以下は、業務目標を受けて定めた初期構想です。構想した機能を実現できることと、業務上の振り分けが十分に機能することは、段階を分けて確認します。
+
+<a id="担当範囲と事例の主題" aria-hidden="true"></a>
 
 ## 何を設計したケースか
 

@@ -1,12 +1,12 @@
 ---
-summary: "第1回PoCの課題をRAG管理システムの設計へつなぎ、第2回PoCで目標を達成した事例から、データ管理と人間による判断の役割を整理します。"
+summary: "検索に使う資料の管理、適用条件、人間へ残す判断を振り返ります。二度のPoCで確認した結果と、本番では未確認の事項を分けて設計を評価します。"
 layer: publication
 title: "11. 検索対象制御と回答許可の設計判断"
 kind: case
 section: cases
 status: published
 created_at: "2026-09-28"
-last_updated: "2026-11-27"
+last_updated: "2026-12-13"
 entry_points: [ai, dx]
 primaryCategory: business-transformation
 secondaryCategories: []
@@ -37,13 +37,19 @@ order: 11
 <a id="9-導入後のevaluation-loopまで設計する" aria-hidden="true"></a>
 <a id="9-評価で見つかった問題を方式改善へ戻す" aria-hidden="true"></a>
 
-## 11.1 意味の近さと適用条件を分ける
+この事例で重視したのは、AIが文章を作れることよりも、その顧客へ案内できる根拠を選び、人が判断すべき案件を残すことでした。二度のPoCを通じた設計判断を振り返ります。
+
+<a id="summary-第1回pocの課題をrag管理システムの設計へつなぎ第2回pocで目標を達成した事例からデータ管理と人間による判断の役割を整理しますlayer-publicationtitle-11-検索対象制御と回答許可の設計判断kind-casesection-casesstatus-publishedcreated_at-2026-09-28last_updated-2026-11-27entry_points-ai-dxprimarycategory-business-transformationsecondarycategories-tags-applied-ai-dx-design-principles-system-architecturepublished_at-2026-09-28sourcetype-repositoryurl-httpsgithubcomnullcontrollerrosariumseries-customer-support-ai-dxseries_title-生成ai--ragによる顧客サポートdxorder-11" aria-hidden="true"></a>
+
+## 11.1 文書の似ている度合いだけで判断しない
 
 同じ症状が書かれた文書でも、製品・版数・利用環境が違えば適用できません。意味検索の順位だけに判断を任せず、適用条件を検索前に扱うことが重要でした。
 
+<a id="111-意味の近さと適用条件を分ける" aria-hidden="true"></a>
+
 ## 11.2 検索品質をデータ管理基盤から支える
 
-検索条件を設定しても、原本と属性の対応が崩れていれば適合する根拠を選べません。RAG管理システムを新規構築し、原本管理・検索用データ管理・顧客向け対話を分けることが、この事例の設計判断です。
+検索条件を設けても、原本文書と、その文書を使える製品・版数・環境の対応が崩れていれば、正しい根拠を選べません。RAG管理システムを新規構築し、原本管理・検索用データ管理・顧客向け対話を分けることが、この事例の設計判断です。
 
 節単位の適用範囲を管理し、属性候補を担当者がレビュー・修正・承認する境界を置くことで、検索に使う情報の確定責任を明確にしました。
 
@@ -65,6 +71,5 @@ AIは不足情報の追加質問や回答候補の生成を担い、システム
 
 <a id="115-本番適用前に残る課題" aria-hidden="true"></a>
 
-詳しい評価の考え方はQAチャットの品質評価設計、情報境界は生成AIセキュリティと脅威モデリングへ接続します。
 
 第1回PoCで見つかった課題を、RAG管理システムとメタデータによる検索対象制御へつなげ、第2回PoCで設定した目標を達成しました。

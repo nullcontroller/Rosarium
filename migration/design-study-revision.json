@@ -1,0 +1,64 @@
+{
+  "baseline": "3e1fdc1881c377dabbdfe0c6cf84d0c9b8b2781a",
+  "authorization": "Author-approved five-chapter redesign and removal of metadata-batch, 2026-12-13; staging only",
+  "entries": [
+    {
+      "file": "src/content/cases/design-studies/inquiry-analysis.md",
+      "before_sha256": "592013afa1a8254413a87fe7979c6f1f8bf730c4f16593a6a97cb3829e657d64",
+      "after_sha256": "b0dd8641029c6ce342ad01476e6b4e4c85a2719c1f2fb6b6823a480070d7db18",
+      "before_characters": 4188,
+      "after_characters": 4268
+    },
+    {
+      "file": "src/content/cases/design-studies/rag-security.md",
+      "before_sha256": "7b7f578d69ad9882f9b4b6f89adba2bf682f1644e2233fefa1a2db5c85e968ab",
+      "after_sha256": "1463ea9bd851363075d51d211cbff14c1a1fca47d3d2bbdbb8d1071aa9408941",
+      "before_characters": 4357,
+      "after_characters": 4391
+    },
+    {
+      "file": "src/content/cases/design-studies/data-migration.md",
+      "before_sha256": "fadb8d3054397cbd19b9a6c86aba6c98742332eb3d1712dbf6c07a6e7f4a63a7",
+      "after_sha256": "f4d21d635140cd76f992ad7329f09d09903ce4396ae2abd4c727f74d3ee2811c",
+      "before_characters": 5565,
+      "after_characters": 5532
+    },
+    {
+      "file": "src/content/cases/design-studies/qualification-testing.md",
+      "before_sha256": "ad44ae8dde2f059d73271f0a82cf6bd378a3464a1b6e40b794bbcef6a0f838ba",
+      "after_sha256": "b482a3a23a97b7e0e18d2be85335039165f771efc0229cf7a737410b9503f03b",
+      "before_characters": 5219,
+      "after_characters": 5162
+    },
+    {
+      "file": "src/content/cases/design-studies/document-lifecycle.md",
+      "before_sha256": "6aad861e933e0bfa75585dda2285dfa70f3586a02f2b02978d14a2fc11f898be",
+      "after_sha256": "c0f3687bce67fb9151306106b4f872c71c34c50039bc6e65604b47b1bb1213b4",
+      "before_characters": 5247,
+      "after_characters": 5165
+    },
+    {
+      "file": "src/content/cases/design-studies.md",
+      "before_sha256": "f229490897a03b4e7b984e89db199a86d114536b2eaa85a16276301e1cf0de26",
+      "after_sha256": "82df423b00f58f6e83b87e49be7f6ac2871e9903259b259c92cc73a6f30ab09a",
+      "before_characters": 532,
+      "after_characters": 1537
+    },
+    {
+      "file": "src/data/design-studies.mjs",
+      "before_sha256": "78b812dd1cf02db4b7511abe43962fe4fc6bd705cb31493302ce54239ab93f3e",
+      "after_sha256": "5050a6b225d2ec0e675d1d22617485499258f8014f919e1b817ee576645246ba"
+    },
+    {
+      "file": "src/data/design-study-diagrams.ts",
+      "before_sha256": "0d09fe4ef1188f3ac7690a4a5e653ac9df4d2fbd566a82862d8bd796811d6ca0",
+      "after_sha256": "bf8b50ab10d0034792152767f4a01624cd74763c8ccfe7e83cc0e0145ce5d190"
+    }
+  ],
+  "deleted": [
+    {
+      "file": "src/content/cases/design-studies/metadata-batch.md",
+      "before_sha256": "48961462e1b579e8976f7be5f5d7411b5e4cd4dcfae3eb25a1e31078f7068f91"
+    }
+  ]
+}

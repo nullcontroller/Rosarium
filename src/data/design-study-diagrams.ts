@@ -14,30 +14,6 @@ function verticalLayouts(ids: string[]): NonNullable<CaseDiagramModel["layouts"]
   return { mobile: make(true), desktop: make(false) };
 }
 
-function stateLayouts(): NonNullable<CaseDiagramModel["layouts"]> {
-  const make = (mobile: boolean) => {
-    const width = mobile ? 320 : 620, w = mobile ? 140 : 180, h = mobile ? 88 : 108, step = mobile ? 124 : 144;
-    const center = (width - w) / 2, left = mobile ? 8 : 90, right = mobile ? 172 : 350;
-    const nodes = {
-      pending: { x: center, y: 18, w, h }, running: { x: center, y: 18 + step, w, h },
-      complete: { x: left, y: 18 + step * 2, w, h }, error: { x: right, y: 18 + step * 2, w, h },
-      review: { x: left, y: 18 + step * 3, w, h }, retry: { x: right, y: 18 + step * 3, w, h },
-      approved: { x: center, y: 18 + step * 4, w, h }, indexed: { x: center, y: 18 + step * 5, w, h },
-    };
-    const pairs = [["pending", "running"], ["running", "complete"], ["running", "error"], ["complete", "review"], ["error", "retry"], ["review", "approved"], ["approved", "indexed"]] as const;
-    const edges = Object.fromEntries(pairs.map(([from, to]) => {
-      const a = nodes[from], b = nodes[to], mid = (a.y + h + b.y) / 2;
-      const labelX = from === "review"
-        ? (a.x + b.x + w) / 2
-        : from === "running" ? b.x + w / 2 : a.x + w / 2;
-      return [`${from}:${to}`, { path: `M${a.x + w / 2} ${a.y + h}V${mid}H${b.x + w / 2}V${b.y}`, x: labelX, y: mid - 3 }];
-    }));
-    edges["retry:pending"] = { path: `M${right + w} ${nodes.retry.y + h / 2}H${width - 6}V${18 + h / 2}H${center + w}`, x: width - 25, y: 18 + h + 10 };
-    return { width, height: nodes.indexed.y + h + 18, nodes, edges };
-  };
-  return { mobile: make(true), desktop: make(false) };
-}
-
 function securityLayouts(): NonNullable<CaseDiagramModel["layouts"]> {
   const make = (mobile: boolean) => {
     const width = mobile ? 360 : 680, w = mobile ? 180 : 240, h = mobile ? 88 : 108, step = mobile ? 124 : 144;
@@ -57,63 +33,6 @@ function securityLayouts(): NonNullable<CaseDiagramModel["layouts"]> {
 
 /** Fictional examples only; reuse the existing responsive SVG renderer. */
 export const designStudyDiagrams: Record<string, CaseDiagramModel> = {
-  "design-study-batch-flow": {
-    title: "仮想設計：起動から候補生成・承認・検索反映へ",
-    intro: "初回・臨時は手動、通常の差分は定期起動です。候補生成、担当者レビュー、定期反映は別の処理として管理します。",
-    description: "手動・定期・臨時の起動で原本から対象を抽出し、節分割・候補生成・保存を行います。レビュー後に別ジョブが承認済みデータを反映し、オンライン問い合わせは有効な検索DBを参照します。",
-    nodes: [
-      { id: "source", label: "既存製品情報システム", kind: "knowledge", description: "原本の登録・改訂とCSの検索・閲覧を継続します。文書Aの製品・版と本文を管理します。" },
-      { id: "extract", label: "手動・定期・臨時の抽出", kind: "system", description: "初回は管理者が全件を手動起動。通常は定期差分、緊急時は臨時起動です。文書IDと版を固定し、取得量を制限します。" },
-      { id: "workspace", label: "作業領域", kind: "knowledge", description: "文書A（第2版）の本文と既存属性を同じ版として保存します。" },
-      { id: "split", label: "節分割", kind: "system", description: "USB接続を節A、無線LAN接続を節Bへ分け、元文書と対応付けます。" },
-      { id: "ai", label: "AIによる属性候補生成", kind: "ai", description: "製品・版は継承し、節本文から利用環境の候補を生成します。不明なら要確認とします。" },
-      { id: "save", label: "候補保存", kind: "system", description: "形式を検査し、候補と処理完了を同一DBのトランザクションで保存します。確認状態は未承認です。" },
-      { id: "review", label: "担当者レビュー", kind: "human", description: "製品担当者が本文と候補を比較し、必要に応じて修正・承認します。" },
-      { id: "register", label: "承認後の定期反映", kind: "system", description: "別の定期反映ジョブが有効性と公開承認を再確認し、本文と属性を反映・照合します。失敗は未反映として再試行します。" },
-      { id: "index", label: "RAG検索用DB", kind: "knowledge", description: "オンラインの問い合わせは承認済みの有効な節を参照します。問い合わせごとに候補生成を起動しません。" },
-    ],
-    rows: [["source"], ["extract"], ["workspace"], ["split"], ["ai"], ["save"], ["review"], ["register"], ["index"]],
-    layouts: verticalLayouts(["source", "extract", "workspace", "split", "ai", "save", "review", "register", "index"]),
-    edges: [
-      { from: "source", to: "extract", label: "" }, { from: "extract", to: "workspace", label: "" },
-      { from: "workspace", to: "split", label: "" }, { from: "split", to: "ai", label: "" },
-      { from: "ai", to: "save", label: "" }, { from: "save", to: "review", label: "" },
-      { from: "review", to: "register", label: "承認後" }, { from: "register", to: "index", label: "" },
-    ],
-    groups: [
-      { title: "オンライン業務・原本", ids: ["source"] },
-      { title: "候補生成バッチ", ids: ["extract", "workspace", "split", "ai", "save"] },
-      { title: "検索反映ジョブ", ids: ["register", "index"] },
-      { title: "製品担当者", ids: ["review"] },
-    ],
-  },
-  "design-study-batch-state": {
-    title: "仮想設計：節単位の処理状態と承認を分ける",
-    intro: "形式が正しい「要確認」は処理済み・未承認です。技術的エラーだけを再実行の判断へ回します。",
-    description: "未処理から処理中へ。正常な候補保存は処理済みとなり、レビューと承認を経て検索反映へ進みます。技術的失敗はエラーへ隔離し、一時障害の場合だけ上限付き再試行で未処理へ戻します。",
-    nodes: [
-      { id: "pending", label: "未処理", kind: "system", description: "処理対象を識別するキーと版を確認し、ワーカーが排他的に処理権を取得します。" },
-      { id: "running", label: "処理中", kind: "ai", description: "AIへ要求し、出力形式を確認します。別の節は並行して処理できます。" },
-      { id: "complete", label: "処理済み", kind: "system", description: "正常な候補、または正しい形式の要確認を保存した状態です。承認済みという意味ではありません。" },
-      { id: "error", label: "エラー", kind: "system", description: "通信・形式・保存の失敗を節IDと対象版に結び付けて隔離します。他の正常な節は進めます。" },
-      { id: "review", label: "レビュー待ち", kind: "human", description: "未承認の状態です。節AのUSB候補も節Cの要確認も、本文と照合して担当者が確定します。" },
-      { id: "retry", label: "待機・再試行", kind: "decision", description: "同じ処理キーの保存結果を先に確認し、処理済みは再生成しません。未完了の一時的なAPI失敗だけ、間隔と回数に上限を設けて再試行します。形式不正や破損は修復後に再開します。" },
-      { id: "approved", label: "承認済み", kind: "human", description: "対象の本文と属性を担当者が確認・修正・承認した状態です。" },
-      { id: "indexed", label: "検索へ反映", kind: "knowledge", description: "有効な対象版を確認し、同じキーの重複登録を防いで検索へ反映します。" },
-    ],
-    rows: [["pending"], ["running"], ["complete", "error"], ["review", "retry"], ["approved"], ["indexed"]],
-    layouts: stateLayouts(),
-    edges: [
-      { from: "pending", to: "running", label: "" },
-      { from: "running", to: "complete", label: "形式正常" },
-      { from: "running", to: "error", label: "技術的失敗" },
-      { from: "complete", to: "review", label: "要確認も含む" },
-      { from: "error", to: "retry", label: "一時障害" },
-      { from: "retry", to: "pending", label: "再開" },
-      { from: "review", to: "approved", label: "修正・承認" },
-      { from: "approved", to: "indexed", label: "" },
-    ],
-  },
   "design-study-migration-data": {
     title: "仮想設計：一つの文書から適用条件の異なる二つの節へ",
     description: "移行前の文書A、Printer-A、第2版はUSBと無線LANの説明を含みます。移行後は同じ文書・版に対応する節AへUSB、節Bへ無線LANを付けます。",

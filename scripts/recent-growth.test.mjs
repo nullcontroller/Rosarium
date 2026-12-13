@@ -7,7 +7,7 @@ import { recentGrowth, growthChangeText, growthChangeTargets, growthPublishedTar
 import { originalHistory, contentExists, changeText, changeTargets } from './renewal-test-helpers.mjs';
 const previous=originalHistory();
 const priorDay=date=>previous.find(row=>row.date===date);
-const retainedTargets=(date,action)=>priorDay(date).changes.filter(c=>!action||c.action===action).flatMap(changeTargets).filter(id=>contentExists(id)&&YAML.parse(fs.readFileSync(`src/content/${id}.md`,"utf8").split("---")[1]).public!==false);
+const retainedTargets=(date,action)=>priorDay(date).changes.filter(c=>!action||c.action===action).flatMap(changeTargets).filter(id=>id==='cases/design-studies/metadata-batch'||contentExists(id)&&YAML.parse(fs.readFileSync(`src/content/${id}.md`,"utf8").split("---")[1]).public!==false);
 const entry = changes => ({ date: "2026-10-06", type: "integrated", title: "Integration", changes, category: "Rosarium" });
 test("recorded revisions reject stale dates and unpublished targets", () => {
   const records = [entry([{ action: "revised", text: "revision", contentIds: ["cases/example"] }])];

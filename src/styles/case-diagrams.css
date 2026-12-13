@@ -19,6 +19,8 @@
 }
 .case-diagram svg {
   width: 100%;
+  max-width: var(--diagram-display-width, 40rem);
+  margin-inline: auto;
   height: auto;
   display: block;
   overflow: visible;
@@ -36,14 +38,14 @@
 .case-edge {
   fill: none;
   stroke: var(--accent);
-  stroke-width: 2;
+  stroke-width: 1.5;
 }
 .case-edge-dashed,
 .case-lifeline {
   stroke-dasharray: 4 3;
 }
 .case-lifeline {
-  stroke: var(--line);
+  stroke: var(--accent);
   stroke-width: 1.5;
 }
 .case-edge-label {
@@ -52,7 +54,7 @@
     14px var(--font-body);
   paint-order: stroke;
   stroke: var(--surface);
-  stroke-width: 4px;
+  stroke-width: 3px;
   stroke-linejoin: round;
 }
 .case-diagram [data-node] {
@@ -65,14 +67,14 @@
 }
 .case-diagram rect {
   fill: var(--surface);
-  stroke: var(--line);
-  stroke-width: 2;
+  stroke: var(--accent);
+  stroke-width: 1.5;
 }
 .case-diagram [data-kind="knowledge"] rect {
   fill: var(--soft);
 }
 .case-diagram [data-kind="ai"] rect {
-  stroke-width: 3;
+  stroke-width: 1.5;
 }
 .case-diagram [data-kind="human"] rect {
   stroke-dasharray: 4 3;
@@ -90,7 +92,7 @@
 .case-node-kind {
   fill: var(--muted);
   font:
-    12px var(--font-body);
+    14px var(--font-body);
 }
 .case-selected-mark {
   display: none;
@@ -175,7 +177,7 @@
 
 /* Legacy case diagrams share compact spacing and selection cues. */
 .case-diagram[data-compact-interactive] .case-diagram-details {
-  margin-top: 1.5rem;
+  margin-top: .75rem;
 }
 .case-diagram[data-compact-interactive] [data-node] {
   cursor: pointer;
@@ -200,16 +202,16 @@
 /* Support QA uses purpose-specific HTML explanations, never a scaled-down SVG. */
 .support-explanation { padding: 0; }
 .support-explanation .support-purpose { margin-block: .6rem 1rem; color: var(--muted); font-size: .9rem; }
-.support-explanation .support-panels { display: grid; gap: 1.25rem; }
+.support-explanation .support-panels { display: grid; gap: .75rem; }
 .support-explanation .support-panel { min-width: 0; }
 .support-explanation .support-panel-title { margin: 0 0 .75rem; font-weight: 600; }
 .support-explanation .support-steps, .support-explanation .support-checks { list-style: none; padding: 0; margin: 0; }
 .support-explanation .support-steps > li, .support-explanation .support-checks > li { margin: 0; padding: 0; }
-.support-explanation .support-step { border: 1px solid var(--line); border-radius: .35rem; padding: .65rem .8rem; background: var(--bg); min-width: 0; }
+.support-explanation .support-step { border: 1px solid var(--line); border-radius: .35rem; padding: .5rem .65rem; background: var(--bg); min-width: 0; }
 .support-explanation .support-question, .support-explanation [data-kind="decision"] { border-color: var(--accent); }
 .support-explanation .support-action { margin: 0; font-weight: 600; line-height: 1.6; }
 .support-explanation .support-description { margin: .25rem 0 0; color: var(--muted); font-size: .875rem; line-height: 1.6; }
-.support-explanation .support-connector { display: block; text-align: center; line-height: 1.6; padding: .2rem; color: var(--accent); }
+.support-explanation .support-connector { display: block; text-align: center; line-height: 1.6; padding: .125rem; color: var(--accent); }
 .support-explanation .support-outcomes, .support-explanation .support-branches { display: grid; grid-template-columns: minmax(0, 1fr); gap: .75rem; margin: .75rem 0 0; }
 .support-explanation .support-outcomes > div { padding: .65rem .8rem; border: 1px solid var(--accent); border-radius: .35rem; background: var(--soft); }
 .support-explanation dt { font-weight: 600; }
@@ -260,3 +262,8 @@
 .case-diagram[data-wide-flow] .case-layout-mobile { display:block; }
 
 .case-diagram .case-selected-mark {font-size:8px;}
+
+/* Content images retain their complete geometry; compact flow assets use their native text scale. */
+.editorial-figure, .diagram-static { max-width: 52rem; margin-inline: auto; }
+figure:has(img[src^="/diagrams/connected/"]) { max-width: 40rem; margin-inline: auto; }
+.support-explanation { max-width:52rem; margin-inline:auto; }

@@ -15,22 +15,29 @@ export function layoutFlow(nodes, edges, width = 320, nodeBudget = Infinity) {
  for (const node of nodes) if (node.rank !== undefined) rank[node.id] = node.rank;
  for (const edge of edges) if (rank[edge.to] <= rank[edge.from]) back.add(edge);
  const bands=[];for(const n of nodes)(bands[rank[n.id]]??=[]).push(n);
- const positions={},layers=[],margin=32,gap=12;let y=32;
- for(const row of bands.filter(Boolean)){
-  const w=Math.min(width>400?220:256,(width-margin*2-gap*(row.length-1))/row.length);
-  const h=Math.max(88,...row.map(n=>wrapFlow(n.label,Math.min(nodeBudget,Math.max(3,Math.floor((w-16)/16)))).length*21+44));
-  row.forEach((n,i)=>positions[n.id]={x:(width-(w*row.length+gap*(row.length-1)))/2+i*(w+gap),y,w,h});
-  layers.push({row,y,h});y+=h+Math.max(150,76*Math.max(...row.map(n=>outgoing(n.id).length))+36);
+ const returnRail=back.size?88:0, usableWidth=width-returnRail;
+ const columns=Math.max(1,Math.floor((usableWidth-32+16)/(112+16)));
+ const rows=bands.filter(Boolean).flatMap(row=>Array.from({length:Math.ceil(row.length/columns)},(_,i)=>row.slice(i*columns,(i+1)*columns)));
+ const positions={},layers=[],positionRows={},margin=16,gap=16;let y=16;
+ for(const row of rows){
+  const w=Math.min(width>400?200:240,(usableWidth-margin*2-gap*(row.length-1))/row.length);
+  const h=Math.max(52,...row.map(n=>wrapFlow(n.label,Math.min(nodeBudget,Math.max(3,Math.floor((w-16)/16)))).length*18+(Number.isFinite(nodeBudget)?30:20)));
+  row.forEach((n,i)=>{positionRows[n.id]=layers.length;positions[n.id]={x:(usableWidth-(w*row.length+gap*(row.length-1)))/2+i*(w+gap),y,w,h};});
+  const transfers=row.flatMap(n=>outgoing(n.id));
+  const labelLines=Math.max(1,...transfers.map(e=>wrapFlow(e.label,width>400?12:5).length));
+  const clearance=Math.max(32,labelLines*16+12)+(labelLines*16+8)*Math.max(0,...row.map(n=>outgoing(n.id).length-1));
+  layers.push({row,y,h});y+=h+clearance;
  }
- /** @type {Record<string, {path:string,x:number,y:number,bridges?: {x:number,y:number}[]}>} */
- const paths={};const returnRail=back.size?88:0;let lane=0;
+ /** @type {Record<string, {path:string,x:number,y:number,bridges?: {x:number,y:number}[],labelBudget?:number}>} */
+ const paths={};let lane=0;
  for(const e of edges){
   const a=positions[e.from],b=positions[e.to],out=outgoing(e.from).sort((u,v)=>positions[u.to].x-positions[v.to].x),inc=incoming(e.to).sort((u,v)=>positions[u.from].x-positions[v.from].x);
   const sx=a.x+a.w*(out.indexOf(e)+1)/(out.length+1),tx=b.x+b.w*(inc.indexOf(e)+1)/(inc.length+1),sy=a.y+a.h,ty=b.y;
   const labelX=out.length>1&&inc.length===1?b.x+b.w/2:a.x+a.w/2;
-  if(ty>sy&&rank[e.to]===rank[e.from]+1){const mid=sy+96+out.indexOf(e)*64;paths[e.from+':'+e.to]={path:`M${sx} ${sy}V${mid}H${tx}V${ty}`,x:labelX,y:sy+25+out.indexOf(e)*64};}
-  else{const side=(lane++%2?width-9:9),my=sy+96+out.indexOf(e)*64;
-   paths[e.from+':'+e.to]={path:back.has(e)?`M${sx} ${sy}V${my}H${width+returnRail-9}V${ty-20}H${tx}V${ty}`:`M${sx} ${sy}V${my}H${side}V${ty-20}H${tx}V${ty}`,x:back.has(e)?width+returnRail/2:labelX,y:back.has(e)?my-14:sy+25+out.indexOf(e)*64};
+  const labelStep=Math.max(...out.map(edge=>wrapFlow(edge.label,width>400?12:5).length))*16+8;
+  if(ty>sy&&positionRows[e.to]===positionRows[e.from]+1){const mid=sy+14+out.indexOf(e)*labelStep;paths[e.from+':'+e.to]={path:`M${sx} ${sy}V${mid}H${tx}V${ty}`,x:labelX,y:sy+16+out.indexOf(e)*labelStep};}
+  else{const side=(lane++%2?width-9:9),my=sy+14+out.indexOf(e)*labelStep;
+   paths[e.from+':'+e.to]={path:back.has(e)?`M${sx} ${sy}V${my}H${width-9}V${ty-12}H${tx}V${ty}`:`M${sx} ${sy}V${my}H${side}V${ty-12}H${tx}V${ty}`,labelBudget:back.has(e)?5:(width>400?12:5),x:back.has(e)?width-returnRail/2:labelX,y:back.has(e)?my+14:sy+16+out.indexOf(e)*labelStep};
   }
  }
  const segments = path => {
@@ -43,5 +50,5 @@ export function layoutFlow(nodes, edges, width = 320, nodeBudget = Infinity) {
   const x=v.x1,y=h.y1;if(x<=Math.min(h.x1,h.x2)+.1||x>=Math.max(h.x1,h.x2)-.1||y<=Math.min(v.y1,v.y2)+.1||y>=Math.max(v.y1,v.y2)-.1)continue;
   if(!entry.bridges.some(p=>Math.abs(p.x-x)<1&&Math.abs(p.y-y)<1))entry.bridges.push({x,y});
  }});
- return {width:width+returnRail,height:Math.max(...Object.values(positions).map(n=>n.y+n.h),...entries.map(p=>p.y+64))+32,nodes:positions,edges:paths};
+ return {width,height:Math.max(...Object.values(positions).map(n=>n.y+n.h),...entries.map(p=>p.y+64))+16,nodes:positions,edges:paths};
 }

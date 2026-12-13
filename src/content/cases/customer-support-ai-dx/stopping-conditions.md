@@ -1,12 +1,12 @@
 ---
-summary: "文書と節の適用条件を管理し、生成AIのメタデータ候補を担当者がレビュー・修正・承認する方式を設計。検索対象の適格性と回答許可を分けます。"
+summary: "文書全体の情報と節ごとの適用条件を分け、AIが作る属性候補を担当者が確認・承認する方式です。検索できる文書かという判断と、自動回答の許可を分けます。"
 layer: publication
 title: 09. メタデータ管理方式の設計
 kind: case
 section: cases
 status: published
 created_at: "2026-09-28"
-last_updated: "2026-11-25"
+last_updated: "2026-12-13"
 entry_points: [ai, dx]
 primaryCategory: business-transformation
 secondaryCategories: [system-transformation]
@@ -30,7 +30,11 @@ order: 9
 <a id="改善後の全体構成" aria-hidden="true"></a>
 <a id="検索対象の適格性と自動回答の許可を分ける" aria-hidden="true"></a>
 
-## 09.1 文書単位と節単位を分ける
+一冊のマニュアルには、異なる接続方法や版数向けの説明が含まれます。文書全体へ同じ条件を付けるだけでは、問い合わせに使えない節まで検索へ入るおそれがあります。そこで、原本文書の情報と、節ごとに使える条件を分けて管理します。
+
+<a id="summary-文書と節の適用条件を管理し生成aiのメタデータ候補を担当者がレビュー修正承認する方式を設計検索対象の適格性と回答許可を分けますlayer-publicationtitle-09-メタデータ管理方式の設計kind-casesection-casesstatus-publishedcreated_at-2026-09-28last_updated-2026-11-25entry_points-ai-dxprimarycategory-business-transformationsecondarycategories-system-transformationtags-fail-safe-hitl-責任境界-ai-governancepublished_at-2026-09-28sourcetype-repositoryurl-httpsgithubcomnullcontrollerrosariumseries-customer-support-ai-dxseries_title-生成ai--ragによる顧客サポートdxorder-9" aria-hidden="true"></a>
+
+## 09.1 文書全体の情報と、節ごとの適用条件を分ける
 
 文書全体が同じ条件へ適用できるとは限りません。原本ID・原本の版・出典・公開範囲は文書単位で管理し、対象製品・版数・利用環境が節によって異なる場合は、その節や検索用の分割単位に適用範囲を持たせる設計です。
 
@@ -41,6 +45,8 @@ order: 9
 | 回答項目 | 自動回答の可否、回答の適用条件、専門判断の必要性 | 適合する文書があるだけで自動回答を許可する |
 
 版数は対応範囲や例外も表現する必要があります。条件が不明な節を全製品向けと解釈せず、確認まで検索対象から保留する設計とします。本文と属性が食い違えば、属性があるだけでは検索品質を維持できません。
+
+<a id="091-文書単位と節単位を分ける" aria-hidden="true"></a>
 
 ## 09.2 生成AIは候補を作り、人間が採否を確認する
 
@@ -56,7 +62,7 @@ order: 9
 
 差分更新でも、新しく生成した候補は人間の承認後に有効化する設計です。変更した本文と属性の対応を保つことで、改訂前の条件が残ることや、未承認の情報が検索へ混ざることを避けます。
 
-## 09.4 検索対象の適格性と回答許可判定を分ける
+## 09.4 検索に使える文書か、回答してよい案件かを分ける
 
 | 判定 | 確認すること | 条件を満たさない場合 |
 | --- | --- | --- |
@@ -68,6 +74,8 @@ order: 9
 **AIの自己評価と、検索結果の類似度は異なる情報です。スコアの高さだけでは、回答の正しさや自動回答の許可を保証できません。** 機種・環境・版数と、回答項目の許可・適用条件を確認し、条件を満たさなければCS部が専門調査と判断を引き継ぎます。
 
 <div data-support-dx-diagram></div>
+
+<a id="094-検索対象の適格性と回答許可判定を分ける" aria-hidden="true"></a>
 
 ## 09.5 停止理由と引継ぎ情報を保持する
 
@@ -84,4 +92,4 @@ order: 9
 
 <div data-case-diagram="support-stopping-conditions"></div>
 
-有人対応は正常な処理経路の一つです。受渡しと調査再開の詳細は[第05章](/cases/customer-support-ai-dx/human-handoff/)を、処理の責任分界は責任境界と状態遷移を参照してください。
+有人対応は正常な処理経路の一つです。受渡しと調査再開の詳細は[第05章](/cases/customer-support-ai-dx/human-handoff/)で説明します。

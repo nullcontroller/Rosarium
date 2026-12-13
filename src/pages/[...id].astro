@@ -27,6 +27,7 @@ import { contentUseCases } from "../lib/use-cases";
 import { bookChapterLegacyFragments } from "../data/book-chapter-fragments";
 import ContentHistory from "../components/ContentHistory.astro";
 import { base, url, layerLabel, publicEntry, publishedEntry, formatDateJa } from "../lib/site";
+import { lifecyclePresentation } from '../lib/lifecycle-presentation.mjs';
 import LifecycleNote from "../components/LifecycleNote.astro";
 import { getArchiveGroup } from "../lib/archive";
 import { iconForEntry } from "../lib/icons";
@@ -76,6 +77,7 @@ const series = d.series
 const readingSequence = series;
 const isSerial = series.some(item => item.data.publication_format === "series" && item.data.kind === "essay" && item.data.order === 0);
 const seriesIntroduction = series.find(item => item.data.order === 0);
+const lifecycleView = lifecyclePresentation(content.body, {lifecycle:d.lifecycle,reason:d.lifecycle_reason,isBook:Boolean(seriesIntroduction) && !isSerial,isChapter:seriesIntroduction?.id !== entry.id});
 const caseOverview = ["実務事例", "個人開発事例", "事例", "仮想設計"].includes(type)
   && (!series.length || (seriesIntroduction ?? series[0]).id === entry.id);
 const position = readingSequence.findIndex((e) => e.id === entry.id);
@@ -189,8 +191,7 @@ const bookNavigation = series.length
       <p>この原稿は統合前の記録です。統合先は<a href={url(pendingSuccessor.id)}>{pendingSuccessor.data.title}</a>です。</p>
       <p>本番の公開状態は維持しています。ライフサイクルとURL転送の変更は、統合Bookの本番公開承認後に同時反映します。</p>
     </aside>}
-    {entry.id === "cases/system-understanding" && <p class="archive-status"><span class="archive-state-icon"><Icon name="cases" size="meta" /></span>旧事例</p>}
-    {entry.id !== "cases/system-understanding" && <LifecycleNote lifecycle={d.lifecycle} archiveKind={getArchiveGroup(entry)} reason={d.lifecycle_reason} />}
+    <LifecycleNote lifecycle={d.lifecycle} archiveKind={getArchiveGroup(entry)} reason={lifecycleView.reason} show={lifecycleView.show} consolidated={lifecycleView.consolidated} noteId={lifecycleView.id} />
     {d.cover && d.show_cover && isInlineIllustrationAdopted(d.cover) && (
       <img
         class="book-cover"
@@ -205,7 +206,7 @@ const bookNavigation = series.length
     {seriesPosition && <p class="series-position-inline">{seriesPosition}</p>}
     {isSerial && seriesIntroduction && d.order !== 0 && <p><a href={url(seriesIntroduction.id)}>シリーズ一覧へ</a></p>}
     <div class="prose" data-section-panels={(!d.series || d.order === 0) && (d.section === "cases" || d.publication_format === "book" || d.publication_format === "series") ? "opening" : undefined} data-book-introduction={isBookIntroduction ? "" : undefined} data-toc-exclude={isBookIntroduction ? "" : undefined} id={isBookIntroduction ? "このbookについて" : undefined}>
-      <MarkdownBody html={content.body} />
+      <MarkdownBody html={lifecycleView.html} />
     </div>
     {relatedDesignBook && <section class="information-panel" data-related-design aria-labelledby="related-design-heading">
       <h2 id="related-design-heading">関連設計事例 ― 実務経験から広げる設計ケーススタディ</h2>

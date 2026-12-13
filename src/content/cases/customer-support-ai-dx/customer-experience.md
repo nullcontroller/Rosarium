@@ -1,12 +1,12 @@
 ---
-summary: "利用者に製品分類や専門用語を理解させず、自然な言葉と段階的な追加質問で解決へ導く画面と対話の設計を整理する。"
+summary: "顧客が製品分類や原因を知らなくても質問を始め、回答または担当者への引継ぎへ進める入口を設計します。"
 layer: publication
 title: "06. 自己解決と有人対応をつなぐ顧客体験設計"
 kind: case
 section: cases
 status: published
 created_at: "2026-09-28"
-last_updated: "2026-11-27"
+last_updated: "2026-12-13"
 entry_points: [ai, dx]
 primaryCategory: business-transformation
 secondaryCategories: []
@@ -20,7 +20,9 @@ series_title: 生成AI / RAGによる顧客サポートDX
 order: 6
 ---
 
-顧客が問い合わせを始め、回答または有人対応へ進む利用体験を設計します。初期構想で目指す利用体験を示し、回答と有人対応を振り分ける判定は後続の章で評価します。
+「印刷しても紙が出ない」と困っている顧客に、最初から原因の分類を選ばせることはできません。普段の言葉で質問を始め、回答か担当者への引継ぎへ進める入口を設計します。本章は初期構想の利用体験を扱い、振り分け判定の評価は後続章へ分けます。
+
+<a id="summary-利用者に製品分類や専門用語を理解させず自然な言葉と段階的な追加質問で解決へ導く画面と対話の設計を整理するlayer-publicationtitle-06-自己解決と有人対応をつなぐ顧客体験設計kind-casesection-casesstatus-publishedcreated_at-2026-09-28last_updated-2026-11-27entry_points-ai-dxprimarycategory-business-transformationsecondarycategories-tags-ux-ui-natural-language-interface-顧客体験published_at-2026-09-28sourcetype-repositoryurl-httpsgithubcomnullcontrollerrosariumseries-customer-support-ai-dxseries_title-生成ai--ragによる顧客サポートdxorder-6" aria-hidden="true"></a>
 
 ## 内部分類を利用者へ押し付けない
 
@@ -45,7 +47,7 @@ order: 6
 **設計するのはチャット画面ではなく、回答か専門対応へ迷わず進める業務の入口です。**
 利用者がシステム内部の構造を理解しなくても問い合わせを始められ、必要な確認を進め、回答または有人対応へ到達できる流れにします。
 
-顧客の利用体験は、業務の流れを顧客自身が使える形へ具体化することで設計します。
+顧客が迷わず次へ進めるよう、業務の流れを画面と対話へ落とし込みます。
 
 ## 解決できない場合も次の行動を示す
 

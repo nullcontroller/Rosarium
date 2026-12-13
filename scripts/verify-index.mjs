@@ -101,7 +101,7 @@ assert.equal(page('')('main [data-content-id][data-lifecycle="obsolete"]').lengt
 assert.equal(page('cases')('[data-content-id="cases/design-studies"]').length,0,'Virtual design is related material, not a primary work card');
 assert.equal(page('cases/customer-support-ai-dx')('[data-related-design] a[href="/cases/design-studies/"]').length,1);
 assert.equal(page('cases/design-studies')('[data-source-case] a[href="/cases/customer-support-ai-dx/"]').length,1);
-assert.equal(page('cases/design-studies')('main [data-case-contents] > ol > li').length,6,'All six virtual design chapters');
+assert.equal(page('cases/design-studies')('main [data-case-contents] > ol > li').length,5,'All five integrated design chapters');
 assert.equal(page('cases/customer-support-ai-dx')('main [data-case-contents] > ol > li').length,11,'Show all 11 real-work chapters without a self-link');
 for(const file of walk(root).filter(f=>f.endsWith('.html')&&!f.endsWith('google57af630fc0ce16af.html'))){const $=load(fs.readFileSync(file,'utf8'));if($('meta[http-equiv=refresh]').length)continue;assert.equal($('h1').length,1,file);assert.equal($('header.masthead > a.brand').length,1,file);assert.equal($('.katex-error,adf-directive').length,0,file);assert.equal($('.header-primary').length,1,file);assert.equal($('.global-search').length,1,file);assert.equal($('#theme').length,1,file);}
 console.log(`Portfolio acceptance: ${sources.length} retained sources, role indexes, Career evidence, chapters and shared UI verified.`);

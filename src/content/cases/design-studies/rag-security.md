@@ -1,5 +1,5 @@
 ---
-title: 顧客向けRAGの情報境界を取得段階で設計する
+title: "第2章　安全に回答できるシステムを設計する"
 summary: 同じ障害を説明する公開FAQと社内報告書があるとき、承認済みFAQだけを検索DBへ渡し、社内情報を顧客向けAIに読ませない仕組みを考えます。
 layer: publication
 publication_format: book
@@ -7,18 +7,16 @@ kind: case
 section: cases
 status: published
 public: true
-last_updated: "2026-11-25"
+last_updated: "2026-12-13"
 published_at: "2026-11-25"
 entry_points: [ai, dx]
 primaryCategory: system-transformation
 tags: [仮想設計, RAG, セキュリティ, アクセス制御]
 created_at: "2026-11-23"
 series: design-studies
-series_title: 実務から広げるシステム設計ケーススタディ
-order: 5
+series_title: 顧客サポートDXの発展設計 ― 業務分析からシステム運用まで
+order: 2
 ---
-
-実務経験をもとに、追加の条件を設定して検討した仮想設計ケーススタディです。
 
 <a id="このテーマを考えた理由" aria-hidden="true"></a>
 <a id="設計課題" aria-hidden="true"></a>
@@ -121,4 +119,4 @@ order: 5
 
 社内情報を顧客へ出さないために、公開FAQだけを連携し、QAが読める取得先も限定します。検索への適合性、公開承認、版の有効性を別々に管理し、公開根拠がなければ人へ渡す設計です。
 
-起点となる[実務Bookの回答許可・停止条件](/cases/customer-support-ai-dx/stopping-conditions/)と、[文書改訂と品質維持](/cases/design-studies/document-lifecycle/)も参照できます。
+[第1章](/cases/design-studies/inquiry-analysis/)の対象業務の選定に続き、本章は回答根拠の公開範囲を設計しました。[第3章](/cases/design-studies/data-migration/)では検索用データを準備する移行を、[第5章](/cases/design-studies/document-lifecycle/)では改訂後の承認を扱います。
