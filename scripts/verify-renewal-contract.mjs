@@ -10,7 +10,8 @@ const root = process.argv[2] ?? 'dist';
 const removed = execFileSync('git', ['diff', '--diff-filter=D', '--name-only', '4ccaf28^', '4ccaf28', '--', 'src/content'], { encoding: 'utf8' }).trim().split('\n');
 assert.equal(removed.length, 93);
 const sourceFiles = fs.readdirSync('src/content', { recursive: true }).filter(file => file.endsWith('.md'));
-assert.equal(sourceFiles.length, 77);
+// The former twelfth legacy-analysis chapter is now part of the final chapter.
+assert.equal(sourceFiles.length, 76);
 const read = file => fs.readFileSync(path.join(root, file), 'utf8');
 const sitemap = load(read('sitemap.xml'), { xml: true });
 const rss = load(read('rss.xml'), { xml: true });
@@ -37,4 +38,4 @@ for (const id of ['', 'cases', 'projects', 'essays', 'career', 'about', 'garden-
   assert.equal($('a[href="/reference/"],a[href^="/reference/glossary"],[data-reference-search]').length, 0, id);
 }
 assert(fs.existsSync(path.join(root, '404.html')));
-console.log('Renewal contract: 77 sources; all 93 checkpoint removals absent from HTML, feeds and search; shared 404 and portfolio destinations retained.');
+console.log('Renewal contract: 76 sources; all 93 checkpoint removals absent from HTML, feeds and search; shared 404 and portfolio destinations retained.');
