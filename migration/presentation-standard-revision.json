@@ -133,6 +133,11 @@
       "after_sha256": "19c02b4a99160c7c6fc11ac1505e3075a087932a704c065fcefa5cf4de51d981"
     },
     {
+      "file": "public/diagrams/editorial/figures.css",
+      "before_sha256": "b99246ffd801c73a5a0acdd208866772ceae22c37648f769e933288de3cf98ba",
+      "after_sha256": "0fb5baf16604e380aada4ba853565b963cb16e1c63fda64cd083d3cadc33b880"
+    },
+    {
       "file": "public/diagrams/editorial/visual-flows.css",
       "before_sha256": "ab1757d9790c7efbf48d5be88ad809e0de782f1c5ec8d5917913f27f3c179949",
       "after_sha256": null
@@ -765,7 +770,7 @@
     {
       "file": "src/styles/global.css",
       "before_sha256": "ece9cd0196ea8ab5c753f6a9ccc67071441e05dfb77b51f005cc2cd968355648",
-      "after_sha256": "2150541fe4069b3dee27461db3281496b744d8314f22db6df3f65b13d7226545"
+      "after_sha256": "263d2bbab71f53bdce603fcbd0323590cfdc7acf38edcb394c910284703c2ef3"
     }
   ]
 }
