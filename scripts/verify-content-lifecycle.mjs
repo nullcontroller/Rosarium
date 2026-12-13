@@ -1,3 +1,4 @@
+import {beforePresentationRevision} from './presentation-revision-fixture.mjs';
 import { compatibilityFor } from "../src/data/compatibility-urls.mjs";
 import fs from "node:fs";
 import { execFileSync } from "node:child_process";
@@ -49,7 +50,7 @@ for (const record of report.entries) {
     for (const feed of feeds) assert(!feed.includes(`https://rosarium-tech.com/${record.destination}/`));
     continue;
   }
-  const raw = fs.readFileSync(`src/content/${record.destination}.md`, "utf8").replace(/\r\n/g, "\n");
+  const raw = beforePresentationRevision(`src/content/${record.destination}.md`, fs.readFileSync(`src/content/${record.destination}.md`, "utf8").replace(/\r\n/g, "\n"));
   const match = raw.match(/^---\n([\s\S]*?)\n---\n/);
   const data = YAML.parse(match[1]);
   // Integration changes lifecycle metadata, not the immutable recovered body or appendix.

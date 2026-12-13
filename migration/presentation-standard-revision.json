@@ -80,32 +80,32 @@
     {
       "file": "public/diagrams/legacy-analysis/before-after-narrow-dark.svg",
       "before_sha256": "720666ccaebbbb519e8b677d0ab96fe71e11ad4d381a52dfabd52112056ffb70",
-      "after_sha256": "271de054ef4539738d9632c463a33398b2e5ddb9359be3e295f1ac153a5f56ce"
+      "after_sha256": "7a57601aea6aa39a4ed6b116d335e9f200493bc4887ae02b965e06c0703aca53"
     },
     {
       "file": "public/diagrams/legacy-analysis/before-after-narrow-light.svg",
       "before_sha256": "1bf17668621dcb614fc5c274e3ff8bd26e630b3da317538af2d2d430da0f18eb",
-      "after_sha256": "bb224ef88a8b61b490e31d8a5c164dc95c56d5ad23c7721478cb232644630184"
+      "after_sha256": "5c0ce84250fa5e513644b0efe5be0aec283e92c8ec8d0a660c041ff4ef8b3f1c"
     },
     {
       "file": "public/diagrams/legacy-analysis/before-after-wide-dark.svg",
       "before_sha256": "b757f52d472c91cb085a5887cec1a7847f869e3a2e009d7f3f64232597cf8abf",
-      "after_sha256": "0a52a27fa4f6dca367d2fc7ff6434ac4a914bb5ca54af22c8fa072cd8f2c3477"
+      "after_sha256": "9956e24e8b3b4c0f69d10ab9711fa72e879c7bdc0b895a649d20c9ccf7e4e307"
     },
     {
       "file": "public/diagrams/legacy-analysis/before-after-wide-light.svg",
       "before_sha256": "e322d2f36b5423d877194cdbf0a626822c94544c568d144856aa0674f8a99fdd",
-      "after_sha256": "dfaa35163009c49633318f06f36459ec1fb3f08420d35cb49fe706a489273ac7"
+      "after_sha256": "1898b375faeb4360c674daea7f6db39a0d05f62166078534cb11a47ec7332637"
     },
     {
       "file": "public/diagrams/legacy-analysis/black-box-narrow-dark.svg",
       "before_sha256": "17dd2f9f5be94523581790a1cf3e93ab2ad89f4ca63f44dd9deb31d6706d4a5b",
-      "after_sha256": "812e4ff40ef2f556e5884016a909284d0b166357a0d6f9cf8827e2dc9b83cc0c"
+      "after_sha256": "4833c72c6ad6179604c7498e95eae2d94f8b3ae5bf2461dd8a3e04f10cb1f702"
     },
     {
       "file": "public/diagrams/legacy-analysis/black-box-narrow-light.svg",
       "before_sha256": "d0ec5812a4c51e4f8dadbe5bf3c4e414f9a66d461fbc44a7b241bb0824132617",
-      "after_sha256": "d7aed1f6baced7fb0c00382cafca4557b5066f89b1cc940900f4679568c44b76"
+      "after_sha256": "dd007f0d04f0669895affa3243bcb184730d53c269187a2c96c5c46b9af6cc7e"
     },
     {
       "file": "public/diagrams/legacy-analysis/black-box-wide-dark.svg",
@@ -120,12 +120,12 @@
     {
       "file": "public/diagrams/legacy-analysis/boundary-narrow-dark.svg",
       "before_sha256": "1d31e6da48e68b209c432a190d63c8dc50b142f5c794c61d5d592e152e520f81",
-      "after_sha256": "c1779f647880f567a0561be76e04c2c16221dc62d587c89c289ca861d3367a2c"
+      "after_sha256": "f059ef20dc6c37c7c787fb881fb7bfa1c447bff4dc3f0c690969386584be3456"
     },
     {
       "file": "public/diagrams/legacy-analysis/boundary-narrow-light.svg",
       "before_sha256": "f8a775999939ece6ed356d7c1349b14e006cc91caac6e98ec010356bdbea94d6",
-      "after_sha256": "d55a42c276d28f79f8bc964f728a7c75a3239d61f4f891f92dfcb8769fe36fbc"
+      "after_sha256": "6c2eaaab2aec659d7962a5af1be5250a902ff806aa108102b2b1957bc0e6246b"
     },
     {
       "file": "public/diagrams/legacy-analysis/boundary-wide-dark.svg",
@@ -140,12 +140,12 @@
     {
       "file": "public/diagrams/legacy-analysis/change-decision-narrow-dark.svg",
       "before_sha256": "544d9bf07b811a3abbabd99888302bd73b86f30cef12a574a2f79d2a468014ca",
-      "after_sha256": "4a92673b81a9910051b6e40bf4d3063748d394dfe62b61d72d7971728c4def36"
+      "after_sha256": "ad0350340bc1d6a84bcdb476529f6e51b2d7decd038aede4ba859fbf357870ee"
     },
     {
       "file": "public/diagrams/legacy-analysis/change-decision-narrow-light.svg",
       "before_sha256": "4d458fc2948e707fc39976f4b34015e177db0eedb1ac330405e0310b7777e2ed",
-      "after_sha256": "0d0288563007e21126bca666d1829ad20d1b5b2c5eb071fb047537b4e961764d"
+      "after_sha256": "cb721847c752635be65271fe6e616309ed2ea079d5472bab62d1b69a4350e425"
     },
     {
       "file": "public/diagrams/legacy-analysis/change-decision-wide-dark.svg",
@@ -160,12 +160,12 @@
     {
       "file": "public/diagrams/legacy-analysis/classes-narrow-dark.svg",
       "before_sha256": "8320374aa4ffa398b594c3146f016372f2f146eae9e0acd5cde5e9b98474cb5d",
-      "after_sha256": "7490063ee78c24934ad2945b7adb6dc7635ca38bdf70fdbf43b915a8295d691d"
+      "after_sha256": "5c64109c3aa694693d258b407e3783b98ec2c435e2f6b22d61ed1e5ea520ec61"
     },
     {
       "file": "public/diagrams/legacy-analysis/classes-narrow-light.svg",
       "before_sha256": "df02300254a85fe4957b40968afbfcb07068a5f04f87c00f2a1544662ef268fe",
-      "after_sha256": "4839b435a4c919d6f5204e55580f7544eabcec322e0955a10ce6d0a2c5fc7e94"
+      "after_sha256": "36e47ffea77db59752f60a5d1464aa0b26bc0056899fcf95f0613e306c63e942"
     },
     {
       "file": "public/diagrams/legacy-analysis/classes-wide-dark.svg",
@@ -180,12 +180,12 @@
     {
       "file": "public/diagrams/legacy-analysis/functions-narrow-dark.svg",
       "before_sha256": "8da862b1adac982c73e3763fc7f1fdb486d81ed5ca3b6065f33fe2ecb2c1bfac",
-      "after_sha256": "95959f7924e87b739bfab83cf9256630b68cbebfee084e92e4ad390c8a8c27a4"
+      "after_sha256": "e36af3eee92300362daa2071cea768665494f9d81e09bb28cce4e9131924dd97"
     },
     {
       "file": "public/diagrams/legacy-analysis/functions-narrow-light.svg",
       "before_sha256": "05d7abf44bd6bc2e42b3156b0dd984e2250b2d4df645d32736a7b52b69988acb",
-      "after_sha256": "eb3b8408832bed72c7a1e1855f7e1698c783bbc363dd64d572ae6ebb9cdf3240"
+      "after_sha256": "538c73505278cbcd67e259325ab6f70cb0249f89e66bf613f47481099631c97f"
     },
     {
       "file": "public/diagrams/legacy-analysis/functions-wide-dark.svg",
@@ -200,32 +200,32 @@
     {
       "file": "public/diagrams/legacy-analysis/specification-narrow-dark.svg",
       "before_sha256": "f2ae3dd1e7fb777a42ea6d67954ea22851c0c2906d9697cfa4b16dfcc475276c",
-      "after_sha256": "3732557b1efd81d564c748f370bf4b66d299328bdc2d9eeadfd9b5fb21577ee1"
+      "after_sha256": "02a4dd3787ec4ea41fba201d84d26a86dbeccb28b312097ee83ec351d4d3af44"
     },
     {
       "file": "public/diagrams/legacy-analysis/specification-narrow-light.svg",
       "before_sha256": "d744cd6ee28d71fd8f8a5f01392fb0092efebb9262447b216de33f0ebfcf024c",
-      "after_sha256": "7acf2339555e56e545ff9ec9f2394a6ee21317bcd639402e9f3b81367c2cca67"
+      "after_sha256": "56b7256ea5132027b4f560e6788cf14cb4e257d38ba4a6be2ed0fccfaa6d09cc"
     },
     {
       "file": "public/diagrams/legacy-analysis/specification-wide-dark.svg",
       "before_sha256": "c727fd9c55bd85e0269c82ff32bcb21d4caddf3ad92fc773c583f45266ea4347",
-      "after_sha256": "69285f9cdb3ef44fec6ea678a8c628112d721b2fd5f77f18cfdb95dc43727438"
+      "after_sha256": "86812fa03c80394d1b58fd79cbc2c5ca79fdaae1f80b11e3e57f0455d775ebd9"
     },
     {
       "file": "public/diagrams/legacy-analysis/specification-wide-light.svg",
       "before_sha256": "9c31d945610cc3a1aea86eafa854ef036e91b8dd55b135c7bb3084df7a97c193",
-      "after_sha256": "ba154453eb7bc9c84d1ec9e344a562ace1afdf61633a0bb010987ecf8d944dc7"
+      "after_sha256": "00338be358c132f1e904282acd3e9a4b753cadf9264ce5d06d2deebcbe7ac003"
     },
     {
       "file": "public/diagrams/legacy-analysis/top-down-narrow-dark.svg",
       "before_sha256": "0d84ef438af6363399c40ca95a6642b6ba747f9f2c66045c57fe3a52ea46e2c6",
-      "after_sha256": "cdee6594670ddebf43587f22b53e56775a44ede0b9ef0e70b2476c90a0e44836"
+      "after_sha256": "eb96b9438c9587efbd4648005edd10af0820223b8de1c72bd1081290498ff78a"
     },
     {
       "file": "public/diagrams/legacy-analysis/top-down-narrow-light.svg",
       "before_sha256": "46d05cdd612cf7c80d519bfee3f30699b0031fa55ccf9ad72b836c9afc145111",
-      "after_sha256": "02e849218cd281cdfeaaca3c66ae08048d1423daf693f6109e392e32c676e0bc"
+      "after_sha256": "8f0be959bc29f35ed1a457738edeee4a2c594a9a8b33b6411c29390ecf99b9a6"
     },
     {
       "file": "public/diagrams/legacy-analysis/top-down-wide-dark.svg",
@@ -240,42 +240,42 @@
     {
       "file": "public/diagrams/legacy-analysis/two-views-narrow-dark.svg",
       "before_sha256": "65b8d5dd706ffcef4bf95d9f8ca6e35c7f744a72acad903048d2a062b74f58c4",
-      "after_sha256": "5bdb06f3a0ec9accfc6dcc384e2b6808984092783a86e0496dbc6121cae2ba53"
+      "after_sha256": "77c72c37fa8cc723902bcd036b77d08cd86240397008cd82a9de462a1f80d259"
     },
     {
       "file": "public/diagrams/legacy-analysis/two-views-narrow-light.svg",
       "before_sha256": "ef39fa0cdbbc4a4ff7ece0cab90403bf42758e75be060c7d26f4b02d452b6a43",
-      "after_sha256": "91897e2f21679eb4f2fd46ed37d40685a94502fbd23a223e6a3cb7cecaeace77"
+      "after_sha256": "16f94e9e14a8f9c68bbac8c92d4100e8cc6848e08afbceb14c594e3f5863a716"
     },
     {
       "file": "public/diagrams/legacy-analysis/two-views-wide-dark.svg",
       "before_sha256": "051c13a2a1b249acf8916ac7d698b45c0c3f35a4b5379de24a00167055615a8f",
-      "after_sha256": "186989d305be792e69fa2c6d4834421927fd22e2d795d8c686c3fbb0e3c793c6"
+      "after_sha256": "6b4339c83ae4d3e1dbe7a41dfdb61c9f65d47c3af28da78f5eff301d6f09dde7"
     },
     {
       "file": "public/diagrams/legacy-analysis/two-views-wide-light.svg",
       "before_sha256": "664c14f4196062cab96277e3a05d5d777e8d7dc29434a5302e443652007e51aa",
-      "after_sha256": "2c1b66e8631a5b03e78d33fd35b1789d5b54c2c948db4777e05cbe1f0a12cd9a"
+      "after_sha256": "c4c0c26e5993cd0086bc7f28ab00c42196a17c1a30931796ce954914b385586a"
     },
     {
       "file": "public/diagrams/legacy-analysis/use-case-narrow-dark.svg",
       "before_sha256": "72690b3d3e2fbec68afe9ab971da901c6bb2b4b513295caec79ddf55a37696c7",
-      "after_sha256": "87e4f3983004df089867191861265aa38f4274cbb3696aa8598699720d87914d"
+      "after_sha256": "c7885f1918f8079c45be202325c0b4579f41030a3662001c82e6c51d39ac57dd"
     },
     {
       "file": "public/diagrams/legacy-analysis/use-case-narrow-light.svg",
       "before_sha256": "2e705df1483a6ff7bbb688aa064b30c69e9867978ad943798afd069aa6db9ac0",
-      "after_sha256": "c38079cda5c0909877fc3cf259c7c440f5849ef4cf22f7c1ba4163f71291586a"
+      "after_sha256": "d5b2d91a66feee8bafe8d774d867d72a489c9808d183bb964a2bf0a583d282de"
     },
     {
       "file": "public/diagrams/legacy-analysis/use-case-wide-dark.svg",
       "before_sha256": "c37bcaaff00e8f1cd796112ed988e6a70d5912473cabc20ba5502b74dca35284",
-      "after_sha256": "87bb32ac624ac0b833ada66271172edaebfa733b1fe6082cd9050f8d74862205"
+      "after_sha256": "2038d853ab864796812f8a9fe5a43cad41c546ba99d4ad21211f081adf660566"
     },
     {
       "file": "public/diagrams/legacy-analysis/use-case-wide-light.svg",
       "before_sha256": "be703aeac399144e1e79007491d8b1dc382cd2b5ae60f7c13e26172ebc572a73",
-      "after_sha256": "f18c71335c5c8dd360a3577a2d582532976eb9021ec548cbfe10ae2c6cc592ee"
+      "after_sha256": "1a99269d60427b4fe32ea0759af0431bdfdb3a4da21fe89abf7b9d35e9fd55b8"
     },
     {
       "file": "scripts/generate-expression-views.mjs",
@@ -285,7 +285,7 @@
     {
       "file": "scripts/generate-legacy-analysis-views.mjs",
       "before_sha256": "aed1b5140e04081fd9a38f9a86ac8885fc72d7bf66a803f17a5b939aec7867ec",
-      "after_sha256": "387189162c7a2d026db980369562b9447ed3a4f6e6cddbd40c1fe71c56342add"
+      "after_sha256": "7ceffff50aadc0590b14541aabae4115a9ce538717245147bebbc4f4b9178640"
     },
     {
       "file": "src/components/MarkdownBody.astro",
