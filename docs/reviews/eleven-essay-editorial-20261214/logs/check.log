@@ -177,7 +177,7 @@
 [7m231[0m       if (Object.hasOwn(legacyPocFragments, alias)) location.replace(legacyPocFragments[alias]);
 [7m   [0m [93m                        ~~~~~~~~~~~~~~~~~~[0m
 
-Result (350 files): 
+Result (350 files):
 - 0 errors
 - 0 warnings
 - 36 hints

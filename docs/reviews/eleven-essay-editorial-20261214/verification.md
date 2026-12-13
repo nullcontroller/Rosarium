@@ -34,4 +34,4 @@
 
 ## 実行ログ
 
-[型・コンテンツ検査](logs/check.log)／[全322テスト](logs/test.log)／[通常ビルド](logs/build.log)／[レビュー用ビルド](logs/review-build.log)。ローカルパス表記だけを置換し、検査出力と失敗・成功の内容は変えていない。最新コミットへのCI結果はPR本文に追記する。
+[型・コンテンツ検査](logs/check.log)／[全322テスト](logs/test.log)／[通常ビルド](logs/build.log)／[レビュー用ビルド](logs/review-build.log)。ローカルパス表記を置換し、閲覧用diffとログの末尾空白だけを整理した。検査結果・本文の語句は変えていない。正確な適用差分はPRのFiles changedを参照。最新コミットへのCI結果はPR本文に追記する。
