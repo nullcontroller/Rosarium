@@ -3,7 +3,7 @@ const css=fs.readFileSync('src/styles/global.css','utf8'),file='src/data/editori
 const views=[['directory-names','ディレクトリ名から役割の仮説を立てる',['src/','api/','service/','repository/','config/']],['authorship-comparison','作成者の違い',['人間が書いた文章','AIが書いた文章']],['review-comparison','確認と確定の違い',['理解・検証・レビューを経て確定された文章','誰も十分に確認していない文章']]];
 const variants=[];
 for(const[key,title,items]of views)for(const kind of['wide','narrow'])for(const theme of['light','dark']){
- const W=kind==='wide'?640:320,H=key==='directory-names'?(kind==='wide'?146:244):(kind==='wide'?158:224),block=css.match(theme==='dark'?/:root\[data-theme="dark"\]\s*\{([\s\S]*?)\n\}/:/:root\s*\{([\s\S]*?)\n\}/)[1],color=k=>block.match(new RegExp('--'+k+':\\s*([^;]+);'))[1].trim(),c={bg:color('surface'),ink:color('ink'),line:color('accent'),soft:color('soft')};let bits=[];
+ const W=kind==='wide'?640:320,H=key==='directory-names'?(kind==='wide'?146:256):(kind==='wide'?158:224),block=css.match(theme==='dark'?/:root\[data-theme="dark"\]\s*\{([\s\S]*?)\n\}/:/:root\s*\{([\s\S]*?)\n\}/)[1],color=k=>block.match(new RegExp('--'+k+':\\s*([^;]+);'))[1].trim(),c={bg:color('surface'),ink:color('ink'),line:color('accent'),soft:color('soft')};let bits=[];
  const text=(x,y,lines,size=14)=>bits.push(`<text x="${x}" y="${y}" text-anchor="middle" font-size="${size}" fill="${c.ink}">${lines.map((s,i)=>`<tspan x="${x}" dy="${i?20:0}">${s}</tspan>`).join('')}</text>`);
  text(W/2,24,[title],15);
  if(key==='directory-names'){

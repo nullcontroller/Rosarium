@@ -24,7 +24,7 @@
       "theme": "light",
       "src": "/diagrams/expression/directory-names-narrow-light.svg",
       "width": 320,
-      "height": 244,
+      "height": 256,
       "title": "ディレクトリ名から役割の仮説を立てる"
     },
     {
@@ -33,7 +33,7 @@
       "theme": "dark",
       "src": "/diagrams/expression/directory-names-narrow-dark.svg",
       "width": 320,
-      "height": 244,
+      "height": 256,
       "title": "ディレクトリ名から役割の仮説を立てる"
     },
     {

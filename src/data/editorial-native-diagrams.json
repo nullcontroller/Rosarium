@@ -1254,7 +1254,7 @@
   "/diagrams/expression/directory-names-wide-light.svg": {
     "src": "/diagrams/expression/directory-names-narrow-light.svg",
     "width": 320,
-    "height": 244,
+    "height": 256,
     "wideSrc": "/diagrams/expression/directory-names-wide-light.svg",
     "wideWidth": 640,
     "wideHeight": 146,

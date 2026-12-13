@@ -40,12 +40,12 @@
     {
       "file": "public/diagrams/expression/directory-names-narrow-dark.svg",
       "before_sha256": null,
-      "after_sha256": "9d5380812f90f4eb93eeb41efdc9b74e23fcaa0e8c8f92c2a98f362509252429"
+      "after_sha256": "c0a3f5c540bdcc1e551b7b45af647cdc7e80b85fe4b3291cef763613820e9634"
     },
     {
       "file": "public/diagrams/expression/directory-names-narrow-light.svg",
       "before_sha256": null,
-      "after_sha256": "4f16e91c491e0cb5296196bc06f2bee055ca6f931b249775a92ebade62e2f414"
+      "after_sha256": "db6762b8280993d6d5db9997ccba9582c2e7ac27b368c66f320acd45a03bf2b0"
     },
     {
       "file": "public/diagrams/expression/directory-names-wide-dark.svg",
@@ -280,7 +280,7 @@
     {
       "file": "scripts/generate-expression-views.mjs",
       "before_sha256": null,
-      "after_sha256": "9258fec56a6f0d6d2160af3bbb3e179d81cd00a6e13ffe161aa5087dc3e81a45"
+      "after_sha256": "0d4e01d3a681a61bbd8c40694a039ef1c300ff539f6d4545d10ecb5e59fa236e"
     },
     {
       "file": "scripts/generate-legacy-analysis-views.mjs",
@@ -335,7 +335,7 @@
     {
       "file": "src/content/cases/customer-support-ai-dx/poc-metadata-improvement.md",
       "before_sha256": "3b691bff56940ad50011bd7fdc3fc331d8c51df6d7012c2afe5d1f90ce2bc192",
-      "after_sha256": "79db65b942b73a337b6221e9deb629c5651816457db8377f7d5c86d761ff0ba6"
+      "after_sha256": "f7f7ebe00aa76ad4f08c8894248b5ea9f15acd4e40105cdc85de3e8a58eb813c"
     },
     {
       "file": "src/content/cases/customer-support-ai-dx/responsibility-boundary.md",
@@ -380,7 +380,7 @@
     {
       "file": "src/data/editorial-native-diagrams.json",
       "before_sha256": "1504f8d887afa804335c8ad166ccf3faab174cb91f1cd853fd809fde4381c900",
-      "after_sha256": "98e369e3c0242a4f523f2c91db06c56358d5afe12874eefe01eecb00ee5e9cf3"
+      "after_sha256": "d422c09c95fc113ffffcea9a2f91f19756a07fa3a1cdd487f743c26beaf58cc7"
     },
     {
       "file": "src/data/visual-code-presentations.json",
