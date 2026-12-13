@@ -1,0 +1,17 @@
+--- before/src/content/foundations/ai-business-design/evaluating-business-efficiency.md
++++ after/src/content/foundations/ai-business-design/evaluating-business-efficiency.md
+@@ -1,12 +1,12 @@
+ ---
+ summary: 要件をAIで文書化しても設計レビューの合意に至らなかった経験から、理解・説明・レビューまで含めた業務の完成条件を考えます。
+ layer: publication
+-title: AI導入は効率化とは限らない
++title: "AIで速く作れても、仕事は速く終わらない"
+ kind: essay
+ section: foundations
+ status: published
+ created_at: "2026-09-21"
+-last_updated: "2026-12-10"
++last_updated: "2026-12-14"
+ entry_points:
+   - ai
+   - dx

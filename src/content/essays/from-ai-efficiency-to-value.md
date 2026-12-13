@@ -1,5 +1,5 @@
 ---
-title: "AIによる時間削減はゴールではない。生まれた時間をどう使うか"
+title: "AIで生まれた時間を、何へ配分するか"
 summary: "AIで削減できた時間を、誰の判断で何に使うのか。効率化と業務追加を同一視せず、品質・学習・顧客価値・負荷の適正化へ余力を配分する意思決定と、成果を確かめて見直す条件を考える。"
 section: essays
 layer: publication
@@ -8,7 +8,7 @@ publication_format: essay
 status: published
 published_at: "2026-10-16"
 created_at: "2026-10-16"
-last_updated: "2026-10-16"
+last_updated: "2026-12-14"
 update_type: revised
 update_note: "余力の使途を決める問いを軸に、業務追加と価値の区別、責任ある再配分と評価の論旨を明確化"
 ai_theme: ai-design

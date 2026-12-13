@@ -1,0 +1,74 @@
+[
+  {
+    "id": "essays/ai-investment-and-organizational-judgment",
+    "removedAnchors": [],
+    "handling": "既存アンカー維持"
+  },
+  {
+    "id": "essays/ai-roles-beyond-fde",
+    "removedAnchors": [
+      "ai人材はfdeだけではないこれから進む専門職の細分化",
+      "aiの社会実装とともに明確になる責任の境界",
+      "fdeが必要とされる背景",
+      "一つのaiシステムには複数の責任が存在する",
+      "ai人材を構成する専門領域",
+      "導入初期は横断し社会実装が進むほど分化する",
+      "fdeが不要になるわけではない",
+      "aiに詳しい人からaiの何を担う人へ",
+      "追記顧客自身が継続的に変えられる仕組みへ",
+      "作る費用が下がると依頼する前提も変わる",
+      "引き渡した後誰が変え続けるのか",
+      "implementationに加えarchitectureとenablementを担う"
+    ],
+    "handling": "旧市場予測の節は継承しない。旧URLはレビュー限定で同一ID復元。旧節の互換適用はレビュー待ち。"
+  },
+  {
+    "id": "essays/ai-capability-and-organization",
+    "removedAnchors": [],
+    "handling": "既存アンカー維持"
+  },
+  {
+    "id": "essays/ai-verification-cost-and-learning",
+    "removedAnchors": [],
+    "handling": "既存アンカー維持"
+  },
+  {
+    "id": "essays/ai-case-sharing-and-judgment",
+    "removedAnchors": [],
+    "handling": "既存アンカー維持"
+  },
+  {
+    "id": "essays/it-strategy-and-not-building",
+    "removedAnchors": [
+      "実際の使い分けから考える",
+      "定型の実行を既存ツールへ残した例",
+      "私は3つのaiを情報環境で使い分けている"
+    ],
+    "handling": "旧見出しの処理は下記の互換アンカーで保持。"
+  },
+  {
+    "id": "essays/ai-technical-debt-and-maintenance",
+    "removedAnchors": [],
+    "handling": "既存アンカー維持"
+  },
+  {
+    "id": "essays/legacy-change-and-retirement",
+    "removedAnchors": [],
+    "handling": "既存アンカー維持"
+  },
+  {
+    "id": "essays/human-ai-collaborative-review",
+    "removedAnchors": [],
+    "handling": "既存アンカー維持"
+  },
+  {
+    "id": "essays/from-ai-efficiency-to-value",
+    "removedAnchors": [],
+    "handling": "既存アンカー維持"
+  },
+  {
+    "id": "foundations/ai-business-design/evaluating-business-efficiency",
+    "removedAnchors": [],
+    "handling": "既存アンカー維持"
+  }
+]

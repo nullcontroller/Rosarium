@@ -1,4 +1,4 @@
-import {investmentRestoration,verifyInvestmentRestoration} from './investment-restoration-fixture.mjs';
+import {investmentRestoration,verifyInvestmentRestoration,restoredEssayIds} from './investment-restoration-fixture.mjs';
 /** ID checks use Git history, not a second hand-maintained content registry. */
 import fs from "node:fs";
 import path from "node:path";
@@ -133,8 +133,8 @@ export function verifyContentIds() {
   const errors = identityViolations(
     current,
     [...protectedEntries.values()],
-    // The author restored these same seven identities, not unrelated deleted IDs.
-    [...reserved.values()].filter(entry => !(entry.collection === "pages" && entry.id === investmentRestoration.id)),
+    // Only explicitly authorized same-identity review drafts are exempt from deleted-ID reservation.
+    [...reserved.values()].filter(entry => !(entry.collection === "pages" && restoredEssayIds().includes(entry.id))),
   );
   const config = fs.readFileSync("src/content.config.ts", "utf8"),
     old = git("show", ID_ADOPTION_BASE + ":src/content.config.ts");

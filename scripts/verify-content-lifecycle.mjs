@@ -1,3 +1,4 @@
+import {restoredEssayIds,verifyInvestmentRestoration} from './investment-restoration-fixture.mjs';
 import {beforePresentationRevision} from './presentation-revision-fixture.mjs';
 import { compatibilityFor } from "../src/data/compatibility-urls.mjs";
 import fs from "node:fs";
@@ -48,6 +49,15 @@ for (const record of report.entries) {
     assert(!fs.existsSync(`dist/${record.destination}/index.html`), `Removed source still served: ${record.destination}`);
     assert(!sitemap.includes(`https://rosarium-tech.com/${record.destination}/`));
     for (const feed of feeds) assert(!feed.includes(`https://rosarium-tech.com/${record.destination}/`));
+    continue;
+  }
+  if(restoredEssayIds().includes(record.destination)){
+    verifyInvestmentRestoration();
+    const current=YAML.parse(fs.readFileSync(`src/content/${record.destination}.md`,"utf8").match(/^---\r?\n([\s\S]*?)\r?\n---/)[1]);
+    assert.equal(current.status,"draft");assert.equal(current.public,false);
+    assert(!fs.existsSync(`dist/${record.destination}/index.html`));
+    assert(!sitemap.includes(`https://rosarium-tech.com/${record.destination}/`));
+    for(const feed of feeds)assert(!feed.includes(`https://rosarium-tech.com/${record.destination}/`));
     continue;
   }
   const raw = beforePresentationRevision(`src/content/${record.destination}.md`, fs.readFileSync(`src/content/${record.destination}.md`, "utf8").replace(/\r\n/g, "\n"));

@@ -1,3 +1,4 @@
+import {beforeEssayEditorial} from './investment-restoration-fixture.mjs';
 import {beforeLegacyRestoration} from './legacy-restoration-fixture.mjs';
 // Author-requested paragraph layout only, 2026-12-12. Exact body hashes keep later edits visible.
 import assert from 'node:assert/strict';
@@ -16,6 +17,7 @@ export const paragraphLayoutHashes = {
 export const paragraphBody = s => s.replace(/^---\n[\s\S]*?\n---\n/,'');
 export const paragraphOriginal = file => execFileSync('git',['show','7d3e7241:'+file],{encoding:'utf8'}).replaceAll('\r\n','\n');
 export function beforeParagraphLayout(file, source) {
+ source=beforeEssayEditorial(file,source);
  source=beforeLegacyRestoration(file,source);
  const expected=paragraphLayoutHashes[file];
  if(!expected)return source;
