@@ -36,7 +36,7 @@ order: 2
 ---
 ## 既存システムの課題
 
-<figure class="diagram diagram-static"><a href="/diagrams/legacy-analysis/boundary-wide-light.svg" aria-label="システム境界と、連携先への情報の受渡しを拡大表示"><img src="/diagrams/legacy-analysis/boundary-wide-light.svg" width="640" height="366" alt="システム境界と、連携先への情報の受渡し。構成要素と連携先の責務を分け、変更時に確認する範囲を整理します。" loading="lazy" decoding="async" /></a><figcaption><strong>システム境界と、連携先への情報の受渡し</strong><p>構成要素と連携先の責務を分け、変更時に確認する範囲を整理します。 構成を抽象化した模式図です。</p></figcaption></figure>
+<figure class="diagram diagram-static"><a href="/diagrams/legacy-analysis/boundary-wide-light.svg" aria-label="プロジェクト構成と他システムとの関係を確認するを拡大表示"><img src="/diagrams/legacy-analysis/boundary-wide-light.svg" width="640" height="252" alt="プロジェクト構成と他システムとの関係を確認する。共通の分析工程のうち、プロジェクト全体と他システムとの関係を把握する段階を強調した概念図。" loading="lazy" decoding="async" /></a><figcaption><strong>プロジェクト構成と他システムとの関係を確認する</strong><p>共通の分析工程のうち、プロジェクト全体と他システムとの関係を把握する段階を強調した概念図。</p></figcaption></figure>
 
 対象は、Windows上で動く**約3万行のC#業務アプリケーション**だった。他システムと連携して業務を処理しており、このアプリケーションの内部だけを調べれば変更を判断できるわけではなかった。
 

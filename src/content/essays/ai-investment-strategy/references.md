@@ -35,4 +35,4 @@ order: 13
 - [GOV.UK：How to set performance metrics for your service](https://www.gov.uk/service-manual/measuring-success/how-to-set-performance-metrics-for-your-service) — 目的・期待する変化と測定の対応。
 - [IPA：デジタルスキル標準ver.2.0の改訂説明](https://www.ipa.go.jp/pressrelease/2026/press20260416.html) — ビジネス変革に必要な役割とスキルの整理。
 
-既存2記事で確認した公開資料を再利用しています。公開資料の確認記録は2026年12月6日。一般的手法を仮想業務へ接続した構成、責任配置と投資の提案は著者の考察であり、特定の組織モデルの成功や育成効果を実証するものではありません。
+公開資料の確認日は2026年12月6日です。仮想業務への手法の適用、責任の配置、投資方針は、これらの資料を踏まえた著者の考察です。

@@ -22,7 +22,7 @@ order: 3
 
 ## 第Ⅱ部：現業担当者は、どう改革を構想するか
 
-ここからは、架空の「申請の受付・確認・承認」を一貫した例にします。**説明用の仮想事例であり、実在企業や著者の勤務先の業務、実装済みのシステム、実測した成果ではありません。**
+架空の「申請の受付・確認・承認」を例に、業務を構造的に捉える方法を考えます。
 
 「確認が大変なのでAIで自動化してほしい」から、「誰が何を判断する必要があり、なぜ照会と手戻りが生じるのか」へ問いを変えます。担当者が申請項目、受付記録、承認条件、後続部門の成果物を確認し、改善仮説を持ち寄れば、専門家は不足する分析と技術を補えます。
 
@@ -55,7 +55,7 @@ order: 3
   </div>
 </figure>
 
-IPOの入力・変換・出力という見方は[Open Universityの教材](https://www.open.edu/openlearn/money-business/business-strategy-studies/introduction-operations-management/content-section-2)、SIPOCとHTAはAHRQの[業務境界](https://digital.ahrq.gov/health-it-tools-and-resources/evaluation-resources/workflow-assessment-health-it-toolkit/all-workflow-tools/sipoc)・[タスク分析](https://digital.ahrq.gov/health-it-tools-and-resources/evaluation-resources/workflow-assessment-health-it-toolkit/all-workflow-tools/hierarchical-task-analysis)の説明を参照しています。図はそれらの転載ではなく、今回の仮想例から制作したものです。
+IPOの入力・変換・出力という見方は[Open Universityの教材](https://www.open.edu/openlearn/money-business/business-strategy-studies/introduction-operations-management/content-section-2)、SIPOCとHTAはAHRQの[業務境界](https://digital.ahrq.gov/health-it-tools-and-resources/evaluation-resources/workflow-assessment-health-it-toolkit/all-workflow-tools/sipoc)・[タスク分析](https://digital.ahrq.gov/health-it-tools-and-resources/evaluation-resources/workflow-assessment-health-it-toolkit/all-workflow-tools/hierarchical-task-analysis)の説明を参照しています。図は、これらの考え方を用いて仮想の申請業務を表したものです。
 
 境界が曖昧ならSIPOC、判断に必要な作業の抜けを疑うならHTA、引継ぎや待ちを見たいなら業務フローを選びます。すべてを作ることを完了条件にせず、不確実な点を減らせたかで評価します。
 

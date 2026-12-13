@@ -38,9 +38,9 @@ order: 7
 
 構造分析では、システム全体から主要な構成要素、クラス、関数へ段階的に分析し、それぞれの役割と依存関係を整理した。しかし、構成要素の一覧だけでは、ある機能を利用したときに何がどの順序で実行されるかまでは分からない。
 
-そこで、ユースケース分析として、利用者が実現したいことを起点に、関連する構成要素、処理経路、呼出し関係、条件分岐及び処理結果を確認した。画面上の操作はユースケースを具体的に追うための入口であり、画面操作の調査だけを目的としたものではない。
+そこで、ユースケース分析として、利用者が実現したいことを起点に、関連するソースコード、処理経路、呼出し関係、条件分岐及び処理結果を確認した。画面操作を入口として、機能が実行される際の処理を追跡した。
 
-<figure class="diagram diagram-static" aria-labelledby="analysis-use-case-caption"><a href="/diagrams/legacy-analysis/use-case-wide-light.svg" aria-label="開始から終了まで追い、確認内容を仕様文書へ整理するを拡大表示"><img src="/diagrams/legacy-analysis/use-case-wide-light.svg" width="640" height="320" alt="開始から終了まで追い、確認内容を仕様文書へ整理する。入力条件で処理を実行する説明用ユースケースです。①受付→②条件確認→③実行→④結果表示、条件に不適合なら⑤不備通知で終了します。番号と矢印を追い、下段の同じ番号で仕様書に記録する情報を確認できます。実システムの実装を再現した図ではありません。" loading="lazy" decoding="async" /></a><figcaption id="analysis-use-case-caption"><strong>開始から終了まで追い、確認内容を仕様文書へ整理する</strong><p>入力条件で処理を実行する説明用ユースケースです。①受付→②条件確認→③実行→④結果表示、条件に不適合なら⑤不備通知で終了します。番号と矢印を追い、下段の同じ番号で仕様書に記録する情報を確認できます。実システムの実装を再現した図ではありません。</p></figcaption></figure>
+<figure class="diagram diagram-static" aria-labelledby="analysis-use-case-caption"><a href="/diagrams/legacy-analysis/use-case-wide-light.svg" aria-label="ユースケースに関連するソースコードを分析するを拡大表示"><img src="/diagrams/legacy-analysis/use-case-wide-light.svg" width="640" height="252" alt="ユースケースに関連するソースコードを分析する。ユースケースに関連する複数のソースファイルを調べ、機能ごとの処理内容を仕様文書に整理する概念図。" loading="lazy" decoding="async" /></a><figcaption id="analysis-use-case-caption"><strong>ユースケースに関連するソースコードを分析する</strong><p>ユースケースに関連する複数のソースファイルを調べ、機能ごとの処理内容を仕様文書に整理する概念図。</p></figcaption></figure>
 
 ## 関連する内部処理を追い、コードと実動作を照合する
 

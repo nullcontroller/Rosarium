@@ -40,7 +40,7 @@ order: 3
 
 フォルダ構成、ファイル一覧、クラスの役割、機能単位の分類をMarkdownへ整理した。軽量なテキストで構造を表せるため、後の調査で分かったことも更新しやすい。
 
-<figure class="diagram diagram-static" aria-labelledby="analysis-top-down-caption"><a href="/diagrams/legacy-analysis/top-down-wide-light.svg" aria-label="全体から、分析対象の粒度を段階的に細かくするを拡大表示"><img src="/diagrams/legacy-analysis/top-down-wide-light.svg" width="640" height="320" alt="全体から、分析対象の粒度を段階的に細かくする。同じシステムを、全体・構成要素・クラスとファイル・関数へ展開する模式図です。実際の階層数や要素数ではありません。" loading="lazy" decoding="async" /></a><figcaption id="analysis-top-down-caption"><strong>全体から、分析対象の粒度を段階的に細かくする</strong><p>同じシステムを、全体・構成要素・クラスとファイル・関数へ展開する模式図です。実際の階層数や要素数ではありません。</p></figcaption></figure>
+<figure class="diagram diagram-static" aria-labelledby="analysis-top-down-caption"><a href="/diagrams/legacy-analysis/top-down-wide-light.svg" aria-label="プロジェクト全体から詳細へ分析するを拡大表示"><img src="/diagrams/legacy-analysis/top-down-wide-light.svg" width="640" height="252" alt="プロジェクト全体から詳細へ分析する。プロジェクト構成からフォルダ・ファイル、ソースコードへ分析を進め、ユースケースごとの処理内容と合わせて仕様文書に整理する概念図。全体構成の把握を強調している。" loading="lazy" decoding="async" /></a><figcaption id="analysis-top-down-caption"><strong>プロジェクト全体から詳細へ分析する</strong><p>プロジェクト構成からフォルダ・ファイル、ソースコードへ分析を進め、ユースケースごとの処理内容と合わせて仕様文書に整理する概念図。全体構成の把握を強調している。</p></figcaption></figure>
 
 ## 名前から得られる仮説と、コード上の事実を分ける
 

@@ -92,6 +92,6 @@ order: 7
 
 <span id="investigation-figure-12" aria-hidden="true"></span>
 
-修正案の採否と効果確認は、コード生成AIの評価と採用設計でも扱っている。自分が検証できる範囲を絞り、根拠を確認して引き継ぐことが、担当者の修正・検証へつながった。
+自分が検証できる範囲を絞り、根拠を確認して引き継ぐことが、担当者の修正・検証へつながった。
 
 <span id="investigation-roles-caption"></span>

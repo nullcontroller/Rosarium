@@ -51,7 +51,7 @@ order: 4
 
 資産額だけでは、設定した投資方針に沿っているかを判断できない。そこで、評価額に加えて目標・実績配分、目標との差、価格条件、保有方針を確認する構成とした。図4は、配分差を調整の検討へつなげる表示例である。
 
-<figure class="diagram diagram-static" aria-labelledby="portfolio-figure-2-title" aria-describedby="portfolio-figure-2-note"><a href="/assets/personal-asset-dx/portfolio-02-assets.webp" aria-label="資産配分と個別資産の統合管理を拡大表示"><img src="/assets/personal-asset-dx/portfolio-02-assets.webp" alt="資産配分と個別資産の統合管理。説明用に単純化した再現画像" width="1536" height="1024" loading="lazy" decoding="async" /></a><figcaption class="figure-caption"><p id="portfolio-figure-2-title" class="figure-title"><strong>図4　資産配分と個別資産の統合管理</strong></p><p id="portfolio-figure-2-note" class="figure-note">※ 投資資産だけを分母にした配分と、その差を確認する例です。実際の画面配置をそのまま再現したものではありません。 説明用の再現画像で、数値は架空データです。</p></figcaption></figure>
+<figure class="diagram diagram-static" aria-labelledby="portfolio-figure-2-title" aria-describedby="portfolio-figure-2-note"><a href="/assets/personal-asset-dx/portfolio-02-assets.webp" aria-label="資産配分と個別資産の統合管理を拡大表示"><img src="/assets/personal-asset-dx/portfolio-02-assets.webp" alt="資産配分と個別資産の統合管理。説明用に単純化した再現画像" width="1536" height="1024" loading="lazy" decoding="async" /></a><figcaption class="figure-caption"><p id="portfolio-figure-2-title" class="figure-title"><strong>図4　資産配分と個別資産の統合管理</strong></p><p id="portfolio-figure-2-note" class="figure-note">※ 投資資産だけを分母にした配分と、その差を確認する例です。説明用の再現画像で、数値は架空データです。</p></figcaption></figure>
 
 現金も、現在残高だけを見て投資可能額と判断してはならない。給与、固定費、変動支出、予定入出金を管理し、将来残高を算出する構成とした。これにより、今後の支払いと生活防衛資金を含む資金需要を確認できる。図5は残高と予定収支の関係を示す。アプリ内の振替は両残高と記録をまとめて更新し、所得や消費として二重に計上しない。
 
@@ -65,7 +65,7 @@ order: 4
 
 <figure class="diagram diagram-static" aria-labelledby="portfolio-figure-4-title" aria-describedby="portfolio-figure-4-note"><a href="/assets/personal-asset-dx/portfolio-04-crash.webp" aria-label="市場急落に備えた段階的購入計画を拡大表示"><img src="/assets/personal-asset-dx/portfolio-04-crash.webp" alt="市場急落に備えた段階的購入計画。説明用に単純化した再現画像" width="1536" height="1024" loading="lazy" decoding="async" /></a><figcaption class="figure-caption"><p id="portfolio-figure-4-title" class="figure-title"><strong>図6　市場急落に備えた段階的購入計画</strong></p><p id="portfolio-figure-4-note" class="figure-note">※ 条件と段階別予算を事前に整理する例です。検討予算は例示用の設定であり、現金画面の単純差額とは別です。 説明用の再現画像で、数値は架空データです。</p></figcaption></figure>
 
-下落条件、目標配分との差、利用可能資金、段階別予算を関連付け、複数の商品が条件を満たしても共通の購入可能資金を超過しないよう扱う。平常時の方針と現在の条件を比較できるため、その場の心理状態だけに依存しない判断を支援できると考えた。前提が変われば計画も見直す。これは暴落予測や自動売買ではなく、人間の判断を支える設計であり、判断ミスの完全防止を確認したものではない。
+下落条件、目標配分との差、利用可能資金、段階別予算を関連付け、複数の商品が条件を満たしても共通の購入可能資金を超過しないよう扱う。平常時の方針と現在の条件を比較し、その場の心理状態に左右されずに検討するための情報を示す設計とした。前提が変われば計画も見直し、売買は利用者が判断して行う。
 
 ## 4.3 計算・保存・継続運用の品質を確保する
 
@@ -73,4 +73,4 @@ order: 4
 
 保存は更新番号で競合を検出し、関連データが整合した状態を確定する。価格取得に失敗したときは最後の有効値を保持し、状態を示して再試行する。自動バックアップと履歴を残し、復旧ではファイルの存在だけでなく、読み戻したデータで計算と表示を再現できるかを確認する工程としている。
 
-これらは、必要以上の機能を削る方針でも残す品質対策である。実装を確認できることと、全金融条件・全非機能要件・全面的な媒体障害復旧を試験済みであることは区別している。
+これらは、必要以上の機能を削る方針でも残す品質対策である。

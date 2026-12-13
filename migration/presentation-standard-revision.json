@@ -1,16 +1,16 @@
 {
   "baseline": "7394e5d65d7057e96fb255fb6b0e9371514def87",
-  "authorization": "Use-case trace and common role model; static pseudo-diagram conversions; cryptography stage failures; shared expression standard; customer prose, documented cause analysis and removal of unconfirmed business projections. No production approval.",
+  "authorization": "Actual source-analysis artifacts and two analysis methods replace invented class traces per latest author correction; site-wide natural prose audit; static pseudo-diagram conversions; cryptography stage failures; protected original prose; customer PoC definitions and removal of business projections. No production approval.",
   "entries": [
     {
       "file": "docs/authoring-guide.md",
       "before_sha256": "57cffa6ec17d62558410592bd11152e40ac3c8b28f10e2e63fbc79c2b54a7cd4",
-      "after_sha256": "2787869395486f88efbdcbd4f2bf0b0fb54594c22ddee0cbdf86e3635caa86fc"
+      "after_sha256": "56ada4fe24c9732d8ce2d680a2a2f9131fe3080ea2233710fd01fb64420bc62f"
     },
     {
       "file": "docs/visual-editorial/design-standard.md",
       "before_sha256": "7616acc0e0e83aeea32434490cad2d5408d0cda2a245ce893b7ef37a84e59fd6",
-      "after_sha256": "94c9447c2b99368cc0232ce0fb2413cd18a754f7786e4ee696a9b60d670a8b2f"
+      "after_sha256": "321547b622b1d9e2ccb10c82a51d69a961d2efff3d831fa52dd204cf43203dd5"
     },
     {
       "file": "public/diagrams/editorial/visual-flows.css",
@@ -80,202 +80,202 @@
     {
       "file": "public/diagrams/legacy-analysis/before-after-narrow-dark.svg",
       "before_sha256": "720666ccaebbbb519e8b677d0ab96fe71e11ad4d381a52dfabd52112056ffb70",
-      "after_sha256": "1d358f261a7351260085e89c8b689377a4051c4bf44952af2fc6fa2ef3b78449"
+      "after_sha256": "37495054df24ebbc3bc7a3eba6bdafaeb35ace1993b323af25b741408de686fa"
     },
     {
       "file": "public/diagrams/legacy-analysis/before-after-narrow-light.svg",
       "before_sha256": "1bf17668621dcb614fc5c274e3ff8bd26e630b3da317538af2d2d430da0f18eb",
-      "after_sha256": "20c296f11f6b25a3b806f1b5e77c3cedb8fb469b189f123ce2f2419392ceca8b"
+      "after_sha256": "4ff24d6474e1a9958fbe98d9541470e92569838ffd9a118307489f2b27cf67e7"
     },
     {
       "file": "public/diagrams/legacy-analysis/before-after-wide-dark.svg",
       "before_sha256": "b757f52d472c91cb085a5887cec1a7847f869e3a2e009d7f3f64232597cf8abf",
-      "after_sha256": "66cd77d94f5aa83cc511938bd5598f48e0f476cd05f3525949184cf81f353b71"
+      "after_sha256": "834497b085731220456a0ae5e009f40bc4365011afdf92c363db42655a22ced7"
     },
     {
       "file": "public/diagrams/legacy-analysis/before-after-wide-light.svg",
       "before_sha256": "e322d2f36b5423d877194cdbf0a626822c94544c568d144856aa0674f8a99fdd",
-      "after_sha256": "5fa12c039253c2be26cdc8f0fa3ae9bbbb170a742bd69d2614543eef65d7eaaa"
+      "after_sha256": "bbcc67157e5aac92cff72bfea90bf387518d160748633df265bc5955b220c2f6"
     },
     {
       "file": "public/diagrams/legacy-analysis/black-box-narrow-dark.svg",
       "before_sha256": "17dd2f9f5be94523581790a1cf3e93ab2ad89f4ca63f44dd9deb31d6706d4a5b",
-      "after_sha256": "4833c72c6ad6179604c7498e95eae2d94f8b3ae5bf2461dd8a3e04f10cb1f702"
+      "after_sha256": "8ecf25dd7ba7c702c642e6446fc11a712e90f99edf39b3add37a21074e0dd6b2"
     },
     {
       "file": "public/diagrams/legacy-analysis/black-box-narrow-light.svg",
       "before_sha256": "d0ec5812a4c51e4f8dadbe5bf3c4e414f9a66d461fbc44a7b241bb0824132617",
-      "after_sha256": "dd007f0d04f0669895affa3243bcb184730d53c269187a2c96c5c46b9af6cc7e"
+      "after_sha256": "6cc0e0adedbf54fecb76c644284fb185790022964a25add9880e05af85313937"
     },
     {
       "file": "public/diagrams/legacy-analysis/black-box-wide-dark.svg",
       "before_sha256": "4b8e9c48b6f2fdadacd8c969810f3edefdb3d781cd8cc53c52f1b70596e56ccb",
-      "after_sha256": "d4c140e22f4154daded70fdca51113689c6dfcfc9081a85a21e4120288694c2b"
+      "after_sha256": "10ffe5f537134fba2da172bebb0b3949a3f86eb4745a6a4d4ae87447fbab7d33"
     },
     {
       "file": "public/diagrams/legacy-analysis/black-box-wide-light.svg",
       "before_sha256": "6965abde06f4fbd9f33d292dce471d9f87f4039e38c295987e52a307a14422e8",
-      "after_sha256": "6640dfdcdff923af29e45d6391e40df74d6a23bbcd79d66184de17da40b08740"
+      "after_sha256": "dd36b527bc12cc78e15047342961811b9b250693d479f17dc960deecbb437be9"
     },
     {
       "file": "public/diagrams/legacy-analysis/boundary-narrow-dark.svg",
       "before_sha256": "1d31e6da48e68b209c432a190d63c8dc50b142f5c794c61d5d592e152e520f81",
-      "after_sha256": "f059ef20dc6c37c7c787fb881fb7bfa1c447bff4dc3f0c690969386584be3456"
+      "after_sha256": "d779d868896fee44a1c7d64cd0ad443fc061d6c3092d60af5dbc24fd00b22811"
     },
     {
       "file": "public/diagrams/legacy-analysis/boundary-narrow-light.svg",
       "before_sha256": "f8a775999939ece6ed356d7c1349b14e006cc91caac6e98ec010356bdbea94d6",
-      "after_sha256": "6c2eaaab2aec659d7962a5af1be5250a902ff806aa108102b2b1957bc0e6246b"
+      "after_sha256": "e99ea2074c75d69683b7cd62198fced723b4a6f334f3984ccce1a9b4ac7c5494"
     },
     {
       "file": "public/diagrams/legacy-analysis/boundary-wide-dark.svg",
       "before_sha256": "237f32af37a72def5068585cb164690c18f0d709b0b8db2caeb7ec3e18c16429",
-      "after_sha256": "b79c29918830a0278b7d8bb171e248431a37f695e8f25a511d123aa9f39950d0"
+      "after_sha256": "ab4cdfc5f25b4883386b4d846889fcfd5c2eae7ee272d847898d2a5154707c64"
     },
     {
       "file": "public/diagrams/legacy-analysis/boundary-wide-light.svg",
       "before_sha256": "7454aceebf70c8f43de4b99f8b116257d3e4bfdb7820178e79662390a879b842",
-      "after_sha256": "2fe43d6f17ef68f091996bc950cea753114ebe11d3a2904d299a1d88a31972cb"
+      "after_sha256": "e2cc20b8e1e3af89e372105e2801b0305094a612eee49d48b44b2930f61ed968"
     },
     {
       "file": "public/diagrams/legacy-analysis/change-decision-narrow-dark.svg",
       "before_sha256": "544d9bf07b811a3abbabd99888302bd73b86f30cef12a574a2f79d2a468014ca",
-      "after_sha256": "ad0350340bc1d6a84bcdb476529f6e51b2d7decd038aede4ba859fbf357870ee"
+      "after_sha256": "344a889e9e21b30afb360e901359773adb08cb15afba396ba2215589f1778912"
     },
     {
       "file": "public/diagrams/legacy-analysis/change-decision-narrow-light.svg",
       "before_sha256": "4d458fc2948e707fc39976f4b34015e177db0eedb1ac330405e0310b7777e2ed",
-      "after_sha256": "cb721847c752635be65271fe6e616309ed2ea079d5472bab62d1b69a4350e425"
+      "after_sha256": "e47d3704badf75e7983f7530bdcef05bccb01d89b56d76dabc6f69071aa609d6"
     },
     {
       "file": "public/diagrams/legacy-analysis/change-decision-wide-dark.svg",
       "before_sha256": "63b3e3fc325ae7d580e55dad8fc3c5b9d36b7290e6f31ae51f4e22d265365c1d",
-      "after_sha256": "4546d24acc2734fc770ea7d67dd5f5018aeee9edac05e15eca7ee4d701f73099"
+      "after_sha256": "6ca77773ef9e1d3e758cab8286f5c8600b5dfe52b5def3f9d119b59f41af26f9"
     },
     {
       "file": "public/diagrams/legacy-analysis/change-decision-wide-light.svg",
       "before_sha256": "70f5f539489bc909a68b2072820a23c55eaa6b429f27f55b420155d555b77d6e",
-      "after_sha256": "5709300b26ca5a2908307f331c0a5b5a85a897d09254d17225559b4902a41b9d"
+      "after_sha256": "4fccb192cf297a5366efe38306872018dd713e7b1a5e6cb0bf21a3396706e2b9"
     },
     {
       "file": "public/diagrams/legacy-analysis/classes-narrow-dark.svg",
       "before_sha256": "8320374aa4ffa398b594c3146f016372f2f146eae9e0acd5cde5e9b98474cb5d",
-      "after_sha256": "5c64109c3aa694693d258b407e3783b98ec2c435e2f6b22d61ed1e5ea520ec61"
+      "after_sha256": "488084c13cf572f15790401b9cd14a6adf73084cb49fc5907a95fbe51485cbc8"
     },
     {
       "file": "public/diagrams/legacy-analysis/classes-narrow-light.svg",
       "before_sha256": "df02300254a85fe4957b40968afbfcb07068a5f04f87c00f2a1544662ef268fe",
-      "after_sha256": "36e47ffea77db59752f60a5d1464aa0b26bc0056899fcf95f0613e306c63e942"
+      "after_sha256": "d89cc12276b38d29d20cf1640502806654cc5f3ef7777e7deb5dd6a2c93a6b24"
     },
     {
       "file": "public/diagrams/legacy-analysis/classes-wide-dark.svg",
       "before_sha256": "2e976bf339500aba71b243c6ab1e5f19103b4f5544ca3fe014b406689b71014c",
-      "after_sha256": "0c427a412a7f5ef337f6b9939ff24f5a110340dbc4a973e3e0b928cc073ae06f"
+      "after_sha256": "ad7ca1e16553a281a57512c760700b4b9301e46df3bb13c78bd89477ffbee0d8"
     },
     {
       "file": "public/diagrams/legacy-analysis/classes-wide-light.svg",
       "before_sha256": "c49ae3d0c27596e3ff387ea043ced256c6b889aad349986045401b380a00e3ef",
-      "after_sha256": "312800b336756a612d3fdda385e9d9928278c114a982179e8076feccdae3e09c"
+      "after_sha256": "74e7d3e41460158fe2d3388a64b473705e8e7e9d57f1c5bd0d7cdef4c897ebed"
     },
     {
       "file": "public/diagrams/legacy-analysis/functions-narrow-dark.svg",
       "before_sha256": "8da862b1adac982c73e3763fc7f1fdb486d81ed5ca3b6065f33fe2ecb2c1bfac",
-      "after_sha256": "e36af3eee92300362daa2071cea768665494f9d81e09bb28cce4e9131924dd97"
+      "after_sha256": "98e98be2729801089e0ed1491b7e95d049a6f13bef16da8e4108f3b35a41324d"
     },
     {
       "file": "public/diagrams/legacy-analysis/functions-narrow-light.svg",
       "before_sha256": "05d7abf44bd6bc2e42b3156b0dd984e2250b2d4df645d32736a7b52b69988acb",
-      "after_sha256": "538c73505278cbcd67e259325ab6f70cb0249f89e66bf613f47481099631c97f"
+      "after_sha256": "0435594023d8d8a4e6a75c724ca7d1f03e6c58c766614ddb45b506e0b8f9112d"
     },
     {
       "file": "public/diagrams/legacy-analysis/functions-wide-dark.svg",
       "before_sha256": "2d42fedef3f77cdb85edad202aedf3453f723128e66a949a10981feed1b0a83e",
-      "after_sha256": "fae6eace2eb034a03a84b5fa3782d2178cff8d6d659a13807833195e827f19cf"
+      "after_sha256": "8bf33bf092018e0913f9cb82ee0d0591af65a0b9e0bbf145fc535c4dcdd7e754"
     },
     {
       "file": "public/diagrams/legacy-analysis/functions-wide-light.svg",
       "before_sha256": "a34238a366be057b3a9b602147e77f47b2469865abb07a5981251559cc5b45d6",
-      "after_sha256": "e49667462b728d5deba0c4387a09eb1a421caf9f7c914fbebd775f86f4c272dc"
+      "after_sha256": "d52ca1770c3c8d74262365aee6bb517960258fe8cbe9fbbf59a3ea16694ec284"
     },
     {
       "file": "public/diagrams/legacy-analysis/specification-narrow-dark.svg",
       "before_sha256": "f2ae3dd1e7fb777a42ea6d67954ea22851c0c2906d9697cfa4b16dfcc475276c",
-      "after_sha256": "59a64da7c5ac5d2ee6af7bfa4f97b4ab5539e600128dea06a4eb49e5c3d9984e"
+      "after_sha256": "76010b92316af2ec295db48b9e855302212eba7710d9e3422666875918f18bc5"
     },
     {
       "file": "public/diagrams/legacy-analysis/specification-narrow-light.svg",
       "before_sha256": "d744cd6ee28d71fd8f8a5f01392fb0092efebb9262447b216de33f0ebfcf024c",
-      "after_sha256": "587934e14aa9f33f1631cc841819e71ea0d51988f6e2abaa6a3631d3472b3e02"
+      "after_sha256": "8b5a5fa758255b913a10bd8eda41542d31967cec52ae4ce7b409d18e1e66c9f6"
     },
     {
       "file": "public/diagrams/legacy-analysis/specification-wide-dark.svg",
       "before_sha256": "c727fd9c55bd85e0269c82ff32bcb21d4caddf3ad92fc773c583f45266ea4347",
-      "after_sha256": "bd6d510aaebb6078f0f51aeb93d5a176d420398dce0fc22f4a8f8a2c0e06540e"
+      "after_sha256": "cb165d59ac20342dabd68028d9fea4ae8233f5ccc0c5aeafa24b707f37b4727e"
     },
     {
       "file": "public/diagrams/legacy-analysis/specification-wide-light.svg",
       "before_sha256": "9c31d945610cc3a1aea86eafa854ef036e91b8dd55b135c7bb3084df7a97c193",
-      "after_sha256": "8a954aaced5c834019d26d3c0378c1bc5cab62b5d87dcd91753bdbd7242a42c9"
+      "after_sha256": "a53df3306e91128497f46ae126dbf75519b9653117f0909aa9702417d3828bd9"
     },
     {
       "file": "public/diagrams/legacy-analysis/top-down-narrow-dark.svg",
       "before_sha256": "0d84ef438af6363399c40ca95a6642b6ba747f9f2c66045c57fe3a52ea46e2c6",
-      "after_sha256": "eb96b9438c9587efbd4648005edd10af0820223b8de1c72bd1081290498ff78a"
+      "after_sha256": "0bf21e0f15ce9cbe6ae099b33b9af87878ff9210739f7a4babc60391b4539885"
     },
     {
       "file": "public/diagrams/legacy-analysis/top-down-narrow-light.svg",
       "before_sha256": "46d05cdd612cf7c80d519bfee3f30699b0031fa55ccf9ad72b836c9afc145111",
-      "after_sha256": "8f0be959bc29f35ed1a457738edeee4a2c594a9a8b33b6411c29390ecf99b9a6"
+      "after_sha256": "57afb6f31f8c763fb5221863580ec26f57a245bbddda9117fbce2a9020bc3512"
     },
     {
       "file": "public/diagrams/legacy-analysis/top-down-wide-dark.svg",
       "before_sha256": "ebedf1885a054972d425f407e439461dcd06fa51aab557a8c76b3c0fe0dca09e",
-      "after_sha256": "f070810995f5b46b7074042cffd74cfba7dc41f6a6baa5f7c3ed50cbee4c44db"
+      "after_sha256": "953a9b307676acea04db1bdcb1fdf47534684d4e7951bae3bb60c2f04d77507d"
     },
     {
       "file": "public/diagrams/legacy-analysis/top-down-wide-light.svg",
       "before_sha256": "be30b224ef6664f741bb221d7cd98fc813c22c9582dba6cd805171b37a4f2617",
-      "after_sha256": "c397371a39fc98cf5ad409eefeb0efd2738833bae53dbaa675ec06913bbdaf30"
+      "after_sha256": "520e113aa420a84168d249070f9180e410bccaa4a8204ef7de6df3ed608992cb"
     },
     {
       "file": "public/diagrams/legacy-analysis/two-views-narrow-dark.svg",
       "before_sha256": "65b8d5dd706ffcef4bf95d9f8ca6e35c7f744a72acad903048d2a062b74f58c4",
-      "after_sha256": "145f62b9bfeb30d67097e0c106ed01cfb24137fe65c8370a46432d7193a6f526"
+      "after_sha256": "fb3cf0a7cedc0c77488ba968cd8817806da1241e8ce9ff84dfd76f22e0bccc0f"
     },
     {
       "file": "public/diagrams/legacy-analysis/two-views-narrow-light.svg",
       "before_sha256": "ef39fa0cdbbc4a4ff7ece0cab90403bf42758e75be060c7d26f4b02d452b6a43",
-      "after_sha256": "94a806428dadcc2cf59e37718a91c07d31cbacb0c7ebde39358580ba01979442"
+      "after_sha256": "fb0e03121a6b13ea412b50f946f41865e3855d5ac77d1703c94450eda4ac4fe2"
     },
     {
       "file": "public/diagrams/legacy-analysis/two-views-wide-dark.svg",
       "before_sha256": "051c13a2a1b249acf8916ac7d698b45c0c3f35a4b5379de24a00167055615a8f",
-      "after_sha256": "2a6751d29ece88f64779b267111b9d957ede347d2cedc81d3eb79597069f3f80"
+      "after_sha256": "4fb42297670568071b5f9d883d1a332607e964539a44d41715ecab16488d0d01"
     },
     {
       "file": "public/diagrams/legacy-analysis/two-views-wide-light.svg",
       "before_sha256": "664c14f4196062cab96277e3a05d5d777e8d7dc29434a5302e443652007e51aa",
-      "after_sha256": "44e9ea280dd886a3b4691e7faacd99d845ae133f4463b0baf69f63d38f194811"
+      "after_sha256": "426e6605693715d7f268ef590e1f574fe190fdfebf25d4342d73723834296d2e"
     },
     {
       "file": "public/diagrams/legacy-analysis/use-case-narrow-dark.svg",
       "before_sha256": "72690b3d3e2fbec68afe9ab971da901c6bb2b4b513295caec79ddf55a37696c7",
-      "after_sha256": "ec6373900255025d2c11b834c37d1369968d2251b371e658c1528d9f3d7f3df4"
+      "after_sha256": "7662b9f2befa3dc338b01eea73de40d5175c5028fe583ce30b2aeed0741a94b0"
     },
     {
       "file": "public/diagrams/legacy-analysis/use-case-narrow-light.svg",
       "before_sha256": "2e705df1483a6ff7bbb688aa064b30c69e9867978ad943798afd069aa6db9ac0",
-      "after_sha256": "161d2153f020ee8c3944a3c7a39eba416ca0fbe8bba165ee3eb39b294247e83b"
+      "after_sha256": "95870e7b08cbb70b781869e13d01a35c08420d6f00f0fc7da58167ebe872a88e"
     },
     {
       "file": "public/diagrams/legacy-analysis/use-case-wide-dark.svg",
       "before_sha256": "c37bcaaff00e8f1cd796112ed988e6a70d5912473cabc20ba5502b74dca35284",
-      "after_sha256": "e7b3fe3c85dbcad701ff0f9ac08934ae684681cffb242a6a7c8c12d47c99048f"
+      "after_sha256": "bcb1c7852d799b13176731f5928ae5bf45337c25d2081a375619f8a12f66c203"
     },
     {
       "file": "public/diagrams/legacy-analysis/use-case-wide-light.svg",
       "before_sha256": "be703aeac399144e1e79007491d8b1dc382cd2b5ae60f7c13e26172ebc572a73",
-      "after_sha256": "6c0f450388c4dbcc67d468a9426ae99117f556106b9a31257b785498afcb8df2"
+      "after_sha256": "7d35bcb2d6933d4910092091ee99fd0b41d7dcad49449acd4159f9b5a63e6c3d"
     },
     {
       "file": "scripts/generate-expression-views.mjs",
@@ -285,7 +285,7 @@
     {
       "file": "scripts/generate-legacy-analysis-views.mjs",
       "before_sha256": "aed1b5140e04081fd9a38f9a86ac8885fc72d7bf66a803f17a5b939aec7867ec",
-      "after_sha256": "d366994db2f372d8d939c169fba0b1ced55da3d8a2145aea55e3e990624230b1"
+      "after_sha256": "63c833a4e05f2a983b903c829909e41911df354ef9cf62a7b0342018d75ac2fe"
     },
     {
       "file": "src/components/MarkdownBody.astro",
@@ -293,9 +293,74 @@
       "after_sha256": "e9d9cd7a297f0e103314772bb5a8e7a8871c834f2a33e18a029b7e41bd49fcbf"
     },
     {
+      "file": "src/content/cases/ai-technical-investigation.md",
+      "before_sha256": "8785c36c624ff35f4a57a4b96fdc6ca7c7196e1f27435f6297799d19f0f1fbdc",
+      "after_sha256": "5915ea5d2dd7bd37fc0068388a7a8d50d4aaf1cb250bce93eb08c5c516dfe288"
+    },
+    {
+      "file": "src/content/cases/ai-technical-investigation/background.md",
+      "before_sha256": "6e37da68092adbf04b140f057b1ecf8690f9acef948567a38b5df9544c4b0507",
+      "after_sha256": "1ca9f47d237c90c5c97cc78f4ded8c5bc03960260b5f02c3b108afa031e65bb6"
+    },
+    {
+      "file": "src/content/cases/ai-technical-investigation/findings-and-evaluation.md",
+      "before_sha256": "650e0201e4bdeb7cca48c67591ee9f475d2a6bec135462aea68adb8b48f70a52",
+      "after_sha256": "4443546b975241ee5e427ceba3bbc904ce83a9278708db81842b706c1342c4f9"
+    },
+    {
+      "file": "src/content/cases/ai-technical-investigation/initial-investigation.md",
+      "before_sha256": "b1a22dc52029f9a6f179d10e6f16831320d16167c312fd6cfc5ce27484e7afd5",
+      "after_sha256": "dacaaf196a499df9530fa4c90a7f0724ae670683b121bee0d7419ee76f8469e6"
+    },
+    {
+      "file": "src/content/cases/ai-technical-investigation/investigation-input.md",
+      "before_sha256": "5ba1bd389c849d274ba99653a91fd7b3cf3fa314989f9f7366bee1917dccb440",
+      "after_sha256": "98b659ad5e7741b9f5948506d977e6dc97ea595d43997858928a1d9ae86594c2"
+    },
+    {
+      "file": "src/content/cases/ai-technical-investigation/investigation-scope.md",
+      "before_sha256": "1b699584fab33baefd3edd900986df8c721c786d75c73ed978c28120b02314b6",
+      "after_sha256": "f2c691299c700394bae1b5e42144b6ecb399150efba63e6b60ff88aeba5cf216"
+    },
+    {
+      "file": "src/content/cases/ai-technical-investigation/memory-leak-investigation.md",
+      "before_sha256": "e7f1f6d48aebe4ef27603d7320e21a35c68a5f1af8b0124277de97d3a6fae726",
+      "after_sha256": "0dbdd3047ea8a52b9b418b76388160014d4b847d4823fc03055fdf3ae39dfe63"
+    },
+    {
+      "file": "src/content/cases/ai-technical-investigation/reusable-method.md",
+      "before_sha256": "e685ea6ab1064949d47b3005c3544ccc2188efe8dfc4473ea8d72a283edbc353",
+      "after_sha256": "600fc3d77065a2cc6aba97573216e37c917af1a4c4db66482f363ef2e32c6158"
+    },
+    {
+      "file": "src/content/cases/ai-technical-investigation/shared-library-investigation.md",
+      "before_sha256": "e6ad9a28c6a34eb3d3c13e5273f53898d1626af55f37c0cde6f423b07c8c94a1",
+      "after_sha256": "497c061b9e8f2ada561b722dd31cd64ff1fe189091f7d0d5a68500c4074a021d"
+    },
+    {
+      "file": "src/content/cases/asset-management-app-a-architecture/business-requirements.md",
+      "before_sha256": "7d2f3ba645f48cca4a9863069278d886abd952515cf2690c98abd537661292fd",
+      "after_sha256": "92fdbc76a649714267633ec67bf6267464eb180e08cd1693dd24c9e3b9e91ba4"
+    },
+    {
+      "file": "src/content/cases/asset-management-app-a-architecture/market-data.md",
+      "before_sha256": "7d9d4319b6c981d188f55f21a98a074df6b8f4521ec74e66490984c927dbb54a",
+      "after_sha256": "985db6e5a4332cc8c8aa4278fcdf01f67b0344eba971b3d5c49082d532e3dff8"
+    },
+    {
+      "file": "src/content/cases/asset-management-app-a-architecture/requirements.md",
+      "before_sha256": "8ae411e17e915374f811399c7f409f4eec998402086a09ff7b7e69754ecf6f79",
+      "after_sha256": "d76aa812b85c1605024f0403c1556dc60c7f3a23fed9c58e9ef65819209da811"
+    },
+    {
+      "file": "src/content/cases/asset-management-app-a-architecture/review-and-quality.md",
+      "before_sha256": "ea0517af80f10306c07816580fa79a8ce7d394b53f49ab804ced711a409d0da8",
+      "after_sha256": "d6e1ff19a9da4f0de71c57bc9149c222b041b1e14773fffc8b0e6506d60359c6"
+    },
+    {
       "file": "src/content/cases/customer-support-ai-dx.md",
       "before_sha256": "1fdcf7a63cf050c2a2b02abe71b59bdbc8d8bb62451d37b700bee6eae33503ba",
-      "after_sha256": "e77a4b2bc5a124cefd7186eed762c4afb22347b07a508d8c02f047894f859dd7"
+      "after_sha256": "a8d4e9232e987f883df522294f6cbe1d23c110ce68450b4d7a24050174219cbf"
     },
     {
       "file": "src/content/cases/customer-support-ai-dx/customer-experience.md",
@@ -310,17 +375,17 @@
     {
       "file": "src/content/cases/customer-support-ai-dx/executive-summary.md",
       "before_sha256": "f57b6ee12d0b2488b2262cb46d7750ec30564fc69267b972ef2606d3899482a3",
-      "after_sha256": "74f3bd534c4d3db361dfef61e2c919d6f0ab1253054a5551f9894ac453e36943"
+      "after_sha256": "9b12b83dfdb970594ee4d56073efe425d2fe0c68a8665a6ca22dd1d2d79f48d1"
     },
     {
       "file": "src/content/cases/customer-support-ai-dx/human-handoff.md",
       "before_sha256": "54fbd40413422f8a0dad411351e3fbdcdbdb15f6167cbcb232365be275b8f278",
-      "after_sha256": "e50da4a9f62e93dc7d925bdf3901880572b3422bd28a6fe3b2f2db63ab85d961"
+      "after_sha256": "db4f48c7d670ead808fa6e689b75e072221e00f8fb5ae479106e66e838f6082e"
     },
     {
       "file": "src/content/cases/customer-support-ai-dx/knowledge-design.md",
       "before_sha256": "6338184b74ce282d401672365074f2aa1c8c61e23ed5b0e171ded717478d4951",
-      "after_sha256": "b292b611cbed0c257d822d974694e7082520e8570659096b19542aedc49e0787"
+      "after_sha256": "d96365ed575cc2b9fe8aeb801a776a0d6c9e46c0228e16e1c49adbc22d7228e2"
     },
     {
       "file": "src/content/cases/customer-support-ai-dx/poc-effect-evaluation.md",
@@ -330,17 +395,17 @@
     {
       "file": "src/content/cases/customer-support-ai-dx/poc-evaluation.md",
       "before_sha256": "3176e1532f1765331e2bda5954fedb49796c3e70993f2223e9d73b4b6a271c0f",
-      "after_sha256": "a96f86b378e452f40347f7eda026d052b254d91899a687a5d5b518ce8e78f6b5"
+      "after_sha256": "b7a73825ca49308883c9247b8e77c1a34bcb10fd279aa277d587daa5c16a5117"
     },
     {
       "file": "src/content/cases/customer-support-ai-dx/poc-metadata-improvement.md",
       "before_sha256": "3b691bff56940ad50011bd7fdc3fc331d8c51df6d7012c2afe5d1f90ce2bc192",
-      "after_sha256": "c2455e4da6a946eb2bf102285eed74ea7902c7387a3cc58df1273f6f1f5e0f7d"
+      "after_sha256": "b444f3889f15502ec921125fa06bd40826ad441391e87b52bb334a7f2137749c"
     },
     {
       "file": "src/content/cases/customer-support-ai-dx/responsibility-boundary.md",
       "before_sha256": "12912d5f3be8a93f2da8687f4928960a8933d23f71319c021f7ca4430611a4be",
-      "after_sha256": "ab1fcd8489d1b906b39b5304c0ed1c09eb4b8787008c7704d1ad8670b099526e"
+      "after_sha256": "4c43351b0a1968666566817a58f863c8b999993205a9abebfa475a20a723137b"
     },
     {
       "file": "src/content/cases/customer-support-ai-dx/stopping-conditions.md",
@@ -353,19 +418,114 @@
       "after_sha256": "3bdca1f52a2117d7078eceec5acd24b4355f26b203e0f49ee739fd69df2a140c"
     },
     {
+      "file": "src/content/cases/specification-debt-review.md",
+      "before_sha256": "34d5df1c31a55b13490de84b5f7c25c265e3ac5c2305a5578a5d0f7fbce267c7",
+      "after_sha256": "6e3a095da87877ba9c14b42eb5019deb6d31af9df38b534be2d4345d5c7e4612"
+    },
+    {
+      "file": "src/content/cases/system-understanding.md",
+      "before_sha256": "d6b9da538b16ffb568c69e06d486c3fc56d0fd0166a52065b891bd05b4ef00bb",
+      "after_sha256": "afe9145db1d670b7eb89a7cd2b0e777676e579a1ef72a46d79af87656e97029b"
+    },
+    {
       "file": "src/content/cases/system-understanding/connecting-ui-and-internals.md",
       "before_sha256": "6f491769f65f26fd229c2f1eee0d93a51f2a28539919719ae7627083844323cf",
-      "after_sha256": "04fafe0f5072ebe48bbbf45abc443c71de9ea740c1c9e87d20b87e1e1283b03c"
+      "after_sha256": "3ac36c179147195d1a80f413235ae66539efc4b50755e5662a50dc3aa9d17b5f"
     },
     {
       "file": "src/content/cases/system-understanding/project-structure.md",
       "before_sha256": "c60413523ce9ac6b128e5098e763f8fd0c2fcce2377b0ac8821895c8fe4e8b39",
-      "after_sha256": "668ec271c30ba7da3c90e7651aaef435ef2dd28912deb174decbc808639b7ffe"
+      "after_sha256": "4050302a09a8f5c3c16cfd05ea7d42fd41d1361e00d01689cc782345fd866eb6"
+    },
+    {
+      "file": "src/content/cases/system-understanding/qa-case-study.md",
+      "before_sha256": "bf898eb837b05f5ce8b854436206204827637ecc3bd79f18904d0ca84052db4d",
+      "after_sha256": "072ff209eb4aa14f97374914eacb0cf303eba02f5d7bf103606d8dbba25a5e57"
+    },
+    {
+      "file": "src/content/cases/system-understanding/qa-operations.md",
+      "before_sha256": "f3f3988e29bad7bc3daff1a111704c00fef4ebcd2ac433859a2f6e0553c114a0",
+      "after_sha256": "615b2496feee521afd39014399b32abfdfe4ffdd8f80936de3d10be2d668322b"
+    },
+    {
+      "file": "src/content/cases/system-understanding/rag-implementation.md",
+      "before_sha256": "e7b2d71d2d9d951ba9580c6daebd7ea792bf7353afee752a0fc381c6493f2b9a",
+      "after_sha256": "db3845fb4b2e256110f9b524dc3780a739cbe687d62b48d64b50dba46288591c"
+    },
+    {
+      "file": "src/content/cases/system-understanding/rag-improvement.md",
+      "before_sha256": "cf1ee5391d6d2538a7c1881be692807c73a6aecd957c3228540f7ee93810b8df",
+      "after_sha256": "96c6d3a3fcbb6a99741908c1c48c2b29f71486b0d87de816ef0f48cd81ba39ca"
+    },
+    {
+      "file": "src/content/cases/system-understanding/recovering-code-structure.md",
+      "before_sha256": "da11e0c230cda43947d4d9d3cb84f8edaccad885223eeff987138cbf2b08dd2e",
+      "after_sha256": "a65671b4adf7ca2373118eb73612547df509a0300154e34414661349de01c237"
+    },
+    {
+      "file": "src/content/cases/system-understanding/system-understanding-problems.md",
+      "before_sha256": "e8558970fe42ad7abb4aa0b0606341dbad1ce542480a785a5cd6cbe8347835ae",
+      "after_sha256": "4310cb8009fb0092d0c2f0bb6e05d4ca8d71452ef710c0697b67255ae910a319"
+    },
+    {
+      "file": "src/content/cases/system-understanding/visualizing-process-flows.md",
+      "before_sha256": "c03b91238a81405b308b9ca79582a3ec5e953cd0216e1ca6ed38094c588aeb24",
+      "after_sha256": "b7d6571fd8989cacc53e49ae2238f8dbdbb1fac00e83083416e4ee76bcb9014c"
     },
     {
       "file": "src/content/cases/three-ai-maintenance/cryptography-and-failure-modes.md",
       "before_sha256": "b2500afd11bf71049a67a1290c0e51125d065e38f507de33195403b4867ea6a6",
       "after_sha256": "541ef4c07c24ab3c1dd9e85b88da5509251eca136287948f1aed4c536549a744"
+    },
+    {
+      "file": "src/content/essays/ai-investment-strategy.md",
+      "before_sha256": "4d3281b2cfd16576e0890a55a65acd549d0af96dc5a0c20dde536929eed144f8",
+      "after_sha256": "23f8c72af7e027457a09caeb0cfb90b1ae249df613dca828df55cb2754f78ad6"
+    },
+    {
+      "file": "src/content/essays/ai-investment-strategy/business-analysis.md",
+      "before_sha256": "cf1f879b992a5c3e20eca03b20e0532c6482b49b8538840c4ee7433ee4017b9f",
+      "after_sha256": "e64bec3cfe5ea0beb8f8e60642c7388d99152cb77114ce739b543a6c4bda373f"
+    },
+    {
+      "file": "src/content/essays/ai-investment-strategy/conclusion.md",
+      "before_sha256": "a22d514d145bb0c2238bf4fa8431ea84be7ff3e950ece8a6287dcbc25be92884",
+      "after_sha256": "419d4b8c1f63da647e325ee15a667035168ca989d4173bb3479d10d9c6a0f130"
+    },
+    {
+      "file": "src/content/essays/ai-investment-strategy/fde-and-capabilities.md",
+      "before_sha256": "0eb87348e909032d2076756445ca5d1341959626bd9357fdfb6afcf08af4b962",
+      "after_sha256": "689b53eeaca3416815e2be049794f0f5818ca3427c36c771829264a0d80e18bf"
+    },
+    {
+      "file": "src/content/essays/ai-investment-strategy/knowledge-and-context.md",
+      "before_sha256": "f397e1bb7bdbb64d6c7001a49a0063ab519e6d7d66ce708c6f97cc8fe49a24b6",
+      "after_sha256": "22f3e94314477a412c8853db4e5c02272579439775b6f26c5692d2c560d4b342"
+    },
+    {
+      "file": "src/content/essays/ai-investment-strategy/learning-and-inheritance.md",
+      "before_sha256": "741752361a9348a9ca95084fe59e37e2b36ff1a1799a8ab45181b0f456355a1b",
+      "after_sha256": "19fabaca50572c067cedc9ecd2436b27453e281eb530f3d4180c1afb1ba9f674"
+    },
+    {
+      "file": "src/content/essays/ai-investment-strategy/organization-models.md",
+      "before_sha256": "26e5854b3b0175dd5b5018edc4fa0e37b6a1f80d345beabb8f9bd468e448956c",
+      "after_sha256": "ad3beadf6c764f0bfb946662c28a3a7b2afe2edcd397f328266c22a455ee9872"
+    },
+    {
+      "file": "src/content/essays/ai-investment-strategy/references.md",
+      "before_sha256": "b32e1be922d7fc0ddb22166156f2f56232c68b2c4332a2683a7cfd2d6626a44c",
+      "after_sha256": "d8a96ba84ef886b340c7a2701454f1af36431fb0d070e157372840dc9a15bb28"
+    },
+    {
+      "file": "src/content/essays/ai-investment-strategy/resource-allocation.md",
+      "before_sha256": "a8da5598cf0e338a756a275930fda177d3fa6b2e740d91285750071fa88c1169",
+      "after_sha256": "5eb3884315ebd3300855c6ead2fd1d7015cba766191353d5eca73cbd6cc9fab7"
+    },
+    {
+      "file": "src/content/essays/from-ai-efficiency-to-value.md",
+      "before_sha256": "01c072bf9b011c2af34f6e7dcbf834fa247a0519831bbb6c45b68232457f75c3",
+      "after_sha256": "d4ffd244e7fb893cc4c9173db90b88deb10bed143a0e6967745463c21de24d58"
     },
     {
       "file": "src/content/essays/trust-in-ai-generated-content.md",
@@ -380,7 +540,7 @@
     {
       "file": "src/data/editorial-native-diagrams.json",
       "before_sha256": "1504f8d887afa804335c8ad166ccf3faab174cb91f1cd853fd809fde4381c900",
-      "after_sha256": "d422c09c95fc113ffffcea9a2f91f19756a07fa3a1cdd487f743c26beaf58cc7"
+      "after_sha256": "7b073128e83f0cd17240aa8a447719b8326b345de46e88a3cb067ce9925141d8"
     },
     {
       "file": "src/data/visual-code-presentations.json",

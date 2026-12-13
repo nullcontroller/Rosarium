@@ -44,7 +44,7 @@ order: 1
 
 結局、ソフトウェアを実際に動かして挙動を確認する必要があった。現在の担当者も詳細を把握できず、長期間担当している委託作業者だけが知る情報もあった。仕様書が存在していても、現行仕様へ到達できる状態ではなかった。
 
-<figure class="diagram diagram-static" aria-labelledby="analysis-black-box-caption"><a href="/diagrams/legacy-analysis/black-box-wide-light.svg" aria-label="操作は見えても、内部の役割と仕様へ到達できないを拡大表示"><img src="/diagrams/legacy-analysis/black-box-wide-light.svg" width="640" height="320" alt="操作は見えても、内部の役割と仕様へ到達できない。分析前の状況を示す模式図です。構成要素の数・配置・実際の依存関係は再現していません。" loading="lazy" decoding="async" /></a><figcaption id="analysis-black-box-caption"><strong>操作は見えても、内部の役割と仕様へ到達できない</strong><p>分析前の状況を示す模式図です。構成要素の数・配置・実際の依存関係は再現していません。</p></figcaption></figure>
+<figure class="diagram diagram-static" aria-labelledby="analysis-black-box-caption"><a href="/diagrams/legacy-analysis/black-box-wide-light.svg" aria-label="仕様情報がソースコードに分散した状態を拡大表示"><img src="/diagrams/legacy-analysis/black-box-wide-light.svg" width="640" height="272" alt="仕様情報がソースコードに分散した状態。ソースコードは存在するものの、全体構成や各ファイルの役割、ユースケースごとの処理内容が十分に文書化されていなかった状態を示す概念図。" loading="lazy" decoding="async" /></a><figcaption id="analysis-black-box-caption"><strong>仕様情報がソースコードに分散した状態</strong><p>ソースコードは存在するものの、全体構成や各ファイルの役割、ユースケースごとの処理内容が十分に文書化されていなかった状態を示す概念図。</p></figcaption></figure>
 
 ## 調査のたびに答えを探し直す構造を変える
 

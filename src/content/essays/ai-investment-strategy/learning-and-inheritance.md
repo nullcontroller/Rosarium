@@ -36,12 +36,12 @@ AI利用回数や構築したエージェント数だけで人材を評価しま
 
 <figure class="diagram diagram-static editorial-figure">
   <div class="editorial-wide">
-    <a class="diagram-light" href="/diagrams/editorial/it-investment-capability-wide-light.svg" aria-label="現業知識から改革を判断する力へを拡大表示"><img class="diagram-light" src="/diagrams/editorial/it-investment-capability-wide-light.svg" alt="現業知識を基盤に、課題設定と業務設計、要求・要件、投資判断と成果評価を結び付ける。教育・実践・専門家レビューが全体を支える。自動的な成長や資格取得の段階を表すものではない。" width="680" height="330" loading="lazy" decoding="async" /></a>
-    <a class="diagram-dark" href="/diagrams/editorial/it-investment-capability-wide-dark.svg" aria-label="現業知識から改革を判断する力へを拡大表示"><img class="diagram-dark" src="/diagrams/editorial/it-investment-capability-wide-dark.svg" alt="現業知識を基盤に、課題設定と業務設計、要求・要件、投資判断と成果評価を結び付ける。教育・実践・専門家レビューが全体を支える。自動的な成長や資格取得の段階を表すものではない。" width="680" height="330" loading="lazy" decoding="async" /></a>
+    <a class="diagram-light" href="/diagrams/editorial/it-investment-capability-wide-light.svg" aria-label="現業知識から改革を判断する力へを拡大表示"><img class="diagram-light" src="/diagrams/editorial/it-investment-capability-wide-light.svg" alt="現業知識を基盤に、課題設定と業務設計、要求・要件、投資判断と成果評価を結び付ける。教育・実践・専門家レビューが全体を支える。能力形成を支える取り組みの概念図。" width="680" height="330" loading="lazy" decoding="async" /></a>
+    <a class="diagram-dark" href="/diagrams/editorial/it-investment-capability-wide-dark.svg" aria-label="現業知識から改革を判断する力へを拡大表示"><img class="diagram-dark" src="/diagrams/editorial/it-investment-capability-wide-dark.svg" alt="現業知識を基盤に、課題設定と業務設計、要求・要件、投資判断と成果評価を結び付ける。教育・実践・専門家レビューが全体を支える。能力形成を支える取り組みの概念図。" width="680" height="330" loading="lazy" decoding="async" /></a>
   </div>
   <div class="editorial-narrow">
-    <a class="diagram-light" href="/diagrams/editorial/it-investment-capability-narrow-light.svg" aria-label="現業知識から改革を判断する力へを拡大表示"><img class="diagram-light" src="/diagrams/editorial/it-investment-capability-narrow-light.svg" alt="現業知識を基盤に、課題設定と業務設計、要求・要件、投資判断と成果評価を結び付ける。教育・実践・専門家レビューが全体を支える。自動的な成長や資格取得の段階を表すものではない。" width="280" height="430" loading="lazy" decoding="async" /></a>
-    <a class="diagram-dark" href="/diagrams/editorial/it-investment-capability-narrow-dark.svg" aria-label="現業知識から改革を判断する力へを拡大表示"><img class="diagram-dark" src="/diagrams/editorial/it-investment-capability-narrow-dark.svg" alt="現業知識を基盤に、課題設定と業務設計、要求・要件、投資判断と成果評価を結び付ける。教育・実践・専門家レビューが全体を支える。自動的な成長や資格取得の段階を表すものではない。" width="280" height="430" loading="lazy" decoding="async" /></a>
+    <a class="diagram-light" href="/diagrams/editorial/it-investment-capability-narrow-light.svg" aria-label="現業知識から改革を判断する力へを拡大表示"><img class="diagram-light" src="/diagrams/editorial/it-investment-capability-narrow-light.svg" alt="現業知識を基盤に、課題設定と業務設計、要求・要件、投資判断と成果評価を結び付ける。教育・実践・専門家レビューが全体を支える。能力形成を支える取り組みの概念図。" width="280" height="430" loading="lazy" decoding="async" /></a>
+    <a class="diagram-dark" href="/diagrams/editorial/it-investment-capability-narrow-dark.svg" aria-label="現業知識から改革を判断する力へを拡大表示"><img class="diagram-dark" src="/diagrams/editorial/it-investment-capability-narrow-dark.svg" alt="現業知識を基盤に、課題設定と業務設計、要求・要件、投資判断と成果評価を結び付ける。教育・実践・専門家レビューが全体を支える。能力形成を支える取り組みの概念図。" width="280" height="430" loading="lazy" decoding="async" /></a>
   </div>
 </figure>
 

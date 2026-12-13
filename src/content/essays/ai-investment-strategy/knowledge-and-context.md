@@ -37,7 +37,7 @@ order: 6
   </div>
 </figure>
 
-**コンテキストエンジニアリング**は、AIの推論時に渡す指示、関連情報、履歴、ツール情報などを選び、組み立て、更新する設計です。Anthropicの[文脈設計の説明](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents)を参照しつつ、本書では業務条件と情報管理に焦点を置きます。資料を大量に渡すことと、必要な根拠を過不足なく渡すことは異なります。
+**コンテキストエンジニアリング**は、AIの推論時に渡す指示、関連情報、履歴、ツール情報などを選び、組み立て、更新する設計です。Anthropicの[文脈設計の説明](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents)を参照し、業務上必要な条件と情報管理を踏まえて設計します。資料を大量に渡すことと、必要な根拠を過不足なく渡すことは異なります。
 
 **RAG**（Retrieval-Augmented Generation：検索拡張生成）は、検索した情報をモデル入力へ加えて生成する方式です。[Microsoftの公式説明](https://learn.microsoft.com/en-us/azure/foundry/concepts/retrieval-augmented-generation?view=foundry-classic)も検索、情報追加、生成の関係を示しています。RAGを使っても、情報の正しさや回答の根拠との一致が保証されるわけではありません。
 

@@ -36,7 +36,7 @@ order: 5
 ---
 ## 要素の一覧だけでは、変更の影響を追えない
 
-<figure class="diagram diagram-static"><a href="/diagrams/legacy-analysis/functions-wide-light.svg" aria-label="クラス内の関数と、詳細処理の確認範囲を拡大表示"><img src="/diagrams/legacy-analysis/functions-wide-light.svg" width="640" height="366" alt="クラス内の関数と、詳細処理の確認範囲。構造分析で対象関数を絞り、ユースケース分析で呼出し条件と処理結果を確認します。" loading="lazy" decoding="async" /></a><figcaption><strong>クラス内の関数と、詳細処理の確認範囲</strong><p>構造分析で対象関数を絞り、ユースケース分析で呼出し条件と処理結果を確認します。 構成を抽象化した模式図です。</p></figcaption></figure>
+<figure class="diagram diagram-static"><a href="/diagrams/legacy-analysis/functions-wide-light.svg" aria-label="ソースコードの内容と役割を分析するを拡大表示"><img src="/diagrams/legacy-analysis/functions-wide-light.svg" width="640" height="252" alt="ソースコードの内容と役割を分析する。共通の分析工程のうち、ソースコード内の関数や詳細処理を調べる段階を強調した概念図。" loading="lazy" decoding="async" /></a><figcaption><strong>ソースコードの内容と役割を分析する</strong><p>共通の分析工程のうち、ソースコード内の関数や詳細処理を調べる段階を強調した概念図。</p></figcaption></figure>
 
 クラスやモジュールの役割を把握しても、どの順番で呼ばれ、条件によってどこへ分岐するかは別に確認しなければならない。文章だけで順序・分岐・呼出し関係を説明すると、読み手が頭の中で全体を組み立てる負担が残る。
 

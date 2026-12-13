@@ -128,9 +128,9 @@ AIにはコードの説明や構造の仮説を出させ、人間が実コード
 
 構造分析では、全体から詳細へ段階的に構成要素と役割を把握した。ユースケース分析では、ユースケースごとに関連する内部処理、呼出し関係、条件分岐と結果を追った。両方の分析結果を統合し、現行仕様の明文化と、その後の調査・変更判断へ利用できる情報の整備につなげた。全体の構成は次のとおりである。
 
-<figure class="diagram diagram-static" aria-labelledby="analysis-before-after-caption"><a href="/diagrams/legacy-analysis/before-after-wide-light.svg" aria-label="構成要素の役割と処理経路を仕様情報へ整理するを拡大表示"><img src="/diagrams/legacy-analysis/before-after-wide-light.svg" width="640" height="320" alt="構成要素の役割と処理経路を仕様情報へ整理する。全体構造・役割・操作と処理・仕様情報を対応付けた変化の模式図。" loading="lazy" decoding="async" /></a><figcaption id="analysis-before-after-caption"><strong>構成要素の役割と処理経路を仕様情報へ整理する</strong><p>全体構造・役割・操作と処理・仕様情報を対応付けた変化の模式図。</p></figcaption></figure>
+<figure class="diagram diagram-static" aria-labelledby="analysis-before-after-caption"><a href="/diagrams/legacy-analysis/before-after-wide-light.svg" aria-label="分析結果をMarkdown仕様文書へ整理するを拡大表示"><img src="/diagrams/legacy-analysis/before-after-wide-light.svg" width="640" height="272" alt="分析結果をMarkdown仕様文書へ整理する。同じソースコードを分析し、プロジェクト構成、ソースコードの役割、ユースケースごとの処理内容を文書に整理した変化を示す概念図。" loading="lazy" decoding="async" /></a><figcaption id="analysis-before-after-caption"><strong>分析結果をMarkdown仕様文書へ整理する</strong><p>同じソースコードを分析し、プロジェクト構成、ソースコードの役割、ユースケースごとの処理内容を文書に整理した変化を示す概念図。</p></figcaption></figure>
 
-<div data-case-diagram="system-understanding"></div>
+<figure class="diagram diagram-static" aria-labelledby="analysis-two-methods-caption"><a href="/diagrams/legacy-analysis/two-views-wide-light.svg" aria-label="構造とユースケースを照合するを拡大表示"><img src="/diagrams/legacy-analysis/two-views-wide-light.svg" width="640" height="372" alt="構造とユースケースを照合する。既存のC#プロジェクトを構造分析とユースケース分析の二つの視点から調べ、プロジェクト構成、ソースコードの役割、ユースケースごとの処理内容をMarkdown仕様文書に整理する概念図。" loading="lazy" decoding="async" /></a><figcaption id="analysis-two-methods-caption"><strong>構造とユースケースを照合する</strong><p>既存のC#プロジェクトを構造分析とユースケース分析の二つの視点から調べ、プロジェクト構成、ソースコードの役割、ユースケースごとの処理内容をMarkdown仕様文書に整理する概念図。</p></figcaption></figure>
 
 処理の流れ、要素間やシステム間の関係、運用手順は、自然言語だけでは追いにくい。図で確認できることに加え、仕様変更に合わせて更新できることも必要だった。
 

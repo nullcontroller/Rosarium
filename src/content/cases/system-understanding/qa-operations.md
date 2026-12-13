@@ -60,7 +60,7 @@ QAチャットの活用を始めた直後、セキュリティ要件の強化対
 
 従来ならコードを解析し、処理と実装箇所を探し、変更可能な範囲を調べる。既存仕様書だけでは内部仕様に到達できず、詳細な知識も共有されていなかったため、調査には数日から1週間以上掛かる可能性を想定していた。この期間は従来手順の見通しであり、比較試験で測定した値ではない。
 
-<figure class="diagram diagram-static" aria-labelledby="analysis-change-decision-caption"><a href="/diagrams/legacy-analysis/change-decision-wide-light.svg" aria-label="仕様情報を、次の変更判断へつなぐを拡大表示"><img src="/diagrams/legacy-analysis/change-decision-wide-light.svg" width="640" height="320" alt="仕様情報を、次の変更判断へつなぐ。QAチャットで既存方式と実装箇所を確認し、人間が根拠を確認して変更方針を決める模式図です。" loading="lazy" decoding="async" /></a><figcaption id="analysis-change-decision-caption"><strong>仕様情報を、次の変更判断へつなぐ</strong><p>QAチャットで既存方式と実装箇所を確認し、人間が根拠を確認して変更方針を決める模式図です。</p></figcaption></figure>
+<figure class="diagram diagram-static" aria-labelledby="analysis-change-decision-caption"><a href="/diagrams/legacy-analysis/change-decision-wide-light.svg" aria-label="仕様文書を調査と変更判断に利用するを拡大表示"><img src="/diagrams/legacy-analysis/change-decision-wide-light.svg" width="640" height="252" alt="仕様文書を調査と変更判断に利用する。分析して文書化した仕様情報を、その後の調査と人間による変更判断の根拠に利用する概念図。" loading="lazy" decoding="async" /></a><figcaption id="analysis-change-decision-caption"><strong>仕様文書を調査と変更判断に利用する</strong><p>分析して文書化した仕様情報を、その後の調査と人間による変更判断の根拠に利用する概念図。</p></figcaption></figure>
 
 ### 復元した知識から、方式と処理位置を確認する
 
@@ -84,7 +84,7 @@ AIは候補と理由を整理できるが、現在の状況でどれを選ぶか
 
 変更方針の確定後にフィージビリティ確認へ移った段階であり、この時点で暗号化方式の変更実装を完了したわけではない。
 
-暗号処理の異常系や仕様承認後の実装については、関連事例[複数AIを使い分けるレガシー保守](/cases/three-ai-maintenance/)で詳しく説明している。ここでは暗号方式そのものの解説ではなく、明文化した仕様を調査と変更判断へ再利用したことを示した。
+暗号処理の異常系や仕様承認後の実装は、関連事例[複数AIを使い分けるレガシー保守](/cases/three-ai-maintenance/)にまとめた。
 
 ## 構造と振る舞いを明文化し、後の判断へ利用できる情報を整える
 

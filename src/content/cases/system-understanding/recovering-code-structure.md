@@ -36,13 +36,13 @@ order: 4
 ---
 ## ファイルの所在から、機能の役割へ進む
 
-<figure class="diagram diagram-static"><a href="/diagrams/legacy-analysis/classes-wide-light.svg" aria-label="対象の構成要素から、クラスとファイルを分析するを拡大表示"><img src="/diagrams/legacy-analysis/classes-wide-light.svg" width="640" height="366" alt="対象の構成要素から、クラスとファイルを分析する。強調したクラスの役割と依存関係を、構成要素全体の役割と照合します。" loading="lazy" decoding="async" /></a><figcaption><strong>対象の構成要素から、クラスとファイルを分析する</strong><p>強調したクラスの役割と依存関係を、構成要素全体の役割と照合します。 構成を抽象化した模式図です。</p></figcaption></figure>
+<figure class="diagram diagram-static"><a href="/diagrams/legacy-analysis/classes-wide-light.svg" aria-label="フォルダ・ソースファイルの役割を分析するを拡大表示"><img src="/diagrams/legacy-analysis/classes-wide-light.svg" width="640" height="252" alt="フォルダ・ソースファイルの役割を分析する。共通の分析工程のうち、フォルダとソースファイルの配置・役割を確認する段階を強調した概念図。" loading="lazy" decoding="async" /></a><figcaption><strong>フォルダ・ソースファイルの役割を分析する</strong><p>共通の分析工程のうち、フォルダとソースファイルの配置・役割を確認する段階を強調した概念図。</p></figcaption></figure>
 
 プロジェクト構成情報だけでは、各機能がどこに実装されているかは説明できない。そこで、主要なクラスやモジュールについて、役割、主なメソッド、他モジュールとの関係を整理した。
 
 すべての行を同じ深さで読むのではなく、「何のために存在し、どの機能を担い、何と連携するか」を起点にした。データ取得、業務処理、UIとの連携といった役割を短く説明できるようにし、位置関係へ意味を加えた。
 
-<figure class="diagram diagram-static" aria-labelledby="analysis-two-views-caption"><a href="/diagrams/legacy-analysis/two-views-wide-light.svg" aria-label="構造と、実際の動きを照合するを拡大表示"><img src="/diagrams/legacy-analysis/two-views-wide-light.svg" width="640" height="320" alt="構造と、実際の動きを照合する。静的な役割と依存関係、動的な順序・呼出し・条件分岐を関連付ける模式図です。" loading="lazy" decoding="async" /></a><figcaption id="analysis-two-views-caption"><strong>構造と、実際の動きを照合する</strong><p>静的な役割と依存関係、動的な順序・呼出し・条件分岐を関連付ける模式図です。</p></figcaption></figure>
+<figure class="diagram diagram-static" aria-labelledby="analysis-two-views-caption"><a href="/diagrams/legacy-analysis/two-views-wide-light.svg" aria-label="構造とユースケースを照合するを拡大表示"><img src="/diagrams/legacy-analysis/two-views-wide-light.svg" width="640" height="372" alt="構造とユースケースを照合する。既存のC#プロジェクトを構造分析とユースケース分析の二つの視点から調べ、プロジェクト構成、ソースコードの役割、ユースケースごとの処理内容をMarkdown仕様文書に整理する概念図。" loading="lazy" decoding="async" /></a><figcaption id="analysis-two-views-caption"><strong>構造とユースケースを照合する</strong><p>既存のC#プロジェクトを構造分析とユースケース分析の二つの視点から調べ、プロジェクト構成、ソースコードの役割、ユースケースごとの処理内容をMarkdown仕様文書に整理する概念図。</p></figcaption></figure>
 
 ## AIの説明を、実コードと実行結果で確かめる
 
