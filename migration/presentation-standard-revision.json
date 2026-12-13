@@ -515,7 +515,7 @@
     {
       "file": "src/content/cases/asset-management-app-a-architecture/cashflow-and-input.md",
       "before_sha256": "168b45f8a002cb27536aabda15b40caf4c58f2388902bdf483c2058f57faef20",
-      "after_sha256": "2b6d890fee127f59868ee59f1679550f86070d480195f2609583e9f5ea3fccf5"
+      "after_sha256": "5000501f69f789e971beef26686621cdc35f5c8d13813b1550f77840ac6857df"
     },
     {
       "file": "src/content/cases/asset-management-app-a-architecture/development-management.md",
@@ -915,6 +915,11 @@
       },
       {
         "file": "src/content/cases/asset-management-app-a-architecture/business-requirements.md",
+        "before": "last_updated: \"2026-12-10\"",
+        "after": "last_updated: \"2026-12-13\""
+      },
+      {
+        "file": "src/content/cases/asset-management-app-a-architecture/cashflow-and-input.md",
         "before": "last_updated: \"2026-12-10\"",
         "after": "last_updated: \"2026-12-13\""
       }

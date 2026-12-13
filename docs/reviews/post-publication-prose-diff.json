@@ -48,5 +48,10 @@
     "file": "src/content/cases/asset-management-app-a-architecture/business-requirements.md",
     "before": "last_updated: \"2026-12-10\"",
     "after": "last_updated: \"2026-12-13\""
+  },
+  {
+    "file": "src/content/cases/asset-management-app-a-architecture/cashflow-and-input.md",
+    "before": "last_updated: \"2026-12-10\"",
+    "after": "last_updated: \"2026-12-13\""
   }
 ]
