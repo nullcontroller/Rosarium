@@ -455,52 +455,57 @@
     {
       "file": "src/content/career/overview.md",
       "before_sha256": "1c2ea6ae645ba5f6b159363a323a9e1f22474f7a83ee4db826d5aeab05ef9213",
-      "after_sha256": "d670e6db42c087f29f93a9fc794cf02f3b87f262ce59089387b6d6ce0d7f8e33"
+      "after_sha256": "1a2c29cf53bbcc828ef509c31e3a92e6b15f7d0ff7af727f253471309d8e0d3b"
     },
     {
       "file": "src/content/cases/ai-technical-investigation.md",
       "before_sha256": "8785c36c624ff35f4a57a4b96fdc6ca7c7196e1f27435f6297799d19f0f1fbdc",
-      "after_sha256": "5915ea5d2dd7bd37fc0068388a7a8d50d4aaf1cb250bce93eb08c5c516dfe288"
+      "after_sha256": "1d65d2bfab4505be2914c5c692afcf88ac08f3f5e0039120dc9da160ba8eaba5"
     },
     {
       "file": "src/content/cases/ai-technical-investigation/background.md",
       "before_sha256": "6e37da68092adbf04b140f057b1ecf8690f9acef948567a38b5df9544c4b0507",
-      "after_sha256": "1ca9f47d237c90c5c97cc78f4ded8c5bc03960260b5f02c3b108afa031e65bb6"
+      "after_sha256": "5f56916cb80a971004195718e0f0536ac843c040222bf6d6390bfa5ce75da502"
+    },
+    {
+      "file": "src/content/cases/ai-technical-investigation/crash-resolution.md",
+      "before_sha256": "8b6888e95513ca9bf9b6d971cf1cae22689b60d10fafe4972b866c7982e209a1",
+      "after_sha256": "62ce347e8b4b539efd097b3ea516da145e349c3f52c796991578c6feba31e002"
     },
     {
       "file": "src/content/cases/ai-technical-investigation/findings-and-evaluation.md",
       "before_sha256": "650e0201e4bdeb7cca48c67591ee9f475d2a6bec135462aea68adb8b48f70a52",
-      "after_sha256": "4443546b975241ee5e427ceba3bbc904ce83a9278708db81842b706c1342c4f9"
+      "after_sha256": "0906ce85160b29947910798892df62eb8eb832f2c25d5a793522b3c78dfb130f"
     },
     {
       "file": "src/content/cases/ai-technical-investigation/initial-investigation.md",
       "before_sha256": "b1a22dc52029f9a6f179d10e6f16831320d16167c312fd6cfc5ce27484e7afd5",
-      "after_sha256": "dacaaf196a499df9530fa4c90a7f0724ae670683b121bee0d7419ee76f8469e6"
+      "after_sha256": "d927967a40d89c1d6d8a19df5c4c0f07e5350d5ed36552cb58c081afe8bc4196"
     },
     {
       "file": "src/content/cases/ai-technical-investigation/investigation-input.md",
       "before_sha256": "5ba1bd389c849d274ba99653a91fd7b3cf3fa314989f9f7366bee1917dccb440",
-      "after_sha256": "98b659ad5e7741b9f5948506d977e6dc97ea595d43997858928a1d9ae86594c2"
+      "after_sha256": "7072cac5bc594063c61b136e155c5a8f6a38ef8e294b006f8959e1911caa1cc6"
     },
     {
       "file": "src/content/cases/ai-technical-investigation/investigation-scope.md",
       "before_sha256": "1b699584fab33baefd3edd900986df8c721c786d75c73ed978c28120b02314b6",
-      "after_sha256": "f2c691299c700394bae1b5e42144b6ecb399150efba63e6b60ff88aeba5cf216"
+      "after_sha256": "3b76dff281259bbe48f2b55ce9aed63fc91b47b5677504e10ed2f15ae6700c29"
     },
     {
       "file": "src/content/cases/ai-technical-investigation/memory-leak-investigation.md",
       "before_sha256": "e7f1f6d48aebe4ef27603d7320e21a35c68a5f1af8b0124277de97d3a6fae726",
-      "after_sha256": "0dbdd3047ea8a52b9b418b76388160014d4b847d4823fc03055fdf3ae39dfe63"
+      "after_sha256": "c15f0537c2c04ae47a26dd43b2fdd97e9127f2a196cc1328680b1ac56efc751c"
     },
     {
       "file": "src/content/cases/ai-technical-investigation/reusable-method.md",
       "before_sha256": "e685ea6ab1064949d47b3005c3544ccc2188efe8dfc4473ea8d72a283edbc353",
-      "after_sha256": "600fc3d77065a2cc6aba97573216e37c917af1a4c4db66482f363ef2e32c6158"
+      "after_sha256": "1187bf3928e2dedf8ccfb332fb212b8079e2ea17c5b3277b45fadfb897a642f5"
     },
     {
       "file": "src/content/cases/ai-technical-investigation/shared-library-investigation.md",
       "before_sha256": "e6ad9a28c6a34eb3d3c13e5273f53898d1626af55f37c0cde6f423b07c8c94a1",
-      "after_sha256": "497c061b9e8f2ada561b722dd31cd64ff1fe189091f7d0d5a68500c4074a021d"
+      "after_sha256": "2fc456a94ee244c6cc78e6c679ebe9ccf899f8de6f28f5ae0f97cff716949e05"
     },
     {
       "file": "src/content/cases/asset-management-app-a-architecture/business-requirements.md",
@@ -510,17 +515,22 @@
     {
       "file": "src/content/cases/asset-management-app-a-architecture/cashflow-and-input.md",
       "before_sha256": "168b45f8a002cb27536aabda15b40caf4c58f2388902bdf483c2058f57faef20",
-      "after_sha256": "7f7a639c9e0467eb6de849281c2e443d059aed708edc207ee173b3e741e29198"
+      "after_sha256": "c386ad7d9b3c2acad56c5a62c87ec5d7fb512606171c1ff726676bf439057e4a"
+    },
+    {
+      "file": "src/content/cases/asset-management-app-a-architecture/development-management.md",
+      "before_sha256": "3de925d3df435751803b7acc4f898f2eb592680c8dc709ac0f1afae82b2664ef",
+      "after_sha256": "89e68d6b08433645bcdb92cb3a2b9887ae3f4b02adb4916ba68620225edbb845"
     },
     {
       "file": "src/content/cases/asset-management-app-a-architecture/market-data.md",
       "before_sha256": "7d9d4319b6c981d188f55f21a98a074df6b8f4521ec74e66490984c927dbb54a",
-      "after_sha256": "985db6e5a4332cc8c8aa4278fcdf01f67b0344eba971b3d5c49082d532e3dff8"
+      "after_sha256": "8adfa838b5bc7ad15d1b56e7070b14a8f826f83136a1455db845c1f13a5826d6"
     },
     {
       "file": "src/content/cases/asset-management-app-a-architecture/requirements.md",
       "before_sha256": "8ae411e17e915374f811399c7f409f4eec998402086a09ff7b7e69754ecf6f79",
-      "after_sha256": "d76aa812b85c1605024f0403c1556dc60c7f3a23fed9c58e9ef65819209da811"
+      "after_sha256": "984f0c06f37520c042ee3de429ed3d1b14058ac34ee0c057628bf1d900f8aa8f"
     },
     {
       "file": "src/content/cases/asset-management-app-a-architecture/review-and-quality.md",
@@ -530,7 +540,7 @@
     {
       "file": "src/content/cases/customer-support-ai-dx.md",
       "before_sha256": "1fdcf7a63cf050c2a2b02abe71b59bdbc8d8bb62451d37b700bee6eae33503ba",
-      "after_sha256": "a8d4e9232e987f883df522294f6cbe1d23c110ce68450b4d7a24050174219cbf"
+      "after_sha256": "7c4727da05c0df688cc34c2b397d82987ee29bd93933c14b1f7e9d359c1f670d"
     },
     {
       "file": "src/content/cases/customer-support-ai-dx/customer-experience.md",
@@ -540,7 +550,7 @@
     {
       "file": "src/content/cases/customer-support-ai-dx/design-principles.md",
       "before_sha256": "4d3090a9a726ee89c6910e31ab2fd5583bad1b4a04615e920ef20d09629e3e5b",
-      "after_sha256": "65455f2a3aff2826d35f3612f9be835bbce89bfe0df889fec78bb5a78a182258"
+      "after_sha256": "48a25b18645244c775f3b296c466b99225276e36e4c6ee1cae0f71c85392cb4a"
     },
     {
       "file": "src/content/cases/customer-support-ai-dx/executive-summary.md",
@@ -550,12 +560,12 @@
     {
       "file": "src/content/cases/customer-support-ai-dx/human-handoff.md",
       "before_sha256": "54fbd40413422f8a0dad411351e3fbdcdbdb15f6167cbcb232365be275b8f278",
-      "after_sha256": "db4f48c7d670ead808fa6e689b75e072221e00f8fb5ae479106e66e838f6082e"
+      "after_sha256": "655f25e45461341ae9b92340905033994a8b04eaed9589630dfcbdb6cfec8b7d"
     },
     {
       "file": "src/content/cases/customer-support-ai-dx/knowledge-design.md",
       "before_sha256": "6338184b74ce282d401672365074f2aa1c8c61e23ed5b0e171ded717478d4951",
-      "after_sha256": "d96365ed575cc2b9fe8aeb801a776a0d6c9e46c0228e16e1c49adbc22d7228e2"
+      "after_sha256": "a3ff4a8ec3f768c8bde19136d52f516e85ecaa6ff292bbec6907c9eec22bb259"
     },
     {
       "file": "src/content/cases/customer-support-ai-dx/poc-effect-evaluation.md",
@@ -565,7 +575,7 @@
     {
       "file": "src/content/cases/customer-support-ai-dx/poc-evaluation.md",
       "before_sha256": "3176e1532f1765331e2bda5954fedb49796c3e70993f2223e9d73b4b6a271c0f",
-      "after_sha256": "b7a73825ca49308883c9247b8e77c1a34bcb10fd279aa277d587daa5c16a5117"
+      "after_sha256": "957226920e6ddd1243f80663f5b591399eee9cdc98279e86bb141b1fd22a9608"
     },
     {
       "file": "src/content/cases/customer-support-ai-dx/poc-metadata-improvement.md",
@@ -585,22 +595,27 @@
     {
       "file": "src/content/cases/customer-support-ai-dx/why-ai.md",
       "before_sha256": "2b2a8812194e267c7c4e51bcd6d3c51c83f9e2c8df929e52f256c16a8c6cbe71",
-      "after_sha256": "3bdca1f52a2117d7078eceec5acd24b4355f26b203e0f49ee739fd69df2a140c"
+      "after_sha256": "62c37cb6dbda16bd1e4def3d1cf87eb0dfe7d5635ba812f93ddb4f77142a1561"
     },
     {
       "file": "src/content/cases/specification-debt-review.md",
       "before_sha256": "34d5df1c31a55b13490de84b5f7c25c265e3ac5c2305a5578a5d0f7fbce267c7",
-      "after_sha256": "6e3a095da87877ba9c14b42eb5019deb6d31af9df38b534be2d4345d5c7e4612"
+      "after_sha256": "ca50ef4780c7b714560755d0c83f3720885ab0555d7bd714babb43bbc8410bcc"
     },
     {
       "file": "src/content/cases/system-understanding.md",
       "before_sha256": "d6b9da538b16ffb568c69e06d486c3fc56d0fd0166a52065b891bd05b4ef00bb",
-      "after_sha256": "afe9145db1d670b7eb89a7cd2b0e777676e579a1ef72a46d79af87656e97029b"
+      "after_sha256": "c1f516882435fa49ab809c334c4a613ba0a2778b4a62a7bd05c6d6bbf680601e"
     },
     {
       "file": "src/content/cases/system-understanding/connecting-ui-and-internals.md",
       "before_sha256": "6f491769f65f26fd229c2f1eee0d93a51f2a28539919719ae7627083844323cf",
       "after_sha256": "3ac36c179147195d1a80f413235ae66539efc4b50755e5662a50dc3aa9d17b5f"
+    },
+    {
+      "file": "src/content/cases/system-understanding/human-and-ai-knowledge.md",
+      "before_sha256": "0705129b584acfbeb319a5880140929a3f7a9ad9eb81ca3c286fe3211ead3550",
+      "after_sha256": "c32616b3301eb4fa35de1b70bf8e7c953413b4dbf954a13ff899c0fe4d1046fe"
     },
     {
       "file": "src/content/cases/system-understanding/project-structure.md",
@@ -613,9 +628,14 @@
       "after_sha256": "072ff209eb4aa14f97374914eacb0cf303eba02f5d7bf103606d8dbba25a5e57"
     },
     {
+      "file": "src/content/cases/system-understanding/qa-evaluation.md",
+      "before_sha256": "7c9459b4c864b4814a7b51ba7010a12886fa16c1816e0d605ab1cd77aa62043e",
+      "after_sha256": "6688ea89bde710a11fd04fa8e2e54f2f31560e82abc048ee07345f38b0e49a92"
+    },
+    {
       "file": "src/content/cases/system-understanding/qa-operations.md",
       "before_sha256": "f3f3988e29bad7bc3daff1a111704c00fef4ebcd2ac433859a2f6e0553c114a0",
-      "after_sha256": "615b2496feee521afd39014399b32abfdfe4ffdd8f80936de3d10be2d668322b"
+      "after_sha256": "1d350409ff7e8b5332a3b9d73f3f750255818099f6763ce2ecfd0bd4dc8d42f8"
     },
     {
       "file": "src/content/cases/system-understanding/rag-implementation.md",
@@ -630,7 +650,7 @@
     {
       "file": "src/content/cases/system-understanding/recovering-code-structure.md",
       "before_sha256": "da11e0c230cda43947d4d9d3cb84f8edaccad885223eeff987138cbf2b08dd2e",
-      "after_sha256": "a65671b4adf7ca2373118eb73612547df509a0300154e34414661349de01c237"
+      "after_sha256": "ec6b7d8912a8cf8fdfd45fdafaaf2bf9b9a823d7ca02fef4705e10c97a95f8f4"
     },
     {
       "file": "src/content/cases/system-understanding/system-understanding-problems.md",
@@ -645,7 +665,7 @@
     {
       "file": "src/content/cases/three-ai-maintenance.md",
       "before_sha256": "9f8304d4d10f882f42f3a62e69e1d466ffc5daa641b81c0d128993720e514f2f",
-      "after_sha256": "395ffdbd35e96b161fc002a2278fb45b6619bd961f89e51cfa00a458a8d7bca6"
+      "after_sha256": "0edc05e308f6ea4d0b52cedd48fcfc355b4ca5181631ccf26d04b9b3a922cfcf"
     },
     {
       "file": "src/content/cases/three-ai-maintenance/code-generation-and-unit-tests.md",
@@ -660,7 +680,7 @@
     {
       "file": "src/content/cases/three-ai-maintenance/results-and-reflections.md",
       "before_sha256": "89117c01650afb8735dc888b8ae7ec2180345a9c8bca08e87d6231f435af9cf9",
-      "after_sha256": "a53bc2b913e1ae9956693edf3045c8b04ac285253d662c265e90b7c90b880c13"
+      "after_sha256": "0ea0125310885558ee365f9fcfb0b87d6e8e7ec7b91f6f26f38e69d58cb5d4d2"
     },
     {
       "file": "src/content/essays/ai-investment-strategy.md",
@@ -681,6 +701,11 @@
       "file": "src/content/essays/ai-investment-strategy/fde-and-capabilities.md",
       "before_sha256": "0eb87348e909032d2076756445ca5d1341959626bd9357fdfb6afcf08af4b962",
       "after_sha256": "689b53eeaca3416815e2be049794f0f5818ca3427c36c771829264a0d80e18bf"
+    },
+    {
+      "file": "src/content/essays/ai-investment-strategy/governance-and-risks.md",
+      "before_sha256": "e7fd68d794a77210eefb942152f599b510e431b4ffd075d7ad504a7fe0d2af1a",
+      "after_sha256": "4382fa8937e7bbdb7fa452e13490171cb40318051359738fe8dddbedf726f533"
     },
     {
       "file": "src/content/essays/ai-investment-strategy/knowledge-and-context.md",
@@ -708,9 +733,19 @@
       "after_sha256": "5eb3884315ebd3300855c6ead2fd1d7015cba766191353d5eca73cbd6cc9fab7"
     },
     {
+      "file": "src/content/essays/ai-investment-strategy/to-be-and-requirements.md",
+      "before_sha256": "405cdd4dac07ee813327b19a385998b16e8c024eea4d450553313542fb9cb5d2",
+      "after_sha256": "ed7e91b4c815cd6ef859a8f516fa6fda0016eebe0f230d64402d3f749fdad4d9"
+    },
+    {
+      "file": "src/content/essays/ai-verification-cost-and-learning.md",
+      "before_sha256": "a3e2d1e7ac364ace9e64a43f17661707335b711bf9ce5243ad9c6b627474d005",
+      "after_sha256": "51ecacaaaa78ce461f68ffdf8a7a3beb71905b91549a370e616428e0ec5a0858"
+    },
+    {
       "file": "src/content/essays/from-ai-efficiency-to-value.md",
       "before_sha256": "01c072bf9b011c2af34f6e7dcbf834fa247a0519831bbb6c45b68232457f75c3",
-      "after_sha256": "d4ffd244e7fb893cc4c9173db90b88deb10bed143a0e6967745463c21de24d58"
+      "after_sha256": "1c84f7bd66c5a9d8ba76fbc6bf5af4e286f2b039df0d381ed9e5d9c9e307d621"
     },
     {
       "file": "src/content/essays/trust-in-ai-generated-content.md",

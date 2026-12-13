@@ -46,7 +46,7 @@ Bのロック解放漏れを修正しても、繰返し評価中のクラッシ�
   <a class="diagram-dark" href="/diagrams/investigation/handoff-dark.svg" aria-label="図5をDark配色で拡大して表示">
     <img class="diagram-dark" src="/diagrams/investigation/handoff-dark.svg" alt="Bでの確認結果と実行時の証拠をCの開発環境へ渡す。AIは候補を提示し、私が確認事項を整理して担当者へ引き継ぐ。" width="480" height="660" />
   </a>
-  <figcaption>図5　BからCへの調査文脈の引継ぎ。Bでの確認結果と実行時の証拠をCの開発環境へ渡す。AIは候補を提示し、私が確認事項を整理して担当者へ引き継ぐ。 図を選択すると拡大できる。</figcaption>
+  <figcaption>図5　BからCへの調査文脈の引継ぎ（概念図）。</figcaption>
 </figure>
 
 ## 詳細な回答が返っても、自分が評価できるとは限らなかった

@@ -42,7 +42,7 @@ order: 1
 
 従来はExcel・Googleスプレッドシートを継続的に改良し、資産評価、配分、売買判定、保有方針、給与、長期シミュレーションを管理していた。数式による自動計算と条件判定も利用していた。図1は、そこで蓄積した管理項目と判断基準を単純化した例である。
 
-<figure class="diagram diagram-static" aria-labelledby="portfolio-figure-1-title" aria-describedby="portfolio-figure-1-note"><a href="/assets/personal-asset-dx/portfolio-01-spreadsheet.webp" aria-label="従来の表計算による資産管理を拡大表示"><img src="/assets/personal-asset-dx/portfolio-01-spreadsheet.webp" alt="従来の表計算による資産管理。説明用に単純化した再現画像" width="1536" height="1024" loading="lazy" decoding="async" /></a><figcaption class="figure-caption"><p id="portfolio-figure-1-title" class="figure-title"><strong>図1　従来の表計算による資産管理</strong></p><p id="portfolio-figure-1-note" class="figure-note">※ 資産区分・目標配分・評価・判断条件の管理を、少数の項目に絞って示しています。 説明用の再現画像で、数値は架空データです。</p></figcaption></figure>
+<figure class="diagram diagram-static" aria-labelledby="portfolio-figure-1-title" aria-describedby="portfolio-figure-1-note"><a href="/assets/personal-asset-dx/portfolio-01-spreadsheet.webp" aria-label="従来の表計算による資産管理を拡大表示"><img src="/assets/personal-asset-dx/portfolio-01-spreadsheet.webp" alt="従来の表計算による資産管理。説明用に単純化した再現画像" width="1536" height="1024" loading="lazy" decoding="async" /></a><figcaption class="figure-caption"><p id="portfolio-figure-1-title" class="figure-title"><strong>図1　従来の表計算による資産管理</strong></p><p id="portfolio-figure-1-note" class="figure-note">※ 資産区分・目標配分・評価・判断条件の管理を、少数の項目に絞って示しています。 利用イメージ（架空データ）。</p></figcaption></figure>
 
 ## 1.2 管理体系の高度化によって残った課題
 

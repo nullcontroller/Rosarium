@@ -33,7 +33,7 @@ order: 6
 <figure class="diagram diagram-static" id="investigation-figure-6" aria-label="図6 調査の三段階と担当範囲">
   <a class="diagram-light" href="/diagrams/investigation/swimlanes-light.svg" aria-label="図6を拡大して表示"><img class="diagram-light" src="/diagrams/investigation/swimlanes-light.svg" alt="引継ぎ後の約2週間、著者は追加調査・修正に不関与。C担当者と委託先が原因特定・修正を進め、その後、著者が残存リークを再調査した。共同欄は個別の実施分担を示さない。" width="480" height="1050" /></a>
   <a class="diagram-dark" href="/diagrams/investigation/swimlanes-dark.svg" aria-label="図6をDark配色で拡大して表示"><img class="diagram-dark" src="/diagrams/investigation/swimlanes-dark.svg" alt="引継ぎ後の約2週間、著者は追加調査・修正に不関与。C担当者と委託先が原因特定・修正を進め、その後、著者が残存リークを再調査した。共同欄は個別の実施分担を示さない。" width="480" height="1050" /></a>
-  <figcaption>図6　調査の三段階と担当範囲。図を選択すると拡大できる。</figcaption>
+  <figcaption>図6　調査の三段階と担当範囲（概念図）。</figcaption>
 </figure>
 
 ### 報告された原因――OSS更新とCの既存カスタマイズとの不整合
@@ -47,7 +47,7 @@ Cの担当者及び委託先からは、OSS更新に伴う変数の管理方式�
 <figure class="diagram diagram-static" id="investigation-figure-7" aria-label="図7 OSS更新前後と既存カスタマイズの不整合">
   <a class="diagram-light" href="/diagrams/investigation/variable-management-light.svg" aria-label="図7を拡大して表示"><img class="diagram-light" src="/diagrams/investigation/variable-management-light.svg" alt="更新前の共有変数を前提としたCの管理が、更新後のローカル変数・解放処理と整合しなくなったという報告を一般化した概念図。実装の詳細や残存リークの原因を示す図ではない。" width="480" height="850" /></a>
   <a class="diagram-dark" href="/diagrams/investigation/variable-management-dark.svg" aria-label="図7をDark配色で拡大して表示"><img class="diagram-dark" src="/diagrams/investigation/variable-management-dark.svg" alt="更新前の共有変数を前提としたCの管理が、更新後のローカル変数・解放処理と整合しなくなったという報告を一般化した概念図。実装の詳細や残存リークの原因を示す図ではない。" width="480" height="850" /></a>
-  <figcaption>図7　OSS更新前後と既存カスタマイズの不整合。更新前の共有変数を前提としたCの管理が、更新後のローカル変数・解放処理と整合しなくなったという報告を一般化した概念図。実装の詳細や残存リークの原因を示す図ではない。 図を選択すると拡大できる。</figcaption>
+  <figcaption>図7　OSS更新前後と既存カスタマイズの不整合（担当者報告に基づく概念図）。</figcaption>
 </figure>
 
 図8では、初期の不具合候補、担当者側で確認されたクラッシュ原因、後に残存したメモリリークを分ける。クラッシュ修正によって別のリークまで解消したとは扱わない。
@@ -59,7 +59,7 @@ Cの担当者及び委託先からは、OSS更新に伴う変数の管理方式�
   <a class="diagram-dark" href="/diagrams/investigation/separate-problems-dark.svg" aria-label="図8をDark配色で拡大して表示">
     <img class="diagram-dark" src="/diagrams/investigation/separate-problems-dark.svg" alt="Bのロック解放漏れ、Cの先行するリーク、クラッシュ原因の互換性問題、後続の残存リークは、それぞれの修正結果で区別する。" width="480" height="850" />
   </a>
-  <figcaption>図8　潜在不具合・クラッシュ・残存リークを分ける。Bのロック解放漏れ、Cの先行するリーク、クラッシュ原因の互換性問題、後続の残存リークは、それぞれの修正結果で区別する。 図を選択すると拡大できる。</figcaption>
+  <figcaption>図8　潜在不具合・クラッシュ・残存リークを分ける（概念図）。</figcaption>
 </figure>
 
 ### 評価――先に見つかった不具合を直接原因と扱わない
@@ -80,4 +80,4 @@ Cの担当者及び委託先からは、OSS更新に伴う変数の管理方式�
 
 私は、担当者間のやり取りと修正履歴を確認し、自分でも原因候補を検討することにした。クラッシュを説明する仮説を追い続けるのではなく、残存リークを新たな調査対象として定めたのである。
 
-次章の2人日は、この残存メモリリークの解決へ向けた私自身の稼働工数である。解決までの経過日数や関係担当者を含む総工数ではない。途中の試行と結果が既に蓄積していたため、それを出発点として利用した。
+残存メモリリークの調査には、担当チームが蓄積した試行と結果を利用した。

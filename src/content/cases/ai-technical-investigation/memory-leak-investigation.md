@@ -37,7 +37,7 @@ order: 7
 <figure class="diagram diagram-static" id="investigation-figure-9" aria-label="図9 初期調査と残存リーク再調査の範囲">
   <a class="diagram-light" href="/diagrams/investigation/scope-comparison-light.svg" aria-label="図9を拡大して表示"><img class="diagram-light" src="/diagrams/investigation/scope-comparison-light.svg" alt="初期調査では責任箇所と原因が広く未確定。再調査では残存リーク、蓄積履歴、比較対象のOSS版を使い、著者が確認できる範囲へ絞った。" width="480" height="720" /></a>
   <a class="diagram-dark" href="/diagrams/investigation/scope-comparison-dark.svg" aria-label="図9をDark配色で拡大して表示"><img class="diagram-dark" src="/diagrams/investigation/scope-comparison-dark.svg" alt="初期調査では責任箇所と原因が広く未確定。再調査では残存リーク、蓄積履歴、比較対象のOSS版を使い、著者が確認できる範囲へ絞った。" width="480" height="720" /></a>
-  <figcaption>図9　初期調査と残存リーク再調査の範囲。初期調査では責任箇所と原因が広く未確定。再調査では残存リーク、蓄積履歴、比較対象のOSS版を使い、著者が確認できる範囲へ絞った。 図を選択すると拡大できる。</figcaption>
+  <figcaption>図9　初期調査と残存リーク再調査の範囲（概念図）。</figcaption>
 </figure>
 
 ### 判断と実施事項――回答を関連コードとも照合する
@@ -48,7 +48,7 @@ order: 7
 
 ### 仮説――変更箇所に、残存リークを説明する手掛かりがある
 
-私は、今回の現象が発生しないOSSの版と、発生するOSSの版のコードをCopilotへ提供し、両版のコード比較を依頼した。正常条件と異常条件を明示することで、差分からリークに関係する候補を探せると考えたためである。ここでいう正常版は今回の現象が発生しない比較条件を指し、その版の全機能が無欠陥であるという保証ではない。
+私は、今回の現象が発生しないOSSの版と、発生するOSSの版のコードをCopilotへ提供し、両版のコード比較を依頼した。正常条件と異常条件を明示することで、差分からリークに関係する候補を探せると考えたためである。
 
 版間差分を使う理由は、C全体を一度に評価しようとせず、自分がコードを照合できる単位まで範囲を減らすためである。更新があったことだけでその変更を原因と決めるのではなく、変更内容とリークに関係する処理を結び付けて確認する必要があった。
 
@@ -57,12 +57,12 @@ order: 7
 <figure class="diagram diagram-static" id="investigation-figure-10" aria-label="図10 正常版と異常版の差分を使う調査">
   <a class="diagram-light" href="/diagrams/investigation/version-diff-light.svg" aria-label="図10を拡大して表示"><img class="diagram-light" src="/diagrams/investigation/version-diff-light.svg" alt="今回の現象がない版とある版のコードを提供し、AIに差分から候補を調べさせた。著者が候補のコードを確認し、担当者が実環境で検証する。" width="480" height="800" /></a>
   <a class="diagram-dark" href="/diagrams/investigation/version-diff-dark.svg" aria-label="図10をDark配色で拡大して表示"><img class="diagram-dark" src="/diagrams/investigation/version-diff-dark.svg" alt="今回の現象がない版とある版のコードを提供し、AIに差分から候補を調べさせた。著者が候補のコードを確認し、担当者が実環境で検証する。" width="480" height="800" /></a>
-  <figcaption>図10　正常版と異常版の差分を使う調査。今回の現象がない版とある版のコードを提供し、AIに差分から候補を調べさせた。著者が候補のコードを確認し、担当者が実環境で検証する。 図を選択すると拡大できる。</figcaption>
+  <figcaption>図10　正常版と異常版の差分を使う調査（概念図）。</figcaption>
 </figure>
 
 ### 実施事項と評価――複数の候補から、根拠を確認できる箇所を選ぶ
 
-比較後、Copilotは二つの案を提示した。私は、一つ目については残る課題に関係する可能性が薄いと考え、今回の問題としては採用しなかった。OSS更新との関連性も考慮し、更新差分と残存する現象を結び付けて確認できる案を優先した。その案の内部実装は公開しない。関係が薄いと判断したことと、その案を独立した試験で否定したことは同じではないため、未実施の棄却試験は付け加えない。
+比較後、Copilotは二つの案を提示した。私は、一つ目については残る課題に関係する可能性が薄いと考え、今回の問題としては採用しなかった。OSS更新との関連性も考慮し、更新差分と残存する現象を結び付けて確認できる案を優先した。
 
 もう一つの案では、調査していた終了処理に関連する問題箇所が示された。私は、その回答がコードに書かれている処理と一致するかを確認した。差分があるだけで原因と決めず、AIが示した箇所を読んで、メモリ管理の流れとの対応を確かめた。
 
@@ -75,7 +75,7 @@ order: 7
   <a class="diagram-dark" href="/diagrams/investigation/leak-investigation-dark.svg" aria-label="図11をDark配色で拡大して表示">
     <img class="diagram-dark" src="/diagrams/investigation/leak-investigation-dark.svg" alt="履歴と関連コードを確認し、二つの版の差分を調べた。案の一つを見送り、もう一つをコードと照合して担当者へ渡した。担当者が修正と検証を行った。" width="480" height="780" />
   </a>
-  <figcaption>図11　残存リークの候補を絞り込む過程。履歴と関連コードを確認し、二つの版の差分を調べた。案の一つを見送り、もう一つをコードと照合して担当者へ渡した。担当者が修正と検証を行った。 図を選択すると拡大できる。</figcaption>
+  <figcaption>図11　残存リークの候補を絞り込む過程（概念図）。</figcaption>
 </figure>
 
 ## 根拠付きの修正候補を渡し、担当チームが改善を検証した
@@ -86,9 +86,7 @@ order: 7
 
 ### 結果――担当者の確認・修正・検証により解決へ至った
 
-担当チームでも問題箇所が確認され、修正が行われた。修正後の効果確認を経て、残存メモリリークの解決に至った。**私自身の稼働工数は2人日であり、担当者による修正・検証と連携して解決に導いた成果である。** この2人日に、関係担当者の工数は含めていない。 AI単独で原因を確定し、修正して検証まで完了したという成果ではない。
-
-原資料の記録では改善が検証されている。2人日が私自身の稼働工数であることは著者の確認による。これは、残存リークの調査開始から担当者による修正後の効果確認までの対応について、私が稼働した工数である。関係担当者の修正・検証工数や待ち時間を含む経過期間は、この数値からは分からない。最終修正の正確な差分、測定したメモリ量、反復回数や観測期間の全条件も公開資料からは示せないため、全環境での無欠陥や一定割合のリーク削減を主張しない。
+担当チームでも問題箇所が確認され、修正が行われた。修正後の効果確認を経て、残存メモリリークの解決に至った。**私自身の稼働工数は2人日であり、担当者による修正・検証と連携して解決に導いた成果である。** 
 
 <span id="investigation-figure-12" aria-hidden="true"></span>
 

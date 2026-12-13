@@ -51,7 +51,7 @@ order: 3
 
 ## 3.1 必要な鮮度から情報取得と自動化を選ぶ
 
-私は、銀行口座情報、場中の株価、カード支払情報を可能な限り自動取得することを検討した。しかし、調べた無料の取得方式では、これらを含む全面的な自動化を実現できなかった。有料API等を利用する案もあったが、個人の管理のために継続費用を負担するほどの必要性はないと判断した。これは今回の検討範囲での結果であり、すべての金融サービスで無料取得が不可能という一般論ではない。
+私は、銀行口座情報、場中の株価、カード支払情報を可能な限り自動取得することを検討した。しかし、調べた無料の取得方式では、これらを含む全面的な自動化を実現できなかった。有料API等を利用する案もあったが、個人の管理のために継続費用を負担するほどの必要性はないと判断した。
 
 一方、私の利用目的は長期の資産形成と資金計画であり、場中価格を常時確認して取引することではない。そこで、金融商品の価格は一日遅れを基本に定期取得する方式を採用した。必要な鮮度を無料の取得手段で確保し、手動更新を減らせるためである。場中の変化を評価へ即時反映できない制約は、この利用目的に照らして許容した。休場日や公表時点の違いは残るため、取得日時だけでなく価格の基準日と取得状態を確認する。
 
@@ -87,9 +87,9 @@ PCとAndroidの双方で使う要求には、HTML・CSS・JavaScriptによるWeb
 
 そこで、資産・収支・方針・計画・予測・整合性検証結果をMarkdownへ出力し、必要なときに手動で提供する方式を選んだ。図2は情報の構造、図3はその受渡しで分けた責務を示す。
 
-<figure class="diagram diagram-static" aria-labelledby="portfolio-figure-5-title" aria-describedby="portfolio-figure-5-note"><a href="/assets/personal-asset-dx/portfolio-05-markdown.webp" aria-label="外部AIへの情報提供に用いるMarkdownレポートを拡大表示"><img src="/assets/personal-asset-dx/portfolio-05-markdown.webp" alt="外部AIへの情報提供に用いるMarkdownレポート。説明用に単純化した再現画像" width="1536" height="1024" loading="lazy" decoding="async" /></a><figcaption class="figure-caption"><p id="portfolio-figure-5-title" class="figure-title"><strong>図2　外部AIへの情報提供に用いるMarkdownレポート</strong></p><p id="portfolio-figure-5-note" class="figure-note">※ 出力項目の一部を短く示した例です。表示プレビュー機能ではなく、共有前に内容と範囲を確認するための構造化テキストです。 説明用の再現画像で、数値は架空データです。</p></figcaption></figure>
+<figure class="diagram diagram-static" aria-labelledby="portfolio-figure-5-title" aria-describedby="portfolio-figure-5-note"><a href="/assets/personal-asset-dx/portfolio-05-markdown.webp" aria-label="外部AIへの情報提供に用いるMarkdownレポートを拡大表示"><img src="/assets/personal-asset-dx/portfolio-05-markdown.webp" alt="外部AIへの情報提供に用いるMarkdownレポート。説明用に単純化した再現画像" width="1536" height="1024" loading="lazy" decoding="async" /></a><figcaption class="figure-caption"><p id="portfolio-figure-5-title" class="figure-title"><strong>図2　外部AIへの情報提供に用いるMarkdownレポート</strong></p><p id="portfolio-figure-5-note" class="figure-note">※ 出力項目の一部を短く示した例です。表示プレビュー機能ではなく、共有前に内容と範囲を確認するための構造化テキストです。 利用イメージ（架空データ）。</p></figcaption></figure>
 
-<figure class="diagram diagram-static" aria-labelledby="portfolio-figure-6-title" aria-describedby="portfolio-figure-6-note"><a href="/assets/personal-asset-dx/portfolio-06-responsibilities.webp" aria-label="システム・外部AI・人間の責務分離を拡大表示"><img src="/assets/personal-asset-dx/portfolio-06-responsibilities.webp" alt="システム・外部AI・人間の責務分離。説明用に単純化した再現画像" width="1536" height="1024" loading="lazy" decoding="async" /></a><figcaption class="figure-caption"><p id="portfolio-figure-6-title" class="figure-title"><strong>図3　システム・外部AI・人間の責務分離</strong></p><p id="portfolio-figure-6-note" class="figure-note">※ 金融計算、外部AIによる考察、人間の検証と意思決定を分けます。外部AIへの受け渡しは手動で行います。 説明用の再現画像で、数値は架空データです。</p></figcaption></figure>
+<figure class="diagram diagram-static" aria-labelledby="portfolio-figure-6-title" aria-describedby="portfolio-figure-6-note"><a href="/assets/personal-asset-dx/portfolio-06-responsibilities.webp" aria-label="システム・外部AI・人間の責務分離を拡大表示"><img src="/assets/personal-asset-dx/portfolio-06-responsibilities.webp" alt="システム・外部AI・人間の責務分離。説明用に単純化した再現画像" width="1536" height="1024" loading="lazy" decoding="async" /></a><figcaption class="figure-caption"><p id="portfolio-figure-6-title" class="figure-title"><strong>図3　システム・外部AI・人間の責務分離</strong></p><p id="portfolio-figure-6-note" class="figure-note">※ 金融計算、外部AIによる考察、人間の検証と意思決定を分けます。外部AIへの受け渡しは手動で行います。 利用イメージ（架空データ）。</p></figcaption></figure>
 
 この方式ではAI用の有料APIや直接接続を維持せず、モデル変更を金融計算の改修へ直結させない。外部AIを利用できないときも、主要な管理・計算はAIの応答を待たずに使える。提供操作が手動となる制約は、必要な場面で分析を行う使い方に照らして許容した。ただし、Markdownの出力仕様、共有する情報の機密性、分析結果の検証は管理対象として残る。MCP連携は試験段階であり、この運用は自動送信ではない。
 

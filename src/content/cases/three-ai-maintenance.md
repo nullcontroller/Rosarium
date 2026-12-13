@@ -97,13 +97,13 @@ cover_alt: 複数AIを仕様調査・コード探索・実装支援へ分担し�
 ## 要件定義8人日と、単体テスト評価までの内製化
 
 <dl class="case-outcome">
-<div><dt>要件定義の実績工数</dt><dd><strong class="case-metric-value">8<small>人日</small></strong>要件定義に要した工数。プロジェクト全体の工数ではありません。</dd></div>
+<div><dt>要件定義の実績工数</dt><dd><strong class="case-metric-value">8<small>人日</small></strong></dd></div>
 <div><dt>内製した範囲</dt><dd><strong>要件定義から実装・単体テスト評価まで</strong></dd></div>
 <div><dt>単体テストの実施・評価</dt><dd><strong>完了</strong></dd></div>
 <div><dt>外部委託の範囲</dt><dd><strong>評価工程のみ</strong></dd></div>
 </dl>
 
-要件定義を**8人日**で実施し、AIを活用して実装コードとUTコードを作成した。要件定義から単体テストの実施・評価までを内製し、外部委託の範囲を評価工程のみに限定した。8人日は要件定義に要した工数である。
+要件定義を**8人日**で実施し、AIを活用して実装コードとUTコードを作成した。要件定義から単体テストの実施・評価までを内製し、外部委託の範囲を評価工程のみに限定した。
 
 ## 人間が前提と判断基準を定める
 

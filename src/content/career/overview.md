@@ -86,9 +86,9 @@ publication_date_basis: fallback
 <p class="career-domain">専門領域：保守設計・内製化</p>
 <h3 id="career-maintenance" class="content-title"><a href="/cases/three-ai-maintenance/">レガシーソフトウェアの保守・改修</a></h3>
 <dl>
-<dt>主要成果</dt><dd class="career-result"><strong>要件定義8人日。要件定義から単体テスト評価まで内製し、外部委託は評価工程のみ。</strong></dd>
-<dt>担当内容</dt><dd>複数AIを活用して実装コードとUTコードを作成し、人間がレビュー・承認・単体テスト評価を行いました。外部委託は評価工程のみに限定しました。</dd>
-<dt>評価条件・制約</dt><dd>8人日は要件定義の工数であり、プロジェクト全体の工数ではありません。</dd>
+<dt>主要成果</dt><dd class="career-result"><strong>要件定義の実績工数：8人日。要件定義から単体テスト評価まで内製し、外部委託は評価工程のみ。</strong></dd>
+<dt>担当内容</dt><dd>複数AIを活用して実装コードとUTコードを作成し、人間がレビュー・承認・単体テスト評価を行いました。</dd>
+
 </dl>
 </section>
 <section class="career-case" aria-labelledby="career-specification" data-career-case="specification-debt-review">
@@ -97,7 +97,7 @@ publication_date_basis: fallback
 <dl>
 <dt>主要成果</dt><dd class="career-result"><strong>約40件の問題を確認し、レビュー・修正を約3時間で完了。</strong></dd>
 <dt>担当内容</dt><dd>仕様書と現行コードの横断照合及び修正判断を担当しました。</dd>
-<dt>評価条件・制約</dt><dd>従来手法との工数削減率は未評価です。約3時間は移行などの準備を含む全工程の所要時間ではありません。</dd>
+<dt>評価条件・制約</dt><dd>約3時間はレビュー・修正の所要時間で、文書移行などの準備は別工程です。従来手法との工数比較は行っていません。</dd>
 </dl>
 </section>
 </div>
