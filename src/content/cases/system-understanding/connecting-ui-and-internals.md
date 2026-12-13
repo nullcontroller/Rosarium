@@ -42,6 +42,8 @@ order: 7
 
 <div data-case-diagram="legacy-ui-internals"></div>
 
+<figure class="diagram diagram-static" aria-labelledby="analysis-use-case-caption"><a href="/diagrams/legacy-analysis/use-case-wide-light.svg" aria-label="内部構造の中で、一つの操作に関係する経路を追うを拡大表示"><img src="/diagrams/legacy-analysis/use-case-wide-light.svg" width="640" height="320" alt="内部構造の中で、一つの操作に関係する経路を追う。説明用の模式図です。強調した経路は分析方法を示し、実システムのクラス名・依存関係・処理経路を再現していません。" loading="lazy" decoding="async" /></a><figcaption id="analysis-use-case-caption"><strong>内部構造の中で、一つの操作に関係する経路を追う</strong><p>説明用の模式図です。強調した経路は分析方法を示し、実システムのクラス名・依存関係・処理経路を再現していません。</p></figcaption></figure>
+
 ## 操作を起点に、処理と結果を確認する
 
 操作と内部構造の対応をKnowledgeへ組み込み、RAGで参照できる形にした。利用者が内部の名称を知らなくても、操作に関する質問から、何が実行されるかを探せる構成である。

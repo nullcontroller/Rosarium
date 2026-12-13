@@ -1,6 +1,6 @@
 {
   "baseline": "ec95d1fd946afe65a9ed2a2a90027212d5554bfa",
-  "author_instruction": "2026-12-13: six chronological chapters; abolish independent virtual-design Book; preserve seven Zenn maintenance chapters",
+  "author_instruction": "2026-12-13: chapter count unrestricted; organize full content and QA explanations chronologically; independent virtual-design Book abolished",
   "entries": [
     {
       "file": "docs/authoring-guide.md",
@@ -20,32 +20,32 @@
     {
       "file": "src/content/cases/customer-support-ai-dx.md",
       "before_sha256": "492545cf010f6b9432d2836594519c87e9fae775e26e56f9eafd54ca5c2af85f",
-      "after_sha256": "02cd4992b36488d3bc71c6a75bfd976c6c6ae011f547641c27e8324bdd9e2048"
+      "after_sha256": "ac7c112df58f05e897a580aa393fd38f500acd604c5c9ca8a0395caa29ce4e5d"
     },
     {
       "file": "src/content/cases/customer-support-ai-dx/executive-summary.md",
       "before_sha256": "7a328d32d4e161ab2e4390b5c2f3a6a91807baed58ffaa57507b947fa960ef83",
-      "after_sha256": "321f08159942efdc3cb278f3478526a735f349f7384a62b735d59b13fd7e12fd"
+      "after_sha256": "b8ca47b69e99be76026d75cbe6d920fec82ab816a08eac473fd4c889edc08710"
     },
     {
       "file": "src/content/cases/customer-support-ai-dx/knowledge-design.md",
       "before_sha256": "6386e4cb02a331f218bc1b83c7c8bf7f9d8c1d6c2af9f75353b3c69144c66172",
-      "after_sha256": "5172ef97e595e0677408166c5894f93f4599700dccedeb2dc7d8100c09c05733"
+      "after_sha256": "5320b223e06f33eacc62e0999ba9f1d0665ffe7c2f795f11b2bee02fe2ea4afa"
     },
     {
       "file": "src/content/cases/customer-support-ai-dx/poc-effect-evaluation.md",
       "before_sha256": "3a88544305757eb032a11a6fc63443453c876b3e090ecfde5871eece06a9421f",
-      "after_sha256": "5a01dc0ca22639ad2facf0f823ac50d43d9df646ec388300089c57f116679f87"
+      "after_sha256": "5d8aa8715c19d69fecac27b3f9ec522deeaae61802f98c66be4a6a98c4d8edbc"
     },
     {
       "file": "src/content/cases/customer-support-ai-dx/poc-evaluation.md",
       "before_sha256": "99ce29c64b161c5fbc2eacf82d2c5482afaab18db2e35fc32047964952195c40",
-      "after_sha256": "570dce76b2acacab612d2c00259edabe48fc6507f67e6921f45d8934277ebe1b"
+      "after_sha256": "01009f0c3426cae56f43cbed0224c69664dd16952c97913579ac5f7a7f2abf62"
     },
     {
       "file": "src/content/cases/customer-support-ai-dx/poc-metadata-improvement.md",
       "before_sha256": "257c0a7e300cbbe8f95b0af91ce9aaa9b220d3dc2208be893a087c4703100970",
-      "after_sha256": "2aeab004e883e007f918af0960c7de92baeb408cf9225cbfcda2ce9b74696e80"
+      "after_sha256": "5886c728239380e81d360861447d20f14841a3e80033e397905d9fe5c1ec93ab"
     },
     {
       "file": "src/content/cases/customer-support-ai-dx/why-ai.md",
@@ -85,12 +85,12 @@
     {
       "file": "src/data/case-diagrams.ts",
       "before_sha256": "e106dc9ac9594d34f2947c668e5b6e8b22af09b1d2e9caa98414811caa1f432d",
-      "after_sha256": "2951d39d25e15813e25effaa3cfdf82bf3828053e3b370f24682add408d92faa"
+      "after_sha256": "48a623d91a204ff14cc5ab2aad2b9dc18acd2cbdc4ce1ceb00baca876badb698"
     },
     {
       "file": "src/data/compatibility-urls.mjs",
       "before_sha256": "c119c32024824db46be29544b65ecfce79cdd6e9deddc6965503e9d141ca434c",
-      "after_sha256": "09ead904e3665e30b8b470333a7449b30c15262d484df2794103e5b42b73fa0f"
+      "after_sha256": "c119c32024824db46be29544b65ecfce79cdd6e9deddc6965503e9d141ca434c"
     },
     {
       "file": "src/data/design-studies.mjs",
@@ -115,7 +115,7 @@
     {
       "file": "src/lib/navigation.ts",
       "before_sha256": "ebe09d7f9c97fcbae418e3405f3ed172ed65dd26a1823b12f1abff259e2bb3b0",
-      "after_sha256": "5cff38f3d0d6b00fc7776a58557bf8853185b95a5a0a7ac7f65ca104dbf82644"
+      "after_sha256": "278fea9c2dee2fc1f4cb0357735cc097709fbd580c4f52e5efaa37846dc4e49a"
     },
     {
       "file": "src/lib/site.ts",
@@ -126,114 +126,41 @@
       "file": "src/pages/[...id].astro",
       "before_sha256": "4eadbd4e0c4a121c9514fdf93fc48d444ee9e5338fd3a5eab889f387285c6556",
       "after_sha256": "5188e1c9000e2fe50befac04bbac6c8a547b1d567714c816e7d4136108a65ca4"
+    },
+    {
+      "file": "src/content/cases/customer-support-ai-dx/responsibility-boundary.md",
+      "before_sha256": "40862439151bfdadb4c83ad3819aceee07caf29569db1db3dca7383f77a89d4a",
+      "after_sha256": "011ddfd40de97508f8bc0e9c1337f1e9855b2228b5c6848022545d2202462426"
+    },
+    {
+      "file": "src/content/cases/customer-support-ai-dx/customer-experience.md",
+      "before_sha256": "28d44779eefbe87ad084a85a7650fd8c7f5c3b2245f0400bfe529c06c63675af",
+      "after_sha256": "3970b66540af0c1582a012f93558448f5a5be0a89e3ca3013afc838550f34423"
+    },
+    {
+      "file": "src/content/cases/customer-support-ai-dx/design-principles.md",
+      "before_sha256": "be28b094f4e9658f4f10c2e5130a4f6011d8219e8029f136fe482a3dcc53d847",
+      "after_sha256": "2e3889ac504fc2d42385412f45dfa517d692e00b6c0d3d96265175697d4356ca"
+    },
+    {
+      "file": "src/content/cases/customer-support-ai-dx/human-handoff.md",
+      "before_sha256": "78080c08a3d562a7aedf2672bfc2686dbd3257623a9e7d3f6fb1933f73517eec",
+      "after_sha256": "87db7877b9d8d59f4539b209208a6e8b57bfdc6ede6f0e422e3c856fe6e34ab5"
+    },
+    {
+      "file": "src/content/cases/customer-support-ai-dx/stopping-conditions.md",
+      "before_sha256": "80dcada8177aecc80a65f192e5fa1fa978a7bae0f6dec4b143a3ad5eb157ba21",
+      "after_sha256": "93db053acb3b6dd5cd47ab26a7bc3f66eb716362551b4c5bf1335321f46ffe02"
     }
   ],
-  "merged_fragments": [
-    {
-      "from": "responsibility-boundary",
-      "to": "poc-effect-evaluation",
-      "fragments": [
-        "summary-問い合わせの性質を分け対話と根拠検索はaiへ資料の適用可否や回答候補の採否は人間へ残す初期の責任分担を整理しますlayer-publicationtitle-03-何をaiに任せ何を人間に残したかkind-casesection-casesstatus-publishedcreated_at-2026-09-28last_updated-2026-11-24entry_points-ai-dxprimarycategory-business-transformationsecondarycategories-system-transformationtags-applied-ai-hitl-責任境界-業務設計published_at-2026-09-28sourcetype-repositoryurl-httpsgithubcomnullcontrollerrosariumseries-customer-support-ai-dxseries_title-生成ai--ragによる顧客サポートdxorder-3",
-        "responsibility-boundary",
-        "システムの全体構成",
-        "システム要件と機能分担",
-        "問い合わせを一律に自動化しない",
-        "aiqaシステム人間知識基盤の役割",
-        "新規開発で整備するもの",
-        "問い合わせごとに回答の責任を分ける",
-        "採用しなかった境界",
-        "委任レベルを変える"
-      ]
-    },
-    {
-      "from": "human-handoff",
-      "to": "poc-effect-evaluation",
-      "fragments": [
-        "summary-会話履歴機種環境エラー確認済み事項検索結果参照文書を失わずaiから人間へ対応を継続する設計を示すlayer-publicationtitle-05-有人対応への引継ぎと責務分担kind-casesection-casesstatus-publishedcreated_at-2026-09-28last_updated-2026-11-27entry_points-ai-dxprimarycategory-business-transformationsecondarycategories-tags-hitl-human-handoff-ux-workflowpublished_at-2026-09-28sourcetype-repositoryurl-httpsgithubcomnullcontrollerrosariumseries-customer-support-ai-dxseries_title-生成ai--ragによる顧客サポートdxorder-5",
-        "引き継ぐ情報",
-        "handoff-packetを契約として定義する",
-        "一次調査を引き継ぎ専門対応へつなぐ",
-        "分からなければ人間へだけでは足りない",
-        "引継ぎ情報と対応の再開位置",
-        "担当者が調査の続きを行う",
-        "担当者向け画面",
-        "顧客側の体験"
-      ]
-    },
-    {
-      "from": "customer-experience",
-      "to": "poc-effect-evaluation",
-      "fragments": [
-        "summary-利用者に製品分類や専門用語を理解させず自然な言葉と段階的な追加質問で解決へ導く画面と対話の設計を整理するlayer-publicationtitle-06-自己解決と有人対応をつなぐ顧客体験設計kind-casesection-casesstatus-publishedcreated_at-2026-09-28last_updated-2026-11-27entry_points-ai-dxprimarycategory-business-transformationsecondarycategories-tags-ux-ui-natural-language-interface-顧客体験published_at-2026-09-28sourcetype-repositoryurl-httpsgithubcomnullcontrollerrosariumseries-customer-support-ai-dxseries_title-生成ai--ragによる顧客サポートdxorder-6",
-        "チャットui自体を価値にしない",
-        "内部分類を利用者へ押し付けない",
-        "対話で回答に必要な条件を確認する",
-        "チャット画面を作ること自体を目的にしない",
-        "解決できない場合も次の行動を示す"
-      ]
-    },
-    {
-      "from": "stopping-conditions",
-      "to": "knowledge-design",
-      "fragments": [
-        "aiの自信度だけで回答を決めない",
-        "confidence-scoreを単独の責任者にしない",
-        "fail-safeとしてのhitl",
-        "停止判定をシステム条件へ落とす",
-        "回答できそうかではなく回答してよいか",
-        "回答許可条件を明確にする",
-        "安全のために必要な場面で人間へ戻す",
-        "改善後の全体構成",
-        "検索対象の適格性と自動回答の許可を分ける",
-        "summary-文書と節の適用条件を管理し生成aiのメタデータ候補を担当者がレビュー修正承認する方式を設計検索対象の適格性と回答許可を分けますlayer-publicationtitle-09-メタデータ管理方式の設計kind-casesection-casesstatus-publishedcreated_at-2026-09-28last_updated-2026-11-25entry_points-ai-dxprimarycategory-business-transformationsecondarycategories-system-transformationtags-fail-safe-hitl-責任境界-ai-governancepublished_at-2026-09-28sourcetype-repositoryurl-httpsgithubcomnullcontrollerrosariumseries-customer-support-ai-dxseries_title-生成ai--ragによる顧客サポートdxorder-9",
-        "091-文書単位と節単位を分ける",
-        "094-検索対象の適格性と回答許可判定を分ける",
-        "091-文書全体の情報と節ごとの適用条件を分ける",
-        "092-生成aiは候補を作り人間が採否を確認する",
-        "093-文書改訂時の更新と整合性を設計する",
-        "094-検索に使える文書か回答してよい案件かを分ける",
-        "095-停止理由と引継ぎ情報を保持する",
-        "support-detail-customer",
-        "support-detail-knowledge",
-        "support-detail-rag",
-        "support-detail-genai",
-        "support-detail-decision",
-        "support-detail-human",
-        "support-detail-response",
-        "support-detail-feedback",
-        "support-dx-flow",
-        "support-dx-flow-title"
-      ]
-    },
-    {
-      "from": "design-principles",
-      "to": "knowledge-design",
-      "fragments": [
-        "1-aiから始めず価値と業務課題から始める",
-        "10-技術導入ではなく業務変革として評価する",
-        "2-全自動化を目的にしない",
-        "3-aiqaシステム人間knowledgeの責任を分ける",
-        "3-aiqaシステム人間参照資料の責任を分ける",
-        "3-ai人間既存システムの責任境界を設計する",
-        "4-semantic-similarityだけでknowledgeを選ばない",
-        "4-意味の近さだけで回答根拠を選ばない",
-        "5-aiには停止条件が必要である",
-        "6-hitlでは情報を失わずに引き継ぐ",
-        "6-人間へ判断を委ねるときも情報を引き継ぐ",
-        "7-フィージビリティ確認と業務上の評価を分ける",
-        "8-uxは利用者に内部構造を理解させない",
-        "8-利用者に内部構造の理解を求めない",
-        "9-導入後のevaluation-loopまで設計する",
-        "9-評価で見つかった問題を方式改善へ戻す",
-        "summary-第1回pocの課題をrag管理システムの設計へつなぎ第2回pocで目標を達成した事例からデータ管理と人間による判断の役割を整理しますlayer-publicationtitle-11-検索対象制御と回答許可の設計判断kind-casesection-casesstatus-publishedcreated_at-2026-09-28last_updated-2026-11-27entry_points-ai-dxprimarycategory-business-transformationsecondarycategories-tags-applied-ai-dx-design-principles-system-architecturepublished_at-2026-09-28sourcetype-repositoryurl-httpsgithubcomnullcontrollerrosariumseries-customer-support-ai-dxseries_title-生成ai--ragによる顧客サポートdxorder-11",
-        "111-意味の近さと適用条件を分ける",
-        "114-pocの確認範囲と本番適用を分ける",
-        "115-本番適用前に残る課題",
-        "111-文書の似ている度合いだけで判断しない",
-        "112-検索品質をデータ管理基盤から支える",
-        "113-検索対象制御と回答許可を分ける",
-        "114-pocの結果から設計判断を評価する"
-      ]
-    }
+  "merged_fragments": [],
+  "author_fact_corrections": [
+    "72％・96％は確定値。50文書・100問・2026年6月前半2週間・システム部2人とCS部1人は論文設定。",
+    "残る4％は保守的な有人振分け。誤回答ではない。",
+    "既存支援システム改修ではなく、新しいQA・RAG管理の設計。",
+    "500ページ超の差分更新・運用開始は実務実績にしない。",
+    "360件保留・336件再分類・24件個別確認は論文設定。",
+    "受領確認・重複送信対策・再送・代替窓口・会話の閲覧権限・保存期間は今回設計しておらず除外。",
+    "最新回答：管理基盤の列挙機能は実装済み。実運用は未実施。500ページ規模や運用開始の母艦設定は取り込まない。"
   ]
 }

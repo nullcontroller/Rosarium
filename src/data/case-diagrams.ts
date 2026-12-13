@@ -1648,6 +1648,12 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
       "description": "企画部の要求とCS部の業務を分析し、自動化対象と人間に残す判断を定めました。"
     },
     {
+      "id": "system-requirements",
+      "label": "システム要件を定義",
+      "kind": "human",
+      "description": "業務要件を受付・条件取得・根拠検索・回答・停止・有人引継ぎの必要な振る舞いへ具体化しました。改善後の検索方式が完成していた段階ではありません。"
+    },
+    {
       "id": "first",
       "label": "第1回PoC",
       "kind": "system",
@@ -1691,6 +1697,7 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
         "title": "業務要件と初期検証",
         "nodeIds": [
           "requirements",
+          "system-requirements",
           "first",
           "missed"
         ]
@@ -1711,12 +1718,13 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
       }
     ],
     "connections": {
-      "requirements:first": "要件を方式へ具体化",
       "first:missed": "初期方式を評価",
       "missed:analysis": "目標未達の原因を調べる",
       "analysis:metadata": "適用条件を検索へ反映",
       "metadata:second": "改善方式を再評価",
-      "second:operations": "品質を維持する管理へ"
+      "second:operations": "品質を維持する管理へ",
+      "requirements:system-requirements": "必要な機能と品質へ具体化",
+      "system-requirements:first": "初期方式を選び検証"
     },
     "note": "72％・96％はPoCの確定値。全製品への適用・本番工数削減・運用開始を示すものではありません。",
     "scope": "相談→業務要件→第1回PoC→原因分析→検索設計→第2回PoC→運用保守設計"
@@ -1947,7 +1955,7 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
   },
   "support-rag-management": {
   "title": "原本・RAG管理・顧客向けQAの責務を分ける",
-  "description": "検索品質を改善するために新規構築したRAG管理システムと、設計した管理系のデータ経路を示します。",
+  "description": "RAG管理基盤の管理系データ経路と、顧客向けQAとの責務分担を示します。管理機能は実装済みですが、実運用は行っていません。",
   "nodes": [
     {
       "id": "source",
@@ -1977,7 +1985,7 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
       "id": "qa",
       "label": "顧客向けQAが条件を指定して検索",
       "kind": "system",
-      "description": "メタデータで対象を制御し、第2回PoCで回答正答率96％を確認。"
+      "description": "QAが、製品・版数・利用環境の条件に合う承認済みデータを検索する関係を示します。"
     }
   ],
   "explanation": {
@@ -2008,7 +2016,7 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
     "columns": [
       "段階",
       "担う主体",
-      "設計した責務"
+      "設計・実装した責務"
     ],
     "records": [
       [

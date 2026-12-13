@@ -1,0 +1,285 @@
+{
+  "purpose": "Seven source-backed conceptual views. Schematics, not a reconstruction of real topology.",
+  "variants": [
+    {
+      "key": "black-box",
+      "title": "見える操作と、把握できていない内部",
+      "description": "操作説明があっても、内部要素の役割、呼出し、現行仕様との対応が把握できない状況の模式図。",
+      "theme": "light",
+      "kind": "wide",
+      "src": "/diagrams/legacy-analysis/black-box-wide-light.svg",
+      "width": 640,
+      "height": 280
+    },
+    {
+      "key": "before-after",
+      "title": "分析前と、確認した範囲の変化",
+      "description": "全体構造、役割、ユースケースと処理、仕様と変更判断の対応を分析前後で比較する模式図。全経路の解明を意味しない。",
+      "theme": "light",
+      "kind": "wide",
+      "src": "/diagrams/legacy-analysis/before-after-wide-light.svg",
+      "width": 640,
+      "height": 242
+    },
+    {
+      "key": "top-down",
+      "title": "全体から、詳細へ調べる",
+      "description": "システム全体、主要構成要素、クラス・ファイル、関数・詳細処理という分析粒度の変化を入れ子で示す模式図。",
+      "theme": "light",
+      "kind": "wide",
+      "src": "/diagrams/legacy-analysis/top-down-wide-light.svg",
+      "width": 640,
+      "height": 310
+    },
+    {
+      "key": "use-case",
+      "title": "操作から、関連する処理だけを追う",
+      "description": "システムの構成要素の中で、ある操作に関連する経路を強調した模式図。実際のクラスや接続を再現するものではない。",
+      "theme": "light",
+      "kind": "wide",
+      "src": "/diagrams/legacy-analysis/use-case-wide-light.svg",
+      "width": 640,
+      "height": 320
+    },
+    {
+      "key": "two-views",
+      "title": "同じシステムを、構造と動きで確認する",
+      "description": "静的な役割・依存関係と、動的な順序・呼出し・分岐を関連付けて確認する模式図。",
+      "theme": "light",
+      "kind": "wide",
+      "src": "/diagrams/legacy-analysis/two-views-wide-light.svg",
+      "width": 640,
+      "height": 268
+    },
+    {
+      "key": "specification",
+      "title": "実装を、確認済みの仕様へ変える",
+      "description": "GPT-4が説明と仮説を支援し、著者がコードと実動作を照合して仕様情報へ整理する責任分担の模式図。",
+      "theme": "light",
+      "kind": "wide",
+      "src": "/diagrams/legacy-analysis/specification-wide-light.svg",
+      "width": 640,
+      "height": 284
+    },
+    {
+      "key": "change-decision",
+      "title": "整理した仕様を、変更判断へ戻す",
+      "description": "構造、操作、処理、仕様情報を関連付けて変更箇所を調べ、人間が方針を判断する模式図。半日足らずは方針決定までの確認済み事実。",
+      "theme": "light",
+      "kind": "wide",
+      "src": "/diagrams/legacy-analysis/change-decision-wide-light.svg",
+      "width": 640,
+      "height": 292
+    },
+    {
+      "key": "black-box",
+      "title": "見える操作と、把握できていない内部",
+      "description": "操作説明があっても、内部要素の役割、呼出し、現行仕様との対応が把握できない状況の模式図。",
+      "theme": "light",
+      "kind": "narrow",
+      "src": "/diagrams/legacy-analysis/black-box-narrow-light.svg",
+      "width": 320,
+      "height": 340
+    },
+    {
+      "key": "before-after",
+      "title": "分析前と、確認した範囲の変化",
+      "description": "全体構造、役割、ユースケースと処理、仕様と変更判断の対応を分析前後で比較する模式図。全経路の解明を意味しない。",
+      "theme": "light",
+      "kind": "narrow",
+      "src": "/diagrams/legacy-analysis/before-after-narrow-light.svg",
+      "width": 320,
+      "height": 386
+    },
+    {
+      "key": "top-down",
+      "title": "全体から、詳細へ調べる",
+      "description": "システム全体、主要構成要素、クラス・ファイル、関数・詳細処理という分析粒度の変化を入れ子で示す模式図。",
+      "theme": "light",
+      "kind": "narrow",
+      "src": "/diagrams/legacy-analysis/top-down-narrow-light.svg",
+      "width": 320,
+      "height": 310
+    },
+    {
+      "key": "use-case",
+      "title": "操作から、関連する処理だけを追う",
+      "description": "システムの構成要素の中で、ある操作に関連する経路を強調した模式図。実際のクラスや接続を再現するものではない。",
+      "theme": "light",
+      "kind": "narrow",
+      "src": "/diagrams/legacy-analysis/use-case-narrow-light.svg",
+      "width": 320,
+      "height": 320
+    },
+    {
+      "key": "two-views",
+      "title": "同じシステムを、構造と動きで確認する",
+      "description": "静的な役割・依存関係と、動的な順序・呼出し・分岐を関連付けて確認する模式図。",
+      "theme": "light",
+      "kind": "narrow",
+      "src": "/diagrams/legacy-analysis/two-views-narrow-light.svg",
+      "width": 320,
+      "height": 382
+    },
+    {
+      "key": "specification",
+      "title": "実装を、確認済みの仕様へ変える",
+      "description": "GPT-4が説明と仮説を支援し、著者がコードと実動作を照合して仕様情報へ整理する責任分担の模式図。",
+      "theme": "light",
+      "kind": "narrow",
+      "src": "/diagrams/legacy-analysis/specification-narrow-light.svg",
+      "width": 320,
+      "height": 340
+    },
+    {
+      "key": "change-decision",
+      "title": "整理した仕様を、変更判断へ戻す",
+      "description": "構造、操作、処理、仕様情報を関連付けて変更箇所を調べ、人間が方針を判断する模式図。半日足らずは方針決定までの確認済み事実。",
+      "theme": "light",
+      "kind": "narrow",
+      "src": "/diagrams/legacy-analysis/change-decision-narrow-light.svg",
+      "width": 320,
+      "height": 390
+    },
+    {
+      "key": "black-box",
+      "title": "見える操作と、把握できていない内部",
+      "description": "操作説明があっても、内部要素の役割、呼出し、現行仕様との対応が把握できない状況の模式図。",
+      "theme": "dark",
+      "kind": "wide",
+      "src": "/diagrams/legacy-analysis/black-box-wide-dark.svg",
+      "width": 640,
+      "height": 280
+    },
+    {
+      "key": "before-after",
+      "title": "分析前と、確認した範囲の変化",
+      "description": "全体構造、役割、ユースケースと処理、仕様と変更判断の対応を分析前後で比較する模式図。全経路の解明を意味しない。",
+      "theme": "dark",
+      "kind": "wide",
+      "src": "/diagrams/legacy-analysis/before-after-wide-dark.svg",
+      "width": 640,
+      "height": 242
+    },
+    {
+      "key": "top-down",
+      "title": "全体から、詳細へ調べる",
+      "description": "システム全体、主要構成要素、クラス・ファイル、関数・詳細処理という分析粒度の変化を入れ子で示す模式図。",
+      "theme": "dark",
+      "kind": "wide",
+      "src": "/diagrams/legacy-analysis/top-down-wide-dark.svg",
+      "width": 640,
+      "height": 310
+    },
+    {
+      "key": "use-case",
+      "title": "操作から、関連する処理だけを追う",
+      "description": "システムの構成要素の中で、ある操作に関連する経路を強調した模式図。実際のクラスや接続を再現するものではない。",
+      "theme": "dark",
+      "kind": "wide",
+      "src": "/diagrams/legacy-analysis/use-case-wide-dark.svg",
+      "width": 640,
+      "height": 320
+    },
+    {
+      "key": "two-views",
+      "title": "同じシステムを、構造と動きで確認する",
+      "description": "静的な役割・依存関係と、動的な順序・呼出し・分岐を関連付けて確認する模式図。",
+      "theme": "dark",
+      "kind": "wide",
+      "src": "/diagrams/legacy-analysis/two-views-wide-dark.svg",
+      "width": 640,
+      "height": 268
+    },
+    {
+      "key": "specification",
+      "title": "実装を、確認済みの仕様へ変える",
+      "description": "GPT-4が説明と仮説を支援し、著者がコードと実動作を照合して仕様情報へ整理する責任分担の模式図。",
+      "theme": "dark",
+      "kind": "wide",
+      "src": "/diagrams/legacy-analysis/specification-wide-dark.svg",
+      "width": 640,
+      "height": 284
+    },
+    {
+      "key": "change-decision",
+      "title": "整理した仕様を、変更判断へ戻す",
+      "description": "構造、操作、処理、仕様情報を関連付けて変更箇所を調べ、人間が方針を判断する模式図。半日足らずは方針決定までの確認済み事実。",
+      "theme": "dark",
+      "kind": "wide",
+      "src": "/diagrams/legacy-analysis/change-decision-wide-dark.svg",
+      "width": 640,
+      "height": 292
+    },
+    {
+      "key": "black-box",
+      "title": "見える操作と、把握できていない内部",
+      "description": "操作説明があっても、内部要素の役割、呼出し、現行仕様との対応が把握できない状況の模式図。",
+      "theme": "dark",
+      "kind": "narrow",
+      "src": "/diagrams/legacy-analysis/black-box-narrow-dark.svg",
+      "width": 320,
+      "height": 340
+    },
+    {
+      "key": "before-after",
+      "title": "分析前と、確認した範囲の変化",
+      "description": "全体構造、役割、ユースケースと処理、仕様と変更判断の対応を分析前後で比較する模式図。全経路の解明を意味しない。",
+      "theme": "dark",
+      "kind": "narrow",
+      "src": "/diagrams/legacy-analysis/before-after-narrow-dark.svg",
+      "width": 320,
+      "height": 386
+    },
+    {
+      "key": "top-down",
+      "title": "全体から、詳細へ調べる",
+      "description": "システム全体、主要構成要素、クラス・ファイル、関数・詳細処理という分析粒度の変化を入れ子で示す模式図。",
+      "theme": "dark",
+      "kind": "narrow",
+      "src": "/diagrams/legacy-analysis/top-down-narrow-dark.svg",
+      "width": 320,
+      "height": 310
+    },
+    {
+      "key": "use-case",
+      "title": "操作から、関連する処理だけを追う",
+      "description": "システムの構成要素の中で、ある操作に関連する経路を強調した模式図。実際のクラスや接続を再現するものではない。",
+      "theme": "dark",
+      "kind": "narrow",
+      "src": "/diagrams/legacy-analysis/use-case-narrow-dark.svg",
+      "width": 320,
+      "height": 320
+    },
+    {
+      "key": "two-views",
+      "title": "同じシステムを、構造と動きで確認する",
+      "description": "静的な役割・依存関係と、動的な順序・呼出し・分岐を関連付けて確認する模式図。",
+      "theme": "dark",
+      "kind": "narrow",
+      "src": "/diagrams/legacy-analysis/two-views-narrow-dark.svg",
+      "width": 320,
+      "height": 382
+    },
+    {
+      "key": "specification",
+      "title": "実装を、確認済みの仕様へ変える",
+      "description": "GPT-4が説明と仮説を支援し、著者がコードと実動作を照合して仕様情報へ整理する責任分担の模式図。",
+      "theme": "dark",
+      "kind": "narrow",
+      "src": "/diagrams/legacy-analysis/specification-narrow-dark.svg",
+      "width": 320,
+      "height": 340
+    },
+    {
+      "key": "change-decision",
+      "title": "整理した仕様を、変更判断へ戻す",
+      "description": "構造、操作、処理、仕様情報を関連付けて変更箇所を調べ、人間が方針を判断する模式図。半日足らずは方針決定までの確認済み事実。",
+      "theme": "dark",
+      "kind": "narrow",
+      "src": "/diagrams/legacy-analysis/change-decision-narrow-dark.svg",
+      "width": 320,
+      "height": 390
+    }
+  ]
+}

@@ -1,0 +1,272 @@
+{
+  "baseline": "7c10eeb102bc5d4cbe80d46c0163f0f1266a0868",
+  "purpose": "Source-backed conceptual diagrams; no real topology or UI is fabricated",
+  "entries": [
+    {
+      "file": "src/content/cases/system-understanding.md",
+      "before_sha256": "0daf7a53424b030900d32daf60ed0ff74d6236860ee85658b69485c154282ccc",
+      "after_sha256": "31ef7fbc76087c022104bda264f0a1b4eb2d7d837bdc81184767dc79416f16b1"
+    },
+    {
+      "file": "src/data/editorial-native-diagrams.json",
+      "before_sha256": "f2606a7032b82ec31a6ae67d8bfc187ee91013229b0aa16f4297fc24238d95f7",
+      "after_sha256": "f0ebd91b3a9641aae1699aabcf4ec6a283d9ac4f960d151128d700cf01aefed7"
+    },
+    {
+      "file": "src/content/cases/system-understanding/connecting-ui-and-internals.md",
+      "before_sha256": "b504788deaba86e9d0b3319578cd23d41687353ab365d6996a86a92b3e263e9e",
+      "after_sha256": "7d4a66aa6272af96e2fc50eb5bea84102ad89f2568fb1e9abbac2d3ddffa7d83"
+    },
+    {
+      "file": "src/content/cases/system-understanding/project-structure.md",
+      "before_sha256": "69a404192c2143a424d4abbbfa4b49cc4d1c085c1763aa7c8d0b805ca617d9c7",
+      "after_sha256": "0dbde2dbc62e1d1ff137534bdb547bd231316649782d4471e9e2fb9a6280e08c"
+    },
+    {
+      "file": "src/content/cases/system-understanding/qa-case-study-revisited.md",
+      "before_sha256": "850ef6c4316003d657fbf8f33fa6718bc615e85f69dc8e1965c0e3733dfcd718",
+      "after_sha256": "9f99e7f9a855794d93d4e15e9d8a2bf7ddd1c59252d9a038a60d2a31af16e137"
+    },
+    {
+      "file": "src/content/cases/system-understanding/rag-implementation.md",
+      "before_sha256": "8864f49278954119ff785e9cc59d031579ee467aa7128fd32a281cc43bbd1b2a",
+      "after_sha256": "4e3449d9f9f4b133d3564e49c0403006ce389a11c8d8beed96968804995aef3f"
+    },
+    {
+      "file": "src/content/cases/system-understanding/recovering-code-structure.md",
+      "before_sha256": "2d10d73fbc60037afa5e051ab9afe458703d953c5258c54dc88ba88ace7dac78",
+      "after_sha256": "e13c6c41d42b20164b367860e5a3cac9ab11e56575f55d855fa73b0b0cedc3b0"
+    },
+    {
+      "file": "src/content/cases/system-understanding/system-understanding-problems.md",
+      "before_sha256": "876e65a92bd5aeb008dd1c1aa0691e96e2df39ddd6de4e55317b79f786273f2e",
+      "after_sha256": "ce5789bff88a140a42421391df082a267dbdb8f847203c7d9aa474e72a03d84f"
+    }
+  ],
+  "assets": [
+    {
+      "file": "public/diagrams/legacy-analysis/before-after-narrow-dark.svg",
+      "sha256": "675378980a89229b34d9bd1024ef34de876e5985fc12de8cad50841f4322d1e7"
+    },
+    {
+      "file": "public/diagrams/legacy-analysis/before-after-narrow-light.svg",
+      "sha256": "3f98675bf621e5dee62359d6df402dba99521f344c0f6d4981f85d83dac268fb"
+    },
+    {
+      "file": "public/diagrams/legacy-analysis/before-after-wide-dark.svg",
+      "sha256": "e1563dce42a2d67ff7c23ed7b74fc69ff2a4416fe07af7e1b429e1284367c9d0"
+    },
+    {
+      "file": "public/diagrams/legacy-analysis/before-after-wide-light.svg",
+      "sha256": "8acf0922ff4b8d89cf5096d389ddc62b45c5e13546f9f81cd9b70e70b255bc69"
+    },
+    {
+      "file": "public/diagrams/legacy-analysis/black-box-narrow-dark.svg",
+      "sha256": "70df7d8856685b0de0f5f1e61e03dbb690a0b31dc00a36f4c6bd22e70eae935b"
+    },
+    {
+      "file": "public/diagrams/legacy-analysis/black-box-narrow-light.svg",
+      "sha256": "3f442d6b59b9b5f237f712f94841be892909ee68c3f1349dc2300f82c7a20f03"
+    },
+    {
+      "file": "public/diagrams/legacy-analysis/black-box-wide-dark.svg",
+      "sha256": "8082b3461d36bf6a652c1ef682facff503a2c848a2e1507cd3a0ceb4295eed1b"
+    },
+    {
+      "file": "public/diagrams/legacy-analysis/black-box-wide-light.svg",
+      "sha256": "449e68f07eb9ff80a15911ff6ae8c8f0716be27aeaa8a30c4ed745873fce7a1a"
+    },
+    {
+      "file": "public/diagrams/legacy-analysis/change-decision-narrow-dark.svg",
+      "sha256": "e0b71d012fb314844a4cf093538c329a982c09dfe36da8dbe6b1a07287f32a10"
+    },
+    {
+      "file": "public/diagrams/legacy-analysis/change-decision-narrow-light.svg",
+      "sha256": "7fd5adbc598dddb24437eafaaec65d9aeb4d249949ad4afbfe4fada9bd9a15fd"
+    },
+    {
+      "file": "public/diagrams/legacy-analysis/change-decision-wide-dark.svg",
+      "sha256": "e55f026c9b0f40905fd2086cc55c6b878e7b9a3f3cd25db0dd1c2d4a14338963"
+    },
+    {
+      "file": "public/diagrams/legacy-analysis/change-decision-wide-light.svg",
+      "sha256": "882a36673bf6f4b7237f95a8e459eb4f5398a0bf8cefb9cd1304de67eb40073a"
+    },
+    {
+      "file": "public/diagrams/legacy-analysis/specification-narrow-dark.svg",
+      "sha256": "602c51d05627f0d065876e01c58d1034d9887b50dea2d726e307dcef44dd6237"
+    },
+    {
+      "file": "public/diagrams/legacy-analysis/specification-narrow-light.svg",
+      "sha256": "39c2f53f7af21b8850b3c69115c02c91584babde3efc5f9477fe001ca452ebae"
+    },
+    {
+      "file": "public/diagrams/legacy-analysis/specification-wide-dark.svg",
+      "sha256": "244bf56e2e15250bfc0a410c86932e18a2cb6e2647f85b619b37552c2d259940"
+    },
+    {
+      "file": "public/diagrams/legacy-analysis/specification-wide-light.svg",
+      "sha256": "3b46aa749e4d2e125a61bfc9785323d5ecf806be88c0ab651ecd9b16a43ffec4"
+    },
+    {
+      "file": "public/diagrams/legacy-analysis/top-down-narrow-dark.svg",
+      "sha256": "a16361b759b5efdfbfdded338a983359bbf55071a9e2c930d0e4e233c8413ceb"
+    },
+    {
+      "file": "public/diagrams/legacy-analysis/top-down-narrow-light.svg",
+      "sha256": "9beaa42bcfa25668ebef3376d65ad66ffd4c5e55bc42c4a0f3656385da05f37c"
+    },
+    {
+      "file": "public/diagrams/legacy-analysis/top-down-wide-dark.svg",
+      "sha256": "9f2622a3ebc0bc7cc297a1b903e1dd9404928944616a2c63442c8323d41ac565"
+    },
+    {
+      "file": "public/diagrams/legacy-analysis/top-down-wide-light.svg",
+      "sha256": "847f32d16f502847dd9ec8f17cefd4cd4ffa36f032c375b1e65bc8c324b624b0"
+    },
+    {
+      "file": "public/diagrams/legacy-analysis/two-views-narrow-dark.svg",
+      "sha256": "83caad93817879bb3d46632ba5ef586b122e948bfd6ce7b30fd6e69e5bcd6abf"
+    },
+    {
+      "file": "public/diagrams/legacy-analysis/two-views-narrow-light.svg",
+      "sha256": "12b113272f6c4f9957e1c091dedabb910db18353c9f9d942df6637f0296f5f85"
+    },
+    {
+      "file": "public/diagrams/legacy-analysis/two-views-wide-dark.svg",
+      "sha256": "5f94e6e87439df938182db2d63d70ef7c37d3feca084d74ae78fa235ed0d4b76"
+    },
+    {
+      "file": "public/diagrams/legacy-analysis/two-views-wide-light.svg",
+      "sha256": "b5f985f01ca5c338f74947e277f2a9dc5893ed2ea7f414a9e8073db3f952d6c8"
+    },
+    {
+      "file": "public/diagrams/legacy-analysis/use-case-narrow-dark.svg",
+      "sha256": "37f734161f69337175de50b8304305992c5d0a2d39d844118ea7cd0bd10b4fb7"
+    },
+    {
+      "file": "public/diagrams/legacy-analysis/use-case-narrow-light.svg",
+      "sha256": "55a9307865f1b2223645a5079e79d7af9b275863d0ce6e4a7ddb03236bf7074e"
+    },
+    {
+      "file": "public/diagrams/legacy-analysis/use-case-wide-dark.svg",
+      "sha256": "b46dff845adbb8397345d2d288e3483fa31a498a7d24628c8ef46c293ea7447a"
+    },
+    {
+      "file": "public/diagrams/legacy-analysis/use-case-wide-light.svg",
+      "sha256": "dfbbd382ca6adc61314f86e2605d64bd20ce53a0a459c22519ae0aa7834f1dc5"
+    },
+    {
+      "file": "public/diagrams/support-explanation/chat-scene-narrow-dark.svg",
+      "sha256": "ccffab79f8f704b251e576ad275b63451f51d23d89b134d0be2a9bb0139145af"
+    },
+    {
+      "file": "public/diagrams/support-explanation/chat-scene-narrow-light.svg",
+      "sha256": "1d4b2c30aeeb54bb9b00b3b85c8c3f3e642b429d027bd4b87d9caf082d0199ed"
+    },
+    {
+      "file": "public/diagrams/support-explanation/chat-scene-wide-dark.svg",
+      "sha256": "dd03ccd3166555351a3cb0f4757ac51b601679f6bc9c458aca3743ef9f06a439"
+    },
+    {
+      "file": "public/diagrams/support-explanation/chat-scene-wide-light.svg",
+      "sha256": "3ded0031558842b6129bc08555042ef9baca3bcc8ea45a6ab176ef6443c29f04"
+    },
+    {
+      "file": "public/diagrams/support-explanation/management-boundary-narrow-dark.svg",
+      "sha256": "053ae3522827fa46a48da40a7d57349848249d3833be5b4a8e0d16831daa087e"
+    },
+    {
+      "file": "public/diagrams/support-explanation/management-boundary-narrow-light.svg",
+      "sha256": "80bada37bb17d4fc48a11ca9a2ddbff4e8d30673f61564f79232d351a3be4a31"
+    },
+    {
+      "file": "public/diagrams/support-explanation/management-boundary-wide-dark.svg",
+      "sha256": "428382312316e1af36d214779ceccc7b99af419f3a0e011991e69512ef534a0e"
+    },
+    {
+      "file": "public/diagrams/support-explanation/management-boundary-wide-light.svg",
+      "sha256": "bf7d4c2832b46ec2b67b87629a183175348cc5b519cecf6cec86a21b5dadec48"
+    },
+    {
+      "file": "public/diagrams/support-explanation/requirements-map-narrow-dark.svg",
+      "sha256": "3579b9b7f96411fd6a323504cdd51072f7ca94c2a7e6d6a16d77311921e5dc56"
+    },
+    {
+      "file": "public/diagrams/support-explanation/requirements-map-narrow-light.svg",
+      "sha256": "5b4d346521004548341acce585d095619794fd6e79e53c76c03d87eb7a5a4540"
+    },
+    {
+      "file": "public/diagrams/support-explanation/requirements-map-wide-dark.svg",
+      "sha256": "bab45d3dde4a790654a8e0319b81f6ad514a9f2ba910af80f5405d843d1f8032"
+    },
+    {
+      "file": "public/diagrams/support-explanation/requirements-map-wide-light.svg",
+      "sha256": "7f12563c9dc3291a027f4f268e87e9511dec41e4624e62e47ff5ba5e2ae1dcbf"
+    },
+    {
+      "file": "public/diagrams/support-explanation/retrieval-change-narrow-dark.svg",
+      "sha256": "05853de5f8d80d4d79fabc970443225bcab51c5623e4b6dff86419052270bab2"
+    },
+    {
+      "file": "public/diagrams/support-explanation/retrieval-change-narrow-light.svg",
+      "sha256": "b22173f5b3b08654766988d6a1fee57428b75e1306df497fc624dbe79025d3ed"
+    },
+    {
+      "file": "public/diagrams/support-explanation/retrieval-change-wide-dark.svg",
+      "sha256": "d67ae82d8a5d5738c271450e31a86446633c8810ef5c0e3980c8ef0e894616e7"
+    },
+    {
+      "file": "public/diagrams/support-explanation/retrieval-change-wide-light.svg",
+      "sha256": "9faa6c064c138a45cce9d0ad8c374b8331eb52a5b55e91c68393af09202236da"
+    },
+    {
+      "file": "public/diagrams/support-explanation/system-roles-narrow-dark.svg",
+      "sha256": "38b11087cfc9e6473cc15da31f627a01f3446d4c2760848d2211eb39b0b737cc"
+    },
+    {
+      "file": "public/diagrams/support-explanation/system-roles-narrow-light.svg",
+      "sha256": "310ec1f6346354b01508c9507347292ca81b0c7ea43819ff8d251af344618077"
+    },
+    {
+      "file": "public/diagrams/support-explanation/system-roles-wide-dark.svg",
+      "sha256": "6d842a1d4188e5d6c28eefc6c0b6c155a3ff9e91a8e4eaf7dc2797da86a6fb89"
+    },
+    {
+      "file": "public/diagrams/support-explanation/system-roles-wide-light.svg",
+      "sha256": "d44d928bd8b6f198e917b26541ddf3aceb6008d41392acf08c06b00d7e1e658a"
+    },
+    {
+      "file": "public/diagrams/support-explanation/three-scenarios-narrow-dark.svg",
+      "sha256": "569cb98bd41b6a081dd6b5edb9faf9b4bad82c1a2f64e3473ac3e5315aae4d63"
+    },
+    {
+      "file": "public/diagrams/support-explanation/three-scenarios-narrow-light.svg",
+      "sha256": "1e4c72edb6ecd61741e7aecd20e1a2dd4bb9fcc0cf919f4716abab9eb0f24821"
+    },
+    {
+      "file": "public/diagrams/support-explanation/three-scenarios-wide-dark.svg",
+      "sha256": "fbabdbb5c7c896285159ea4e1db9fc5af2116f903459fbf2ab140608258fc28f"
+    },
+    {
+      "file": "public/diagrams/support-explanation/three-scenarios-wide-light.svg",
+      "sha256": "702a4e9e0d873ed73c1e719e0cb93d4dab49dfcf37549a2c6dce1c93a90697e3"
+    },
+    {
+      "file": "public/diagrams/support-explanation/work-division-narrow-dark.svg",
+      "sha256": "edc4cc633c3512cc3f15df0255b87794b01037be3090975c227827e460fb788c"
+    },
+    {
+      "file": "public/diagrams/support-explanation/work-division-narrow-light.svg",
+      "sha256": "a5fc13e33fb7886cc15d2eaee415ed2c1950043b47e3373b58a1a51018b96ddf"
+    },
+    {
+      "file": "public/diagrams/support-explanation/work-division-wide-dark.svg",
+      "sha256": "6383d73c6b5d259e814961d52c7396d569f8380f28eaec571136abe176268101"
+    },
+    {
+      "file": "public/diagrams/support-explanation/work-division-wide-light.svg",
+      "sha256": "54bfdd1f3cbb7976f29e4cd6548a50320bb678355cd405766a45349dc504e87b"
+    }
+  ]
+}

@@ -40,6 +40,8 @@ order: 3
 
 フォルダ構成、ファイル一覧、クラスの役割、機能単位の分類をMarkdownへ整理した。軽量なテキストで構造を表せるため、後の調査で分かったことも更新しやすい。
 
+<figure class="diagram diagram-static" aria-labelledby="analysis-top-down-caption"><a href="/diagrams/legacy-analysis/top-down-wide-light.svg" aria-label="全体から、分析対象の粒度を段階的に細かくするを拡大表示"><img src="/diagrams/legacy-analysis/top-down-wide-light.svg" width="640" height="320" alt="全体から、分析対象の粒度を段階的に細かくする。同じシステムを、全体・構成要素・クラスとファイル・関数へ展開する模式図です。実際の階層数や要素数ではありません。" loading="lazy" decoding="async" /></a><figcaption id="analysis-top-down-caption"><strong>全体から、分析対象の粒度を段階的に細かくする</strong><p>同じシステムを、全体・構成要素・クラスとファイル・関数へ展開する模式図です。実際の階層数や要素数ではありません。</p></figcaption></figure>
+
 ## 名前から得られる仮説と、コード上の事実を分ける
 
 構造情報をGPTへ渡し、ディレクトリ名や命名規則から役割の仮説を出させた。例えば、次のような構成なら、層ごとの分担を調べる起点になる。

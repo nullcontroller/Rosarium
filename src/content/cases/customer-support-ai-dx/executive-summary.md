@@ -43,6 +43,8 @@ order: 1
 
 そこで、既存資料を根拠に回答でき、個別の専門判断を必要としない問い合わせを自動化する方針を具体化しました。設定変更の影響判断や、根拠不足で製品担当者へ確認すべき仕事はCS部に残します。自動回答件数を増やすことだけを目標にせず、従来必要だった判断を失わないことを業務要件としました。
 
+<figure class="diagram diagram-static" aria-labelledby="qa-work-division-caption"><a href="/diagrams/support-explanation/work-division-wide-light.svg" aria-label="従来の有人対応と、QA・CSの分担を拡大表示"><img src="/diagrams/support-explanation/work-division-wide-light.svg" width="640" height="320" alt="従来の有人対応と、QA・CSの分担。業務の分担を示す構想の模式図です。自動回答率や本番での達成状況を示すものではありません。" loading="lazy" decoding="async" /></a><figcaption id="qa-work-division-caption"><strong>従来の有人対応と、QA・CSの分担</strong><p>業務の分担を示す構想の模式図です。自動回答率や本番での達成状況を示すものではありません。</p></figcaption></figure>
+
 ## 私の担当は、業務要件から検証・改善・保守設計まで
 
 私はCS部への聞き取りを通じて、問い合わせの性質、回答根拠、判断の要否、工数を整理しました。その要件を実現する手段として生成AIと製品文書の検索を組み合わせ、初期方式を第1回PoCで評価しました。
@@ -53,4 +55,4 @@ order: 1
 
 ## このBookで確認できること
 
-第2章で自動化範囲を決めた根拠、第3章で初期方式と目標未達、第4章で原因分析と検索設計、第5章で再検証の結果、第6章で品質を維持するための運用保守設計を説明します。PoCで確認した成果と、設計した機能、本番で未確認の効果を分けて示します。
+業務分析から、システム要件、利用場面、回答と有人対応の分担、初期PoC、原因分析、検索方式の改善、再検証、運用保守の順に説明します。PoCで確認した成果と、設計した機能、本番で未確認の効果を分けて示します。

@@ -44,6 +44,8 @@ order: 1
 
 結局、ソフトウェアを実際に動かして挙動を確認する必要があった。現在の担当者も詳細を把握できず、長期間担当している委託作業者だけが知る情報もあった。仕様書が存在していても、現行仕様へ到達できる状態ではなかった。
 
+<figure class="diagram diagram-static" aria-labelledby="analysis-black-box-caption"><a href="/diagrams/legacy-analysis/black-box-wide-light.svg" aria-label="操作は見えても、内部の役割と仕様へ到達できないを拡大表示"><img src="/diagrams/legacy-analysis/black-box-wide-light.svg" width="640" height="320" alt="操作は見えても、内部の役割と仕様へ到達できない。分析前の状況を示す模式図です。構成要素の数・配置・実際の依存関係は再現していません。" loading="lazy" decoding="async" /></a><figcaption id="analysis-black-box-caption"><strong>操作は見えても、内部の役割と仕様へ到達できない</strong><p>分析前の状況を示す模式図です。構成要素の数・配置・実際の依存関係は再現していません。</p></figcaption></figure>
+
 ## 調査のたびに答えを探し直す構造を変える
 
 内部仕様が社内で共有されていないため、小さな調査や軽微な変更も委託へ依存していた。人件費の高騰もあり、委託費削減は部門の課題だったが、問題は費用だけではない。社員の調査・理解にかかる時間や、意思決定の遅れも積み重なっていた。

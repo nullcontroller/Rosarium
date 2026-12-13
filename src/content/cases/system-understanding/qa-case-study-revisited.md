@@ -40,6 +40,8 @@ QAチャットの活用を始めた直後、セキュリティ要件の強化対
 
 従来ならコードを解析し、処理と実装箇所を探し、変更可能な範囲を調べる。既存仕様書だけでは内部仕様に到達できず、詳細な知識も共有されていなかったため、調査には数日から1週間以上掛かる可能性を想定していた。この期間は従来手順の見通しであり、比較試験で測定した値ではない。
 
+<figure class="diagram diagram-static" aria-labelledby="analysis-change-decision-caption"><a href="/diagrams/legacy-analysis/change-decision-wide-light.svg" aria-label="仕様情報を、次の変更判断へつなぐを拡大表示"><img src="/diagrams/legacy-analysis/change-decision-wide-light.svg" width="640" height="320" alt="仕様情報を、次の変更判断へつなぐ。情報の関連付けは模式図です。半日足らずは対応方針を決めるまでの確認済み結果であり、変更実装の完了時間ではありません。" loading="lazy" decoding="async" /></a><figcaption id="analysis-change-decision-caption"><strong>仕様情報を、次の変更判断へつなぐ</strong><p>情報の関連付けは模式図です。半日足らずは対応方針を決めるまでの確認済み結果であり、変更実装の完了時間ではありません。</p></figcaption></figure>
+
 ## 復元した知識から、方式と処理位置を確認する
 
 内部構造をRAGとして整理していたため、QAで使用方式と該当する処理の位置を確認できた。さらにAIに変更候補と理由を提示させ、その理由を人間が検証した。

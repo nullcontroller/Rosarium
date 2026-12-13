@@ -40,6 +40,8 @@ RAGの初期状態では、必要な情報へ到達しない、不要な情報�
 
 そこで、文書の分割単位をクラス単位から機能・意味単位へ見直し、1トピック1ファイルへ整理した。長い文書へ複数の意味を混在させず、必要な根拠を取り出しやすくした。
 
+<figure class="diagram diagram-static" aria-labelledby="analysis-specification-caption"><a href="/diagrams/legacy-analysis/specification-wide-light.svg" aria-label="GPT-4の説明を、人間が確認した仕様へ変えるを拡大表示"><img src="/diagrams/legacy-analysis/specification-wide-light.svg" width="640" height="320" alt="GPT-4の説明を、人間が確認した仕様へ変える。GPT-4は説明や仮説の生成を支援し、著者がコードと実動作を照合して情報を整理した役割分担の模式図です。" loading="lazy" decoding="async" /></a><figcaption id="analysis-specification-caption"><strong>GPT-4の説明を、人間が確認した仕様へ変える</strong><p>GPT-4は説明や仮説の生成を支援し、著者がコードと実動作を照合して情報を整理した役割分担の模式図です。</p></figcaption></figure>
+
 ## 対象外の知識で、不足を埋めさせない
 
 回答には対象システムのKnowledgeを使い、範囲外の内容は回答せず、不明なものは不明とする制約を置いた。外部知識や推測が混ざると、説明が自然でも現行システムの根拠にはならないからである。

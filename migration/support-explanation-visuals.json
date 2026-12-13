@@ -1,0 +1,285 @@
+{
+  "purpose": "QA usage, requirements, architecture, conditions, comparison and responsibilities; illustrative only.",
+  "variants": [
+    {
+      "key": "work-division",
+      "title": "従来業務と、QA・CSの分担",
+      "description": "従来はCS部が条件確認・資料検索・回答を担当し、QAの構想では定型問い合わせと専門対応を分担する。",
+      "theme": "light",
+      "kind": "wide",
+      "src": "/diagrams/support-explanation/work-division-wide-light.svg",
+      "width": 640,
+      "height": 252
+    },
+    {
+      "key": "chat-scene",
+      "title": "QAチャットを利用する場面",
+      "description": "顧客が操作方法を質問し、条件確認を経て根拠付きの案内へ進む説明用の画面イメージ。実画面や実際の会話ではない。",
+      "theme": "light",
+      "kind": "wide",
+      "src": "/diagrams/support-explanation/chat-scene-wide-light.svg",
+      "width": 640,
+      "height": 330
+    },
+    {
+      "key": "system-roles",
+      "title": "QAチャットを支える役割",
+      "description": "顧客、QAチャット、生成AI、検索機能、製品情報文書、CS部の役割と情報交換の模式図。特定の製品や配置を示さない。",
+      "theme": "light",
+      "kind": "wide",
+      "src": "/diagrams/support-explanation/system-roles-wide-light.svg",
+      "width": 640,
+      "height": 320
+    },
+    {
+      "key": "three-scenarios",
+      "title": "回答根拠と専門判断で、対応を分ける",
+      "description": "定型問い合わせには根拠付き回答、専門判断が必要ならCS部、根拠不足ならCS部を通じて製品担当者へ確認する三つの説明用シナリオ。",
+      "theme": "light",
+      "kind": "wide",
+      "src": "/diagrams/support-explanation/three-scenarios-wide-light.svg",
+      "width": 640,
+      "height": 264
+    },
+    {
+      "key": "retrieval-change",
+      "title": "意味検索だけの方式から、対象条件を扱う方式へ",
+      "description": "第1回PoCの初期方式と、その課題を受けて追加したメタデータによる検索対象制御を比較する模式図。",
+      "theme": "light",
+      "kind": "wide",
+      "src": "/diagrams/support-explanation/retrieval-change-wide-light.svg",
+      "width": 640,
+      "height": 292
+    },
+    {
+      "key": "management-boundary",
+      "title": "問い合わせへの対応と、根拠の管理を分ける",
+      "description": "QAチャットは問い合わせごとの条件確認・検索・回答と引継ぎを担い、RAG管理基盤は文書・節・属性の候補と承認・更新を管理する。設計内容の模式図。",
+      "theme": "light",
+      "kind": "wide",
+      "src": "/diagrams/support-explanation/management-boundary-wide-light.svg",
+      "width": 640,
+      "height": 276
+    },
+    {
+      "key": "requirements-map",
+      "title": "業務上の要求を、必要な機能へ具体化する",
+      "description": "定型業務の自動化、適合する根拠、不適切な自動回答の防止、対応継続という要求を、QAの機能へ対応付けた図。",
+      "theme": "light",
+      "kind": "wide",
+      "src": "/diagrams/support-explanation/requirements-map-wide-light.svg",
+      "width": 640,
+      "height": 350
+    },
+    {
+      "key": "work-division",
+      "title": "従来業務と、QA・CSの分担",
+      "description": "従来はCS部が条件確認・資料検索・回答を担当し、QAの構想では定型問い合わせと専門対応を分担する。",
+      "theme": "light",
+      "kind": "narrow",
+      "src": "/diagrams/support-explanation/work-division-narrow-light.svg",
+      "width": 320,
+      "height": 370
+    },
+    {
+      "key": "chat-scene",
+      "title": "QAチャットを利用する場面",
+      "description": "顧客が操作方法を質問し、条件確認を経て根拠付きの案内へ進む説明用の画面イメージ。実画面や実際の会話ではない。",
+      "theme": "light",
+      "kind": "narrow",
+      "src": "/diagrams/support-explanation/chat-scene-narrow-light.svg",
+      "width": 320,
+      "height": 330
+    },
+    {
+      "key": "system-roles",
+      "title": "QAチャットを支える役割",
+      "description": "顧客、QAチャット、生成AI、検索機能、製品情報文書、CS部の役割と情報交換の模式図。特定の製品や配置を示さない。",
+      "theme": "light",
+      "kind": "narrow",
+      "src": "/diagrams/support-explanation/system-roles-narrow-light.svg",
+      "width": 320,
+      "height": 430
+    },
+    {
+      "key": "three-scenarios",
+      "title": "回答根拠と専門判断で、対応を分ける",
+      "description": "定型問い合わせには根拠付き回答、専門判断が必要ならCS部、根拠不足ならCS部を通じて製品担当者へ確認する三つの説明用シナリオ。",
+      "theme": "light",
+      "kind": "narrow",
+      "src": "/diagrams/support-explanation/three-scenarios-narrow-light.svg",
+      "width": 320,
+      "height": 350
+    },
+    {
+      "key": "retrieval-change",
+      "title": "意味検索だけの方式から、対象条件を扱う方式へ",
+      "description": "第1回PoCの初期方式と、その課題を受けて追加したメタデータによる検索対象制御を比較する模式図。",
+      "theme": "light",
+      "kind": "narrow",
+      "src": "/diagrams/support-explanation/retrieval-change-narrow-light.svg",
+      "width": 320,
+      "height": 292
+    },
+    {
+      "key": "management-boundary",
+      "title": "問い合わせへの対応と、根拠の管理を分ける",
+      "description": "QAチャットは問い合わせごとの条件確認・検索・回答と引継ぎを担い、RAG管理基盤は文書・節・属性の候補と承認・更新を管理する。設計内容の模式図。",
+      "theme": "light",
+      "kind": "narrow",
+      "src": "/diagrams/support-explanation/management-boundary-narrow-light.svg",
+      "width": 320,
+      "height": 394
+    },
+    {
+      "key": "requirements-map",
+      "title": "業務上の要求を、必要な機能へ具体化する",
+      "description": "定型業務の自動化、適合する根拠、不適切な自動回答の防止、対応継続という要求を、QAの機能へ対応付けた図。",
+      "theme": "light",
+      "kind": "narrow",
+      "src": "/diagrams/support-explanation/requirements-map-narrow-light.svg",
+      "width": 320,
+      "height": 350
+    },
+    {
+      "key": "work-division",
+      "title": "従来業務と、QA・CSの分担",
+      "description": "従来はCS部が条件確認・資料検索・回答を担当し、QAの構想では定型問い合わせと専門対応を分担する。",
+      "theme": "dark",
+      "kind": "wide",
+      "src": "/diagrams/support-explanation/work-division-wide-dark.svg",
+      "width": 640,
+      "height": 252
+    },
+    {
+      "key": "chat-scene",
+      "title": "QAチャットを利用する場面",
+      "description": "顧客が操作方法を質問し、条件確認を経て根拠付きの案内へ進む説明用の画面イメージ。実画面や実際の会話ではない。",
+      "theme": "dark",
+      "kind": "wide",
+      "src": "/diagrams/support-explanation/chat-scene-wide-dark.svg",
+      "width": 640,
+      "height": 330
+    },
+    {
+      "key": "system-roles",
+      "title": "QAチャットを支える役割",
+      "description": "顧客、QAチャット、生成AI、検索機能、製品情報文書、CS部の役割と情報交換の模式図。特定の製品や配置を示さない。",
+      "theme": "dark",
+      "kind": "wide",
+      "src": "/diagrams/support-explanation/system-roles-wide-dark.svg",
+      "width": 640,
+      "height": 320
+    },
+    {
+      "key": "three-scenarios",
+      "title": "回答根拠と専門判断で、対応を分ける",
+      "description": "定型問い合わせには根拠付き回答、専門判断が必要ならCS部、根拠不足ならCS部を通じて製品担当者へ確認する三つの説明用シナリオ。",
+      "theme": "dark",
+      "kind": "wide",
+      "src": "/diagrams/support-explanation/three-scenarios-wide-dark.svg",
+      "width": 640,
+      "height": 264
+    },
+    {
+      "key": "retrieval-change",
+      "title": "意味検索だけの方式から、対象条件を扱う方式へ",
+      "description": "第1回PoCの初期方式と、その課題を受けて追加したメタデータによる検索対象制御を比較する模式図。",
+      "theme": "dark",
+      "kind": "wide",
+      "src": "/diagrams/support-explanation/retrieval-change-wide-dark.svg",
+      "width": 640,
+      "height": 292
+    },
+    {
+      "key": "management-boundary",
+      "title": "問い合わせへの対応と、根拠の管理を分ける",
+      "description": "QAチャットは問い合わせごとの条件確認・検索・回答と引継ぎを担い、RAG管理基盤は文書・節・属性の候補と承認・更新を管理する。設計内容の模式図。",
+      "theme": "dark",
+      "kind": "wide",
+      "src": "/diagrams/support-explanation/management-boundary-wide-dark.svg",
+      "width": 640,
+      "height": 276
+    },
+    {
+      "key": "requirements-map",
+      "title": "業務上の要求を、必要な機能へ具体化する",
+      "description": "定型業務の自動化、適合する根拠、不適切な自動回答の防止、対応継続という要求を、QAの機能へ対応付けた図。",
+      "theme": "dark",
+      "kind": "wide",
+      "src": "/diagrams/support-explanation/requirements-map-wide-dark.svg",
+      "width": 640,
+      "height": 350
+    },
+    {
+      "key": "work-division",
+      "title": "従来業務と、QA・CSの分担",
+      "description": "従来はCS部が条件確認・資料検索・回答を担当し、QAの構想では定型問い合わせと専門対応を分担する。",
+      "theme": "dark",
+      "kind": "narrow",
+      "src": "/diagrams/support-explanation/work-division-narrow-dark.svg",
+      "width": 320,
+      "height": 370
+    },
+    {
+      "key": "chat-scene",
+      "title": "QAチャットを利用する場面",
+      "description": "顧客が操作方法を質問し、条件確認を経て根拠付きの案内へ進む説明用の画面イメージ。実画面や実際の会話ではない。",
+      "theme": "dark",
+      "kind": "narrow",
+      "src": "/diagrams/support-explanation/chat-scene-narrow-dark.svg",
+      "width": 320,
+      "height": 330
+    },
+    {
+      "key": "system-roles",
+      "title": "QAチャットを支える役割",
+      "description": "顧客、QAチャット、生成AI、検索機能、製品情報文書、CS部の役割と情報交換の模式図。特定の製品や配置を示さない。",
+      "theme": "dark",
+      "kind": "narrow",
+      "src": "/diagrams/support-explanation/system-roles-narrow-dark.svg",
+      "width": 320,
+      "height": 430
+    },
+    {
+      "key": "three-scenarios",
+      "title": "回答根拠と専門判断で、対応を分ける",
+      "description": "定型問い合わせには根拠付き回答、専門判断が必要ならCS部、根拠不足ならCS部を通じて製品担当者へ確認する三つの説明用シナリオ。",
+      "theme": "dark",
+      "kind": "narrow",
+      "src": "/diagrams/support-explanation/three-scenarios-narrow-dark.svg",
+      "width": 320,
+      "height": 350
+    },
+    {
+      "key": "retrieval-change",
+      "title": "意味検索だけの方式から、対象条件を扱う方式へ",
+      "description": "第1回PoCの初期方式と、その課題を受けて追加したメタデータによる検索対象制御を比較する模式図。",
+      "theme": "dark",
+      "kind": "narrow",
+      "src": "/diagrams/support-explanation/retrieval-change-narrow-dark.svg",
+      "width": 320,
+      "height": 292
+    },
+    {
+      "key": "management-boundary",
+      "title": "問い合わせへの対応と、根拠の管理を分ける",
+      "description": "QAチャットは問い合わせごとの条件確認・検索・回答と引継ぎを担い、RAG管理基盤は文書・節・属性の候補と承認・更新を管理する。設計内容の模式図。",
+      "theme": "dark",
+      "kind": "narrow",
+      "src": "/diagrams/support-explanation/management-boundary-narrow-dark.svg",
+      "width": 320,
+      "height": 394
+    },
+    {
+      "key": "requirements-map",
+      "title": "業務上の要求を、必要な機能へ具体化する",
+      "description": "定型業務の自動化、適合する根拠、不適切な自動回答の防止、対応継続という要求を、QAの機能へ対応付けた図。",
+      "theme": "dark",
+      "kind": "narrow",
+      "src": "/diagrams/support-explanation/requirements-map-narrow-dark.svg",
+      "width": 320,
+      "height": 350
+    }
+  ]
+}

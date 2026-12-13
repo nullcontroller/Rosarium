@@ -1080,5 +1080,145 @@
     "wideSrc": "/diagrams/connected/editorial--it-investment-models-wide-light.svg",
     "wideWidth": 640,
     "wideHeight": 1054
+  },
+  "/diagrams/legacy-analysis/black-box-wide-light.svg": {
+    "src": "/diagrams/legacy-analysis/black-box-narrow-light.svg",
+    "width": 320,
+    "height": 340,
+    "wideSrc": "/diagrams/legacy-analysis/black-box-wide-light.svg",
+    "wideWidth": 640,
+    "wideHeight": 280,
+    "darkWideSrc": "/diagrams/legacy-analysis/black-box-wide-dark.svg",
+    "darkSrc": "/diagrams/legacy-analysis/black-box-narrow-dark.svg"
+  },
+  "/diagrams/legacy-analysis/before-after-wide-light.svg": {
+    "src": "/diagrams/legacy-analysis/before-after-narrow-light.svg",
+    "width": 320,
+    "height": 386,
+    "wideSrc": "/diagrams/legacy-analysis/before-after-wide-light.svg",
+    "wideWidth": 640,
+    "wideHeight": 242,
+    "darkWideSrc": "/diagrams/legacy-analysis/before-after-wide-dark.svg",
+    "darkSrc": "/diagrams/legacy-analysis/before-after-narrow-dark.svg"
+  },
+  "/diagrams/legacy-analysis/top-down-wide-light.svg": {
+    "src": "/diagrams/legacy-analysis/top-down-narrow-light.svg",
+    "width": 320,
+    "height": 310,
+    "wideSrc": "/diagrams/legacy-analysis/top-down-wide-light.svg",
+    "wideWidth": 640,
+    "wideHeight": 310,
+    "darkWideSrc": "/diagrams/legacy-analysis/top-down-wide-dark.svg",
+    "darkSrc": "/diagrams/legacy-analysis/top-down-narrow-dark.svg"
+  },
+  "/diagrams/legacy-analysis/use-case-wide-light.svg": {
+    "src": "/diagrams/legacy-analysis/use-case-narrow-light.svg",
+    "width": 320,
+    "height": 320,
+    "wideSrc": "/diagrams/legacy-analysis/use-case-wide-light.svg",
+    "wideWidth": 640,
+    "wideHeight": 320,
+    "darkWideSrc": "/diagrams/legacy-analysis/use-case-wide-dark.svg",
+    "darkSrc": "/diagrams/legacy-analysis/use-case-narrow-dark.svg"
+  },
+  "/diagrams/legacy-analysis/two-views-wide-light.svg": {
+    "src": "/diagrams/legacy-analysis/two-views-narrow-light.svg",
+    "width": 320,
+    "height": 382,
+    "wideSrc": "/diagrams/legacy-analysis/two-views-wide-light.svg",
+    "wideWidth": 640,
+    "wideHeight": 268,
+    "darkWideSrc": "/diagrams/legacy-analysis/two-views-wide-dark.svg",
+    "darkSrc": "/diagrams/legacy-analysis/two-views-narrow-dark.svg"
+  },
+  "/diagrams/legacy-analysis/specification-wide-light.svg": {
+    "src": "/diagrams/legacy-analysis/specification-narrow-light.svg",
+    "width": 320,
+    "height": 340,
+    "wideSrc": "/diagrams/legacy-analysis/specification-wide-light.svg",
+    "wideWidth": 640,
+    "wideHeight": 284,
+    "darkWideSrc": "/diagrams/legacy-analysis/specification-wide-dark.svg",
+    "darkSrc": "/diagrams/legacy-analysis/specification-narrow-dark.svg"
+  },
+  "/diagrams/legacy-analysis/change-decision-wide-light.svg": {
+    "src": "/diagrams/legacy-analysis/change-decision-narrow-light.svg",
+    "width": 320,
+    "height": 390,
+    "wideSrc": "/diagrams/legacy-analysis/change-decision-wide-light.svg",
+    "wideWidth": 640,
+    "wideHeight": 292,
+    "darkWideSrc": "/diagrams/legacy-analysis/change-decision-wide-dark.svg",
+    "darkSrc": "/diagrams/legacy-analysis/change-decision-narrow-dark.svg"
+  },
+  "/diagrams/support-explanation/work-division-wide-light.svg": {
+    "src": "/diagrams/support-explanation/work-division-narrow-light.svg",
+    "width": 320,
+    "height": 370,
+    "wideSrc": "/diagrams/support-explanation/work-division-wide-light.svg",
+    "wideWidth": 640,
+    "wideHeight": 252,
+    "darkWideSrc": "/diagrams/support-explanation/work-division-wide-dark.svg",
+    "darkSrc": "/diagrams/support-explanation/work-division-narrow-dark.svg"
+  },
+  "/diagrams/support-explanation/chat-scene-wide-light.svg": {
+    "src": "/diagrams/support-explanation/chat-scene-narrow-light.svg",
+    "width": 320,
+    "height": 330,
+    "wideSrc": "/diagrams/support-explanation/chat-scene-wide-light.svg",
+    "wideWidth": 640,
+    "wideHeight": 330,
+    "darkWideSrc": "/diagrams/support-explanation/chat-scene-wide-dark.svg",
+    "darkSrc": "/diagrams/support-explanation/chat-scene-narrow-dark.svg"
+  },
+  "/diagrams/support-explanation/system-roles-wide-light.svg": {
+    "src": "/diagrams/support-explanation/system-roles-narrow-light.svg",
+    "width": 320,
+    "height": 430,
+    "wideSrc": "/diagrams/support-explanation/system-roles-wide-light.svg",
+    "wideWidth": 640,
+    "wideHeight": 320,
+    "darkWideSrc": "/diagrams/support-explanation/system-roles-wide-dark.svg",
+    "darkSrc": "/diagrams/support-explanation/system-roles-narrow-dark.svg"
+  },
+  "/diagrams/support-explanation/three-scenarios-wide-light.svg": {
+    "src": "/diagrams/support-explanation/three-scenarios-narrow-light.svg",
+    "width": 320,
+    "height": 350,
+    "wideSrc": "/diagrams/support-explanation/three-scenarios-wide-light.svg",
+    "wideWidth": 640,
+    "wideHeight": 264,
+    "darkWideSrc": "/diagrams/support-explanation/three-scenarios-wide-dark.svg",
+    "darkSrc": "/diagrams/support-explanation/three-scenarios-narrow-dark.svg"
+  },
+  "/diagrams/support-explanation/retrieval-change-wide-light.svg": {
+    "src": "/diagrams/support-explanation/retrieval-change-narrow-light.svg",
+    "width": 320,
+    "height": 292,
+    "wideSrc": "/diagrams/support-explanation/retrieval-change-wide-light.svg",
+    "wideWidth": 640,
+    "wideHeight": 292,
+    "darkWideSrc": "/diagrams/support-explanation/retrieval-change-wide-dark.svg",
+    "darkSrc": "/diagrams/support-explanation/retrieval-change-narrow-dark.svg"
+  },
+  "/diagrams/support-explanation/management-boundary-wide-light.svg": {
+    "src": "/diagrams/support-explanation/management-boundary-narrow-light.svg",
+    "width": 320,
+    "height": 394,
+    "wideSrc": "/diagrams/support-explanation/management-boundary-wide-light.svg",
+    "wideWidth": 640,
+    "wideHeight": 276,
+    "darkWideSrc": "/diagrams/support-explanation/management-boundary-wide-dark.svg",
+    "darkSrc": "/diagrams/support-explanation/management-boundary-narrow-dark.svg"
+  },
+  "/diagrams/support-explanation/requirements-map-wide-light.svg": {
+    "src": "/diagrams/support-explanation/requirements-map-narrow-light.svg",
+    "width": 320,
+    "height": 350,
+    "wideSrc": "/diagrams/support-explanation/requirements-map-wide-light.svg",
+    "wideWidth": 640,
+    "wideHeight": 350,
+    "darkWideSrc": "/diagrams/support-explanation/requirements-map-wide-dark.svg",
+    "darkSrc": "/diagrams/support-explanation/requirements-map-narrow-dark.svg"
   }
 }

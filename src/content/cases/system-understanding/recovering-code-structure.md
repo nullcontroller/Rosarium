@@ -40,6 +40,8 @@ order: 4
 
 すべての行を同じ深さで読むのではなく、「何のために存在し、どの機能を担い、何と連携するか」を起点にした。データ取得、業務処理、UIとの連携といった役割を短く説明できるようにし、位置関係へ意味を加えた。
 
+<figure class="diagram diagram-static" aria-labelledby="analysis-two-views-caption"><a href="/diagrams/legacy-analysis/two-views-wide-light.svg" aria-label="構造と、実際の動きを照合するを拡大表示"><img src="/diagrams/legacy-analysis/two-views-wide-light.svg" width="640" height="320" alt="構造と、実際の動きを照合する。静的な役割と依存関係、動的な順序・呼出し・条件分岐を関連付ける模式図です。" loading="lazy" decoding="async" /></a><figcaption id="analysis-two-views-caption"><strong>構造と、実際の動きを照合する</strong><p>静的な役割と依存関係、動的な順序・呼出し・条件分岐を関連付ける模式図です。</p></figcaption></figure>
+
 ## AIの説明を、実コードと実行結果で確かめる
 
 GPTへ対象コードを渡して日本語の説明を生成させ、その内容を実際のコードと実行結果で検証した。処理の意図やデータの流れを整理する支援には使えるが、生成された説明を正しい仕様とはみなさない。

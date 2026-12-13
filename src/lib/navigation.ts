@@ -275,14 +275,14 @@ const caseStudyEntries: CaseStudy[] = [
   {
     book: "cases/customer-support-ai-dx",
     caseType: "project",
-    referenceNote: "実務に基づく設計事例：第1回PoCの回答正答率72％を受けRAG管理基盤を構築し、第2回PoCで96％を確認。業務効果は試算です。",
+    referenceNote: "業務分析と初期PoCの課題を受け、メタデータによる検索対象制御を設計。第2回PoCで回答正答率72％から96％への改善を確認し、継続利用の管理方式を具体化した事例です。",
     topics: ["Applied AI / DX", "RAG / HITL / UX"],
     challenge:
       "企画から与えられた工数削減・自己解決の目標を、回答と有人対応をつなぐシステム要件へ落とす。",
     designSummary:
       "追加質問で条件を特定し、検索対象を制限してRAGへ渡す。回答項目の許可・適用条件を別に検証し、根拠不足・専門判断では人へ引き継ぐ。",
     result:
-      "RAG管理基盤と対象条件の整備後、PoCで回答正答率72％から96％への改善を確認した。本番品質・業務効果とは区別する。",
+      "メタデータによる検索対象制御を加え、PoCで回答正答率72％から96％への改善を確認した。本番品質・業務効果とは区別する。",
     chapters: [
       "cases/customer-support-ai-dx/poc-effect-evaluation",
       "cases/customer-support-ai-dx/poc-evaluation",

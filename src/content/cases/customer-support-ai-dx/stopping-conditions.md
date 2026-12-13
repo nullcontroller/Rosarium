@@ -1,7 +1,7 @@
 ---
-summary: "文書全体の情報と節ごとの適用条件を分け、AIが作る属性候補を担当者が確認・承認する方式です。検索できる文書かという判断と、自動回答の許可を分けます。"
+summary: "対象製品・版数・利用環境を節単位で管理し、適合する情報を検索する条件と自動回答を許可する条件を分けます。採用しなかった停止方式と理由も示します。"
 layer: publication
-title: 09. メタデータ管理方式の設計
+title: "08. 節単位のメタデータで検索対象と回答許可を制御する"
 kind: case
 section: cases
 status: published
@@ -17,8 +17,11 @@ source:
   url: https://github.com/nullcontroller/Rosarium
 series: customer-support-ai-dx
 series_title: 生成AI / RAGによる顧客サポートDX
-order: 9
+order: 8
 ---
+
+第1回PoCの原因分析を受け、製品・版数・利用環境に適合する情報へ検索対象を限定する方式を具体化しました。本章では、適用条件を管理する粒度と、回答を許可・停止する条件を区別します。メタデータが初期PoC前から整備されていたという説明にはしません。
+
 
 <a id="aiの自信度だけで回答を決めない" aria-hidden="true"></a>
 <a id="confidence-scoreを単独の責任者にしない" aria-hidden="true"></a>
@@ -34,7 +37,9 @@ order: 9
 
 <a id="summary-文書と節の適用条件を管理し生成aiのメタデータ候補を担当者がレビュー修正承認する方式を設計検索対象の適格性と回答許可を分けますlayer-publicationtitle-09-メタデータ管理方式の設計kind-casesection-casesstatus-publishedcreated_at-2026-09-28last_updated-2026-11-25entry_points-ai-dxprimarycategory-business-transformationsecondarycategories-system-transformationtags-fail-safe-hitl-責任境界-ai-governancepublished_at-2026-09-28sourcetype-repositoryurl-httpsgithubcomnullcontrollerrosariumseries-customer-support-ai-dxseries_title-生成ai--ragによる顧客サポートdxorder-9" aria-hidden="true"></a>
 
-## 09.1 文書全体の情報と、節ごとの適用条件を分ける
+<figure class="diagram diagram-static" aria-labelledby="qa-retrieval-change-caption"><a href="/diagrams/support-explanation/retrieval-change-wide-light.svg" aria-label="初期の意味検索と、対象条件を扱う改善方式の違いを拡大表示"><img src="/diagrams/support-explanation/retrieval-change-wide-light.svg" width="640" height="320" alt="初期の意味検索と、対象条件を扱う改善方式の違い。第1回PoCの後に、製品・版数・利用環境による検索対象制御を追加した関係を示します。メタデータが最初から完成していたという意味ではありません。" loading="lazy" decoding="async" /></a><figcaption id="qa-retrieval-change-caption"><strong>初期の意味検索と、対象条件を扱う改善方式の違い</strong><p>第1回PoCの後に、製品・版数・利用環境による検索対象制御を追加した関係を示します。メタデータが最初から完成していたという意味ではありません。</p></figcaption></figure>
+
+## 文書全体の情報と、節ごとの適用条件を分ける
 
 文書全体が同じ条件へ適用できるとは限りません。原本ID・原本の版・出典・公開範囲は文書単位で管理し、対象製品・版数・利用環境が節によって異なる場合は、その節や検索用の分割単位に適用範囲を持たせる設計です。
 
@@ -48,21 +53,7 @@ order: 9
 
 <a id="091-文書単位と節単位を分ける" aria-hidden="true"></a>
 
-## 09.2 生成AIは候補を作り、人間が採否を確認する
-
-メタデータ候補は生成AIが出力し、担当者が確定する方式を設計しました。対象製品・版数・環境をAIの推測だけで確定させません。候補を原文の節と対応付け、担当者が内容をレビューし、必要に応じて修正・承認した情報を検索DBへ反映する責任分担です。
-
-<div data-case-diagram="support-metadata-review"></div>
-
-生成AIは候補を作成し、担当者が原文への適合性を判断して確定します。候補の生成と、業務で使える情報としての承認を分ける設計です。
-
-## 09.3 文書改訂時の更新と整合性を設計する
-
-差分更新では、変更した原文の節と対応する属性・検索データを追跡し、本文とメタデータの版をそろえる必要があります。承認前の候補と承認済み情報を分け、新旧が混在した場合は対象を保留し、直前の整合した版へ戻せることを設計要件とします。廃止文書は検索対象やキャッシュから無効化する必要があります。
-
-差分更新でも、新しく生成した候補は人間の承認後に有効化する設計です。変更した本文と属性の対応を保つことで、改訂前の条件が残ることや、未承認の情報が検索へ混ざることを避けます。
-
-## 09.4 検索に使える文書か、回答してよい案件かを分ける
+## 検索に使える文書か、回答してよい案件かを分ける
 
 | 判定 | 確認すること | 条件を満たさない場合 |
 | --- | --- | --- |
@@ -77,7 +68,7 @@ order: 9
 
 <a id="094-検索対象の適格性と回答許可判定を分ける" aria-hidden="true"></a>
 
-## 09.5 停止理由と引継ぎ情報を保持する
+## 停止理由と引継ぎ情報を保持する
 
 停止条件には、根拠不足、対象の特定不能、専門判断、高影響な操作、非公開情報、文書間の矛盾を含めます。
 
@@ -92,4 +83,14 @@ order: 9
 
 <div data-case-diagram="support-stopping-conditions"></div>
 
-有人対応は正常な処理経路の一つです。受渡しと調査再開の詳細は[第05章](/cases/customer-support-ai-dx/human-handoff/)で説明します。
+有人対応は正常な処理経路の一つです。受渡しと調査再開の詳細は[有人引継ぎの章](/cases/customer-support-ai-dx/human-handoff/)で説明します。
+
+## 検索対象の適格性と、自動回答の許可を分ける
+
+適合する文書があっても、顧客業務への影響など専門判断が必要な場合には自動回答できません。そこで、回答根拠を取得する条件と、自動回答してよい案件かという判定を分けました。
+
+検討した案の一つは、検索結果に自動回答不可の情報が一つでも含まれていれば、すべて有人へ回す方式です。しかし、関連資料に専門的な情報が含まれるだけで、定型的な手順案内まで除外するおそれがあります。安全性のために自動化可能な範囲を失えば、業務目標との両立が難しくなります。
+
+そのため、問い合わせの内容から有人判断の要否を確認し、自動回答可能な範囲の文書に限定して検索する方式としました。専門判断が必要、根拠が不足、条件を確定できない場合は、無理に答えずCS部へ引き継ぎます。判断が難しい場合は安全側へ倒す設計です。
+
+<div data-case-diagram="support-stopping-conditions"></div>

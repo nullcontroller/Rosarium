@@ -128,6 +128,8 @@ AIにはコードの説明や構造の仮説を出させ、人間が実コード
 
 クラスやファイルの役割を整理し、UI操作から処理の呼出しや分岐を追った。これにより、コードの所在だけでなく、操作・処理・結果の関係を確認する材料を作った。全体の構成は次のとおりである。
 
+<figure class="diagram diagram-static" aria-labelledby="analysis-before-after-caption"><a href="/diagrams/legacy-analysis/before-after-wide-light.svg" aria-label="分析前と、確認した範囲での変化を拡大表示"><img src="/diagrams/legacy-analysis/before-after-wide-light.svg" width="640" height="320" alt="分析前と、確認した範囲での変化。全体構造・役割・操作と処理・仕様情報を対応付けた変化の模式図。完全な解明や不明点ゼロを示すものではありません。" loading="lazy" decoding="async" /></a><figcaption id="analysis-before-after-caption"><strong>分析前と、確認した範囲での変化</strong><p>全体構造・役割・操作と処理・仕様情報を対応付けた変化の模式図。完全な解明や不明点ゼロを示すものではありません。</p></figcaption></figure>
+
 <div data-case-diagram="system-understanding"></div>
 
 処理の流れ、要素間やシステム間の関係、運用手順は、自然言語だけでは追いにくい。図で確認できることに加え、仕様変更に合わせて更新できることも必要だった。
