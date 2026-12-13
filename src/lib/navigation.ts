@@ -200,6 +200,7 @@ export const relatedPublications = (all: Entry[], topic?: string) =>
 // RETIRED has ended its role and is excluded from normal discovery paths.
 type CaseStudy = {
   book: string;
+  caseType: "project" | "contribution";
   referenceNote?: string;
   topics: string[];
   challenge: string;
@@ -211,6 +212,7 @@ type CaseStudy = {
 const caseStudyEntries: CaseStudy[] = [
   {
     book: "cases/ai-technical-investigation",
+    caseType: "contribution",
     referenceNote: "実務経験を公開用に抽象化した調査記録",
     topics: ["障害解析・品質保証", "仮説検証 / 技術判断"],
     challenge: "共通コンポーネント更新後のクラッシュと、別に残ったメモリリークの原因候補を調べる。",
@@ -221,6 +223,7 @@ const caseStudyEntries: CaseStudy[] = [
   },
   {
     book: "cases/specification-debt-review",
+    caseType: "contribution",
     referenceNote: "実務実績",
     topics: ["Documentation Debt", "Context / Human Review"],
     challenge: "変換レビューで、長期保守された仕様書と現在の実装の整合確認が必要になった。",
@@ -231,6 +234,7 @@ const caseStudyEntries: CaseStudy[] = [
   },
   {
     book: "cases/system-understanding",
+    caseType: "project",
     referenceNote: "旧AI環境を前提とした参考事例",
     topics: ["QA / RAG", "ナレッジ再構築"],
     challenge:
@@ -252,6 +256,7 @@ const caseStudyEntries: CaseStudy[] = [
   },
   {
     book: "cases/three-ai-maintenance",
+    caseType: "contribution",
     referenceNote: "実務実績",
     topics: ["AIオーケストレーション", "既存ソフトウェア開発・改善"],
     challenge:
@@ -272,6 +277,7 @@ const caseStudyEntries: CaseStudy[] = [
   },
   {
     book: "cases/customer-support-ai-dx",
+    caseType: "project",
     referenceNote: "実務に基づく設計事例：第1回PoCの回答正答率72％を受けRAG管理基盤を構築し、第2回PoCで96％を確認。業務効果は試算です。",
     topics: ["Applied AI / DX", "RAG / HITL / UX"],
     challenge:

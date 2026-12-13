@@ -11,6 +11,7 @@ import {compatibilityUrls,compatibilityFor} from '../src/data/compatibility-urls
 import {aiKnowledgeGroups} from '../src/data/ai-knowledge-groups.mjs';
 import {primaryDomain,domainEntries} from '../src/data/knowledge-domains.mjs';
 const root=process.argv[2]||'dist';
+const projectCaseIds=['cases/customer-support-ai-dx','cases/system-understanding'];
 const walk=d=>fs.readdirSync(d,{withFileTypes:true}).flatMap(e=>e.isDirectory()?walk(path.join(d,e.name)):[path.join(d,e.name)]);
 const page=id=>load(fs.readFileSync(path.join(root,id,'index.html'),'utf8'));
 const sources=walk('src/content').filter(f=>f.endsWith('.md')).map(f=>({id:path.relative('src/content',f).replaceAll('\\','/').replace(/\.md$/,''),data:YAML.parse(fs.readFileSync(f,'utf8').match(/^---\r?\n([\s\S]*?)\r?\n---/)[1])}));
@@ -72,15 +73,15 @@ for(const role of ['cases','obsolete','projects',...essayCategories.map(essayCat
  const expected=sources.filter(e=>e.data.public!==false && e.data.status!=='draft' &&
   e.id!=='career/overview' && (!e.data.series || e.data.order===0) &&
   (role==='projects' ? e.id.startsWith('cases/asset-management-app-a-architecture') :
-   role==='cases' ? e.id.startsWith('cases/')&&!e.id.startsWith('cases/asset-management-app-a-architecture')&&(e.data.lifecycle??'active')==='active' :
+   role==='cases' ? e.id.startsWith('cases/')&&!e.id.startsWith('cases/asset-management-app-a-architecture')&&!designStudyIds.includes(e.id) :
    role==='obsolete' ? e.id.startsWith('cases/')&&e.data.lifecycle==='obsolete' : essayCategories.find(category=>essayCategoryPath(category)===role).ids.includes(e.id)));
  const links=$('main [data-content-id]').map((_,el)=>$(el).attr('data-content-id')).get();
  assert.equal(new Set(links).size,links.length,`${role}: duplicate content`);
  assert.deepEqual([...links].sort(),expected.map(e=>e.id).sort(),`${role}: missing or misplaced content`);
- assert.deepEqual(links,(role==='cases' ? [ ...expected.filter(e=>!designStudyIds.includes(e.id)).sort(compareCreationDate), ...expected.filter(e=>designStudyIds.includes(e.id)).sort(compareCreationDate)] : expected.sort(compareCreationDate)).map(e=>e.id),`${role}: creation date descending, then stable ID`);
+ assert.deepEqual(links,(role==='cases' ? [ ...expected.filter(e=>projectCaseIds.includes(e.id)).sort(compareCreationDate), ...expected.filter(e=>!projectCaseIds.includes(e.id)).sort(compareCreationDate)] : expected.sort(compareCreationDate)).map(e=>e.id),`${role}: creation date descending, then stable ID`);
 }
 const career=page('career');assert.equal(career('[data-career-case]').length,4);assert.equal(career('[data-career-case] a[href^="/cases/"]').length,4);assert(career('a[href*="linkedin.com"]').length);
-for(const [role,id,lifecycle] of [['cases','current-cases','active'],['obsolete','obsolete-cases','obsolete']]){
+for(const [role,id,lifecycle] of [['obsolete','obsolete-cases','obsolete']]){
  const cases=page(role);
  const group=cases('section').filter((_,node)=>cases(node).attr('aria-labelledby')===id);
  assert.equal(group.length,1,id);
@@ -88,7 +89,8 @@ for(const [role,id,lifecycle] of [['cases','current-cases','active'],['obsolete'
  const cards=group.find('[data-content-id]');assert(cards.length>0,id);
  for(const card of cards.toArray())assert.equal(cases(card).attr('data-lifecycle'),lifecycle,id);
 }
-assert.equal(page('cases')('main [data-content-id][data-lifecycle=obsolete]').length,0);
+assert.deepEqual(page('cases')('main [data-content-id][data-lifecycle=obsolete]').map((_,el)=>page('cases')(el).attr('data-content-id')).get(),['cases/system-understanding'],'Project Type must not erase existing Obsolete status');
+for(const [group,ids] of [['project-cases',projectCaseIds],['contribution-cases',['cases/three-ai-maintenance','cases/ai-technical-investigation','cases/specification-debt-review']]]) assert.deepEqual(page('cases')(`section[aria-labelledby=${group}] [data-content-id]`).map((_,el)=>page('cases')(el).attr('data-content-id')).get().sort(),[...ids].sort(),group);
 assert.equal(page('obsolete')('section[aria-labelledby="obsolete-cases"]').attr('data-archive-kind'),'obsolete-cases');
 const essays=page('essays');
 assert.equal(essays('main [data-content-id]').length,0,'Essay entrance contains category links only');
@@ -96,7 +98,9 @@ for(const category of essayCategories)assert.equal(essays(`main a[href="/${essay
 assert.equal(page('')('main .growth-entry:not([data-growth-compact="true"])').length,0,'Home must not contain full history');
 assert.equal(page('')('main [data-content-id]').length,3,'Home limits representative content');
 assert.equal(page('')('main [data-content-id][data-lifecycle="obsolete"]').length,0,'Home representatives must be current');
-assert.equal(page('cases')('section[aria-labelledby=virtual-cases] [data-content-id]').length,1,'Separate virtual Book cover');
+assert.equal(page('cases')('[data-content-id="cases/design-studies"]').length,0,'Virtual design is related material, not a primary work card');
+assert.equal(page('cases/customer-support-ai-dx')('[data-related-design] a[href="/cases/design-studies/"]').length,1);
+assert.equal(page('cases/design-studies')('[data-source-case] a[href="/cases/customer-support-ai-dx/"]').length,1);
 assert.equal(page('cases/design-studies')('main [data-case-contents] > ol > li').length,6,'All six virtual design chapters');
 assert.equal(page('cases/customer-support-ai-dx')('main [data-case-contents] > ol > li').length,11,'Show all 11 real-work chapters without a self-link');
 for(const file of walk(root).filter(f=>f.endsWith('.html')&&!f.endsWith('google57af630fc0ce16af.html'))){const $=load(fs.readFileSync(file,'utf8'));if($('meta[http-equiv=refresh]').length)continue;assert.equal($('h1').length,1,file);assert.equal($('header.masthead > a.brand').length,1,file);assert.equal($('.katex-error,adf-directive').length,0,file);assert.equal($('.header-primary').length,1,file);assert.equal($('.global-search').length,1,file);assert.equal($('#theme').length,1,file);}

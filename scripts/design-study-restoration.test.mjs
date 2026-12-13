@@ -36,7 +36,7 @@ test('six restored interactive models retain their original nodes, connections, 
  }
 });
 test('real work and virtual cases are separated without restoring legacy pages or dependencies',()=>{
- const listing=read('src/pages/cases.astro');assert.match(listing,/id="current-cases">実務事例/);assert.match(listing,/id="virtual-cases">仮想設計事例/);
+ const listing=read('src/pages/cases.astro');assert.match(listing,/title: "プロジェクト実績"/);assert.match(listing,/title: "実務改善事例"/);assert.doesNotMatch(listing,/id="virtual-cases"/);
  for(const file of ['src/components/DesignStudiesList.astro','src/components/DesignStudiesGateway.astro','src/pages/cases/design-studies.astro'])assert(!fs.existsSync(file),file);
  for(const file of ['package.json','package-lock.json'])assert.equal(read(file),git('show',`f0336535838f10fb3b37156e0c3ef4bc83934dfc:${file}`).replaceAll('\r\n','\n'));
 });

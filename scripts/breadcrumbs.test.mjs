@@ -17,3 +17,10 @@ test("Private/unselected covers are not invented; archive routes use existing gr
   assert.deepEqual(resolve("/essays/chapter/",{archiveGroup:()=>"retired"}).map(c=>c.path),["","cases","essays/series","essays/chapter"]);
   assert.deepEqual(resolve("/ai-design/evaluation/").map(c=>c.path),["","system-design","ai-design","ai-design/evaluation"]);
 });
+
+test('virtual Book and chapters belong below their visible source project without inventing a private parent',()=>{
+ const source={id:'cases/customer-support-ai-dx',data:{title:'顧客サポートDX',section:'cases'}},cover={id:'cases/design-studies',data:{title:'仮想設計Book',section:'cases',series:'design-studies',order:0}},chapter={id:'cases/design-studies/inquiry-analysis',data:{title:'問い合わせ分析',section:'cases',series:'design-studies',order:1}};
+ assert.deepEqual(resolve('/cases/design-studies/',{entries:[source,cover,chapter]}).map(c=>c.path),['','cases',source.id,cover.id]);
+ assert.deepEqual(resolve('/cases/design-studies/inquiry-analysis/',{entries:[source,cover,chapter]}).map(c=>c.path),['','cases',source.id,cover.id,chapter.id]);
+ assert(!resolve('/cases/design-studies/',{entries:[cover,chapter]}).some(c=>c.path===source.id));
+});

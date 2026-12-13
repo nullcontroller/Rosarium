@@ -3,7 +3,6 @@ import { getCollection } from "astro:content";
 import Site from "../layouts/Site.astro";
 import PageHeader from "../components/PageHeader.astro";
 import ContentLink from "../components/ContentLink.astro";
-import { designStudyIds } from "../data/design-studies.mjs";
 import { caseStudies } from "../lib/navigation";
 import { publishedEntry } from "../lib/site";
 import { compareCreationDate } from "../lib/creation-date.mjs";
@@ -15,33 +14,30 @@ const entries = (await getCollection("pages", publishedEntry))
       (!entry.data.series || entry.data.order === 0),
   )
   .sort(compareCreationDate);
-const current = entries.filter((entry) => entry.data.lifecycle === "active" && !designStudyIds.includes(entry.id));
-const virtual = entries.filter((entry) => designStudyIds.includes(entry.id));
+// Case Type and Lifecycle are independent: retain the old-environment note on project evidence.
+const groups = [
+  { id: "project-cases", title: "プロジェクト実績", type: "project" },
+  { id: "contribution-cases", title: "実務改善事例", type: "contribution" },
+].map(group => ({ ...group, entries: entries.filter(entry => caseStudies.some(study => study.book === entry.id && study.caseType === group.type)) }));
 
 ---
 
 <Site
   title="開発事例"
   section="cases"
-  summary="実務で担当した課題・設計判断と、実務経験を起点に条件を変えて検討した仮想設計事例を分けて紹介します。詳細章では、それぞれの判断の根拠と検討範囲を確認できます。"
+  summary="プロジェクトへの参画経験と、担当業務で取り組んだ実務改善事例を紹介します。各事例から、私が担った範囲、設計判断と確認できた結果を確認できます。"
 >
   <PageHeader
     title="開発事例"
-    summary="実務で担当した課題・設計判断と、実務経験を起点に条件を変えて検討した仮想設計事例を分けて紹介します。詳細章では、それぞれの判断の根拠と検討範囲を確認できます。"
+    summary="プロジェクトへの参画経験と、担当業務で取り組んだ実務改善事例を紹介します。各事例から、私が担った範囲、設計判断と確認できた結果を確認できます。"
   />
-  <section class="case-group" aria-labelledby="current-cases">
-    <h2 id="current-cases">実務事例</h2>
-    <div class="document-list">
-      {current.map((entry) => (
-        <ContentLink entry={entry} heading="h3" evidence={caseStudies.find(study => study.book === entry.id)} />
-      ))}
-    </div>
-  </section>
-  <section class="case-group" aria-labelledby="virtual-cases">
-    <h2 id="virtual-cases">仮想設計事例</h2>
-    <div class="document-list">
-      {virtual.map(entry => <ContentLink entry={entry} heading="h3" />)}
-    </div>
-  </section>
+  {groups.map(group => (
+    <section class="case-group" aria-labelledby={group.id}>
+      <h2 id={group.id}>{group.title}</h2>
+      <div class="document-list">
+        {group.entries.map(entry => <ContentLink entry={entry} heading="h3" evidence={caseStudies.find(study => study.book === entry.id)} />)}
+      </div>
+    </section>
+  ))}
   <p id="obsolete-cases"><a href="/obsolete/">過去の技術環境での実践経験（Obsolete）を見る</a></p>
 </Site>
