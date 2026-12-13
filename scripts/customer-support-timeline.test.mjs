@@ -43,3 +43,5 @@ test('every authorized timeline change is hash-verified and the virtual Book run
 test('unperformed handoff mechanisms stay absent from the actual case',()=>{for(const name of chapters){const text=body(read(root+'/'+name+'.md'));assert(!/受領確認|重複送信|再送|代替窓口|閲覧権限|保存期間|受付確認/.test(text),name);}});
 
 test('implemented management functions remain distinct from unperformed real operation',()=>{const s=body(read(root+'/knowledge-design.md'));assert(s.includes('実装済み'));assert(s.includes('実運用は行っていません'));for(const word of ['節ID','候補','承認','差分','同じ版'])assert(s.includes(word));});
+
+test('a chapter never mounts the same interactive figure twice',()=>{for(const name of chapters){const models=[...read(root+'/'+name+'.md').matchAll(/data-case-diagram="([^"]+)"/g)].map(m=>m[1]);assert.equal(new Set(models).size,models.length,name);}});
