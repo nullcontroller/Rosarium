@@ -1,4 +1,3 @@
-import { designStudyIds } from "../src/data/design-studies.mjs";
 import { recentGrowth, growthChangeText } from "../src/data/recent-growth.ts";
 import { compareCreationDate } from '../src/lib/creation-date.mjs';
 import fs from 'node:fs';
@@ -73,7 +72,7 @@ for(const role of ['cases','projects',...essayCategories.map(essayCategoryPath)]
  const expected=sources.filter(e=>e.data.public!==false && e.data.status!=='draft' &&
   e.id!=='career/overview' && (!e.data.series || e.data.order===0) &&
   (role==='projects' ? e.id.startsWith('cases/asset-management-app-a-architecture') :
-   role==='cases' ? e.id.startsWith('cases/')&&!e.id.startsWith('cases/asset-management-app-a-architecture')&&!designStudyIds.includes(e.id) :
+   role==='cases' ? e.id.startsWith('cases/')&&!e.id.startsWith('cases/asset-management-app-a-architecture') :
    essayCategories.find(category=>essayCategoryPath(category)===role).ids.includes(e.id)));
  const links=$('main [data-content-id]').map((_,el)=>$(el).attr('data-content-id')).get();
  assert.equal(new Set(links).size,links.length,`${role}: duplicate content`);
@@ -90,10 +89,7 @@ assert.equal(page('')('main .growth-entry:not([data-growth-compact="true"])').le
 assert.equal(page('')('main [data-content-id]').length,3,'Home limits representative content');
 assert.equal(page('')('main [data-content-id][data-lifecycle="obsolete"]').length,0,'Home representatives must be current');
 assert.equal(page('cases')('[data-content-id="cases/design-studies"]').length,0,'Virtual design is related material, not a primary work card');
-assert.equal(page('cases/customer-support-ai-dx')('[data-related-design] a[href="/cases/design-studies/"]').length,1);
-assert.equal(page('cases/design-studies')('[data-source-case] a[href="/cases/customer-support-ai-dx/"]').length,1);
-assert.equal(page('cases/design-studies')('main [data-case-contents] > ol > li').length,5,'All five integrated design chapters');
-assert.equal(page('cases/customer-support-ai-dx')('main [data-case-contents] > ol > li').length,11,'Show all 11 real-work chapters without a self-link');
+assert.equal(page('cases/customer-support-ai-dx')('main [data-case-contents] > ol > li').length,6,'Show all six chronological real-work chapters without a self-link');
 for(const file of walk(root).filter(f=>f.endsWith('.html')&&!f.endsWith('google57af630fc0ce16af.html'))){const $=load(fs.readFileSync(file,'utf8'));if($('meta[http-equiv=refresh]').length)continue;assert.equal($('h1').length,1,file);assert.equal($('header.masthead > a.brand').length,1,file);assert.equal($('.katex-error,adf-directive').length,0,file);assert.equal($('.header-primary').length,1,file);assert.equal($('.global-search').length,1,file);assert.equal($('#theme').length,1,file);}
 console.log(`Portfolio acceptance: ${sources.length} retained sources, role indexes, Career evidence, chapters and shared UI verified.`);
 

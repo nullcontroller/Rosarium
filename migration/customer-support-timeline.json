@@ -1,0 +1,131 @@
+{
+  "baseline": "ec95d1fd946afe65a9ed2a2a90027212d5554bfa",
+  "author_instruction": "2026-12-13: six chronological chapters; abolish independent virtual-design Book; preserve seven Zenn maintenance chapters",
+  "entries": [
+    {
+      "file": "docs/authoring-guide.md",
+      "before_sha256": "7b39f2685c8c9fa70fef3507283ff5ba88ded6aefdc5336a3a21518a6cd04648",
+      "after_sha256": "df8a694e434ee88c6a45923dd7151592dc5596b96ff23ad4692a47483d7dcef3"
+    },
+    {
+      "file": "src/components/GrowthEntry.astro",
+      "before_sha256": "1d7cc7ad54361756eafa87c51b451c35979052e4eba52ca22c740852b6bcac36",
+      "after_sha256": "4acdc6aabde9b92141aa16ed77f061bbbb4b889037eb3ed06c0f942556571a10"
+    },
+    {
+      "file": "src/components/InteractiveCaseDiagram.astro",
+      "before_sha256": "cb1a73acd31b00cef0310c0dcbce69ea57b2604b7100a19424f4774904d3e87f",
+      "after_sha256": "75298b06773fc3f80ab17a90b584b55c5745b61f14e31721dcc6fe96a30444e1"
+    },
+    {
+      "file": "src/content/cases/customer-support-ai-dx.md",
+      "before_sha256": "492545cf010f6b9432d2836594519c87e9fae775e26e56f9eafd54ca5c2af85f",
+      "after_sha256": "02cd4992b36488d3bc71c6a75bfd976c6c6ae011f547641c27e8324bdd9e2048"
+    },
+    {
+      "file": "src/content/cases/customer-support-ai-dx/executive-summary.md",
+      "before_sha256": "7a328d32d4e161ab2e4390b5c2f3a6a91807baed58ffaa57507b947fa960ef83",
+      "after_sha256": "321f08159942efdc3cb278f3478526a735f349f7384a62b735d59b13fd7e12fd"
+    },
+    {
+      "file": "src/content/cases/customer-support-ai-dx/knowledge-design.md",
+      "before_sha256": "6386e4cb02a331f218bc1b83c7c8bf7f9d8c1d6c2af9f75353b3c69144c66172",
+      "after_sha256": "2e9a34c28b061478cd470eb241760b51d1a5bf97b24eb5fffd4378808a756b61"
+    },
+    {
+      "file": "src/content/cases/customer-support-ai-dx/poc-effect-evaluation.md",
+      "before_sha256": "3a88544305757eb032a11a6fc63443453c876b3e090ecfde5871eece06a9421f",
+      "after_sha256": "edf021a911ef7c6663e2bcc40fbf6c2d51fe6a14dda961dfde5982a872965ccb"
+    },
+    {
+      "file": "src/content/cases/customer-support-ai-dx/poc-evaluation.md",
+      "before_sha256": "99ce29c64b161c5fbc2eacf82d2c5482afaab18db2e35fc32047964952195c40",
+      "after_sha256": "570dce76b2acacab612d2c00259edabe48fc6507f67e6921f45d8934277ebe1b"
+    },
+    {
+      "file": "src/content/cases/customer-support-ai-dx/poc-metadata-improvement.md",
+      "before_sha256": "257c0a7e300cbbe8f95b0af91ce9aaa9b220d3dc2208be893a087c4703100970",
+      "after_sha256": "2aeab004e883e007f918af0960c7de92baeb408cf9225cbfcda2ce9b74696e80"
+    },
+    {
+      "file": "src/content/cases/customer-support-ai-dx/why-ai.md",
+      "before_sha256": "eac3e4822fbce8c7253c5ea2df25e8f62324b9bb837d46b467319bab9d453c82",
+      "after_sha256": "2b2a8812194e267c7c4e51bcd6d3c51c83f9e2c8df929e52f256c16a8c6cbe71"
+    },
+    {
+      "file": "src/content/cases/design-studies.md",
+      "before_sha256": "82df423b00f58f6e83b87e49be7f6ac2871e9903259b259c92cc73a6f30ab09a",
+      "after_sha256": null
+    },
+    {
+      "file": "src/content/cases/design-studies/data-migration.md",
+      "before_sha256": "f4d21d635140cd76f992ad7329f09d09903ce4396ae2abd4c727f74d3ee2811c",
+      "after_sha256": null
+    },
+    {
+      "file": "src/content/cases/design-studies/document-lifecycle.md",
+      "before_sha256": "c0f3687bce67fb9151306106b4f872c71c34c50039bc6e65604b47b1bb1213b4",
+      "after_sha256": null
+    },
+    {
+      "file": "src/content/cases/design-studies/inquiry-analysis.md",
+      "before_sha256": "b0dd8641029c6ce342ad01476e6b4e4c85a2719c1f2fb6b6823a480070d7db18",
+      "after_sha256": null
+    },
+    {
+      "file": "src/content/cases/design-studies/qualification-testing.md",
+      "before_sha256": "b482a3a23a97b7e0e18d2be85335039165f771efc0229cf7a737410b9503f03b",
+      "after_sha256": null
+    },
+    {
+      "file": "src/content/cases/design-studies/rag-security.md",
+      "before_sha256": "1463ea9bd851363075d51d211cbff14c1a1fca47d3d2bbdbb8d1071aa9408941",
+      "after_sha256": null
+    },
+    {
+      "file": "src/data/case-diagrams.ts",
+      "before_sha256": "e106dc9ac9594d34f2947c668e5b6e8b22af09b1d2e9caa98414811caa1f432d",
+      "after_sha256": "2951d39d25e15813e25effaa3cfdf82bf3828053e3b370f24682add408d92faa"
+    },
+    {
+      "file": "src/data/compatibility-urls.mjs",
+      "before_sha256": "c119c32024824db46be29544b65ecfce79cdd6e9deddc6965503e9d141ca434c",
+      "after_sha256": "09ead904e3665e30b8b470333a7449b30c15262d484df2794103e5b42b73fa0f"
+    },
+    {
+      "file": "src/data/design-studies.mjs",
+      "before_sha256": "5050a6b225d2ec0e675d1d22617485499258f8014f919e1b817ee576645246ba",
+      "after_sha256": null
+    },
+    {
+      "file": "src/data/design-study-diagrams.ts",
+      "before_sha256": "bf8b50ab10d0034792152767f4a01624cd74763c8ccfe7e83cc0e0145ce5d190",
+      "after_sha256": null
+    },
+    {
+      "file": "src/layouts/Site.astro",
+      "before_sha256": "7dcd8aa8b71d608a9b55bab6f88a43ed6c530c35f8bd8603bc81a2401f6c274a",
+      "after_sha256": "15f5a44342a1481c6be6dab115bde1de3aef71a519d9c2d8b6b70b67226889ce"
+    },
+    {
+      "file": "src/lib/breadcrumbs.mjs",
+      "before_sha256": "f7f8cae6ab881000924b6b9c8570d8106dafed4daa94a4ca52e51f40cf33c438",
+      "after_sha256": "37ac548baafac2bffd4a3f2cbca10b349ccc9f76dbaa83c7a8cc05c68d6280d8"
+    },
+    {
+      "file": "src/lib/navigation.ts",
+      "before_sha256": "ebe09d7f9c97fcbae418e3405f3ed172ed65dd26a1823b12f1abff259e2bb3b0",
+      "after_sha256": "5cff38f3d0d6b00fc7776a58557bf8853185b95a5a0a7ac7f65ca104dbf82644"
+    },
+    {
+      "file": "src/lib/site.ts",
+      "before_sha256": "8dbdf57d10448b7f0dbe020a8b5f1bd39596884b2673ce72df35b497aab41d8c",
+      "after_sha256": "96674bd20a128b1453381c2fe638129eb31d2f47fc07b93efa6ccca2afd422eb"
+    },
+    {
+      "file": "src/pages/[...id].astro",
+      "before_sha256": "4eadbd4e0c4a121c9514fdf93fc48d444ee9e5338fd3a5eab889f387285c6556",
+      "after_sha256": "5188e1c9000e2fe50befac04bbac6c8a547b1d567714c816e7d4136108a65ca4"
+    }
+  ]
+}

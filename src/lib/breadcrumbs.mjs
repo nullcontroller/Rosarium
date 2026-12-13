@@ -1,4 +1,3 @@
-import { designStudyGroups, designStudies } from "../data/design-studies.mjs";
 import { essayCategoryFor, essayCategoryPath } from "../data/essay-categories.mjs";
 import { load } from "cheerio";
 
@@ -35,8 +34,6 @@ export function buildBreadcrumbs({ pathname, title, entries, labels, primaryPath
       const category = essayCategoryFor(entry);
       if (category && labels[essayCategoryPath(category)]) add(essayCategoryPath(category));
     }
-    const relatedDesign = designStudyGroups.find(group => group.indexId === entry.id || designStudies.some(study => study.id === entry.id && study.sourceCase === group.caseId));
-    if (relatedDesign && byId.has(relatedDesign.caseId)) add(relatedDesign.caseId);
     const cover = entry.data.series && entries.find(other => other.data.series === entry.data.series && other.data.order === 0);
     if (cover && cover.id !== route) add(cover.id);
     else if (!archive && primaryPath(entry) === "ai-design" && entry.data.design_topic) add(`ai-design/${entry.data.design_topic}`);

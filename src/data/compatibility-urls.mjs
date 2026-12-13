@@ -1,4 +1,34 @@
 export const compatibilityUrls = [
+{
+  "from": "/cases/customer-support-ai-dx/responsibility-boundary/",
+  "to": "/cases/customer-support-ai-dx/poc-effect-evaluation/",
+  "disposition": "統合",
+  "fragments": {}
+},
+{
+  "from": "/cases/customer-support-ai-dx/human-handoff/",
+  "to": "/cases/customer-support-ai-dx/poc-effect-evaluation/",
+  "disposition": "統合",
+  "fragments": {}
+},
+{
+  "from": "/cases/customer-support-ai-dx/customer-experience/",
+  "to": "/cases/customer-support-ai-dx/poc-effect-evaluation/",
+  "disposition": "統合",
+  "fragments": {}
+},
+{
+  "from": "/cases/customer-support-ai-dx/stopping-conditions/",
+  "to": "/cases/customer-support-ai-dx/knowledge-design/",
+  "disposition": "統合",
+  "fragments": {}
+},
+{
+  "from": "/cases/customer-support-ai-dx/design-principles/",
+  "to": "/cases/customer-support-ai-dx/knowledge-design/",
+  "disposition": "統合",
+  "fragments": {}
+},
   {
     from: "/cases/asset-management-app-a-architecture/architecture/",
     to: "/cases/asset-management-app-a-architecture/business-requirements/#投資判断のために何を実現したいか",

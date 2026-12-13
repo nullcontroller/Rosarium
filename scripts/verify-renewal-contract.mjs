@@ -1,4 +1,3 @@
-import { designStudyIds } from "../src/data/design-studies.mjs";
 import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
@@ -11,7 +10,7 @@ const root = process.argv[2] ?? 'dist';
 const removed = execFileSync('git', ['diff', '--diff-filter=D', '--name-only', '4ccaf28^', '4ccaf28', '--', 'src/content'], { encoding: 'utf8' }).trim().split('\n');
 assert.equal(removed.length, 93);
 const sourceFiles = fs.readdirSync('src/content', { recursive: true }).filter(file => file.endsWith('.md'));
-assert.equal(sourceFiles.length, 83);
+assert.equal(sourceFiles.length, 77);
 const read = file => fs.readFileSync(path.join(root, file), 'utf8');
 const sitemap = load(read('sitemap.xml'), { xml: true });
 const rss = load(read('rss.xml'), { xml: true });
@@ -26,13 +25,6 @@ const fragments = fs.readdirSync(path.join(root, 'pagefind/fragment')).map(file 
 });
 for (const file of removed) {
   const id = file.slice('src/content/'.length, -3), href = `/${id}/`;
-  if (designStudyIds.includes(id)) {
-    assert(fs.existsSync(file), file);
-    assert(fs.existsSync(path.join(root, id, "index.html")), href);
-    assert(publishedRoutes.has(href), href);
-    assert(fragments.some(fragment => fragment.url === href), href);
-    continue;
-  }
   assert(!fs.existsSync(file), file);
   assert(!fs.existsSync(path.join(root, id, 'index.html')), href);
   assert(!publishedRoutes.has(href), href);
@@ -45,4 +37,4 @@ for (const id of ['', 'cases', 'projects', 'essays', 'career', 'about', 'garden-
   assert.equal($('a[href="/reference/"],a[href^="/reference/glossary"],[data-reference-search]').length, 0, id);
 }
 assert(fs.existsSync(path.join(root, '404.html')));
-console.log('Renewal contract: 83 sources including six retained author-approved restored identities; other 87 of the 93 checkpoint removals absent from HTML, feeds and search; shared 404 and portfolio destinations retained.');
+console.log('Renewal contract: 77 sources; all 93 checkpoint removals absent from HTML, feeds and search; shared 404 and portfolio destinations retained.');

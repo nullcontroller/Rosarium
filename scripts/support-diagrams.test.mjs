@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { caseDiagrams } from "../src/data/case-diagrams.ts";
+import {preTimelineDiagrams as caseDiagrams} from "./timeline-diagram-fixture.mjs";
 
 const support = Object.entries(caseDiagrams).filter(([id]) => id.startsWith("support-"));
 

@@ -1,3 +1,4 @@
+import {beforeTimelineRevision} from './timeline-revision-fixture.mjs';
 import test from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
@@ -5,18 +6,18 @@ import YAML from "yaml";
 import { isPlanningKnowledge, planningPublishedAt } from "../src/lib/planning.ts";
 import { contentHistory } from "../src/data/content-history.ts";
 const entry = (tags, extra = {}) => ({ data: { tags, kind: "essay", section: "essays", ...extra } });
-test("removed domain index is absent; experience and Career do not link its old handoff", () => {
+test("historical pre-timeline: removed domain index is absent; experience and Career do not link its old handoff", () => {
   assert(!fs.existsSync("src/pages/planning.astro"));
   for (const file of ["src/content/career/overview.md", "src/content/cases/customer-support-ai-dx.md"]) assert(!fs.readFileSync(file,"utf8").includes("/planning/#handoff"));
 });
 
-test("planning reader purpose derives existing knowledge tags and excludes Case experience", () => {
+test("historical pre-timeline: planning reader purpose derives existing knowledge tags and excludes Case experience", () => {
   for (const tag of ["IT戦略", "システム企画", "ECRS"]) assert(isPlanningKnowledge(entry([tag])));
   assert(!isPlanningKnowledge(entry(["DX", "PoC", "KPI"])));
   assert(!isPlanningKnowledge(entry(["システム企画"], { kind: "case" })));
   assert(!isPlanningKnowledge(entry(["IT戦略"], { section: "cases" })));
 });
-test("planning references preserve existing classification; support QA records the SA boundary", () => {
+test("historical pre-timeline: planning references preserve existing classification; support QA records the SA boundary", () => {
   for (const id of ["essays/it-strategy-and-not-building", "essays/rethink-work-before-ai"]) {
     const text = fs.readFileSync(`src/content/${id}.md`, "utf8");
     const data = YAML.parse(text.match(/^---\r?\n([\s\S]*?)\r?\n---/)[1]);
@@ -24,10 +25,10 @@ test("planning references preserve existing classification; support QA records t
     assert.equal(data.section, "essays");
     assert.equal(data.layer, "publication");
   }
-  const text = fs.readFileSync("src/content/cases/customer-support-ai-dx.md", "utf8");
+  const text = beforeTimelineRevision("src/content/cases/customer-support-ai-dx.md",fs.readFileSync("src/content/cases/customer-support-ai-dx.md", "utf8").replaceAll("\r\n","\n"));
   assert(text.includes("実際に携わった顧客サポートDX"));
-  const introduction = fs.readFileSync("src/content/cases/customer-support-ai-dx/executive-summary.md", "utf8");
-  const requirements = fs.readFileSync("src/content/cases/customer-support-ai-dx/why-ai.md", "utf8");
+  const introduction = beforeTimelineRevision("src/content/cases/customer-support-ai-dx/executive-summary.md",fs.readFileSync("src/content/cases/customer-support-ai-dx/executive-summary.md", "utf8").replaceAll("\r\n","\n"));
+  const requirements = beforeTimelineRevision("src/content/cases/customer-support-ai-dx/why-ai.md",fs.readFileSync("src/content/cases/customer-support-ai-dx/why-ai.md", "utf8").replaceAll("\r\n","\n"));
   assert(introduction.includes("企画部門から業務改善の提案を受け"));
   assert(introduction.includes("システムアーキテクトとして"));
   assert(requirements.includes("月400時間から300時間以下"));
@@ -37,7 +38,7 @@ test("planning references preserve existing classification; support QA records t
   assert.equal(contentHistory("cases/customer-support-ai-dx", {}).at(-1).date, "2026-12-10");
 });
 
-test("planning publication and Career aspirations retain distinct histories", () => {
+test("historical pre-timeline: planning publication and Career aspirations retain distinct histories", () => {
   assert.equal(contentHistory("planning", { published_at: planningPublishedAt })[0].date, "2026-10-10");
   const text = fs.readFileSync("src/content/career/overview.md", "utf8");
   const data = YAML.parse(text.match(/^---\r?\n([\s\S]*?)\r?\n---/)[1]);

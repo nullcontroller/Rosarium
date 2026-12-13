@@ -6,7 +6,7 @@ import {compatibilityDestination} from './generate-compatibility.mjs';
 import {aiKnowledgeGroups} from '../src/data/ai-knowledge-groups.mjs';
 import {primaryDomain} from '../src/data/knowledge-domains.mjs';
 test('all approved compatibility URLs are unique and resolve without chains',()=>{
- assert.equal(compatibilityUrls.length,9);const urls=new Set(compatibilityUrls.map(r=>r.from));assert.equal(urls.size,9);
+ assert.equal(compatibilityUrls.length,14);const urls=new Set(compatibilityUrls.map(r=>r.from));assert.equal(urls.size,14);
  for(const r of compatibilityUrls){for(const to of [r.to,...Object.values(r.fragments)])assert(!urls.has(new URL(to,'https://rosarium-tech.com').pathname));assert.equal(compatibilityFor(r.from.slice(1,-1)),r);}
  assert.equal(compatibilityUrls.filter(r=>['他ページへ統合','廃止'].includes(r.disposition)).length,0);
 });
@@ -22,4 +22,4 @@ test('five AI domains cover all 17 current articles exactly once and preserve pr
  for(const id of ids)assert.equal(primaryDomain({id,data:{}}),'ai');
  const learning=aiKnowledgeGroups[1].ids;assert(learning.indexOf('foundations/policy-gradient-learning')<learning.indexOf('foundations/preference-learning-dpo'));assert(learning.indexOf('foundations/preference-learning-dpo')<learning.indexOf('foundations/verifiable-reward-reasoning'));
 });
-test('old technical domain indexes stay removed; restored studies use the common Book route',()=>{for(const id of ['planning','dx','ai','system-design','reference','retired'])assert(!fs.existsSync('src/pages/'+id+'.astro'));assert(fs.existsSync('src/data/design-studies.mjs'));assert(!fs.existsSync('src/pages/cases/design-studies.astro'));});
+test('old technical domain indexes stay removed; abolished virtual studies have no runtime registry',()=>{for(const id of ['planning','dx','ai','system-design','reference','retired'])assert(!fs.existsSync('src/pages/'+id+'.astro'));assert(!fs.existsSync('src/data/design-studies.mjs'));assert(!fs.existsSync('src/pages/cases/design-studies.astro'));});

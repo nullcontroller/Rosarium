@@ -37,7 +37,7 @@ const allSummaries = growthSummary(entry, id => cases.has(id));
 const summaries = compact ? allSummaries.slice(0, 3) : allSummaries;
 // Preserve raw events for history; show only the curated reader-facing details.
 const readerDetails = entry.readerDetails ?? entry.changes.map(growthChangeText);
-const topics = entry.topics?.map(topic => ({...topic, links:topic.links?.filter(link => link.path !== "obsolete")}));
+const topics = entry.topics?.map(topic => ({...topic, links:topic.links?.filter(link => link.path !== "obsolete" && (!link.path.startsWith("cases/") || historyPageById.has(link.path)))}));
 const titleLinks = new Set((topics ?? []).flatMap(topic => (topic.links ?? []).map(link => url(link.path))));
 const publicationLinks = compact ? articleLinks.filter(link => !titleLinks.has(link.href)) : articleLinks;
 ---

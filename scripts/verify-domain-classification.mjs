@@ -1,4 +1,3 @@
-import { designStudyGroups, designStudies } from "../src/data/design-studies.mjs";
 import { essayCategoryFor, essayCategoryPath } from "../src/data/essay-categories.mjs";
 import { compatibilityFor } from "../src/data/compatibility-urls.mjs";
 import fs from "node:fs";
@@ -30,9 +29,7 @@ for(const entry of entries) {
     const direct = links(listing).includes(`/${entry.id}/`);
     const cover = entry.data.series && entries.find(other=>other.data.series===entry.data.series && other.data.order===0);
     const viaMathHub = owner === "ai" && entry.data.ai_theme === "ai-mathematics" && links(role).includes("/ai-mathematics/") && links("ai-mathematics").includes(`/${entry.id}/`);
-    const virtualGroup = designStudyGroups.find(group => group.indexId === entry.id || designStudies.some(study => study.id === entry.id && study.sourceCase === group.caseId));
-    const viaProject = virtualGroup && links(listing).includes(`/${virtualGroup.caseId}/`) && links(virtualGroup.caseId).includes(`/${virtualGroup.indexId}/`) && (entry.id === virtualGroup.indexId || links(virtualGroup.indexId).includes(`/${entry.id}/`));
-    assert(direct || viaMathHub || viaProject || (cover && links(listing).includes(`/${cover.id}/`) && links(cover.id).includes(`/${entry.id}/`)),entry.id+": unreachable from primary domain");
+    assert(direct || viaMathHub || (cover && links(listing).includes(`/${cover.id}/`) && links(cover.id).includes(`/${entry.id}/`)),entry.id+": unreachable from primary domain");
     const $ = page(entry.id);
     assert.equal($('[data-pagefind-meta="category"]').text(),domainLabels[owner],entry.id+": search owner");
     for(const selector of [".header-primary-group > a[aria-current=page]", ".sidebar .nav-item > a[data-section-active]"]) assert.equal($(selector).attr("href"),`/${role}/`,entry.id+": active navigation");

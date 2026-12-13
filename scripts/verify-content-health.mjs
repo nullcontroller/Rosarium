@@ -79,7 +79,10 @@ for (const file of files) {
   }
 }
 
-validateRecordedRevisionDates(recentGrowth, contentDates);
+// Formal history is immutable; exact author-approved removals are validated by the timeline manifest.
+const timeline = JSON.parse(fs.readFileSync("migration/customer-support-timeline.json", "utf8"));
+const abolished = new Set(timeline.entries.filter(e => e.after_sha256 === null && e.file.startsWith("src/content/")).map(e => e.file.slice(12, -3)));
+validateRecordedRevisionDates(recentGrowth.map(entry => ({...entry, changes:entry.changes.map(change => typeof change === "string" ? change : {...change,contentIds:change.contentIds.filter(id => !abolished.has(id))})})), contentDates);
 
 const canonicalReferences = publicEntries.filter(
   ({ file, data }) =>
@@ -141,8 +144,8 @@ assert.equal(
   1,
   "Legacy lifecycle essay has a DX entry point; AI case links remain discovery paths",
 );
-assert.equal(aiAndDx.length, 42, "Author-selected two standalone essays remain public; four rejected originals are removed");
-assert.equal(files.length, 83, "Renewal sources plus the author-selected latest asset DX requirements chapter");
+assert.equal(aiAndDx.length, 36, "Author-selected two standalone essays remain public; four rejected originals are removed");
+assert.equal(files.length, 77, "Renewal sources plus the author-selected latest asset DX requirements chapter");
 const bookPages = files.filter(file => file.includes("essays/ai-investment-strategy"));
 assert.equal(bookPages.length, 14);
 for (const file of bookPages) { const {data} = parse(file); assert.equal(data.status, "published"); assert.equal(data.public, true); assert.equal(data.publication_format, "book"); assert.equal(data.series, "ai-investment-strategy"); }

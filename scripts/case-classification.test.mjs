@@ -16,7 +16,7 @@ test('all 84 manuscripts retain classification and dates; only hash-verified aut
  const d=YAML.parse(read('src/content/cases/system-understanding.md').split('---')[1]);assert.equal(d.lifecycle,'active');
  const personal=paths.filter(p=>fs.existsSync(p)).filter(p=>YAML.parse(read(p).split('---')[1]).case_context==='personal'&&YAML.parse(read(p).split('---')[1]).order===0);assert.deepEqual(personal,['src/content/cases/asset-management-app-a-architecture.md']);
 });
-test('related design links are restricted to the original covers and reuse the existing relationship registry',()=>{
- const raw=read('src/pages/[...id].astro');assert.match(raw,/designStudyGroups.find\(group => group.caseId === entry.id\)/);assert.match(raw,/designStudyGroups.find\(group => group.indexId === entry.id\)/);assert.match(raw,/data-related-design/);assert.match(raw,/data-source-case/);
+test('abolished virtual design links are removed while protected shared assets remain',()=>{
+ const raw=read('src/pages/[...id].astro');assert.doesNotMatch(raw,/designStudyGroups|data-related-design|data-source-case/);
  for(const p of ['src/data/design-studies.mjs','src/data/design-study-diagrams.ts','src/pages/obsolete.astro','src/pages/projects.astro','src/layouts/Site.astro','src/styles/global.css','package.json','package-lock.json'])assert.equal(beforeLegacyRestoration(p,fs.existsSync(p)?read(p):''),git('show',base+':'+p).replaceAll('\r\n','\n'),p);
 });

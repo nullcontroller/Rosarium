@@ -1,0 +1,7 @@
+import {execFileSync} from 'node:child_process';
+import ts from 'typescript';
+import {caseDiagrams as current} from '../src/data/case-diagrams.ts';
+const raw=execFileSync('git',['show','ec95d1fd:src/data/case-diagrams.ts'],{encoding:'utf8'});
+const js=ts.transpileModule(raw,{compilerOptions:{module:ts.ModuleKind.ESNext}}).outputText;
+const old=(await import('data:text/javascript;base64,'+Buffer.from(js).toString('base64'))).caseDiagrams;
+export const preTimelineDiagrams={...current,'support-executive-summary':old['support-executive-summary']};

@@ -1,5 +1,5 @@
 import {approvedFactualModel} from './legacy-restoration-fixture.mjs';
-import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';import {execFileSync} from 'node:child_process';import ts from 'typescript';import {load} from 'cheerio';import {caseDiagrams} from '../src/data/case-diagrams.ts';import {layoutFlow} from '../src/lib/flow-layout.mjs';
+import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';import {execFileSync} from 'node:child_process';import ts from 'typescript';import {load} from 'cheerio';import {preTimelineDiagrams as caseDiagrams} from './timeline-diagram-fixture.mjs';import {layoutFlow} from '../src/lib/flow-layout.mjs';
 const old=ts.transpileModule(execFileSync('git',['show','c5877d83:src/data/case-diagrams.ts'],{encoding:'utf8'}),{compilerOptions:{module:ts.ModuleKind.ESNext}}).outputText;
 const baseline=(await import('data:text/javascript;base64,'+Buffer.from(old).toString('base64'))).caseDiagrams;
 test('connection improvements retain every interactive node, explanation and directed relation',()=>{

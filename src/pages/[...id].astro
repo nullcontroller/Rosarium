@@ -1,5 +1,4 @@
 ---
-import { designStudyGroups } from "../data/design-studies.mjs";
 import nativeDiagrams from "../data/editorial-native-diagrams.json";
 import { hasVisualCodeForArticle } from "../lib/visual-code-presentations.mjs";
 import { isInlineIllustrationAdopted } from "../lib/visual-image-decisions.mjs";
@@ -56,10 +55,6 @@ const isBookIntroduction = entry.id === "cases/customer-support-ai-dx";
 const content = splitRelatedContent(entry.rendered?.html || "");
 const visibleEntries = await getCollection("pages", entry => publicEntry(entry) || isDraftPreview(entry, process.env.ROSARIUM_DRAFT_PREVIEW));
 const visibleIds = new Set(visibleEntries.map(entry => entry.id));
-const relatedDesignGroup = designStudyGroups.find(group => group.caseId === entry.id);
-const relatedDesignBook = relatedDesignGroup && visibleEntries.find(item => item.id === relatedDesignGroup.indexId);
-const sourceDesignGroup = designStudyGroups.find(group => group.indexId === entry.id);
-const sourceCase = sourceDesignGroup && visibleEntries.find(item => item.id === sourceDesignGroup.caseId);
 const pendingIntegration = integrationPreview(entry.id, visibleIds, Boolean(process.env.ROSARIUM_DRAFT_PREVIEW));
 const pendingSuccessor = pendingIntegration && visibleEntries.find(item => item.id === pendingIntegration.successorId);
 const primaryPath = entryPrimaryPath(entry);
@@ -206,16 +201,6 @@ const bookNavigation = series.length
     <div class="prose" data-section-panels={(!d.series || d.order === 0) && (d.section === "cases" || d.publication_format === "book" || d.publication_format === "series") ? "opening" : undefined} data-book-introduction={isBookIntroduction ? "" : undefined} data-toc-exclude={isBookIntroduction ? "" : undefined} id={isBookIntroduction ? "このbookについて" : undefined}>
       <MarkdownBody html={content.body} />
     </div>
-    {relatedDesignBook && <section class="information-panel" data-related-design aria-labelledby="related-design-heading">
-      <h2 id="related-design-heading">関連設計事例 ― 実務経験から広げる設計ケーススタディ</h2>
-      <p>本事例で扱った業務課題やシステム設計を起点として、異なる要求や制約に対する設計方法を検討したケーススタディです。実際の開発・導入実績とは区別し、要求分析、方式選定、品質保証、セキュリティ、運用設計などの設計判断を示します。</p>
-      <p><a href={url(relatedDesignBook.id)}>{relatedDesignBook.data.title}</a></p>
-    </section>}
-    {sourceCase && sourceDesignGroup && <section class="information-panel" data-source-case aria-labelledby="source-case-heading">
-      <h2 id="source-case-heading">関連する実務事例</h2>
-      <p>{sourceDesignGroup.summary}</p>
-      <p><a href={url(sourceCase.id)}>{sourceCase.data.title}</a></p>
-    </section>}
     {evidenceLinks.length > 0 && <section class="case-knowledge-links" aria-labelledby="evidence-links-heading">
       <h2 id="evidence-links-heading">{d.section === "cases" ? "この事例で使う設計原則" : "この原則を使う事例"}</h2>
       <ul>{evidenceLinks.map(item => <li><a href={url(item.id)}>{item.data.title}</a></li>)}</ul>

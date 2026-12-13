@@ -100,7 +100,7 @@ const breadcrumbLabels = Object.fromEntries([
   ...dxCategories.map(item => [`dx/${item.id}`, item.title]),
   ...archiveLifecycles.map(item => [`retired/${item.id}`, item.title]),
   ...essayCategories.map(category => [essayCategoryPath(category), category.title]),
-  ["retired", archiveTitle],  ["cases/design-studies", "実務から広げるシステム設計ケーススタディ"],
+  ["retired", archiveTitle],
 ]);
 const breadcrumbs = buildBreadcrumbs({
   pathname: Astro.url.pathname, title: breadcrumbTitle(contents.html, title),

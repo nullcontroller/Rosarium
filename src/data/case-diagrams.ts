@@ -1638,134 +1638,91 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
     }
   },
   "support-executive-summary": {
-    "title": "現行の有人対応と、顧客向けQAの初期構想",
-    "description": "実務に基づく設計事例：担当者がすべて対応する現行業務と、定型回答を自動化して専門判断を人間へ残す初期構想を比較します。",
-    "nodes": [
+  "title": "業務分析から、検証・設計改善・継続管理へ",
+  "description": "著者本人が確定したプロジェクトの時系列です。第1回PoCの目標未達を受けて設計を改善し、第2回PoCの後に運用保守を設計しました。",
+  "nodes": [
+    {
+      "id": "requirements",
+      "label": "業務要件を決める",
+      "kind": "human",
+      "description": "企画部の要求とCS部の業務を分析し、自動化対象と人間に残す判断を定めました。"
+    },
+    {
+      "id": "first",
+      "label": "第1回PoC",
+      "kind": "system",
+      "description": "製品文書を検索して回答する初期方式を検証しました。"
+    },
+    {
+      "id": "missed",
+      "label": "目標未達：72％",
+      "kind": "decision",
+      "description": "回答正答率72％で目標を達成できず、検索条件の課題を分析しました。"
+    },
+    {
+      "id": "analysis",
+      "label": "原因分析",
+      "kind": "human",
+      "description": "意味が近い情報と、製品・版数・利用環境へ適用できる根拠を区別しました。"
+    },
+    {
+      "id": "metadata",
+      "label": "メタデータ設計",
+      "kind": "knowledge",
+      "description": "CS部の根拠選択条件を節単位の検索対象制御へ変換しました。"
+    },
+    {
+      "id": "second",
+      "label": "第2回PoC：96％",
+      "kind": "system",
+      "description": "検索対象制御による改善効果を確認しました。本番効果ではありません。"
+    },
+    {
+      "id": "operations",
+      "label": "運用保守設計",
+      "kind": "human",
+      "description": "候補生成、確認・承認、差分更新と整合した反映を設計しました。運用開始の実績とは区別します。"
+    }
+  ],
+  "explanation": {
+    "format": "flow",
+    "panels": [
       {
-        "id": "before-customer",
-        "label": "顧客が問い合わせる",
-        "kind": "human",
-        "description": "担当者へ問い合わせを伝えます。"
+        "title": "業務要件と初期検証",
+        "nodeIds": [
+          "requirements",
+          "first",
+          "missed"
+        ]
       },
       {
-        "id": "before-questions",
-        "label": "担当者が不足情報を聞き取る",
-        "kind": "human",
-        "description": "顧客の回答に応じて次の質問を選びます。"
+        "title": "原因分析と設計改善",
+        "nodeIds": [
+          "analysis",
+          "metadata"
+        ]
       },
       {
-        "id": "before-search",
-        "label": "担当者が資料を検索する",
-        "kind": "human",
-        "description": "仕様書・FAQ・障害情報を探します。"
-      },
-      {
-        "id": "before-judge",
-        "label": "担当者が根拠と原因を判断する",
-        "kind": "human",
-        "description": "対象機種に適合する文書か確認し、原因を絞ります。"
-      },
-      {
-        "id": "before-answer",
-        "label": "担当者が回答する",
-        "kind": "human",
-        "description": "根拠と調査結果から顧客への案内を作ります。"
-      },
-      {
-        "id": "after-customer",
-        "label": "顧客が問い合わせる",
-        "kind": "human",
-        "description": "顧客向けWeb QAへ自然な言葉で入力します。"
-      },
-      {
-        "id": "after-questions",
-        "label": "QAシステムが追加質問する",
-        "kind": "ai",
-        "description": "生成AIが不足情報を質問し、回答条件を具体化します。"
-      },
-      {
-        "id": "after-search",
-        "label": "QAシステムが根拠文書を検索する",
-        "kind": "knowledge",
-        "description": "ベクトル検索で問い合わせに関連する製品資料を取得します。"
-      },
-      {
-        "id": "after-judge",
-        "label": "QAシステムが回答可否を判断する",
-        "kind": "decision",
-        "description": "定型問い合わせは自動回答し、回答できない場合は担当者へ渡す方針です。"
-      },
-      {
-        "id": "after-answer",
-        "label": "システムが回答する",
-        "kind": "system",
-        "description": "適合する根拠に沿った回答を顧客へ提示します。"
-      },
-      {
-        "id": "after-handoff",
-        "label": "担当者が調査結果を引き継ぐ",
-        "kind": "human",
-        "description": "確認済み情報、検索した文書、未解決事項を受け取ります。"
-      },
-      {
-        "id": "after-investigate",
-        "label": "担当者が調査を続ける",
-        "kind": "human",
-        "description": "不足する確認と専門的な調査・判断を行います。"
-      },
-      {
-        "id": "after-human-answer",
-        "label": "担当者が回答する",
-        "kind": "human",
-        "description": "専門調査の結果を踏まえて顧客へ案内します。"
+        "title": "再検証と継続利用の設計",
+        "nodeIds": [
+          "second",
+          "operations"
+        ]
       }
     ],
-    "explanation": {
-      connections: {"before-customer:before-questions":"問い合わせを受け付ける","before-questions:before-search":"確認した条件で資料を検索","before-search:before-judge":"資料の適合性を確認","before-judge:before-answer":"確認した根拠で回答","after-customer:after-questions":"不足情報を確認","after-questions:after-search":"機種・利用条件から検索","after-search:after-judge":"根拠と条件から可否判定","after-handoff:after-investigate":"確認済み情報から調査を再開","after-investigate:after-human-answer":"専門調査の結果を回答"},
-      "format": "comparison",
-      "panels": [
-        {
-          "title": "導入前の業務：すべて担当者が対応",
-          "nodeIds": [
-            "before-customer",
-            "before-questions",
-            "before-search",
-            "before-judge",
-            "before-answer"
-          ]
-        },
-        {
-          "title": "初期構想：定型回答と専門対応を分ける",
-          "nodeIds": [
-            "after-customer",
-            "after-questions",
-            "after-search",
-            "after-judge"
-          ],
-          "branches": [
-            {
-              "from": "after-judge",
-              "condition": "回答可能",
-              "nodeIds": [
-                "after-answer"
-              ]
-            },
-            {
-              "from": "after-judge",
-              "condition": "自動回答できない・専門判断が必要",
-              "nodeIds": [
-                "after-handoff",
-                "after-investigate",
-                "after-human-answer"
-              ]
-            }
-          ]
-        }
-      ],
-      "note": "判定から伸びる二つの矢印は、回答可能なら自動回答、根拠不足・原因未特定・専門判断が必要なら調査結果を引き継いだ有人対応へ進むことを示します。",
-      "scope": "初期要件として目指す機能分担です。振り分け判定の十分さは開発後の評価で確認します。"
-    }
-  },
+    "connections": {
+      "requirements:first": "要件を方式へ具体化",
+      "first:missed": "初期方式を評価",
+      "missed:analysis": "目標未達の原因を調べる",
+      "analysis:metadata": "適用条件を検索へ反映",
+      "metadata:second": "改善方式を再評価",
+      "second:operations": "品質を維持する管理へ"
+    },
+    "note": "72％・96％はPoCの確定値。全製品への適用・本番工数削減・運用開始を示すものではありません。",
+    "scope": "相談→業務要件→第1回PoC→原因分析→検索設計→第2回PoC→運用保守設計"
+  }
+},
+
   "support-why-ai": {
     "title": "業務要求から必要機能を導き、技術方式を選ぶ",
     "description": "実務に基づく設計事例：顧客の自己解決と専門対応への集中という与えられた要求を、必要機能・採用方式・採用理由へ対応付けます。",

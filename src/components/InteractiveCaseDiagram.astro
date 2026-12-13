@@ -1,6 +1,5 @@
 ---
 import { caseDiagrams } from "../data/case-diagrams";
-import { designStudyDiagrams } from "../data/design-study-diagrams";
 import DiagramOperationGuide from "./DiagramOperationGuide.astro";
 import { layoutFlow } from "../lib/flow-layout.mjs";
 import { visualLabelTokens } from "../lib/visual-labels.mjs";
@@ -9,7 +8,7 @@ interface Props {
   id: string;
 }
 const { id } = Astro.props;
-const model = caseDiagrams[id] ?? designStudyDiagrams[id];
+const model = caseDiagrams[id];
 if (!model) throw new Error(`Unknown case diagram: ${id}`);
 const prefix = `case-${id}`;
 const compactInteractive =

@@ -1,4 +1,3 @@
-import { designStudyIds } from "../data/design-studies.mjs";
 import { publicationDate as resolvePublicationDate } from "./publication-date";
 import type { CollectionEntry } from "astro:content";
 import { label } from "./site";
@@ -285,10 +284,10 @@ const caseStudyEntries: CaseStudy[] = [
     result:
       "RAG管理基盤と対象条件の整備後、PoCで回答正答率72％から96％への改善を確認した。本番品質・業務効果とは区別する。",
     chapters: [
-      "cases/customer-support-ai-dx/responsibility-boundary",
+      "cases/customer-support-ai-dx/poc-effect-evaluation",
       "cases/customer-support-ai-dx/poc-evaluation",
       "cases/customer-support-ai-dx/knowledge-design",
-      "cases/customer-support-ai-dx/human-handoff",
+      "cases/customer-support-ai-dx/poc-metadata-improvement",
     ],
     design: [
       "foundations/applicability-and-delegation",
@@ -340,7 +339,6 @@ export const navigationItemForPath = (path: string) =>
 
 // Reader-facing types use explicit evidence registries, never titles or kind: case alone.
 export const contentType = (entry: Entry) => {
-  if (designStudyIds.includes(entry.id)) return "仮想設計";
   if (caseContext(entry, caseStudies) === "personal") return "個人開発事例";
   if (entry.id === "software-engineering/engineering-judgment-in-ai-code-review") return "実務事例";
   if (caseStudies.some(study => entry.id === study.book || entry.id.startsWith(study.book + "/"))) return "実務事例";
