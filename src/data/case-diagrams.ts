@@ -672,13 +672,13 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
     ],
   },
   "maintenance-error-points": {
-    title: "失敗した値を、外部処理へ流さない",
-    description: "各段階のエラーと後続への影響を確認します。",
+    title: "暗号化・保存・読出し・復号・利用の各段階で異常を確認する",
+    description: "平文から外部処理での利用までを追い、各段階の異常と後続への影響を分けて確認します。異常の表示は検討したリスクです。",
     nodes: [
       {
         id: "plain",
         label: "平文パスワード",
-        diagramLabel: "平文から利用へ\n失敗箇所を確認",
+        diagramLabel: "平文パスワード",
         kind: "system",
         description:
           "保存するパスワードを起点に、暗号化・保存・読出し・復号・利用を追いました。どの時点で値が不正になったかによって後続の影響が異なるため、失敗を一括で扱いませんでした。",
@@ -686,7 +686,7 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
       {
         id: "encrypt",
         label: "暗号化",
-        diagramLabel: "暗号化API\n失敗した結果",
+        diagramLabel: "①暗号化\n異常：API失敗",
         kind: "system",
         description:
           "暗号化APIが失敗を返す条件を確認しました。正常な保存処理を大きく変えるのではなく、失敗した結果を保存や後続処理へ渡さないことを検討しました。",
@@ -694,7 +694,7 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
       {
         id: "store",
         label: "保存",
-        diagramLabel: "保存失敗\n暗号化失敗と区別",
+        diagramLabel: "②レジストリへ保存\n異常：保存失敗",
         kind: "knowledge",
         description:
           "暗号化済みの値を保存できない場合を確認しました。暗号化処理そのものの失敗と区別し、どこで異常を検出するかを整理しました。",
@@ -702,7 +702,7 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
       {
         id: "read",
         label: "読出し",
-        diagramLabel: "欠落・破損\n読出し失敗",
+        diagramLabel: "③レジストリから読出し\n異常：欠落・破損・読出し失敗",
         kind: "knowledge",
         description:
           "保存値の欠落・破損・読出し失敗を区別しました。保存場所だけで対応を決めず、読み出した値がその後どこで使われるかまで調べました。",
@@ -710,7 +710,7 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
       {
         id: "decrypt",
         label: "復号",
-        diagramLabel: "復号APIの失敗\n後続へ渡さない",
+        diagramLabel: "④復号\n異常：API失敗",
         kind: "system",
         description:
           "復号APIの失敗と、その後の値の扱いを確認しました。正常性を確かめられない場合は、外部処理へ進ませない停止位置を検討しました。",
@@ -718,7 +718,7 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
       {
         id: "use",
         label: "外部処理で利用",
-        diagramLabel: "不正な値の利用\n誤処理や課金",
+        diagramLabel: "⑤外部処理で利用\n異常：誤処理・誤課金のリスク",
         kind: "system",
         description:
           "不正な値が外部連携で使われると、誤った処理や課金へつながるリスクがあります。実際に発生した事故の記録ではなく、変更前に後続への影響を検討したものです。",
@@ -1681,7 +1681,7 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
       "id": "second",
       "label": "第2回PoC：96％",
       "kind": "system",
-      "description": "検索対象制御による改善効果を確認しました。本番効果ではありません。"
+      "description": "検索対象制御による改善効果をPoCで確認しました。"
     },
     {
       "id": "operations",
@@ -1844,7 +1844,7 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
       }
     ],
     "note": "CS部が回答を評価し、問い合わせに適用できない根拠が含まれる問題を確認しました。",
-    "scope": "PoCは自動回答してよい問い合わせへの回答をCS部が評価した結果です。業務効果は別途の試算です。"
+    "scope": "自動回答してよい問い合わせへの回答をCS部が評価した結果です。"
   }
 },
 

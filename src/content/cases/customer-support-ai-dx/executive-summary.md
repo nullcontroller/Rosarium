@@ -31,9 +31,9 @@ order: 1
 
 ## 問い合わせ対応には、資料の検索以外にも判断があった
 
-対象は複合機・プリンタの顧客サポート業務です。CS部の8人が、月1,500件の問い合わせに月400時間を要していました。担当者は製品仕様書、FAQ、障害情報を調べ、必要なら顧客へ追加確認を行っていました。専用の問い合わせ支援システムがある状態からの改修ではなく、新しいQAとRAG管理を設計した事例です。
+対象は複合機・プリンタの顧客サポート業務です。CS部の8人が、月1,500件の問い合わせに月400時間を要していました。担当者は製品仕様書、FAQ、障害情報を調べ、必要なら顧客へ追加確認を行っていました。私は新しいQAチャットとRAG管理基盤を設計しました。
 
-例えば、印刷できないという説明だけでは、どの製品の、どの版数で、どの接続方法を使っているかが分かりません。担当者は状況を確認してから、顧客へ適用できる根拠を選ぶ必要がありました。この例は業務の説明用であり、特定の障害発生を示すものではありません。
+例えば、印刷できないという説明だけでは、どの製品の、どの版数で、どの接続方法を使っているかが分かりません。担当者は状況を確認してから、顧客へ適用できる根拠を選ぶ必要がありました。以下では、この利用場面を例に説明します。
 
 資料に手順があっても、その操作が顧客業務へ与える影響を判断する場合があります。資料を見つけること、正しい条件の情報を選ぶこと、自動回答してよいかを決めることは、それぞれ異なる仕事です。
 
@@ -43,7 +43,7 @@ order: 1
 
 そこで、既存資料を根拠に回答でき、個別の専門判断を必要としない問い合わせを自動化する方針を具体化しました。設定変更の影響判断や、根拠不足で製品担当者へ確認すべき仕事はCS部に残します。自動回答件数を増やすことだけを目標にせず、従来必要だった判断を失わないことを業務要件としました。
 
-<figure class="diagram diagram-static" aria-labelledby="qa-work-division-caption"><a href="/diagrams/support-explanation/work-division-wide-light.svg" aria-label="従来の有人対応と、QA・CSの分担を拡大表示"><img src="/diagrams/support-explanation/work-division-wide-light.svg" width="640" height="320" alt="従来の有人対応と、QA・CSの分担。業務の分担を示す構想の模式図です。自動回答率や本番での達成状況を示すものではありません。" loading="lazy" decoding="async" /></a><figcaption id="qa-work-division-caption"><strong>従来の有人対応と、QA・CSの分担</strong><p>業務の分担を示す構想の模式図です。自動回答率や本番での達成状況を示すものではありません。</p></figcaption></figure>
+<figure class="diagram diagram-static" aria-labelledby="qa-work-division-caption"><a href="/diagrams/support-explanation/work-division-wide-light.svg" aria-label="従来の有人対応と、QA・CSの分担を拡大表示"><img src="/diagrams/support-explanation/work-division-wide-light.svg" width="640" height="320" alt="従来の有人対応と、QA・CSの分担。業務分担の概念図。" loading="lazy" decoding="async" /></a><figcaption id="qa-work-division-caption"><strong>従来の有人対応と、QA・CSの分担</strong><p>業務分担の概念図。</p></figcaption></figure>
 
 ## 私の担当は、業務要件から検証・改善・保守設計まで
 
@@ -51,7 +51,7 @@ order: 1
 
 第1回PoCでは目標を達成できず、検索結果の意味的な近さだけでは回答根拠の適合性を保証できないと分かりました。そこで、対象製品・版数・利用環境を検索条件へ変換するメタデータ設計を行い、第2回PoCで改善効果を確認しました。その後、継続利用のための生成・承認・更新管理を設計しました。
 
-企画部の業務目標、CS部の業務判断、製品担当者の文書確認、著者による分析・設計を区別します。プロジェクト全体を著者一人で担当したという説明ではありません。
+企画部が業務目標を示し、CS部が回答を評価し、製品担当者が文書を確認しました。私は業務分析・要件整理とシステムの設計・検証を担当しました。
 
 ## このBookで確認できること
 

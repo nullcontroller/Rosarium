@@ -63,19 +63,11 @@ source:
 
 そのため、本当に比較すべきなのは、
 
-```text
-人間が書いた文章
-対
-AIが書いた文章
-```
+<figure class="diagram diagram-static"><a href="/diagrams/expression/authorship-comparison-wide-light.svg" aria-label="作成者による区別を拡大表示"><img src="/diagrams/expression/authorship-comparison-wide-light.svg" width="640" height="158" alt="人間が書いた文章とAIが書いた文章の比較。" loading="lazy" decoding="async" /></a><figcaption>作成者による区別</figcaption></figure>
 
 ではなく、
 
-```text
-理解・検証・レビューを経て確定された文章
-対
-誰も十分に確認していない文章
-```
+<figure class="diagram diagram-static"><a href="/diagrams/expression/review-comparison-wide-light.svg" aria-label="理解・検証・レビューによる区別を拡大表示"><img src="/diagrams/expression/review-comparison-wide-light.svg" width="640" height="158" alt="理解・検証・レビューを経て確定された文章と、誰も十分に確認していない文章の比較。" loading="lazy" decoding="async" /></a><figcaption>理解・検証・レビューによる区別</figcaption></figure>
 
 ではないでしょうか。
 

@@ -40,9 +40,7 @@ order: 7
 
 そこで、ユースケース分析として、利用者が実現したいことを起点に、関連する構成要素、処理経路、呼出し関係、条件分岐及び処理結果を確認した。画面上の操作はユースケースを具体的に追うための入口であり、画面操作の調査だけを目的としたものではない。
 
-<div data-case-diagram="legacy-ui-internals"></div>
-
-<figure class="diagram diagram-static" aria-labelledby="analysis-use-case-caption"><a href="/diagrams/legacy-analysis/use-case-wide-light.svg" aria-label="ユースケースに関係する処理経路を追うを拡大表示"><img src="/diagrams/legacy-analysis/use-case-wide-light.svg" width="640" height="320" alt="ユースケースに関係する処理経路を追う。説明用の模式図です。強調した経路はユースケース分析の方法を示し、実システムのクラス名・依存関係・処理経路を再現していません。" loading="lazy" decoding="async" /></a><figcaption id="analysis-use-case-caption"><strong>ユースケースに関係する処理経路を追う</strong><p>説明用の模式図です。強調した経路はユースケース分析の方法を示し、実システムのクラス名・依存関係・処理経路を再現していません。</p></figcaption></figure>
+<figure class="diagram diagram-static" aria-labelledby="analysis-use-case-caption"><a href="/diagrams/legacy-analysis/use-case-wide-light.svg" aria-label="開始から終了まで追い、確認内容を仕様文書へ整理するを拡大表示"><img src="/diagrams/legacy-analysis/use-case-wide-light.svg" width="640" height="320" alt="開始から終了まで追い、確認内容を仕様文書へ整理する。入力条件で処理を実行する説明用ユースケースです。①受付→②条件確認→③実行→④結果表示、条件に不適合なら⑤不備通知で終了します。番号と矢印を追い、下段の同じ番号で仕様書に記録する情報を確認できます。実システムの実装を再現した図ではありません。" loading="lazy" decoding="async" /></a><figcaption id="analysis-use-case-caption"><strong>開始から終了まで追い、確認内容を仕様文書へ整理する</strong><p>入力条件で処理を実行する説明用ユースケースです。①受付→②条件確認→③実行→④結果表示、条件に不適合なら⑤不備通知で終了します。番号と矢印を追い、下段の同じ番号で仕様書に記録する情報を確認できます。実システムの実装を再現した図ではありません。</p></figcaption></figure>
 
 ## 関連する内部処理を追い、コードと実動作を照合する
 

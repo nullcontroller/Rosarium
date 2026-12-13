@@ -22,9 +22,9 @@ order: 4
 
 <a id="summary-利用者に製品分類や専門用語を理解させず自然な言葉と段階的な追加質問で解決へ導く画面と対話の設計を整理するlayer-publicationtitle-06-自己解決と有人対応をつなぐ顧客体験設計kind-casesection-casesstatus-publishedcreated_at-2026-09-28last_updated-2026-11-27entry_points-ai-dxprimarycategory-business-transformationsecondarycategories-tags-ux-ui-natural-language-interface-顧客体験published_at-2026-09-28sourcetype-repositoryurl-httpsgithubcomnullcontrollerrosariumseries-customer-support-ai-dxseries_title-生成ai--ragによる顧客サポートdxorder-6" aria-hidden="true"></a>
 
-顧客が知りたいのは、内部でどの技術を使っているかより、今の問題をどう解決できるかです。QAチャットは問い合わせの条件を確認し、製品情報文書を検索して回答するか、CS部の担当者へ引き継ぎます。以下のシナリオや画面イメージは説明用であり、特定の顧客対応や実画面を再現したものではありません。
+顧客が知りたいのは、内部でどの技術を使っているかより、今の問題をどう解決できるかです。QAチャットは問い合わせの条件を確認し、製品情報文書を検索して回答するか、CS部の担当者へ引き継ぎます。以下では、利用イメージを用いてシステムの振る舞いを説明します。
 
-<figure class="diagram diagram-static" aria-labelledby="qa-chat-scene-caption"><a href="/diagrams/support-explanation/chat-scene-wide-light.svg" aria-label="顧客が普段の言葉で問い合わせを始めるを拡大表示"><img src="/diagrams/support-explanation/chat-scene-wide-light.svg" width="640" height="320" alt="顧客が普段の言葉で問い合わせを始める。説明用の画面イメージです。実際の製品画面・顧客との会話を再現した画像ではありません。" loading="lazy" decoding="async" /></a><figcaption id="qa-chat-scene-caption"><strong>顧客が普段の言葉で問い合わせを始める</strong><p>説明用の画面イメージです。実際の製品画面・顧客との会話を再現した画像ではありません。</p></figcaption></figure>
+<figure class="diagram diagram-static" aria-labelledby="qa-chat-scene-caption"><a href="/diagrams/support-explanation/chat-scene-wide-light.svg" aria-label="顧客が普段の言葉で問い合わせを始めるを拡大表示"><img src="/diagrams/support-explanation/chat-scene-wide-light.svg" width="640" height="320" alt="顧客が普段の言葉で問い合わせを始める。QAチャットの利用イメージ。" loading="lazy" decoding="async" /></a><figcaption id="qa-chat-scene-caption"><strong>顧客が普段の言葉で問い合わせを始める</strong><p>QAチャットの利用イメージ。</p></figcaption></figure>
 
 ## 一つのチャットを、複数の役割で支える
 
@@ -41,13 +41,13 @@ QAチャットは、顧客の入力を受け付け、条件を確認して処理
 
 初期構想では、必要な振る舞いとしてこの役割を定めました。対象条件に合う根拠を確実に選ぶ検索方式は、後のPoCで課題を確認してから見直しています。
 
-<figure class="diagram diagram-static" aria-labelledby="qa-system-roles-caption"><a href="/diagrams/support-explanation/system-roles-wide-light.svg" aria-label="顧客・QA・生成AI・検索・製品文書・CS部の関係を拡大表示"><img src="/diagrams/support-explanation/system-roles-wide-light.svg" width="640" height="320" alt="顧客・QA・生成AI・検索・製品文書・CS部の関係。システムの役割と情報交換を示す模式図です。特定製品や実装配置、実際の接続方式を表していません。" loading="lazy" decoding="async" /></a><figcaption id="qa-system-roles-caption"><strong>顧客・QA・生成AI・検索・製品文書・CS部の関係</strong><p>システムの役割と情報交換を示す模式図です。特定製品や実装配置、実際の接続方式を表していません。</p></figcaption></figure>
+<figure class="diagram diagram-static" aria-labelledby="qa-system-roles-caption"><a href="/diagrams/support-explanation/system-roles-wide-light.svg" aria-label="顧客・QA・生成AI・検索・製品文書・CS部の関係を拡大表示"><img src="/diagrams/support-explanation/system-roles-wide-light.svg" width="640" height="320" alt="顧客・QA・生成AI・検索・製品文書・CS部の関係。システムの役割と情報交換の概念図。" loading="lazy" decoding="async" /></a><figcaption id="qa-system-roles-caption"><strong>顧客・QA・生成AI・検索・製品文書・CS部の関係</strong><p>システムの役割と情報交換の概念図。</p></figcaption></figure>
 
 ## 三つの利用場面で、同じ入口から異なる結果へ進む
 
-以下はシステムの振る舞いを説明するためのシナリオです。実際の顧客との会話、特定の問い合わせ、実画面の再現ではありません。
 
-<figure class="diagram diagram-static" aria-labelledby="qa-three-scenarios-caption"><a href="/diagrams/support-explanation/three-scenarios-wide-light.svg" aria-label="根拠の有無と専門判断の要否で、対応を分けるを拡大表示"><img src="/diagrams/support-explanation/three-scenarios-wide-light.svg" width="640" height="320" alt="根拠の有無と専門判断の要否で、対応を分ける。三つの説明用シナリオの比較です。実際に発生した問い合わせや、各分類の発生件数を示す図ではありません。" loading="lazy" decoding="async" /></a><figcaption id="qa-three-scenarios-caption"><strong>根拠の有無と専門判断の要否で、対応を分ける</strong><p>三つの説明用シナリオの比較です。実際に発生した問い合わせや、各分類の発生件数を示す図ではありません。</p></figcaption></figure>
+
+<figure class="diagram diagram-static" aria-labelledby="qa-three-scenarios-caption"><a href="/diagrams/support-explanation/three-scenarios-wide-light.svg" aria-label="根拠の有無と専門判断の要否で、対応を分けるを拡大表示"><img src="/diagrams/support-explanation/three-scenarios-wide-light.svg" width="640" height="320" alt="根拠の有無と専門判断の要否で、対応を分ける。三つの問い合わせへの対応を比較した利用イメージ。" loading="lazy" decoding="async" /></a><figcaption id="qa-three-scenarios-caption"><strong>根拠の有無と専門判断の要否で、対応を分ける</strong><p>三つの問い合わせへの対応を比較した利用イメージ。</p></figcaption></figure>
 
 ### A：操作方法を自動回答できる場合
 
@@ -81,7 +81,7 @@ CS部には確認済みの条件、検索・調査した範囲、根拠不足の
 
 問い合わせ内容だけでは回答できない場合、対象機種・利用環境・エラー表示などを追加質問します。顧客の回答に応じて次の質問を変え、必要な情報がそろった後に文書検索へ進む方式です。
 
-特定の質問順序や画面部品、会話の保存方式は、公開記事では実装詳細を示しません。
+
 
 <span id="チャットui自体を価値にしない"></span>
 

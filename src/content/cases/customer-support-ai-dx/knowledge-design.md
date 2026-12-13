@@ -111,11 +111,11 @@ order: 10
 | 新規RAG管理基盤 | 原本取込み、節分割、属性候補、確認・承認、検索用データへの反映 | AIの候補をそのまま確定情報にしない |
 | 新規の顧客向けQA | 条件確認、検索対象制御、根拠付き回答、停止と有人引継ぎ | 専門判断が必要な問い合わせをCS部へ渡す |
 
-新しいQA・RAG管理を設計した事例であり、専用の既存問い合わせ支援システムを改修した事例ではありません。原本を管理する仕組みは利用しつつ、検索用の管理を別の責務として具体化しました。
+原本を管理する仕組みを利用しつつ、新しいQAチャットと、検索用データを維持するRAG管理基盤を設計しました。
 
 <div data-case-diagram="support-rag-management"></div>
 
-<figure class="diagram diagram-static" aria-labelledby="qa-management-boundary-caption"><a href="/diagrams/support-explanation/management-boundary-wide-light.svg" aria-label="顧客へ回答するQAと、根拠を維持するRAG管理基盤を拡大表示"><img src="/diagrams/support-explanation/management-boundary-wide-light.svg" width="640" height="320" alt="顧客へ回答するQAと、根拠を維持するRAG管理基盤。改善後の設計上の責務分界を示す模式図です。管理機能は実装済みですが、実運用はしていません。" loading="lazy" decoding="async" /></a><figcaption id="qa-management-boundary-caption"><strong>顧客へ回答するQAと、根拠を維持するRAG管理基盤</strong><p>改善後の設計上の責務分界を示す模式図です。管理機能は実装済みですが、実運用はしていません。</p></figcaption></figure>
+<figure class="diagram diagram-static" aria-labelledby="qa-management-boundary-caption"><a href="/diagrams/support-explanation/management-boundary-wide-light.svg" aria-label="顧客へ回答するQAと、根拠を維持するRAG管理基盤を拡大表示"><img src="/diagrams/support-explanation/management-boundary-wide-light.svg" width="640" height="320" alt="顧客へ回答するQAと、根拠を維持するRAG管理基盤。QAチャットとRAG管理基盤の責務分界。" loading="lazy" decoding="async" /></a><figcaption id="qa-management-boundary-caption"><strong>顧客へ回答するQAと、根拠を維持するRAG管理基盤</strong><p>QAチャットとRAG管理基盤の責務分界。</p></figcaption></figure>
 
 ## 原本を変更せず、節IDで本文と属性を対応付ける
 

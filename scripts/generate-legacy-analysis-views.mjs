@@ -1,57 +1,37 @@
-/** A shared illustrative system model; emphasis changes, component identities and positions do not. */
+/** Shared conceptual structure with explicit function endpoints and an optional use-case trace. */
 import fs from 'node:fs';
 import {wrapFlow} from '../src/lib/flow-layout.mjs';
 const css=fs.readFileSync('src/styles/global.css','utf8'),nativeFile='src/data/editorial-native-diagrams.json',native=JSON.parse(fs.readFileSync(nativeFile,'utf8'));
-const defs=[
- ['black-box','既存システムの分析前の状態','使用中のコードと廃止機能のコードが混在し、構成要素の役割、呼出し関係、現行仕様を十分に把握できていなかった状態。'],
- ['before-after','システム分析によって整理した情報','分析前に把握しにくかった構成要素の役割と呼出し関係を、構造分析とユースケース分析によって仕様情報へ整理した変化。'],
- ['top-down','システム全体から構成要素を分析する','システム全体と主要な構成要素を把握し、クラス、ファイル、関数へ段階的に分析を進める。'],
- ['classes','クラスとファイルの役割を分析する','対象の構成要素について、クラスとファイルの役割、依存関係を確認する。'],
- ['functions','関数と詳細処理を分析する','対象クラスの関数、呼出し条件、入力、処理結果を確認する。'],
- ['use-case','ユースケースに関係する処理を追跡する','構成要素を横断し、一つのユースケースに関係する呼出しと処理経路を確認する。'],
- ['two-views','構造分析とユースケース分析を統合する','構成要素の役割と、ユースケースごとの処理を照合し、現行仕様として整理する。'],
- ['boundary','システム境界と連携の責務を確認する','他システムとの情報の受渡しと、各構成要素が担当する処理の範囲を確認する。'],
- ['specification','分析結果をMarkdownの仕様文書へ整理する','構造、役割、呼出し、条件、処理結果を確認し、人間がコードと実動作を照合して仕様文書へまとめる。'],
- ['change-decision','明文化した仕様を調査と変更判断に利用する','QAチャットで既存方式と実装箇所を確認し、人間がセキュリティ要件、組織のルール、将来影響を踏まえて変更方針を決める。'],
-];
+const defs=[['black-box','分析前：役割と処理が未整理'],['before-after','構造と処理を仕様情報へ整理する'],['top-down','構造分析：システムと構成要素'],['classes','構造分析：クラスと責務'],['functions','構造分析：関数の入力と出力'],['use-case','ユースケース：入力条件で処理を実行する'],['two-views','構造とユースケースを照合する'],['boundary','システム境界と情報の受渡し'],['specification','確認した処理を仕様文書へ整理する'],['change-decision','仕様情報を変更判断に利用する']];
 const variants=[],esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;');
-for(const theme of ['light','dark'])for(const kind of ['wide','narrow'])for(const[key,title,description]of defs){
- const narrow=kind==='narrow',W=narrow?320:640;let H=366,parts=[];
+for(const theme of ['light','dark'])for(const kind of ['wide','narrow'])for(const[key,title]of defs){
+ const narrow=kind==='narrow',W=narrow?320:640;let H=600,parts=[];
  const block=css.match(theme==='dark'?/:root\[data-theme="dark"\]\s*\{([\s\S]*?)\n\}/:/:root\s*\{([\s\S]*?)\n\}/)[1],color=k=>block.match(new RegExp('--'+k+':\\s*([^;]+);'))[1].trim();
  const c={bg:color('surface'),ink:color('ink'),line:color('accent'),soft:color('soft'),muted:color('muted')};
- const rect=(x,y,w,h,focus=false,dashed=false)=>parts.push(`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="5" fill="${focus?c.soft:c.bg}" stroke="${c.line}" stroke-width="${focus?2:1}"${dashed?' stroke-dasharray="4 3"':''}/>`);
- const text=(x,y,t,w,size=14,focus=false,anchor='middle')=>{const lines=Array.isArray(t)?t:wrapFlow(t,Math.max(3,Math.floor(w/size)));parts.push(`<text x="${x}" y="${y}" text-anchor="${anchor}" font-size="${size}" font-weight="${focus?600:400}" fill="${focus?c.ink:c.muted}">${lines.map((s,i)=>`<tspan x="${x}" dy="${i?17:0}">${esc(s)}</tspan>`).join('')}</text>`);};
- const arrow=(d,label,x,y)=>{parts.push(`<path d="${d}" fill="none" stroke="${c.line}" stroke-width="1.4" marker-end="url(#arrow)"/>`);if(label)parts.push(`<text x="${x}" y="${y}" text-anchor="middle" font-size="14" fill="${c.ink}" class="edge-label">${esc(label)}</text>`);};
+ const rect=(x,y,w,h,focus=false,dashed=false,id='')=>parts.push(`<rect${id?` data-element="${id}"`:''} x="${x}" y="${y}" width="${w}" height="${h}" rx="5" fill="${focus?c.soft:c.bg}" stroke="${c.line}" stroke-width="${focus?1.5:1}"${dashed?' stroke-dasharray="4 3"':''}/>`);
+ const text=(x,y,t,w,size=14,focus=false,anchor='middle')=>{const lines=Array.isArray(t)?t:wrapFlow(t,Math.max(3,Math.floor(w/size)));parts.push(`<text x="${x}" y="${y}" text-anchor="${anchor}" font-size="${size}" font-weight="${focus?600:400}" fill="${focus?c.ink:c.muted}">${lines.map((s,i)=>`<tspan x="${x}" dy="${i?18:0}">${esc(s)}</tspan>`).join('')}</text>`);};
+ const arrow=(d,label,x,y,dashed=false,from='',to='')=>{parts.push(`<path${from?` data-from="${from}" data-to="${to}"`:''} d="${d}" fill="none" stroke="${c.line}" stroke-width="1.5"${dashed?' stroke-dasharray="4 3"':''} marker-end="url(#arrow)"/>`);if(label)parts.push(`<text x="${x}" y="${y}" text-anchor="middle" font-size="13" fill="${c.ink}" class="edge-label">${esc(label)}</text>`);};
  const model=(ox,oy,w,mode,heading)=>{
-  const compW=(w-52)/2,classW=(compW-24)/2;const unknown=mode==='unknown',route=['use-case','two-views','known'].includes(mode);
-  text(ox+w/2,oy+24,heading,w-24,16,true);
-  rect(ox+12,oy+36,w-24,246,['top-down','boundary'].includes(mode));text(ox+24,oy+55,'Windows業務アプリ',w-48,14,true,'start');
-  const centers=[];
-  for(let i=0;i<2;i++){
-   const x=ox+20+i*(compW+12),focus=['top-down','boundary'].includes(mode)||i===0&&!unknown;rect(x,oy+76,compW,194,focus,unknown);text(x+compW/2,oy+95,'構成要素'+(i?'B':'A'),compW-12,14,focus);
-   for(let j=0;j<2;j++){
-    const cx=x+8+j*(classW+8),id=(i?'B':'A')+(j+1),selected=!unknown&&(mode==='known'||route||i===0&&j===0&&['classes','functions','specification'].includes(mode));
-    rect(cx,oy+128,classW,132,selected,unknown);text(cx+classW/2,oy+144,['クラス'+id],classW-4,12,selected);text(cx+classW/2,oy+168,unknown?'役割？':({A1:'入力',A2:'表示',B1:'判定',B2:'結果'})[id],classW-8,14,selected);centers.push({id,x:cx+classW/2});
-    for(let k=0;k<2;k++){const yy=oy+178+k*40,f=!unknown&&i===0&&j===0&&mode==='functions';rect(cx+4,yy,classW-8,24,f);text(cx+classW/2,yy+17,'関数'+(k?'b':'a'),classW-12,14,f);}
-   }
-  }
-  if(route){const[a,,b,d]=centers;arrow(`M${a.x} ${oy+128}V${oy+121}H${b.x}V${oy+128}`,'呼出し',ox+w/2,oy+113);arrow(`M${b.x} ${oy+128}V${oy+121}H${d.x}V${oy+128}`,null);}
-  const docFocus=['known','specification','change-decision','two-views'].includes(mode),docW=w-164;
-  rect(ox+12,oy+314,docW,40,docFocus);text(ox+12+docW/2,oy+330,unknown?['既存仕様書','内部処理は不足']:['仕様文書','役割・条件・処理'],docW-12,14,docFocus);
-  rect(ox+w-140,oy+314,128,40,mode==='boundary');text(ox+w-76,oy+338,'他システム',112,14,mode==='boundary');
-  if(docFocus)arrow(`M${ox+w/2} ${oy+282}V${oy+300}H${ox+12+docW/2}V${oy+314}`,'整理',ox+12+docW/2,oy+305);
-  if(mode==='boundary'){arrow(`M${ox+w-76} ${oy+282}V${oy+310}`,'情報の受渡し',ox+w-86,oy+304);}
+  const unknown=mode==='unknown',route=['use-case','two-views','known','specification'].includes(mode),g=(w-72)/2,left=ox+28,right=ox+w/2+8,fw=g-16,L=left+g/2,R=right+g/2;
+  text(ox+w/2,oy+24,heading,w-16,15,true);
+  text(ox+w/2,oy+48,route?'説明用：入力条件で処理を実行する':'役割と包含関係を確認する共通モデル',w-16,12);
+  rect(ox+2,oy+66,w-4,350,false,false,'application');text(ox+w/2,oy+82,'Windows業務アプリ',w-24,12,true);
+  for(const[x,id,label]of[[ox+12,'interaction','操作受付・表示'],[ox+w/2+4,'processing','条件判定・処理']]){rect(x,oy+86,w/2-16,318,mode==='top-down',unknown,id);text(x+(w/2-16)/2,oy+105,unknown?'役割未確認':label,w/2-28,13,true);}
+  const nodes=[['receive',left,120,112,'操作受付','実行を受け付ける',1],['validate',right,120,112,'入力確認','入力条件を確認',2],['display',left,270,122,'結果表示','結果を表示',4],['execute',right,270,122,'処理実行','対象処理を実行',3]];
+  const loc={};
+  for(const[id,x,y,h,role,fn,num]of nodes){const selected=!unknown&&(route||mode==='functions'&&id==='receive'||mode==='classes'&&id==='receive'||['specification','change-decision'].includes(mode));rect(x,oy+y,g,h,selected&&mode!=='functions',unknown,'class-'+id);text(x+g/2,oy+y+20,unknown?'役割未確認':'クラス：'+role,g-8,12,selected);const fy=oy+y+34;rect(x+8,fy,fw,40,selected,unknown,id);text(x+g/2,fy+17,unknown?'内容未確認':route?String.fromCodePoint(0x245f+num)+fn+(id==='display'?'して終了':''):fn,fw-8,w<400?12:14,selected);loc[id]={x:x+8,y:fy,w:fw,h:40,cx:x+g/2,cy:fy+20};if(id==='display'){rect(x+8,oy+352,fw,40,route,unknown,'notify');text(x+g/2,oy+368,unknown?'内容未確認':route?'⑤不備通知で終了':'通知を表示',fw-8,12,route);}}
+  if(route){const a=loc.receive,b=loc.validate,e=loc.execute,d=loc.display;text(ox+28,oy+64,'開始',48,12,true);arrow(`M${ox+6} ${oy+64}V${a.cy}H${a.x}`,null,0,0,false,'user','receive');arrow(`M${a.x+a.w} ${a.cy}H${b.x}`,'入力条件',ox+w/2,oy+146,false,'receive','validate');const track=ox+w-10;arrow(`M${b.x+b.w} ${b.cy}H${track}V${e.cy}H${e.x+e.w}`,'条件に適合',R,oy+252,false,'validate','execute');arrow(`M${e.x} ${e.cy}H${d.x+d.w}`,'処理結果',ox+w/2,oy+296,false,'execute','display');arrow(`M${b.cx} ${b.y+b.h}V${oy+248}H${ox+6}V${oy+368}H${left+8}`,'条件に不適合',L,oy+242,false,'validate','notify');}
+  if(mode==='boundary'){rect(ox+12,oy+462,w-24,44,true,false,'external');text(ox+w/2,oy+489,'連携先システム',w-40,14,true);arrow(`M${R} ${oy+416}V${oy+452}H${ox+w/2}V${oy+462}`,'受渡す情報・条件を確認',ox+w/2,oy+445,false,'application','external');text(ox+w/2,oy+538,'連携がある機能の分析で確認する',w-20,13);return;}
+  if(unknown){text(ox+w/2,oy+460,['既存仕様書だけでは','役割・呼出し・条件を把握できない'],w-24,14);return;}
+  const detailed=['use-case','two-views','known','specification'].includes(mode);rect(ox+12,oy+464,w-24,detailed?124:68,['two-views','specification','change-decision','known'].includes(mode),false,'specification-document');text(ox+w/2,oy+485,'Markdownの仕様文書',w-32,14,true);
+  if(detailed){arrow(`M${ox+w/2} ${oy+416}V${oy+460}`,'コード・実動作と照合',ox+w/2,oy+444,true,'application','specification-document');text(ox+w/2,oy+508,['①開始条件・入力　②実行条件・分岐','③責務・処理順序・例外処理','④⑤終了条件・処理結果・通知'],w-32,12,true);}else{text(ox+w/2,oy+510,'構成要素の役割・依存関係・入出力',w-32,12);arrow(`M${ox+w/2} ${oy+416}V${oy+460}`,'確認した役割を整理',ox+w/2,oy+444,true,'application','specification-document');}
+  if(mode==='change-decision'){rect(ox+12,oy+552,w-24,36,true);text(ox+w/2,oy+576,'根拠を確認し、人間が変更方針を決める',w-40,13,true);arrow(`M${ox+w/2} ${oy+532}V${oy+548}`,null);}
  };
- if(key==='before-after'){
-  H=narrow?744:366;
-  if(narrow){model(0,0,320,'unknown','分析前：役割・処理が未整理');model(0,378,320,'known','分析後：役割・処理を明文化');}
-  else{model(0,0,320,'unknown','分析前');model(320,0,320,'known','分析後');}
- }else{
-  const shortTitle={ 'black-box':'分析前のシステム','top-down':'構造分析：全体と構成要素','classes':'構造分析：クラス・ファイル','functions':'構造分析：関数・詳細処理','use-case':'ユースケース分析','two-views':'構造分析とユースケース分析','boundary':'システム連携の分析','specification':'現行仕様の明文化','change-decision':'仕様情報の活用' }[key];model(0,0,W,key==='black-box'?'unknown':key,shortTitle);
-  if(key==='change-decision'){H=426;rect(12,382,W-24,32,true);text(W/2,404,'人間が根拠を確認し、変更方針を判断する',W-40,14,true);arrow(`M${12+(W-164)/2} 354V366H${W/2}V378`,null);}
- }
- const src=`/diagrams/legacy-analysis/${key}-${kind}-${theme}.svg`;const svg=`<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-labelledby="title desc"><title id="title">${esc(title)}</title><desc id="desc">説明用の模式図。${esc(description)}構成要素の名称、個数、入力・表示等の役割名は分析方法を説明する例。</desc><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="${c.line}"/></marker></defs><style>text{font-family:"Noto Sans JP","Yu Gothic",sans-serif}.edge-label{paint-order:stroke;stroke:${c.bg};stroke-width:4;stroke-linejoin:round}</style><rect width="100%" height="100%" fill="${c.bg}"/>${parts.join('')}</svg>\n`;
- fs.mkdirSync('public/diagrams/legacy-analysis',{recursive:true});fs.writeFileSync('public'+src,svg);variants.push({key,title,description,theme,kind,src,width:W,height:H});
+ if(key==='before-after'){H=narrow?1208:600;if(narrow){model(0,0,320,'unknown','分析前');model(0,608,320,'known','分析後');}else{model(0,0,320,'unknown','分析前');model(320,0,320,'known','分析後');}}
+ else {model(0,0,W,key==='black-box'?'unknown':key,title);if(key==='black-box')H=510;else if(['top-down','classes','functions'].includes(key))H=544;else if(key==='boundary')H=554;}
+ const src=`/diagrams/legacy-analysis/${key}-${kind}-${theme}.svg`,description='説明用の模式図。受付・条件確認・処理実行・結果表示の共通構造。名称、処理内容、条件、不備通知は分析方法を説明する例であり、実システムの実装や業務ユースケースを再現したものではない。';
+ const svg=`<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-labelledby="title desc"><title id="title">${esc(title)}</title><desc id="desc">${description}</desc><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="${c.line}"/></marker></defs><style>text{font-family:"Noto Sans JP","Yu Gothic",sans-serif}.edge-label{paint-order:stroke;stroke:${c.bg};stroke-width:4;stroke-linejoin:round}</style><rect width="100%" height="100%" fill="${c.bg}"/>${parts.join('')}</svg>\n`;
+ fs.writeFileSync('public'+src,svg);variants.push({key,title,description,theme,kind,src,width:W,height:H});
 }
 for(const[key]of defs){const e=(k,t)=>variants.find(v=>v.key===key&&v.kind===k&&v.theme===t),n=e('narrow','light'),w=e('wide','light');native[w.src]={src:n.src,width:n.width,height:n.height,wideSrc:w.src,wideWidth:w.width,wideHeight:w.height,darkWideSrc:e('wide','dark').src,darkSrc:e('narrow','dark').src};}
-fs.writeFileSync(nativeFile,JSON.stringify(native,null,2)+'\n');fs.writeFileSync('migration/legacy-analysis-visuals.json',JSON.stringify({purpose:'One shared illustrative model, with chapter-specific focus and fixed component positions.',variants},null,2)+'\n');console.log('Generated '+variants.length+' common-model variants.');
+fs.writeFileSync(nativeFile,JSON.stringify(native,null,2)+'\n');fs.writeFileSync('migration/legacy-analysis-visuals.json',JSON.stringify({purpose:'Shared role-based structure. Numbered function-level use-case trace, explicit branch and end points, and numbered specification mapping.',variants},null,2)+'\n');console.log('Generated '+variants.length+' role-based common-model variants.');

@@ -35,7 +35,7 @@ order: 8
 
 <a id="summary-文書と節の適用条件を管理し生成aiのメタデータ候補を担当者がレビュー修正承認する方式を設計検索対象の適格性と回答許可を分けますlayer-publicationtitle-09-メタデータ管理方式の設計kind-casesection-casesstatus-publishedcreated_at-2026-09-28last_updated-2026-11-25entry_points-ai-dxprimarycategory-business-transformationsecondarycategories-system-transformationtags-fail-safe-hitl-責任境界-ai-governancepublished_at-2026-09-28sourcetype-repositoryurl-httpsgithubcomnullcontrollerrosariumseries-customer-support-ai-dxseries_title-生成ai--ragによる顧客サポートdxorder-9" aria-hidden="true"></a>
 
-<figure class="diagram diagram-static" aria-labelledby="qa-retrieval-change-caption"><a href="/diagrams/support-explanation/retrieval-change-wide-light.svg" aria-label="初期の意味検索と、対象条件を扱う改善方式の違いを拡大表示"><img src="/diagrams/support-explanation/retrieval-change-wide-light.svg" width="640" height="320" alt="初期の意味検索と、対象条件を扱う改善方式の違い。第1回PoCの後に、製品・版数・利用環境による検索対象制御を追加した関係を示します。メタデータが最初から完成していたという意味ではありません。" loading="lazy" decoding="async" /></a><figcaption id="qa-retrieval-change-caption"><strong>初期の意味検索と、対象条件を扱う改善方式の違い</strong><p>第1回PoCの後に、製品・版数・利用環境による検索対象制御を追加した関係を示します。メタデータが最初から完成していたという意味ではありません。</p></figcaption></figure>
+<figure class="diagram diagram-static" aria-labelledby="qa-retrieval-change-caption"><a href="/diagrams/support-explanation/retrieval-change-wide-light.svg" aria-label="初期の意味検索と、対象条件を扱う改善方式の違いを拡大表示"><img src="/diagrams/support-explanation/retrieval-change-wide-light.svg" width="640" height="320" alt="初期の意味検索と、対象条件を扱う改善方式の違い。第1回PoCの方式と、検索対象制御を加えた改善方式の比較。" loading="lazy" decoding="async" /></a><figcaption id="qa-retrieval-change-caption"><strong>初期の意味検索と、対象条件を扱う改善方式の違い</strong><p>第1回PoCの方式と、検索対象制御を加えた改善方式の比較。</p></figcaption></figure>
 
 ## 文書全体の情報と、節ごとの適用条件を分ける
 

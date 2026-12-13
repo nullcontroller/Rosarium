@@ -1,405 +1,405 @@
 {
-  "purpose": "One shared illustrative model, with chapter-specific focus and fixed component positions.",
+  "purpose": "Shared role-based structure. Numbered function-level use-case trace, explicit branch and end points, and numbered specification mapping.",
   "variants": [
     {
       "key": "black-box",
-      "title": "既存システムの分析前の状態",
-      "description": "使用中のコードと廃止機能のコードが混在し、構成要素の役割、呼出し関係、現行仕様を十分に把握できていなかった状態。",
+      "title": "分析前：役割と処理が未整理",
+      "description": "説明用の模式図。受付・条件確認・処理実行・結果表示の共通構造。名称、処理内容、条件、不備通知は分析方法を説明する例であり、実システムの実装や業務ユースケースを再現したものではない。",
       "theme": "light",
       "kind": "wide",
       "src": "/diagrams/legacy-analysis/black-box-wide-light.svg",
       "width": 640,
-      "height": 366
+      "height": 510
     },
     {
       "key": "before-after",
-      "title": "システム分析によって整理した情報",
-      "description": "分析前に把握しにくかった構成要素の役割と呼出し関係を、構造分析とユースケース分析によって仕様情報へ整理した変化。",
+      "title": "構造と処理を仕様情報へ整理する",
+      "description": "説明用の模式図。受付・条件確認・処理実行・結果表示の共通構造。名称、処理内容、条件、不備通知は分析方法を説明する例であり、実システムの実装や業務ユースケースを再現したものではない。",
       "theme": "light",
       "kind": "wide",
       "src": "/diagrams/legacy-analysis/before-after-wide-light.svg",
       "width": 640,
-      "height": 366
+      "height": 600
     },
     {
       "key": "top-down",
-      "title": "システム全体から構成要素を分析する",
-      "description": "システム全体と主要な構成要素を把握し、クラス、ファイル、関数へ段階的に分析を進める。",
+      "title": "構造分析：システムと構成要素",
+      "description": "説明用の模式図。受付・条件確認・処理実行・結果表示の共通構造。名称、処理内容、条件、不備通知は分析方法を説明する例であり、実システムの実装や業務ユースケースを再現したものではない。",
       "theme": "light",
       "kind": "wide",
       "src": "/diagrams/legacy-analysis/top-down-wide-light.svg",
       "width": 640,
-      "height": 366
+      "height": 544
     },
     {
       "key": "classes",
-      "title": "クラスとファイルの役割を分析する",
-      "description": "対象の構成要素について、クラスとファイルの役割、依存関係を確認する。",
+      "title": "構造分析：クラスと責務",
+      "description": "説明用の模式図。受付・条件確認・処理実行・結果表示の共通構造。名称、処理内容、条件、不備通知は分析方法を説明する例であり、実システムの実装や業務ユースケースを再現したものではない。",
       "theme": "light",
       "kind": "wide",
       "src": "/diagrams/legacy-analysis/classes-wide-light.svg",
       "width": 640,
-      "height": 366
+      "height": 544
     },
     {
       "key": "functions",
-      "title": "関数と詳細処理を分析する",
-      "description": "対象クラスの関数、呼出し条件、入力、処理結果を確認する。",
+      "title": "構造分析：関数の入力と出力",
+      "description": "説明用の模式図。受付・条件確認・処理実行・結果表示の共通構造。名称、処理内容、条件、不備通知は分析方法を説明する例であり、実システムの実装や業務ユースケースを再現したものではない。",
       "theme": "light",
       "kind": "wide",
       "src": "/diagrams/legacy-analysis/functions-wide-light.svg",
       "width": 640,
-      "height": 366
+      "height": 544
     },
     {
       "key": "use-case",
-      "title": "ユースケースに関係する処理を追跡する",
-      "description": "構成要素を横断し、一つのユースケースに関係する呼出しと処理経路を確認する。",
+      "title": "ユースケース：入力条件で処理を実行する",
+      "description": "説明用の模式図。受付・条件確認・処理実行・結果表示の共通構造。名称、処理内容、条件、不備通知は分析方法を説明する例であり、実システムの実装や業務ユースケースを再現したものではない。",
       "theme": "light",
       "kind": "wide",
       "src": "/diagrams/legacy-analysis/use-case-wide-light.svg",
       "width": 640,
-      "height": 366
+      "height": 600
     },
     {
       "key": "two-views",
-      "title": "構造分析とユースケース分析を統合する",
-      "description": "構成要素の役割と、ユースケースごとの処理を照合し、現行仕様として整理する。",
+      "title": "構造とユースケースを照合する",
+      "description": "説明用の模式図。受付・条件確認・処理実行・結果表示の共通構造。名称、処理内容、条件、不備通知は分析方法を説明する例であり、実システムの実装や業務ユースケースを再現したものではない。",
       "theme": "light",
       "kind": "wide",
       "src": "/diagrams/legacy-analysis/two-views-wide-light.svg",
       "width": 640,
-      "height": 366
+      "height": 600
     },
     {
       "key": "boundary",
-      "title": "システム境界と連携の責務を確認する",
-      "description": "他システムとの情報の受渡しと、各構成要素が担当する処理の範囲を確認する。",
+      "title": "システム境界と情報の受渡し",
+      "description": "説明用の模式図。受付・条件確認・処理実行・結果表示の共通構造。名称、処理内容、条件、不備通知は分析方法を説明する例であり、実システムの実装や業務ユースケースを再現したものではない。",
       "theme": "light",
       "kind": "wide",
       "src": "/diagrams/legacy-analysis/boundary-wide-light.svg",
       "width": 640,
-      "height": 366
+      "height": 554
     },
     {
       "key": "specification",
-      "title": "分析結果をMarkdownの仕様文書へ整理する",
-      "description": "構造、役割、呼出し、条件、処理結果を確認し、人間がコードと実動作を照合して仕様文書へまとめる。",
+      "title": "確認した処理を仕様文書へ整理する",
+      "description": "説明用の模式図。受付・条件確認・処理実行・結果表示の共通構造。名称、処理内容、条件、不備通知は分析方法を説明する例であり、実システムの実装や業務ユースケースを再現したものではない。",
       "theme": "light",
       "kind": "wide",
       "src": "/diagrams/legacy-analysis/specification-wide-light.svg",
       "width": 640,
-      "height": 366
+      "height": 600
     },
     {
       "key": "change-decision",
-      "title": "明文化した仕様を調査と変更判断に利用する",
-      "description": "QAチャットで既存方式と実装箇所を確認し、人間がセキュリティ要件、組織のルール、将来影響を踏まえて変更方針を決める。",
+      "title": "仕様情報を変更判断に利用する",
+      "description": "説明用の模式図。受付・条件確認・処理実行・結果表示の共通構造。名称、処理内容、条件、不備通知は分析方法を説明する例であり、実システムの実装や業務ユースケースを再現したものではない。",
       "theme": "light",
       "kind": "wide",
       "src": "/diagrams/legacy-analysis/change-decision-wide-light.svg",
       "width": 640,
-      "height": 426
+      "height": 600
     },
     {
       "key": "black-box",
-      "title": "既存システムの分析前の状態",
-      "description": "使用中のコードと廃止機能のコードが混在し、構成要素の役割、呼出し関係、現行仕様を十分に把握できていなかった状態。",
+      "title": "分析前：役割と処理が未整理",
+      "description": "説明用の模式図。受付・条件確認・処理実行・結果表示の共通構造。名称、処理内容、条件、不備通知は分析方法を説明する例であり、実システムの実装や業務ユースケースを再現したものではない。",
       "theme": "light",
       "kind": "narrow",
       "src": "/diagrams/legacy-analysis/black-box-narrow-light.svg",
       "width": 320,
-      "height": 366
+      "height": 510
     },
     {
       "key": "before-after",
-      "title": "システム分析によって整理した情報",
-      "description": "分析前に把握しにくかった構成要素の役割と呼出し関係を、構造分析とユースケース分析によって仕様情報へ整理した変化。",
+      "title": "構造と処理を仕様情報へ整理する",
+      "description": "説明用の模式図。受付・条件確認・処理実行・結果表示の共通構造。名称、処理内容、条件、不備通知は分析方法を説明する例であり、実システムの実装や業務ユースケースを再現したものではない。",
       "theme": "light",
       "kind": "narrow",
       "src": "/diagrams/legacy-analysis/before-after-narrow-light.svg",
       "width": 320,
-      "height": 744
+      "height": 1208
     },
     {
       "key": "top-down",
-      "title": "システム全体から構成要素を分析する",
-      "description": "システム全体と主要な構成要素を把握し、クラス、ファイル、関数へ段階的に分析を進める。",
+      "title": "構造分析：システムと構成要素",
+      "description": "説明用の模式図。受付・条件確認・処理実行・結果表示の共通構造。名称、処理内容、条件、不備通知は分析方法を説明する例であり、実システムの実装や業務ユースケースを再現したものではない。",
       "theme": "light",
       "kind": "narrow",
       "src": "/diagrams/legacy-analysis/top-down-narrow-light.svg",
       "width": 320,
-      "height": 366
+      "height": 544
     },
     {
       "key": "classes",
-      "title": "クラスとファイルの役割を分析する",
-      "description": "対象の構成要素について、クラスとファイルの役割、依存関係を確認する。",
+      "title": "構造分析：クラスと責務",
+      "description": "説明用の模式図。受付・条件確認・処理実行・結果表示の共通構造。名称、処理内容、条件、不備通知は分析方法を説明する例であり、実システムの実装や業務ユースケースを再現したものではない。",
       "theme": "light",
       "kind": "narrow",
       "src": "/diagrams/legacy-analysis/classes-narrow-light.svg",
       "width": 320,
-      "height": 366
+      "height": 544
     },
     {
       "key": "functions",
-      "title": "関数と詳細処理を分析する",
-      "description": "対象クラスの関数、呼出し条件、入力、処理結果を確認する。",
+      "title": "構造分析：関数の入力と出力",
+      "description": "説明用の模式図。受付・条件確認・処理実行・結果表示の共通構造。名称、処理内容、条件、不備通知は分析方法を説明する例であり、実システムの実装や業務ユースケースを再現したものではない。",
       "theme": "light",
       "kind": "narrow",
       "src": "/diagrams/legacy-analysis/functions-narrow-light.svg",
       "width": 320,
-      "height": 366
+      "height": 544
     },
     {
       "key": "use-case",
-      "title": "ユースケースに関係する処理を追跡する",
-      "description": "構成要素を横断し、一つのユースケースに関係する呼出しと処理経路を確認する。",
+      "title": "ユースケース：入力条件で処理を実行する",
+      "description": "説明用の模式図。受付・条件確認・処理実行・結果表示の共通構造。名称、処理内容、条件、不備通知は分析方法を説明する例であり、実システムの実装や業務ユースケースを再現したものではない。",
       "theme": "light",
       "kind": "narrow",
       "src": "/diagrams/legacy-analysis/use-case-narrow-light.svg",
       "width": 320,
-      "height": 366
+      "height": 600
     },
     {
       "key": "two-views",
-      "title": "構造分析とユースケース分析を統合する",
-      "description": "構成要素の役割と、ユースケースごとの処理を照合し、現行仕様として整理する。",
+      "title": "構造とユースケースを照合する",
+      "description": "説明用の模式図。受付・条件確認・処理実行・結果表示の共通構造。名称、処理内容、条件、不備通知は分析方法を説明する例であり、実システムの実装や業務ユースケースを再現したものではない。",
       "theme": "light",
       "kind": "narrow",
       "src": "/diagrams/legacy-analysis/two-views-narrow-light.svg",
       "width": 320,
-      "height": 366
+      "height": 600
     },
     {
       "key": "boundary",
-      "title": "システム境界と連携の責務を確認する",
-      "description": "他システムとの情報の受渡しと、各構成要素が担当する処理の範囲を確認する。",
+      "title": "システム境界と情報の受渡し",
+      "description": "説明用の模式図。受付・条件確認・処理実行・結果表示の共通構造。名称、処理内容、条件、不備通知は分析方法を説明する例であり、実システムの実装や業務ユースケースを再現したものではない。",
       "theme": "light",
       "kind": "narrow",
       "src": "/diagrams/legacy-analysis/boundary-narrow-light.svg",
       "width": 320,
-      "height": 366
+      "height": 554
     },
     {
       "key": "specification",
-      "title": "分析結果をMarkdownの仕様文書へ整理する",
-      "description": "構造、役割、呼出し、条件、処理結果を確認し、人間がコードと実動作を照合して仕様文書へまとめる。",
+      "title": "確認した処理を仕様文書へ整理する",
+      "description": "説明用の模式図。受付・条件確認・処理実行・結果表示の共通構造。名称、処理内容、条件、不備通知は分析方法を説明する例であり、実システムの実装や業務ユースケースを再現したものではない。",
       "theme": "light",
       "kind": "narrow",
       "src": "/diagrams/legacy-analysis/specification-narrow-light.svg",
       "width": 320,
-      "height": 366
+      "height": 600
     },
     {
       "key": "change-decision",
-      "title": "明文化した仕様を調査と変更判断に利用する",
-      "description": "QAチャットで既存方式と実装箇所を確認し、人間がセキュリティ要件、組織のルール、将来影響を踏まえて変更方針を決める。",
+      "title": "仕様情報を変更判断に利用する",
+      "description": "説明用の模式図。受付・条件確認・処理実行・結果表示の共通構造。名称、処理内容、条件、不備通知は分析方法を説明する例であり、実システムの実装や業務ユースケースを再現したものではない。",
       "theme": "light",
       "kind": "narrow",
       "src": "/diagrams/legacy-analysis/change-decision-narrow-light.svg",
       "width": 320,
-      "height": 426
+      "height": 600
     },
     {
       "key": "black-box",
-      "title": "既存システムの分析前の状態",
-      "description": "使用中のコードと廃止機能のコードが混在し、構成要素の役割、呼出し関係、現行仕様を十分に把握できていなかった状態。",
+      "title": "分析前：役割と処理が未整理",
+      "description": "説明用の模式図。受付・条件確認・処理実行・結果表示の共通構造。名称、処理内容、条件、不備通知は分析方法を説明する例であり、実システムの実装や業務ユースケースを再現したものではない。",
       "theme": "dark",
       "kind": "wide",
       "src": "/diagrams/legacy-analysis/black-box-wide-dark.svg",
       "width": 640,
-      "height": 366
+      "height": 510
     },
     {
       "key": "before-after",
-      "title": "システム分析によって整理した情報",
-      "description": "分析前に把握しにくかった構成要素の役割と呼出し関係を、構造分析とユースケース分析によって仕様情報へ整理した変化。",
+      "title": "構造と処理を仕様情報へ整理する",
+      "description": "説明用の模式図。受付・条件確認・処理実行・結果表示の共通構造。名称、処理内容、条件、不備通知は分析方法を説明する例であり、実システムの実装や業務ユースケースを再現したものではない。",
       "theme": "dark",
       "kind": "wide",
       "src": "/diagrams/legacy-analysis/before-after-wide-dark.svg",
       "width": 640,
-      "height": 366
+      "height": 600
     },
     {
       "key": "top-down",
-      "title": "システム全体から構成要素を分析する",
-      "description": "システム全体と主要な構成要素を把握し、クラス、ファイル、関数へ段階的に分析を進める。",
+      "title": "構造分析：システムと構成要素",
+      "description": "説明用の模式図。受付・条件確認・処理実行・結果表示の共通構造。名称、処理内容、条件、不備通知は分析方法を説明する例であり、実システムの実装や業務ユースケースを再現したものではない。",
       "theme": "dark",
       "kind": "wide",
       "src": "/diagrams/legacy-analysis/top-down-wide-dark.svg",
       "width": 640,
-      "height": 366
+      "height": 544
     },
     {
       "key": "classes",
-      "title": "クラスとファイルの役割を分析する",
-      "description": "対象の構成要素について、クラスとファイルの役割、依存関係を確認する。",
+      "title": "構造分析：クラスと責務",
+      "description": "説明用の模式図。受付・条件確認・処理実行・結果表示の共通構造。名称、処理内容、条件、不備通知は分析方法を説明する例であり、実システムの実装や業務ユースケースを再現したものではない。",
       "theme": "dark",
       "kind": "wide",
       "src": "/diagrams/legacy-analysis/classes-wide-dark.svg",
       "width": 640,
-      "height": 366
+      "height": 544
     },
     {
       "key": "functions",
-      "title": "関数と詳細処理を分析する",
-      "description": "対象クラスの関数、呼出し条件、入力、処理結果を確認する。",
+      "title": "構造分析：関数の入力と出力",
+      "description": "説明用の模式図。受付・条件確認・処理実行・結果表示の共通構造。名称、処理内容、条件、不備通知は分析方法を説明する例であり、実システムの実装や業務ユースケースを再現したものではない。",
       "theme": "dark",
       "kind": "wide",
       "src": "/diagrams/legacy-analysis/functions-wide-dark.svg",
       "width": 640,
-      "height": 366
+      "height": 544
     },
     {
       "key": "use-case",
-      "title": "ユースケースに関係する処理を追跡する",
-      "description": "構成要素を横断し、一つのユースケースに関係する呼出しと処理経路を確認する。",
+      "title": "ユースケース：入力条件で処理を実行する",
+      "description": "説明用の模式図。受付・条件確認・処理実行・結果表示の共通構造。名称、処理内容、条件、不備通知は分析方法を説明する例であり、実システムの実装や業務ユースケースを再現したものではない。",
       "theme": "dark",
       "kind": "wide",
       "src": "/diagrams/legacy-analysis/use-case-wide-dark.svg",
       "width": 640,
-      "height": 366
+      "height": 600
     },
     {
       "key": "two-views",
-      "title": "構造分析とユースケース分析を統合する",
-      "description": "構成要素の役割と、ユースケースごとの処理を照合し、現行仕様として整理する。",
+      "title": "構造とユースケースを照合する",
+      "description": "説明用の模式図。受付・条件確認・処理実行・結果表示の共通構造。名称、処理内容、条件、不備通知は分析方法を説明する例であり、実システムの実装や業務ユースケースを再現したものではない。",
       "theme": "dark",
       "kind": "wide",
       "src": "/diagrams/legacy-analysis/two-views-wide-dark.svg",
       "width": 640,
-      "height": 366
+      "height": 600
     },
     {
       "key": "boundary",
-      "title": "システム境界と連携の責務を確認する",
-      "description": "他システムとの情報の受渡しと、各構成要素が担当する処理の範囲を確認する。",
+      "title": "システム境界と情報の受渡し",
+      "description": "説明用の模式図。受付・条件確認・処理実行・結果表示の共通構造。名称、処理内容、条件、不備通知は分析方法を説明する例であり、実システムの実装や業務ユースケースを再現したものではない。",
       "theme": "dark",
       "kind": "wide",
       "src": "/diagrams/legacy-analysis/boundary-wide-dark.svg",
       "width": 640,
-      "height": 366
+      "height": 554
     },
     {
       "key": "specification",
-      "title": "分析結果をMarkdownの仕様文書へ整理する",
-      "description": "構造、役割、呼出し、条件、処理結果を確認し、人間がコードと実動作を照合して仕様文書へまとめる。",
+      "title": "確認した処理を仕様文書へ整理する",
+      "description": "説明用の模式図。受付・条件確認・処理実行・結果表示の共通構造。名称、処理内容、条件、不備通知は分析方法を説明する例であり、実システムの実装や業務ユースケースを再現したものではない。",
       "theme": "dark",
       "kind": "wide",
       "src": "/diagrams/legacy-analysis/specification-wide-dark.svg",
       "width": 640,
-      "height": 366
+      "height": 600
     },
     {
       "key": "change-decision",
-      "title": "明文化した仕様を調査と変更判断に利用する",
-      "description": "QAチャットで既存方式と実装箇所を確認し、人間がセキュリティ要件、組織のルール、将来影響を踏まえて変更方針を決める。",
+      "title": "仕様情報を変更判断に利用する",
+      "description": "説明用の模式図。受付・条件確認・処理実行・結果表示の共通構造。名称、処理内容、条件、不備通知は分析方法を説明する例であり、実システムの実装や業務ユースケースを再現したものではない。",
       "theme": "dark",
       "kind": "wide",
       "src": "/diagrams/legacy-analysis/change-decision-wide-dark.svg",
       "width": 640,
-      "height": 426
+      "height": 600
     },
     {
       "key": "black-box",
-      "title": "既存システムの分析前の状態",
-      "description": "使用中のコードと廃止機能のコードが混在し、構成要素の役割、呼出し関係、現行仕様を十分に把握できていなかった状態。",
+      "title": "分析前：役割と処理が未整理",
+      "description": "説明用の模式図。受付・条件確認・処理実行・結果表示の共通構造。名称、処理内容、条件、不備通知は分析方法を説明する例であり、実システムの実装や業務ユースケースを再現したものではない。",
       "theme": "dark",
       "kind": "narrow",
       "src": "/diagrams/legacy-analysis/black-box-narrow-dark.svg",
       "width": 320,
-      "height": 366
+      "height": 510
     },
     {
       "key": "before-after",
-      "title": "システム分析によって整理した情報",
-      "description": "分析前に把握しにくかった構成要素の役割と呼出し関係を、構造分析とユースケース分析によって仕様情報へ整理した変化。",
+      "title": "構造と処理を仕様情報へ整理する",
+      "description": "説明用の模式図。受付・条件確認・処理実行・結果表示の共通構造。名称、処理内容、条件、不備通知は分析方法を説明する例であり、実システムの実装や業務ユースケースを再現したものではない。",
       "theme": "dark",
       "kind": "narrow",
       "src": "/diagrams/legacy-analysis/before-after-narrow-dark.svg",
       "width": 320,
-      "height": 744
+      "height": 1208
     },
     {
       "key": "top-down",
-      "title": "システム全体から構成要素を分析する",
-      "description": "システム全体と主要な構成要素を把握し、クラス、ファイル、関数へ段階的に分析を進める。",
+      "title": "構造分析：システムと構成要素",
+      "description": "説明用の模式図。受付・条件確認・処理実行・結果表示の共通構造。名称、処理内容、条件、不備通知は分析方法を説明する例であり、実システムの実装や業務ユースケースを再現したものではない。",
       "theme": "dark",
       "kind": "narrow",
       "src": "/diagrams/legacy-analysis/top-down-narrow-dark.svg",
       "width": 320,
-      "height": 366
+      "height": 544
     },
     {
       "key": "classes",
-      "title": "クラスとファイルの役割を分析する",
-      "description": "対象の構成要素について、クラスとファイルの役割、依存関係を確認する。",
+      "title": "構造分析：クラスと責務",
+      "description": "説明用の模式図。受付・条件確認・処理実行・結果表示の共通構造。名称、処理内容、条件、不備通知は分析方法を説明する例であり、実システムの実装や業務ユースケースを再現したものではない。",
       "theme": "dark",
       "kind": "narrow",
       "src": "/diagrams/legacy-analysis/classes-narrow-dark.svg",
       "width": 320,
-      "height": 366
+      "height": 544
     },
     {
       "key": "functions",
-      "title": "関数と詳細処理を分析する",
-      "description": "対象クラスの関数、呼出し条件、入力、処理結果を確認する。",
+      "title": "構造分析：関数の入力と出力",
+      "description": "説明用の模式図。受付・条件確認・処理実行・結果表示の共通構造。名称、処理内容、条件、不備通知は分析方法を説明する例であり、実システムの実装や業務ユースケースを再現したものではない。",
       "theme": "dark",
       "kind": "narrow",
       "src": "/diagrams/legacy-analysis/functions-narrow-dark.svg",
       "width": 320,
-      "height": 366
+      "height": 544
     },
     {
       "key": "use-case",
-      "title": "ユースケースに関係する処理を追跡する",
-      "description": "構成要素を横断し、一つのユースケースに関係する呼出しと処理経路を確認する。",
+      "title": "ユースケース：入力条件で処理を実行する",
+      "description": "説明用の模式図。受付・条件確認・処理実行・結果表示の共通構造。名称、処理内容、条件、不備通知は分析方法を説明する例であり、実システムの実装や業務ユースケースを再現したものではない。",
       "theme": "dark",
       "kind": "narrow",
       "src": "/diagrams/legacy-analysis/use-case-narrow-dark.svg",
       "width": 320,
-      "height": 366
+      "height": 600
     },
     {
       "key": "two-views",
-      "title": "構造分析とユースケース分析を統合する",
-      "description": "構成要素の役割と、ユースケースごとの処理を照合し、現行仕様として整理する。",
+      "title": "構造とユースケースを照合する",
+      "description": "説明用の模式図。受付・条件確認・処理実行・結果表示の共通構造。名称、処理内容、条件、不備通知は分析方法を説明する例であり、実システムの実装や業務ユースケースを再現したものではない。",
       "theme": "dark",
       "kind": "narrow",
       "src": "/diagrams/legacy-analysis/two-views-narrow-dark.svg",
       "width": 320,
-      "height": 366
+      "height": 600
     },
     {
       "key": "boundary",
-      "title": "システム境界と連携の責務を確認する",
-      "description": "他システムとの情報の受渡しと、各構成要素が担当する処理の範囲を確認する。",
+      "title": "システム境界と情報の受渡し",
+      "description": "説明用の模式図。受付・条件確認・処理実行・結果表示の共通構造。名称、処理内容、条件、不備通知は分析方法を説明する例であり、実システムの実装や業務ユースケースを再現したものではない。",
       "theme": "dark",
       "kind": "narrow",
       "src": "/diagrams/legacy-analysis/boundary-narrow-dark.svg",
       "width": 320,
-      "height": 366
+      "height": 554
     },
     {
       "key": "specification",
-      "title": "分析結果をMarkdownの仕様文書へ整理する",
-      "description": "構造、役割、呼出し、条件、処理結果を確認し、人間がコードと実動作を照合して仕様文書へまとめる。",
+      "title": "確認した処理を仕様文書へ整理する",
+      "description": "説明用の模式図。受付・条件確認・処理実行・結果表示の共通構造。名称、処理内容、条件、不備通知は分析方法を説明する例であり、実システムの実装や業務ユースケースを再現したものではない。",
       "theme": "dark",
       "kind": "narrow",
       "src": "/diagrams/legacy-analysis/specification-narrow-dark.svg",
       "width": 320,
-      "height": 366
+      "height": 600
     },
     {
       "key": "change-decision",
-      "title": "明文化した仕様を調査と変更判断に利用する",
-      "description": "QAチャットで既存方式と実装箇所を確認し、人間がセキュリティ要件、組織のルール、将来影響を踏まえて変更方針を決める。",
+      "title": "仕様情報を変更判断に利用する",
+      "description": "説明用の模式図。受付・条件確認・処理実行・結果表示の共通構造。名称、処理内容、条件、不備通知は分析方法を説明する例であり、実システムの実装や業務ユースケースを再現したものではない。",
       "theme": "dark",
       "kind": "narrow",
       "src": "/diagrams/legacy-analysis/change-decision-narrow-dark.svg",
       "width": 320,
-      "height": 426
+      "height": 600
     }
   ]
 }

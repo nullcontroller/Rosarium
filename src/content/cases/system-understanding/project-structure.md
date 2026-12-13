@@ -46,13 +46,7 @@ order: 3
 
 構造情報をGPTへ渡し、ディレクトリ名や命名規則から役割の仮説を出させた。例えば、次のような構成なら、層ごとの分担を調べる起点になる。
 
-```text
-src/
-api/
-service/
-repository/
-config/
-```
+<figure class="diagram diagram-static"><a href="/diagrams/expression/directory-names-wide-light.svg" aria-label="ディレクトリ名の構成例を拡大表示"><img src="/diagrams/expression/directory-names-wide-light.svg" width="640" height="158" alt="src、api、service、repository、configという名称を手掛かりにコードを調べる。名称から実際の責務や包含関係を確定しない。" loading="lazy" decoding="async" /></a><figcaption>ディレクトリ名の構成例</figcaption></figure>
 
 これは構成例であり、名前だけで実際の設計を確定できるわけではない。controller、service、repositoryという名称があっても、その責務は実コードで確認する必要がある。
 

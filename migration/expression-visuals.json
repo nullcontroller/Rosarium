@@ -1,0 +1,112 @@
+{
+  "variants": [
+    {
+      "key": "directory-names",
+      "kind": "wide",
+      "theme": "light",
+      "src": "/diagrams/expression/directory-names-wide-light.svg",
+      "width": 640,
+      "height": 146,
+      "title": "ディレクトリ名から役割の仮説を立てる"
+    },
+    {
+      "key": "directory-names",
+      "kind": "wide",
+      "theme": "dark",
+      "src": "/diagrams/expression/directory-names-wide-dark.svg",
+      "width": 640,
+      "height": 146,
+      "title": "ディレクトリ名から役割の仮説を立てる"
+    },
+    {
+      "key": "directory-names",
+      "kind": "narrow",
+      "theme": "light",
+      "src": "/diagrams/expression/directory-names-narrow-light.svg",
+      "width": 320,
+      "height": 244,
+      "title": "ディレクトリ名から役割の仮説を立てる"
+    },
+    {
+      "key": "directory-names",
+      "kind": "narrow",
+      "theme": "dark",
+      "src": "/diagrams/expression/directory-names-narrow-dark.svg",
+      "width": 320,
+      "height": 244,
+      "title": "ディレクトリ名から役割の仮説を立てる"
+    },
+    {
+      "key": "authorship-comparison",
+      "kind": "wide",
+      "theme": "light",
+      "src": "/diagrams/expression/authorship-comparison-wide-light.svg",
+      "width": 640,
+      "height": 158,
+      "title": "作成者の違い"
+    },
+    {
+      "key": "authorship-comparison",
+      "kind": "wide",
+      "theme": "dark",
+      "src": "/diagrams/expression/authorship-comparison-wide-dark.svg",
+      "width": 640,
+      "height": 158,
+      "title": "作成者の違い"
+    },
+    {
+      "key": "authorship-comparison",
+      "kind": "narrow",
+      "theme": "light",
+      "src": "/diagrams/expression/authorship-comparison-narrow-light.svg",
+      "width": 320,
+      "height": 224,
+      "title": "作成者の違い"
+    },
+    {
+      "key": "authorship-comparison",
+      "kind": "narrow",
+      "theme": "dark",
+      "src": "/diagrams/expression/authorship-comparison-narrow-dark.svg",
+      "width": 320,
+      "height": 224,
+      "title": "作成者の違い"
+    },
+    {
+      "key": "review-comparison",
+      "kind": "wide",
+      "theme": "light",
+      "src": "/diagrams/expression/review-comparison-wide-light.svg",
+      "width": 640,
+      "height": 158,
+      "title": "確認と確定の違い"
+    },
+    {
+      "key": "review-comparison",
+      "kind": "wide",
+      "theme": "dark",
+      "src": "/diagrams/expression/review-comparison-wide-dark.svg",
+      "width": 640,
+      "height": 158,
+      "title": "確認と確定の違い"
+    },
+    {
+      "key": "review-comparison",
+      "kind": "narrow",
+      "theme": "light",
+      "src": "/diagrams/expression/review-comparison-narrow-light.svg",
+      "width": 320,
+      "height": 224,
+      "title": "確認と確定の違い"
+    },
+    {
+      "key": "review-comparison",
+      "kind": "narrow",
+      "theme": "dark",
+      "src": "/diagrams/expression/review-comparison-narrow-dark.svg",
+      "width": 320,
+      "height": 224,
+      "title": "確認と確定の違い"
+    }
+  ]
+}

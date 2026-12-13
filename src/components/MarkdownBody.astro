@@ -10,7 +10,6 @@ import { base, publicEntry, url } from "../lib/site";
 const siteBase: string = String(base);
 import { publicHtml, normalizeSourceUrl } from "../lib/public-html.mjs";
 import { imageDimensions } from "../lib/image-metadata";
-import { renderVisualCode } from "../lib/visual-code-presentations.mjs";
 import { isInlineIllustrationAdopted } from "../lib/visual-image-decisions.mjs";
 const sourceLinks = new Map<string, string>([
   ["https://zenn.dev/nullcontroller", url("ai")],
@@ -47,10 +46,6 @@ const components = {
 const portfolioLinks = new Set(Astro.url.pathname === url("career")
   ? ["https://github.com/nullcontroller/Rosarium"] : []);
 const $ = load(publicHtml(Astro.props.html, sourceLinks, portfolioLinks), null, false);
-$("pre").each((_, element) => {
-  const replacement = renderVisualCode($(element).find("code").text());
-  if (replacement) $(element).replaceWith(replacement);
-});
 // Only audited navigation roles are unlinked; preserve text and evidence.
 for (const rule of navigationLinkExclusions.filter(rule => rule.source === Astro.url.pathname)) {
   $("a[href]").each((_, node) => {

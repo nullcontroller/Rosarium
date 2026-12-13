@@ -1,6 +1,9 @@
+import {beforePresentationRevision} from './presentation-revision-fixture.mjs';
+import {stripTypeScriptTypes} from 'node:module';
 import {beforeStaticRevision} from './static-revision-fixture.mjs';
 import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';import {execFileSync} from 'node:child_process';
-import {caseDiagrams} from '../src/data/case-diagrams.ts';import {factualCorrection,digest,splitSource,approvedFactualModel,beforeFactualCorrection} from './legacy-restoration-fixture.mjs';
+const historicalModels=beforePresentationRevision('src/data/case-diagrams.ts',fs.readFileSync('src/data/case-diagrams.ts','utf8').replaceAll('\r\n','\n'));
+const {caseDiagrams}=await import('data:text/javascript;base64,'+Buffer.from(stripTypeScriptTypes(historicalModels)).toString('base64'));import {factualCorrection,digest,splitSource,approvedFactualModel,beforeFactualCorrection} from './legacy-restoration-fixture.mjs';
 const read=p=>beforeStaticRevision(p,fs.readFileSync(p,'utf8').replaceAll('\r\n','\n'));
 test('the seven approved Zenn chapters and their metadata remain byte-identical to the reviewed restoration',()=>{
  const paths=execFileSync('git',['ls-tree','-r','--name-only',factualCorrection.baseline,'--','src/content/cases/three-ai-maintenance'],{encoding:'utf8'}).trim().split('\n');assert.equal(paths.length,7);
