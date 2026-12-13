@@ -16,6 +16,7 @@ test('current timeline contains exactly six public chapters while retaining the 
  const files=fs.readdirSync(root).filter(f=>f.endsWith('.md'));assert.equal(files.length,11);
  const visible=files.filter(f=>!compatibilityFor('cases/customer-support-ai-dx/'+f.slice(0,-3))).sort((a,b)=>meta(read(root+'/'+a)).order-meta(read(root+'/'+b)).order);
  assert.deepEqual(visible,chapters.map(n=>n+'.md'));
+ for(const route of timelineRevision.merged_fragments){const destination=read(root+'/'+route.to+'.md');for(const id of route.fragments)assert(destination.includes('id="'+id+'"'),route.from+'#'+id);}
  for(const [i,n] of chapters.entries()){const file=root+'/'+n+'.md',s=read(file),a=meta(s),old=meta(execFileSync('git',['show',timelineRevision.baseline+':'+file],{encoding:'utf8'}));assert.equal(a.order,i+1);assert(a.title.startsWith(String(i+1).padStart(2,'0')+'. '));for(const k of ['created_at','published_at','primaryCategory','secondaryCategories','tags','series','series_title','status'])assert.deepEqual(a[k],old[k],file+': '+k);}
 });
 test('current chronology and author-confirmed results do not inherit fictional sample sizes or production outcomes',()=>{

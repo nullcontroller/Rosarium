@@ -20,6 +20,69 @@ series_title: 生成AI / RAGによる顧客サポートDX
 order: 6
 ---
 
+<a id="support-dx-flow-title" aria-hidden="true"></a>
+
+<a id="support-dx-flow" aria-hidden="true"></a>
+
+<a id="support-detail-feedback" aria-hidden="true"></a>
+
+<a id="support-detail-response" aria-hidden="true"></a>
+
+<a id="support-detail-human" aria-hidden="true"></a>
+
+<a id="support-detail-decision" aria-hidden="true"></a>
+
+<a id="support-detail-genai" aria-hidden="true"></a>
+
+<a id="support-detail-rag" aria-hidden="true"></a>
+
+<a id="support-detail-knowledge" aria-hidden="true"></a>
+
+<a id="support-detail-customer" aria-hidden="true"></a>
+
+<a id="1-aiから始めず価値と業務課題から始める" aria-hidden="true"></a>
+<a id="10-技術導入ではなく業務変革として評価する" aria-hidden="true"></a>
+<a id="2-全自動化を目的にしない" aria-hidden="true"></a>
+<a id="3-aiqaシステム人間knowledgeの責任を分ける" aria-hidden="true"></a>
+<a id="3-aiqaシステム人間参照資料の責任を分ける" aria-hidden="true"></a>
+<a id="3-ai人間既存システムの責任境界を設計する" aria-hidden="true"></a>
+<a id="4-semantic-similarityだけでknowledgeを選ばない" aria-hidden="true"></a>
+<a id="4-意味の近さだけで回答根拠を選ばない" aria-hidden="true"></a>
+<a id="5-aiには停止条件が必要である" aria-hidden="true"></a>
+<a id="6-hitlでは情報を失わずに引き継ぐ" aria-hidden="true"></a>
+<a id="6-人間へ判断を委ねるときも情報を引き継ぐ" aria-hidden="true"></a>
+<a id="7-フィージビリティ確認と業務上の評価を分ける" aria-hidden="true"></a>
+<a id="8-uxは利用者に内部構造を理解させない" aria-hidden="true"></a>
+<a id="8-利用者に内部構造の理解を求めない" aria-hidden="true"></a>
+<a id="9-導入後のevaluation-loopまで設計する" aria-hidden="true"></a>
+<a id="9-評価で見つかった問題を方式改善へ戻す" aria-hidden="true"></a>
+<a id="summary-第1回pocの課題をrag管理システムの設計へつなぎ第2回pocで目標を達成した事例からデータ管理と人間による判断の役割を整理しますlayer-publicationtitle-11-検索対象制御と回答許可の設計判断kind-casesection-casesstatus-publishedcreated_at-2026-09-28last_updated-2026-11-27entry_points-ai-dxprimarycategory-business-transformationsecondarycategories-tags-applied-ai-dx-design-principles-system-architecturepublished_at-2026-09-28sourcetype-repositoryurl-httpsgithubcomnullcontrollerrosariumseries-customer-support-ai-dxseries_title-生成ai--ragによる顧客サポートdxorder-11" aria-hidden="true"></a>
+<a id="111-意味の近さと適用条件を分ける" aria-hidden="true"></a>
+<a id="114-pocの確認範囲と本番適用を分ける" aria-hidden="true"></a>
+<a id="115-本番適用前に残る課題" aria-hidden="true"></a>
+<a id="111-文書の似ている度合いだけで判断しない" aria-hidden="true"></a>
+<a id="112-検索品質をデータ管理基盤から支える" aria-hidden="true"></a>
+<a id="113-検索対象制御と回答許可を分ける" aria-hidden="true"></a>
+<a id="114-pocの結果から設計判断を評価する" aria-hidden="true"></a>
+
+<a id="aiの自信度だけで回答を決めない" aria-hidden="true"></a>
+<a id="confidence-scoreを単独の責任者にしない" aria-hidden="true"></a>
+<a id="fail-safeとしてのhitl" aria-hidden="true"></a>
+<a id="停止判定をシステム条件へ落とす" aria-hidden="true"></a>
+<a id="回答できそうかではなく回答してよいか" aria-hidden="true"></a>
+<a id="回答許可条件を明確にする" aria-hidden="true"></a>
+<a id="安全のために必要な場面で人間へ戻す" aria-hidden="true"></a>
+<a id="改善後の全体構成" aria-hidden="true"></a>
+<a id="検索対象の適格性と自動回答の許可を分ける" aria-hidden="true"></a>
+<a id="summary-文書と節の適用条件を管理し生成aiのメタデータ候補を担当者がレビュー修正承認する方式を設計検索対象の適格性と回答許可を分けますlayer-publicationtitle-09-メタデータ管理方式の設計kind-casesection-casesstatus-publishedcreated_at-2026-09-28last_updated-2026-11-25entry_points-ai-dxprimarycategory-business-transformationsecondarycategories-system-transformationtags-fail-safe-hitl-責任境界-ai-governancepublished_at-2026-09-28sourcetype-repositoryurl-httpsgithubcomnullcontrollerrosariumseries-customer-support-ai-dxseries_title-生成ai--ragによる顧客サポートdxorder-9" aria-hidden="true"></a>
+<a id="091-文書単位と節単位を分ける" aria-hidden="true"></a>
+<a id="094-検索対象の適格性と回答許可判定を分ける" aria-hidden="true"></a>
+<a id="091-文書全体の情報と節ごとの適用条件を分ける" aria-hidden="true"></a>
+<a id="092-生成aiは候補を作り人間が採否を確認する" aria-hidden="true"></a>
+<a id="093-文書改訂時の更新と整合性を設計する" aria-hidden="true"></a>
+<a id="094-検索に使える文書か回答してよい案件かを分ける" aria-hidden="true"></a>
+<a id="095-停止理由と引継ぎ情報を保持する" aria-hidden="true"></a>
+
 <a id="メタデータの管理場所を選ぶ" aria-hidden="true"></a>
 <a id="公開範囲は検索適合性と別に守る" aria-hidden="true"></a>
 <a id="参照資料を継続して管理する" aria-hidden="true"></a>

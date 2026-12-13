@@ -20,6 +20,34 @@ series_title: 生成AI / RAGによる顧客サポートDX
 order: 4
 ---
 
+<a id="summary-利用者に製品分類や専門用語を理解させず自然な言葉と段階的な追加質問で解決へ導く画面と対話の設計を整理するlayer-publicationtitle-06-自己解決と有人対応をつなぐ顧客体験設計kind-casesection-casesstatus-publishedcreated_at-2026-09-28last_updated-2026-11-27entry_points-ai-dxprimarycategory-business-transformationsecondarycategories-tags-ux-ui-natural-language-interface-顧客体験published_at-2026-09-28sourcetype-repositoryurl-httpsgithubcomnullcontrollerrosariumseries-customer-support-ai-dxseries_title-生成ai--ragによる顧客サポートdxorder-6" aria-hidden="true"></a>
+<a id="チャットui自体を価値にしない" aria-hidden="true"></a>
+<a id="内部分類を利用者へ押し付けない" aria-hidden="true"></a>
+<a id="対話で回答に必要な条件を確認する" aria-hidden="true"></a>
+<a id="チャット画面を作ること自体を目的にしない" aria-hidden="true"></a>
+<a id="解決できない場合も次の行動を示す" aria-hidden="true"></a>
+
+<a id="summary-会話履歴機種環境エラー確認済み事項検索結果参照文書を失わずaiから人間へ対応を継続する設計を示すlayer-publicationtitle-05-有人対応への引継ぎと責務分担kind-casesection-casesstatus-publishedcreated_at-2026-09-28last_updated-2026-11-27entry_points-ai-dxprimarycategory-business-transformationsecondarycategories-tags-hitl-human-handoff-ux-workflowpublished_at-2026-09-28sourcetype-repositoryurl-httpsgithubcomnullcontrollerrosariumseries-customer-support-ai-dxseries_title-生成ai--ragによる顧客サポートdxorder-5" aria-hidden="true"></a>
+<a id="引き継ぐ情報" aria-hidden="true"></a>
+<a id="handoff-packetを契約として定義する" aria-hidden="true"></a>
+<a id="一次調査を引き継ぎ専門対応へつなぐ" aria-hidden="true"></a>
+<a id="分からなければ人間へだけでは足りない" aria-hidden="true"></a>
+<a id="引継ぎ情報と対応の再開位置" aria-hidden="true"></a>
+<a id="担当者が調査の続きを行う" aria-hidden="true"></a>
+<a id="担当者向け画面" aria-hidden="true"></a>
+<a id="顧客側の体験" aria-hidden="true"></a>
+
+<a id="summary-問い合わせの性質を分け対話と根拠検索はaiへ資料の適用可否や回答候補の採否は人間へ残す初期の責任分担を整理しますlayer-publicationtitle-03-何をaiに任せ何を人間に残したかkind-casesection-casesstatus-publishedcreated_at-2026-09-28last_updated-2026-11-24entry_points-ai-dxprimarycategory-business-transformationsecondarycategories-system-transformationtags-applied-ai-hitl-責任境界-業務設計published_at-2026-09-28sourcetype-repositoryurl-httpsgithubcomnullcontrollerrosariumseries-customer-support-ai-dxseries_title-生成ai--ragによる顧客サポートdxorder-3" aria-hidden="true"></a>
+<a id="responsibility-boundary" aria-hidden="true"></a>
+<a id="システムの全体構成" aria-hidden="true"></a>
+<a id="システム要件と機能分担" aria-hidden="true"></a>
+<a id="問い合わせを一律に自動化しない" aria-hidden="true"></a>
+<a id="aiqaシステム人間知識基盤の役割" aria-hidden="true"></a>
+<a id="新規開発で整備するもの" aria-hidden="true"></a>
+<a id="問い合わせごとに回答の責任を分ける" aria-hidden="true"></a>
+<a id="採用しなかった境界" aria-hidden="true"></a>
+<a id="委任レベルを変える" aria-hidden="true"></a>
+
 <a id="071-開発したqaシステムを評価する" aria-hidden="true"></a>
 <a id="072-評価条件と判定基準" aria-hidden="true"></a>
 <a id="073-誤検索と誤自動回答を別の問題として捉える" aria-hidden="true"></a>

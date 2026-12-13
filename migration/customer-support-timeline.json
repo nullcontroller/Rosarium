@@ -30,12 +30,12 @@
     {
       "file": "src/content/cases/customer-support-ai-dx/knowledge-design.md",
       "before_sha256": "6386e4cb02a331f218bc1b83c7c8bf7f9d8c1d6c2af9f75353b3c69144c66172",
-      "after_sha256": "2e9a34c28b061478cd470eb241760b51d1a5bf97b24eb5fffd4378808a756b61"
+      "after_sha256": "5172ef97e595e0677408166c5894f93f4599700dccedeb2dc7d8100c09c05733"
     },
     {
       "file": "src/content/cases/customer-support-ai-dx/poc-effect-evaluation.md",
       "before_sha256": "3a88544305757eb032a11a6fc63443453c876b3e090ecfde5871eece06a9421f",
-      "after_sha256": "edf021a911ef7c6663e2bcc40fbf6c2d51fe6a14dda961dfde5982a872965ccb"
+      "after_sha256": "5a01dc0ca22639ad2facf0f823ac50d43d9df646ec388300089c57f116679f87"
     },
     {
       "file": "src/content/cases/customer-support-ai-dx/poc-evaluation.md",
@@ -126,6 +126,114 @@
       "file": "src/pages/[...id].astro",
       "before_sha256": "4eadbd4e0c4a121c9514fdf93fc48d444ee9e5338fd3a5eab889f387285c6556",
       "after_sha256": "5188e1c9000e2fe50befac04bbac6c8a547b1d567714c816e7d4136108a65ca4"
+    }
+  ],
+  "merged_fragments": [
+    {
+      "from": "responsibility-boundary",
+      "to": "poc-effect-evaluation",
+      "fragments": [
+        "summary-問い合わせの性質を分け対話と根拠検索はaiへ資料の適用可否や回答候補の採否は人間へ残す初期の責任分担を整理しますlayer-publicationtitle-03-何をaiに任せ何を人間に残したかkind-casesection-casesstatus-publishedcreated_at-2026-09-28last_updated-2026-11-24entry_points-ai-dxprimarycategory-business-transformationsecondarycategories-system-transformationtags-applied-ai-hitl-責任境界-業務設計published_at-2026-09-28sourcetype-repositoryurl-httpsgithubcomnullcontrollerrosariumseries-customer-support-ai-dxseries_title-生成ai--ragによる顧客サポートdxorder-3",
+        "responsibility-boundary",
+        "システムの全体構成",
+        "システム要件と機能分担",
+        "問い合わせを一律に自動化しない",
+        "aiqaシステム人間知識基盤の役割",
+        "新規開発で整備するもの",
+        "問い合わせごとに回答の責任を分ける",
+        "採用しなかった境界",
+        "委任レベルを変える"
+      ]
+    },
+    {
+      "from": "human-handoff",
+      "to": "poc-effect-evaluation",
+      "fragments": [
+        "summary-会話履歴機種環境エラー確認済み事項検索結果参照文書を失わずaiから人間へ対応を継続する設計を示すlayer-publicationtitle-05-有人対応への引継ぎと責務分担kind-casesection-casesstatus-publishedcreated_at-2026-09-28last_updated-2026-11-27entry_points-ai-dxprimarycategory-business-transformationsecondarycategories-tags-hitl-human-handoff-ux-workflowpublished_at-2026-09-28sourcetype-repositoryurl-httpsgithubcomnullcontrollerrosariumseries-customer-support-ai-dxseries_title-生成ai--ragによる顧客サポートdxorder-5",
+        "引き継ぐ情報",
+        "handoff-packetを契約として定義する",
+        "一次調査を引き継ぎ専門対応へつなぐ",
+        "分からなければ人間へだけでは足りない",
+        "引継ぎ情報と対応の再開位置",
+        "担当者が調査の続きを行う",
+        "担当者向け画面",
+        "顧客側の体験"
+      ]
+    },
+    {
+      "from": "customer-experience",
+      "to": "poc-effect-evaluation",
+      "fragments": [
+        "summary-利用者に製品分類や専門用語を理解させず自然な言葉と段階的な追加質問で解決へ導く画面と対話の設計を整理するlayer-publicationtitle-06-自己解決と有人対応をつなぐ顧客体験設計kind-casesection-casesstatus-publishedcreated_at-2026-09-28last_updated-2026-11-27entry_points-ai-dxprimarycategory-business-transformationsecondarycategories-tags-ux-ui-natural-language-interface-顧客体験published_at-2026-09-28sourcetype-repositoryurl-httpsgithubcomnullcontrollerrosariumseries-customer-support-ai-dxseries_title-生成ai--ragによる顧客サポートdxorder-6",
+        "チャットui自体を価値にしない",
+        "内部分類を利用者へ押し付けない",
+        "対話で回答に必要な条件を確認する",
+        "チャット画面を作ること自体を目的にしない",
+        "解決できない場合も次の行動を示す"
+      ]
+    },
+    {
+      "from": "stopping-conditions",
+      "to": "knowledge-design",
+      "fragments": [
+        "aiの自信度だけで回答を決めない",
+        "confidence-scoreを単独の責任者にしない",
+        "fail-safeとしてのhitl",
+        "停止判定をシステム条件へ落とす",
+        "回答できそうかではなく回答してよいか",
+        "回答許可条件を明確にする",
+        "安全のために必要な場面で人間へ戻す",
+        "改善後の全体構成",
+        "検索対象の適格性と自動回答の許可を分ける",
+        "summary-文書と節の適用条件を管理し生成aiのメタデータ候補を担当者がレビュー修正承認する方式を設計検索対象の適格性と回答許可を分けますlayer-publicationtitle-09-メタデータ管理方式の設計kind-casesection-casesstatus-publishedcreated_at-2026-09-28last_updated-2026-11-25entry_points-ai-dxprimarycategory-business-transformationsecondarycategories-system-transformationtags-fail-safe-hitl-責任境界-ai-governancepublished_at-2026-09-28sourcetype-repositoryurl-httpsgithubcomnullcontrollerrosariumseries-customer-support-ai-dxseries_title-生成ai--ragによる顧客サポートdxorder-9",
+        "091-文書単位と節単位を分ける",
+        "094-検索対象の適格性と回答許可判定を分ける",
+        "091-文書全体の情報と節ごとの適用条件を分ける",
+        "092-生成aiは候補を作り人間が採否を確認する",
+        "093-文書改訂時の更新と整合性を設計する",
+        "094-検索に使える文書か回答してよい案件かを分ける",
+        "095-停止理由と引継ぎ情報を保持する",
+        "support-detail-customer",
+        "support-detail-knowledge",
+        "support-detail-rag",
+        "support-detail-genai",
+        "support-detail-decision",
+        "support-detail-human",
+        "support-detail-response",
+        "support-detail-feedback",
+        "support-dx-flow",
+        "support-dx-flow-title"
+      ]
+    },
+    {
+      "from": "design-principles",
+      "to": "knowledge-design",
+      "fragments": [
+        "1-aiから始めず価値と業務課題から始める",
+        "10-技術導入ではなく業務変革として評価する",
+        "2-全自動化を目的にしない",
+        "3-aiqaシステム人間knowledgeの責任を分ける",
+        "3-aiqaシステム人間参照資料の責任を分ける",
+        "3-ai人間既存システムの責任境界を設計する",
+        "4-semantic-similarityだけでknowledgeを選ばない",
+        "4-意味の近さだけで回答根拠を選ばない",
+        "5-aiには停止条件が必要である",
+        "6-hitlでは情報を失わずに引き継ぐ",
+        "6-人間へ判断を委ねるときも情報を引き継ぐ",
+        "7-フィージビリティ確認と業務上の評価を分ける",
+        "8-uxは利用者に内部構造を理解させない",
+        "8-利用者に内部構造の理解を求めない",
+        "9-導入後のevaluation-loopまで設計する",
+        "9-評価で見つかった問題を方式改善へ戻す",
+        "summary-第1回pocの課題をrag管理システムの設計へつなぎ第2回pocで目標を達成した事例からデータ管理と人間による判断の役割を整理しますlayer-publicationtitle-11-検索対象制御と回答許可の設計判断kind-casesection-casesstatus-publishedcreated_at-2026-09-28last_updated-2026-11-27entry_points-ai-dxprimarycategory-business-transformationsecondarycategories-tags-applied-ai-dx-design-principles-system-architecturepublished_at-2026-09-28sourcetype-repositoryurl-httpsgithubcomnullcontrollerrosariumseries-customer-support-ai-dxseries_title-生成ai--ragによる顧客サポートdxorder-11",
+        "111-意味の近さと適用条件を分ける",
+        "114-pocの確認範囲と本番適用を分ける",
+        "115-本番適用前に残る課題",
+        "111-文書の似ている度合いだけで判断しない",
+        "112-検索品質をデータ管理基盤から支える",
+        "113-検索対象制御と回答許可を分ける",
+        "114-pocの結果から設計判断を評価する"
+      ]
     }
   ]
 }
