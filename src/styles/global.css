@@ -2636,3 +2636,11 @@ body:not(.reading-page) .career-case > :is(h2,h3,h4):not(.content-title),
 .pagination [data-reading-next] { grid-column: 2; }
 .pagination > div { overflow-wrap: anywhere; }
 .pagination [data-reading-next] > p { color: var(--accent); font-weight: var(--weight-semibold); }
+
+/* Article media align to the prose area without enlarging their native size. */
+article figure { margin-inline: auto; }
+article figure img, .prose img { display: block; margin-inline: auto; }
+article figure svg, .prose > svg { display: block; margin-inline: auto; }
+article figcaption, article figcaption p { text-align: center; }
+article figure > p, .prose .figure-note { text-align: left; }
+.prose .section-visual { float: none; margin-inline: auto; }

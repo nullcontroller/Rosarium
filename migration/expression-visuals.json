@@ -107,6 +107,42 @@
       "width": 320,
       "height": 224,
       "title": "確認と確定の違い"
+    },
+    {
+      "key": "maintenance-scope",
+      "kind": "wide",
+      "theme": "light",
+      "src": "/diagrams/expression/maintenance-scope-wide-light.svg",
+      "width": 640,
+      "height": 462,
+      "title": "要件定義8人日・単体テスト評価まで内製"
+    },
+    {
+      "key": "maintenance-scope",
+      "kind": "wide",
+      "theme": "dark",
+      "src": "/diagrams/expression/maintenance-scope-wide-dark.svg",
+      "width": 640,
+      "height": 462,
+      "title": "要件定義8人日・単体テスト評価まで内製"
+    },
+    {
+      "key": "maintenance-scope",
+      "kind": "narrow",
+      "theme": "light",
+      "src": "/diagrams/expression/maintenance-scope-narrow-light.svg",
+      "width": 320,
+      "height": 600,
+      "title": "要件定義8人日・単体テスト評価まで内製"
+    },
+    {
+      "key": "maintenance-scope",
+      "kind": "narrow",
+      "theme": "dark",
+      "src": "/diagrams/expression/maintenance-scope-narrow-dark.svg",
+      "width": 320,
+      "height": 600,
+      "title": "要件定義8人日・単体テスト評価まで内製"
     }
   ]
 }

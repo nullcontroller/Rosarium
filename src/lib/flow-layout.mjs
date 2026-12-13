@@ -52,3 +52,13 @@ export function layoutFlow(nodes, edges, width = 320, nodeBudget = Infinity) {
  }});
  return {width,height:Math.max(...Object.values(positions).map(n=>n.y+n.h),...entries.map(p=>p.y+64))+outer,nodes:positions,edges:paths};
 }
+
+/** Translation only: retain node sizes and edge geometry while balancing return-rail whitespace. */
+export function flowArtworkOffset(layout) {
+ const xs=Object.values(layout.nodes).flatMap(p=>[p.x,p.x+p.w]);
+ for(const edge of Object.values(layout.edges)) {
+  const tokens=edge.path.match(/[MLHV]|-?\d+(?:\.\d+)?/g)||[];
+  for(let i=0;i<tokens.length;) { const op=tokens[i++]; if(op==='M'||op==='L'){xs.push(+tokens[i++]);i++;}else if(op==='H')xs.push(+tokens[i++]);else if(op==='V')i++; }
+ }
+ return xs.length ? layout.width/2-(Math.min(...xs)+Math.max(...xs))/2 : 0;
+}

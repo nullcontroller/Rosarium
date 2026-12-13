@@ -110,7 +110,7 @@ GPTは、人間が与えた前提や判断基準と、コード調査から得�
 
 この違いを利用することで、次の工程を一つにつなげた。
 
-<div data-case-diagram="maintenance-delivery-flow"></div>
+<figure class="diagram diagram-static" aria-labelledby="maintenance-scope-caption"><a href="/diagrams/expression/maintenance-scope-wide-light.svg" aria-label="内製した工程と外部委託した評価工程を拡大表示"><img src="/diagrams/expression/maintenance-scope-wide-light.svg" width="640" height="462" alt="要件定義8人日。GPTによる要件・方針検討、人間の方針承認、GitHub Copilotのコード調査、Microsoft 365 CopilotのExcel仕様書作成、人間の仕様承認を経て、実装とUTコードを作成し、単体テスト実施・評価まで内製した。外部委託は評価工程のみ。" loading="lazy" decoding="async" /></a><figcaption id="maintenance-scope-caption"><strong>内製した開発工程と、委託先が担当した評価工程</strong><p>人間が設計判断・レビュー・承認と単体テスト結果の評価を担当した。外部委託先は評価工程のみを担当した。</p></figcaption></figure>
 
 重要なのは、AI同士を単純に並べたことではない。
 

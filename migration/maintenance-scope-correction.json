@@ -116,6 +116,16 @@
       "file": "src/content/cases/three-ai-maintenance/results-and-reflections.md",
       "before": "summary: \"今回の変更では、異常条件と停止位置、再インストールの案内、OS側の問題との責務分界を整理し、正常系への変更を限定した。コード上の事実、処理構造、Excel仕様書を合わせ、承認済み仕様に基づく修正と単体テストまで実施した。\"",
       "after": "summary: \"要件定義8人日。複数AIを活用して実装コードとUTコードを作成し、要件定義から単体テスト評価までを内製した。外部委託先は評価工程のみを担当した。\""
+    },
+    {
+      "file": "src/content/cases/three-ai-maintenance.md",
+      "before": "<div data-case-diagram=\"three-ai-maintenance\"></div>",
+      "after": "<figure class=\"diagram diagram-static\" aria-labelledby=\"maintenance-scope-caption\"><a href=\"/diagrams/expression/maintenance-scope-wide-light.svg\" aria-label=\"内製した工程と外部委託した評価工程を拡大表示\"><img src=\"/diagrams/expression/maintenance-scope-wide-light.svg\" width=\"640\" height=\"462\" alt=\"要件定義8人日。GPTによる要件・方針検討、人間の方針承認、GitHub Copilotのコード調査、Microsoft 365 CopilotのExcel仕様書作成、人間の仕様承認を経て、実装とUTコードを作成し、単体テスト実施・評価まで内製した。外部委託は評価工程のみ。\" loading=\"lazy\" decoding=\"async\" /></a><figcaption id=\"maintenance-scope-caption\"><strong>内製した開発工程と、委託先が担当した評価工程</strong><p>人間が設計判断・レビュー・承認と単体テスト結果の評価を担当した。外部委託先は評価工程のみを担当した。</p></figcaption></figure>"
+    },
+    {
+      "file": "src/content/cases/three-ai-maintenance/results-and-reflections.md",
+      "before": "<div data-case-diagram=\"maintenance-delivery-flow\"></div>",
+      "after": "<figure class=\"diagram diagram-static\" aria-labelledby=\"maintenance-scope-caption\"><a href=\"/diagrams/expression/maintenance-scope-wide-light.svg\" aria-label=\"内製した工程と外部委託した評価工程を拡大表示\"><img src=\"/diagrams/expression/maintenance-scope-wide-light.svg\" width=\"640\" height=\"462\" alt=\"要件定義8人日。GPTによる要件・方針検討、人間の方針承認、GitHub Copilotのコード調査、Microsoft 365 CopilotのExcel仕様書作成、人間の仕様承認を経て、実装とUTコードを作成し、単体テスト実施・評価まで内製した。外部委託は評価工程のみ。\" loading=\"lazy\" decoding=\"async\" /></a><figcaption id=\"maintenance-scope-caption\"><strong>内製した開発工程と、委託先が担当した評価工程</strong><p>人間が設計判断・レビュー・承認と単体テスト結果の評価を担当した。外部委託先は評価工程のみを担当した。</p></figcaption></figure>"
     }
   ]
 }

@@ -1,6 +1,6 @@
 ---
 import { caseDiagrams } from "../data/case-diagrams";
-import { layoutFlow } from "../lib/flow-layout.mjs";
+import { layoutFlow, flowArtworkOffset } from "../lib/flow-layout.mjs";
 import { visualLabelTokens } from "../lib/visual-labels.mjs";
 import "../styles/case-diagrams.css";
 interface Props {
@@ -55,6 +55,7 @@ const layouts = ["mobile", "desktop"].map((name) => {
       name,
       mobile,
       positions: new Map(Object.entries(geometry.nodes)),
+      artworkOffset: flowArtworkOffset(geometry),
       canvasWidth: geometry.width,
       canvasHeight: geometry.height,
       edgeLabels: geometry.edges,
@@ -128,6 +129,7 @@ const layouts = ["mobile", "desktop"].map((name) => {
   return {
     name,
     mobile,
+    artworkOffset: 0,
     vertical,
     width,
     height,
@@ -176,6 +178,7 @@ const preferVerticalLayout = layouts.some(layout => !layout.mobile && layout.can
           <path d="M0 0L10 5L0 10Z" />
         </marker>
       </defs>
+      <g transform={`translate(${layout.artworkOffset} 0)`}>
       {model.messages ? (
         <>
           {model.nodes.map((node, index) => {
@@ -345,6 +348,7 @@ const preferVerticalLayout = layouts.some(layout => !layout.mobile && layout.can
           })}
         </>
       )}
+      </g>
     </svg>
   ))}
   {model.edges?.length && <p class="case-diagram-help">実線矢印：主処理・情報の受渡し／破線矢印：参照・補助。交差部の隙間は非接続を示します。</p>}

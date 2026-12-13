@@ -92,7 +92,7 @@ cover_alt: 複数AIを仕様調査・コード探索・実装支援へ分担し�
 時には、PlantUMLで動的構造を補完するなど、AIの特性を生かした補完を用いた。
 人間が設計判断と成果物のレビューを行い、サブ審議で仕様承認を得た後、関数単位で実装と単体テストを進めた。単体テストの実施と結果の評価までを内製し、外部委託先には評価工程のみを担当させた。
 
-<div data-case-diagram="three-ai-maintenance"></div>
+<figure class="diagram diagram-static" aria-labelledby="maintenance-scope-caption"><a href="/diagrams/expression/maintenance-scope-wide-light.svg" aria-label="内製した工程と外部委託した評価工程を拡大表示"><img src="/diagrams/expression/maintenance-scope-wide-light.svg" width="640" height="462" alt="要件定義8人日。GPTによる要件・方針検討、人間の方針承認、GitHub Copilotのコード調査、Microsoft 365 CopilotのExcel仕様書作成、人間の仕様承認を経て、実装とUTコードを作成し、単体テスト実施・評価まで内製した。外部委託は評価工程のみ。" loading="lazy" decoding="async" /></a><figcaption id="maintenance-scope-caption"><strong>内製した開発工程と、委託先が担当した評価工程</strong><p>人間が設計判断・レビュー・承認と単体テスト結果の評価を担当した。外部委託先は評価工程のみを担当した。</p></figcaption></figure>
 
 ## 要件定義8人日と、単体テスト評価までの内製化
 

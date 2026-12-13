@@ -1280,5 +1280,15 @@
     "wideHeight": 158,
     "darkWideSrc": "/diagrams/expression/review-comparison-wide-dark.svg",
     "darkSrc": "/diagrams/expression/review-comparison-narrow-dark.svg"
+  },
+  "/diagrams/expression/maintenance-scope-wide-light.svg": {
+    "src": "/diagrams/expression/maintenance-scope-narrow-light.svg",
+    "width": 320,
+    "height": 600,
+    "wideSrc": "/diagrams/expression/maintenance-scope-wide-light.svg",
+    "wideWidth": 640,
+    "wideHeight": 462,
+    "darkWideSrc": "/diagrams/expression/maintenance-scope-wide-dark.svg",
+    "darkSrc": "/diagrams/expression/maintenance-scope-narrow-dark.svg"
   }
 }
