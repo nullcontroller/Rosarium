@@ -702,7 +702,7 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
       {
         id: "read",
         label: "読出し",
-        diagramLabel: "③レジストリから読出し\n異常：欠落・破損・読出し失敗",
+        diagramLabel: "③レジストリから読出し\n異常：欠落・破損\n読出し失敗",
         kind: "knowledge",
         description:
           "保存値の欠落・破損・読出し失敗を区別しました。保存場所だけで対応を決めず、読み出した値がその後どこで使われるかまで調べました。",
@@ -718,7 +718,7 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
       {
         id: "use",
         label: "外部処理で利用",
-        diagramLabel: "⑤外部処理で利用\n異常：誤処理・誤課金のリスク",
+        diagramLabel: "⑤外部処理で利用\n異常：不正な値を利用",
         kind: "system",
         description:
           "不正な値が外部連携で使われると、誤った処理や課金へつながるリスクがあります。実際に発生した事故の記録ではなく、変更前に後続への影響を検討したものです。",
