@@ -1,0 +1,302 @@
+{
+  "baseline": "625b8a801dad2444e2549bd339a52023cfd47bf0",
+  "source_zip_sha256": "7751858b62cb6e292a3ffa3c1322e9878a5814d31f38dc9d19defdb55ebe9779",
+  "authorization": "Author-requested exact Zenn restoration, 2026-12-13; existing dates preserved explicitly; staging only",
+  "entries": [
+    {
+      "file": "src/content/cases/three-ai-maintenance/cryptography-and-failure-modes.md",
+      "source": "c90225.md",
+      "title": "第1章　暗号方式の変更によって顕在化した異常系",
+      "before_sha256": "0f754bad871ad5f8330054c3de7bc26f6c4a0919d661fc51fc8d4f23f55aa20e",
+      "after_sha256": "b2500afd11bf71049a67a1290c0e51125d065e38f507de33195403b4867ea6a6",
+      "source_body_sha256": "8d0839ca9b6b8ee00254079365bd7476e22af698ad0c3efb8cf551072efff3c4",
+      "heading_changes": [
+        {
+          "original": "# CRA対応を契機とした暗号処理と異常系の見直し",
+          "replacement": "## CRA対応を契機とした暗号処理と異常系の見直し"
+        },
+        {
+          "original": "## 難しかった点",
+          "replacement": "### 難しかった点"
+        }
+      ],
+      "image_changes": [
+        {
+          "original": "![](https://static.zenn.studio/user-upload/fc148deb6ec6-20260807.png)",
+          "replacement": "<div data-case-diagram=\"maintenance-password-flow\"></div>"
+        },
+        {
+          "original": "![](https://static.zenn.studio/user-upload/04a328965ccf-20260807.png)",
+          "replacement": "<div data-case-diagram=\"maintenance-error-points\"></div>"
+        },
+        {
+          "original": "![](https://static.zenn.studio/user-upload/f34b63fac31c-20260807.png)",
+          "replacement": "<div data-case-diagram=\"maintenance-data-criticality\"></div>"
+        },
+        {
+          "original": "![](https://static.zenn.studio/user-upload/7be6fade2583-20260807.png)",
+          "replacement": "<div data-case-diagram=\"maintenance-call-timings\"></div>"
+        }
+      ],
+      "original_characters": 1724,
+      "previous_characters": 1003,
+      "restored_characters": 1679
+    },
+    {
+      "file": "src/content/cases/three-ai-maintenance/structuring-failure-handling.md",
+      "source": "e68b04.md",
+      "title": "第2章　異常系の構造を整理し、設計方針を確定する",
+      "before_sha256": "f3453d0efc5687330345c5e8e30f196ddc6972ee9a6b15999793fcc2cf3cc5f9",
+      "after_sha256": "3dc7089d4742076db60a1aeb048a2c6100edd37f9b6bea8bb6cc3519a562130b",
+      "source_body_sha256": "f6431301d81fd41c66d218fe0bfea2223e49d3ba88621e0bfbab60d8c03a838d",
+      "heading_changes": [
+        {
+          "original": "# 第2章　異常系の構造を整理し、設計方針を確定する",
+          "replacement": "## 第2章　異常系の構造を整理し、設計方針を確定する"
+        },
+        {
+          "original": "## GPTを利用して設計上の選択肢を比較する",
+          "replacement": "### GPTを利用して設計上の選択肢を比較する"
+        },
+        {
+          "original": "## 判断1　異常状態では後続処理へ進ませない",
+          "replacement": "### 判断1　異常状態では後続処理へ進ませない"
+        },
+        {
+          "original": "## 判断2　利用者向けの復旧方法は共通化する",
+          "replacement": "### 判断2　利用者向けの復旧方法は共通化する"
+        },
+        {
+          "original": "## 判断3　システムの責務範囲を限定する",
+          "replacement": "### 判断3　システムの責務範囲を限定する"
+        },
+        {
+          "original": "## 設計方針を上司レビューで確定する",
+          "replacement": "### 設計方針を上司レビューで確定する"
+        }
+      ],
+      "image_changes": [
+        {
+          "original": "![](https://static.zenn.studio/user-upload/87ca896ece3f-20260807.png)",
+          "replacement": "<div data-case-diagram=\"maintenance-policy-choice\"></div>"
+        }
+      ],
+      "original_characters": 2704,
+      "previous_characters": 771,
+      "restored_characters": 2698
+    },
+    {
+      "file": "src/content/cases/three-ai-maintenance/implementation-design.md",
+      "source": "49e444.md",
+      "title": "第3章　GitHub Copilotと人間で実現方法を具体化する",
+      "before_sha256": "9a21fc9b41d1d52332040e6c09ede273752529a295e606913098ef93e4fdd175",
+      "after_sha256": "e81d176120eff65ca2085e26a2251a1abef99f9016a0babe32336f6f537548c7",
+      "source_body_sha256": "ab279c133f9a2433c2784ae9fd74d39b79f8ff8679625c6870a7903599edb068",
+      "heading_changes": [
+        {
+          "original": "# 第3章　GitHub Copilotと人間で実現方法を具体化する",
+          "replacement": "## 第3章　GitHub Copilotと人間で実現方法を具体化する"
+        },
+        {
+          "original": "## GitHub Copilotで関連コードを探索する",
+          "replacement": "### GitHub Copilotで関連コードを探索する"
+        },
+        {
+          "original": "## AIの指摘をそのまま修正対象にしない",
+          "replacement": "### AIの指摘をそのまま修正対象にしない"
+        },
+        {
+          "original": "## 実現方法をコード上で具体化する",
+          "replacement": "### 実現方法をコード上で具体化する"
+        },
+        {
+          "original": "## 本章の位置付け",
+          "replacement": "### 本章の位置付け"
+        }
+      ],
+      "image_changes": [
+        {
+          "original": "![](https://static.zenn.studio/user-upload/3d9e67fbe847-20260807.png)",
+          "replacement": "<div data-case-diagram=\"maintenance-code-investigation\"></div>"
+        },
+        {
+          "original": "![](https://static.zenn.studio/user-upload/d73f9d3e0a02-20260807.png)",
+          "replacement": "<div data-case-diagram=\"maintenance-change-scope\"></div>"
+        }
+      ],
+      "original_characters": 2153,
+      "previous_characters": 815,
+      "restored_characters": 2138
+    },
+    {
+      "file": "src/content/cases/three-ai-maintenance/reviewable-specifications.md",
+      "source": "40f445.md",
+      "title": "第4章　Microsoft 365 Copilotでレビュー可能な仕様書へ変換する",
+      "before_sha256": "e2bfb2f29e2a3aa88cf8dcc558d4edc4338bc48b8a02d8eb941c2f07e033e668",
+      "after_sha256": "d29e48b91350b5ccdfc65ec8ca60c96ca76b830e8870c59b88206e3cb82e7a5b",
+      "source_body_sha256": "5f75af31b622f7c5105e3047bf39d2e69410d5050bdff4962a4639daae8b88e4",
+      "heading_changes": [
+        {
+          "original": "# 第4章　Microsoft 365 Copilotでレビュー可能な仕様書へ変換する",
+          "replacement": "## 第4章　Microsoft 365 Copilotでレビュー可能な仕様書へ変換する"
+        },
+        {
+          "original": "## 分散した設計情報をExcelへ集約する",
+          "replacement": "### 分散した設計情報をExcelへ集約する"
+        },
+        {
+          "original": "## Excelを使って設計全体をレビューする",
+          "replacement": "### Excelを使って設計全体をレビューする"
+        },
+        {
+          "original": "## Excelの誤りから現在仕様を理解し直す",
+          "replacement": "### Excelの誤りから現在仕様を理解し直す"
+        },
+        {
+          "original": "## 一項目ずつ修正する方法をやめる",
+          "replacement": "### 一項目ずつ修正する方法をやめる"
+        }
+      ],
+      "image_changes": [
+        {
+          "original": "![](https://static.zenn.studio/user-upload/cfba9dba3f65-20260807.png)",
+          "replacement": "<div data-case-diagram=\"maintenance-specification-review\"></div>"
+        }
+      ],
+      "original_characters": 3324,
+      "previous_characters": 693,
+      "restored_characters": 3324
+    },
+    {
+      "file": "src/content/cases/three-ai-maintenance/sharing-current-specifications.md",
+      "source": "b2b1c6.md",
+      "title": "第5章　AI間で現在の仕様を受け渡し、Excel仕様書を修正する",
+      "before_sha256": "b8a32785e8a3b03d898d136dc4f6e817857b661204bc1a3f5860becdd093ce58",
+      "after_sha256": "89c84303644a1c54879e248379fbef09b186529e06773a2b0507d7a5f87afbd0",
+      "source_body_sha256": "647c3503bcc8376780dfb30693fe3f16b649015b7e2670d6ead011a6a0a87ab4",
+      "heading_changes": [],
+      "image_changes": [
+        {
+          "original": "![](https://static.zenn.studio/user-upload/1b7ebbf508c5-20260807.png)",
+          "replacement": "<div data-case-diagram=\"maintenance-reviewed-handoff\"></div>"
+        }
+      ],
+      "original_characters": 2854,
+      "previous_characters": 884,
+      "restored_characters": 2845,
+      "placement_changes": [
+        {
+          "original": "<div data-case-diagram=\"maintenance-reviewed-handoff\"></div>\n\n## GitHub Copilotに現在の仕様を整理させる",
+          "replacement": "## GitHub Copilotに現在の仕様を整理させる\n\n<div data-case-diagram=\"maintenance-reviewed-handoff\"></div>",
+          "reason": "Keep existing diagram details under the first existing section heading without adding text or skipping heading levels."
+        }
+      ]
+    },
+    {
+      "file": "src/content/cases/three-ai-maintenance/code-generation-and-unit-tests.md",
+      "source": "147fb6.md",
+      "title": "第6章　全体像を共有しながら、コード生成と単体テストを進める",
+      "before_sha256": "002a846fd44374799809852232e7466e126724439414cd68427f510f3b82d47c",
+      "after_sha256": "232ed8a1a33873f705473995edcbaf483e9fb0e4812c9ee29a2fc501291ee5ce",
+      "source_body_sha256": "eb539edad48efb289f9c18ab399ff96bfa2929f7d3d063bdba9384b9819b9cfd",
+      "heading_changes": [
+        {
+          "original": "# 第6章　全体像を共有しながら、コード生成と単体テストを進める",
+          "replacement": "## 第6章　全体像を共有しながら、コード生成と単体テストを進める"
+        },
+        {
+          "original": "## 最初に処理全体を共有する",
+          "replacement": "### 最初に処理全体を共有する"
+        },
+        {
+          "original": "## 関数を一つずつ修正する",
+          "replacement": "### 関数を一つずつ修正する"
+        },
+        {
+          "original": "## 最小変更を原則とする",
+          "replacement": "### 最小変更を原則とする"
+        },
+        {
+          "original": "## 生成コードを人間がレビューする",
+          "replacement": "### 生成コードを人間がレビューする"
+        },
+        {
+          "original": "## 単体テストを関数単位で実施する",
+          "replacement": "### 単体テストを関数単位で実施する"
+        },
+        {
+          "original": "## 今回の方法が成立した条件",
+          "replacement": "### 今回の方法が成立した条件"
+        },
+        {
+          "original": "## 本章の位置付け",
+          "replacement": "### 本章の位置付け"
+        }
+      ],
+      "image_changes": [
+        {
+          "original": "![](https://static.zenn.studio/user-upload/2f87b89dc0fc-20260807.png)",
+          "replacement": "<div data-case-diagram=\"maintenance-implementation-cycle\"></div>"
+        }
+      ],
+      "original_characters": 2718,
+      "previous_characters": 614,
+      "restored_characters": 2721
+    },
+    {
+      "file": "src/content/cases/three-ai-maintenance/results-and-reflections.md",
+      "source": "c8af5c.md",
+      "title": "第7章　成果と考察",
+      "before_sha256": "21d81750c3a0ca874391ba93502bfda4c09538f19a14ae1cd993fde24b009cec",
+      "after_sha256": "a94bbf07dd86b21bb22e28c8cadb4f2ab1e1657dec880dae61971f8fd91cc3b8",
+      "source_body_sha256": "5e8e0e07af13ce15a0bcaa9fd155228817663f17693022cad9b4aea45dafea81",
+      "heading_changes": [
+        {
+          "original": "# 第7章　成果と考察",
+          "replacement": "## 第7章　成果と考察"
+        },
+        {
+          "original": "## 完全化保守として得られた成果",
+          "replacement": "### 完全化保守として得られた成果"
+        },
+        {
+          "original": "## 外部委託を不要とした",
+          "replacement": "### 外部委託を不要とした"
+        },
+        {
+          "original": "## 想定開発期間を約7割短縮した",
+          "replacement": "### 想定開発期間を約7割短縮した"
+        },
+        {
+          "original": "## 3つのAIを役割分担させた",
+          "replacement": "### 3つのAIを役割分担させた"
+        },
+        {
+          "original": "## AI出力はリスクに応じて扱う",
+          "replacement": "### AI出力はリスクに応じて扱う"
+        },
+        {
+          "original": "## 成果物をAI間の共通言語として利用する",
+          "replacement": "### 成果物をAI間の共通言語として利用する"
+        },
+        {
+          "original": "## 今回の方法が成立した条件と限界",
+          "replacement": "### 今回の方法が成立した条件と限界"
+        },
+        {
+          "original": "## まとめ",
+          "replacement": "### まとめ"
+        }
+      ],
+      "image_changes": [
+        {
+          "original": "![](https://static.zenn.studio/user-upload/c8bd299ee13f-20260807.png)",
+          "replacement": "<div data-case-diagram=\"maintenance-delivery-flow\"></div>"
+        }
+      ],
+      "original_characters": 4678,
+      "previous_characters": 1044,
+      "restored_characters": 4675
+    }
+  ]
+}

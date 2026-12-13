@@ -1,0 +1,25 @@
+import fs from 'node:fs';
+import assert from 'node:assert/strict';
+import {createHash} from 'node:crypto';
+import {execFileSync} from 'node:child_process';
+export const restoration=JSON.parse(fs.readFileSync(new URL('../migration/legacy-zenn-restoration.json',import.meta.url),'utf8'));
+export const digest=s=>createHash('sha256').update(s).digest('hex');
+export const splitSource=s=>{const m=s.match(/^---\n([\s\S]*?)\n---\n/);assert(m);return {frontmatter:m[1],body:s.slice(m[0].length)};};
+export function verifyLegacyRestoration(file,source){
+ const record=restoration.entries.find(e=>e.file===file);if(!record)return;
+ assert.equal(digest(source),record.after_sha256,file+': authorized restored file changed');
+ let body=splitSource(source).body;
+ for(const change of record.placement_changes??[]){assert(body.includes(change.replacement));body=body.replace(change.replacement,change.original);}
+ for(const change of [...record.heading_changes].reverse()){
+  assert(body.includes(change.replacement));body=body.replace(change.replacement,change.original);
+ }
+ for(const change of record.image_changes){assert(body.includes(change.replacement));body=body.replace(change.replacement,change.original);}
+ assert.equal(digest(body),record.source_body_sha256,file+': Zenn text, order, headings or tables differ');
+ return record;
+}
+// Historical guards still protect all other sources. Only exactly verified restored files use their pre-restoration baseline.
+export function beforeLegacyRestoration(file,source){
+ const record=verifyLegacyRestoration(file,source);if(!record)return source;
+ const original=execFileSync('git',['show',restoration.baseline+':'+file],{encoding:'utf8'}).replaceAll('\r\n','\n');
+ assert.equal(digest(original),record.before_sha256,file+': baseline changed');return original;
+}
