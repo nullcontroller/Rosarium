@@ -1,0 +1,84 @@
+URL,タイトル,確認結果
+/about/,Rosariumとは？,通読済み・維持
+/career/,著者について,通読済み・維持
+/cases/ai-technical-investigation/background/,01. 対象システムと障害調査の背景,通読済み・文章調整
+/cases/ai-technical-investigation/crash-resolution/,06. クラッシュの解消と残存するメモリリーク,通読済み・文章調整
+/cases/ai-technical-investigation/findings-and-evaluation/,08. 障害調査の成果と評価範囲,通読済み・文章調整
+/cases/ai-technical-investigation/,生成AIを活用した障害調査の設計 ― 複数ソフトウェアにまたがるクラッシュ・メモリリークの原因追跡,通読済み・文章調整
+/cases/ai-technical-investigation/initial-investigation/,04. 潜在不具合の発見と修正後の検証,通読済み・文章調整
+/cases/ai-technical-investigation/investigation-input/,03. 生成AIへの情報提供と調査方法の改善,通読済み・文章調整
+/cases/ai-technical-investigation/investigation-scope/,02. 初期調査範囲の決定,通読済み・文章調整
+/cases/ai-technical-investigation/memory-leak-investigation/,07. 残存メモリリークの仮説検証と解決,通読済み・文章調整
+/cases/ai-technical-investigation/reusable-method/,09. 生成AIへの調査指示と判断基準,通読済み・文章調整
+/cases/ai-technical-investigation/shared-library-investigation/,05. 実行時情報の取得とソフトウェアCへの調査移行,通読済み・文章調整
+/cases/asset-management-app-a-architecture/business-requirements/,02. 要求分析と要件定義,通読済み・文章調整
+/cases/asset-management-app-a-architecture/cashflow-and-input/,03. システム方式の比較検討と設計判断,通読済み・文章調整
+/cases/asset-management-app-a-architecture/development-management/,05. AI支援による開発,通読済み・文章調整
+/cases/asset-management-app-a-architecture/,個人資産管理DX ― Excel管理からAI連携型システムへ,通読済み・維持
+/cases/asset-management-app-a-architecture/market-data/,04. 機能設計と品質保証,通読済み・文章調整
+/cases/asset-management-app-a-architecture/requirements/,01. 個人資産管理の概要と課題,通読済み・文章調整
+/cases/asset-management-app-a-architecture/review-and-quality/,06. 導入結果と考察,通読済み・維持
+/cases/customer-support-ai-dx/customer-experience/,04. QAチャットの利用場面とシステムの役割を具体化する,通読済み・維持
+/cases/customer-support-ai-dx/design-principles/,11. 文書改訂後も本文とメタデータの整合性を維持する,通読済み・文章調整
+/cases/customer-support-ai-dx/executive-summary/,01. 顧客サポート業務の課題とプロジェクトの始まり,通読済み・維持
+/cases/customer-support-ai-dx/human-handoff/,05. 自動回答を止め、担当者が対応を続けられるようにする,通読済み・文章調整
+/cases/customer-support-ai-dx/,生成AI / RAGによる顧客サポートDX,通読済み・文章調整
+/cases/customer-support-ai-dx/knowledge-design/,10. 回答品質を維持するRAG管理基盤を設計する,通読済み・文章調整
+/cases/customer-support-ai-dx/poc-effect-evaluation/,07. 目標未達の原因を分析し、検索方式を再設計する,通読済み・文章調整
+/cases/customer-support-ai-dx/poc-evaluation/,06. 生成AIによる自動回答を検証する ― 第1回PoC,通読済み・文章調整
+/cases/customer-support-ai-dx/poc-metadata-improvement/,09. 設計改善の効果を確認する ― 第2回PoC,通読済み・維持
+/cases/customer-support-ai-dx/responsibility-boundary/,03. 業務要件からQAチャットのシステム要件を定義する,通読済み・維持
+/cases/customer-support-ai-dx/stopping-conditions/,08. 節単位のメタデータで検索対象と回答許可を制御する,通読済み・維持
+/cases/customer-support-ai-dx/why-ai/,02. 問い合わせ業務を分析し、業務要件を決める,通読済み・文章調整
+/cases/,開発事例,通読済み・維持
+/cases/specification-debt-review/,仕様書と実装の不整合をどう解消するか,通読済み・文章調整
+/cases/system-understanding/connecting-ui-and-internals/,07. ユースケースごとの処理を確認する,通読済み・維持
+/cases/system-understanding/human-and-ai-knowledge/,06. 人が読む仕様とAIが使う仕様情報を分ける,通読済み・文章調整
+/cases/system-understanding/,ブラックボックス化したレガシーシステムの仕様を明文化する,通読済み・文章調整
+/cases/system-understanding/project-structure/,03. 調査の起点を作るため、ファイルとクラスの役割を整理する,通読済み・維持
+/cases/system-understanding/qa-case-study/,02. 既存システムの課題と分析方針を整理する,通読済み・維持
+/cases/system-understanding/qa-evaluation/,09. 正しさ・出典・回答拒否から、QAの利用可否を評価する,通読済み・文章調整
+/cases/system-understanding/qa-operations/,11. 明文化した仕様を維持し、調査と変更判断に活用する,通読済み・文章調整
+/cases/system-understanding/rag-implementation/,08. 復元した仕様情報を、根拠を確認できるQAへつなぐ,通読済み・維持
+/cases/system-understanding/rag-improvement/,10. 評価結果を仕様情報と回答範囲の改善へ戻す,通読済み・維持
+/cases/system-understanding/recovering-code-structure/,04. コードから仕様と依存関係を復元する,通読済み・文章調整
+/cases/system-understanding/system-understanding-problems/,01. 仕様を答えられない状態から、復元すべき情報を決める,通読済み・維持
+/cases/system-understanding/visualizing-process-flows/,05. 処理の流れを復元し、変更影響を追えるようにする,通読済み・維持
+/cases/three-ai-maintenance/code-generation-and-unit-tests/,第6章　全体像を共有しながら、コード生成と単体テストを進める,通読済み・維持
+/cases/three-ai-maintenance/cryptography-and-failure-modes/,第1章　暗号方式の変更によって顕在化した異常系,通読済み・維持
+/cases/three-ai-maintenance/implementation-design/,第3章　GitHub Copilotと人間で実現方法を具体化する,通読済み・維持
+/cases/three-ai-maintenance/,複数AIを使い分けるレガシー保守,通読済み・文章調整
+/cases/three-ai-maintenance/results-and-reflections/,第7章　成果と考察,通読済み・文章調整
+/cases/three-ai-maintenance/reviewable-specifications/,第4章　Microsoft 365 Copilotでレビュー可能な仕様書へ変換する,通読済み・維持
+/cases/three-ai-maintenance/sharing-current-specifications/,第5章　AI間で現在の仕様を受け渡し、Excel仕様書を修正する,通読済み・維持
+/cases/three-ai-maintenance/structuring-failure-handling/,第2章　異常系の構造を整理し、設計方針を確定する,通読済み・維持
+/essays/ai-capability-and-organization/,AIの能力と、人間のAI活用能力はなぜ一致しないのか,通読済み・維持
+/essays/ai-case-sharing-and-judgment/,AI活用事例は、なぜノウハウにならないのか,通読済み・維持
+/essays/ai-investment-strategy/business-analysis/,03. 現業から業務を構造的に理解する,通読済み・維持
+/essays/ai-investment-strategy/conclusion/,12. 終章：企業自身が改革を続けるために,通読済み・維持
+/essays/ai-investment-strategy/delegation-and-responsibility/,05. 人間・AI・システムの役割と責任,通読済み・維持
+/essays/ai-investment-strategy/fde-and-capabilities/,02. FDEへの投資と判断能力の所在,通読済み・維持
+/essays/ai-investment-strategy/governance-and-risks/,09. 現業の自律性と専門支援・統制,通読済み・文章調整
+/essays/ai-investment-strategy/,AI時代のIT投資戦略,通読済み・維持
+/essays/ai-investment-strategy/investment-lifetime/,01. 技術の寿命とIT投資の評価,通読済み・維持
+/essays/ai-investment-strategy/knowledge-and-context/,06. 業務知識とコンテキストを継承する,通読済み・維持
+/essays/ai-investment-strategy/learning-and-inheritance/,10. 人材育成・評価・知識継承,通読済み・維持
+/essays/ai-investment-strategy/organization-models/,08. 判断能力が残る組織モデル,通読済み・維持
+/essays/ai-investment-strategy/references/,13. 付録：参考資料と参照先,通読済み・維持
+/essays/ai-investment-strategy/resource-allocation/,11. システムと組織能力への資源配分,通読済み・維持
+/essays/ai-investment-strategy/to-be-and-requirements/,04. 業務を見直し、要求と要件へつなぐ,通読済み・文章調整
+/essays/ai-investment-strategy/validation-and-outcomes/,07. 小さく検証し、業務成果を評価する,通読済み・維持
+/essays/ai-verification-cost-and-learning/,AI時代の技術検証戦略 ― 何を試し、何を学び、いつ撤退するか,通読済み・文章調整
+/essays/from-ai-efficiency-to-value/,AIによる時間削減はゴールではない。生まれた時間をどう使うか,通読済み・文章調整
+/essays/,論考,通読済み・維持
+/essays/it-strategy-and-not-building/,AIで作れる時代に、保守できる範囲を設計する ― 作る・使う・作らないの判断,通読済み・維持
+/essays/legacy-change-and-retirement/,レガシーシステムは、変えやすくしながら終わらせる,通読済み・維持
+/essays/rethink-work-before-ai/,AI化する前に、業務そのものを疑う,通読済み・維持
+/essays/strategy-and-design/,IT戦略・システム設計,通読済み・維持
+/essays/trust-in-ai-generated-content/,AI生成コンテンツは、なぜ信頼されにくいのか,通読済み・維持
+/essays/work-and-ai/,業務改革・AI活用,通読済み・維持
+/foundations/ai-business-design/evaluating-business-efficiency/,AI導入は効率化とは限らない,通読済み・維持
+/garden-notes/,Garden Notes,過去記録を維持・実際の公開日の統合記録を追加
+/,考え、設計し、価値につなげる。,通読済み・維持
+/projects/,個人開発,通読済み・維持
+/sitemap/,サイトマップ,通読済み・維持
