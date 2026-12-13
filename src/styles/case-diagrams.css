@@ -29,7 +29,7 @@
   display: none;
 }
 .case-diagram .case-layout-mobile {
-  max-width: 420px;
+  max-width: min(420px, var(--diagram-display-width, 420px));
   margin-inline: auto;
 }
 .case-diagram marker path {

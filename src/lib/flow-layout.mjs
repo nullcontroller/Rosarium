@@ -18,10 +18,10 @@ export function layoutFlow(nodes, edges, width = 320, nodeBudget = Infinity) {
  const returnRail=back.size?88:0, usableWidth=width-returnRail;
  const columns=Math.max(1,Math.floor((usableWidth-32+16)/(112+16)));
  const rows=bands.filter(Boolean).flatMap(row=>Array.from({length:Math.ceil(row.length/columns)},(_,i)=>row.slice(i*columns,(i+1)*columns)));
- const positions={},layers=[],positionRows={},margin=16,gap=16;let y=16;
+ const positions={},layers=[],positionRows={},margin=16,gap=16,outer=Number.isFinite(nodeBudget)?14:16;let y=outer;
  for(const row of rows){
   const w=Math.min(width>400?200:240,(usableWidth-margin*2-gap*(row.length-1))/row.length);
-  const h=Math.max(52,...row.map(n=>wrapFlow(n.label,Math.min(nodeBudget,Math.max(3,Math.floor((w-16)/16)))).length*18+(Number.isFinite(nodeBudget)?30:20)));
+  const h=Math.max(52,...row.map(n=>wrapFlow(n.label,Math.min(nodeBudget,Math.max(3,Math.floor((w-16)/16)))).length*(Number.isFinite(nodeBudget)?20:18)+(Number.isFinite(nodeBudget)?44:20)+Math.max(0,wrapFlow(n.footerLabel||'',Math.max(3,Math.floor((w-8)/14))).length-1)*18));
   row.forEach((n,i)=>{positionRows[n.id]=layers.length;positions[n.id]={x:(usableWidth-(w*row.length+gap*(row.length-1)))/2+i*(w+gap),y,w,h};});
   const transfers=row.flatMap(n=>outgoing(n.id));
   const labelLines=Math.max(1,...transfers.map(e=>wrapFlow(e.label,width>400?12:5).length));
@@ -50,5 +50,5 @@ export function layoutFlow(nodes, edges, width = 320, nodeBudget = Infinity) {
   const x=v.x1,y=h.y1;if(x<=Math.min(h.x1,h.x2)+.1||x>=Math.max(h.x1,h.x2)-.1||y<=Math.min(v.y1,v.y2)+.1||y>=Math.max(v.y1,v.y2)-.1)continue;
   if(!entry.bridges.some(p=>Math.abs(p.x-x)<1&&Math.abs(p.y-y)<1))entry.bridges.push({x,y});
  }});
- return {width,height:Math.max(...Object.values(positions).map(n=>n.y+n.h),...entries.map(p=>p.y+64))+16,nodes:positions,edges:paths};
+ return {width,height:Math.max(...Object.values(positions).map(n=>n.y+n.h),...entries.map(p=>p.y+64))+outer,nodes:positions,edges:paths};
 }

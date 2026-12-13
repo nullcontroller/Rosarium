@@ -47,7 +47,12 @@ function wrap(text: string, count: number): string[] {
 }
 const layouts = ["mobile", "desktop"].map((name) => {
   const mobile = name === "mobile";
-  const geometry = model.edges?.length ? layoutFlow(model.nodes, model.edges, mobile ? 320 : 640, 8) : model.layouts?.[name as "mobile" | "desktop"];
+  const displayNodes = model.nodes.map(node => ({...node,
+    label: mobile ? node.mobileLabel || node.diagramLabel || node.label : node.diagramLabel || node.label,
+    footerLabel: model.groups?.find(group => group.ids.includes(node.id))?.title || kinds[node.kind],
+  }));
+  const displayEdges = model.edges?.map(edge => ({...edge, label:mobile ? edge.mobileLabel || edge.label : edge.label}));
+  const geometry = displayEdges?.length ? layoutFlow(displayNodes, displayEdges, mobile ? 320 : 640, 8) : model.layouts?.[name as "mobile" | "desktop"];
   if (geometry)
     return {
       name,
@@ -350,7 +355,7 @@ const preferVerticalLayout = layouts.some(layout => !layout.mobile && layout.can
                 )}
                 <text class="case-node-label" text-anchor="middle">
                   {lines.map((s, i) => (
-                    <tspan x={p.x + p.w / 2} y={p.y + 20 + i * 18}>
+                    <tspan x={p.x + p.w / 2} y={p.y + 26 + i * 20}>
                       {s}
                     </tspan>
                   ))}
@@ -358,10 +363,10 @@ const preferVerticalLayout = layouts.some(layout => !layout.mobile && layout.can
                 <text
                   class="case-node-kind"
                   x={p.x + p.w / 2}
-                  y={p.y + p.h - 10}
+                  y={p.y + p.h - 12}
                   text-anchor="middle"
                 >
-                  {wrap(group?.title || kinds[node.kind], Math.max(3, Math.floor(p.w / 12))).map((line, i, lines) => <tspan x={p.x + p.w / 2} y={p.y + p.h - 10 - (lines.length - 1 - i) * 13}>{line}</tspan>)}
+                  {wrap(group?.title || kinds[node.kind], Math.max(3, Math.floor((p.w - 8) / 14))).map((line, i, lines) => <tspan x={p.x + p.w / 2} y={p.y + p.h - 12 - (lines.length - 1 - i) * 18}>{line}</tspan>)}
                 </text>
                 {showDetails && (
                   <text
