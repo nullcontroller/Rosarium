@@ -12,7 +12,12 @@ const path=(d,both=false,dashed=false)=>parts.push(`<path d="${d}" fill="none" s
 if(key==='work-division'){
  H=narrow?370:252;const pw=narrow?296:300;[['従来：CS部がすべて対応',['顧客の条件を確認','製品文書を探して判断','顧客へ回答']],['構想：QAとCS部が分担',['QA：条件確認と根拠検索','定型：根拠付きの自動回答','専門判断・根拠不足：CS部']]].forEach(([t,lines],i)=>{const x=narrow?12:12+i*316,y=narrow?12+i*178:12;rect(x,y,pw,164,i?c.soft:c.raised,!i);text(x+pw/2,y+28,t,pw-24);lines.forEach((v,j)=>text(x+12,y+66+j*29,v,pw-24,16,c.ink,'start'));});if(!narrow)text(W/2,218,'人間の判断をなくさず、定型の対応を分担する',W-24,14,c.muted);
 }else if(key==='chat-scene'){
- H=330;const x=narrow?12:106,w=narrow?296:428;rect(x,12,w,304,c.bg);text(x+w/2,40,'QAチャット（説明用イメージ）',w-24);rect(x+w*.25,58,w*.70,62,c.soft);text(x+w*.60,84,['顧客：','製品の操作方法を知りたい'],w*.65,16);rect(x+12,138,w*.82,70,c.raised);text(x+24,164,['QA：対象製品・版数・','利用環境を確認します'],w*.78,16,c.ink,'start');rect(x+12,226,w*.82,66,c.raised);text(x+24,252,['確認した条件に合う根拠から、','手順の案内へ進みます'],w*.78,16,c.ink,'start');
+ H=356;const x=narrow?12:106,w=narrow?296:428;rect(x,12,w,332,c.bg);text(x+16,38,'QAチャット（説明用イメージ）',w-32,16,c.ink,'start');
+ const bubble=(speaker,side,y,bw,lines)=>{const bx=side==='right'?x+w-20-bw:x+20,fill=side==='right'?c.soft:c.raised;rect(bx,y,bw,60,fill);text(side==='right'?bx+bw:bx,y-8,speaker,bw,14,c.muted,side==='right'?'end':'start');const tip=side==='right'?`M${bx+bw} ${y+18}l8 6l-8 6`:`M${bx} ${y+18}l-8 6l8 6`;parts.push(`<path d="${tip}" fill="${fill}" stroke="${c.line}" stroke-width="1.3"/>`);text(bx+12,y+25,lines,bw-24,16,c.ink,'start');};
+ bubble('顧客','right',66,narrow?208:218,['製品の操作方法を','教えてください。']);
+ bubble('QAチャット','left',164,narrow?248:276,['対象製品と版数、','利用環境を確認します。']);
+ bubble('QAチャット','left',262,narrow?248:276,['条件に合う文書を確認し、','手順をご案内します。']);
+
 }else if(key==='system-roles'){
  H=narrow?430:320;const pos=narrow?{customer:[12,12,296,54],qa:[12,102,296,66],ai:[182,234,126,62],search:[12,234,126,62],docs:[182,354,126,62],cs:[12,354,126,62]}:{customer:[12,26,148,66],qa:[246,26,148,66],ai:[480,26,148,66],search:[246,218,148,66],docs:[480,218,148,66],cs:[12,218,148,66]};
  for(const[id,label]of[['customer','顧客'],['qa','QAチャット'],['ai','生成AI'],['search','検索機能'],['docs','製品情報文書'],['cs','CS部担当者']])box(...pos[id],label,['qa','cs'].includes(id)?c.soft:c.raised);

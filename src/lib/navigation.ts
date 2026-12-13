@@ -92,8 +92,8 @@ export const designTopics = [
   ],
   [
     "knowledge-context",
-    "ナレッジ / コンテキスト",
-    "AIへ何を指示し、何を根拠に渡し、その場の条件をどう伝えるかを分けます。ナレッジ / コンテキストの役割と更新方法を設計します。",
+    "仕様情報 / コンテキスト",
+    "AIへ何を指示し、何を根拠に渡し、その場の条件をどう伝えるかを分けます。仕様情報 / コンテキストの役割と更新方法を設計します。",
   ],
   [
     "evaluation-hitl",
@@ -233,7 +233,7 @@ const caseStudyEntries: CaseStudy[] = [
     book: "cases/system-understanding",
     caseType: "project",
     referenceNote: "実務実績",
-    topics: ["QA / RAG", "ナレッジ再構築"],
+    topics: ["QA / RAG", "仕様情報再構築"],
     challenge:
       "仕様書だけでは内部仕様を追えず、知識が長期担当者に依存していた。",
     designSummary:
@@ -275,14 +275,14 @@ const caseStudyEntries: CaseStudy[] = [
   {
     book: "cases/customer-support-ai-dx",
     caseType: "project",
-    referenceNote: "業務分析と初期PoCの課題を受け、メタデータによる検索対象制御を設計。第2回PoCで回答正答率72％から96％への改善を確認し、継続利用の管理方式を具体化した事例です。",
+    referenceNote: "業務分析と初期PoCの課題を受け、メタデータによる検索対象制御を設計。第2回PoCで自動回答可と評価された割合72％から96％への改善を確認し、継続利用の管理方式を具体化した事例です。",
     topics: ["Applied AI / DX", "RAG / HITL / UX"],
     challenge:
       "企画から与えられた工数削減・自己解決の目標を、回答と有人対応をつなぐシステム要件へ落とす。",
     designSummary:
       "追加質問で条件を特定し、検索対象を制限してRAGへ渡す。回答項目の許可・適用条件を別に検証し、根拠不足・専門判断では人へ引き継ぐ。",
     result:
-      "メタデータによる検索対象制御を加え、PoCで回答正答率72％から96％への改善を確認した。本番品質・業務効果とは区別する。",
+      "メタデータによる検索対象制御を加え、PoCで自動回答可と評価された割合72％から96％への改善を確認した。本番品質・業務効果とは区別する。",
     chapters: [
       "cases/customer-support-ai-dx/poc-effect-evaluation",
       "cases/customer-support-ai-dx/poc-evaluation",

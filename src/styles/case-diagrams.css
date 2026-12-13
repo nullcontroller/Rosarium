@@ -175,3 +175,14 @@
 .editorial-figure, .diagram-static { max-width: 52rem; margin-inline: auto; }
 figure:has(img[src^="/diagrams/connected/"]) { max-width: 40rem; margin-inline: auto; }
 .support-explanation { max-width:52rem; margin-inline:auto; }
+
+/* Static comparison and verified-effort values share the existing outcome design. */
+.case-metric-value { display: block; color: var(--accent); font-size: clamp(2rem, 4vw, 3rem); font-weight: var(--weight-semibold); line-height: 1.2; margin-block: .35rem; }
+.case-metric-value small { font-size: .5em; }
+.poc-results .case-outcome { align-items: center; }
+.poc-results .case-outcome > div { text-align: center; }
+.poc-results figcaption { color: var(--muted); font-size: var(--text-small); }
+
+.poc-change { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: .25rem; }
+.poc-arrow::before { content: var(--poc-arrow, "→"); color: var(--accent); font-size: 1.5rem; }
+@media (max-width: 760px) { .poc-results { --poc-arrow: "↓"; } .poc-change { grid-template-columns: minmax(0, 1fr); } }

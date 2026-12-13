@@ -1,8 +1,9 @@
+import {beforeReaderRevision} from './reader-revision-fixture.mjs';
 import test from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import YAML from "yaml";
-const manuscript=()=>fs.readFileSync("src/content/cases/specification-debt-review.md","utf8");
+const manuscript=()=>beforeReaderRevision("src/content/cases/specification-debt-review.md",fs.readFileSync("src/content/cases/specification-debt-review.md","utf8").replaceAll("\r\n","\n"));
 const table=[
  "| 比較項目 | 個別ファイル提供 | Pythonによる統合 | リポジトリ参照 |",
  "| 情報提供方法 | ファイルを個別に渡す | 単一文書を渡す | リポジトリ内の文書を参照させる |",

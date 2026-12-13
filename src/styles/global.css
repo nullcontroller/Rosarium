@@ -2617,3 +2617,6 @@ body:not(.reading-page) .career-case > :is(h2,h3,h4):not(.content-title),
 [data-book-contents] > ol { list-style:none; padding:0; margin:0; }
 [data-book-contents] li { padding-block:.55rem; border-bottom:1px solid var(--line); }
 [data-book-contents] [aria-current="page"] { color:var(--ink); font-weight:var(--weight-semibold); }
+
+.pagination [data-reading-next] { flex: 1.25; }
+.pagination [data-reading-next] > p { color: var(--accent); font-weight: var(--weight-semibold); }

@@ -7,7 +7,7 @@ section: cases
 status: published
 published_at: "2026-10-29"
 created_at: "2026-10-29"
-last_updated: "2026-11-26"
+last_updated: "2026-12-13"
 updated_at: "2026-10-29"
 entry_points:
   - ai
@@ -62,7 +62,7 @@ Copilotは、Bの終了処理における排他制御の扱いを問題として
 
 <span id="investigation-crash-flow-caption"></span>
 
-コードから得た候補の修正で現象が残ったため、私はクラッシュ時の実行情報を集める方向へ進んだ。次章では、観測された状態と原因候補を照合し、BからCへ調査を移した過程を述べる。
+コードから得た候補の修正で現象が残ったため、私はクラッシュ時の実行情報を集める方向へ進んだ。
 
 ここで扱ったのはロックの所有権の解放漏れであり、メモリリークの確認とは区別する。一般的なAPI契約については、[Microsoftの同期オブジェクト破棄の説明](https://learn.microsoft.com/en-us/windows/win32/api/synchapi/nf-synchapi-deletecriticalsection)も参照できる。対象コードを読む判断は、終了処理の順序に着目した調査の記録でも考察している。
 

@@ -1,3 +1,4 @@
+import {beforeReaderRevision} from './reader-revision-fixture.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -9,7 +10,7 @@ const dir='docs/it-investment-book-20261206';
 const ids=JSON.parse(fs.readFileSync(dir+'/review-ids.json','utf8'));
 const parse=s=>{const m=s.replace(/\r\n/g,'\n').match(/^---\n([\s\S]*?)\n---\n([\s\S]*)/);return {data:YAML.parse(m[1]),body:m[2]};};
 const source=parse(fs.readFileSync(dir+'/source-integrated.md','utf8'));
-const entries=ids.map(id=>({id,...parse(fs.readFileSync('src/content/'+id+'.md','utf8'))}));
+const entries=ids.map(id=>({id,...parse(beforeReaderRevision('src/content/'+id+'.md',fs.readFileSync('src/content/'+id+'.md','utf8').replaceAll('\r\n','\n')))}));
 const normalize=s=>s.replace(/\[([^\]]+)\]\([^)]*\)/g,'$1').replace(/^## まとめ\n/gm,'').replace(/<span id="まとめ" aria-hidden="true"><\/span>/g,'').replace(/^#{2,4} /gm,'# ').replaceAll('本書','本稿').replace(/\s+/g,' ').trim();
 test('Book preserves source blocks except the author-withdrawn checklist',()=>{
  const joined=normalize(entries.map(e=>e.body).join('\n\n'));

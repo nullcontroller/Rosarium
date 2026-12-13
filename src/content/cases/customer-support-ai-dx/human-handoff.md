@@ -20,7 +20,7 @@ series_title: 生成AI / RAGによる顧客サポートDX
 order: 5
 ---
 
-AIとの対話が終わった後、顧客が担当者へ同じ説明をやり直すのでは、業務の負担が残ります。初期構想では、確認済みの情報と未解決事項を渡し、担当者が調査を続けられる経路を設計します。引継ぎの情報と担当者の役割を本章で、振り分け判定の検証と検索方式の改善は、後続のPoC・設計改善の章で扱います。
+AIとの対話が終わった後、顧客が担当者へ同じ説明をやり直すのでは、業務の負担が残ります。初期構想では、確認済みの情報と未解決事項を渡し、担当者が調査を続けられる経路を設計しました。
 
 <a id="summary-会話履歴機種環境エラー確認済み事項検索結果参照文書を失わずaiから人間へ対応を継続する設計を示すlayer-publicationtitle-05-有人対応への引継ぎと責務分担kind-casesection-casesstatus-publishedcreated_at-2026-09-28last_updated-2026-11-27entry_points-ai-dxprimarycategory-business-transformationsecondarycategories-tags-hitl-human-handoff-ux-workflowpublished_at-2026-09-28sourcetype-repositoryurl-httpsgithubcomnullcontrollerrosariumseries-customer-support-ai-dxseries_title-生成ai--ragによる顧客サポートdxorder-5" aria-hidden="true"></a>
 
@@ -87,6 +87,6 @@ AIから人間への移行は、自己解決できなかった後の退避先で
 
 ## 引継ぎの設計と、確認済みの成果を分ける
 
-本章の必要項目の保持と、再開位置の明示は、担当者が対応を継続するための設計条件です。受渡しの成功率や引継ぎ後の応答品質を、PoCの回答正答率から確認できたとは扱いません。
+確認済みの問い合わせ条件と未解決事項を渡し、担当者が調査を再開できるようにしました。受渡しの成功率や引継ぎ後の応答品質は未確認です。
 
 根拠が存在するが専門判断が必要な場合と、根拠そのものが不足する場合では、担当者が次に行う仕事も異なります。前者は顧客への適用可否や影響を判断し、後者は製品担当者への確認を含めて根拠を調べます。この違いを停止理由として残し、同じ有人窓口へ渡す場合も未解決事項を区別することが必要でした。

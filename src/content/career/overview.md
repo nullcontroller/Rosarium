@@ -68,7 +68,7 @@ publication_date_basis: fallback
 <p class="career-domain">専門領域：要件定義・システム設計</p>
 <h3 id="career-support" class="content-title"><a href="/cases/customer-support-ai-dx/">顧客サポートDX</a></h3>
 <dl>
-<dt>主要成果</dt><dd class="career-result"><strong>PoC回答正答率72％から96％へ改善し、目標達成。</strong></dd>
+<dt>主要成果</dt><dd class="career-result"><strong>PoCで自動回答可と評価された割合72％から96％へ改善し、PoC目標の80％以上を達成。</strong></dd>
 <dt>担当内容</dt><dd>業務要求の整理、RAG管理システムの設計・構築、検索対象制御、評価方式の設計を担当しました。</dd>
 <dt>評価条件・制約</dt><dd>本番運用での業務効果は未測定です。</dd>
 </dl>

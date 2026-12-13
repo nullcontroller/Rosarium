@@ -1084,70 +1084,70 @@
   "/diagrams/legacy-analysis/black-box-wide-light.svg": {
     "src": "/diagrams/legacy-analysis/black-box-narrow-light.svg",
     "width": 320,
-    "height": 340,
+    "height": 366,
     "wideSrc": "/diagrams/legacy-analysis/black-box-wide-light.svg",
     "wideWidth": 640,
-    "wideHeight": 280,
+    "wideHeight": 366,
     "darkWideSrc": "/diagrams/legacy-analysis/black-box-wide-dark.svg",
     "darkSrc": "/diagrams/legacy-analysis/black-box-narrow-dark.svg"
   },
   "/diagrams/legacy-analysis/before-after-wide-light.svg": {
     "src": "/diagrams/legacy-analysis/before-after-narrow-light.svg",
     "width": 320,
-    "height": 386,
+    "height": 744,
     "wideSrc": "/diagrams/legacy-analysis/before-after-wide-light.svg",
     "wideWidth": 640,
-    "wideHeight": 242,
+    "wideHeight": 366,
     "darkWideSrc": "/diagrams/legacy-analysis/before-after-wide-dark.svg",
     "darkSrc": "/diagrams/legacy-analysis/before-after-narrow-dark.svg"
   },
   "/diagrams/legacy-analysis/top-down-wide-light.svg": {
     "src": "/diagrams/legacy-analysis/top-down-narrow-light.svg",
     "width": 320,
-    "height": 310,
+    "height": 366,
     "wideSrc": "/diagrams/legacy-analysis/top-down-wide-light.svg",
     "wideWidth": 640,
-    "wideHeight": 310,
+    "wideHeight": 366,
     "darkWideSrc": "/diagrams/legacy-analysis/top-down-wide-dark.svg",
     "darkSrc": "/diagrams/legacy-analysis/top-down-narrow-dark.svg"
   },
   "/diagrams/legacy-analysis/use-case-wide-light.svg": {
     "src": "/diagrams/legacy-analysis/use-case-narrow-light.svg",
     "width": 320,
-    "height": 320,
+    "height": 366,
     "wideSrc": "/diagrams/legacy-analysis/use-case-wide-light.svg",
     "wideWidth": 640,
-    "wideHeight": 320,
+    "wideHeight": 366,
     "darkWideSrc": "/diagrams/legacy-analysis/use-case-wide-dark.svg",
     "darkSrc": "/diagrams/legacy-analysis/use-case-narrow-dark.svg"
   },
   "/diagrams/legacy-analysis/two-views-wide-light.svg": {
     "src": "/diagrams/legacy-analysis/two-views-narrow-light.svg",
     "width": 320,
-    "height": 382,
+    "height": 366,
     "wideSrc": "/diagrams/legacy-analysis/two-views-wide-light.svg",
     "wideWidth": 640,
-    "wideHeight": 268,
+    "wideHeight": 366,
     "darkWideSrc": "/diagrams/legacy-analysis/two-views-wide-dark.svg",
     "darkSrc": "/diagrams/legacy-analysis/two-views-narrow-dark.svg"
   },
   "/diagrams/legacy-analysis/specification-wide-light.svg": {
     "src": "/diagrams/legacy-analysis/specification-narrow-light.svg",
     "width": 320,
-    "height": 340,
+    "height": 366,
     "wideSrc": "/diagrams/legacy-analysis/specification-wide-light.svg",
     "wideWidth": 640,
-    "wideHeight": 284,
+    "wideHeight": 366,
     "darkWideSrc": "/diagrams/legacy-analysis/specification-wide-dark.svg",
     "darkSrc": "/diagrams/legacy-analysis/specification-narrow-dark.svg"
   },
   "/diagrams/legacy-analysis/change-decision-wide-light.svg": {
     "src": "/diagrams/legacy-analysis/change-decision-narrow-light.svg",
     "width": 320,
-    "height": 390,
+    "height": 426,
     "wideSrc": "/diagrams/legacy-analysis/change-decision-wide-light.svg",
     "wideWidth": 640,
-    "wideHeight": 292,
+    "wideHeight": 426,
     "darkWideSrc": "/diagrams/legacy-analysis/change-decision-wide-dark.svg",
     "darkSrc": "/diagrams/legacy-analysis/change-decision-narrow-dark.svg"
   },
@@ -1164,10 +1164,10 @@
   "/diagrams/support-explanation/chat-scene-wide-light.svg": {
     "src": "/diagrams/support-explanation/chat-scene-narrow-light.svg",
     "width": 320,
-    "height": 330,
+    "height": 356,
     "wideSrc": "/diagrams/support-explanation/chat-scene-wide-light.svg",
     "wideWidth": 640,
-    "wideHeight": 330,
+    "wideHeight": 356,
     "darkWideSrc": "/diagrams/support-explanation/chat-scene-wide-dark.svg",
     "darkSrc": "/diagrams/support-explanation/chat-scene-narrow-dark.svg"
   },
@@ -1220,5 +1220,35 @@
     "wideHeight": 350,
     "darkWideSrc": "/diagrams/support-explanation/requirements-map-wide-dark.svg",
     "darkSrc": "/diagrams/support-explanation/requirements-map-narrow-dark.svg"
+  },
+  "/diagrams/legacy-analysis/classes-wide-light.svg": {
+    "src": "/diagrams/legacy-analysis/classes-narrow-light.svg",
+    "width": 320,
+    "height": 366,
+    "wideSrc": "/diagrams/legacy-analysis/classes-wide-light.svg",
+    "wideWidth": 640,
+    "wideHeight": 366,
+    "darkWideSrc": "/diagrams/legacy-analysis/classes-wide-dark.svg",
+    "darkSrc": "/diagrams/legacy-analysis/classes-narrow-dark.svg"
+  },
+  "/diagrams/legacy-analysis/functions-wide-light.svg": {
+    "src": "/diagrams/legacy-analysis/functions-narrow-light.svg",
+    "width": 320,
+    "height": 366,
+    "wideSrc": "/diagrams/legacy-analysis/functions-wide-light.svg",
+    "wideWidth": 640,
+    "wideHeight": 366,
+    "darkWideSrc": "/diagrams/legacy-analysis/functions-wide-dark.svg",
+    "darkSrc": "/diagrams/legacy-analysis/functions-narrow-dark.svg"
+  },
+  "/diagrams/legacy-analysis/boundary-wide-light.svg": {
+    "src": "/diagrams/legacy-analysis/boundary-narrow-light.svg",
+    "width": 320,
+    "height": 366,
+    "wideSrc": "/diagrams/legacy-analysis/boundary-wide-light.svg",
+    "wideWidth": 640,
+    "wideHeight": 366,
+    "darkWideSrc": "/diagrams/legacy-analysis/boundary-wide-dark.svg",
+    "darkSrc": "/diagrams/legacy-analysis/boundary-narrow-dark.svg"
   }
 }

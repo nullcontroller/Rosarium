@@ -1480,7 +1480,7 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
         label: "実動作",
         kind: "decision",
         description:
-          "コードから読み取った内容を実際のソフトウェアの動作と照合しました。AIの説明をそのまま確定せず、人が確認した操作・処理・結果の対応をKnowledgeへ組み込みました。",
+          "コードから読み取った内容を実際のソフトウェアの動作と照合しました。AIの説明をそのまま確定せず、人が確認した操作・処理・結果の対応を仕様情報へ組み込みました。",
       },
     ],
     rows: [["ui"], ["call"], ["process"], ["result"]],
@@ -1539,7 +1539,7 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
         label: "QAで情報を探す",
         kind: "ai",
         description:
-          "質問に関係する確認済みKnowledgeを検索し、回答の根拠へ戻れるようにしました。AIの回答だけで確定せず、仕様確認・QA・継続保守で調査結果を再利用するための構成です。",
+          "質問に関係する確認済み仕様情報を検索し、回答の根拠へ戻れるようにしました。AIの回答だけで確定せず、仕様確認・QA・継続保守で調査結果を再利用するための構成です。",
       },
     ],
     rows: [["facts"], ["human", "ai"], ["judge", "qa"]],
@@ -1568,7 +1568,7 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
   },
   "support-overview": {
     "title": "顧客の問い合わせから、回答または有人対応へ",
-    "description": "実務に基づく設計事例：顧客の入力を、追加質問・検索・根拠付き回答へ渡し、回答できない条件では担当者へ移す機能のつながりを示します。",
+    "description": "顧客の入力を、追加質問・検索・根拠付き回答へ渡し、回答できない条件では担当者へ移す機能のつながりを示します。",
     "nodes": [
       {
         "id": "customer",
@@ -1639,7 +1639,7 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
   },
   "support-executive-summary": {
   "title": "業務分析から、検証・設計改善・継続管理へ",
-  "description": "著者本人が確定したプロジェクトの時系列です。第1回PoCの目標未達を受けて設計を改善し、第2回PoCの後に運用保守を設計しました。",
+  "description": "企画部の相談から業務分析と初期PoCへ進み、目標未達の原因を分析して検索方式を改善しました。再検証の後に運用保守を設計・実装しました。",
   "nodes": [
     {
       "id": "requirements",
@@ -1663,7 +1663,7 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
       "id": "missed",
       "label": "目標未達：72％",
       "kind": "decision",
-      "description": "回答正答率72％で目標を達成できず、検索条件の課題を分析しました。"
+      "description": "自動回答可と評価された割合72％で目標を達成できず、検索条件の課題を分析しました。"
     },
     {
       "id": "analysis",
@@ -1726,14 +1726,14 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
       "requirements:system-requirements": "必要な機能と品質へ具体化",
       "system-requirements:first": "初期方式を選び検証"
     },
-    "note": "72％・96％はPoCの確定値。全製品への適用・本番工数削減・運用開始を示すものではありません。",
+    "note": "自動回答してよい問い合わせへの回答をCS部が評価した結果です。実運用での業務工数は未測定です。",
     "scope": "相談→業務要件→第1回PoC→原因分析→検索設計→第2回PoC→運用保守設計"
   }
 },
 
   "support-why-ai": {
     "title": "業務要求から必要機能を導き、技術方式を選ぶ",
-    "description": "実務に基づく設計事例：顧客の自己解決と専門対応への集中という与えられた要求を、必要機能・採用方式・採用理由へ対応付けます。",
+    "description": "顧客の自己解決と専門対応への集中という与えられた要求を、必要機能・採用方式・採用理由へ対応付けます。",
     "nodes": [],
     "explanation": {
       "format": "table",
@@ -1765,12 +1765,12 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
         ]
       ],
       "note": "生成AIは追加質問、ベクトル検索は関連文書の取得、RAGは取得文書に基づく回答生成を担います。専門判断は人間へ残します。",
-      "scope": "業務要求から初期構想の機能と方式を選ぶ整理です。判定方法の具体化と評価は後続の章で扱います。"
+      "scope": "業務要求から初期構想の機能と方式を選び、具体的な判定方式はPoCの評価を受けて改善しました。"
     }
   },
   "support-responsibility-boundary": {
     "title": "初期構想におけるAI・QAシステム・人間の分担",
-    "description": "実務に基づく設計事例：定型問い合わせの自動回答と、人間による専門判断・個別調査の役割を分けます。",
+    "description": "定型問い合わせの自動回答と、人間による専門判断・個別調査の役割を分けます。",
     "nodes": [],
     "explanation": {
       "format": "table",
@@ -1796,13 +1796,13 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
           "生成AIの内部知識だけに回答を任せず、参照する資料として登録する。"
         ]
       ],
-      "note": "初期構想で定める責任分担であり、判定が十分に機能するかは開発後に評価します。",
+      "note": "初期構想で責任分担を定め、判定方式をPoCで評価して改善しました。",
       "scope": "第1回PoC前の要件と役割分担を示します。"
     }
   },
   "support-poc-evaluation": {
   "title": "第1回PoCで見つかった適用条件の課題を分析する",
-  "description": "実務に基づく設計事例：回答正答率72％を確認し、関連性と適用可能性を分けて分析します。",
+  "description": "自動回答可と評価された割合72％を確認し、関連性と適用可能性を分けて分析します。",
   "nodes": [
     {
       "id": "test",
@@ -1814,7 +1814,7 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
       "id": "failure",
       "label": "別製品向けの文書を取得する",
       "kind": "feedback",
-      "description": "回答正答率72％を確認。意味が近くても、製品・版数・環境が異なる文書は適用できません。"
+      "description": "自動回答可と評価された割合72％を確認。意味が近くても、製品・版数・環境が異なる文書は適用できません。"
     },
     {
       "id": "cause",
@@ -1843,14 +1843,14 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
         ]
       }
     ],
-    "note": "RAG管理システムは第08章、属性の管理設計は第09章、改善後の評価は第10章で扱います。",
-    "scope": "PoCの回答正答率と、業務効果の見積もりを混同しません。"
+    "note": "CS部が回答を評価し、問い合わせに適用できない根拠が含まれる問題を確認しました。",
+    "scope": "PoCは自動回答してよい問い合わせへの回答をCS部が評価した結果です。業務効果は別途の試算です。"
   }
 },
 
   "support-poc-checks": {
-    "title": "第1回PoC：絞込み前の方式と回答正答率72％",
-    "description": "実務に基づく設計事例：逆質問・検索・回答生成を組み合わせた初期方式を評価し、回答正答率72％を確認しました。",
+    "title": "第1回PoC：絞込み前の方式と自動回答可と評価された割合72％",
+    "description": "逆質問・検索・回答生成を組み合わせた初期方式を評価し、自動回答可と評価された割合72％を確認しました。",
     "nodes": [],
     "explanation": {
       "format": "table",
@@ -1861,12 +1861,12 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
         ["RAGによる回答生成", "取得した文書を根拠に、RAGで回答を生成できるか。"]
       ],
       "note": "問い合わせから不足情報を取得し、関連文書を検索して、取得文書に基づく回答を生成できるか確認します。",
-      "scope": "メタデータ絞込み前の方式を評価し、回答正答率72％を確認した第1回PoCです。"
+      "scope": "メタデータ絞込み前の方式を評価し、自動回答可と評価された割合72％を確認した第1回PoCです。"
     }
   },
   "support-handoff-information": {
     "title": "担当者へ何を渡し、どこから対応を再開するか",
-    "description": "実務に基づく設計事例：担当者が問い合わせを最初から聞き直さず、未解決の確認と調査から再開するための情報を示します。",
+    "description": "担当者が問い合わせを最初から聞き直さず、未解決の確認と調査から再開するための情報を示します。",
     "nodes": [],
     "explanation": {
       "format": "table",
@@ -1918,7 +1918,7 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
   },
   "support-stopping-conditions": {
     "title": "三つの条件を満たす場合だけ自動回答する",
-    "description": "実務に基づく設計事例：各条件の「はい」は次の確認へ進むことを示し、「いいえ」は自動回答を中止して有人対応へ移ることを示します。",
+    "description": "各条件の「はい」は次の確認へ進むことを示し、「いいえ」は自動回答を中止して有人対応へ移ることを示します。",
     "nodes": [],
     "explanation": {
       "format": "decision",
@@ -1949,7 +1949,7 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
           "result": "必要情報を保持してサポート担当者へ引き継ぐ"
         }
       ],
-      "note": "AI自身の自信だけでは決めません。追加質問をしても条件を解消できなければ、推測で回答を続けません。",
+      "note": "根拠と適用条件を確認できない場合は、自動回答を止めて有人対応へ引き継ぎます。",
       "scope": "根拠不足・原因未特定・専門判断を基本の停止条件とします。高影響・公開可否・矛盾も追加の設計条件です。"
     }
   },
@@ -2040,13 +2040,13 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
         "変更した節と属性の整合を維持する設計"
       ]
     ],
-    "note": "未承認の候補を有効な属性と同一視しません。",
+    "note": "担当者の確認・承認後に、検索へ使う属性として有効にします。",
     "scope": "検索適合性の属性と回答許可の属性は別々に判断します。"
   }
 },
   "support-knowledge-design": {
     "title": "対象機種で絞り込んでから、根拠文書を検索する",
-    "description": "実務に基づく設計事例：回答生成へ渡してよい文書の範囲を、意味検索より先に決める依存関係を示します。",
+    "description": "回答生成へ渡してよい文書の範囲を、意味検索より先に決める依存関係を示します。",
     "nodes": [
       {
         "id": "target",
@@ -2093,7 +2093,7 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
   },
   "support-human-handoff": {
     "title": "AIの一次調査を引き継ぎ、担当者が専門調査から回答まで続ける",
-    "description": "実務に基づく設計事例：担当主体の交代と、引き継ぐ情報の流れを示します。矢印は情報を受け渡して次の対応へ進む意味です。",
+    "description": "担当主体の交代と、引き継ぐ情報の流れを示します。矢印は情報を受け渡して次の対応へ進む意味です。",
     "nodes": [
       {
         "id": "input",
@@ -2149,7 +2149,7 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
         }
       ],
       "note": "担当者はAIの回答を承認するだけではなく、一次調査の続きを引き受けます。同じ質問や文書検索のやり直しを減らす設計です。",
-      "scope": "初期構想で必要とする情報の受渡しを示します。振り分け判定の十分さは後続のPoCで評価します。"
+      "scope": "確認済みの条件、参照文書、未解決事項を担当者へ渡す初期要件です。"
     }
   },
   "system-understanding": {
@@ -2160,7 +2160,7 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
       "id": "overview",
       "label": "構造分析：全体を俯瞰",
       "kind": "human",
-      "description": "フォルダ・ファイル・クラスの役割を整理し、どこから調べるかを決める地図を作りました。名前から得た仮説は、実コードで確かめました。"
+      "description": "フォルダ・ファイル・クラスの役割を整理し、構成要素の配置と役割を整理しました。名前から得た仮説は、実コードで確かめました。"
     },
     {
       "id": "detail",
@@ -2190,7 +2190,7 @@ export const caseDiagrams: Record<string, CaseDiagramModel> = {
       "id": "decision",
       "label": "変更判断の材料へ",
       "kind": "human",
-      "description": "仕様確認やQAで参照できる情報として残しました。変更の採否は、現在の状況を踏まえて人間が判断します。保守コスト削減やブラックボックスの完全解消を検証したという意味ではありません。"
+      "description": "仕様確認やQAで参照できる情報として残しました。変更の採否は、現在の状況を踏まえて人間が判断します。保守コスト削減や変更方針の採否は人間が判断しました。"
     }
   ],
   "rows": [

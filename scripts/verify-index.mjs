@@ -37,8 +37,8 @@ for(const cover of visibleBooks){
  assert.deepEqual(frame.find('a[href]').map((_,a)=>$(a).text()).get(),chapters.map(entry=>entry.data.title));
  for(const [index,entry]of chapters.entries()){
   const chapter=page(entry.id);assert.equal(chapter('main [data-book-contents],main [data-case-contents="chapters"]').length,0,entry.id+': no full chapter frame on details');
-  assert.equal(chapter('[data-book-return] a').attr('href'),'/'+cover.id+'/',entry.id+': cover return link');
-  assert.deepEqual(chapter('nav.pagination a[href]').map((_,a)=>chapter(a).attr('href')).get(),['/'+(chapters[index-1]??cover).id+'/',...(chapters[index+1]?['/'+chapters[index+1].id+'/']:[])],entry.id+': previous and next chapters unchanged');
+  assert.equal(chapter('[data-book-return]').length,0,entry.id+': no dedicated cover return');
+  assert.deepEqual(chapter('nav.pagination a[href]').map((_,a)=>chapter(a).attr('href')).get(),[...(chapters[index-1]?['/'+chapters[index-1].id+'/']:[]),...(chapters[index+1]?['/'+chapters[index+1].id+'/']:[])],entry.id+': previous and next chapters unchanged');
   for(const a of chapter('[data-page-heading-toc] a').toArray())assert(chapter(a).attr('href').startsWith('#'),entry.id+': local chapter contents only');
   verifiedChapters++;
  }

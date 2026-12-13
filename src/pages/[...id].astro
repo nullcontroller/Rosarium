@@ -74,8 +74,9 @@ const seriesIntroduction = series.find(item => item.data.order === 0);
 const caseOverview = ["実務事例", "個人開発事例", "事例", "仮想設計"].includes(type)
   && (!series.length || (seriesIntroduction ?? series[0]).id === entry.id);
 const position = readingSequence.findIndex((e) => e.id === entry.id);
-const previous = isSerial ? series.find(item => item.data.order === (d.order ?? 0) - 1) : readingSequence[position - 1],
+const preceding = isSerial ? series.find(item => item.data.order === (d.order ?? 0) - 1) : readingSequence[position - 1],
   next = isSerial ? series.find(item => item.data.order === (d.order ?? 0) + 1) : readingSequence[position + 1];
+const previous = !isSerial && (d.order ?? 0) > 0 && preceding?.data.order === 0 ? undefined : preceding;
 const chapterCount = isSerial ? Math.max(...series.map(item => item.data.order ?? 0)) : series.filter((item) => (item.data.order ?? 0) > 0).length;
 const chapterNumber = bookChapterNumber(entry);
 const seriesPosition = series.length > 0
@@ -206,9 +207,6 @@ const bookNavigation = series.length
       <ul>{evidenceLinks.map(item => <li><a href={url(item.id)}>{item.data.title}</a></li>)}</ul>
     </section>}
   </article>
-  {!isSerial && seriesIntroduction && seriesIntroduction.id !== entry.id && (
-    <p class="reading-path" data-book-return><a href={url(seriesIntroduction.id)}>表題ページへ戻る</a></p>
-  )}
   {readingSequence.length > 0 && (
     <nav
       class="pagination"
@@ -216,15 +214,15 @@ const bookNavigation = series.length
     >
       {previous ? (
         <div>
-          <p>{isSerial ? "前回" : "前のページ"}</p>
+          <p>{isSerial ? "前回" : "前の章"}</p>
           <ContentLink entry={previous} heading="p" />
         </div>
       ) : (
         <span />
       )}
       {next && (
-        <div>
-          <p>{isSerial ? "次回" : "次のページ"}</p>
+        <div data-reading-next>
+          <p>{isSerial ? "次回" : "次の章"}</p>
           <ContentLink entry={next} heading="p" />
         </div>
       )}

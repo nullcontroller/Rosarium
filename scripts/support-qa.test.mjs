@@ -1,3 +1,4 @@
+import {beforeReaderRevision} from './reader-revision-fixture.mjs';
 import {beforeTimelineRevision} from './timeline-revision-fixture.mjs';
 import { compatibilityFor } from "../src/data/compatibility-urls.mjs";
 import test from 'node:test';
@@ -81,7 +82,7 @@ test('historical pre-timeline: legacy routes and chapter anchors remain availabl
  assert(!fs.existsSync(root+'/continuous-improvement.md'));assert.equal(compatibilityFor('cases/customer-support-ai-dx/continuous-improvement').to,'/cases/customer-support-ai-dx/poc-metadata-improvement/');
 });
 test('historical pre-timeline: real work in other Case and Career is not reclassified',()=>{
- const career=fs.readFileSync('src/content/career/overview.md','utf8');const support=career.split('data-career-case="customer-support-ai-dx"')[1].split('</section>')[0];assert(support.includes('要件定義・システム設計'));assert(support.includes('回答正答率72％から96％へ改善'));assert(support.includes('本番運用での業務効果は未測定'));assert(!/検証シナリオ|720件/.test(support));
+ const career=beforeReaderRevision('src/content/career/overview.md',fs.readFileSync('src/content/career/overview.md','utf8').replaceAll('\r\n','\n'));const support=career.split('data-career-case="customer-support-ai-dx"')[1].split('</section>')[0];assert(support.includes('要件定義・システム設計'));assert(support.includes('回答正答率72％から96％へ改善'));assert(support.includes('本番運用での業務効果は未測定'));assert(!/検証シナリオ|720件/.test(support));
 });
 test('historical pre-timeline: metadata diagrams separate candidate generation, human corrections and approval',()=>{
  const s=JSON.stringify([caseDiagrams['support-rag-management'],caseDiagrams['support-metadata-review']]);

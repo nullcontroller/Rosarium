@@ -1,285 +1,405 @@
 {
-  "purpose": "Seven source-backed conceptual views. Schematics, not a reconstruction of real topology.",
+  "purpose": "One shared illustrative model, with chapter-specific focus and fixed component positions.",
   "variants": [
     {
       "key": "black-box",
-      "title": "見える操作と、把握できていない内部",
-      "description": "操作説明があっても、内部要素の役割、呼出し、現行仕様との対応が把握できない状況の模式図。",
+      "title": "既存システムの分析前の状態",
+      "description": "使用中のコードと廃止機能のコードが混在し、構成要素の役割、呼出し関係、現行仕様を十分に把握できていなかった状態。",
       "theme": "light",
       "kind": "wide",
       "src": "/diagrams/legacy-analysis/black-box-wide-light.svg",
       "width": 640,
-      "height": 280
+      "height": 366
     },
     {
       "key": "before-after",
-      "title": "分析前と、確認した範囲の変化",
-      "description": "全体構造、役割、ユースケースと処理、仕様と変更判断の対応を分析前後で比較する模式図。全経路の解明を意味しない。",
+      "title": "システム分析によって整理した情報",
+      "description": "分析前に把握しにくかった構成要素の役割と呼出し関係を、構造分析とユースケース分析によって仕様情報へ整理した変化。",
       "theme": "light",
       "kind": "wide",
       "src": "/diagrams/legacy-analysis/before-after-wide-light.svg",
       "width": 640,
-      "height": 242
+      "height": 366
     },
     {
       "key": "top-down",
-      "title": "全体から、詳細へ調べる",
-      "description": "システム全体、主要構成要素、クラス・ファイル、関数・詳細処理という分析粒度の変化を入れ子で示す模式図。",
+      "title": "システム全体から構成要素を分析する",
+      "description": "システム全体と主要な構成要素を把握し、クラス、ファイル、関数へ段階的に分析を進める。",
       "theme": "light",
       "kind": "wide",
       "src": "/diagrams/legacy-analysis/top-down-wide-light.svg",
       "width": 640,
-      "height": 310
+      "height": 366
+    },
+    {
+      "key": "classes",
+      "title": "クラスとファイルの役割を分析する",
+      "description": "対象の構成要素について、クラスとファイルの役割、依存関係を確認する。",
+      "theme": "light",
+      "kind": "wide",
+      "src": "/diagrams/legacy-analysis/classes-wide-light.svg",
+      "width": 640,
+      "height": 366
+    },
+    {
+      "key": "functions",
+      "title": "関数と詳細処理を分析する",
+      "description": "対象クラスの関数、呼出し条件、入力、処理結果を確認する。",
+      "theme": "light",
+      "kind": "wide",
+      "src": "/diagrams/legacy-analysis/functions-wide-light.svg",
+      "width": 640,
+      "height": 366
     },
     {
       "key": "use-case",
-      "title": "操作から、関連する処理だけを追う",
-      "description": "システムの構成要素の中で、ある操作に関連する経路を強調した模式図。実際のクラスや接続を再現するものではない。",
+      "title": "ユースケースに関係する処理を追跡する",
+      "description": "構成要素を横断し、一つのユースケースに関係する呼出しと処理経路を確認する。",
       "theme": "light",
       "kind": "wide",
       "src": "/diagrams/legacy-analysis/use-case-wide-light.svg",
       "width": 640,
-      "height": 320
+      "height": 366
     },
     {
       "key": "two-views",
-      "title": "同じシステムを、構造と動きで確認する",
-      "description": "静的な役割・依存関係と、動的な順序・呼出し・分岐を関連付けて確認する模式図。",
+      "title": "構造分析とユースケース分析を統合する",
+      "description": "構成要素の役割と、ユースケースごとの処理を照合し、現行仕様として整理する。",
       "theme": "light",
       "kind": "wide",
       "src": "/diagrams/legacy-analysis/two-views-wide-light.svg",
       "width": 640,
-      "height": 268
+      "height": 366
+    },
+    {
+      "key": "boundary",
+      "title": "システム境界と連携の責務を確認する",
+      "description": "他システムとの情報の受渡しと、各構成要素が担当する処理の範囲を確認する。",
+      "theme": "light",
+      "kind": "wide",
+      "src": "/diagrams/legacy-analysis/boundary-wide-light.svg",
+      "width": 640,
+      "height": 366
     },
     {
       "key": "specification",
-      "title": "実装を、確認済みの仕様へ変える",
-      "description": "GPT-4が説明と仮説を支援し、著者がコードと実動作を照合して仕様情報へ整理する責任分担の模式図。",
+      "title": "分析結果をMarkdownの仕様文書へ整理する",
+      "description": "構造、役割、呼出し、条件、処理結果を確認し、人間がコードと実動作を照合して仕様文書へまとめる。",
       "theme": "light",
       "kind": "wide",
       "src": "/diagrams/legacy-analysis/specification-wide-light.svg",
       "width": 640,
-      "height": 284
+      "height": 366
     },
     {
       "key": "change-decision",
-      "title": "整理した仕様を、変更判断へ戻す",
-      "description": "構造、操作、処理、仕様情報を関連付けて変更箇所を調べ、人間が方針を判断する模式図。半日足らずは方針決定までの確認済み事実。",
+      "title": "明文化した仕様を調査と変更判断に利用する",
+      "description": "QAチャットで既存方式と実装箇所を確認し、人間がセキュリティ要件、組織のルール、将来影響を踏まえて変更方針を決める。",
       "theme": "light",
       "kind": "wide",
       "src": "/diagrams/legacy-analysis/change-decision-wide-light.svg",
       "width": 640,
-      "height": 292
+      "height": 426
     },
     {
       "key": "black-box",
-      "title": "見える操作と、把握できていない内部",
-      "description": "操作説明があっても、内部要素の役割、呼出し、現行仕様との対応が把握できない状況の模式図。",
+      "title": "既存システムの分析前の状態",
+      "description": "使用中のコードと廃止機能のコードが混在し、構成要素の役割、呼出し関係、現行仕様を十分に把握できていなかった状態。",
       "theme": "light",
       "kind": "narrow",
       "src": "/diagrams/legacy-analysis/black-box-narrow-light.svg",
       "width": 320,
-      "height": 340
+      "height": 366
     },
     {
       "key": "before-after",
-      "title": "分析前と、確認した範囲の変化",
-      "description": "全体構造、役割、ユースケースと処理、仕様と変更判断の対応を分析前後で比較する模式図。全経路の解明を意味しない。",
+      "title": "システム分析によって整理した情報",
+      "description": "分析前に把握しにくかった構成要素の役割と呼出し関係を、構造分析とユースケース分析によって仕様情報へ整理した変化。",
       "theme": "light",
       "kind": "narrow",
       "src": "/diagrams/legacy-analysis/before-after-narrow-light.svg",
       "width": 320,
-      "height": 386
+      "height": 744
     },
     {
       "key": "top-down",
-      "title": "全体から、詳細へ調べる",
-      "description": "システム全体、主要構成要素、クラス・ファイル、関数・詳細処理という分析粒度の変化を入れ子で示す模式図。",
+      "title": "システム全体から構成要素を分析する",
+      "description": "システム全体と主要な構成要素を把握し、クラス、ファイル、関数へ段階的に分析を進める。",
       "theme": "light",
       "kind": "narrow",
       "src": "/diagrams/legacy-analysis/top-down-narrow-light.svg",
       "width": 320,
-      "height": 310
+      "height": 366
+    },
+    {
+      "key": "classes",
+      "title": "クラスとファイルの役割を分析する",
+      "description": "対象の構成要素について、クラスとファイルの役割、依存関係を確認する。",
+      "theme": "light",
+      "kind": "narrow",
+      "src": "/diagrams/legacy-analysis/classes-narrow-light.svg",
+      "width": 320,
+      "height": 366
+    },
+    {
+      "key": "functions",
+      "title": "関数と詳細処理を分析する",
+      "description": "対象クラスの関数、呼出し条件、入力、処理結果を確認する。",
+      "theme": "light",
+      "kind": "narrow",
+      "src": "/diagrams/legacy-analysis/functions-narrow-light.svg",
+      "width": 320,
+      "height": 366
     },
     {
       "key": "use-case",
-      "title": "操作から、関連する処理だけを追う",
-      "description": "システムの構成要素の中で、ある操作に関連する経路を強調した模式図。実際のクラスや接続を再現するものではない。",
+      "title": "ユースケースに関係する処理を追跡する",
+      "description": "構成要素を横断し、一つのユースケースに関係する呼出しと処理経路を確認する。",
       "theme": "light",
       "kind": "narrow",
       "src": "/diagrams/legacy-analysis/use-case-narrow-light.svg",
       "width": 320,
-      "height": 320
+      "height": 366
     },
     {
       "key": "two-views",
-      "title": "同じシステムを、構造と動きで確認する",
-      "description": "静的な役割・依存関係と、動的な順序・呼出し・分岐を関連付けて確認する模式図。",
+      "title": "構造分析とユースケース分析を統合する",
+      "description": "構成要素の役割と、ユースケースごとの処理を照合し、現行仕様として整理する。",
       "theme": "light",
       "kind": "narrow",
       "src": "/diagrams/legacy-analysis/two-views-narrow-light.svg",
       "width": 320,
-      "height": 382
+      "height": 366
+    },
+    {
+      "key": "boundary",
+      "title": "システム境界と連携の責務を確認する",
+      "description": "他システムとの情報の受渡しと、各構成要素が担当する処理の範囲を確認する。",
+      "theme": "light",
+      "kind": "narrow",
+      "src": "/diagrams/legacy-analysis/boundary-narrow-light.svg",
+      "width": 320,
+      "height": 366
     },
     {
       "key": "specification",
-      "title": "実装を、確認済みの仕様へ変える",
-      "description": "GPT-4が説明と仮説を支援し、著者がコードと実動作を照合して仕様情報へ整理する責任分担の模式図。",
+      "title": "分析結果をMarkdownの仕様文書へ整理する",
+      "description": "構造、役割、呼出し、条件、処理結果を確認し、人間がコードと実動作を照合して仕様文書へまとめる。",
       "theme": "light",
       "kind": "narrow",
       "src": "/diagrams/legacy-analysis/specification-narrow-light.svg",
       "width": 320,
-      "height": 340
+      "height": 366
     },
     {
       "key": "change-decision",
-      "title": "整理した仕様を、変更判断へ戻す",
-      "description": "構造、操作、処理、仕様情報を関連付けて変更箇所を調べ、人間が方針を判断する模式図。半日足らずは方針決定までの確認済み事実。",
+      "title": "明文化した仕様を調査と変更判断に利用する",
+      "description": "QAチャットで既存方式と実装箇所を確認し、人間がセキュリティ要件、組織のルール、将来影響を踏まえて変更方針を決める。",
       "theme": "light",
       "kind": "narrow",
       "src": "/diagrams/legacy-analysis/change-decision-narrow-light.svg",
       "width": 320,
-      "height": 390
+      "height": 426
     },
     {
       "key": "black-box",
-      "title": "見える操作と、把握できていない内部",
-      "description": "操作説明があっても、内部要素の役割、呼出し、現行仕様との対応が把握できない状況の模式図。",
+      "title": "既存システムの分析前の状態",
+      "description": "使用中のコードと廃止機能のコードが混在し、構成要素の役割、呼出し関係、現行仕様を十分に把握できていなかった状態。",
       "theme": "dark",
       "kind": "wide",
       "src": "/diagrams/legacy-analysis/black-box-wide-dark.svg",
       "width": 640,
-      "height": 280
+      "height": 366
     },
     {
       "key": "before-after",
-      "title": "分析前と、確認した範囲の変化",
-      "description": "全体構造、役割、ユースケースと処理、仕様と変更判断の対応を分析前後で比較する模式図。全経路の解明を意味しない。",
+      "title": "システム分析によって整理した情報",
+      "description": "分析前に把握しにくかった構成要素の役割と呼出し関係を、構造分析とユースケース分析によって仕様情報へ整理した変化。",
       "theme": "dark",
       "kind": "wide",
       "src": "/diagrams/legacy-analysis/before-after-wide-dark.svg",
       "width": 640,
-      "height": 242
+      "height": 366
     },
     {
       "key": "top-down",
-      "title": "全体から、詳細へ調べる",
-      "description": "システム全体、主要構成要素、クラス・ファイル、関数・詳細処理という分析粒度の変化を入れ子で示す模式図。",
+      "title": "システム全体から構成要素を分析する",
+      "description": "システム全体と主要な構成要素を把握し、クラス、ファイル、関数へ段階的に分析を進める。",
       "theme": "dark",
       "kind": "wide",
       "src": "/diagrams/legacy-analysis/top-down-wide-dark.svg",
       "width": 640,
-      "height": 310
+      "height": 366
+    },
+    {
+      "key": "classes",
+      "title": "クラスとファイルの役割を分析する",
+      "description": "対象の構成要素について、クラスとファイルの役割、依存関係を確認する。",
+      "theme": "dark",
+      "kind": "wide",
+      "src": "/diagrams/legacy-analysis/classes-wide-dark.svg",
+      "width": 640,
+      "height": 366
+    },
+    {
+      "key": "functions",
+      "title": "関数と詳細処理を分析する",
+      "description": "対象クラスの関数、呼出し条件、入力、処理結果を確認する。",
+      "theme": "dark",
+      "kind": "wide",
+      "src": "/diagrams/legacy-analysis/functions-wide-dark.svg",
+      "width": 640,
+      "height": 366
     },
     {
       "key": "use-case",
-      "title": "操作から、関連する処理だけを追う",
-      "description": "システムの構成要素の中で、ある操作に関連する経路を強調した模式図。実際のクラスや接続を再現するものではない。",
+      "title": "ユースケースに関係する処理を追跡する",
+      "description": "構成要素を横断し、一つのユースケースに関係する呼出しと処理経路を確認する。",
       "theme": "dark",
       "kind": "wide",
       "src": "/diagrams/legacy-analysis/use-case-wide-dark.svg",
       "width": 640,
-      "height": 320
+      "height": 366
     },
     {
       "key": "two-views",
-      "title": "同じシステムを、構造と動きで確認する",
-      "description": "静的な役割・依存関係と、動的な順序・呼出し・分岐を関連付けて確認する模式図。",
+      "title": "構造分析とユースケース分析を統合する",
+      "description": "構成要素の役割と、ユースケースごとの処理を照合し、現行仕様として整理する。",
       "theme": "dark",
       "kind": "wide",
       "src": "/diagrams/legacy-analysis/two-views-wide-dark.svg",
       "width": 640,
-      "height": 268
+      "height": 366
+    },
+    {
+      "key": "boundary",
+      "title": "システム境界と連携の責務を確認する",
+      "description": "他システムとの情報の受渡しと、各構成要素が担当する処理の範囲を確認する。",
+      "theme": "dark",
+      "kind": "wide",
+      "src": "/diagrams/legacy-analysis/boundary-wide-dark.svg",
+      "width": 640,
+      "height": 366
     },
     {
       "key": "specification",
-      "title": "実装を、確認済みの仕様へ変える",
-      "description": "GPT-4が説明と仮説を支援し、著者がコードと実動作を照合して仕様情報へ整理する責任分担の模式図。",
+      "title": "分析結果をMarkdownの仕様文書へ整理する",
+      "description": "構造、役割、呼出し、条件、処理結果を確認し、人間がコードと実動作を照合して仕様文書へまとめる。",
       "theme": "dark",
       "kind": "wide",
       "src": "/diagrams/legacy-analysis/specification-wide-dark.svg",
       "width": 640,
-      "height": 284
+      "height": 366
     },
     {
       "key": "change-decision",
-      "title": "整理した仕様を、変更判断へ戻す",
-      "description": "構造、操作、処理、仕様情報を関連付けて変更箇所を調べ、人間が方針を判断する模式図。半日足らずは方針決定までの確認済み事実。",
+      "title": "明文化した仕様を調査と変更判断に利用する",
+      "description": "QAチャットで既存方式と実装箇所を確認し、人間がセキュリティ要件、組織のルール、将来影響を踏まえて変更方針を決める。",
       "theme": "dark",
       "kind": "wide",
       "src": "/diagrams/legacy-analysis/change-decision-wide-dark.svg",
       "width": 640,
-      "height": 292
+      "height": 426
     },
     {
       "key": "black-box",
-      "title": "見える操作と、把握できていない内部",
-      "description": "操作説明があっても、内部要素の役割、呼出し、現行仕様との対応が把握できない状況の模式図。",
+      "title": "既存システムの分析前の状態",
+      "description": "使用中のコードと廃止機能のコードが混在し、構成要素の役割、呼出し関係、現行仕様を十分に把握できていなかった状態。",
       "theme": "dark",
       "kind": "narrow",
       "src": "/diagrams/legacy-analysis/black-box-narrow-dark.svg",
       "width": 320,
-      "height": 340
+      "height": 366
     },
     {
       "key": "before-after",
-      "title": "分析前と、確認した範囲の変化",
-      "description": "全体構造、役割、ユースケースと処理、仕様と変更判断の対応を分析前後で比較する模式図。全経路の解明を意味しない。",
+      "title": "システム分析によって整理した情報",
+      "description": "分析前に把握しにくかった構成要素の役割と呼出し関係を、構造分析とユースケース分析によって仕様情報へ整理した変化。",
       "theme": "dark",
       "kind": "narrow",
       "src": "/diagrams/legacy-analysis/before-after-narrow-dark.svg",
       "width": 320,
-      "height": 386
+      "height": 744
     },
     {
       "key": "top-down",
-      "title": "全体から、詳細へ調べる",
-      "description": "システム全体、主要構成要素、クラス・ファイル、関数・詳細処理という分析粒度の変化を入れ子で示す模式図。",
+      "title": "システム全体から構成要素を分析する",
+      "description": "システム全体と主要な構成要素を把握し、クラス、ファイル、関数へ段階的に分析を進める。",
       "theme": "dark",
       "kind": "narrow",
       "src": "/diagrams/legacy-analysis/top-down-narrow-dark.svg",
       "width": 320,
-      "height": 310
+      "height": 366
+    },
+    {
+      "key": "classes",
+      "title": "クラスとファイルの役割を分析する",
+      "description": "対象の構成要素について、クラスとファイルの役割、依存関係を確認する。",
+      "theme": "dark",
+      "kind": "narrow",
+      "src": "/diagrams/legacy-analysis/classes-narrow-dark.svg",
+      "width": 320,
+      "height": 366
+    },
+    {
+      "key": "functions",
+      "title": "関数と詳細処理を分析する",
+      "description": "対象クラスの関数、呼出し条件、入力、処理結果を確認する。",
+      "theme": "dark",
+      "kind": "narrow",
+      "src": "/diagrams/legacy-analysis/functions-narrow-dark.svg",
+      "width": 320,
+      "height": 366
     },
     {
       "key": "use-case",
-      "title": "操作から、関連する処理だけを追う",
-      "description": "システムの構成要素の中で、ある操作に関連する経路を強調した模式図。実際のクラスや接続を再現するものではない。",
+      "title": "ユースケースに関係する処理を追跡する",
+      "description": "構成要素を横断し、一つのユースケースに関係する呼出しと処理経路を確認する。",
       "theme": "dark",
       "kind": "narrow",
       "src": "/diagrams/legacy-analysis/use-case-narrow-dark.svg",
       "width": 320,
-      "height": 320
+      "height": 366
     },
     {
       "key": "two-views",
-      "title": "同じシステムを、構造と動きで確認する",
-      "description": "静的な役割・依存関係と、動的な順序・呼出し・分岐を関連付けて確認する模式図。",
+      "title": "構造分析とユースケース分析を統合する",
+      "description": "構成要素の役割と、ユースケースごとの処理を照合し、現行仕様として整理する。",
       "theme": "dark",
       "kind": "narrow",
       "src": "/diagrams/legacy-analysis/two-views-narrow-dark.svg",
       "width": 320,
-      "height": 382
+      "height": 366
+    },
+    {
+      "key": "boundary",
+      "title": "システム境界と連携の責務を確認する",
+      "description": "他システムとの情報の受渡しと、各構成要素が担当する処理の範囲を確認する。",
+      "theme": "dark",
+      "kind": "narrow",
+      "src": "/diagrams/legacy-analysis/boundary-narrow-dark.svg",
+      "width": 320,
+      "height": 366
     },
     {
       "key": "specification",
-      "title": "実装を、確認済みの仕様へ変える",
-      "description": "GPT-4が説明と仮説を支援し、著者がコードと実動作を照合して仕様情報へ整理する責任分担の模式図。",
+      "title": "分析結果をMarkdownの仕様文書へ整理する",
+      "description": "構造、役割、呼出し、条件、処理結果を確認し、人間がコードと実動作を照合して仕様文書へまとめる。",
       "theme": "dark",
       "kind": "narrow",
       "src": "/diagrams/legacy-analysis/specification-narrow-dark.svg",
       "width": 320,
-      "height": 340
+      "height": 366
     },
     {
       "key": "change-decision",
-      "title": "整理した仕様を、変更判断へ戻す",
-      "description": "構造、操作、処理、仕様情報を関連付けて変更箇所を調べ、人間が方針を判断する模式図。半日足らずは方針決定までの確認済み事実。",
+      "title": "明文化した仕様を調査と変更判断に利用する",
+      "description": "QAチャットで既存方式と実装箇所を確認し、人間がセキュリティ要件、組織のルール、将来影響を踏まえて変更方針を決める。",
       "theme": "dark",
       "kind": "narrow",
       "src": "/diagrams/legacy-analysis/change-decision-narrow-dark.svg",
       "width": 320,
-      "height": 390
+      "height": 426
     }
   ]
 }

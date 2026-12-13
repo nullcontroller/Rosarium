@@ -22,7 +22,7 @@ order: 4
 
 <a id="summary-利用者に製品分類や専門用語を理解させず自然な言葉と段階的な追加質問で解決へ導く画面と対話の設計を整理するlayer-publicationtitle-06-自己解決と有人対応をつなぐ顧客体験設計kind-casesection-casesstatus-publishedcreated_at-2026-09-28last_updated-2026-11-27entry_points-ai-dxprimarycategory-business-transformationsecondarycategories-tags-ux-ui-natural-language-interface-顧客体験published_at-2026-09-28sourcetype-repositoryurl-httpsgithubcomnullcontrollerrosariumseries-customer-support-ai-dxseries_title-生成ai--ragによる顧客サポートdxorder-6" aria-hidden="true"></a>
 
-顧客が知りたいのは、内部でどの技術を使っているかより、今の問題をどう解決できるかです。本章では、問い合わせを入力してから自動回答か担当者への引継ぎへ進む場面を示し、QAチャット、生成AI、検索、製品情報文書、CS部の役割を具体化します。以下のシナリオや画面イメージは説明用であり、特定の顧客対応や実画面を再現したものではありません。
+顧客が知りたいのは、内部でどの技術を使っているかより、今の問題をどう解決できるかです。QAチャットは問い合わせの条件を確認し、製品情報文書を検索して回答するか、CS部の担当者へ引き継ぎます。以下のシナリオや画面イメージは説明用であり、特定の顧客対応や実画面を再現したものではありません。
 
 <figure class="diagram diagram-static" aria-labelledby="qa-chat-scene-caption"><a href="/diagrams/support-explanation/chat-scene-wide-light.svg" aria-label="顧客が普段の言葉で問い合わせを始めるを拡大表示"><img src="/diagrams/support-explanation/chat-scene-wide-light.svg" width="640" height="320" alt="顧客が普段の言葉で問い合わせを始める。説明用の画面イメージです。実際の製品画面・顧客との会話を再現した画像ではありません。" loading="lazy" decoding="async" /></a><figcaption id="qa-chat-scene-caption"><strong>顧客が普段の言葉で問い合わせを始める</strong><p>説明用の画面イメージです。実際の製品画面・顧客との会話を再現した画像ではありません。</p></figcaption></figure>
 
@@ -67,7 +67,6 @@ QAチャットは、顧客の入力を受け付け、条件を確認して処理
 
 CS部には確認済みの条件、検索・調査した範囲、根拠不足の理由、未解決事項を渡し、必要に応じて製品担当者への確認を続けてもらいます。根拠が見つからないことと、製品にその仕様が存在しないことは同じではありません。分からない内容を仕様として確定しないことが重要です。
 
-
 ## 内部分類を利用者へ押し付けない
 
 新規にQAを設計するとき、「印刷」「ネットワーク」「ドライバ」といったカテゴリや、接続方式、機種名を先に入力させる方式も選択肢になります。
@@ -104,4 +103,4 @@ AIが止まったときに「回答できません」だけを返すと、顧客
 
 回答を表示しただけで自己解決と数えず、解決確認、離脱、再問い合わせを区別します。
 
-有人対応時の受渡し条件は[第05章](/cases/customer-support-ai-dx/human-handoff/)の設計へ接続します。
+有人対応では、確認済みの条件、参照した文書、回答を止めた理由と未解決事項を担当者へ渡し、調査を続けられるようにします。

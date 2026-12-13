@@ -96,6 +96,12 @@ cover_alt: 複数AIを仕様調査・コード探索・実装支援へ分担し�
 
 ## 要件定義8人日と、単体テストまでの内製化
 
+<dl class="case-outcome">
+<div><dt>要件定義の実績工数</dt><dd><strong class="case-metric-value">8<small>人日</small></strong>要件定義に要した工数。プロジェクト全体の工数ではありません。</dd></div>
+<div><dt>内製した範囲</dt><dd><strong>要件整理から単体テストまで</strong></dd></div>
+<div><dt>外部委託</dt><dd><strong>不要にした</strong></dd></div>
+</dl>
+
 その結果、開発工数の兼ね合いから従来委託していた外部委託を不要とし、
 要件定義を8人日で実施した。8人日は要件定義の工数であり、プロジェクト全体の工数ではない。
 

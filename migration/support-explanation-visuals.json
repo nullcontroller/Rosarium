@@ -19,7 +19,7 @@
       "kind": "wide",
       "src": "/diagrams/support-explanation/chat-scene-wide-light.svg",
       "width": 640,
-      "height": 330
+      "height": 356
     },
     {
       "key": "system-roles",
@@ -89,7 +89,7 @@
       "kind": "narrow",
       "src": "/diagrams/support-explanation/chat-scene-narrow-light.svg",
       "width": 320,
-      "height": 330
+      "height": 356
     },
     {
       "key": "system-roles",
@@ -159,7 +159,7 @@
       "kind": "wide",
       "src": "/diagrams/support-explanation/chat-scene-wide-dark.svg",
       "width": 640,
-      "height": 330
+      "height": 356
     },
     {
       "key": "system-roles",
@@ -229,7 +229,7 @@
       "kind": "narrow",
       "src": "/diagrams/support-explanation/chat-scene-narrow-dark.svg",
       "width": 320,
-      "height": 330
+      "height": 356
     },
     {
       "key": "system-roles",

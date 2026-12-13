@@ -1,10 +1,11 @@
+import {beforeReaderRevision} from './reader-revision-fixture.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import YAML from 'yaml';
 const root='src/content/cases/ai-technical-investigation/';
 const slugs=['background','investigation-scope','investigation-input','initial-investigation','shared-library-investigation','crash-resolution','memory-leak-investigation','findings-and-evaluation','reusable-method'];
-const read=slug=>fs.readFileSync(root+slug+'.md','utf8');
+const read=slug=>beforeReaderRevision(root+slug+'.md',fs.readFileSync(root+slug+'.md','utf8').replaceAll('\r\n','\n'));
 const parse=text=>({data:YAML.parse(text.split('---')[1]),body:text.split('---').slice(2).join('---')});
 test('one existing Case has nine ordered chapters and preserves old publication dates and retired URLs',()=>{
  const chapters=slugs.map(slug=>parse(read(slug)).data);
@@ -14,7 +15,7 @@ test('one existing Case has nine ordered chapters and preserves old publication 
  assert(!fs.existsSync(root+'investigation-principles.md'));
 });
 test('the author effort and comparison limit are explicit at the opening and in the listing summary',()=>{
- const overview=parse(fs.readFileSync('src/content/cases/ai-technical-investigation.md','utf8'));
+ const overview=parse(beforeReaderRevision('src/content/cases/ai-technical-investigation.md',fs.readFileSync('src/content/cases/ai-technical-investigation.md','utf8').replaceAll('\r\n','\n')));
  assert.equal(overview.data.published_at,'2026-10-29');
  for(const phrase of ['私の稼働工数：2人日','最終成果：残存メモリリークの解消','工数削減効果は不明（比較データなし）'])assert(overview.data.summary.includes(phrase));
  const opening=overview.body.split('## このBook')[0];

@@ -36,6 +36,6 @@ const category = contentDisplayCategory(entry);
       </a>
     </Heading>
     <p class="content-summary">{evidence?.challenge ?? d.summary}</p>
-    {evidence && <dl><dt><strong>担当・設計判断</strong></dt><dd>{evidence.designSummary}</dd><dt><strong>成果・評価</strong></dt><dd>{evidence.result}</dd></dl>}
+    {evidence && <dl><dt><strong>担当・設計判断</strong></dt><dd>{evidence.designSummary}</dd><dt><strong>成果・評価</strong></dt><dd>{evidence.result.split(/((?<![0-9])(?:8人日|72％|96％|2人日|約40件|約3時間))/g).map(part => /^(?:8人日|72％|96％|2人日|約40件|約3時間)$/.test(part) ? <strong>{part}</strong> : part)}</dd></dl>}
   </div>
 </div>
