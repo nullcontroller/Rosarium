@@ -89,7 +89,7 @@ export function verifyContentIds() {
     "--format=", "--name-only", "--diff-filter=D", "--", "src/content",
   ).split(/\r?\n/).filter(Boolean));
   const remember = (commit, file) => {
-    if (approvedRemoved.has(file)) return;
+    if (approvedRemoved.has(file) && !designStudyIds.includes(identityForFile(file).id)) return;
     if (protectedEntries.has(key(identityForFile(file)))) return;
     const d = data(git("show", `${commit}:${file}`));
     if (d && d.public !== false && d.status !== "draft") {
