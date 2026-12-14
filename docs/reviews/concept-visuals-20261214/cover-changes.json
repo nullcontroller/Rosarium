@@ -1,0 +1,14 @@
+[
+  {
+    "file": "src/content/cases/customer-support-ai-dx.md",
+    "removed": "cover: /assets/cases/customer-support-ai-dx-overview.jpg\n"
+  },
+  {
+    "file": "src/content/cases/system-understanding.md",
+    "removed": "cover: /assets/cases/system-understanding-hero.jpg\n"
+  },
+  {
+    "file": "src/content/cases/three-ai-maintenance.md",
+    "removed": "cover: /assets/cases/three-ai-maintenance-hero.jpg\n"
+  }
+]

@@ -1,0 +1,352 @@
+{
+  "baseline": "5856f739172d93c981c3bed10569300cf1bdc5cf",
+  "readerEvaluation": "未実施",
+  "articles": [
+    {
+      "id": "essays/ai-investment-and-organizational-judgment",
+      "file": "src/content/essays/ai-investment-and-organizational-judgment.md",
+      "title": "AI時代のIT投資戦略 ― 判断力を企業の資産にする",
+      "fullTextReviewed": true,
+      "beforeSha256": "d55485ea5b2108168cabb11e6476c99133ef9d520793dce7457340fd144df96b",
+      "beforeCharacters": 47943,
+      "existingFigures": 13,
+      "images": [
+        {
+          "key": "investment-hero",
+          "id": "essays/ai-investment-and-organizational-judgment",
+          "beforeHeading": null,
+          "purpose": "組織の判断力を育てる投資",
+          "alt": "書物と設計模型を囲む人々が、必要な仕組みと次の改革をともに考える概念イラスト。",
+          "caption": "必要な仕組みを作り、次の改革を考える力を育てる",
+          "source": "/assets/essay-visuals/investment-hero.webp",
+          "block": "<figure class=\"essay-illustration essay-hero\" data-essay-visual=\"investment-hero\">\n  <img src=\"/assets/essay-visuals/investment-hero.webp\" alt=\"書物と設計模型を囲む人々が、必要な仕組みと次の改革をともに考える概念イラスト。\" width=\"704\" height=\"396\" />\n  <figcaption>必要な仕組みを作り、次の改革を考える力を育てる</figcaption>\n</figure>\n\n"
+        },
+        {
+          "key": "investment-work",
+          "id": "essays/ai-investment-and-organizational-judgment",
+          "beforeHeading": "## 第Ⅱ部：現業担当者が業務改革を構想する",
+          "purpose": "自動化の前に仕事を見直す",
+          "alt": "複雑な紙の作業を机上で整理し、必要な仕事の形を考え直す概念イラスト。",
+          "caption": "道具を選ぶ前に、仕事の目的と流れを見直す",
+          "source": "/assets/essay-visuals/investment-work.webp",
+          "block": "<figure class=\"essay-illustration\" data-essay-visual=\"investment-work\">\n  <img src=\"/assets/essay-visuals/investment-work.webp\" alt=\"複雑な紙の作業を机上で整理し、必要な仕事の形を考え直す概念イラスト。\" width=\"704\" height=\"396\" />\n  <figcaption>道具を選ぶ前に、仕事の目的と流れを見直す</figcaption>\n</figure>\n\n"
+        },
+        {
+          "key": "investment-inheritance",
+          "id": "essays/ai-investment-and-organizational-judgment",
+          "beforeHeading": "## 第Ⅲ部：判断力を企業の資産にする",
+          "purpose": "判断の根拠を次の人へ",
+          "alt": "経験を記した書物を手渡し、異なる計画へ生かそうとする人々の概念イラスト。",
+          "caption": "判断の理由を、次の改革を担う人へ",
+          "source": "/assets/essay-visuals/investment-inheritance.webp",
+          "block": "<figure class=\"essay-illustration\" data-essay-visual=\"investment-inheritance\">\n  <img src=\"/assets/essay-visuals/investment-inheritance.webp\" alt=\"経験を記した書物を手渡し、異なる計画へ生かそうとする人々の概念イラスト。\" width=\"704\" height=\"396\" />\n  <figcaption>判断の理由を、次の改革を担う人へ</figcaption>\n</figure>\n\n"
+        }
+      ]
+    },
+    {
+      "id": "essays/ai-technical-debt-and-maintenance",
+      "file": "src/content/essays/ai-technical-debt-and-maintenance.md",
+      "title": "技術的負債を、何を根拠に返すのか",
+      "fullTextReviewed": true,
+      "beforeSha256": "2c668d49cb64c984db828134b9394135672f2cba62177f44d6f6d12398b08855",
+      "beforeCharacters": 8219,
+      "existingFigures": 2,
+      "images": [
+        {
+          "key": "debt-hero",
+          "id": "essays/ai-technical-debt-and-maintenance",
+          "beforeHeading": null,
+          "purpose": "直す場所と残す構造を選ぶ",
+          "alt": "木組みの構造を調べ、必要な接合部だけを慎重に補修する職人の概念イラスト。",
+          "caption": "何を残し、どこから直すかを見極める",
+          "source": "/assets/essay-visuals/debt-hero.webp",
+          "block": "<figure class=\"essay-illustration essay-hero\" data-essay-visual=\"debt-hero\">\n  <img src=\"/assets/essay-visuals/debt-hero.webp\" alt=\"木組みの構造を調べ、必要な接合部だけを慎重に補修する職人の概念イラスト。\" width=\"704\" height=\"396\" />\n  <figcaption>何を残し、どこから直すかを見極める</figcaption>\n</figure>\n\n"
+        }
+      ]
+    },
+    {
+      "id": "essays/it-strategy-and-not-building",
+      "file": "src/content/essays/it-strategy-and-not-building.md",
+      "title": "AIで作れる時代に、保守できる範囲を設計する ― 作る・使う・作らないの判断",
+      "fullTextReviewed": true,
+      "beforeSha256": "e1372b83759c5e63a8c42bc6e1b8330c8952cdf96b44a5f3c446c110a9229518",
+      "beforeCharacters": 10244,
+      "existingFigures": 2,
+      "images": [
+        {
+          "key": "scope-hero",
+          "id": "essays/it-strategy-and-not-building",
+          "beforeHeading": null,
+          "purpose": "作る範囲を選ぶ",
+          "alt": "設計者が模型の一部を組み立て、既製の道具と何も置かない余白も残す概念イラスト。",
+          "caption": "作る・使う・作らないを選び、維持する範囲を定める",
+          "source": "/assets/essay-visuals/scope-hero.webp",
+          "block": "<figure class=\"essay-illustration essay-hero\" data-essay-visual=\"scope-hero\">\n  <img src=\"/assets/essay-visuals/scope-hero.webp\" alt=\"設計者が模型の一部を組み立て、既製の道具と何も置かない余白も残す概念イラスト。\" width=\"704\" height=\"396\" />\n  <figcaption>作る・使う・作らないを選び、維持する範囲を定める</figcaption>\n</figure>\n\n"
+        }
+      ]
+    },
+    {
+      "id": "essays/ai-verification-cost-and-learning",
+      "file": "src/content/essays/ai-verification-cost-and-learning.md",
+      "title": "AI時代の技術検証戦略 ― 何を試し、何を学び、いつ撤退するか",
+      "fullTextReviewed": true,
+      "beforeSha256": "f954a4cdcd8abde31c8344bfe4453c8b7b0a53ef00849e4c216fe3ae00795743",
+      "beforeCharacters": 3925,
+      "existingFigures": 0,
+      "images": [
+        {
+          "key": "verification-hero",
+          "id": "essays/ai-verification-cost-and-learning",
+          "beforeHeading": null,
+          "purpose": "試す価値を選ぶ",
+          "alt": "いくつかの小さな実験候補を前に、観察道具と記録を確かめる人の概念イラスト。",
+          "caption": "試した数より、次の判断に残るもの",
+          "source": "/assets/essay-visuals/verification-hero.webp",
+          "block": "<figure class=\"essay-illustration essay-hero\" data-essay-visual=\"verification-hero\">\n  <img src=\"/assets/essay-visuals/verification-hero.webp\" alt=\"いくつかの小さな実験候補を前に、観察道具と記録を確かめる人の概念イラスト。\" width=\"704\" height=\"396\" />\n  <figcaption>試した数より、次の判断に残るもの</figcaption>\n</figure>\n\n"
+        },
+        {
+          "key": "verification-learning",
+          "id": "essays/ai-verification-cost-and-learning",
+          "beforeHeading": "## 4. 何を学べば、技術が変わっても役立つのか",
+          "purpose": "道具が変わっても持ち運べる学び",
+          "alt": "異なる観察道具のそばで、確かめた知見を一冊の野帳へ整理する概念イラスト。",
+          "caption": "道具の使い方から、問題を捉え直す知識へ",
+          "source": "/assets/essay-visuals/verification-learning.webp",
+          "block": "<figure class=\"essay-illustration\" data-essay-visual=\"verification-learning\">\n  <img src=\"/assets/essay-visuals/verification-learning.webp\" alt=\"異なる観察道具のそばで、確かめた知見を一冊の野帳へ整理する概念イラスト。\" width=\"704\" height=\"396\" />\n  <figcaption>道具の使い方から、問題を捉え直す知識へ</figcaption>\n</figure>\n\n"
+        }
+      ]
+    },
+    {
+      "id": "essays/legacy-change-and-retirement",
+      "file": "src/content/essays/legacy-change-and-retirement.md",
+      "title": "レガシーシステムは、変えやすくしながら終わらせる",
+      "fullTextReviewed": true,
+      "beforeSha256": "2d01666e16c89075df650f05ca00328c1388c3fd2ae8b79d654d174092974364",
+      "beforeCharacters": 3297,
+      "existingFigures": 0,
+      "images": [
+        {
+          "key": "lifecycle-hero",
+          "id": "essays/legacy-change-and-retirement",
+          "beforeHeading": null,
+          "purpose": "使い続けながら引き継ぐ",
+          "alt": "古い橋と後継の橋を、人の往来を保ちながら手入れする概念イラスト。",
+          "caption": "今日の役割を保ちながら、引き継げる状態へ",
+          "source": "/assets/essay-visuals/lifecycle-hero.webp",
+          "block": "<figure class=\"essay-illustration essay-hero\" data-essay-visual=\"lifecycle-hero\">\n  <img src=\"/assets/essay-visuals/lifecycle-hero.webp\" alt=\"古い橋と後継の橋を、人の往来を保ちながら手入れする概念イラスト。\" width=\"704\" height=\"396\" />\n  <figcaption>今日の役割を保ちながら、引き継げる状態へ</figcaption>\n</figure>\n\n"
+        },
+        {
+          "key": "lifecycle-transfer",
+          "id": "essays/legacy-change-and-retirement",
+          "beforeHeading": "## 機能と実装を分離し、役割を移す",
+          "purpose": "役割を保ち、実装を移す",
+          "alt": "一本の織物を二つの織機の間で丁寧に受け渡す概念イラスト。",
+          "caption": "必要な機能を保ち、実装の役割を段階的に移す",
+          "source": "/assets/essay-visuals/lifecycle-transfer.webp",
+          "block": "<figure class=\"essay-illustration\" data-essay-visual=\"lifecycle-transfer\">\n  <img src=\"/assets/essay-visuals/lifecycle-transfer.webp\" alt=\"一本の織物を二つの織機の間で丁寧に受け渡す概念イラスト。\" width=\"704\" height=\"396\" />\n  <figcaption>必要な機能を保ち、実装の役割を段階的に移す</figcaption>\n</figure>\n\n"
+        }
+      ]
+    },
+    {
+      "id": "essays/ai-roles-beyond-fde",
+      "file": "src/content/essays/ai-roles-beyond-fde.md",
+      "title": "AIの業務適用を、職種名ではなく責任から設計する",
+      "fullTextReviewed": true,
+      "beforeSha256": "34db2b994987ff376713ff938f8fee5d262576c6644957bd0cb11b7c289ba00d",
+      "beforeCharacters": 4034,
+      "existingFigures": 0,
+      "images": [
+        {
+          "key": "roles-hero",
+          "id": "essays/ai-roles-beyond-fde",
+          "beforeHeading": null,
+          "purpose": "名前より担う仕事を見る",
+          "alt": "異なる楽器の奏者が同じ楽譜を確かめ、それぞれの役割を合わせる概念イラスト。",
+          "caption": "必要な責任から、専門性と体制を組み合わせる",
+          "source": "/assets/essay-visuals/roles-hero.webp",
+          "block": "<figure class=\"essay-illustration essay-hero\" data-essay-visual=\"roles-hero\">\n  <img src=\"/assets/essay-visuals/roles-hero.webp\" alt=\"異なる楽器の奏者が同じ楽譜を確かめ、それぞれの役割を合わせる概念イラスト。\" width=\"704\" height=\"396\" />\n  <figcaption>必要な責任から、専門性と体制を組み合わせる</figcaption>\n</figure>\n\n"
+        },
+        {
+          "key": "roles-handoff",
+          "id": "essays/ai-roles-beyond-fde",
+          "beforeHeading": "## AI間の分担と、検証の独立性を分ける",
+          "purpose": "成果物と根拠を受け渡す",
+          "alt": "付箋を付けた資料と確認の道具を、次の担当者へ手渡す概念イラスト。",
+          "caption": "成果物とともに、根拠と確認の状態を渡す",
+          "source": "/assets/essay-visuals/roles-handoff.webp",
+          "block": "<figure class=\"essay-illustration\" data-essay-visual=\"roles-handoff\">\n  <img src=\"/assets/essay-visuals/roles-handoff.webp\" alt=\"付箋を付けた資料と確認の道具を、次の担当者へ手渡す概念イラスト。\" width=\"704\" height=\"396\" />\n  <figcaption>成果物とともに、根拠と確認の状態を渡す</figcaption>\n</figure>\n\n"
+        }
+      ]
+    },
+    {
+      "id": "essays/ai-capability-and-organization",
+      "file": "src/content/essays/ai-capability-and-organization.md",
+      "title": "AIの進化を、組織の業務能力へつなげる",
+      "fullTextReviewed": true,
+      "beforeSha256": "430edac01ab3e0c30d32f683b05edcc7162248faec4c7aff8be6f2689d76798d",
+      "beforeCharacters": 4977,
+      "existingFigures": 0,
+      "images": [
+        {
+          "key": "organization-hero",
+          "id": "essays/ai-capability-and-organization",
+          "beforeHeading": null,
+          "purpose": "道具の性能と仕事の仕組み",
+          "alt": "工房で回転台だけでなく、材料の準備、造形、検査を共同で整える概念イラスト。",
+          "caption": "良い道具を、仕事として生かせる仕組みへ",
+          "source": "/assets/essay-visuals/organization-hero.webp",
+          "block": "<figure class=\"essay-illustration essay-hero\" data-essay-visual=\"organization-hero\">\n  <img src=\"/assets/essay-visuals/organization-hero.webp\" alt=\"工房で回転台だけでなく、材料の準備、造形、検査を共同で整える概念イラスト。\" width=\"704\" height=\"396\" />\n  <figcaption>良い道具を、仕事として生かせる仕組みへ</figcaption>\n</figure>\n\n"
+        },
+        {
+          "key": "organization-cycle",
+          "id": "essays/ai-capability-and-organization",
+          "beforeHeading": "## 教育と運用を、一つの更新サイクルにする",
+          "purpose": "実践を次の学びへ戻す",
+          "alt": "工房の試作品と観察記録を囲み、次の作り方を学び直す概念イラスト。",
+          "caption": "現場の結果を、役割・資料・学びへ戻す",
+          "source": "/assets/essay-visuals/organization-cycle.webp",
+          "block": "<figure class=\"essay-illustration\" data-essay-visual=\"organization-cycle\">\n  <img src=\"/assets/essay-visuals/organization-cycle.webp\" alt=\"工房の試作品と観察記録を囲み、次の作り方を学び直す概念イラスト。\" width=\"704\" height=\"396\" />\n  <figcaption>現場の結果を、役割・資料・学びへ戻す</figcaption>\n</figure>\n\n"
+        }
+      ]
+    },
+    {
+      "id": "essays/ai-case-sharing-and-judgment",
+      "file": "src/content/essays/ai-case-sharing-and-judgment.md",
+      "title": "AI活用事例は、なぜノウハウにならないのか",
+      "fullTextReviewed": true,
+      "beforeSha256": "cc48d70f0224ce37d951267b836163779b883f32235b16bcb57f4df389cfc4b7",
+      "beforeCharacters": 3380,
+      "existingFigures": 0,
+      "images": [
+        {
+          "key": "knowledge-hero",
+          "id": "essays/ai-case-sharing-and-judgment",
+          "beforeHeading": null,
+          "purpose": "完成品から判断の理由へ",
+          "alt": "完成した椅子だけでなく、接合の仕方と選んだ理由を見せ合う職人の概念イラスト。",
+          "caption": "出来上がったものと、そう作った理由を共有する",
+          "source": "/assets/essay-visuals/knowledge-hero.webp",
+          "block": "<figure class=\"essay-illustration essay-hero\" data-essay-visual=\"knowledge-hero\">\n  <img src=\"/assets/essay-visuals/knowledge-hero.webp\" alt=\"完成した椅子だけでなく、接合の仕方と選んだ理由を見せ合う職人の概念イラスト。\" width=\"704\" height=\"396\" />\n  <figcaption>出来上がったものと、そう作った理由を共有する</figcaption>\n</figure>\n\n"
+        },
+        {
+          "key": "knowledge-conditions",
+          "id": "essays/ai-case-sharing-and-judgment",
+          "beforeHeading": "## 再利用する原則と、定義し直す条件を分ける",
+          "purpose": "原則を生かし、条件を見直す",
+          "alt": "植物の根と育て方の記録を確かめ、別の鉢の条件へ合わせる概念イラスト。",
+          "caption": "同じ方法を写す前に、適用する条件を確かめる",
+          "source": "/assets/essay-visuals/knowledge-conditions.webp",
+          "block": "<figure class=\"essay-illustration\" data-essay-visual=\"knowledge-conditions\">\n  <img src=\"/assets/essay-visuals/knowledge-conditions.webp\" alt=\"植物の根と育て方の記録を確かめ、別の鉢の条件へ合わせる概念イラスト。\" width=\"704\" height=\"396\" />\n  <figcaption>同じ方法を写す前に、適用する条件を確かめる</figcaption>\n</figure>\n\n"
+        }
+      ]
+    },
+    {
+      "id": "essays/from-ai-efficiency-to-value",
+      "file": "src/content/essays/from-ai-efficiency-to-value.md",
+      "title": "AIで生まれた時間を、何へ配分するか",
+      "fullTextReviewed": true,
+      "beforeSha256": "2a73fa1b9a62e42a090397829920156f5acba6c254970ef4f49cb91145f0df60",
+      "beforeCharacters": 4911,
+      "existingFigures": 0,
+      "images": [
+        {
+          "key": "time-hero",
+          "id": "essays/from-ai-efficiency-to-value",
+          "beforeHeading": null,
+          "purpose": "余力の使い道を選ぶ",
+          "alt": "砂時計のそばに本、手入れ道具、小さな苗、空いた椅子が並ぶ概念イラスト。",
+          "caption": "生まれた余力を、何へ配分するか",
+          "source": "/assets/essay-visuals/time-hero.webp",
+          "block": "<figure class=\"essay-illustration essay-hero\" data-essay-visual=\"time-hero\">\n  <img src=\"/assets/essay-visuals/time-hero.webp\" alt=\"砂時計のそばに本、手入れ道具、小さな苗、空いた椅子が並ぶ概念イラスト。\" width=\"704\" height=\"396\" />\n  <figcaption>生まれた余力を、何へ配分するか</figcaption>\n</figure>\n\n"
+        },
+        {
+          "key": "time-allocation",
+          "id": "essays/from-ai-efficiency-to-value",
+          "beforeHeading": "## 個人の生産性を組織の判断につなぐ",
+          "purpose": "使途と優先順位を決める",
+          "alt": "人々が作業用の小片を机に配置し、空白の時間も残しながら計画する概念イラスト。",
+          "caption": "何を始め、何を減らし、どこに余裕を残すか",
+          "source": "/assets/essay-visuals/time-allocation.webp",
+          "block": "<figure class=\"essay-illustration\" data-essay-visual=\"time-allocation\">\n  <img src=\"/assets/essay-visuals/time-allocation.webp\" alt=\"人々が作業用の小片を机に配置し、空白の時間も残しながら計画する概念イラスト。\" width=\"704\" height=\"396\" />\n  <figcaption>何を始め、何を減らし、どこに余裕を残すか</figcaption>\n</figure>\n\n"
+        }
+      ]
+    },
+    {
+      "id": "essays/human-ai-collaborative-review",
+      "file": "src/content/essays/human-ai-collaborative-review.md",
+      "title": "人間とAIのレビューを、受入条件から設計する",
+      "fullTextReviewed": true,
+      "beforeSha256": "27c339ff923de33f6a89c785d42fd55299a103c66ef15a16ec8c6d439bd3c738",
+      "beforeCharacters": 5397,
+      "existingFigures": 1,
+      "images": [
+        {
+          "key": "review-hero",
+          "id": "essays/human-ai-collaborative-review",
+          "beforeHeading": null,
+          "purpose": "実物と根拠から判断する",
+          "alt": "同じ資料を二つの視点で読み、参照資料と確かめ合わせる概念イラスト。",
+          "caption": "同じ成果物を見て、判断と根拠を持ち寄る",
+          "source": "/assets/essay-visuals/review-hero.webp",
+          "block": "<figure class=\"essay-illustration essay-hero\" data-essay-visual=\"review-hero\">\n  <img src=\"/assets/essay-visuals/review-hero.webp\" alt=\"同じ資料を二つの視点で読み、参照資料と確かめ合わせる概念イラスト。\" width=\"704\" height=\"396\" />\n  <figcaption>同じ成果物を見て、判断と根拠を持ち寄る</figcaption>\n</figure>\n\n"
+        },
+        {
+          "key": "review-author",
+          "id": "essays/human-ai-collaborative-review",
+          "beforeHeading": "## 著者が理解し、公開する内容を確定する",
+          "purpose": "自分の理解で確定する",
+          "alt": "書き手が複数の参照資料へ戻り、原稿の内容を自ら確認する概念イラスト。",
+          "caption": "理解し、根拠を確かめ、公開する内容を決める",
+          "source": "/assets/essay-visuals/review-author.webp",
+          "block": "<figure class=\"essay-illustration\" data-essay-visual=\"review-author\">\n  <img src=\"/assets/essay-visuals/review-author.webp\" alt=\"書き手が複数の参照資料へ戻り、原稿の内容を自ら確認する概念イラスト。\" width=\"704\" height=\"396\" />\n  <figcaption>理解し、根拠を確かめ、公開する内容を決める</figcaption>\n</figure>\n\n"
+        }
+      ]
+    },
+    {
+      "id": "foundations/ai-business-design/evaluating-business-efficiency",
+      "file": "src/content/foundations/ai-business-design/evaluating-business-efficiency.md",
+      "title": "AIで速く作れても、仕事は速く終わらない",
+      "fullTextReviewed": true,
+      "beforeSha256": "277fe0867388dbe0cbcb51cc001c5245e68bce9d0b3a7270f8fc629d60b27958",
+      "beforeCharacters": 2592,
+      "existingFigures": 0,
+      "images": [
+        {
+          "key": "completion-hero",
+          "id": "foundations/ai-business-design/evaluating-business-efficiency",
+          "beforeHeading": null,
+          "purpose": "完成までの仕事を見る",
+          "alt": "整った書類の向こうで、人々が模型と説明を照らし合わせる概念イラスト。",
+          "caption": "生成の先にある、理解・説明・合意までを見る",
+          "source": "/assets/essay-visuals/completion-hero.webp",
+          "block": "<figure class=\"essay-illustration essay-hero\" data-essay-visual=\"completion-hero\">\n  <img src=\"/assets/essay-visuals/completion-hero.webp\" alt=\"整った書類の向こうで、人々が模型と説明を照らし合わせる概念イラスト。\" width=\"704\" height=\"396\" />\n  <figcaption>生成の先にある、理解・説明・合意までを見る</figcaption>\n</figure>\n\n"
+        },
+        {
+          "key": "completion-explain",
+          "id": "foundations/ai-business-design/evaluating-business-efficiency",
+          "beforeHeading": "## 自分の言葉で説明できることを確かめる",
+          "purpose": "相手が判断できる表現へ",
+          "alt": "設計者が資料と小さな構造模型を使い、相手へ仕組みを説明する概念イラスト。",
+          "caption": "相手に説明することで、自分の理解も確かめる",
+          "source": "/assets/essay-visuals/completion-explain.webp",
+          "block": "<figure class=\"essay-illustration\" data-essay-visual=\"completion-explain\">\n  <img src=\"/assets/essay-visuals/completion-explain.webp\" alt=\"設計者が資料と小さな構造模型を使い、相手へ仕組みを説明する概念イラスト。\" width=\"704\" height=\"396\" />\n  <figcaption>相手に説明することで、自分の理解も確かめる</figcaption>\n</figure>\n\n"
+        }
+      ],
+      "chart": {
+        "key": "completion-chart",
+        "purpose": "生成時間だけでなく、同じ完成条件までの工程合計を共通尺度で比較する",
+        "beforeText": "この仮例では、並行作業も待ち時間もないため、経過時間も100分になります。",
+        "block": "<figure class=\"diagram diagram-static editorial-figure\" data-essay-visual=\"completion-chart\">\n  <div class=\"editorial-wide\">\n    <img class=\"diagram-light\" src=\"/assets/essay-visuals/completion-time-wide-light.svg\" alt=\"従来60分に対し、AI生成10分、内容確認20分、修正20分、説明準備20分、差し戻し30分で合計100分となる説明用の仮例。\" width=\"660\" height=\"258\" />\n    <img class=\"diagram-dark\" src=\"/assets/essay-visuals/completion-time-wide-dark.svg\" alt=\"従来60分に対し、AI生成10分、内容確認20分、修正20分、説明準備20分、差し戻し30分で合計100分となる説明用の仮例。\" width=\"660\" height=\"258\" />\n  </div>\n  <div class=\"editorial-narrow\">\n    <img class=\"diagram-light\" src=\"/assets/essay-visuals/completion-time-narrow-light.svg\" alt=\"従来60分に対し、AI生成10分、内容確認20分、修正20分、説明準備20分、差し戻し30分で合計100分となる説明用の仮例。\" width=\"280\" height=\"356\" />\n    <img class=\"diagram-dark\" src=\"/assets/essay-visuals/completion-time-narrow-dark.svg\" alt=\"従来60分に対し、AI生成10分、内容確認20分、修正20分、説明準備20分、差し戻し30分で合計100分となる説明用の仮例。\" width=\"280\" height=\"356\" />\n  </div>\n  <figcaption>同じ完成条件で比べる工程時間（並行作業・待ち時間のない仮例）</figcaption>\n</figure>\n\n",
+        "minutes": [
+          10,
+          20,
+          20,
+          20,
+          30
+        ],
+        "baselineMinutes": 60,
+        "sumMinutes": 100
+      }
+    }
+  ]
+}

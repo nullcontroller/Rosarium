@@ -15,6 +15,17 @@ last_updated: "2026-12-14"
 published_at: "2026-11-25"
 ---
 
+<figure class="diagram diagram-static editorial-figure portfolio-concept" data-portfolio-concept="organization" data-essay-visual="organization">
+<div class="editorial-wide">
+<img class="diagram-light" src="/assets/portfolio-concepts/organization-wide-light.svg" width="660" height="256" alt="AI能力と組織能力の間に必要な責任分担・教育・運用を示す概念イラスト。" />
+<img class="diagram-dark" src="/assets/portfolio-concepts/organization-wide-dark.svg" width="660" height="256" alt="AI能力と組織能力の間に必要な責任分担・教育・運用を示す概念イラスト。" />
+</div>
+<div class="editorial-narrow">
+<img class="diagram-light" src="/assets/portfolio-concepts/organization-narrow-light.svg" width="280" height="374" alt="AI能力と組織能力の間に必要な責任分担・教育・運用を示す概念イラスト。" />
+<img class="diagram-dark" src="/assets/portfolio-concepts/organization-narrow-dark.svg" width="280" height="374" alt="AI能力と組織能力の間に必要な責任分担・教育・運用を示す概念イラスト。" />
+</div>
+<figcaption>技術の導入と、業務を運営する能力の整備をつなぐ（概念図）</figcaption></figure>
+
 AIの進歩を前提に、組織の仕事を再設計する
 
 ## はじめに｜AIが賢くなれば、組織も賢くなるのか

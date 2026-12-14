@@ -1,0 +1,50 @@
+{
+  "baseline": "5856f739172d93c981c3bed10569300cf1bdc5cf",
+  "files": [
+    {
+      "file": "docs/authoring-guide.md",
+      "beforeSha256": "57b6dbb98f009ad5050d42edbe40a7b594b839ffdbdbfe59a4b2edb6ae2552cc",
+      "afterSha256": "9761e28b583b0ae80a153fa6bba326dd3c82f287a9603855a6ecff95531a285d"
+    },
+    {
+      "file": "package.json",
+      "beforeSha256": "fb190b8a3f73cedde79bc3ee92345c84322a5b7121aa9a3beb6b8fff573f1c46",
+      "afterSha256": "b1ad7b8a5f92390c1f6d4085052b270751681a10b0ce450460addf2573419bf4"
+    },
+    {
+      "file": "scripts/listing-order-fixture.mjs",
+      "beforeSha256": "0951ab68b7a4de95c928e43da25a390b8ad7a10a782af3a1efaed9b17631a7da",
+      "afterSha256": "9e5b181c6a13282606ea0ed611cc1390194eabafe1a632907d4e0a05e009abe5"
+    },
+    {
+      "file": "scripts/verify-listing-order.mjs",
+      "beforeSha256": "fca773c1d0159254208fa8dd52001be5ad606c6e3fb5ca5bc452dd03dc845d17",
+      "afterSha256": "b6b144f79ef429bd535f774a1746fee0714bf8d3cd89ed65a5028711230949de"
+    },
+    {
+      "file": "src/content/cases/customer-support-ai-dx.md",
+      "beforeSha256": "4ca4a7eba0eb67e2cd0d416cea34f2af75872125b915e3f146ee0ee536cb5c21",
+      "afterSha256": "6222da2cfb1cadd997f23a86aa3b1db164e6254f3c7076855918c20c90d17f7e"
+    },
+    {
+      "file": "src/content/cases/system-understanding.md",
+      "beforeSha256": "c1f516882435fa49ab809c334c4a613ba0a2778b4a62a7bd05c6d6bbf680601e",
+      "afterSha256": "072ce681756d14d4ad3b5513618421666d92d33138a24d77615e5b0fde7ddecd"
+    },
+    {
+      "file": "src/content/cases/three-ai-maintenance.md",
+      "beforeSha256": "0edc05e308f6ea4d0b52cedd48fcfc355b4ca5181631ccf26d04b9b3a922cfcf",
+      "afterSha256": "aa913fc44b3d5c63cea5cb575b7e8be83f55e2ef0f2b2db96a4ed8811248493f"
+    },
+    {
+      "file": "src/content/foundations/ai-business-design/evaluating-business-efficiency.md",
+      "beforeSha256": "277fe0867388dbe0cbcb51cc001c5245e68bce9d0b3a7270f8fc629d60b27958",
+      "afterSha256": "947568e47442a3b18da70f3f5e4a51551bcf48ab684cd17b12856e2682878328"
+    },
+    {
+      "file": "src/styles/global.css",
+      "beforeSha256": "7172d055a98024c1c31df90696b60548e60d79ac00260f96d5dbf8085720da83",
+      "afterSha256": "77d6c4d116e2d2f5aba94339c52ea8262e63acae01eae6301849d40bf3b3d37c"
+    }
+  ]
+}

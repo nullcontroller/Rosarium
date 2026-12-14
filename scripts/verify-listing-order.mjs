@@ -1,3 +1,4 @@
+import {beforeEssayVisuals} from "./essay-visual-fixture.mjs";
 import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
@@ -25,6 +26,6 @@ for(const [file,before] of Object.entries(baseline)){
  $('main ul,main ol,main .career-case-grid').each((_,el)=>{if($(el).closest('[data-growth-entry]').length)return;const ids=$(el).children().toArray().map(node=>{const links=$(node).find('a[href]');return links.length===1?idFor(links.attr('href')):undefined;});check(ids,file+': article links');if(ids.length>1&&ids.every(id=>byId.has(id)))groups++;});
  records.push({file,cards,groups,chapterOrderPreserved:true,membershipPreserved:true});
 }
-execFileSync('git',['diff','--exit-code','a31ec6405d9de9c6dabc6a854950b24cf59ac89f','--','src/content'],{stdio:'pipe'});
+for(const entry of entries){const file='src/content/'+entry.id+'.md';const raw=beforeEssayVisuals(file,fs.readFileSync(file,'utf8').replaceAll('\r\n','\n'));assert.equal(raw,execFileSync('git',['show','a31ec6405d9de9c6dabc6a854950b24cf59ac89f:'+file],{encoding:'utf8'}).replaceAll('\r\n','\n'),file+': original content and metadata');}
 console.log(`Listing order: ${records.length} HTML pages; creation-date order, membership, chapter navigation, history order and all content metadata preserved.`);
 if(process.env.LISTING_AUDIT_OUTPUT)fs.writeFileSync(process.env.LISTING_AUDIT_OUTPUT,JSON.stringify(records,null,2)+'\n');

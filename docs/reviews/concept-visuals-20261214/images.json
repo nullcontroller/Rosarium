@@ -1,0 +1,310 @@
+[
+  {
+    "file": "public/assets/portfolio-concepts/completion-narrow-dark.svg",
+    "sha256": "4a904944e1ab7d7027ef0fab2db8855757033b4dc1a6b2a6a18ef51ae8cbdc4b",
+    "bytes": 2124,
+    "width": 280,
+    "height": 374
+  },
+  {
+    "file": "public/assets/portfolio-concepts/completion-narrow-light.svg",
+    "sha256": "3b94aea0032d306336ccf37bec9a7e2689efb3441fec0c593b85f30c9e07148f",
+    "bytes": 2124,
+    "width": 280,
+    "height": 374
+  },
+  {
+    "file": "public/assets/portfolio-concepts/completion-wide-dark.svg",
+    "sha256": "c35a50e6daad67cc93595553414a859dc742c15c1ae3c05dd116a0d0153d9033",
+    "bytes": 2251,
+    "width": 660,
+    "height": 256
+  },
+  {
+    "file": "public/assets/portfolio-concepts/completion-wide-light.svg",
+    "sha256": "e7ddaa96c016a57714aa6e9afb4e90d9fc56a265c76733d5917c98ff97a679c7",
+    "bytes": 2251,
+    "width": 660,
+    "height": 256
+  },
+  {
+    "file": "public/assets/portfolio-concepts/knowledge-narrow-dark.svg",
+    "sha256": "c6c0f0df9ee5c8e991da2ea5db6fd10fedc79f624a3361f4eb637e4ebb6504ce",
+    "bytes": 2058,
+    "width": 280,
+    "height": 374
+  },
+  {
+    "file": "public/assets/portfolio-concepts/knowledge-narrow-light.svg",
+    "sha256": "f1069761ff10087f23f5500d7af34d014597f5da1397054eebfaf573663be1ec",
+    "bytes": 2058,
+    "width": 280,
+    "height": 374
+  },
+  {
+    "file": "public/assets/portfolio-concepts/knowledge-wide-dark.svg",
+    "sha256": "603a14b4c42a7ede17aac7c23582acd79d3ffdb84dcf23c015414bbdf95a839a",
+    "bytes": 2234,
+    "width": 660,
+    "height": 256
+  },
+  {
+    "file": "public/assets/portfolio-concepts/knowledge-wide-light.svg",
+    "sha256": "0c4bb5f586a5d249756df60b232c02e83bed71ff165f879b94b3f27ca3a37c74",
+    "bytes": 2234,
+    "width": 660,
+    "height": 256
+  },
+  {
+    "file": "public/assets/portfolio-concepts/lifecycle-narrow-dark.svg",
+    "sha256": "ed3b9c293cf9c10435c803c6a61f618de23470080cefdb741fea65a567c26808",
+    "bytes": 2494,
+    "width": 280,
+    "height": 374
+  },
+  {
+    "file": "public/assets/portfolio-concepts/lifecycle-narrow-light.svg",
+    "sha256": "4468ed4069c122cc09d50646013097af8a882d4eb302acb861ec978ca1bb7bbd",
+    "bytes": 2494,
+    "width": 280,
+    "height": 374
+  },
+  {
+    "file": "public/assets/portfolio-concepts/lifecycle-wide-dark.svg",
+    "sha256": "f39d9cb06640cadf64922e784d8b2378dc85261661482ac60309db23a22eb8d4",
+    "bytes": 2352,
+    "width": 660,
+    "height": 256
+  },
+  {
+    "file": "public/assets/portfolio-concepts/lifecycle-wide-light.svg",
+    "sha256": "97bb8743229a5721f252c3143fb2aa0af38479dba07e3b4bc06f8e62e60d8c13",
+    "bytes": 2352,
+    "width": 660,
+    "height": 256
+  },
+  {
+    "file": "public/assets/portfolio-concepts/maintenance-cover-narrow-dark.svg",
+    "sha256": "ac65875a8969178b325e670257d0c9deea2b858541705f6132936bc030879e4f",
+    "bytes": 2957,
+    "width": 280,
+    "height": 438
+  },
+  {
+    "file": "public/assets/portfolio-concepts/maintenance-cover-narrow-light.svg",
+    "sha256": "4a23e95262d5b3e911c580524197364a18b923736719bd455d03c529aedcfd6a",
+    "bytes": 2957,
+    "width": 280,
+    "height": 438
+  },
+  {
+    "file": "public/assets/portfolio-concepts/maintenance-cover-wide-dark.svg",
+    "sha256": "7716e74dc29d346d90ccd72e7b463293a2fb17f72335520c555271eb50fe2ab6",
+    "bytes": 2837,
+    "width": 660,
+    "height": 256
+  },
+  {
+    "file": "public/assets/portfolio-concepts/maintenance-cover-wide-light.svg",
+    "sha256": "b43153fcc15d25aeb64715ad72f995ad2c96971a7ed08f1a78b3bd6710617cad",
+    "bytes": 2837,
+    "width": 660,
+    "height": 256
+  },
+  {
+    "file": "public/assets/portfolio-concepts/organization-narrow-dark.svg",
+    "sha256": "3fa394a37cf4adc25e07d8a64f8e98a415b5b2f5a42f55738016a00deff355ca",
+    "bytes": 2066,
+    "width": 280,
+    "height": 374
+  },
+  {
+    "file": "public/assets/portfolio-concepts/organization-narrow-light.svg",
+    "sha256": "d390fbef38bd7b87e83ddef77d44070bcbe18ea899a21485ea3c2cff46b48bec",
+    "bytes": 2066,
+    "width": 280,
+    "height": 374
+  },
+  {
+    "file": "public/assets/portfolio-concepts/organization-wide-dark.svg",
+    "sha256": "90e387f7415342bbb2bb161591116b847bffd46eb3bfd7c74bdb564ddc784e7e",
+    "bytes": 2261,
+    "width": 660,
+    "height": 256
+  },
+  {
+    "file": "public/assets/portfolio-concepts/organization-wide-light.svg",
+    "sha256": "9d12acf81494149aba1b432888120ac2eaeb66e88cd4639b9c802c1500320be6",
+    "bytes": 2261,
+    "width": 660,
+    "height": 256
+  },
+  {
+    "file": "public/assets/portfolio-concepts/review-narrow-dark.svg",
+    "sha256": "a992bf058cd49cdc6678fc297b034e4706c7dcbeb55409de2db3e050a939762c",
+    "bytes": 3230,
+    "width": 280,
+    "height": 374
+  },
+  {
+    "file": "public/assets/portfolio-concepts/review-narrow-light.svg",
+    "sha256": "66fcc27028e72514811f1d694a6b448afeea303279b2138458a649bcfa3874a0",
+    "bytes": 3230,
+    "width": 280,
+    "height": 374
+  },
+  {
+    "file": "public/assets/portfolio-concepts/review-wide-dark.svg",
+    "sha256": "feda8a4d4f82329b3cc8fbf85cc8a3ffff69b35e8179db507ba1147a4a68adcd",
+    "bytes": 3233,
+    "width": 660,
+    "height": 256
+  },
+  {
+    "file": "public/assets/portfolio-concepts/review-wide-light.svg",
+    "sha256": "aed05c412e493fff88387700c1a50c852ba51b326f22ad6c0343ffbe990520c2",
+    "bytes": 3233,
+    "width": 660,
+    "height": 256
+  },
+  {
+    "file": "public/assets/portfolio-concepts/roles-narrow-dark.svg",
+    "sha256": "4ade367473f91bf3e731ba399c2470cdee4622f30a81e43f94a4905f079f022f",
+    "bytes": 3433,
+    "width": 280,
+    "height": 374
+  },
+  {
+    "file": "public/assets/portfolio-concepts/roles-narrow-light.svg",
+    "sha256": "7e9a0d9e9f941e855b5ae4d283c4ce6cf9484e5b57baf0d4ef082939cec0ae67",
+    "bytes": 3433,
+    "width": 280,
+    "height": 374
+  },
+  {
+    "file": "public/assets/portfolio-concepts/roles-wide-dark.svg",
+    "sha256": "c20534b00d4c8b62d5a1dce1394d38cdad75d9caf07c898be94f4792823bb9cd",
+    "bytes": 3680,
+    "width": 660,
+    "height": 256
+  },
+  {
+    "file": "public/assets/portfolio-concepts/roles-wide-light.svg",
+    "sha256": "2ecf9edb9432407da3c330857db0f3fd354f0b371a1cec35bce3ff9ff6b086dc",
+    "bytes": 3680,
+    "width": 660,
+    "height": 256
+  },
+  {
+    "file": "public/assets/portfolio-concepts/support-cover-narrow-dark.svg",
+    "sha256": "5d3c8b52a07bad8a2b422706af9b5d8fa5d89d42f046625897a450712b4f1084",
+    "bytes": 2220,
+    "width": 280,
+    "height": 374
+  },
+  {
+    "file": "public/assets/portfolio-concepts/support-cover-narrow-light.svg",
+    "sha256": "a2bdb02a1f82602e904186e2d902dc4371885c61cbc176717baae3bfbe9ccd16",
+    "bytes": 2220,
+    "width": 280,
+    "height": 374
+  },
+  {
+    "file": "public/assets/portfolio-concepts/support-cover-wide-dark.svg",
+    "sha256": "0ae912cf71f3d9c95aed5f8f65813d58334dbf880b1d0d0756d2b6510c1209a9",
+    "bytes": 2144,
+    "width": 660,
+    "height": 256
+  },
+  {
+    "file": "public/assets/portfolio-concepts/support-cover-wide-light.svg",
+    "sha256": "d14eebf759f7c524cd218a885bad40dd8565d2e901370b24c4d9cbab9aec22ad",
+    "bytes": 2144,
+    "width": 660,
+    "height": 256
+  },
+  {
+    "file": "public/assets/portfolio-concepts/system-cover-narrow-dark.svg",
+    "sha256": "b46f8ccd5c08764f5f3ca1c00fe19b5b7109384fcfe9c9520f8d07ccb607ee75",
+    "bytes": 2488,
+    "width": 280,
+    "height": 374
+  },
+  {
+    "file": "public/assets/portfolio-concepts/system-cover-narrow-light.svg",
+    "sha256": "00016cc9ecddb6be3d312da6c65ea227aa78cc277e8961802ce7786d86a40ac9",
+    "bytes": 2488,
+    "width": 280,
+    "height": 374
+  },
+  {
+    "file": "public/assets/portfolio-concepts/system-cover-wide-dark.svg",
+    "sha256": "93cb34b09f8e8aa7d22424a832a6f711293a5d36dffc7f7ba1cc99eebaffe2fd",
+    "bytes": 2592,
+    "width": 660,
+    "height": 256
+  },
+  {
+    "file": "public/assets/portfolio-concepts/system-cover-wide-light.svg",
+    "sha256": "a25aa1dae0230c79b234dd91ebadbef768f8e30e06978a28ab3b23902b89536a",
+    "bytes": 2592,
+    "width": 660,
+    "height": 256
+  },
+  {
+    "file": "public/assets/portfolio-concepts/time-narrow-dark.svg",
+    "sha256": "efe93261b59046009ed753814841b9389bd0a6b652429a26998e900399ef6497",
+    "bytes": 2476,
+    "width": 280,
+    "height": 374
+  },
+  {
+    "file": "public/assets/portfolio-concepts/time-narrow-light.svg",
+    "sha256": "14b7b826e1a2c8e2cdb478447ec6feb077107d9514bba6dd9bc99a59705763b9",
+    "bytes": 2476,
+    "width": 280,
+    "height": 374
+  },
+  {
+    "file": "public/assets/portfolio-concepts/time-wide-dark.svg",
+    "sha256": "f6daf20f4914922627e1125849e77c6e1868e442d0fd508bd5c90f3c665c7b08",
+    "bytes": 2505,
+    "width": 660,
+    "height": 256
+  },
+  {
+    "file": "public/assets/portfolio-concepts/time-wide-light.svg",
+    "sha256": "1618ccd71812902217e416628f9cd1c4642812b62d88cf75f8bae13e7bd9cdc4",
+    "bytes": 2505,
+    "width": 660,
+    "height": 256
+  },
+  {
+    "file": "public/assets/portfolio-concepts/verification-narrow-dark.svg",
+    "sha256": "65c36cec702b76624789c23955ed69c61b6ce94b6fe38537b2b30c62b52f44a5",
+    "bytes": 2682,
+    "width": 280,
+    "height": 374
+  },
+  {
+    "file": "public/assets/portfolio-concepts/verification-narrow-light.svg",
+    "sha256": "f74581934d3018a771ab4f18ccb788d1057847d6e5769821fe3192080b1daad3",
+    "bytes": 2682,
+    "width": 280,
+    "height": 374
+  },
+  {
+    "file": "public/assets/portfolio-concepts/verification-wide-dark.svg",
+    "sha256": "5bbaf27d04940d0bde8d1d5655b9d3c4abf2f708235c309ee0da820357d1aab3",
+    "bytes": 2689,
+    "width": 660,
+    "height": 256
+  },
+  {
+    "file": "public/assets/portfolio-concepts/verification-wide-light.svg",
+    "sha256": "3f2ff2ced68f9890cff255a36e09d56ed8a0f11c51fe9fd434ef470da60b7003",
+    "bytes": 2689,
+    "width": 660,
+    "height": 256
+  }
+]

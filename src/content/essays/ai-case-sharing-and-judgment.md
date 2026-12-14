@@ -15,6 +15,17 @@ last_updated: "2026-12-14"
 published_at: "2026-11-25"
 ---
 
+<figure class="diagram diagram-static editorial-figure portfolio-concept" data-portfolio-concept="knowledge" data-essay-visual="knowledge">
+<div class="editorial-wide">
+<img class="diagram-light" src="/assets/portfolio-concepts/knowledge-wide-light.svg" width="660" height="256" alt="成功手順だけでなく判断理由・適用条件を継承する関係を示す概念イラスト。" />
+<img class="diagram-dark" src="/assets/portfolio-concepts/knowledge-wide-dark.svg" width="660" height="256" alt="成功手順だけでなく判断理由・適用条件を継承する関係を示す概念イラスト。" />
+</div>
+<div class="editorial-narrow">
+<img class="diagram-light" src="/assets/portfolio-concepts/knowledge-narrow-light.svg" width="280" height="374" alt="成功手順だけでなく判断理由・適用条件を継承する関係を示す概念イラスト。" />
+<img class="diagram-dark" src="/assets/portfolio-concepts/knowledge-narrow-dark.svg" width="280" height="374" alt="成功手順だけでなく判断理由・適用条件を継承する関係を示す概念イラスト。" />
+</div>
+<figcaption>手順に、判断の理由と適用条件を添える（概念図）</figcaption></figure>
+
 成功した作業と、再利用できる判断知識の違い
 
 ## はじめに｜成功事例の共有には、どのような価値があるのか

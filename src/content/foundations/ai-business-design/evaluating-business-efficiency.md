@@ -44,6 +44,17 @@ updated_at: "2026-10-08"
 update_type: revised
 ---
 
+<figure class="diagram diagram-static editorial-figure portfolio-concept" data-portfolio-concept="completion" data-essay-visual="completion">
+<div class="editorial-wide">
+<img class="diagram-light" src="/assets/portfolio-concepts/completion-wide-light.svg" width="660" height="256" alt="生成後の理解・説明・合意を完成条件へ含める概念イラスト。" />
+<img class="diagram-dark" src="/assets/portfolio-concepts/completion-wide-dark.svg" width="660" height="256" alt="生成後の理解・説明・合意を完成条件へ含める概念イラスト。" />
+</div>
+<div class="editorial-narrow">
+<img class="diagram-light" src="/assets/portfolio-concepts/completion-narrow-light.svg" width="280" height="374" alt="生成後の理解・説明・合意を完成条件へ含める概念イラスト。" />
+<img class="diagram-dark" src="/assets/portfolio-concepts/completion-narrow-dark.svg" width="280" height="374" alt="生成後の理解・説明・合意を完成条件へ含める概念イラスト。" />
+</div>
+<figcaption>生成から、理解・説明・合意までを仕事に含める（概念図）</figcaption></figure>
+
 AI導入によって、業務全体は本当に効率化したのでしょうか。評価の対象は、AIが生成する工程だけでなく、確認・説明・合意を経て成果物が使える状態になるまでです。
 
 ## AIが速くても、仕事が速いとは限らない
@@ -99,6 +110,18 @@ Markdownは、AIとの情報交換や要件の構造化、中間成果物とし�
 | 説明準備 | 20分 |
 | 差し戻し対応 | 30分 |
 | 工程時間の合計 | 100分 |
+
+<figure class="diagram diagram-static editorial-figure" data-essay-visual="completion-chart">
+  <div class="editorial-wide">
+    <img class="diagram-light" src="/assets/essay-visuals/completion-time-wide-light.svg" alt="従来60分に対し、AI生成10分、内容確認20分、修正20分、説明準備20分、差し戻し30分で合計100分となる説明用の仮例。" width="660" height="258" />
+    <img class="diagram-dark" src="/assets/essay-visuals/completion-time-wide-dark.svg" alt="従来60分に対し、AI生成10分、内容確認20分、修正20分、説明準備20分、差し戻し30分で合計100分となる説明用の仮例。" width="660" height="258" />
+  </div>
+  <div class="editorial-narrow">
+    <img class="diagram-light" src="/assets/essay-visuals/completion-time-narrow-light.svg" alt="従来60分に対し、AI生成10分、内容確認20分、修正20分、説明準備20分、差し戻し30分で合計100分となる説明用の仮例。" width="280" height="356" />
+    <img class="diagram-dark" src="/assets/essay-visuals/completion-time-narrow-dark.svg" alt="従来60分に対し、AI生成10分、内容確認20分、修正20分、説明準備20分、差し戻し30分で合計100分となる説明用の仮例。" width="280" height="356" />
+  </div>
+  <figcaption>同じ完成条件で比べる工程時間（並行作業・待ち時間のない仮例）</figcaption>
+</figure>
 
 この仮例では、並行作業も待ち時間もないため、経過時間も100分になります。生成が10分でも、後工程が増えれば仕事は早く終わりません。この数字から実際の削減率やROIを主張することはできません。
 

@@ -53,6 +53,8 @@ const type = contentType(entry);
 const articleType = ["実務事例", "個人開発事例", "仮想設計"].includes(type) ? `事例 / ${type}` : type;
 const isBookIntroduction = entry.id === "cases/customer-support-ai-dx";
 const content = splitRelatedContent(entry.rendered?.html || "");
+const openingConcept = content.body.match(/^\s*<figure\b[^>]*data-portfolio-concept="[^"]+"[\s\S]*?<\/figure>/)?.[0] ?? "";
+if (openingConcept) content.body = content.body.slice(openingConcept.length);
 const visibleEntries = await getCollection("pages", entry => publicEntry(entry) || isDraftPreview(entry, process.env.ROSARIUM_DRAFT_PREVIEW));
 const visibleIds = new Set(visibleEntries.map(entry => entry.id));
 const pendingIntegration = integrationPreview(entry.id, visibleIds, Boolean(process.env.ROSARIUM_DRAFT_PREVIEW));
@@ -125,7 +127,7 @@ const bookNavigation = series.length
   bookNavigation={bookNavigation}
   caseOverview={caseOverview}
 >
-  {(content.body.includes('editorial-figure') || content.body.includes('/diagrams/') || Object.keys(nativeDiagrams).some(source => content.body.includes(source))) && <link slot="head" rel="stylesheet" href={`${base}/diagrams/editorial/figures.css`} />}
+  {(Boolean(openingConcept) || content.body.includes('editorial-figure') || content.body.includes('/diagrams/') || Object.keys(nativeDiagrams).some(source => content.body.includes(source))) && <link slot="head" rel="stylesheet" href={`${base}/diagrams/editorial/figures.css`} />}
 
   {d.status === "draft" && <p class="meta" role="note">レビュー用初稿：内容・公開可否は所有者の確認前です。</p>}
   <article data-editorial-reviewed={content.body.includes('editorial-figure') || undefined} id={d.layer === "reference" ? "reference-main-browse" : undefined} data-lifecycle={d.lifecycle} data-archive-kind={getArchiveGroup(entry)} data-pagefind-body>
@@ -178,6 +180,7 @@ const bookNavigation = series.length
           ))}
         </p>
       )}
+      {openingConcept && <MarkdownBody html={openingConcept} />}
     </header>
     {pendingSuccessor && <aside data-integration-preview role="note">
       <p><strong>レビュー用：統合準備中</strong></p>

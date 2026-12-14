@@ -14,6 +14,17 @@ entry_points: [ai]
 tags: [品質保証, HITL, AI評価, レビュー]
 ---
 
+<figure class="diagram diagram-static editorial-figure portfolio-concept" data-portfolio-concept="review" data-essay-visual="review">
+<div class="editorial-wide">
+<img class="diagram-light" src="/assets/portfolio-concepts/review-wide-light.svg" width="660" height="256" alt="成果物と独立した根拠を照合し、受入判断へつなぐ概念イラスト。" />
+<img class="diagram-dark" src="/assets/portfolio-concepts/review-wide-dark.svg" width="660" height="256" alt="成果物と独立した根拠を照合し、受入判断へつなぐ概念イラスト。" />
+</div>
+<div class="editorial-narrow">
+<img class="diagram-light" src="/assets/portfolio-concepts/review-narrow-light.svg" width="280" height="374" alt="成果物と独立した根拠を照合し、受入判断へつなぐ概念イラスト。" />
+<img class="diagram-dark" src="/assets/portfolio-concepts/review-narrow-dark.svg" width="280" height="374" alt="成果物と独立した根拠を照合し、受入判断へつなぐ概念イラスト。" />
+</div>
+<figcaption>独立した根拠による確認と、利用者の受入判断（概念図）</figcaption></figure>
+
 AIに実装を頼み、別のAIにレビューを頼む。それでも自分で成果物を確認するのは、なぜでしょうか。
 
 「人間とAIでは見るところが違うから」と答えると、こんな疑問が浮かびます。同じ観点をレビューAIに教えれば、人間の確認は要らなくなるのではないか。

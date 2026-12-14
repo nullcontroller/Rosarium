@@ -1,0 +1,38 @@
+[
+  {
+    "id": "cases/customer-support-ai-dx",
+    "width": 1440,
+    "theme": "light",
+    "screenshot": "customer-support-ai-dx-1440-light.jpg"
+  },
+  {
+    "id": "cases/system-understanding",
+    "width": 1440,
+    "theme": "light",
+    "screenshot": "system-understanding-1440-light.jpg"
+  },
+  {
+    "id": "cases/three-ai-maintenance",
+    "width": 1440,
+    "theme": "light",
+    "screenshot": "three-ai-maintenance-1440-light.jpg"
+  },
+  {
+    "id": "cases/customer-support-ai-dx",
+    "width": 390,
+    "theme": "dark",
+    "screenshot": "customer-support-ai-dx-390-dark.jpg"
+  },
+  {
+    "id": "cases/system-understanding",
+    "width": 390,
+    "theme": "dark",
+    "screenshot": "system-understanding-390-dark.jpg"
+  },
+  {
+    "id": "cases/three-ai-maintenance",
+    "width": 390,
+    "theme": "dark",
+    "screenshot": "three-ai-maintenance-390-dark.jpg"
+  }
+]

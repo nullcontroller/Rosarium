@@ -1,0 +1,131 @@
+{
+  "baseline": "5856f739172d93c981c3bed10569300cf1bdc5cf",
+  "readerEvaluation": "未実施",
+  "articles": [
+    {
+      "id": "essays/ai-investment-and-organizational-judgment",
+      "file": "src/content/essays/ai-investment-and-organizational-judgment.md",
+      "title": "AI時代のIT投資戦略 ― 判断力を企業の資産にする",
+      "fullTextReviewed": true,
+      "beforeSha256": "d55485ea5b2108168cabb11e6476c99133ef9d520793dce7457340fd144df96b",
+      "beforeCharacters": 47943,
+      "existingFigures": 13,
+      "images": []
+    },
+    {
+      "id": "essays/ai-technical-debt-and-maintenance",
+      "file": "src/content/essays/ai-technical-debt-and-maintenance.md",
+      "title": "技術的負債を、何を根拠に返すのか",
+      "fullTextReviewed": true,
+      "beforeSha256": "2c668d49cb64c984db828134b9394135672f2cba62177f44d6f6d12398b08855",
+      "beforeCharacters": 8219,
+      "existingFigures": 2,
+      "images": []
+    },
+    {
+      "id": "essays/it-strategy-and-not-building",
+      "file": "src/content/essays/it-strategy-and-not-building.md",
+      "title": "AIで作れる時代に、保守できる範囲を設計する ― 作る・使う・作らないの判断",
+      "fullTextReviewed": true,
+      "beforeSha256": "e1372b83759c5e63a8c42bc6e1b8330c8952cdf96b44a5f3c446c110a9229518",
+      "beforeCharacters": 10244,
+      "existingFigures": 2,
+      "images": []
+    },
+    {
+      "id": "essays/ai-verification-cost-and-learning",
+      "file": "src/content/essays/ai-verification-cost-and-learning.md",
+      "title": "AI時代の技術検証戦略 ― 何を試し、何を学び、いつ撤退するか",
+      "fullTextReviewed": true,
+      "beforeSha256": "f954a4cdcd8abde31c8344bfe4453c8b7b0a53ef00849e4c216fe3ae00795743",
+      "beforeCharacters": 3925,
+      "existingFigures": 0,
+      "images": []
+    },
+    {
+      "id": "essays/legacy-change-and-retirement",
+      "file": "src/content/essays/legacy-change-and-retirement.md",
+      "title": "レガシーシステムは、変えやすくしながら終わらせる",
+      "fullTextReviewed": true,
+      "beforeSha256": "2d01666e16c89075df650f05ca00328c1388c3fd2ae8b79d654d174092974364",
+      "beforeCharacters": 3297,
+      "existingFigures": 0,
+      "images": []
+    },
+    {
+      "id": "essays/ai-roles-beyond-fde",
+      "file": "src/content/essays/ai-roles-beyond-fde.md",
+      "title": "AIの業務適用を、職種名ではなく責任から設計する",
+      "fullTextReviewed": true,
+      "beforeSha256": "34db2b994987ff376713ff938f8fee5d262576c6644957bd0cb11b7c289ba00d",
+      "beforeCharacters": 4034,
+      "existingFigures": 0,
+      "images": []
+    },
+    {
+      "id": "essays/ai-capability-and-organization",
+      "file": "src/content/essays/ai-capability-and-organization.md",
+      "title": "AIの進化を、組織の業務能力へつなげる",
+      "fullTextReviewed": true,
+      "beforeSha256": "430edac01ab3e0c30d32f683b05edcc7162248faec4c7aff8be6f2689d76798d",
+      "beforeCharacters": 4977,
+      "existingFigures": 0,
+      "images": []
+    },
+    {
+      "id": "essays/ai-case-sharing-and-judgment",
+      "file": "src/content/essays/ai-case-sharing-and-judgment.md",
+      "title": "AI活用事例は、なぜノウハウにならないのか",
+      "fullTextReviewed": true,
+      "beforeSha256": "cc48d70f0224ce37d951267b836163779b883f32235b16bcb57f4df389cfc4b7",
+      "beforeCharacters": 3380,
+      "existingFigures": 0,
+      "images": []
+    },
+    {
+      "id": "essays/from-ai-efficiency-to-value",
+      "file": "src/content/essays/from-ai-efficiency-to-value.md",
+      "title": "AIで生まれた時間を、何へ配分するか",
+      "fullTextReviewed": true,
+      "beforeSha256": "2a73fa1b9a62e42a090397829920156f5acba6c254970ef4f49cb91145f0df60",
+      "beforeCharacters": 4911,
+      "existingFigures": 0,
+      "images": []
+    },
+    {
+      "id": "essays/human-ai-collaborative-review",
+      "file": "src/content/essays/human-ai-collaborative-review.md",
+      "title": "人間とAIのレビューを、受入条件から設計する",
+      "fullTextReviewed": true,
+      "beforeSha256": "27c339ff923de33f6a89c785d42fd55299a103c66ef15a16ec8c6d439bd3c738",
+      "beforeCharacters": 5397,
+      "existingFigures": 1,
+      "images": []
+    },
+    {
+      "id": "foundations/ai-business-design/evaluating-business-efficiency",
+      "file": "src/content/foundations/ai-business-design/evaluating-business-efficiency.md",
+      "title": "AIで速く作れても、仕事は速く終わらない",
+      "fullTextReviewed": true,
+      "beforeSha256": "277fe0867388dbe0cbcb51cc001c5245e68bce9d0b3a7270f8fc629d60b27958",
+      "beforeCharacters": 2592,
+      "existingFigures": 0,
+      "images": [],
+      "chart": {
+        "key": "completion-chart",
+        "purpose": "生成時間だけでなく、同じ完成条件までの工程合計を共通尺度で比較する",
+        "beforeText": "この仮例では、並行作業も待ち時間もないため、経過時間も100分になります。",
+        "block": "<figure class=\"diagram diagram-static editorial-figure\" data-essay-visual=\"completion-chart\">\n  <div class=\"editorial-wide\">\n    <img class=\"diagram-light\" src=\"/assets/essay-visuals/completion-time-wide-light.svg\" alt=\"従来60分に対し、AI生成10分、内容確認20分、修正20分、説明準備20分、差し戻し30分で合計100分となる説明用の仮例。\" width=\"660\" height=\"258\" />\n    <img class=\"diagram-dark\" src=\"/assets/essay-visuals/completion-time-wide-dark.svg\" alt=\"従来60分に対し、AI生成10分、内容確認20分、修正20分、説明準備20分、差し戻し30分で合計100分となる説明用の仮例。\" width=\"660\" height=\"258\" />\n  </div>\n  <div class=\"editorial-narrow\">\n    <img class=\"diagram-light\" src=\"/assets/essay-visuals/completion-time-narrow-light.svg\" alt=\"従来60分に対し、AI生成10分、内容確認20分、修正20分、説明準備20分、差し戻し30分で合計100分となる説明用の仮例。\" width=\"280\" height=\"356\" />\n    <img class=\"diagram-dark\" src=\"/assets/essay-visuals/completion-time-narrow-dark.svg\" alt=\"従来60分に対し、AI生成10分、内容確認20分、修正20分、説明準備20分、差し戻し30分で合計100分となる説明用の仮例。\" width=\"280\" height=\"356\" />\n  </div>\n  <figcaption>同じ完成条件で比べる工程時間（並行作業・待ち時間のない仮例）</figcaption>\n</figure>\n\n",
+        "minutes": [
+          10,
+          20,
+          20,
+          20,
+          30
+        ],
+        "baselineMinutes": 60,
+        "sumMinutes": 100
+      }
+    }
+  ]
+}

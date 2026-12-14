@@ -1,0 +1,101 @@
+[
+  {
+    "id": "essays/ai-verification-cost-and-learning",
+    "file": "src/content/essays/ai-verification-cost-and-learning.md",
+    "purpose": "検証の目的・試す対象・学び・撤退の関係を示す",
+    "openingEvidence": [
+      "AIは、業務を効率化し、作業時間を短縮する技術として紹介されることが多い。文章作成、プログラミング、情報検索など、AIによって短時間で実行できる作業は増えている。",
+      "しかし、新しい技術を試せることと、その検証へ時間や費用を配分するべきことは同じではない。私は、技術を採用する前に、何を確かめるための検証なのかを問う必要があると考えている。"
+    ]
+  },
+  {
+    "id": "essays/legacy-change-and-retirement",
+    "file": "src/content/essays/legacy-change-and-retirement.md",
+    "purpose": "機能を継続しながら実装の役割を移す関係を示す",
+    "openingEvidence": [
+      "最近、私はレガシーシステムについて、\n**どう終わらせるか**\nそして、\n**終わらせるまでの間、どう楽に与件変更へ対応できるようにするか**\nを考えることが増えています。",
+      "新しいシステムを作る話は目立ちます。\n一方で、企業の現場には、\nすぐには捨てられない既存システムが大量に残っています。\nそれらは古いからといって、簡単に停止できるわけではありません。"
+    ]
+  },
+  {
+    "id": "essays/ai-roles-beyond-fde",
+    "file": "src/content/essays/ai-roles-beyond-fde.md",
+    "purpose": "職種名と担当責任を分け、六つの責任を組み合わせる",
+    "openingEvidence": [
+      "AIを導入するとき、「AIに詳しい人を置く」という方針だけでは、必要な仕事も責任も決まらない。何を改善するのか、どの情報を根拠にするのか、どこまで自動化するのか、誰が品質を確かめるのかを具体化する必要がある。",
+      "私は、AI人材を職種名から探す前に、業務を成立させるための責任を整理するべきだと考えている。ひとりが複数の役割を担う場合にも、採用する方式、成果物の受入条件、実行権限、運用後の変更責任を明らかにする。そこから、必要な専門性と組み合わせる体制を決めたい。"
+    ]
+  },
+  {
+    "id": "essays/ai-capability-and-organization",
+    "file": "src/content/essays/ai-capability-and-organization.md",
+    "purpose": "AI能力と組織能力の間に必要な責任分担・教育・運用を示す",
+    "openingEvidence": [
+      "AIは、かつて専門知識や多くの時間を必要とした作業を支援できるようになっている。文章作成、プログラミング、情報検索、分析。AIが扱える仕事の範囲は広がり、利用方法も変化している。",
+      "しかし、AIの能力が向上すれば、そのAIを導入した組織の能力も自動的に向上するのだろうか。私は、そうとは限らないと考えている。"
+    ]
+  },
+  {
+    "id": "essays/ai-case-sharing-and-judgment",
+    "file": "src/content/essays/ai-case-sharing-and-judgment.md",
+    "purpose": "成功手順だけでなく判断理由・適用条件を継承する関係を示す",
+    "openingEvidence": [
+      "私の会社では、AIの成功事例を共有する場が設けられている。AIをどのような業務に使い、何を実現したのか。こうした取り組みを知ることには、一定の意義があるだろう。",
+      "AIを使って問題を解決したという報告を聞いても、別の担当者が同じように問題を解決できるとは限らない。成功した作業の経過が分かっても、なぜその方法を選び、何を根拠に判断したのかが分からなければ、異なる状況に応用することは難しい。"
+    ]
+  },
+  {
+    "id": "essays/from-ai-efficiency-to-value",
+    "file": "src/content/essays/from-ai-efficiency-to-value.md",
+    "purpose": "生まれた時間の配分先を選ぶという主張を示す",
+    "openingEvidence": [
+      "「AIで8時間削減できた。その8時間を、誰の判断で、何のために使うのか？」ここでの8時間は説明用の仮定であり、実測成果でも、必ず再配分できる時間でもない。",
+      "仕事が早く終わったら、単純に次の仕事を増やすのか。レビューやテスト、学習、技術的負債の解消へ使うのか。それとも過剰な残業を減らし、無理なく仕事を続けられる状態を作るのか。同じ時間短縮でも、選択によって組織が得る成果は変わる。"
+    ]
+  },
+  {
+    "id": "essays/human-ai-collaborative-review",
+    "file": "src/content/essays/human-ai-collaborative-review.md",
+    "purpose": "成果物と独立した根拠を照合し、受入判断へつなぐ",
+    "openingEvidence": [
+      "AIに実装を頼み、別のAIにレビューを頼む。それでも自分で成果物を確認するのは、なぜでしょうか。",
+      "「人間とAIでは見るところが違うから」と答えると、こんな疑問が浮かびます。同じ観点をレビューAIに教えれば、人間の確認は要らなくなるのではないか。"
+    ]
+  },
+  {
+    "id": "foundations/ai-business-design/evaluating-business-efficiency",
+    "file": "src/content/foundations/ai-business-design/evaluating-business-efficiency.md",
+    "purpose": "生成後の理解・説明・合意を完成条件へ含める",
+    "openingEvidence": [
+      "AI導入によって、業務全体は本当に効率化したのでしょうか。評価の対象は、AIが生成する工程だけでなく、確認・説明・合意を経て成果物が使える状態になるまでです。",
+      "文章やコードを短時間で生成できても、後工程で確認や差し戻しが増えれば、仕事全体が速く終わるとは限りません。生成時間を短くすることと、業務を完了するまでの時間を短くすることは別です。"
+    ]
+  },
+  {
+    "id": "cases/customer-support-ai-dx",
+    "file": "src/content/cases/customer-support-ai-dx.md",
+    "purpose": "業務分析・PoC・原因分析・検索方式の改善・運用保守設計の関係",
+    "openingEvidence": [
+      "企画部から顧客サポート業務の改善について相談を受け、業務要件の決定、初期方式の検証、原因分析、検索設計の改善、継続利用のための運用保守設計へ進めた実務事例です。",
+      "複合機・プリンタのCS部では、8人が月1,500件の問い合わせに月**400時間**を要していました。企画部からは体制見直しと残業抑制を踏まえ、月**300時間以下**にする要求がありました。私はCS部の業務を分析し、定型問い合わせの自動回答と、人間が担う専門対応の境界を具体化しました。"
+    ]
+  },
+  {
+    "id": "cases/system-understanding",
+    "file": "src/content/cases/system-understanding.md",
+    "purpose": "既存C#プロジェクトを構造とユースケースの両面から分析しMarkdown仕様文書へ整理する関係",
+    "openingEvidence": [
+      "対象は約20年前に当社の中心的なソフトウェアとして開発された、多機能なシステムだった。終了を検討したこともあったが、長年の利用者・愛用者が多く、単純には廃止できなかった。",
+      "仕様書は存在したが、UIの説明が中心で内部仕様はほとんどなく、古い記述も更新されていなかった。現在の担当者も詳細を把握できず、長期間担当している委託作業者だけが知る情報もあった。"
+    ]
+  },
+  {
+    "id": "cases/three-ai-maintenance",
+    "file": "src/content/cases/three-ai-maintenance.md",
+    "purpose": "三つのAIの担当、人間の判断、要件定義8人日、UT評価までの内製と評価工程のみの委託",
+    "openingEvidence": [
+      "本書では、CRA対応に伴うセキュリティ要件の強化を契機として、レガシーシステムの暗号処理と異常系を見直した事例を扱う。",
+      "既存システムでは、暗号化したパスワードをレジストリへ保存し、利用時に復号していた。暗号方式をCNG APIおよびDPAPIへ変更したことで、暗号APIのエラー処理が生じた。また、レジストリ値の破損、読出し失敗といった異常系も整理する必要があり、完全化保守を行う事になった。"
+    ]
+  }
+]

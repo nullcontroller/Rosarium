@@ -1083,11 +1083,7 @@ blockquote {
 }
 /* Case opening visuals use landscape assets (around 16:9), without cropping.
    This does not constrain diagrams or other figures inside articles. */
-.book-cover[src$="/system-understanding-hero.jpg"],
-.book-cover[src$="/three-ai-maintenance-hero.jpg"] {
-  width: 100%;
-  height: auto;
-}
+
 .series {
   padding: 1.2rem;
   background: var(--soft);
@@ -2646,3 +2642,6 @@ article figure svg, .prose > svg { display: block; margin-inline: auto; }
 article figcaption, article figcaption p { text-align: center; }
 article figure > p, .prose .figure-note { text-align: left; }
 .prose .section-visual { float: none; margin-inline: auto; }
+
+/* Concise conceptual illustrations share existing static figure variants. */
+article .portfolio-concept { width: min(100%, 42rem); max-width: 42rem; margin: 1.25rem auto; }
