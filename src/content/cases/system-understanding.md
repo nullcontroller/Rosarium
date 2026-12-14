@@ -92,7 +92,6 @@ source:
 series: system-understanding
 series_title: ブラックボックス化したレガシーシステムの仕様を明文化する
 order: 0
-cover: /assets/cases/system-understanding-hero.jpg
 show_cover: false
 cover_alt: 分散したコード・資料・既存システムを解析し、現行仕様の文書へ整理する流れ
 ---

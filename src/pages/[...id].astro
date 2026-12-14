@@ -53,8 +53,6 @@ const type = contentType(entry);
 const articleType = ["実務事例", "個人開発事例", "仮想設計"].includes(type) ? `事例 / ${type}` : type;
 const isBookIntroduction = entry.id === "cases/customer-support-ai-dx";
 const content = splitRelatedContent(entry.rendered?.html || "");
-const essayHero = type === "論考" ? content.body.match(/^\s*<figure\b[^>]*class="essay-illustration essay-hero"[\s\S]*?<\/figure>/)?.[0] ?? "" : "";
-if (essayHero) content.body = content.body.slice(essayHero.length);
 const visibleEntries = await getCollection("pages", entry => publicEntry(entry) || isDraftPreview(entry, process.env.ROSARIUM_DRAFT_PREVIEW));
 const visibleIds = new Set(visibleEntries.map(entry => entry.id));
 const pendingIntegration = integrationPreview(entry.id, visibleIds, Boolean(process.env.ROSARIUM_DRAFT_PREVIEW));
@@ -180,7 +178,6 @@ const bookNavigation = series.length
           ))}
         </p>
       )}
-      {essayHero && <MarkdownBody html={essayHero} />}
     </header>
     {pendingSuccessor && <aside data-integration-preview role="note">
       <p><strong>レビュー用：統合準備中</strong></p>

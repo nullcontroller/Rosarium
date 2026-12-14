@@ -14,11 +14,6 @@ primaryCategory: continuous-value
 entry_points: [ai, dx]
 tags: [技術的負債, 保守, ソフトウェア設計, IT投資]
 ---
-<figure class="essay-illustration essay-hero" data-essay-visual="debt-hero">
-  <img src="/assets/essay-visuals/debt-hero.webp" alt="木組みの構造を調べ、必要な接合部だけを慎重に補修する職人の概念イラスト。" width="704" height="396" />
-  <figcaption>何を残し、どこから直すかを見極める</figcaption>
-</figure>
-
 
 AIで機能を作る時間が短くなっても、その機能の前提を理解し、依存先の変更へ対応し、安全に修正する能力が、同じ割合で増えるとは限りません。生成されたコードを取り込む速さだけで開発体制を評価すると、理解と検証を後回しにしたまま、維持する対象が増える可能性があります。
 

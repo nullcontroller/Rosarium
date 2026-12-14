@@ -1,0 +1,1589 @@
+[
+  {
+    "path": "/",
+    "images": [
+      {
+        "src": "/icons/brand-mark-96.9beb98e24a93.png",
+        "alt": ""
+      }
+    ]
+  },
+  {
+    "path": "/about/",
+    "images": [
+      {
+        "src": "/icons/brand-mark-96.9beb98e24a93.png",
+        "alt": ""
+      }
+    ]
+  },
+  {
+    "path": "/career/",
+    "images": [
+      {
+        "src": "/icons/brand-mark-96.9beb98e24a93.png",
+        "alt": ""
+      },
+      {
+        "src": "/diagrams/connected/editorial--career-expertise-wide-light.svg",
+        "alt": "現在の三つの専門性が、根拠を確認する技術的な判断力と調査・設計・検証・改善を支える。その基盤からITストラテジストとシステムアーキテクトを目指す。"
+      },
+      {
+        "src": "/diagrams/connected/editorial--career-expertise-wide-dark.svg",
+        "alt": "現在の三つの専門性が、根拠を確認する技術的な判断力と調査・設計・検証・改善を支える。その基盤からITストラテジストとシステムアーキテクトを目指す。"
+      },
+      {
+        "src": "/diagrams/connected/editorial--career-expertise-narrow-light.svg",
+        "alt": "現在の三つの専門性が、根拠を確認する技術的な判断力と調査・設計・検証・改善を支える。その基盤からITストラテジストとシステムアーキテクトを目指す。"
+      },
+      {
+        "src": "/diagrams/connected/editorial--career-expertise-narrow-dark.svg",
+        "alt": "現在の三つの専門性が、根拠を確認する技術的な判断力と調査・設計・検証・改善を支える。その基盤からITストラテジストとシステムアーキテクトを目指す。"
+      },
+      {
+        "src": "/diagrams/connected/editorial--career-problem-solving-wide-light.svg",
+        "alt": "調査、要件整理、設計・実装、検証の各工程を通じ、著者が根拠と要求・制約を確認し、方式と成果物の採否を判断する。AIは探索・情報整理・仮説提示・実装検証を支援する。工程は必要に応じて往復する。"
+      },
+      {
+        "src": "/diagrams/connected/editorial--career-problem-solving-wide-dark.svg",
+        "alt": "調査、要件整理、設計・実装、検証の各工程を通じ、著者が根拠と要求・制約を確認し、方式と成果物の採否を判断する。AIは探索・情報整理・仮説提示・実装検証を支援する。工程は必要に応じて往復する。"
+      },
+      {
+        "src": "/diagrams/connected/editorial--career-problem-solving-narrow-light.svg",
+        "alt": "調査、要件整理、設計・実装、検証の各工程を通じ、著者が根拠と要求・制約を確認し、方式と成果物の採否を判断する。AIは探索・情報整理・仮説提示・実装検証を支援する。工程は必要に応じて往復する。"
+      },
+      {
+        "src": "/diagrams/connected/editorial--career-problem-solving-narrow-dark.svg",
+        "alt": "調査、要件整理、設計・実装、検証の各工程を通じ、著者が根拠と要求・制約を確認し、方式と成果物の採否を判断する。AIは探索・情報整理・仮説提示・実装検証を支援する。工程は必要に応じて往復する。"
+      }
+    ]
+  },
+  {
+    "path": "/cases/",
+    "images": [
+      {
+        "src": "/icons/brand-mark-96.9beb98e24a93.png",
+        "alt": ""
+      }
+    ]
+  },
+  {
+    "path": "/cases/ai-technical-investigation/",
+    "images": [
+      {
+        "src": "/icons/brand-mark-96.9beb98e24a93.png",
+        "alt": ""
+      }
+    ]
+  },
+  {
+    "path": "/cases/ai-technical-investigation/background/",
+    "images": [
+      {
+        "src": "/icons/brand-mark-96.9beb98e24a93.png",
+        "alt": ""
+      },
+      {
+        "src": "/diagrams/connected/investigation--architecture-wide-light.svg",
+        "alt": "Aは上位アプリケーション、Bは私の担当する通信インターフェース、Cは別担当のデバイス通信処理である。Cは通信ライブラリを利用する。"
+      },
+      {
+        "src": "/diagrams/connected/investigation--architecture-narrow-light.svg",
+        "alt": "Aは上位アプリケーション、Bは私の担当する通信インターフェース、Cは別担当のデバイス通信処理である。Cは通信ライブラリを利用する。"
+      },
+      {
+        "src": "/diagrams/connected/investigation--architecture-wide-dark.svg",
+        "alt": "Aは上位アプリケーション、Bは私の担当する通信インターフェース、Cは別担当のデバイス通信処理である。Cは通信ライブラリを利用する。"
+      },
+      {
+        "src": "/diagrams/connected/investigation--architecture-narrow-dark.svg",
+        "alt": "Aは上位アプリケーション、Bは私の担当する通信インターフェース、Cは別担当のデバイス通信処理である。Cは通信ライブラリを利用する。"
+      }
+    ]
+  },
+  {
+    "path": "/cases/ai-technical-investigation/crash-resolution/",
+    "images": [
+      {
+        "src": "/icons/brand-mark-96.9beb98e24a93.png",
+        "alt": ""
+      },
+      {
+        "src": "/diagrams/connected/investigation--swimlanes-wide-light.svg",
+        "alt": "引継ぎ後の約2週間、著者は追加調査・修正に不関与。C担当者と委託先が原因特定・修正を進め、その後、著者が残存リークを再調査した。共同欄は個別の実施分担を示さない。"
+      },
+      {
+        "src": "/diagrams/connected/investigation--swimlanes-narrow-light.svg",
+        "alt": "引継ぎ後の約2週間、著者は追加調査・修正に不関与。C担当者と委託先が原因特定・修正を進め、その後、著者が残存リークを再調査した。共同欄は個別の実施分担を示さない。"
+      },
+      {
+        "src": "/diagrams/connected/investigation--swimlanes-wide-dark.svg",
+        "alt": "引継ぎ後の約2週間、著者は追加調査・修正に不関与。C担当者と委託先が原因特定・修正を進め、その後、著者が残存リークを再調査した。共同欄は個別の実施分担を示さない。"
+      },
+      {
+        "src": "/diagrams/connected/investigation--swimlanes-narrow-dark.svg",
+        "alt": "引継ぎ後の約2週間、著者は追加調査・修正に不関与。C担当者と委託先が原因特定・修正を進め、その後、著者が残存リークを再調査した。共同欄は個別の実施分担を示さない。"
+      },
+      {
+        "src": "/diagrams/connected/investigation--variable-management-wide-light.svg",
+        "alt": "更新前の共有変数を前提としたCの管理が、更新後のローカル変数・解放処理と整合しなくなったという報告を一般化した概念図。実装の詳細や残存リークの原因を示す図ではない。"
+      },
+      {
+        "src": "/diagrams/connected/investigation--variable-management-narrow-light.svg",
+        "alt": "更新前の共有変数を前提としたCの管理が、更新後のローカル変数・解放処理と整合しなくなったという報告を一般化した概念図。実装の詳細や残存リークの原因を示す図ではない。"
+      },
+      {
+        "src": "/diagrams/connected/investigation--variable-management-wide-dark.svg",
+        "alt": "更新前の共有変数を前提としたCの管理が、更新後のローカル変数・解放処理と整合しなくなったという報告を一般化した概念図。実装の詳細や残存リークの原因を示す図ではない。"
+      },
+      {
+        "src": "/diagrams/connected/investigation--variable-management-narrow-dark.svg",
+        "alt": "更新前の共有変数を前提としたCの管理が、更新後のローカル変数・解放処理と整合しなくなったという報告を一般化した概念図。実装の詳細や残存リークの原因を示す図ではない。"
+      },
+      {
+        "src": "/diagrams/connected/investigation--separate-problems-wide-light.svg",
+        "alt": "Bのロック解放漏れ、Cの先行するリーク、クラッシュ原因の互換性問題、後続の残存リークは、それぞれの修正結果で区別する。"
+      },
+      {
+        "src": "/diagrams/connected/investigation--separate-problems-narrow-light.svg",
+        "alt": "Bのロック解放漏れ、Cの先行するリーク、クラッシュ原因の互換性問題、後続の残存リークは、それぞれの修正結果で区別する。"
+      },
+      {
+        "src": "/diagrams/connected/investigation--separate-problems-wide-dark.svg",
+        "alt": "Bのロック解放漏れ、Cの先行するリーク、クラッシュ原因の互換性問題、後続の残存リークは、それぞれの修正結果で区別する。"
+      },
+      {
+        "src": "/diagrams/connected/investigation--separate-problems-narrow-dark.svg",
+        "alt": "Bのロック解放漏れ、Cの先行するリーク、クラッシュ原因の互換性問題、後続の残存リークは、それぞれの修正結果で区別する。"
+      }
+    ]
+  },
+  {
+    "path": "/cases/ai-technical-investigation/findings-and-evaluation/",
+    "images": [
+      {
+        "src": "/icons/brand-mark-96.9beb98e24a93.png",
+        "alt": ""
+      }
+    ]
+  },
+  {
+    "path": "/cases/ai-technical-investigation/initial-investigation/",
+    "images": [
+      {
+        "src": "/icons/brand-mark-96.9beb98e24a93.png",
+        "alt": ""
+      },
+      {
+        "src": "/diagrams/connected/investigation--lock-paths-wide-light.svg",
+        "alt": "修正前の正常経路では所有権の解放を欠いたまま破棄へ進んでいた。修正案は正常経路でも解放してから破棄する。実際のコードは掲載していない。"
+      },
+      {
+        "src": "/diagrams/connected/investigation--lock-paths-narrow-light.svg",
+        "alt": "修正前の正常経路では所有権の解放を欠いたまま破棄へ進んでいた。修正案は正常経路でも解放してから破棄する。実際のコードは掲載していない。"
+      },
+      {
+        "src": "/diagrams/connected/investigation--lock-paths-wide-dark.svg",
+        "alt": "修正前の正常経路では所有権の解放を欠いたまま破棄へ進んでいた。修正案は正常経路でも解放してから破棄する。実際のコードは掲載していない。"
+      },
+      {
+        "src": "/diagrams/connected/investigation--lock-paths-narrow-dark.svg",
+        "alt": "修正前の正常経路では所有権の解放を欠いたまま破棄へ進んでいた。修正案は正常経路でも解放してから破棄する。実際のコードは掲載していない。"
+      }
+    ]
+  },
+  {
+    "path": "/cases/ai-technical-investigation/investigation-input/",
+    "images": [
+      {
+        "src": "/icons/brand-mark-96.9beb98e24a93.png",
+        "alt": ""
+      },
+      {
+        "src": "/diagrams/connected/investigation--input-wide-light.svg",
+        "alt": "一般的な回答に対し元情報を追加したが、方針だけでは問題箇所は未特定だった。そこで横断検索へ切り替え、質問に答えながら実装上の不備を発見した。"
+      },
+      {
+        "src": "/diagrams/connected/investigation--input-narrow-light.svg",
+        "alt": "一般的な回答に対し元情報を追加したが、方針だけでは問題箇所は未特定だった。そこで横断検索へ切り替え、質問に答えながら実装上の不備を発見した。"
+      },
+      {
+        "src": "/diagrams/connected/investigation--input-wide-dark.svg",
+        "alt": "一般的な回答に対し元情報を追加したが、方針だけでは問題箇所は未特定だった。そこで横断検索へ切り替え、質問に答えながら実装上の不備を発見した。"
+      },
+      {
+        "src": "/diagrams/connected/investigation--input-narrow-dark.svg",
+        "alt": "一般的な回答に対し元情報を追加したが、方針だけでは問題箇所は未特定だった。そこで横断検索へ切り替え、質問に答えながら実装上の不備を発見した。"
+      }
+    ]
+  },
+  {
+    "path": "/cases/ai-technical-investigation/investigation-scope/",
+    "images": [
+      {
+        "src": "/icons/brand-mark-96.9beb98e24a93.png",
+        "alt": ""
+      },
+      {
+        "src": "/diagrams/connected/investigation--scope-wide-light.svg",
+        "alt": "Bを先に調べる案を採用した。Cの直接調査は否定せず、証拠を得てから移行する選択肢として残した。"
+      },
+      {
+        "src": "/diagrams/connected/investigation--scope-narrow-light.svg",
+        "alt": "Bを先に調べる案を採用した。Cの直接調査は否定せず、証拠を得てから移行する選択肢として残した。"
+      },
+      {
+        "src": "/diagrams/connected/investigation--scope-wide-dark.svg",
+        "alt": "Bを先に調べる案を採用した。Cの直接調査は否定せず、証拠を得てから移行する選択肢として残した。"
+      },
+      {
+        "src": "/diagrams/connected/investigation--scope-narrow-dark.svg",
+        "alt": "Bを先に調べる案を採用した。Cの直接調査は否定せず、証拠を得てから移行する選択肢として残した。"
+      }
+    ]
+  },
+  {
+    "path": "/cases/ai-technical-investigation/memory-leak-investigation/",
+    "images": [
+      {
+        "src": "/icons/brand-mark-96.9beb98e24a93.png",
+        "alt": ""
+      },
+      {
+        "src": "/diagrams/connected/investigation--scope-comparison-wide-light.svg",
+        "alt": "初期調査では責任箇所と原因が広く未確定。再調査では残存リーク、蓄積履歴、比較対象のOSS版を使い、著者が確認できる範囲へ絞った。"
+      },
+      {
+        "src": "/diagrams/connected/investigation--scope-comparison-narrow-light.svg",
+        "alt": "初期調査では責任箇所と原因が広く未確定。再調査では残存リーク、蓄積履歴、比較対象のOSS版を使い、著者が確認できる範囲へ絞った。"
+      },
+      {
+        "src": "/diagrams/connected/investigation--scope-comparison-wide-dark.svg",
+        "alt": "初期調査では責任箇所と原因が広く未確定。再調査では残存リーク、蓄積履歴、比較対象のOSS版を使い、著者が確認できる範囲へ絞った。"
+      },
+      {
+        "src": "/diagrams/connected/investigation--scope-comparison-narrow-dark.svg",
+        "alt": "初期調査では責任箇所と原因が広く未確定。再調査では残存リーク、蓄積履歴、比較対象のOSS版を使い、著者が確認できる範囲へ絞った。"
+      },
+      {
+        "src": "/diagrams/connected/investigation--version-diff-wide-light.svg",
+        "alt": "今回の現象がない版とある版のコードを提供し、AIに差分から候補を調べさせた。著者が候補のコードを確認し、担当者が実環境で検証する。"
+      },
+      {
+        "src": "/diagrams/connected/investigation--version-diff-narrow-light.svg",
+        "alt": "今回の現象がない版とある版のコードを提供し、AIに差分から候補を調べさせた。著者が候補のコードを確認し、担当者が実環境で検証する。"
+      },
+      {
+        "src": "/diagrams/connected/investigation--version-diff-wide-dark.svg",
+        "alt": "今回の現象がない版とある版のコードを提供し、AIに差分から候補を調べさせた。著者が候補のコードを確認し、担当者が実環境で検証する。"
+      },
+      {
+        "src": "/diagrams/connected/investigation--version-diff-narrow-dark.svg",
+        "alt": "今回の現象がない版とある版のコードを提供し、AIに差分から候補を調べさせた。著者が候補のコードを確認し、担当者が実環境で検証する。"
+      },
+      {
+        "src": "/diagrams/connected/investigation--leak-investigation-wide-light.svg",
+        "alt": "履歴と関連コードを確認し、二つの版の差分を調べた。案の一つを見送り、もう一つをコードと照合して担当者へ渡した。担当者が修正と検証を行った。"
+      },
+      {
+        "src": "/diagrams/connected/investigation--leak-investigation-narrow-light.svg",
+        "alt": "履歴と関連コードを確認し、二つの版の差分を調べた。案の一つを見送り、もう一つをコードと照合して担当者へ渡した。担当者が修正と検証を行った。"
+      },
+      {
+        "src": "/diagrams/connected/investigation--leak-investigation-wide-dark.svg",
+        "alt": "履歴と関連コードを確認し、二つの版の差分を調べた。案の一つを見送り、もう一つをコードと照合して担当者へ渡した。担当者が修正と検証を行った。"
+      },
+      {
+        "src": "/diagrams/connected/investigation--leak-investigation-narrow-dark.svg",
+        "alt": "履歴と関連コードを確認し、二つの版の差分を調べた。案の一つを見送り、もう一つをコードと照合して担当者へ渡した。担当者が修正と検証を行った。"
+      }
+    ]
+  },
+  {
+    "path": "/cases/ai-technical-investigation/reusable-method/",
+    "images": [
+      {
+        "src": "/icons/brand-mark-96.9beb98e24a93.png",
+        "alt": ""
+      },
+      {
+        "src": "/diagrams/connected/investigation--method-wide-light.svg",
+        "alt": "観測、仮説、範囲選択、調査、照合、結果評価を循環させる。修正と実環境検証には、担当・権限・検証可能性を持つ人を接続する。"
+      },
+      {
+        "src": "/diagrams/connected/investigation--method-narrow-light.svg",
+        "alt": "観測、仮説、範囲選択、調査、照合、結果評価を循環させる。修正と実環境検証には、担当・権限・検証可能性を持つ人を接続する。"
+      },
+      {
+        "src": "/diagrams/connected/investigation--method-wide-dark.svg",
+        "alt": "観測、仮説、範囲選択、調査、照合、結果評価を循環させる。修正と実環境検証には、担当・権限・検証可能性を持つ人を接続する。"
+      },
+      {
+        "src": "/diagrams/connected/investigation--method-narrow-dark.svg",
+        "alt": "観測、仮説、範囲選択、調査、照合、結果評価を循環させる。修正と実環境検証には、担当・権限・検証可能性を持つ人を接続する。"
+      }
+    ]
+  },
+  {
+    "path": "/cases/ai-technical-investigation/shared-library-investigation/",
+    "images": [
+      {
+        "src": "/icons/brand-mark-96.9beb98e24a93.png",
+        "alt": ""
+      },
+      {
+        "src": "/diagrams/connected/investigation--handoff-wide-light.svg",
+        "alt": "Bでの確認結果と実行時の証拠をCの開発環境へ渡す。AIは候補を提示し、私が確認事項を整理して担当者へ引き継ぐ。"
+      },
+      {
+        "src": "/diagrams/connected/investigation--handoff-narrow-light.svg",
+        "alt": "Bでの確認結果と実行時の証拠をCの開発環境へ渡す。AIは候補を提示し、私が確認事項を整理して担当者へ引き継ぐ。"
+      },
+      {
+        "src": "/diagrams/connected/investigation--handoff-wide-dark.svg",
+        "alt": "Bでの確認結果と実行時の証拠をCの開発環境へ渡す。AIは候補を提示し、私が確認事項を整理して担当者へ引き継ぐ。"
+      },
+      {
+        "src": "/diagrams/connected/investigation--handoff-narrow-dark.svg",
+        "alt": "Bでの確認結果と実行時の証拠をCの開発環境へ渡す。AIは候補を提示し、私が確認事項を整理して担当者へ引き継ぐ。"
+      }
+    ]
+  },
+  {
+    "path": "/cases/asset-management-app-a-architecture/",
+    "images": [
+      {
+        "src": "/icons/brand-mark-96.9beb98e24a93.png",
+        "alt": ""
+      }
+    ]
+  },
+  {
+    "path": "/cases/asset-management-app-a-architecture/business-requirements/",
+    "images": [
+      {
+        "src": "/icons/brand-mark-96.9beb98e24a93.png",
+        "alt": ""
+      }
+    ]
+  },
+  {
+    "path": "/cases/asset-management-app-a-architecture/cashflow-and-input/",
+    "images": [
+      {
+        "src": "/icons/brand-mark-96.9beb98e24a93.png",
+        "alt": ""
+      },
+      {
+        "src": "/assets/personal-asset-dx/portfolio-05-markdown.webp",
+        "alt": "外部AIへの情報提供に用いるMarkdownレポート。説明用に単純化した再現画像"
+      },
+      {
+        "src": "/diagrams/connected/personal-asset--responsibilities-wide-light.svg",
+        "alt": "システム・外部AI・人間の責務分離。説明用に単純化した再現画像"
+      },
+      {
+        "src": "/diagrams/connected/personal-asset--responsibilities-wide-dark.svg",
+        "alt": "システム・外部AI・人間の責務分離。説明用に単純化した再現画像"
+      },
+      {
+        "src": "/diagrams/connected/personal-asset--responsibilities-narrow-light.svg",
+        "alt": "システム・外部AI・人間の責務分離。説明用に単純化した再現画像"
+      },
+      {
+        "src": "/diagrams/connected/personal-asset--responsibilities-narrow-dark.svg",
+        "alt": "システム・外部AI・人間の責務分離。説明用に単純化した再現画像"
+      }
+    ]
+  },
+  {
+    "path": "/cases/asset-management-app-a-architecture/development-management/",
+    "images": [
+      {
+        "src": "/icons/brand-mark-96.9beb98e24a93.png",
+        "alt": ""
+      }
+    ]
+  },
+  {
+    "path": "/cases/asset-management-app-a-architecture/market-data/",
+    "images": [
+      {
+        "src": "/icons/brand-mark-96.9beb98e24a93.png",
+        "alt": ""
+      },
+      {
+        "src": "/assets/personal-asset-dx/portfolio-02-assets.webp",
+        "alt": "資産配分と個別資産の統合管理。説明用に単純化した再現画像"
+      },
+      {
+        "src": "/assets/personal-asset-dx/portfolio-03-cash.webp",
+        "alt": "将来収支を把握する現金管理。説明用に単純化した再現画像"
+      },
+      {
+        "src": "/assets/personal-asset-dx/portfolio-04-crash.webp",
+        "alt": "市場急落に備えた段階的購入計画。説明用に単純化した再現画像"
+      }
+    ]
+  },
+  {
+    "path": "/cases/asset-management-app-a-architecture/requirements/",
+    "images": [
+      {
+        "src": "/icons/brand-mark-96.9beb98e24a93.png",
+        "alt": ""
+      },
+      {
+        "src": "/assets/personal-asset-dx/portfolio-01-spreadsheet.webp",
+        "alt": "従来の表計算による資産管理。説明用に単純化した再現画像"
+      }
+    ]
+  },
+  {
+    "path": "/cases/asset-management-app-a-architecture/review-and-quality/",
+    "images": [
+      {
+        "src": "/icons/brand-mark-96.9beb98e24a93.png",
+        "alt": ""
+      }
+    ]
+  },
+  {
+    "path": "/cases/customer-support-ai-dx/",
+    "images": [
+      {
+        "src": "/icons/brand-mark-96.9beb98e24a93.png",
+        "alt": ""
+      }
+    ]
+  },
+  {
+    "path": "/cases/customer-support-ai-dx/customer-experience/",
+    "images": [
+      {
+        "src": "/icons/brand-mark-96.9beb98e24a93.png",
+        "alt": ""
+      },
+      {
+        "src": "/diagrams/support-explanation/chat-scene-wide-light.svg",
+        "alt": "顧客が普段の言葉で問い合わせを始める。QAチャットの利用イメージ。"
+      },
+      {
+        "src": "/diagrams/support-explanation/chat-scene-wide-dark.svg",
+        "alt": "顧客が普段の言葉で問い合わせを始める。QAチャットの利用イメージ。"
+      },
+      {
+        "src": "/diagrams/support-explanation/chat-scene-narrow-light.svg",
+        "alt": "顧客が普段の言葉で問い合わせを始める。QAチャットの利用イメージ。"
+      },
+      {
+        "src": "/diagrams/support-explanation/chat-scene-narrow-dark.svg",
+        "alt": "顧客が普段の言葉で問い合わせを始める。QAチャットの利用イメージ。"
+      },
+      {
+        "src": "/diagrams/support-explanation/system-roles-wide-light.svg",
+        "alt": "顧客・QA・生成AI・検索・製品文書・CS部の関係。システムの役割と情報交換の概念図。"
+      },
+      {
+        "src": "/diagrams/support-explanation/system-roles-wide-dark.svg",
+        "alt": "顧客・QA・生成AI・検索・製品文書・CS部の関係。システムの役割と情報交換の概念図。"
+      },
+      {
+        "src": "/diagrams/support-explanation/system-roles-narrow-light.svg",
+        "alt": "顧客・QA・生成AI・検索・製品文書・CS部の関係。システムの役割と情報交換の概念図。"
+      },
+      {
+        "src": "/diagrams/support-explanation/system-roles-narrow-dark.svg",
+        "alt": "顧客・QA・生成AI・検索・製品文書・CS部の関係。システムの役割と情報交換の概念図。"
+      },
+      {
+        "src": "/diagrams/support-explanation/three-scenarios-wide-light.svg",
+        "alt": "根拠の有無と専門判断の要否で、対応を分ける。三つの問い合わせへの対応を比較した利用イメージ。"
+      },
+      {
+        "src": "/diagrams/support-explanation/three-scenarios-wide-dark.svg",
+        "alt": "根拠の有無と専門判断の要否で、対応を分ける。三つの問い合わせへの対応を比較した利用イメージ。"
+      },
+      {
+        "src": "/diagrams/support-explanation/three-scenarios-narrow-light.svg",
+        "alt": "根拠の有無と専門判断の要否で、対応を分ける。三つの問い合わせへの対応を比較した利用イメージ。"
+      },
+      {
+        "src": "/diagrams/support-explanation/three-scenarios-narrow-dark.svg",
+        "alt": "根拠の有無と専門判断の要否で、対応を分ける。三つの問い合わせへの対応を比較した利用イメージ。"
+      }
+    ]
+  },
+  {
+    "path": "/cases/customer-support-ai-dx/design-principles/",
+    "images": [
+      {
+        "src": "/icons/brand-mark-96.9beb98e24a93.png",
+        "alt": ""
+      }
+    ]
+  },
+  {
+    "path": "/cases/customer-support-ai-dx/executive-summary/",
+    "images": [
+      {
+        "src": "/icons/brand-mark-96.9beb98e24a93.png",
+        "alt": ""
+      },
+      {
+        "src": "/diagrams/support-explanation/work-division-wide-light.svg",
+        "alt": "従来の有人対応と、QA・CSの分担。業務分担の概念図。"
+      },
+      {
+        "src": "/diagrams/support-explanation/work-division-wide-dark.svg",
+        "alt": "従来の有人対応と、QA・CSの分担。業務分担の概念図。"
+      },
+      {
+        "src": "/diagrams/support-explanation/work-division-narrow-light.svg",
+        "alt": "従来の有人対応と、QA・CSの分担。業務分担の概念図。"
+      },
+      {
+        "src": "/diagrams/support-explanation/work-division-narrow-dark.svg",
+        "alt": "従来の有人対応と、QA・CSの分担。業務分担の概念図。"
+      }
+    ]
+  },
+  {
+    "path": "/cases/customer-support-ai-dx/human-handoff/",
+    "images": [
+      {
+        "src": "/icons/brand-mark-96.9beb98e24a93.png",
+        "alt": ""
+      }
+    ]
+  },
+  {
+    "path": "/cases/customer-support-ai-dx/knowledge-design/",
+    "images": [
+      {
+        "src": "/icons/brand-mark-96.9beb98e24a93.png",
+        "alt": ""
+      },
+      {
+        "src": "/diagrams/support-explanation/management-boundary-wide-light.svg",
+        "alt": "顧客へ回答するQAと、根拠を維持するRAG管理基盤。QAチャットとRAG管理基盤の責務分界。"
+      },
+      {
+        "src": "/diagrams/support-explanation/management-boundary-wide-dark.svg",
+        "alt": "顧客へ回答するQAと、根拠を維持するRAG管理基盤。QAチャットとRAG管理基盤の責務分界。"
+      },
+      {
+        "src": "/diagrams/support-explanation/management-boundary-narrow-light.svg",
+        "alt": "顧客へ回答するQAと、根拠を維持するRAG管理基盤。QAチャットとRAG管理基盤の責務分界。"
+      },
+      {
+        "src": "/diagrams/support-explanation/management-boundary-narrow-dark.svg",
+        "alt": "顧客へ回答するQAと、根拠を維持するRAG管理基盤。QAチャットとRAG管理基盤の責務分界。"
+      }
+    ]
+  },
+  {
+    "path": "/cases/customer-support-ai-dx/poc-effect-evaluation/",
+    "images": [
+      {
+        "src": "/icons/brand-mark-96.9beb98e24a93.png",
+        "alt": ""
+      }
+    ]
+  },
+  {
+    "path": "/cases/customer-support-ai-dx/poc-evaluation/",
+    "images": [
+      {
+        "src": "/icons/brand-mark-96.9beb98e24a93.png",
+        "alt": ""
+      }
+    ]
+  },
+  {
+    "path": "/cases/customer-support-ai-dx/poc-metadata-improvement/",
+    "images": [
+      {
+        "src": "/icons/brand-mark-96.9beb98e24a93.png",
+        "alt": ""
+      }
+    ]
+  },
+  {
+    "path": "/cases/customer-support-ai-dx/responsibility-boundary/",
+    "images": [
+      {
+        "src": "/icons/brand-mark-96.9beb98e24a93.png",
+        "alt": ""
+      },
+      {
+        "src": "/diagrams/support-explanation/requirements-map-wide-light.svg",
+        "alt": "業務上の要求を、QAチャットの機能へ変換する。業務上の要求と初期QAチャットの機能の対応。"
+      },
+      {
+        "src": "/diagrams/support-explanation/requirements-map-wide-dark.svg",
+        "alt": "業務上の要求を、QAチャットの機能へ変換する。業務上の要求と初期QAチャットの機能の対応。"
+      },
+      {
+        "src": "/diagrams/support-explanation/requirements-map-narrow-light.svg",
+        "alt": "業務上の要求を、QAチャットの機能へ変換する。業務上の要求と初期QAチャットの機能の対応。"
+      },
+      {
+        "src": "/diagrams/support-explanation/requirements-map-narrow-dark.svg",
+        "alt": "業務上の要求を、QAチャットの機能へ変換する。業務上の要求と初期QAチャットの機能の対応。"
+      }
+    ]
+  },
+  {
+    "path": "/cases/customer-support-ai-dx/stopping-conditions/",
+    "images": [
+      {
+        "src": "/icons/brand-mark-96.9beb98e24a93.png",
+        "alt": ""
+      },
+      {
+        "src": "/diagrams/support-explanation/retrieval-change-wide-light.svg",
+        "alt": "初期の意味検索と、対象条件を扱う改善方式の違い。第1回PoCの方式と、検索対象制御を加えた改善方式の比較。"
+      },
+      {
+        "src": "/diagrams/support-explanation/retrieval-change-wide-dark.svg",
+        "alt": "初期の意味検索と、対象条件を扱う改善方式の違い。第1回PoCの方式と、検索対象制御を加えた改善方式の比較。"
+      },
+      {
+        "src": "/diagrams/support-explanation/retrieval-change-narrow-light.svg",
+        "alt": "初期の意味検索と、対象条件を扱う改善方式の違い。第1回PoCの方式と、検索対象制御を加えた改善方式の比較。"
+      },
+      {
+        "src": "/diagrams/support-explanation/retrieval-change-narrow-dark.svg",
+        "alt": "初期の意味検索と、対象条件を扱う改善方式の違い。第1回PoCの方式と、検索対象制御を加えた改善方式の比較。"
+      }
+    ]
+  },
+  {
+    "path": "/cases/customer-support-ai-dx/why-ai/",
+    "images": [
+      {
+        "src": "/icons/brand-mark-96.9beb98e24a93.png",
+        "alt": ""
+      }
+    ]
+  },
+  {
+    "path": "/cases/specification-debt-review/",
+    "images": [
+      {
+        "src": "/icons/brand-mark-96.9beb98e24a93.png",
+        "alt": ""
+      },
+      {
+        "src": "/diagrams/connected/spec-reference--comparison-wide-light.svg",
+        "alt": "個別提供とPython統合は不採用。リポジトリ参照を採用し、AIがファイル単位の文書を参照する構成とした。"
+      },
+      {
+        "src": "/diagrams/connected/spec-reference--comparison-narrow-light.svg",
+        "alt": "個別提供とPython統合は不採用。リポジトリ参照を採用し、AIがファイル単位の文書を参照する構成とした。"
+      },
+      {
+        "src": "/diagrams/connected/spec-reference--comparison-wide-dark.svg",
+        "alt": "個別提供とPython統合は不採用。リポジトリ参照を採用し、AIがファイル単位の文書を参照する構成とした。"
+      },
+      {
+        "src": "/diagrams/connected/spec-reference--comparison-narrow-dark.svg",
+        "alt": "個別提供とPython統合は不採用。リポジトリ参照を採用し、AIがファイル単位の文書を参照する構成とした。"
+      },
+      {
+        "src": "/diagrams/connected/spec-reference--architecture-wide-light.svg",
+        "alt": "私がMarkdownをリポジトリへ配置し、AIが文書を参照して横断レビューする。指摘事項は私が根拠と照合し、変更の採否を判断する。"
+      },
+      {
+        "src": "/diagrams/connected/spec-reference--architecture-narrow-light.svg",
+        "alt": "私がMarkdownをリポジトリへ配置し、AIが文書を参照して横断レビューする。指摘事項は私が根拠と照合し、変更の採否を判断する。"
+      },
+      {
+        "src": "/diagrams/connected/spec-reference--architecture-wide-dark.svg",
+        "alt": "私がMarkdownをリポジトリへ配置し、AIが文書を参照して横断レビューする。指摘事項は私が根拠と照合し、変更の採否を判断する。"
+      },
+      {
+        "src": "/diagrams/connected/spec-reference--architecture-narrow-dark.svg",
+        "alt": "私がMarkdownをリポジトリへ配置し、AIが文書を参照して横断レビューする。指摘事項は私が根拠と照合し、変更の採否を判断する。"
+      },
+      {
+        "src": "/diagrams/connected/spec-reference--workflow-wide-light.svg",
+        "alt": "仕様書とコードをAIが照合し、人間が根拠と修正内容を確認する。コードで決定できる場合と人間の設計・業務判断が必要な場合を分け、人間の最終修正へつなぐ。"
+      },
+      {
+        "src": "/diagrams/connected/spec-reference--workflow-wide-dark.svg",
+        "alt": "仕様書とコードをAIが照合し、人間が根拠と修正内容を確認する。コードで決定できる場合と人間の設計・業務判断が必要な場合を分け、人間の最終修正へつなぐ。"
+      },
+      {
+        "src": "/diagrams/connected/spec-reference--workflow-narrow-light.svg",
+        "alt": "仕様書とコードをAIが照合し、人間が根拠と修正内容を確認する。コードで決定できる場合と人間の設計・業務判断が必要な場合を分け、人間の最終修正へつなぐ。"
+      },
+      {
+        "src": "/diagrams/connected/spec-reference--workflow-narrow-dark.svg",
+        "alt": "仕様書とコードをAIが照合し、人間が根拠と修正内容を確認する。コードで決定できる場合と人間の設計・業務判断が必要な場合を分け、人間の最終修正へつなぐ。"
+      }
+    ]
+  },
+  {
+    "path": "/cases/system-understanding/",
+    "images": [
+      {
+        "src": "/icons/brand-mark-96.9beb98e24a93.png",
+        "alt": ""
+      },
+      {
+        "src": "/diagrams/legacy-analysis/before-after-wide-light.svg",
+        "alt": "分析結果をMarkdown仕様文書へ整理する。同じソースコードを分析し、プロジェクト構成、ソースコードの役割、ユースケースごとの処理内容を文書に整理した変化を示す概念図。"
+      },
+      {
+        "src": "/diagrams/legacy-analysis/before-after-wide-dark.svg",
+        "alt": "分析結果をMarkdown仕様文書へ整理する。同じソースコードを分析し、プロジェクト構成、ソースコードの役割、ユースケースごとの処理内容を文書に整理した変化を示す概念図。"
+      },
+      {
+        "src": "/diagrams/legacy-analysis/before-after-narrow-light.svg",
+        "alt": "分析結果をMarkdown仕様文書へ整理する。同じソースコードを分析し、プロジェクト構成、ソースコードの役割、ユースケースごとの処理内容を文書に整理した変化を示す概念図。"
+      },
+      {
+        "src": "/diagrams/legacy-analysis/before-after-narrow-dark.svg",
+        "alt": "分析結果をMarkdown仕様文書へ整理する。同じソースコードを分析し、プロジェクト構成、ソースコードの役割、ユースケースごとの処理内容を文書に整理した変化を示す概念図。"
+      },
+      {
+        "src": "/diagrams/legacy-analysis/two-views-wide-light.svg",
+        "alt": "構造とユースケースを照合する。既存のC#プロジェクトを構造分析とユースケース分析の二つの視点から調べ、プロジェクト構成、ソースコードの役割、ユースケースごとの処理内容をMarkdown仕様文書に整理する概念図。"
+      },
+      {
+        "src": "/diagrams/legacy-analysis/two-views-wide-dark.svg",
+        "alt": "構造とユースケースを照合する。既存のC#プロジェクトを構造分析とユースケース分析の二つの視点から調べ、プロジェクト構成、ソースコードの役割、ユースケースごとの処理内容をMarkdown仕様文書に整理する概念図。"
+      },
+      {
+        "src": "/diagrams/legacy-analysis/two-views-narrow-light.svg",
+        "alt": "構造とユースケースを照合する。既存のC#プロジェクトを構造分析とユースケース分析の二つの視点から調べ、プロジェクト構成、ソースコードの役割、ユースケースごとの処理内容をMarkdown仕様文書に整理する概念図。"
+      },
+      {
+        "src": "/diagrams/legacy-analysis/two-views-narrow-dark.svg",
+        "alt": "構造とユースケースを照合する。既存のC#プロジェクトを構造分析とユースケース分析の二つの視点から調べ、プロジェクト構成、ソースコードの役割、ユースケースごとの処理内容をMarkdown仕様文書に整理する概念図。"
+      }
+    ]
+  },
+  {
+    "path": "/cases/system-understanding/connecting-ui-and-internals/",
+    "images": [
+      {
+        "src": "/icons/brand-mark-96.9beb98e24a93.png",
+        "alt": ""
+      },
+      {
+        "src": "/diagrams/legacy-analysis/use-case-wide-light.svg",
+        "alt": "ユースケースに関連するソースコードを分析する。ユースケースに関連する複数のソースファイルを調べ、機能ごとの処理内容を仕様文書に整理する概念図。"
+      },
+      {
+        "src": "/diagrams/legacy-analysis/use-case-wide-dark.svg",
+        "alt": "ユースケースに関連するソースコードを分析する。ユースケースに関連する複数のソースファイルを調べ、機能ごとの処理内容を仕様文書に整理する概念図。"
+      },
+      {
+        "src": "/diagrams/legacy-analysis/use-case-narrow-light.svg",
+        "alt": "ユースケースに関連するソースコードを分析する。ユースケースに関連する複数のソースファイルを調べ、機能ごとの処理内容を仕様文書に整理する概念図。"
+      },
+      {
+        "src": "/diagrams/legacy-analysis/use-case-narrow-dark.svg",
+        "alt": "ユースケースに関連するソースコードを分析する。ユースケースに関連する複数のソースファイルを調べ、機能ごとの処理内容を仕様文書に整理する概念図。"
+      }
+    ]
+  },
+  {
+    "path": "/cases/system-understanding/human-and-ai-knowledge/",
+    "images": [
+      {
+        "src": "/icons/brand-mark-96.9beb98e24a93.png",
+        "alt": ""
+      }
+    ]
+  },
+  {
+    "path": "/cases/system-understanding/project-structure/",
+    "images": [
+      {
+        "src": "/icons/brand-mark-96.9beb98e24a93.png",
+        "alt": ""
+      },
+      {
+        "src": "/diagrams/legacy-analysis/top-down-wide-light.svg",
+        "alt": "プロジェクト全体から詳細へ分析する。プロジェクト構成からフォルダ・ファイル、ソースコードへ分析を進め、ユースケースごとの処理内容と合わせて仕様文書に整理する概念図。全体構成の把握を強調している。"
+      },
+      {
+        "src": "/diagrams/legacy-analysis/top-down-wide-dark.svg",
+        "alt": "プロジェクト全体から詳細へ分析する。プロジェクト構成からフォルダ・ファイル、ソースコードへ分析を進め、ユースケースごとの処理内容と合わせて仕様文書に整理する概念図。全体構成の把握を強調している。"
+      },
+      {
+        "src": "/diagrams/legacy-analysis/top-down-narrow-light.svg",
+        "alt": "プロジェクト全体から詳細へ分析する。プロジェクト構成からフォルダ・ファイル、ソースコードへ分析を進め、ユースケースごとの処理内容と合わせて仕様文書に整理する概念図。全体構成の把握を強調している。"
+      },
+      {
+        "src": "/diagrams/legacy-analysis/top-down-narrow-dark.svg",
+        "alt": "プロジェクト全体から詳細へ分析する。プロジェクト構成からフォルダ・ファイル、ソースコードへ分析を進め、ユースケースごとの処理内容と合わせて仕様文書に整理する概念図。全体構成の把握を強調している。"
+      },
+      {
+        "src": "/diagrams/expression/directory-names-wide-light.svg",
+        "alt": "src、api、service、repository、configという名称を手掛かりにコードを調べる。名称から実際の責務や包含関係を確定しない。"
+      },
+      {
+        "src": "/diagrams/expression/directory-names-wide-dark.svg",
+        "alt": "src、api、service、repository、configという名称を手掛かりにコードを調べる。名称から実際の責務や包含関係を確定しない。"
+      },
+      {
+        "src": "/diagrams/expression/directory-names-narrow-light.svg",
+        "alt": "src、api、service、repository、configという名称を手掛かりにコードを調べる。名称から実際の責務や包含関係を確定しない。"
+      },
+      {
+        "src": "/diagrams/expression/directory-names-narrow-dark.svg",
+        "alt": "src、api、service、repository、configという名称を手掛かりにコードを調べる。名称から実際の責務や包含関係を確定しない。"
+      }
+    ]
+  },
+  {
+    "path": "/cases/system-understanding/qa-case-study/",
+    "images": [
+      {
+        "src": "/icons/brand-mark-96.9beb98e24a93.png",
+        "alt": ""
+      },
+      {
+        "src": "/diagrams/legacy-analysis/boundary-wide-light.svg",
+        "alt": "プロジェクト構成と他システムとの関係を確認する。共通の分析工程のうち、プロジェクト全体と他システムとの関係を把握する段階を強調した概念図。"
+      },
+      {
+        "src": "/diagrams/legacy-analysis/boundary-wide-dark.svg",
+        "alt": "プロジェクト構成と他システムとの関係を確認する。共通の分析工程のうち、プロジェクト全体と他システムとの関係を把握する段階を強調した概念図。"
+      },
+      {
+        "src": "/diagrams/legacy-analysis/boundary-narrow-light.svg",
+        "alt": "プロジェクト構成と他システムとの関係を確認する。共通の分析工程のうち、プロジェクト全体と他システムとの関係を把握する段階を強調した概念図。"
+      },
+      {
+        "src": "/diagrams/legacy-analysis/boundary-narrow-dark.svg",
+        "alt": "プロジェクト構成と他システムとの関係を確認する。共通の分析工程のうち、プロジェクト全体と他システムとの関係を把握する段階を強調した概念図。"
+      }
+    ]
+  },
+  {
+    "path": "/cases/system-understanding/qa-evaluation/",
+    "images": [
+      {
+        "src": "/icons/brand-mark-96.9beb98e24a93.png",
+        "alt": ""
+      }
+    ]
+  },
+  {
+    "path": "/cases/system-understanding/qa-operations/",
+    "images": [
+      {
+        "src": "/icons/brand-mark-96.9beb98e24a93.png",
+        "alt": ""
+      },
+      {
+        "src": "/diagrams/legacy-analysis/change-decision-wide-light.svg",
+        "alt": "仕様文書を調査と変更判断に利用する。分析して文書化した仕様情報を、その後の調査と人間による変更判断の根拠に利用する概念図。"
+      },
+      {
+        "src": "/diagrams/legacy-analysis/change-decision-wide-dark.svg",
+        "alt": "仕様文書を調査と変更判断に利用する。分析して文書化した仕様情報を、その後の調査と人間による変更判断の根拠に利用する概念図。"
+      },
+      {
+        "src": "/diagrams/legacy-analysis/change-decision-narrow-light.svg",
+        "alt": "仕様文書を調査と変更判断に利用する。分析して文書化した仕様情報を、その後の調査と人間による変更判断の根拠に利用する概念図。"
+      },
+      {
+        "src": "/diagrams/legacy-analysis/change-decision-narrow-dark.svg",
+        "alt": "仕様文書を調査と変更判断に利用する。分析して文書化した仕様情報を、その後の調査と人間による変更判断の根拠に利用する概念図。"
+      }
+    ]
+  },
+  {
+    "path": "/cases/system-understanding/rag-implementation/",
+    "images": [
+      {
+        "src": "/icons/brand-mark-96.9beb98e24a93.png",
+        "alt": ""
+      },
+      {
+        "src": "/diagrams/legacy-analysis/specification-wide-light.svg",
+        "alt": "分析結果をMarkdown仕様文書に整理する。構造分析とユースケース分析で得た情報をMarkdown形式の仕様文書に整理する段階を強調した概念図。"
+      },
+      {
+        "src": "/diagrams/legacy-analysis/specification-wide-dark.svg",
+        "alt": "分析結果をMarkdown仕様文書に整理する。構造分析とユースケース分析で得た情報をMarkdown形式の仕様文書に整理する段階を強調した概念図。"
+      },
+      {
+        "src": "/diagrams/legacy-analysis/specification-narrow-light.svg",
+        "alt": "分析結果をMarkdown仕様文書に整理する。構造分析とユースケース分析で得た情報をMarkdown形式の仕様文書に整理する段階を強調した概念図。"
+      },
+      {
+        "src": "/diagrams/legacy-analysis/specification-narrow-dark.svg",
+        "alt": "分析結果をMarkdown仕様文書に整理する。構造分析とユースケース分析で得た情報をMarkdown形式の仕様文書に整理する段階を強調した概念図。"
+      }
+    ]
+  },
+  {
+    "path": "/cases/system-understanding/rag-improvement/",
+    "images": [
+      {
+        "src": "/icons/brand-mark-96.9beb98e24a93.png",
+        "alt": ""
+      }
+    ]
+  },
+  {
+    "path": "/cases/system-understanding/recovering-code-structure/",
+    "images": [
+      {
+        "src": "/icons/brand-mark-96.9beb98e24a93.png",
+        "alt": ""
+      },
+      {
+        "src": "/diagrams/legacy-analysis/classes-wide-light.svg",
+        "alt": "フォルダ・ソースファイルの役割を分析する。共通の分析工程のうち、フォルダとソースファイルの配置・役割を確認する段階を強調した概念図。"
+      },
+      {
+        "src": "/diagrams/legacy-analysis/classes-wide-dark.svg",
+        "alt": "フォルダ・ソースファイルの役割を分析する。共通の分析工程のうち、フォルダとソースファイルの配置・役割を確認する段階を強調した概念図。"
+      },
+      {
+        "src": "/diagrams/legacy-analysis/classes-narrow-light.svg",
+        "alt": "フォルダ・ソースファイルの役割を分析する。共通の分析工程のうち、フォルダとソースファイルの配置・役割を確認する段階を強調した概念図。"
+      },
+      {
+        "src": "/diagrams/legacy-analysis/classes-narrow-dark.svg",
+        "alt": "フォルダ・ソースファイルの役割を分析する。共通の分析工程のうち、フォルダとソースファイルの配置・役割を確認する段階を強調した概念図。"
+      },
+      {
+        "src": "/diagrams/legacy-analysis/two-views-wide-light.svg",
+        "alt": "構造とユースケースを照合する。既存のC#プロジェクトを構造分析とユースケース分析の二つの視点から調べ、プロジェクト構成、ソースコードの役割、ユースケースごとの処理内容をMarkdown仕様文書に整理する概念図。"
+      },
+      {
+        "src": "/diagrams/legacy-analysis/two-views-wide-dark.svg",
+        "alt": "構造とユースケースを照合する。既存のC#プロジェクトを構造分析とユースケース分析の二つの視点から調べ、プロジェクト構成、ソースコードの役割、ユースケースごとの処理内容をMarkdown仕様文書に整理する概念図。"
+      },
+      {
+        "src": "/diagrams/legacy-analysis/two-views-narrow-light.svg",
+        "alt": "構造とユースケースを照合する。既存のC#プロジェクトを構造分析とユースケース分析の二つの視点から調べ、プロジェクト構成、ソースコードの役割、ユースケースごとの処理内容をMarkdown仕様文書に整理する概念図。"
+      },
+      {
+        "src": "/diagrams/legacy-analysis/two-views-narrow-dark.svg",
+        "alt": "構造とユースケースを照合する。既存のC#プロジェクトを構造分析とユースケース分析の二つの視点から調べ、プロジェクト構成、ソースコードの役割、ユースケースごとの処理内容をMarkdown仕様文書に整理する概念図。"
+      }
+    ]
+  },
+  {
+    "path": "/cases/system-understanding/system-understanding-problems/",
+    "images": [
+      {
+        "src": "/icons/brand-mark-96.9beb98e24a93.png",
+        "alt": ""
+      },
+      {
+        "src": "/diagrams/legacy-analysis/black-box-wide-light.svg",
+        "alt": "仕様情報がソースコードに分散した状態。ソースコードは存在するものの、全体構成や各ファイルの役割、ユースケースごとの処理内容が十分に文書化されていなかった状態を示す概念図。"
+      },
+      {
+        "src": "/diagrams/legacy-analysis/black-box-wide-dark.svg",
+        "alt": "仕様情報がソースコードに分散した状態。ソースコードは存在するものの、全体構成や各ファイルの役割、ユースケースごとの処理内容が十分に文書化されていなかった状態を示す概念図。"
+      },
+      {
+        "src": "/diagrams/legacy-analysis/black-box-narrow-light.svg",
+        "alt": "仕様情報がソースコードに分散した状態。ソースコードは存在するものの、全体構成や各ファイルの役割、ユースケースごとの処理内容が十分に文書化されていなかった状態を示す概念図。"
+      },
+      {
+        "src": "/diagrams/legacy-analysis/black-box-narrow-dark.svg",
+        "alt": "仕様情報がソースコードに分散した状態。ソースコードは存在するものの、全体構成や各ファイルの役割、ユースケースごとの処理内容が十分に文書化されていなかった状態を示す概念図。"
+      }
+    ]
+  },
+  {
+    "path": "/cases/system-understanding/visualizing-process-flows/",
+    "images": [
+      {
+        "src": "/icons/brand-mark-96.9beb98e24a93.png",
+        "alt": ""
+      },
+      {
+        "src": "/diagrams/legacy-analysis/functions-wide-light.svg",
+        "alt": "ソースコードの内容と役割を分析する。共通の分析工程のうち、ソースコード内の関数や詳細処理を調べる段階を強調した概念図。"
+      },
+      {
+        "src": "/diagrams/legacy-analysis/functions-wide-dark.svg",
+        "alt": "ソースコードの内容と役割を分析する。共通の分析工程のうち、ソースコード内の関数や詳細処理を調べる段階を強調した概念図。"
+      },
+      {
+        "src": "/diagrams/legacy-analysis/functions-narrow-light.svg",
+        "alt": "ソースコードの内容と役割を分析する。共通の分析工程のうち、ソースコード内の関数や詳細処理を調べる段階を強調した概念図。"
+      },
+      {
+        "src": "/diagrams/legacy-analysis/functions-narrow-dark.svg",
+        "alt": "ソースコードの内容と役割を分析する。共通の分析工程のうち、ソースコード内の関数や詳細処理を調べる段階を強調した概念図。"
+      }
+    ]
+  },
+  {
+    "path": "/cases/three-ai-maintenance/",
+    "images": [
+      {
+        "src": "/icons/brand-mark-96.9beb98e24a93.png",
+        "alt": ""
+      },
+      {
+        "src": "/diagrams/expression/maintenance-scope-wide-light.svg",
+        "alt": "要件定義8人日。GPTによる要件・方針検討、人間の方針承認、GitHub Copilotのコード調査、Microsoft 365 CopilotのExcel仕様書作成、人間の仕様承認を経て、実装とUTコードを作成し、単体テスト実施・評価まで内製した。外部委託は評価工程のみ。"
+      },
+      {
+        "src": "/diagrams/expression/maintenance-scope-wide-dark.svg",
+        "alt": "要件定義8人日。GPTによる要件・方針検討、人間の方針承認、GitHub Copilotのコード調査、Microsoft 365 CopilotのExcel仕様書作成、人間の仕様承認を経て、実装とUTコードを作成し、単体テスト実施・評価まで内製した。外部委託は評価工程のみ。"
+      },
+      {
+        "src": "/diagrams/expression/maintenance-scope-narrow-light.svg",
+        "alt": "要件定義8人日。GPTによる要件・方針検討、人間の方針承認、GitHub Copilotのコード調査、Microsoft 365 CopilotのExcel仕様書作成、人間の仕様承認を経て、実装とUTコードを作成し、単体テスト実施・評価まで内製した。外部委託は評価工程のみ。"
+      },
+      {
+        "src": "/diagrams/expression/maintenance-scope-narrow-dark.svg",
+        "alt": "要件定義8人日。GPTによる要件・方針検討、人間の方針承認、GitHub Copilotのコード調査、Microsoft 365 CopilotのExcel仕様書作成、人間の仕様承認を経て、実装とUTコードを作成し、単体テスト実施・評価まで内製した。外部委託は評価工程のみ。"
+      }
+    ]
+  },
+  {
+    "path": "/cases/three-ai-maintenance/code-generation-and-unit-tests/",
+    "images": [
+      {
+        "src": "/icons/brand-mark-96.9beb98e24a93.png",
+        "alt": ""
+      }
+    ]
+  },
+  {
+    "path": "/cases/three-ai-maintenance/cryptography-and-failure-modes/",
+    "images": [
+      {
+        "src": "/icons/brand-mark-96.9beb98e24a93.png",
+        "alt": ""
+      }
+    ]
+  },
+  {
+    "path": "/cases/three-ai-maintenance/implementation-design/",
+    "images": [
+      {
+        "src": "/icons/brand-mark-96.9beb98e24a93.png",
+        "alt": ""
+      }
+    ]
+  },
+  {
+    "path": "/cases/three-ai-maintenance/results-and-reflections/",
+    "images": [
+      {
+        "src": "/icons/brand-mark-96.9beb98e24a93.png",
+        "alt": ""
+      },
+      {
+        "src": "/diagrams/expression/maintenance-scope-wide-light.svg",
+        "alt": "要件定義8人日。GPTによる要件・方針検討、人間の方針承認、GitHub Copilotのコード調査、Microsoft 365 CopilotのExcel仕様書作成、人間の仕様承認を経て、実装とUTコードを作成し、単体テスト実施・評価まで内製した。外部委託は評価工程のみ。"
+      },
+      {
+        "src": "/diagrams/expression/maintenance-scope-wide-dark.svg",
+        "alt": "要件定義8人日。GPTによる要件・方針検討、人間の方針承認、GitHub Copilotのコード調査、Microsoft 365 CopilotのExcel仕様書作成、人間の仕様承認を経て、実装とUTコードを作成し、単体テスト実施・評価まで内製した。外部委託は評価工程のみ。"
+      },
+      {
+        "src": "/diagrams/expression/maintenance-scope-narrow-light.svg",
+        "alt": "要件定義8人日。GPTによる要件・方針検討、人間の方針承認、GitHub Copilotのコード調査、Microsoft 365 CopilotのExcel仕様書作成、人間の仕様承認を経て、実装とUTコードを作成し、単体テスト実施・評価まで内製した。外部委託は評価工程のみ。"
+      },
+      {
+        "src": "/diagrams/expression/maintenance-scope-narrow-dark.svg",
+        "alt": "要件定義8人日。GPTによる要件・方針検討、人間の方針承認、GitHub Copilotのコード調査、Microsoft 365 CopilotのExcel仕様書作成、人間の仕様承認を経て、実装とUTコードを作成し、単体テスト実施・評価まで内製した。外部委託は評価工程のみ。"
+      }
+    ]
+  },
+  {
+    "path": "/cases/three-ai-maintenance/reviewable-specifications/",
+    "images": [
+      {
+        "src": "/icons/brand-mark-96.9beb98e24a93.png",
+        "alt": ""
+      }
+    ]
+  },
+  {
+    "path": "/cases/three-ai-maintenance/sharing-current-specifications/",
+    "images": [
+      {
+        "src": "/icons/brand-mark-96.9beb98e24a93.png",
+        "alt": ""
+      }
+    ]
+  },
+  {
+    "path": "/cases/three-ai-maintenance/structuring-failure-handling/",
+    "images": [
+      {
+        "src": "/icons/brand-mark-96.9beb98e24a93.png",
+        "alt": ""
+      }
+    ]
+  },
+  {
+    "path": "/essays/",
+    "images": [
+      {
+        "src": "/icons/brand-mark-96.9beb98e24a93.png",
+        "alt": ""
+      }
+    ]
+  },
+  {
+    "path": "/essays/ai-capability-and-organization/",
+    "images": [
+      {
+        "src": "/icons/brand-mark-96.9beb98e24a93.png",
+        "alt": ""
+      }
+    ]
+  },
+  {
+    "path": "/essays/ai-case-sharing-and-judgment/",
+    "images": [
+      {
+        "src": "/icons/brand-mark-96.9beb98e24a93.png",
+        "alt": ""
+      }
+    ]
+  },
+  {
+    "path": "/essays/ai-investment-and-organizational-judgment/",
+    "images": [
+      {
+        "src": "/icons/brand-mark-96.9beb98e24a93.png",
+        "alt": ""
+      },
+      {
+        "src": "/diagrams/connected/editorial--it-investment-cycle-wide-light.svg",
+        "alt": "依存型では現業が専門家へ改善を依頼し、専門家の分析・構想・設計と導入の後も次の改善を依頼する。目指す現業主体型では現業自身が業務を分析し改善を構想、専門家とAIで補完して実装・成果評価を行い、知識と判断根拠を次の改革へ戻す。すべてのSIerや企業の実態ではなく責任分担と行動様式を比較する概念モデル。"
+      },
+      {
+        "src": "/diagrams/connected/editorial--it-investment-cycle-wide-dark.svg",
+        "alt": "依存型では現業が専門家へ改善を依頼し、専門家の分析・構想・設計と導入の後も次の改善を依頼する。目指す現業主体型では現業自身が業務を分析し改善を構想、専門家とAIで補完して実装・成果評価を行い、知識と判断根拠を次の改革へ戻す。すべてのSIerや企業の実態ではなく責任分担と行動様式を比較する概念モデル。"
+      },
+      {
+        "src": "/diagrams/connected/editorial--it-investment-cycle-narrow-light.svg",
+        "alt": "依存型では現業が専門家へ改善を依頼し、専門家の分析・構想・設計と導入の後も次の改善を依頼する。目指す現業主体型では現業自身が業務を分析し改善を構想、専門家とAIで補完して実装・成果評価を行い、知識と判断根拠を次の改革へ戻す。すべてのSIerや企業の実態ではなく責任分担と行動様式を比較する概念モデル。"
+      },
+      {
+        "src": "/diagrams/connected/editorial--it-investment-cycle-narrow-dark.svg",
+        "alt": "依存型では現業が専門家へ改善を依頼し、専門家の分析・構想・設計と導入の後も次の改善を依頼する。目指す現業主体型では現業自身が業務を分析し改善を構想、専門家とAIで補完して実装・成果評価を行い、知識と判断根拠を次の改革へ戻す。すべてのSIerや企業の実態ではなく責任分担と行動様式を比較する概念モデル。"
+      },
+      {
+        "src": "/diagrams/editorial/it-investment-lifetime-wide-light.svg",
+        "alt": "技術的に動く期間と経済的に維持する期間は異なり得る。累積便益が累積総コストを上回る時点が経済的寿命より前か後かを比較する。実測値や予測値ではない概念図。"
+      },
+      {
+        "src": "/diagrams/editorial/it-investment-lifetime-wide-dark.svg",
+        "alt": "技術的に動く期間と経済的に維持する期間は異なり得る。累積便益が累積総コストを上回る時点が経済的寿命より前か後かを比較する。実測値や予測値ではない概念図。"
+      },
+      {
+        "src": "/diagrams/editorial/it-investment-lifetime-narrow-light.svg",
+        "alt": "技術的に動く期間と経済的に維持する期間は異なり得る。累積便益が累積総コストを上回る時点が経済的寿命より前か後かを比較する。実測値や予測値ではない概念図。"
+      },
+      {
+        "src": "/diagrams/editorial/it-investment-lifetime-narrow-dark.svg",
+        "alt": "技術的に動く期間と経済的に維持する期間は異なり得る。累積便益が累積総コストを上回る時点が経済的寿命より前か後かを比較する。実測値や予測値ではない概念図。"
+      },
+      {
+        "src": "/diagrams/connected/editorial--it-investment-internalization-wide-light.svg",
+        "alt": "実装能力を自社に持つこと、専門人材を社内に配置すること、判断能力を現業に定着させることを並列の目的として示す。成熟度の順位や必然的な発展段階ではない。"
+      },
+      {
+        "src": "/diagrams/connected/editorial--it-investment-internalization-wide-dark.svg",
+        "alt": "実装能力を自社に持つこと、専門人材を社内に配置すること、判断能力を現業に定着させることを並列の目的として示す。成熟度の順位や必然的な発展段階ではない。"
+      },
+      {
+        "src": "/diagrams/connected/editorial--it-investment-internalization-narrow-light.svg",
+        "alt": "実装能力を自社に持つこと、専門人材を社内に配置すること、判断能力を現業に定着させることを並列の目的として示す。成熟度の順位や必然的な発展段階ではない。"
+      },
+      {
+        "src": "/diagrams/connected/editorial--it-investment-internalization-narrow-dark.svg",
+        "alt": "実装能力を自社に持つこと、専門人材を社内に配置すること、判断能力を現業に定着させることを並列の目的として示す。成熟度の順位や必然的な発展段階ではない。"
+      },
+      {
+        "src": "/diagrams/connected/editorial--it-investment-knowledge-boundaries-wide-light.svg",
+        "alt": "一つの企業の中にも部門Aと部門Bの固有の目的・成果物・判断基準・制約がある。社内FDEは企業共通の知識を活用できる場合があるが、部門ごとの業務分析が必要になる。説明用モデル。"
+      },
+      {
+        "src": "/diagrams/connected/editorial--it-investment-knowledge-boundaries-wide-dark.svg",
+        "alt": "一つの企業の中にも部門Aと部門Bの固有の目的・成果物・判断基準・制約がある。社内FDEは企業共通の知識を活用できる場合があるが、部門ごとの業務分析が必要になる。説明用モデル。"
+      },
+      {
+        "src": "/diagrams/connected/editorial--it-investment-knowledge-boundaries-narrow-light.svg",
+        "alt": "一つの企業の中にも部門Aと部門Bの固有の目的・成果物・判断基準・制約がある。社内FDEは企業共通の知識を活用できる場合があるが、部門ごとの業務分析が必要になる。説明用モデル。"
+      },
+      {
+        "src": "/diagrams/connected/editorial--it-investment-knowledge-boundaries-narrow-dark.svg",
+        "alt": "一つの企業の中にも部門Aと部門Bの固有の目的・成果物・判断基準・制約がある。社内FDEは企業共通の知識を活用できる場合があるが、部門ごとの業務分析が必要になる。説明用モデル。"
+      },
+      {
+        "src": "/diagrams/connected/editorial--operational-reform-analysis-wide-light.svg",
+        "alt": "仮想の申請業務を、申請者、申請内容、受付・確認、決定・記録、結果利用者のSIPOCで捉え、入力・処理・出力と業務目標から分解したタスクを対応させる。実行計画では不備時に確認へ戻る。"
+      },
+      {
+        "src": "/diagrams/connected/editorial--operational-reform-analysis-wide-dark.svg",
+        "alt": "仮想の申請業務を、申請者、申請内容、受付・確認、決定・記録、結果利用者のSIPOCで捉え、入力・処理・出力と業務目標から分解したタスクを対応させる。実行計画では不備時に確認へ戻る。"
+      },
+      {
+        "src": "/diagrams/connected/editorial--operational-reform-analysis-narrow-light.svg",
+        "alt": "仮想の申請業務を、申請者、申請内容、受付・確認、決定・記録、結果利用者のSIPOCで捉え、入力・処理・出力と業務目標から分解したタスクを対応させる。実行計画では不備時に確認へ戻る。"
+      },
+      {
+        "src": "/diagrams/connected/editorial--operational-reform-analysis-narrow-dark.svg",
+        "alt": "仮想の申請業務を、申請者、申請内容、受付・確認、決定・記録、結果利用者のSIPOCで捉え、入力・処理・出力と業務目標から分解したタスクを対応させる。実行計画では不備時に確認へ戻る。"
+      },
+      {
+        "src": "/diagrams/connected/editorial--ecrs-handoff-wide-light.svg",
+        "alt": "説明用の手順比較。現行例は人間の入力、AIの確認、人間の再確認、システム登録。変更例はシステムによる取得、AIによる整理、人間による例外確認。"
+      },
+      {
+        "src": "/diagrams/connected/editorial--ecrs-handoff-wide-dark.svg",
+        "alt": "説明用の手順比較。現行例は人間の入力、AIの確認、人間の再確認、システム登録。変更例はシステムによる取得、AIによる整理、人間による例外確認。"
+      },
+      {
+        "src": "/diagrams/connected/editorial--ecrs-handoff-narrow-light.svg",
+        "alt": "説明用の手順比較。現行例は人間の入力、AIの確認、人間の再確認、システム登録。変更例はシステムによる取得、AIによる整理、人間による例外確認。"
+      },
+      {
+        "src": "/diagrams/connected/editorial--ecrs-handoff-narrow-dark.svg",
+        "alt": "説明用の手順比較。現行例は人間の入力、AIの確認、人間の再確認、システム登録。変更例はシステムによる取得、AIによる整理、人間による例外確認。"
+      },
+      {
+        "src": "/diagrams/connected/editorial--operational-reform-redesign-wide-light.svg",
+        "alt": "説明用の仮想例。現状の受付・繰り返し照会・承認に対し、改善案では提出時のルール確認、AIの整理、人間の承認、記録を分ける。重複台帳は必要性を確認して統合する。実装済みや効果測定済みの構成ではない。"
+      },
+      {
+        "src": "/diagrams/connected/editorial--operational-reform-redesign-wide-dark.svg",
+        "alt": "説明用の仮想例。現状の受付・繰り返し照会・承認に対し、改善案では提出時のルール確認、AIの整理、人間の承認、記録を分ける。重複台帳は必要性を確認して統合する。実装済みや効果測定済みの構成ではない。"
+      },
+      {
+        "src": "/diagrams/connected/editorial--operational-reform-redesign-narrow-light.svg",
+        "alt": "説明用の仮想例。現状の受付・繰り返し照会・承認に対し、改善案では提出時のルール確認、AIの整理、人間の承認、記録を分ける。重複台帳は必要性を確認して統合する。実装済みや効果測定済みの構成ではない。"
+      },
+      {
+        "src": "/diagrams/connected/editorial--operational-reform-redesign-narrow-dark.svg",
+        "alt": "説明用の仮想例。現状の受付・繰り返し照会・承認に対し、改善案では提出時のルール確認、AIの整理、人間の承認、記録を分ける。重複台帳は必要性を確認して統合する。実装済みや効果測定済みの構成ではない。"
+      },
+      {
+        "src": "/diagrams/connected/editorial--operational-reform-delegation-wide-light.svg",
+        "alt": "権限内の申請と有効規程からAIが候補を作り、人間が根拠と例外を確認して承認し、正式記録へ反映する。根拠不足や例外なら止めて人間へ引き継ぐ。AIが承認を代行しない仮想設計。"
+      },
+      {
+        "src": "/diagrams/connected/editorial--operational-reform-delegation-wide-dark.svg",
+        "alt": "権限内の申請と有効規程からAIが候補を作り、人間が根拠と例外を確認して承認し、正式記録へ反映する。根拠不足や例外なら止めて人間へ引き継ぐ。AIが承認を代行しない仮想設計。"
+      },
+      {
+        "src": "/diagrams/connected/editorial--operational-reform-delegation-narrow-light.svg",
+        "alt": "権限内の申請と有効規程からAIが候補を作り、人間が根拠と例外を確認して承認し、正式記録へ反映する。根拠不足や例外なら止めて人間へ引き継ぐ。AIが承認を代行しない仮想設計。"
+      },
+      {
+        "src": "/diagrams/connected/editorial--operational-reform-delegation-narrow-dark.svg",
+        "alt": "権限内の申請と有効規程からAIが候補を作り、人間が根拠と例外を確認して承認し、正式記録へ反映する。根拠不足や例外なら止めて人間へ引き継ぐ。AIが承認を代行しない仮想設計。"
+      },
+      {
+        "src": "/diagrams/connected/editorial--operational-reform-knowledge-wide-light.svg",
+        "alt": "版・有効期間・権限を管理する規程と判断記録を、検索を経てAIへ渡す一方、人間も正本と根拠を確認する。例外の評価を人間が記録へ反映する。検索やAIの出力だけを正本にしない。"
+      },
+      {
+        "src": "/diagrams/connected/editorial--operational-reform-knowledge-wide-dark.svg",
+        "alt": "版・有効期間・権限を管理する規程と判断記録を、検索を経てAIへ渡す一方、人間も正本と根拠を確認する。例外の評価を人間が記録へ反映する。検索やAIの出力だけを正本にしない。"
+      },
+      {
+        "src": "/diagrams/connected/editorial--operational-reform-knowledge-narrow-light.svg",
+        "alt": "版・有効期間・権限を管理する規程と判断記録を、検索を経てAIへ渡す一方、人間も正本と根拠を確認する。例外の評価を人間が記録へ反映する。検索やAIの出力だけを正本にしない。"
+      },
+      {
+        "src": "/diagrams/connected/editorial--operational-reform-knowledge-narrow-dark.svg",
+        "alt": "版・有効期間・権限を管理する規程と判断記録を、検索を経てAIへ渡す一方、人間も正本と根拠を確認する。例外の評価を人間が記録へ反映する。検索やAIの出力だけを正本にしない。"
+      },
+      {
+        "src": "/diagrams/connected/editorial--operational-reform-evaluation-wide-light.svg",
+        "alt": "AIの出力品質、現業による利用と確認、業務全体の成果を別々の対象として測定する。目的と導入前の基準に照らして合わせて評価し、次の改善を決める。精度から成果への自動的な因果関係は示さない。"
+      },
+      {
+        "src": "/diagrams/connected/editorial--operational-reform-evaluation-wide-dark.svg",
+        "alt": "AIの出力品質、現業による利用と確認、業務全体の成果を別々の対象として測定する。目的と導入前の基準に照らして合わせて評価し、次の改善を決める。精度から成果への自動的な因果関係は示さない。"
+      },
+      {
+        "src": "/diagrams/connected/editorial--operational-reform-evaluation-narrow-light.svg",
+        "alt": "AIの出力品質、現業による利用と確認、業務全体の成果を別々の対象として測定する。目的と導入前の基準に照らして合わせて評価し、次の改善を決める。精度から成果への自動的な因果関係は示さない。"
+      },
+      {
+        "src": "/diagrams/connected/editorial--operational-reform-evaluation-narrow-dark.svg",
+        "alt": "AIの出力品質、現業による利用と確認、業務全体の成果を別々の対象として測定する。目的と導入前の基準に照らして合わせて評価し、次の改善を決める。精度から成果への自動的な因果関係は示さない。"
+      },
+      {
+        "src": "/diagrams/connected/editorial--it-investment-models-wide-light.svg",
+        "alt": "社外FDE主体・社内FDE主体・現業主体と専門家補完の三つを比較する。分析・構想・要求へ誰が主体的に参加し、判断根拠が現業にも残るかを示す。全モデルで企業の権限に沿った承認が必要で、優劣や固定職種の分類ではない。"
+      },
+      {
+        "src": "/diagrams/connected/editorial--it-investment-models-wide-dark.svg",
+        "alt": "社外FDE主体・社内FDE主体・現業主体と専門家補完の三つを比較する。分析・構想・要求へ誰が主体的に参加し、判断根拠が現業にも残るかを示す。全モデルで企業の権限に沿った承認が必要で、優劣や固定職種の分類ではない。"
+      },
+      {
+        "src": "/diagrams/connected/editorial--it-investment-models-narrow-light.svg",
+        "alt": "社外FDE主体・社内FDE主体・現業主体と専門家補完の三つを比較する。分析・構想・要求へ誰が主体的に参加し、判断根拠が現業にも残るかを示す。全モデルで企業の権限に沿った承認が必要で、優劣や固定職種の分類ではない。"
+      },
+      {
+        "src": "/diagrams/connected/editorial--it-investment-models-narrow-dark.svg",
+        "alt": "社外FDE主体・社内FDE主体・現業主体と専門家補完の三つを比較する。分析・構想・要求へ誰が主体的に参加し、判断根拠が現業にも残るかを示す。全モデルで企業の権限に沿った承認が必要で、優劣や固定職種の分類ではない。"
+      },
+      {
+        "src": "/diagrams/connected/editorial--it-investment-boundary-wide-light.svg",
+        "alt": "経営・IT戦略が投資方針・全社最適・承認を担い、各現業部門が課題・改革構想・要求・成果評価を担う。社内外のFDE、アーキテクト、専門家が補完し、AIは作業を支援する。現業社員だけに全決裁を集中させない説明用組織モデル。"
+      },
+      {
+        "src": "/diagrams/connected/editorial--it-investment-boundary-wide-dark.svg",
+        "alt": "経営・IT戦略が投資方針・全社最適・承認を担い、各現業部門が課題・改革構想・要求・成果評価を担う。社内外のFDE、アーキテクト、専門家が補完し、AIは作業を支援する。現業社員だけに全決裁を集中させない説明用組織モデル。"
+      },
+      {
+        "src": "/diagrams/connected/editorial--it-investment-boundary-narrow-light.svg",
+        "alt": "経営・IT戦略が投資方針・全社最適・承認を担い、各現業部門が課題・改革構想・要求・成果評価を担う。社内外のFDE、アーキテクト、専門家が補完し、AIは作業を支援する。現業社員だけに全決裁を集中させない説明用組織モデル。"
+      },
+      {
+        "src": "/diagrams/connected/editorial--it-investment-boundary-narrow-dark.svg",
+        "alt": "経営・IT戦略が投資方針・全社最適・承認を担い、各現業部門が課題・改革構想・要求・成果評価を担う。社内外のFDE、アーキテクト、専門家が補完し、AIは作業を支援する。現業社員だけに全決裁を集中させない説明用組織モデル。"
+      },
+      {
+        "src": "/diagrams/connected/editorial--it-investment-capability-wide-light.svg",
+        "alt": "現業知識を基盤に、課題設定と業務設計、要求・要件、投資判断と成果評価を結び付ける。教育・実践・専門家レビューが全体を支える。能力形成を支える取り組みの概念図。"
+      },
+      {
+        "src": "/diagrams/connected/editorial--it-investment-capability-wide-dark.svg",
+        "alt": "現業知識を基盤に、課題設定と業務設計、要求・要件、投資判断と成果評価を結び付ける。教育・実践・専門家レビューが全体を支える。能力形成を支える取り組みの概念図。"
+      },
+      {
+        "src": "/diagrams/connected/editorial--it-investment-capability-narrow-light.svg",
+        "alt": "現業知識を基盤に、課題設定と業務設計、要求・要件、投資判断と成果評価を結び付ける。教育・実践・専門家レビューが全体を支える。能力形成を支える取り組みの概念図。"
+      },
+      {
+        "src": "/diagrams/connected/editorial--it-investment-capability-narrow-dark.svg",
+        "alt": "現業知識を基盤に、課題設定と業務設計、要求・要件、投資判断と成果評価を結び付ける。教育・実践・専門家レビューが全体を支える。能力形成を支える取り組みの概念図。"
+      }
+    ]
+  },
+  {
+    "path": "/essays/ai-roles-beyond-fde/",
+    "images": [
+      {
+        "src": "/icons/brand-mark-96.9beb98e24a93.png",
+        "alt": ""
+      }
+    ]
+  },
+  {
+    "path": "/essays/ai-technical-debt-and-maintenance/",
+    "images": [
+      {
+        "src": "/icons/brand-mark-96.9beb98e24a93.png",
+        "alt": ""
+      },
+      {
+        "src": "/diagrams/ai-design-essays/debt-principal-wide-light.svg",
+        "alt": "負債を残す経路は変更ごとに追加の調査や修正を要し得る。返済する経路は先に整理と検証の費用を払い、その後の追加負担を減らすことを狙う。費用の尺度を示さない。"
+      },
+      {
+        "src": "/diagrams/ai-design-essays/debt-principal-wide-dark.svg",
+        "alt": "負債を残す経路は変更ごとに追加の調査や修正を要し得る。返済する経路は先に整理と検証の費用を払い、その後の追加負担を減らすことを狙う。費用の尺度を示さない。"
+      },
+      {
+        "src": "/diagrams/ai-design-essays/debt-principal-narrow-light.svg",
+        "alt": "負債を残す経路は変更ごとに追加の調査や修正を要し得る。返済する経路は先に整理と検証の費用を払い、その後の追加負担を減らすことを狙う。費用の尺度を示さない。"
+      },
+      {
+        "src": "/diagrams/ai-design-essays/debt-principal-narrow-dark.svg",
+        "alt": "負債を残す経路は変更ごとに追加の調査や修正を要し得る。返済する経路は先に整理と検証の費用を払い、その後の追加負担を減らすことを狙う。費用の尺度を示さない。"
+      },
+      {
+        "src": "/diagrams/ai-design-essays/debt-capacity-wide-light.svg",
+        "alt": "変更候補は理解と検証を経て採用する。未確認の候補は保留する。採用後も運用と負債の観測を行い、次の変更と資源配分へ戻す。流入が確認能力を超えると保留が増え得る。"
+      },
+      {
+        "src": "/diagrams/ai-design-essays/debt-capacity-wide-dark.svg",
+        "alt": "変更候補は理解と検証を経て採用する。未確認の候補は保留する。採用後も運用と負債の観測を行い、次の変更と資源配分へ戻す。流入が確認能力を超えると保留が増え得る。"
+      },
+      {
+        "src": "/diagrams/ai-design-essays/debt-capacity-narrow-light.svg",
+        "alt": "変更候補は理解と検証を経て採用する。未確認の候補は保留する。採用後も運用と負債の観測を行い、次の変更と資源配分へ戻す。流入が確認能力を超えると保留が増え得る。"
+      },
+      {
+        "src": "/diagrams/ai-design-essays/debt-capacity-narrow-dark.svg",
+        "alt": "変更候補は理解と検証を経て採用する。未確認の候補は保留する。採用後も運用と負債の観測を行い、次の変更と資源配分へ戻す。流入が確認能力を超えると保留が増え得る。"
+      }
+    ]
+  },
+  {
+    "path": "/essays/ai-verification-cost-and-learning/",
+    "images": [
+      {
+        "src": "/icons/brand-mark-96.9beb98e24a93.png",
+        "alt": ""
+      }
+    ]
+  },
+  {
+    "path": "/essays/from-ai-efficiency-to-value/",
+    "images": [
+      {
+        "src": "/icons/brand-mark-96.9beb98e24a93.png",
+        "alt": ""
+      }
+    ]
+  },
+  {
+    "path": "/essays/human-ai-collaborative-review/",
+    "images": [
+      {
+        "src": "/icons/brand-mark-96.9beb98e24a93.png",
+        "alt": ""
+      },
+      {
+        "src": "/diagrams/ai-design-essays/review-oracle-wide-light.svg",
+        "alt": "架空の10パーセント加算要求では100の期待値は110。誤実装の結果108を期待値へ転記すると一致してしまう。要求からの独立計算110と比較すれば不一致を検出できる。"
+      },
+      {
+        "src": "/diagrams/ai-design-essays/review-oracle-wide-dark.svg",
+        "alt": "架空の10パーセント加算要求では100の期待値は110。誤実装の結果108を期待値へ転記すると一致してしまう。要求からの独立計算110と比較すれば不一致を検出できる。"
+      },
+      {
+        "src": "/diagrams/ai-design-essays/review-oracle-narrow-light.svg",
+        "alt": "架空の10パーセント加算要求では100の期待値は110。誤実装の結果108を期待値へ転記すると一致してしまう。要求からの独立計算110と比較すれば不一致を検出できる。"
+      },
+      {
+        "src": "/diagrams/ai-design-essays/review-oracle-narrow-dark.svg",
+        "alt": "架空の10パーセント加算要求では100の期待値は110。誤実装の結果108を期待値へ転記すると一致してしまう。要求からの独立計算110と比較すれば不一致を検出できる。"
+      }
+    ]
+  },
+  {
+    "path": "/essays/it-strategy-and-not-building/",
+    "images": [
+      {
+        "src": "/icons/brand-mark-96.9beb98e24a93.png",
+        "alt": ""
+      },
+      {
+        "src": "/diagrams/connected/editorial--scope-roles-wide-light.svg",
+        "alt": "資産管理アプリAは相場終了後の価格を取得して資産を評価し、即時性が必要な確認は既製サービスで別途行う役割分担。自動連携は示していない。"
+      },
+      {
+        "src": "/diagrams/connected/editorial--scope-roles-wide-dark.svg",
+        "alt": "資産管理アプリAは相場終了後の価格を取得して資産を評価し、即時性が必要な確認は既製サービスで別途行う役割分担。自動連携は示していない。"
+      },
+      {
+        "src": "/diagrams/connected/editorial--scope-roles-narrow-light.svg",
+        "alt": "資産管理アプリAは相場終了後の価格を取得して資産を評価し、即時性が必要な確認は既製サービスで別途行う役割分担。自動連携は示していない。"
+      },
+      {
+        "src": "/diagrams/connected/editorial--scope-roles-narrow-dark.svg",
+        "alt": "資産管理アプリAは相場終了後の価格を取得して資産を評価し、即時性が必要な確認は既製サービスで別途行う役割分担。自動連携は示していない。"
+      },
+      {
+        "src": "/diagrams/connected/editorial--scope-capacity-wide-light.svg",
+        "alt": "初期開発の実現可能性と継続的な保守能力の両方を確かめ、価値と品質を満たし維持責任を引き受けられる範囲を採用する概念図。"
+      },
+      {
+        "src": "/diagrams/connected/editorial--scope-capacity-wide-dark.svg",
+        "alt": "初期開発の実現可能性と継続的な保守能力の両方を確かめ、価値と品質を満たし維持責任を引き受けられる範囲を採用する概念図。"
+      },
+      {
+        "src": "/diagrams/connected/editorial--scope-capacity-narrow-light.svg",
+        "alt": "初期開発の実現可能性と継続的な保守能力の両方を確かめ、価値と品質を満たし維持責任を引き受けられる範囲を採用する概念図。"
+      },
+      {
+        "src": "/diagrams/connected/editorial--scope-capacity-narrow-dark.svg",
+        "alt": "初期開発の実現可能性と継続的な保守能力の両方を確かめ、価値と品質を満たし維持責任を引き受けられる範囲を採用する概念図。"
+      }
+    ]
+  },
+  {
+    "path": "/essays/legacy-change-and-retirement/",
+    "images": [
+      {
+        "src": "/icons/brand-mark-96.9beb98e24a93.png",
+        "alt": ""
+      }
+    ]
+  },
+  {
+    "path": "/essays/strategy-and-design/",
+    "images": [
+      {
+        "src": "/icons/brand-mark-96.9beb98e24a93.png",
+        "alt": ""
+      }
+    ]
+  },
+  {
+    "path": "/essays/work-and-ai/",
+    "images": [
+      {
+        "src": "/icons/brand-mark-96.9beb98e24a93.png",
+        "alt": ""
+      }
+    ]
+  },
+  {
+    "path": "/foundations/ai-business-design/evaluating-business-efficiency/",
+    "images": [
+      {
+        "src": "/icons/brand-mark-96.9beb98e24a93.png",
+        "alt": ""
+      },
+      {
+        "src": "/assets/essay-visuals/completion-time-wide-light.svg",
+        "alt": "従来60分に対し、AI生成10分、内容確認20分、修正20分、説明準備20分、差し戻し30分で合計100分となる説明用の仮例。"
+      },
+      {
+        "src": "/assets/essay-visuals/completion-time-wide-dark.svg",
+        "alt": "従来60分に対し、AI生成10分、内容確認20分、修正20分、説明準備20分、差し戻し30分で合計100分となる説明用の仮例。"
+      },
+      {
+        "src": "/assets/essay-visuals/completion-time-narrow-light.svg",
+        "alt": "従来60分に対し、AI生成10分、内容確認20分、修正20分、説明準備20分、差し戻し30分で合計100分となる説明用の仮例。"
+      },
+      {
+        "src": "/assets/essay-visuals/completion-time-narrow-dark.svg",
+        "alt": "従来60分に対し、AI生成10分、内容確認20分、修正20分、説明準備20分、差し戻し30分で合計100分となる説明用の仮例。"
+      }
+    ]
+  },
+  {
+    "path": "/garden-notes/",
+    "images": [
+      {
+        "src": "/icons/brand-mark-96.9beb98e24a93.png",
+        "alt": ""
+      }
+    ]
+  },
+  {
+    "path": "/projects/",
+    "images": [
+      {
+        "src": "/icons/brand-mark-96.9beb98e24a93.png",
+        "alt": ""
+      }
+    ]
+  },
+  {
+    "path": "/sitemap/",
+    "images": [
+      {
+        "src": "/icons/brand-mark-96.9beb98e24a93.png",
+        "alt": ""
+      }
+    ]
+  }
+]

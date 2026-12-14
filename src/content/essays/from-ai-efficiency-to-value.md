@@ -16,11 +16,6 @@ entry_points: [ai, dx]
 primaryCategory: continuous-value
 tags: [業務設計, 業務改善, 価値創造, IT戦略]
 ---
-<figure class="essay-illustration essay-hero" data-essay-visual="time-hero">
-  <img src="/assets/essay-visuals/time-hero.webp" alt="砂時計のそばに本、手入れ道具、小さな苗、空いた椅子が並ぶ概念イラスト。" width="704" height="396" />
-  <figcaption>生まれた余力を、何へ配分するか</figcaption>
-</figure>
-
 
 ## 効率化が確認できた後に、何を決めるか
 
@@ -73,11 +68,6 @@ DXと価値設計では、技術導入ではなく実現する変化から考え
 これらには追加費用や機会費用がある。学習時間を確保すれば、その時間に別の開発はできない。試作は新たな保守負担を生む場合がある。成果を期待するだけでなく、負担と不確実性を比較する。
 
 労働負荷の適正化や、過剰な残業の削減、業務を安定して続けられる状態も正当な成果である。余力を常に新しい仕事で埋める必要はない。突発対応や繁忙に備える余裕を、未活用の時間と同一視しない。
-
-<figure class="essay-illustration" data-essay-visual="time-allocation">
-  <img src="/assets/essay-visuals/time-allocation.webp" alt="人々が作業用の小片を机に配置し、空白の時間も残しながら計画する概念イラスト。" width="704" height="396" />
-  <figcaption>何を始め、何を減らし、どこに余裕を残すか</figcaption>
-</figure>
 
 ## 個人の生産性を組織の判断につなぐ
 

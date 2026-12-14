@@ -68,7 +68,6 @@ source:
 series: three-ai-maintenance
 series_title: 複数AIを使い分けるレガシー保守
 order: 0
-cover: /assets/cases/three-ai-maintenance-hero.jpg
 show_cover: false
 cover_alt: 複数AIを仕様調査・コード探索・実装支援へ分担し、人間がレビューと最終判断を行う保守フロー
 ---

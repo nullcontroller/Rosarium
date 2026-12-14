@@ -20,11 +20,6 @@ source:
   type: repository
   url: https://github.com/nullcontroller/Rosarium/blob/master/src/content/essays/legacy-change-and-retirement.md
 ---
-<figure class="essay-illustration essay-hero" data-essay-visual="lifecycle-hero">
-  <img src="/assets/essay-visuals/lifecycle-hero.webp" alt="古い橋と後継の橋を、人の往来を保ちながら手入れする概念イラスト。" width="704" height="396" />
-  <figcaption>今日の役割を保ちながら、引き継げる状態へ</figcaption>
-</figure>
-
 
 最近、私はレガシーシステムについて、
 **どう終わらせるか**
@@ -165,11 +160,6 @@ source:
 私は、これを単なる保守ではなく、
 **ソフトウェアライフサイクルの設計**
 だと考えています。
-
-<figure class="essay-illustration" data-essay-visual="lifecycle-transfer">
-  <img src="/assets/essay-visuals/lifecycle-transfer.webp" alt="一本の織物を二つの織機の間で丁寧に受け渡す概念イラスト。" width="704" height="396" />
-  <figcaption>必要な機能を保ち、実装の役割を段階的に移す</figcaption>
-</figure>
 
 ## 機能と実装を分離し、役割を移す
 

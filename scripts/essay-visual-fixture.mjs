@@ -2,8 +2,8 @@ import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {execFileSync} from 'node:child_process';
-export const visualPlan=JSON.parse(fs.readFileSync(new URL('../docs/reviews/essay-visual-expression-20261214/design.json',import.meta.url),'utf8'));
-export const visualChanges=JSON.parse(fs.readFileSync(new URL('../docs/reviews/essay-visual-expression-20261214/source-changes.json',import.meta.url),'utf8'));
+export const visualPlan=JSON.parse(fs.readFileSync(new URL('../docs/reviews/visual-restraint-20261214/design.json',import.meta.url),'utf8'));
+export const visualChanges=JSON.parse(fs.readFileSync(new URL('../docs/reviews/visual-restraint-20261214/source-changes.json',import.meta.url),'utf8'));
 export const visualHash=source=>createHash('sha256').update(source).digest('hex');
 export function beforeEssayVisuals(file,source){
  const row=visualChanges.files.find(row=>row.file===file);

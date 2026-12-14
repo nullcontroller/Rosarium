@@ -14,11 +14,6 @@ created_at: "2026-11-24"
 last_updated: "2026-12-14"
 published_at: "2026-11-25"
 ---
-<figure class="essay-illustration essay-hero" data-essay-visual="verification-hero">
-  <img src="/assets/essay-visuals/verification-hero.webp" alt="いくつかの小さな実験候補を前に、観察道具と記録を確かめる人の概念イラスト。" width="704" height="396" />
-  <figcaption>試した数より、次の判断に残るもの</figcaption>
-</figure>
-
 
 限られた経営資源を、次の判断に役立つ検証へ配分する
 
@@ -74,11 +69,6 @@ AI技術の変化は速い。現在は複雑な設定や工夫を必要とする
 ただし、習得に必要な時間と、その知識を有効に利用できる期間を考える必要がある。技術が変化するたびに操作方法を学び直しているだけでは、学習に費やす工数が増え続ける可能性もある。
 
 そこで重要になるのが、個別の技術に依存する知識と、技術が変わっても応用できる知識を区別することである。
-
-<figure class="essay-illustration" data-essay-visual="verification-learning">
-  <img src="/assets/essay-visuals/verification-learning.webp" alt="異なる観察道具のそばで、確かめた知見を一冊の野帳へ整理する概念イラスト。" width="704" height="396" />
-  <figcaption>道具の使い方から、問題を捉え直す知識へ</figcaption>
-</figure>
 
 ## 4. 何を学べば、技術が変わっても役立つのか
 

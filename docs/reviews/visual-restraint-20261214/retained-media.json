@@ -1,0 +1,1307 @@
+[
+  {
+    "asset": "/assets/essay-visuals/completion-time-narrow-dark.svg",
+    "pages": [
+      "src/content/foundations/ai-business-design/evaluating-business-efficiency.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "同じ完成条件で比べる工程時間",
+    "decision": "維持"
+  },
+  {
+    "asset": "/assets/essay-visuals/completion-time-narrow-light.svg",
+    "pages": [
+      "src/content/foundations/ai-business-design/evaluating-business-efficiency.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "同じ完成条件で比べる工程時間",
+    "decision": "維持"
+  },
+  {
+    "asset": "/assets/essay-visuals/completion-time-wide-dark.svg",
+    "pages": [
+      "src/content/foundations/ai-business-design/evaluating-business-efficiency.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "同じ完成条件で比べる工程時間",
+    "decision": "維持"
+  },
+  {
+    "asset": "/assets/essay-visuals/completion-time-wide-light.svg",
+    "pages": [
+      "src/content/foundations/ai-business-design/evaluating-business-efficiency.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "同じ完成条件で比べる工程時間",
+    "decision": "維持"
+  },
+  {
+    "asset": "/assets/personal-asset-dx/portfolio-01-spreadsheet.webp",
+    "pages": [
+      "src/content/cases/asset-management-app-a-architecture/requirements.md"
+    ],
+    "classification": "表・UI・責務分担の説明用画像",
+    "title": "portfolio-01-spreadsheet",
+    "decision": "維持"
+  },
+  {
+    "asset": "/assets/personal-asset-dx/portfolio-02-assets.webp",
+    "pages": [
+      "src/content/cases/asset-management-app-a-architecture/market-data.md"
+    ],
+    "classification": "表・UI・責務分担の説明用画像",
+    "title": "portfolio-02-assets",
+    "decision": "維持"
+  },
+  {
+    "asset": "/assets/personal-asset-dx/portfolio-03-cash.webp",
+    "pages": [
+      "src/content/cases/asset-management-app-a-architecture/market-data.md"
+    ],
+    "classification": "表・UI・責務分担の説明用画像",
+    "title": "portfolio-03-cash",
+    "decision": "維持"
+  },
+  {
+    "asset": "/assets/personal-asset-dx/portfolio-04-crash.webp",
+    "pages": [
+      "src/content/cases/asset-management-app-a-architecture/market-data.md"
+    ],
+    "classification": "表・UI・責務分担の説明用画像",
+    "title": "portfolio-04-crash",
+    "decision": "維持"
+  },
+  {
+    "asset": "/assets/personal-asset-dx/portfolio-05-markdown.webp",
+    "pages": [
+      "src/content/cases/asset-management-app-a-architecture/cashflow-and-input.md"
+    ],
+    "classification": "表・UI・責務分担の説明用画像",
+    "title": "portfolio-05-markdown",
+    "decision": "維持"
+  },
+  {
+    "asset": "/assets/personal-asset-dx/portfolio-06-responsibilities.webp",
+    "pages": [
+      "src/content/cases/asset-management-app-a-architecture/cashflow-and-input.md"
+    ],
+    "classification": "表・UI・責務分担の説明用画像",
+    "title": "portfolio-06-responsibilities",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/ai-design-essays/debt-capacity-narrow-dark.svg",
+    "pages": [
+      "src/content/essays/ai-technical-debt-and-maintenance.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "取り込む速さと、維持する仕事を分ける",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/ai-design-essays/debt-capacity-narrow-light.svg",
+    "pages": [
+      "src/content/essays/ai-technical-debt-and-maintenance.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "取り込む速さと、維持する仕事を分ける",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/ai-design-essays/debt-capacity-wide-dark.svg",
+    "pages": [
+      "src/content/essays/ai-technical-debt-and-maintenance.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "取り込む速さと、維持する仕事を分ける",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/ai-design-essays/debt-capacity-wide-light.svg",
+    "pages": [
+      "src/content/essays/ai-technical-debt-and-maintenance.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "取り込む速さと、維持する仕事を分ける",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/ai-design-essays/debt-principal-narrow-dark.svg",
+    "pages": [
+      "src/content/essays/ai-technical-debt-and-maintenance.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "同じ変更を、異なる構造で考える",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/ai-design-essays/debt-principal-narrow-light.svg",
+    "pages": [
+      "src/content/essays/ai-technical-debt-and-maintenance.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "同じ変更を、異なる構造で考える",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/ai-design-essays/debt-principal-wide-dark.svg",
+    "pages": [
+      "src/content/essays/ai-technical-debt-and-maintenance.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "同じ変更を、異なる構造で考える",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/ai-design-essays/debt-principal-wide-light.svg",
+    "pages": [
+      "src/content/essays/ai-technical-debt-and-maintenance.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "同じ変更を、異なる構造で考える",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/ai-design-essays/review-oracle-narrow-dark.svg",
+    "pages": [
+      "src/content/essays/human-ai-collaborative-review.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "正しい期待値は、要求から作る",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/ai-design-essays/review-oracle-narrow-light.svg",
+    "pages": [
+      "src/content/essays/human-ai-collaborative-review.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "正しい期待値は、要求から作る",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/ai-design-essays/review-oracle-wide-dark.svg",
+    "pages": [
+      "src/content/essays/human-ai-collaborative-review.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "正しい期待値は、要求から作る",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/ai-design-essays/review-oracle-wide-light.svg",
+    "pages": [
+      "src/content/essays/human-ai-collaborative-review.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "正しい期待値は、要求から作る",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/editorial/career-expertise-narrow-dark.svg",
+    "pages": [
+      "src/content/career/overview.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "現在の専門性から今後のキャリアへ",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/editorial/career-expertise-narrow-light.svg",
+    "pages": [
+      "src/content/career/overview.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "現在の専門性から今後のキャリアへ",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/editorial/career-expertise-wide-dark.svg",
+    "pages": [
+      "src/content/career/overview.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "現在の専門性から今後のキャリアへ",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/editorial/career-expertise-wide-light.svg",
+    "pages": [
+      "src/content/career/overview.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "現在の専門性から今後のキャリアへ",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/editorial/career-problem-solving-narrow-dark.svg",
+    "pages": [
+      "src/content/career/overview.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "著者の技術判断とAIの作業支援",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/editorial/career-problem-solving-narrow-light.svg",
+    "pages": [
+      "src/content/career/overview.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "著者の技術判断とAIの作業支援",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/editorial/career-problem-solving-wide-dark.svg",
+    "pages": [
+      "src/content/career/overview.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "著者の技術判断とAIの作業支援",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/editorial/career-problem-solving-wide-light.svg",
+    "pages": [
+      "src/content/career/overview.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "著者の技術判断とAIの作業支援",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/editorial/ecrs-handoff-narrow-dark.svg",
+    "pages": [
+      "src/content/essays/ai-investment-and-organizational-judgment.md",
+      "src/content/essays/rethink-work-before-ai.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "確認の担当とタイミングの比較",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/editorial/ecrs-handoff-narrow-light.svg",
+    "pages": [
+      "src/content/essays/ai-investment-and-organizational-judgment.md",
+      "src/content/essays/rethink-work-before-ai.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "確認の担当とタイミングの比較",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/editorial/ecrs-handoff-wide-dark.svg",
+    "pages": [
+      "src/content/essays/ai-investment-and-organizational-judgment.md",
+      "src/content/essays/rethink-work-before-ai.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "確認の担当とタイミングの比較",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/editorial/ecrs-handoff-wide-light.svg",
+    "pages": [
+      "src/content/essays/ai-investment-and-organizational-judgment.md",
+      "src/content/essays/rethink-work-before-ai.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "確認の担当とタイミングの比較",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/editorial/it-investment-boundary-narrow-dark.svg",
+    "pages": [
+      "src/content/essays/ai-investment-and-organizational-judgment.md",
+      "src/content/essays/ai-investment-strategy/governance-and-risks.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "現業主体と横断的専門支援",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/editorial/it-investment-boundary-narrow-light.svg",
+    "pages": [
+      "src/content/essays/ai-investment-and-organizational-judgment.md",
+      "src/content/essays/ai-investment-strategy/governance-and-risks.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "現業主体と横断的専門支援",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/editorial/it-investment-boundary-wide-dark.svg",
+    "pages": [
+      "src/content/essays/ai-investment-and-organizational-judgment.md",
+      "src/content/essays/ai-investment-strategy/governance-and-risks.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "現業主体と横断的専門支援",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/editorial/it-investment-boundary-wide-light.svg",
+    "pages": [
+      "src/content/essays/ai-investment-and-organizational-judgment.md",
+      "src/content/essays/ai-investment-strategy/governance-and-risks.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "現業主体と横断的専門支援",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/editorial/it-investment-capability-narrow-dark.svg",
+    "pages": [
+      "src/content/essays/ai-investment-and-organizational-judgment.md",
+      "src/content/essays/ai-investment-strategy/learning-and-inheritance.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "現業知識から改革を判断する力へ",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/editorial/it-investment-capability-narrow-light.svg",
+    "pages": [
+      "src/content/essays/ai-investment-and-organizational-judgment.md",
+      "src/content/essays/ai-investment-strategy/learning-and-inheritance.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "現業知識から改革を判断する力へ",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/editorial/it-investment-capability-wide-dark.svg",
+    "pages": [
+      "src/content/essays/ai-investment-and-organizational-judgment.md",
+      "src/content/essays/ai-investment-strategy/learning-and-inheritance.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "現業知識から改革を判断する力へ",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/editorial/it-investment-capability-wide-light.svg",
+    "pages": [
+      "src/content/essays/ai-investment-and-organizational-judgment.md",
+      "src/content/essays/ai-investment-strategy/learning-and-inheritance.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "現業知識から改革を判断する力へ",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/editorial/it-investment-cycle-narrow-dark.svg",
+    "pages": [
+      "src/content/essays/ai-investment-and-organizational-judgment.md",
+      "src/content/essays/ai-investment-strategy.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "業務改革の習慣の転換",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/editorial/it-investment-cycle-narrow-light.svg",
+    "pages": [
+      "src/content/essays/ai-investment-and-organizational-judgment.md",
+      "src/content/essays/ai-investment-strategy.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "業務改革の習慣の転換",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/editorial/it-investment-cycle-wide-dark.svg",
+    "pages": [
+      "src/content/essays/ai-investment-and-organizational-judgment.md",
+      "src/content/essays/ai-investment-strategy.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "業務改革の習慣の転換",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/editorial/it-investment-cycle-wide-light.svg",
+    "pages": [
+      "src/content/essays/ai-investment-and-organizational-judgment.md",
+      "src/content/essays/ai-investment-strategy.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "業務改革の習慣の転換",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/editorial/it-investment-internalization-narrow-dark.svg",
+    "pages": [
+      "src/content/essays/ai-investment-and-organizational-judgment.md",
+      "src/content/essays/ai-investment-strategy/fde-and-capabilities.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "三つの内製化は異なる投資目的",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/editorial/it-investment-internalization-narrow-light.svg",
+    "pages": [
+      "src/content/essays/ai-investment-and-organizational-judgment.md",
+      "src/content/essays/ai-investment-strategy/fde-and-capabilities.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "三つの内製化は異なる投資目的",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/editorial/it-investment-internalization-wide-dark.svg",
+    "pages": [
+      "src/content/essays/ai-investment-and-organizational-judgment.md",
+      "src/content/essays/ai-investment-strategy/fde-and-capabilities.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "三つの内製化は異なる投資目的",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/editorial/it-investment-internalization-wide-light.svg",
+    "pages": [
+      "src/content/essays/ai-investment-and-organizational-judgment.md",
+      "src/content/essays/ai-investment-strategy/fde-and-capabilities.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "三つの内製化は異なる投資目的",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/editorial/it-investment-knowledge-boundaries-narrow-dark.svg",
+    "pages": [
+      "src/content/essays/ai-investment-and-organizational-judgment.md",
+      "src/content/essays/ai-investment-strategy/fde-and-capabilities.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "企業の境界と業務知識の境界",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/editorial/it-investment-knowledge-boundaries-narrow-light.svg",
+    "pages": [
+      "src/content/essays/ai-investment-and-organizational-judgment.md",
+      "src/content/essays/ai-investment-strategy/fde-and-capabilities.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "企業の境界と業務知識の境界",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/editorial/it-investment-knowledge-boundaries-wide-dark.svg",
+    "pages": [
+      "src/content/essays/ai-investment-and-organizational-judgment.md",
+      "src/content/essays/ai-investment-strategy/fde-and-capabilities.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "企業の境界と業務知識の境界",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/editorial/it-investment-knowledge-boundaries-wide-light.svg",
+    "pages": [
+      "src/content/essays/ai-investment-and-organizational-judgment.md",
+      "src/content/essays/ai-investment-strategy/fde-and-capabilities.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "企業の境界と業務知識の境界",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/editorial/it-investment-lifetime-narrow-dark.svg",
+    "pages": [
+      "src/content/essays/ai-investment-and-organizational-judgment.md",
+      "src/content/essays/ai-investment-strategy/investment-lifetime.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "寿命と投資回収",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/editorial/it-investment-lifetime-narrow-light.svg",
+    "pages": [
+      "src/content/essays/ai-investment-and-organizational-judgment.md",
+      "src/content/essays/ai-investment-strategy/investment-lifetime.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "寿命と投資回収",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/editorial/it-investment-lifetime-wide-dark.svg",
+    "pages": [
+      "src/content/essays/ai-investment-and-organizational-judgment.md",
+      "src/content/essays/ai-investment-strategy/investment-lifetime.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "寿命と投資回収",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/editorial/it-investment-lifetime-wide-light.svg",
+    "pages": [
+      "src/content/essays/ai-investment-and-organizational-judgment.md",
+      "src/content/essays/ai-investment-strategy/investment-lifetime.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "寿命と投資回収",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/editorial/it-investment-models-narrow-dark.svg",
+    "pages": [
+      "src/content/essays/ai-investment-and-organizational-judgment.md",
+      "src/content/essays/ai-investment-strategy/organization-models.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "三つの組織モデルと判断能力の蓄積先",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/editorial/it-investment-models-narrow-light.svg",
+    "pages": [
+      "src/content/essays/ai-investment-and-organizational-judgment.md",
+      "src/content/essays/ai-investment-strategy/organization-models.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "三つの組織モデルと判断能力の蓄積先",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/editorial/it-investment-models-wide-dark.svg",
+    "pages": [
+      "src/content/essays/ai-investment-and-organizational-judgment.md",
+      "src/content/essays/ai-investment-strategy/organization-models.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "三つの組織モデルと判断能力の蓄積先",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/editorial/it-investment-models-wide-light.svg",
+    "pages": [
+      "src/content/essays/ai-investment-and-organizational-judgment.md",
+      "src/content/essays/ai-investment-strategy/organization-models.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "三つの組織モデルと判断能力の蓄積先",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/editorial/operational-reform-analysis-narrow-dark.svg",
+    "pages": [
+      "src/content/essays/ai-investment-and-organizational-judgment.md",
+      "src/content/essays/ai-investment-strategy/business-analysis.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "申請業務の境界とタスクの構造",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/editorial/operational-reform-analysis-narrow-light.svg",
+    "pages": [
+      "src/content/essays/ai-investment-and-organizational-judgment.md",
+      "src/content/essays/ai-investment-strategy/business-analysis.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "申請業務の境界とタスクの構造",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/editorial/operational-reform-analysis-wide-dark.svg",
+    "pages": [
+      "src/content/essays/ai-investment-and-organizational-judgment.md",
+      "src/content/essays/ai-investment-strategy/business-analysis.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "申請業務の境界とタスクの構造",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/editorial/operational-reform-analysis-wide-light.svg",
+    "pages": [
+      "src/content/essays/ai-investment-and-organizational-judgment.md",
+      "src/content/essays/ai-investment-strategy/business-analysis.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "申請業務の境界とタスクの構造",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/editorial/operational-reform-delegation-narrow-dark.svg",
+    "pages": [
+      "src/content/essays/ai-investment-and-organizational-judgment.md",
+      "src/content/essays/ai-investment-strategy/delegation-and-responsibility.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "候補の生成と、承認・実行の境界",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/editorial/operational-reform-delegation-narrow-light.svg",
+    "pages": [
+      "src/content/essays/ai-investment-and-organizational-judgment.md",
+      "src/content/essays/ai-investment-strategy/delegation-and-responsibility.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "候補の生成と、承認・実行の境界",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/editorial/operational-reform-delegation-wide-dark.svg",
+    "pages": [
+      "src/content/essays/ai-investment-and-organizational-judgment.md",
+      "src/content/essays/ai-investment-strategy/delegation-and-responsibility.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "候補の生成と、承認・実行の境界",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/editorial/operational-reform-delegation-wide-light.svg",
+    "pages": [
+      "src/content/essays/ai-investment-and-organizational-judgment.md",
+      "src/content/essays/ai-investment-strategy/delegation-and-responsibility.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "候補の生成と、承認・実行の境界",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/editorial/operational-reform-evaluation-narrow-dark.svg",
+    "pages": [
+      "src/content/essays/ai-investment-and-organizational-judgment.md",
+      "src/content/essays/ai-investment-strategy/validation-and-outcomes.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "出力品質・利用・業務成果を分ける",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/editorial/operational-reform-evaluation-narrow-light.svg",
+    "pages": [
+      "src/content/essays/ai-investment-and-organizational-judgment.md",
+      "src/content/essays/ai-investment-strategy/validation-and-outcomes.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "出力品質・利用・業務成果を分ける",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/editorial/operational-reform-evaluation-wide-dark.svg",
+    "pages": [
+      "src/content/essays/ai-investment-and-organizational-judgment.md",
+      "src/content/essays/ai-investment-strategy/validation-and-outcomes.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "出力品質・利用・業務成果を分ける",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/editorial/operational-reform-evaluation-wide-light.svg",
+    "pages": [
+      "src/content/essays/ai-investment-and-organizational-judgment.md",
+      "src/content/essays/ai-investment-strategy/validation-and-outcomes.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "出力品質・利用・業務成果を分ける",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/editorial/operational-reform-knowledge-narrow-dark.svg",
+    "pages": [
+      "src/content/essays/ai-investment-and-organizational-judgment.md",
+      "src/content/essays/ai-investment-strategy/knowledge-and-context.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "業務知識の正本と二つの利用経路",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/editorial/operational-reform-knowledge-narrow-light.svg",
+    "pages": [
+      "src/content/essays/ai-investment-and-organizational-judgment.md",
+      "src/content/essays/ai-investment-strategy/knowledge-and-context.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "業務知識の正本と二つの利用経路",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/editorial/operational-reform-knowledge-wide-dark.svg",
+    "pages": [
+      "src/content/essays/ai-investment-and-organizational-judgment.md",
+      "src/content/essays/ai-investment-strategy/knowledge-and-context.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "業務知識の正本と二つの利用経路",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/editorial/operational-reform-knowledge-wide-light.svg",
+    "pages": [
+      "src/content/essays/ai-investment-and-organizational-judgment.md",
+      "src/content/essays/ai-investment-strategy/knowledge-and-context.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "業務知識の正本と二つの利用経路",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/editorial/operational-reform-redesign-narrow-dark.svg",
+    "pages": [
+      "src/content/essays/ai-investment-and-organizational-judgment.md",
+      "src/content/essays/ai-investment-strategy/to-be-and-requirements.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "申請業務の現状と改善案",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/editorial/operational-reform-redesign-narrow-light.svg",
+    "pages": [
+      "src/content/essays/ai-investment-and-organizational-judgment.md",
+      "src/content/essays/ai-investment-strategy/to-be-and-requirements.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "申請業務の現状と改善案",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/editorial/operational-reform-redesign-wide-dark.svg",
+    "pages": [
+      "src/content/essays/ai-investment-and-organizational-judgment.md",
+      "src/content/essays/ai-investment-strategy/to-be-and-requirements.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "申請業務の現状と改善案",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/editorial/operational-reform-redesign-wide-light.svg",
+    "pages": [
+      "src/content/essays/ai-investment-and-organizational-judgment.md",
+      "src/content/essays/ai-investment-strategy/to-be-and-requirements.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "申請業務の現状と改善案",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/editorial/scope-capacity-narrow-dark.svg",
+    "pages": [
+      "src/content/essays/it-strategy-and-not-building.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "開発と保守の条件から採用範囲を定める",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/editorial/scope-capacity-narrow-light.svg",
+    "pages": [
+      "src/content/essays/it-strategy-and-not-building.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "開発と保守の条件から採用範囲を定める",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/editorial/scope-capacity-wide-dark.svg",
+    "pages": [
+      "src/content/essays/it-strategy-and-not-building.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "開発と保守の条件から採用範囲を定める",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/editorial/scope-capacity-wide-light.svg",
+    "pages": [
+      "src/content/essays/it-strategy-and-not-building.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "開発と保守の条件から採用範囲を定める",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/editorial/scope-roles-narrow-dark.svg",
+    "pages": [
+      "src/content/essays/it-strategy-and-not-building.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "資産管理に必要な役割を分ける",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/editorial/scope-roles-narrow-light.svg",
+    "pages": [
+      "src/content/essays/it-strategy-and-not-building.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "資産管理に必要な役割を分ける",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/editorial/scope-roles-wide-dark.svg",
+    "pages": [
+      "src/content/essays/it-strategy-and-not-building.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "資産管理に必要な役割を分ける",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/editorial/scope-roles-wide-light.svg",
+    "pages": [
+      "src/content/essays/it-strategy-and-not-building.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "資産管理に必要な役割を分ける",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/expression/authorship-comparison-wide-light.svg",
+    "pages": [
+      "src/content/essays/trust-in-ai-generated-content.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "作成者の違い",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/expression/directory-names-wide-light.svg",
+    "pages": [
+      "src/content/cases/system-understanding/project-structure.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "ディレクトリ名から役割の仮説を立てる",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/expression/maintenance-scope-wide-light.svg",
+    "pages": [
+      "src/content/cases/three-ai-maintenance.md",
+      "src/content/cases/three-ai-maintenance/results-and-reflections.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "要件定義8人日・単体テスト評価まで内製",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/expression/review-comparison-wide-light.svg",
+    "pages": [
+      "src/content/essays/trust-in-ai-generated-content.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "確認と確定の違い",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/investigation/architecture-dark.svg",
+    "pages": [
+      "src/content/cases/ai-technical-investigation/background.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "構成と担当範囲（概念図）",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/investigation/architecture-light.svg",
+    "pages": [
+      "src/content/cases/ai-technical-investigation/background.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "構成と担当範囲（概念図）",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/investigation/handoff-dark.svg",
+    "pages": [
+      "src/content/cases/ai-technical-investigation/shared-library-investigation.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "証拠と候補の引継ぎ",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/investigation/handoff-light.svg",
+    "pages": [
+      "src/content/cases/ai-technical-investigation/shared-library-investigation.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "証拠と候補の引継ぎ",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/investigation/input-dark.svg",
+    "pages": [
+      "src/content/cases/ai-technical-investigation/investigation-input.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "情報と依頼作業の見直し",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/investigation/input-light.svg",
+    "pages": [
+      "src/content/cases/ai-technical-investigation/investigation-input.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "情報と依頼作業の見直し",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/investigation/leak-investigation-dark.svg",
+    "pages": [
+      "src/content/cases/ai-technical-investigation/memory-leak-investigation.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "残存リークの仮説検証",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/investigation/leak-investigation-light.svg",
+    "pages": [
+      "src/content/cases/ai-technical-investigation/memory-leak-investigation.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "残存リークの仮説検証",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/investigation/lock-paths-dark.svg",
+    "pages": [
+      "src/content/cases/ai-technical-investigation/initial-investigation.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "終了経路の比較（概念図）",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/investigation/lock-paths-light.svg",
+    "pages": [
+      "src/content/cases/ai-technical-investigation/initial-investigation.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "終了経路の比較（概念図）",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/investigation/method-dark.svg",
+    "pages": [
+      "src/content/cases/ai-technical-investigation/reusable-method.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "結果から調査方針へ戻る",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/investigation/method-light.svg",
+    "pages": [
+      "src/content/cases/ai-technical-investigation/reusable-method.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "結果から調査方針へ戻る",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/investigation/scope-comparison-dark.svg",
+    "pages": [
+      "src/content/cases/ai-technical-investigation/memory-leak-investigation.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "初期調査と再調査の範囲",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/investigation/scope-comparison-light.svg",
+    "pages": [
+      "src/content/cases/ai-technical-investigation/memory-leak-investigation.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "初期調査と再調査の範囲",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/investigation/scope-dark.svg",
+    "pages": [
+      "src/content/cases/ai-technical-investigation/investigation-scope.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "初期調査範囲の選択",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/investigation/scope-light.svg",
+    "pages": [
+      "src/content/cases/ai-technical-investigation/investigation-scope.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "初期調査範囲の選択",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/investigation/separate-problems-dark.svg",
+    "pages": [
+      "src/content/cases/ai-technical-investigation/crash-resolution.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "問題と修正結果を分ける",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/investigation/separate-problems-light.svg",
+    "pages": [
+      "src/content/cases/ai-technical-investigation/crash-resolution.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "問題と修正結果を分ける",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/investigation/swimlanes-dark.svg",
+    "pages": [
+      "src/content/cases/ai-technical-investigation/crash-resolution.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "三段階の調査スイムレーン",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/investigation/swimlanes-light.svg",
+    "pages": [
+      "src/content/cases/ai-technical-investigation/crash-resolution.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "三段階の調査スイムレーン",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/investigation/variable-management-dark.svg",
+    "pages": [
+      "src/content/cases/ai-technical-investigation/crash-resolution.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "&#x5909;&#x6570;&#x7ba1;&#x7406;&#x65b9;&#x5f0f;&#x306e;&#x5909;&#x5316;&#xff08;&#x6982;&#x5ff5;&#x56f3;&#xff09;",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/investigation/variable-management-light.svg",
+    "pages": [
+      "src/content/cases/ai-technical-investigation/crash-resolution.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "&#x5909;&#x6570;&#x7ba1;&#x7406;&#x65b9;&#x5f0f;&#x306e;&#x5909;&#x5316;&#xff08;&#x6982;&#x5ff5;&#x56f3;&#xff09;",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/investigation/version-diff-dark.svg",
+    "pages": [
+      "src/content/cases/ai-technical-investigation/memory-leak-investigation.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "正常版・異常版から候補を調べる",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/investigation/version-diff-light.svg",
+    "pages": [
+      "src/content/cases/ai-technical-investigation/memory-leak-investigation.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "正常版・異常版から候補を調べる",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/legacy-analysis/before-after-wide-light.svg",
+    "pages": [
+      "src/content/cases/system-understanding.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "同じソースコードの分析結果を文書へ整理する",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/legacy-analysis/black-box-wide-light.svg",
+    "pages": [
+      "src/content/cases/system-understanding/system-understanding-problems.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "分析前：情報がソースコードに分散している",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/legacy-analysis/boundary-wide-light.svg",
+    "pages": [
+      "src/content/cases/system-understanding/qa-case-study.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "プロジェクト構成と連携先との関係を確認する",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/legacy-analysis/change-decision-wide-light.svg",
+    "pages": [
+      "src/content/cases/system-understanding/qa-operations.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "整理した仕様情報を調査と変更判断に利用する",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/legacy-analysis/classes-wide-light.svg",
+    "pages": [
+      "src/content/cases/system-understanding/recovering-code-structure.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "フォルダ・ファイルの役割を明らかにする",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/legacy-analysis/functions-wide-light.svg",
+    "pages": [
+      "src/content/cases/system-understanding/visualizing-process-flows.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "ソースコードの内容と役割を分析する",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/legacy-analysis/specification-wide-light.svg",
+    "pages": [
+      "src/content/cases/system-understanding/rag-implementation.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "分析結果をMarkdown形式の仕様文書へ整理する",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/legacy-analysis/top-down-wide-light.svg",
+    "pages": [
+      "src/content/cases/system-understanding/project-structure.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "プロジェクト全体の構成を把握する",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/legacy-analysis/two-views-wide-light.svg",
+    "pages": [
+      "src/content/cases/system-understanding.md",
+      "src/content/cases/system-understanding/recovering-code-structure.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "構造とユースケースを照合する",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/legacy-analysis/use-case-wide-light.svg",
+    "pages": [
+      "src/content/cases/system-understanding/connecting-ui-and-internals.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "ユースケースごとの処理内容を明らかにする",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/spec-reference/architecture-dark.svg",
+    "pages": [
+      "src/content/cases/specification-debt-review.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "採用したレビュー方式（概念図）",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/spec-reference/architecture-light.svg",
+    "pages": [
+      "src/content/cases/specification-debt-review.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "採用したレビュー方式（概念図）",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/spec-reference/comparison-dark.svg",
+    "pages": [
+      "src/content/cases/specification-debt-review.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "三つの参照方式（模式図）",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/spec-reference/comparison-light.svg",
+    "pages": [
+      "src/content/cases/specification-debt-review.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "三つの参照方式（模式図）",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/support-explanation/chat-scene-wide-light.svg",
+    "pages": [
+      "src/content/cases/customer-support-ai-dx/customer-experience.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "QAチャットを利用する場面",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/support-explanation/management-boundary-wide-light.svg",
+    "pages": [
+      "src/content/cases/customer-support-ai-dx/knowledge-design.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "問い合わせへの対応と、根拠の管理を分ける",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/support-explanation/requirements-map-wide-light.svg",
+    "pages": [
+      "src/content/cases/customer-support-ai-dx/responsibility-boundary.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "業務上の要求を、必要な機能へ具体化する",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/support-explanation/retrieval-change-wide-light.svg",
+    "pages": [
+      "src/content/cases/customer-support-ai-dx/stopping-conditions.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "意味検索だけの方式から、対象条件を扱う方式へ",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/support-explanation/system-roles-wide-light.svg",
+    "pages": [
+      "src/content/cases/customer-support-ai-dx/customer-experience.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "QAチャットを支える役割",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/support-explanation/three-scenarios-wide-light.svg",
+    "pages": [
+      "src/content/cases/customer-support-ai-dx/customer-experience.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "回答根拠と専門判断で、対応を分ける",
+    "decision": "維持"
+  },
+  {
+    "asset": "/diagrams/support-explanation/work-division-wide-light.svg",
+    "pages": [
+      "src/content/cases/customer-support-ai-dx/executive-summary.md"
+    ],
+    "classification": "技術図・比較グラフ",
+    "title": "従来業務と、QA・CSの分担",
+    "decision": "維持"
+  }
+]

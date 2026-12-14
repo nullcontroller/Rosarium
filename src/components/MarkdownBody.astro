@@ -67,9 +67,7 @@ $("img").each((_, element) => {
     if (parent.is("p") && !parent.text().trim() && !parent.children().length) parent.remove();
     return;
   }
-  const openingIllustration = image.closest(".essay-hero").length > 0;
-  image.attr("loading", openingIllustration ? "eager" : "lazy");
-  if (openingIllustration) image.attr("fetchpriority", "high");
+  image.attr("loading", "lazy");
   image.attr("decoding", "async");
   const dimensions = imageDimensions(image.attr("src"));
   if (dimensions) {
