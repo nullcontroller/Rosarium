@@ -1,0 +1,2690 @@
+[
+  {
+    "id": "X00",
+    "path": "src/content/architecture/agents-tools-and-workflows.md",
+    "commit": "2de4466445b7eea42ac45d66b14f9431e43719e5",
+    "sha256": "9d8a31b64e461c7b4ef1b58d7952d7c676682aceb249037bdc90a0d32faf0a64",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/2de4466445b7eea42ac45d66b14f9431e43719e5/src/content/architecture/agents-tools-and-workflows.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X00",
+    "path": "src/content/architecture/agents-tools-and-workflows.md",
+    "commit": "5d48cad1b103b4b8a632d556b3b37c8e40feb82a",
+    "sha256": "9682b39802c6599b8a962399e1dee9379a57aacf4398552287882e961beab6c8",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/5d48cad1b103b4b8a632d556b3b37c8e40feb82a/src/content/architecture/agents-tools-and-workflows.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X00",
+    "path": "src/content/architecture/agents-tools-and-workflows.md",
+    "commit": "abc1d0ad93156b7700f6930539f324185c5ef8f7",
+    "sha256": "d827b22548df20345c19010c1c3b3600cfe4fb585558a54b70780b0926c287d5",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/abc1d0ad93156b7700f6930539f324185c5ef8f7/src/content/architecture/agents-tools-and-workflows.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X00",
+    "path": "src/content/architecture/agents-tools-and-workflows.md",
+    "commit": "1c95425f8da84f67685bf2dc748a963344814d5d",
+    "sha256": "7ad33d67e499984261e38a7620c573668dbdc7edaba07c6dd67b159fdd26764b",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/1c95425f8da84f67685bf2dc748a963344814d5d/src/content/architecture/agents-tools-and-workflows.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X00",
+    "path": "src/content/architecture/agents-tools-and-workflows.md",
+    "commit": "d64663d29949763fa6f77bb06a20b31ad30a8cc5",
+    "sha256": "aee8c0cacba53ddb57bb8f91190d168a363c34429c610129d533343dedd0241b",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/d64663d29949763fa6f77bb06a20b31ad30a8cc5/src/content/architecture/agents-tools-and-workflows.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X00",
+    "path": "src/content/architecture/agents-tools-and-workflows.md",
+    "commit": "0c5ea973052c012c59d5dd7cd70c26399cc31c49",
+    "sha256": "ea4fcc2cc62260b9f457b1b448c9b27e57099a234b04adcf61a0c0152c18bdfd",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/0c5ea973052c012c59d5dd7cd70c26399cc31c49/src/content/architecture/agents-tools-and-workflows.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X00",
+    "path": "src/content/architecture/agents-tools-and-workflows.md",
+    "commit": "5fcbb09450683bf5bf259949df238779a29ccc58",
+    "sha256": "a75cb9529a3789efaf7e192cd3834eaceb30b8a1e8d67dfef92acec3b7477f8c",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/5fcbb09450683bf5bf259949df238779a29ccc58/src/content/architecture/agents-tools-and-workflows.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X00",
+    "path": "src/content/architecture/agents-tools-and-workflows.md",
+    "commit": "ba6a865492a24ab2964e0093fd42036f3ccdc1b4",
+    "sha256": "29ba18941906d8fe3998d5894342f30991797c014d3e5f3ca2fac6ebda85b4a0",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/ba6a865492a24ab2964e0093fd42036f3ccdc1b4/src/content/architecture/agents-tools-and-workflows.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X01",
+    "path": "src/content/evaluation-hitl/human-review-capability.md",
+    "commit": "f9321e6e006ebfd0f5aac5d30273b48b8f2e3816",
+    "sha256": "1112a8a0fe95ffbfd7d42c21efbd2c1d5239fdbbdca04f4d167a6ce7b40dcf9f",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/f9321e6e006ebfd0f5aac5d30273b48b8f2e3816/src/content/evaluation-hitl/human-review-capability.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X01",
+    "path": "src/content/evaluation-hitl/human-review-capability.md",
+    "commit": "f1784922f1a711d4ae1071cd3599e8667f17f51f",
+    "sha256": "cd64f3ee16d5b71ce1e847aa128170f16f0e398195842744e993b146ac11646d",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/f1784922f1a711d4ae1071cd3599e8667f17f51f/src/content/evaluation-hitl/human-review-capability.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X01",
+    "path": "src/content/evaluation-hitl/human-review-capability.md",
+    "commit": "abc1d0ad93156b7700f6930539f324185c5ef8f7",
+    "sha256": "5b8cb683fe3d841f4b1b8b266d57cd7b19443e283aedd52f789a964ea9e6be5e",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/abc1d0ad93156b7700f6930539f324185c5ef8f7/src/content/evaluation-hitl/human-review-capability.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X01",
+    "path": "src/content/evaluation-hitl/human-review-capability.md",
+    "commit": "937125c8100e29fc156e56bf25f3740b22017c2c",
+    "sha256": "fa50df5be705ea22c147ce13bbc9a265c234f5327d66efd8db808de842437232",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/937125c8100e29fc156e56bf25f3740b22017c2c/src/content/evaluation-hitl/human-review-capability.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X01",
+    "path": "src/content/evaluation-hitl/human-review-capability.md",
+    "commit": "1c95425f8da84f67685bf2dc748a963344814d5d",
+    "sha256": "d4db168478756a03bb1e6c1a6efe98ddc9cc793b23202976613e7b00e8f53435",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/1c95425f8da84f67685bf2dc748a963344814d5d/src/content/evaluation-hitl/human-review-capability.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X01",
+    "path": "src/content/evaluation-hitl/human-review-capability.md",
+    "commit": "d64663d29949763fa6f77bb06a20b31ad30a8cc5",
+    "sha256": "d90718192e957ee19b89684a928082262d323b80294f34b5e2e2983f423be92f",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/d64663d29949763fa6f77bb06a20b31ad30a8cc5/src/content/evaluation-hitl/human-review-capability.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X01",
+    "path": "src/content/evaluation-hitl/human-review-capability.md",
+    "commit": "0c5ea973052c012c59d5dd7cd70c26399cc31c49",
+    "sha256": "4051c58c9db534634a88980fd9bc5980e0adb173f20edb0417bc2d990eb3881b",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/0c5ea973052c012c59d5dd7cd70c26399cc31c49/src/content/evaluation-hitl/human-review-capability.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X01",
+    "path": "src/content/evaluation-hitl/human-review-capability.md",
+    "commit": "5fcbb09450683bf5bf259949df238779a29ccc58",
+    "sha256": "6797a26c007ebd21ffd4d9e96194b8efc7ea8e94bd40349bcaef7ff4c48bca45",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/5fcbb09450683bf5bf259949df238779a29ccc58/src/content/evaluation-hitl/human-review-capability.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X01",
+    "path": "src/content/evaluation-hitl/human-review-capability.md",
+    "commit": "ba6a865492a24ab2964e0093fd42036f3ccdc1b4",
+    "sha256": "7ba0f9a20ce0b2911640a10aac25a8fccfe8370ac22cca45bdfdab898ee3f915",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/ba6a865492a24ab2964e0093fd42036f3ccdc1b4/src/content/evaluation-hitl/human-review-capability.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X02",
+    "path": "src/content/foundations/ai-business-design.md",
+    "commit": "3cf60d92ef13f0923900b72e192f9ab09e693542",
+    "sha256": "6cc24512575c1ee7caec46590289596cb4146b3548d8297caae3559013aece97",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/3cf60d92ef13f0923900b72e192f9ab09e693542/src/content/foundations/ai-business-design.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X02",
+    "path": "src/content/foundations/ai-business-design.md",
+    "commit": "47b1a6512f60f663b379ba4cf5cff6c514046c29",
+    "sha256": "a67e6c5e3194e5f5035125c4d098a65759240567bad22f353921bc802668e84d",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/47b1a6512f60f663b379ba4cf5cff6c514046c29/src/content/foundations/ai-business-design.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X02",
+    "path": "src/content/foundations/ai-business-design.md",
+    "commit": "d41d64d6200034329905cce907b3bea59ef142e2",
+    "sha256": "52e458a9224fa249572886f4b3728d1cd8228f3d52a90b05168e55f1c04deede",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/d41d64d6200034329905cce907b3bea59ef142e2/src/content/foundations/ai-business-design.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X02",
+    "path": "src/content/foundations/ai-business-design.md",
+    "commit": "96e44f7ffa33a9e20da0479301a08d4ed742b5df",
+    "sha256": "c244491d677769fd5433e714dff64bfbca9d01cd590a86b1dadc972ab1cd84ac",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/96e44f7ffa33a9e20da0479301a08d4ed742b5df/src/content/foundations/ai-business-design.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X02",
+    "path": "src/content/foundations/ai-business-design.md",
+    "commit": "e75ab5d4e88d0f512baed7f0086b9336639ca6f8",
+    "sha256": "69fcd71c7046e1d5c67b72d4845242deae73aa2b5368365bae4d39f3874afefd",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/e75ab5d4e88d0f512baed7f0086b9336639ca6f8/src/content/foundations/ai-business-design.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X02",
+    "path": "src/content/foundations/ai-business-design.md",
+    "commit": "d58c2bf743c4919eda8a9002d8b0dd2897ebbee4",
+    "sha256": "b26837f10bc745367bca150742843e94757d938f4dbe38243253e36c63a7064a",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/d58c2bf743c4919eda8a9002d8b0dd2897ebbee4/src/content/foundations/ai-business-design.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X02",
+    "path": "src/content/foundations/ai-business-design.md",
+    "commit": "a310744df289dc94422c4792620c43b64cba8c7e",
+    "sha256": "559a17c553963dae63808aba78c60ecb218acfa41a1e99433a56b876ed9d1625",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/a310744df289dc94422c4792620c43b64cba8c7e/src/content/foundations/ai-business-design.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X02",
+    "path": "src/content/foundations/ai-business-design.md",
+    "commit": "206c89386ef1d46bf71eee4ad68d4b4d8e11de97",
+    "sha256": "0f27b70716688ce9f30d8a26b348ca04c83039c0bb412349ee8b2c4b1ba5a18c",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/206c89386ef1d46bf71eee4ad68d4b4d8e11de97/src/content/foundations/ai-business-design.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X02",
+    "path": "src/content/foundations/ai-business-design.md",
+    "commit": "ec9efdea1da3c75ee53389a574ba09b541d3f344",
+    "sha256": "4b7d9d646c3e92d55d5b69f38087eae94f9461d8fe47df3e4593321ea51d8a83",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/ec9efdea1da3c75ee53389a574ba09b541d3f344/src/content/foundations/ai-business-design.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X02",
+    "path": "src/content/foundations/ai-business-design.md",
+    "commit": "68dd024e245e5897fad7a682f792113e036c1f7d",
+    "sha256": "a5880992e0a5b1793ef954685e2e62207cc0717545c10ee5ab98e81e41b2aa07",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/68dd024e245e5897fad7a682f792113e036c1f7d/src/content/foundations/ai-business-design.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X02",
+    "path": "src/content/foundations/ai-business-design.md",
+    "commit": "1c95425f8da84f67685bf2dc748a963344814d5d",
+    "sha256": "cf69812a9ac0ed0008dfa95f2b10badf3383631279eef70b4a2b85c21d191eb6",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/1c95425f8da84f67685bf2dc748a963344814d5d/src/content/foundations/ai-business-design.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X02",
+    "path": "src/content/foundations/ai-business-design.md",
+    "commit": "d64663d29949763fa6f77bb06a20b31ad30a8cc5",
+    "sha256": "e161bbf38125de9115582830457c1ee7aa54589cf66d1d983074ee3a2a3a2020",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/d64663d29949763fa6f77bb06a20b31ad30a8cc5/src/content/foundations/ai-business-design.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X02",
+    "path": "src/content/foundations/ai-business-design.md",
+    "commit": "33de22bbb3ec1b2a3db9e0e26f1670f4bdecb2fe",
+    "sha256": "ee4801e8c6f6d4fc96b29dbac8914c61be53caf39f51c8b8960244155d7e6f57",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/33de22bbb3ec1b2a3db9e0e26f1670f4bdecb2fe/src/content/foundations/ai-business-design.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X02",
+    "path": "src/content/foundations/ai-business-design.md",
+    "commit": "cc8ef239409de57de4abfe3996da5b7eb7140ed1",
+    "sha256": "13579c769143af8de9de2a4ebe5e58b7f6cb5a96d434e3cb81951d23e71b42c8",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/cc8ef239409de57de4abfe3996da5b7eb7140ed1/src/content/foundations/ai-business-design.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X02",
+    "path": "src/content/foundations/ai-business-design.md",
+    "commit": "a228e39c32daab5b4f4992109d7140f00bc922d8",
+    "sha256": "a960a9d2d5666dc3ea5473ae540abf23941fc5e1f532c22cdc19839d618962cb",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/a228e39c32daab5b4f4992109d7140f00bc922d8/src/content/foundations/ai-business-design.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X02",
+    "path": "src/content/foundations/ai-business-design.md",
+    "commit": "6768e39a38b148a3c6bbf193ce4d9abe9cd42bd8",
+    "sha256": "a9bda5e10c7f56d4a4c391ce05bb84e5220839d479c5373e1a7fdba05df95d4e",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/6768e39a38b148a3c6bbf193ce4d9abe9cd42bd8/src/content/foundations/ai-business-design.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X02",
+    "path": "src/content/foundations/ai-business-design.md",
+    "commit": "cdc5714ece08eec3dddd3c3759d679521ae8af90",
+    "sha256": "38488a87156be3681728aa9d17ece4935730344f3fae4a09001fdbac849eb8e3",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/cdc5714ece08eec3dddd3c3759d679521ae8af90/src/content/foundations/ai-business-design.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X02",
+    "path": "src/content/foundations/ai-business-design.md",
+    "commit": "5fcbb09450683bf5bf259949df238779a29ccc58",
+    "sha256": "f458221a1da1b1338b30de8fe67c980248c419f38b101d940c332cce8b99c50c",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/5fcbb09450683bf5bf259949df238779a29ccc58/src/content/foundations/ai-business-design.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X02",
+    "path": "src/content/foundations/ai-business-design.md",
+    "commit": "ba6a865492a24ab2964e0093fd42036f3ccdc1b4",
+    "sha256": "6a90d23f6c75fbd25d09952ae25d584e3645f7cbb70448a88000041981d49096",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/ba6a865492a24ab2964e0093fd42036f3ccdc1b4/src/content/foundations/ai-business-design.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X03",
+    "path": "src/content/foundations/ai-business-design/asking-versus-delegating.md",
+    "commit": "3cf60d92ef13f0923900b72e192f9ab09e693542",
+    "sha256": "d662fb0fc4bf42fe44a649760a96a0fe93587eb0f5edf035480aa087d27bf51e",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/3cf60d92ef13f0923900b72e192f9ab09e693542/src/content/foundations/ai-business-design/asking-versus-delegating.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X03",
+    "path": "src/content/foundations/ai-business-design/asking-versus-delegating.md",
+    "commit": "47b1a6512f60f663b379ba4cf5cff6c514046c29",
+    "sha256": "b44e16e9f1f801ca4b720b60eb17db9ba8a4196ab27849accf3a51c0083734bc",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/47b1a6512f60f663b379ba4cf5cff6c514046c29/src/content/foundations/ai-business-design/asking-versus-delegating.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X03",
+    "path": "src/content/foundations/ai-business-design/asking-versus-delegating.md",
+    "commit": "d41d64d6200034329905cce907b3bea59ef142e2",
+    "sha256": "3f8a0adfd0c411f6ee0568c903df58724c32644d4c0613b10c209624c6fb84e2",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/d41d64d6200034329905cce907b3bea59ef142e2/src/content/foundations/ai-business-design/asking-versus-delegating.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X03",
+    "path": "src/content/foundations/ai-business-design/asking-versus-delegating.md",
+    "commit": "96e44f7ffa33a9e20da0479301a08d4ed742b5df",
+    "sha256": "abf2922dd93b04091823f1d35930b7d5038fe47555f8d794bc42cf1490f054e7",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/96e44f7ffa33a9e20da0479301a08d4ed742b5df/src/content/foundations/ai-business-design/asking-versus-delegating.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X03",
+    "path": "src/content/foundations/ai-business-design/asking-versus-delegating.md",
+    "commit": "e75ab5d4e88d0f512baed7f0086b9336639ca6f8",
+    "sha256": "2307ea2c881d908298ca6c034be064400b9d0ca2b41d16a21efbec70d665659f",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/e75ab5d4e88d0f512baed7f0086b9336639ca6f8/src/content/foundations/ai-business-design/asking-versus-delegating.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X03",
+    "path": "src/content/foundations/ai-business-design/asking-versus-delegating.md",
+    "commit": "949c39c7f18e98edced37bf069b36de1ea7b6c55",
+    "sha256": "88d3bc3a2bd43d9a2220f0fa56d3ad509ff4ded74e884254266535c18c934126",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/949c39c7f18e98edced37bf069b36de1ea7b6c55/src/content/foundations/ai-business-design/asking-versus-delegating.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X03",
+    "path": "src/content/foundations/ai-business-design/asking-versus-delegating.md",
+    "commit": "206c89386ef1d46bf71eee4ad68d4b4d8e11de97",
+    "sha256": "8722cf0a4a3f7fc52bf8affd83a6f85c5b0dcc76ad8ec767a41612e9038fa999",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/206c89386ef1d46bf71eee4ad68d4b4d8e11de97/src/content/foundations/ai-business-design/asking-versus-delegating.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X03",
+    "path": "src/content/foundations/ai-business-design/asking-versus-delegating.md",
+    "commit": "1c95425f8da84f67685bf2dc748a963344814d5d",
+    "sha256": "48a216f3a34398d21e04d1f81138ef2edd96f1ed8c3dda14e1e3eadb84143881",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/1c95425f8da84f67685bf2dc748a963344814d5d/src/content/foundations/ai-business-design/asking-versus-delegating.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X03",
+    "path": "src/content/foundations/ai-business-design/asking-versus-delegating.md",
+    "commit": "d64663d29949763fa6f77bb06a20b31ad30a8cc5",
+    "sha256": "872941cb74b1bc20df55bfd8d3d03551f89ac6d3c27bf4958f6e647339a760b1",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/d64663d29949763fa6f77bb06a20b31ad30a8cc5/src/content/foundations/ai-business-design/asking-versus-delegating.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X03",
+    "path": "src/content/foundations/ai-business-design/asking-versus-delegating.md",
+    "commit": "33de22bbb3ec1b2a3db9e0e26f1670f4bdecb2fe",
+    "sha256": "018f7a732bfc158e876d26eb9c534f12e64bead0a1a0433388a5c7c33b3f1062",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/33de22bbb3ec1b2a3db9e0e26f1670f4bdecb2fe/src/content/foundations/ai-business-design/asking-versus-delegating.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X03",
+    "path": "src/content/foundations/ai-business-design/asking-versus-delegating.md",
+    "commit": "cc8ef239409de57de4abfe3996da5b7eb7140ed1",
+    "sha256": "5193bf04c391ccd1bd3d5b72cfc596ea66f05addeb9da5a385d6f3e6068fc430",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/cc8ef239409de57de4abfe3996da5b7eb7140ed1/src/content/foundations/ai-business-design/asking-versus-delegating.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X03",
+    "path": "src/content/foundations/ai-business-design/asking-versus-delegating.md",
+    "commit": "5fcbb09450683bf5bf259949df238779a29ccc58",
+    "sha256": "030ae3af10e52ee5de9689a2b0c472b5bf420343f03adf40e2070fd016c4f440",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/5fcbb09450683bf5bf259949df238779a29ccc58/src/content/foundations/ai-business-design/asking-versus-delegating.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X03",
+    "path": "src/content/foundations/ai-business-design/asking-versus-delegating.md",
+    "commit": "ba6a865492a24ab2964e0093fd42036f3ccdc1b4",
+    "sha256": "937283139604a43d0a6057e0c3472a4da4b0ae0de18e31309bd6133bd0dac4ea",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/ba6a865492a24ab2964e0093fd42036f3ccdc1b4/src/content/foundations/ai-business-design/asking-versus-delegating.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X04",
+    "path": "src/content/foundations/ai-business-design/delegation-and-responsibility.md",
+    "commit": "3cf60d92ef13f0923900b72e192f9ab09e693542",
+    "sha256": "edb134c8b9b6a7751728eabd5c8aaf5d40ca4633482ad1a5a380e7e9a14c18dc",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/3cf60d92ef13f0923900b72e192f9ab09e693542/src/content/foundations/ai-business-design/delegation-and-responsibility.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X04",
+    "path": "src/content/foundations/ai-business-design/delegation-and-responsibility.md",
+    "commit": "47b1a6512f60f663b379ba4cf5cff6c514046c29",
+    "sha256": "c0b83ffd1b2a2dc4ec136dc7ff5de13d167eda982b4f79b66ff345e643ddfdf1",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/47b1a6512f60f663b379ba4cf5cff6c514046c29/src/content/foundations/ai-business-design/delegation-and-responsibility.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X04",
+    "path": "src/content/foundations/ai-business-design/delegation-and-responsibility.md",
+    "commit": "d41d64d6200034329905cce907b3bea59ef142e2",
+    "sha256": "551829380df05880d917f35649c4ec164bedd8d9eef5de38fe6ee42c9ab3f86f",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/d41d64d6200034329905cce907b3bea59ef142e2/src/content/foundations/ai-business-design/delegation-and-responsibility.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X04",
+    "path": "src/content/foundations/ai-business-design/delegation-and-responsibility.md",
+    "commit": "96e44f7ffa33a9e20da0479301a08d4ed742b5df",
+    "sha256": "5ad542639fde2f14ae59598e8e1ac76882528fd7d86fe036861922a2ca8e89e6",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/96e44f7ffa33a9e20da0479301a08d4ed742b5df/src/content/foundations/ai-business-design/delegation-and-responsibility.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X04",
+    "path": "src/content/foundations/ai-business-design/delegation-and-responsibility.md",
+    "commit": "e75ab5d4e88d0f512baed7f0086b9336639ca6f8",
+    "sha256": "26af9afad9826621ed030f978118b0155ab6fc65a7f0a6f9f0cd4aec71579302",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/e75ab5d4e88d0f512baed7f0086b9336639ca6f8/src/content/foundations/ai-business-design/delegation-and-responsibility.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X04",
+    "path": "src/content/foundations/ai-business-design/delegation-and-responsibility.md",
+    "commit": "d58c2bf743c4919eda8a9002d8b0dd2897ebbee4",
+    "sha256": "1bc75b69f1d0974c6d3a9d77167949213a50a1c1ee2d8a13c2c29c7bced7c5f3",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/d58c2bf743c4919eda8a9002d8b0dd2897ebbee4/src/content/foundations/ai-business-design/delegation-and-responsibility.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X04",
+    "path": "src/content/foundations/ai-business-design/delegation-and-responsibility.md",
+    "commit": "949c39c7f18e98edced37bf069b36de1ea7b6c55",
+    "sha256": "b91d39ad0fb69c3b0aeee0fb8be64086121dd67ebc5c1d98d70831008b85dda8",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/949c39c7f18e98edced37bf069b36de1ea7b6c55/src/content/foundations/ai-business-design/delegation-and-responsibility.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X04",
+    "path": "src/content/foundations/ai-business-design/delegation-and-responsibility.md",
+    "commit": "206c89386ef1d46bf71eee4ad68d4b4d8e11de97",
+    "sha256": "f0d8cdf381153cd7175aca3620412c00030331184cfb55119185d1619e981389",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/206c89386ef1d46bf71eee4ad68d4b4d8e11de97/src/content/foundations/ai-business-design/delegation-and-responsibility.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X04",
+    "path": "src/content/foundations/ai-business-design/delegation-and-responsibility.md",
+    "commit": "1c95425f8da84f67685bf2dc748a963344814d5d",
+    "sha256": "824e6c767a7eede556fa93da89683730a892a8eece2f918b3e6816b3c7734d55",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/1c95425f8da84f67685bf2dc748a963344814d5d/src/content/foundations/ai-business-design/delegation-and-responsibility.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X04",
+    "path": "src/content/foundations/ai-business-design/delegation-and-responsibility.md",
+    "commit": "d64663d29949763fa6f77bb06a20b31ad30a8cc5",
+    "sha256": "1725893a52a3e356fb57396ce7e7a8fc8d21c89ff6382296a7296dbf61fc3e80",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/d64663d29949763fa6f77bb06a20b31ad30a8cc5/src/content/foundations/ai-business-design/delegation-and-responsibility.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X04",
+    "path": "src/content/foundations/ai-business-design/delegation-and-responsibility.md",
+    "commit": "33de22bbb3ec1b2a3db9e0e26f1670f4bdecb2fe",
+    "sha256": "9483ce043500c933120bd989f67afb171fe741f5f290fe92a5023fdd60d3dcd4",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/33de22bbb3ec1b2a3db9e0e26f1670f4bdecb2fe/src/content/foundations/ai-business-design/delegation-and-responsibility.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X04",
+    "path": "src/content/foundations/ai-business-design/delegation-and-responsibility.md",
+    "commit": "cc8ef239409de57de4abfe3996da5b7eb7140ed1",
+    "sha256": "5edaf21995c91bde3e9048d6e356b2f45e4a373d23e0974a7707bf7cda3fb5b9",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/cc8ef239409de57de4abfe3996da5b7eb7140ed1/src/content/foundations/ai-business-design/delegation-and-responsibility.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X04",
+    "path": "src/content/foundations/ai-business-design/delegation-and-responsibility.md",
+    "commit": "5fcbb09450683bf5bf259949df238779a29ccc58",
+    "sha256": "2d1c124cbea760d217738f0d54bdbbf3204b61823782fd86dd595dae20d32246",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/5fcbb09450683bf5bf259949df238779a29ccc58/src/content/foundations/ai-business-design/delegation-and-responsibility.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X04",
+    "path": "src/content/foundations/ai-business-design/delegation-and-responsibility.md",
+    "commit": "ba6a865492a24ab2964e0093fd42036f3ccdc1b4",
+    "sha256": "4ae9887d3ee25e7917de29d7645eeeb9d123a17ebbc011e8b5ad6183071b3aeb",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/ba6a865492a24ab2964e0093fd42036f3ccdc1b4/src/content/foundations/ai-business-design/delegation-and-responsibility.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X05",
+    "path": "src/content/foundations/ai-business-design/explainable-delegation.md",
+    "commit": "3cf60d92ef13f0923900b72e192f9ab09e693542",
+    "sha256": "6edb94766879d91b330d8ae283ebe3fcf7e059941ca4739d98fdd327fb2e07b0",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/3cf60d92ef13f0923900b72e192f9ab09e693542/src/content/foundations/ai-business-design/explainable-delegation.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X05",
+    "path": "src/content/foundations/ai-business-design/explainable-delegation.md",
+    "commit": "47b1a6512f60f663b379ba4cf5cff6c514046c29",
+    "sha256": "452acd90d1ee8907edd0aaa8938e0b207e4d3ea1f28161f98798c4d88951d36d",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/47b1a6512f60f663b379ba4cf5cff6c514046c29/src/content/foundations/ai-business-design/explainable-delegation.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X05",
+    "path": "src/content/foundations/ai-business-design/explainable-delegation.md",
+    "commit": "d41d64d6200034329905cce907b3bea59ef142e2",
+    "sha256": "3513010ce410eb6eac3686b72644c0e55d1ae0b2c2b632bd4ba6ec7078dcc3c1",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/d41d64d6200034329905cce907b3bea59ef142e2/src/content/foundations/ai-business-design/explainable-delegation.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X05",
+    "path": "src/content/foundations/ai-business-design/explainable-delegation.md",
+    "commit": "96e44f7ffa33a9e20da0479301a08d4ed742b5df",
+    "sha256": "8c2e179c8e7d775e8689d5c558062d06d8e66abca7e67dac08f535d42af7df7f",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/96e44f7ffa33a9e20da0479301a08d4ed742b5df/src/content/foundations/ai-business-design/explainable-delegation.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X05",
+    "path": "src/content/foundations/ai-business-design/explainable-delegation.md",
+    "commit": "e75ab5d4e88d0f512baed7f0086b9336639ca6f8",
+    "sha256": "95dee1b389ba8363aeccc90a7eb53d6e9c825f63abc1429d01f9e8d700b454d2",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/e75ab5d4e88d0f512baed7f0086b9336639ca6f8/src/content/foundations/ai-business-design/explainable-delegation.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X05",
+    "path": "src/content/foundations/ai-business-design/explainable-delegation.md",
+    "commit": "d58c2bf743c4919eda8a9002d8b0dd2897ebbee4",
+    "sha256": "89621555d47b3405ecf772e7944aa9021e9e3d4b9ad11926ba33ad37269ea114",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/d58c2bf743c4919eda8a9002d8b0dd2897ebbee4/src/content/foundations/ai-business-design/explainable-delegation.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X05",
+    "path": "src/content/foundations/ai-business-design/explainable-delegation.md",
+    "commit": "206c89386ef1d46bf71eee4ad68d4b4d8e11de97",
+    "sha256": "9adfd8fc00d57c6c30c736fbe86332b6d79f6bac07258b726bf3a7e3fd0ae2fa",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/206c89386ef1d46bf71eee4ad68d4b4d8e11de97/src/content/foundations/ai-business-design/explainable-delegation.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X05",
+    "path": "src/content/foundations/ai-business-design/explainable-delegation.md",
+    "commit": "1c95425f8da84f67685bf2dc748a963344814d5d",
+    "sha256": "2e5e11ed55c5788ba7013f1daacb504c9954e5caeebfb7d653c9198d23d6c635",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/1c95425f8da84f67685bf2dc748a963344814d5d/src/content/foundations/ai-business-design/explainable-delegation.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X05",
+    "path": "src/content/foundations/ai-business-design/explainable-delegation.md",
+    "commit": "d64663d29949763fa6f77bb06a20b31ad30a8cc5",
+    "sha256": "8ca128de01eec654fcb9b61b2c08ebdefab576ebfdfc7af23ced81e5891e65e7",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/d64663d29949763fa6f77bb06a20b31ad30a8cc5/src/content/foundations/ai-business-design/explainable-delegation.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X05",
+    "path": "src/content/foundations/ai-business-design/explainable-delegation.md",
+    "commit": "33de22bbb3ec1b2a3db9e0e26f1670f4bdecb2fe",
+    "sha256": "8aacc3c69e589bc2adf9832376c2c2bb0b4ecee514d9c4a49584b5438373a42b",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/33de22bbb3ec1b2a3db9e0e26f1670f4bdecb2fe/src/content/foundations/ai-business-design/explainable-delegation.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X05",
+    "path": "src/content/foundations/ai-business-design/explainable-delegation.md",
+    "commit": "cc8ef239409de57de4abfe3996da5b7eb7140ed1",
+    "sha256": "50ed49be6d6cc6f423c63caa6ab7f3d2c4becd445e55fa0c790e83f6027879b0",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/cc8ef239409de57de4abfe3996da5b7eb7140ed1/src/content/foundations/ai-business-design/explainable-delegation.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X05",
+    "path": "src/content/foundations/ai-business-design/explainable-delegation.md",
+    "commit": "a228e39c32daab5b4f4992109d7140f00bc922d8",
+    "sha256": "c2eb8f676cadec4402e5e72fc34bb6ecb0b8502a40897cea68167feb7f377748",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/a228e39c32daab5b4f4992109d7140f00bc922d8/src/content/foundations/ai-business-design/explainable-delegation.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X06",
+    "path": "src/content/foundations/ai-business-design/human-judgment-capability.md",
+    "commit": "3cf60d92ef13f0923900b72e192f9ab09e693542",
+    "sha256": "3aacecfab6ada43baf59060cb7cc458a629e2518ce7031a2ba9715354b86828d",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/3cf60d92ef13f0923900b72e192f9ab09e693542/src/content/foundations/ai-business-design/human-judgment-capability.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X06",
+    "path": "src/content/foundations/ai-business-design/human-judgment-capability.md",
+    "commit": "47b1a6512f60f663b379ba4cf5cff6c514046c29",
+    "sha256": "85071d0120dc25e9b9287351f1c2335ee359cd9b56ebe761f051686a1f001fc4",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/47b1a6512f60f663b379ba4cf5cff6c514046c29/src/content/foundations/ai-business-design/human-judgment-capability.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X06",
+    "path": "src/content/foundations/ai-business-design/human-judgment-capability.md",
+    "commit": "d41d64d6200034329905cce907b3bea59ef142e2",
+    "sha256": "3e5b9ad6a72ad2dd974f3756d5831e161632701f88fc603b1152b3b642e4ed0f",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/d41d64d6200034329905cce907b3bea59ef142e2/src/content/foundations/ai-business-design/human-judgment-capability.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X06",
+    "path": "src/content/foundations/ai-business-design/human-judgment-capability.md",
+    "commit": "96e44f7ffa33a9e20da0479301a08d4ed742b5df",
+    "sha256": "623ab4f836c83baa26dfe29446e81e80f133cdaa540a511466bab56af444b49f",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/96e44f7ffa33a9e20da0479301a08d4ed742b5df/src/content/foundations/ai-business-design/human-judgment-capability.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X06",
+    "path": "src/content/foundations/ai-business-design/human-judgment-capability.md",
+    "commit": "e75ab5d4e88d0f512baed7f0086b9336639ca6f8",
+    "sha256": "596fcc87f3cb62fe09f459d1bb8a800171aebf135892a2452d3695244b68d4c2",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/e75ab5d4e88d0f512baed7f0086b9336639ca6f8/src/content/foundations/ai-business-design/human-judgment-capability.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X06",
+    "path": "src/content/foundations/ai-business-design/human-judgment-capability.md",
+    "commit": "206c89386ef1d46bf71eee4ad68d4b4d8e11de97",
+    "sha256": "0d31ee61a56e955e21d64594a68a64e3f91de148c6b8c30304acff005882652f",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/206c89386ef1d46bf71eee4ad68d4b4d8e11de97/src/content/foundations/ai-business-design/human-judgment-capability.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X06",
+    "path": "src/content/foundations/ai-business-design/human-judgment-capability.md",
+    "commit": "1c95425f8da84f67685bf2dc748a963344814d5d",
+    "sha256": "f461b526b4259fa632c19fe651048c7262c1fa0b0324302908f7d3a0b64975e0",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/1c95425f8da84f67685bf2dc748a963344814d5d/src/content/foundations/ai-business-design/human-judgment-capability.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X06",
+    "path": "src/content/foundations/ai-business-design/human-judgment-capability.md",
+    "commit": "d64663d29949763fa6f77bb06a20b31ad30a8cc5",
+    "sha256": "327680ecd6581b8a1040c1aa1f3122258dd8dc9b9d399e8123019493a0a40b23",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/d64663d29949763fa6f77bb06a20b31ad30a8cc5/src/content/foundations/ai-business-design/human-judgment-capability.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X06",
+    "path": "src/content/foundations/ai-business-design/human-judgment-capability.md",
+    "commit": "33de22bbb3ec1b2a3db9e0e26f1670f4bdecb2fe",
+    "sha256": "88d78a371f9be138c294fcac76b8cbd8715dc027dbd9f079f2a47cd74fa16e25",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/33de22bbb3ec1b2a3db9e0e26f1670f4bdecb2fe/src/content/foundations/ai-business-design/human-judgment-capability.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X06",
+    "path": "src/content/foundations/ai-business-design/human-judgment-capability.md",
+    "commit": "cc8ef239409de57de4abfe3996da5b7eb7140ed1",
+    "sha256": "1f514b2480be208957711217c93c6955e5ad0a758b3133674c48783b33cc6c07",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/cc8ef239409de57de4abfe3996da5b7eb7140ed1/src/content/foundations/ai-business-design/human-judgment-capability.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X06",
+    "path": "src/content/foundations/ai-business-design/human-judgment-capability.md",
+    "commit": "a228e39c32daab5b4f4992109d7140f00bc922d8",
+    "sha256": "314a521320d0bca1b00bb144d5d1c568dd693f664af22a79f171edb00661be40",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/a228e39c32daab5b4f4992109d7140f00bc922d8/src/content/foundations/ai-business-design/human-judgment-capability.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X07",
+    "path": "src/content/foundations/generation-and-acceptance.md",
+    "commit": "f9321e6e006ebfd0f5aac5d30273b48b8f2e3816",
+    "sha256": "a249cdecab265320abfea13ff3de50da1787b9fe133f415a43323f9828efacf2",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/f9321e6e006ebfd0f5aac5d30273b48b8f2e3816/src/content/foundations/generation-and-acceptance.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X07",
+    "path": "src/content/foundations/generation-and-acceptance.md",
+    "commit": "2de4466445b7eea42ac45d66b14f9431e43719e5",
+    "sha256": "11857bc26b2f893a8426152160b0be5315bcc960dea6d756815fb7633c7810ef",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/2de4466445b7eea42ac45d66b14f9431e43719e5/src/content/foundations/generation-and-acceptance.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X07",
+    "path": "src/content/foundations/generation-and-acceptance.md",
+    "commit": "abc1d0ad93156b7700f6930539f324185c5ef8f7",
+    "sha256": "cc2a91db6872eb69ac0f994c0130a5a4292481a9bd8c8bb0d747f1f18953e3c3",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/abc1d0ad93156b7700f6930539f324185c5ef8f7/src/content/foundations/generation-and-acceptance.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X07",
+    "path": "src/content/foundations/generation-and-acceptance.md",
+    "commit": "206c89386ef1d46bf71eee4ad68d4b4d8e11de97",
+    "sha256": "dbdbac58bfd0b4d55e35906defdb8c9fa37aa39dbf2eb19eb9a7636f3dcbe003",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/206c89386ef1d46bf71eee4ad68d4b4d8e11de97/src/content/foundations/generation-and-acceptance.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X07",
+    "path": "src/content/foundations/generation-and-acceptance.md",
+    "commit": "1c95425f8da84f67685bf2dc748a963344814d5d",
+    "sha256": "b269dacfdbfba89839dcdefed2c87c8d13a4e952eacd6bb0a2b14df8dda42ce6",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/1c95425f8da84f67685bf2dc748a963344814d5d/src/content/foundations/generation-and-acceptance.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X07",
+    "path": "src/content/foundations/generation-and-acceptance.md",
+    "commit": "d64663d29949763fa6f77bb06a20b31ad30a8cc5",
+    "sha256": "ea93b5b5fac946d79b64a63cf2d9158dbd435881b045fa994c29441ea5150022",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/d64663d29949763fa6f77bb06a20b31ad30a8cc5/src/content/foundations/generation-and-acceptance.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X07",
+    "path": "src/content/foundations/generation-and-acceptance.md",
+    "commit": "33de22bbb3ec1b2a3db9e0e26f1670f4bdecb2fe",
+    "sha256": "b6efc23049388e57611560b03fb40e3494d5ec910ca4b7eb5c74c57797b269d4",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/33de22bbb3ec1b2a3db9e0e26f1670f4bdecb2fe/src/content/foundations/generation-and-acceptance.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X07",
+    "path": "src/content/foundations/generation-and-acceptance.md",
+    "commit": "cc8ef239409de57de4abfe3996da5b7eb7140ed1",
+    "sha256": "65b971044f149443457451efd429fab2e74130f641d0d3d673a62f328ec74046",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/cc8ef239409de57de4abfe3996da5b7eb7140ed1/src/content/foundations/generation-and-acceptance.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X07",
+    "path": "src/content/foundations/generation-and-acceptance.md",
+    "commit": "0c5ea973052c012c59d5dd7cd70c26399cc31c49",
+    "sha256": "0ce7831dd367f555454c4b952c5b066dd45bfe24d5f5c26b7631a805d81a74b4",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/0c5ea973052c012c59d5dd7cd70c26399cc31c49/src/content/foundations/generation-and-acceptance.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X07",
+    "path": "src/content/foundations/generation-and-acceptance.md",
+    "commit": "5fcbb09450683bf5bf259949df238779a29ccc58",
+    "sha256": "c88981bcf0090d5c298346eaa7bcbfa02527184bad21b742a19d437076cae88c",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/5fcbb09450683bf5bf259949df238779a29ccc58/src/content/foundations/generation-and-acceptance.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X07",
+    "path": "src/content/foundations/generation-and-acceptance.md",
+    "commit": "ba6a865492a24ab2964e0093fd42036f3ccdc1b4",
+    "sha256": "70ef8ce128966210ac7247c2e080ed6f4d7682d937c45f231dcf786f2ee07b39",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/ba6a865492a24ab2964e0093fd42036f3ccdc1b4/src/content/foundations/generation-and-acceptance.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X08",
+    "path": "src/content/foundations/llm-as-probabilistic-model.md",
+    "commit": "f47fabfb566f2d8db903d58a01aee70e513c1de1",
+    "sha256": "f5e45ed3532e3684123cc22ccaff2690dfc2d7bb93fe18e3047d10a848ed6dd6",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/f47fabfb566f2d8db903d58a01aee70e513c1de1/src/content/foundations/llm-as-probabilistic-model.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X08",
+    "path": "src/content/foundations/llm-as-probabilistic-model.md",
+    "commit": "f1784922f1a711d4ae1071cd3599e8667f17f51f",
+    "sha256": "ce8982a4ef4116b2ce70a3643de275d0bec42a2008beca09c814d26cad5dde70",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/f1784922f1a711d4ae1071cd3599e8667f17f51f/src/content/foundations/llm-as-probabilistic-model.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X08",
+    "path": "src/content/foundations/llm-as-probabilistic-model.md",
+    "commit": "abc1d0ad93156b7700f6930539f324185c5ef8f7",
+    "sha256": "2ea9c884203eb9a4b56640f2c22a6318bf192327a70879df08700bc456e69bfd",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/abc1d0ad93156b7700f6930539f324185c5ef8f7/src/content/foundations/llm-as-probabilistic-model.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X08",
+    "path": "src/content/foundations/llm-as-probabilistic-model.md",
+    "commit": "f2473a020c036b45687237e2c09f2d25b4d5853f",
+    "sha256": "422f9273004355287790c2fee848b003be9d1294324780a5e371273758d945f4",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/f2473a020c036b45687237e2c09f2d25b4d5853f/src/content/foundations/llm-as-probabilistic-model.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X08",
+    "path": "src/content/foundations/llm-as-probabilistic-model.md",
+    "commit": "ae8d6b5be128f332ba6a7be4e158cde1f8a937d4",
+    "sha256": "d2c85c58870ec73ffa7cfd646e5ebefee083ca2a72198febcf7fa88221782f32",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/ae8d6b5be128f332ba6a7be4e158cde1f8a937d4/src/content/foundations/llm-as-probabilistic-model.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X08",
+    "path": "src/content/foundations/llm-as-probabilistic-model.md",
+    "commit": "1c95425f8da84f67685bf2dc748a963344814d5d",
+    "sha256": "69e32f52de9a3011abd0a31e5cdaa455215bb2471ec92fc06033ae398069e0fa",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/1c95425f8da84f67685bf2dc748a963344814d5d/src/content/foundations/llm-as-probabilistic-model.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X08",
+    "path": "src/content/foundations/llm-as-probabilistic-model.md",
+    "commit": "d64663d29949763fa6f77bb06a20b31ad30a8cc5",
+    "sha256": "29d50b18a29d805f5e331184c6b69e49e69fd2e6f10584cb1dcfb5389b9eaae8",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/d64663d29949763fa6f77bb06a20b31ad30a8cc5/src/content/foundations/llm-as-probabilistic-model.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X08",
+    "path": "src/content/foundations/llm-as-probabilistic-model.md",
+    "commit": "6768e39a38b148a3c6bbf193ce4d9abe9cd42bd8",
+    "sha256": "8dd5231442fed1115b97392b12f6bac126f41fcf412aa0d9c7830594c9bf783c",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/6768e39a38b148a3c6bbf193ce4d9abe9cd42bd8/src/content/foundations/llm-as-probabilistic-model.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X08",
+    "path": "src/content/foundations/llm-as-probabilistic-model.md",
+    "commit": "4956b8355946a311e4733cea863c583ada6422bd",
+    "sha256": "3fd9d69aafdd2c6688ee6c3d0697cb5c7ae64f528d9a2211130ddd44ad2f0c5f",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/4956b8355946a311e4733cea863c583ada6422bd/src/content/foundations/llm-as-probabilistic-model.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X08",
+    "path": "src/content/foundations/llm-as-probabilistic-model.md",
+    "commit": "0c5ea973052c012c59d5dd7cd70c26399cc31c49",
+    "sha256": "80468f039bee35bcecf0d8be1580f0151c2bd7c05ac978f32a49a5a8952f9d74",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/0c5ea973052c012c59d5dd7cd70c26399cc31c49/src/content/foundations/llm-as-probabilistic-model.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X08",
+    "path": "src/content/foundations/llm-as-probabilistic-model.md",
+    "commit": "90430e4b53b81d018b6a4381adf6fd358008867c",
+    "sha256": "7a22e819994555a84e49c20ed5604e728590708f115d63fb758238e14059f0d9",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/90430e4b53b81d018b6a4381adf6fd358008867c/src/content/foundations/llm-as-probabilistic-model.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X08",
+    "path": "src/content/foundations/llm-as-probabilistic-model.md",
+    "commit": "5fcbb09450683bf5bf259949df238779a29ccc58",
+    "sha256": "f4a8dcdbf659b884489b188ef60d11dcaf3b246c630600a419258e1a4a30a206",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/5fcbb09450683bf5bf259949df238779a29ccc58/src/content/foundations/llm-as-probabilistic-model.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X08",
+    "path": "src/content/foundations/llm-as-probabilistic-model.md",
+    "commit": "ba6a865492a24ab2964e0093fd42036f3ccdc1b4",
+    "sha256": "86d0cd4a1053c0953074a5885eaedc68aadc173bb4e4ae12cbbb8486b9894901",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/ba6a865492a24ab2964e0093fd42036f3ccdc1b4/src/content/foundations/llm-as-probabilistic-model.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X09",
+    "path": "src/content/knowledge-context/context-before-model-performance.md",
+    "commit": "3cf60d92ef13f0923900b72e192f9ab09e693542",
+    "sha256": "63cb7d983744f88af1f47b95aafb99a54e87bba6d6bc5354187a9c94c2ce0119",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/3cf60d92ef13f0923900b72e192f9ab09e693542/src/content/knowledge-context/context-before-model-performance.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X09",
+    "path": "src/content/knowledge-context/context-before-model-performance.md",
+    "commit": "47b1a6512f60f663b379ba4cf5cff6c514046c29",
+    "sha256": "6d1c62437929c86b948a91ed974c181196a07e2ade1c6904a1a7e1854035836f",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/47b1a6512f60f663b379ba4cf5cff6c514046c29/src/content/knowledge-context/context-before-model-performance.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X09",
+    "path": "src/content/knowledge-context/context-before-model-performance.md",
+    "commit": "f9321e6e006ebfd0f5aac5d30273b48b8f2e3816",
+    "sha256": "b4c015d0f318ad29a262f84e49c480b1710450a35aa6ef593e56292ac89f62bb",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/f9321e6e006ebfd0f5aac5d30273b48b8f2e3816/src/content/knowledge-context/context-before-model-performance.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X09",
+    "path": "src/content/knowledge-context/context-before-model-performance.md",
+    "commit": "5924ca63f151d09de6ac0243084de2331ee5fd7f",
+    "sha256": "f82a60b92b7405279e5055e524118d33d4d56e118b098a068466d77f51cafae3",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/5924ca63f151d09de6ac0243084de2331ee5fd7f/src/content/knowledge-context/context-before-model-performance.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X09",
+    "path": "src/content/knowledge-context/context-before-model-performance.md",
+    "commit": "05bb77276f7444cd1952c07b6c23a755e873d6a0",
+    "sha256": "01792028eb2cf98a6de69c5934fd1f53d78ea1df84013ab9e2b667134a324518",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/05bb77276f7444cd1952c07b6c23a755e873d6a0/src/content/knowledge-context/context-before-model-performance.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X09",
+    "path": "src/content/knowledge-context/context-before-model-performance.md",
+    "commit": "abc1d0ad93156b7700f6930539f324185c5ef8f7",
+    "sha256": "364222844274f7256b1a9a6ca8848e70c432c490ec657f4a335bdbfac43bf9e5",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/abc1d0ad93156b7700f6930539f324185c5ef8f7/src/content/knowledge-context/context-before-model-performance.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X09",
+    "path": "src/content/knowledge-context/context-before-model-performance.md",
+    "commit": "938050a7d27757ed77ff6239500a50d3a0723a22",
+    "sha256": "187bc2d13e6b69afb045ed2a03d097bdbf753d3413ca84794c97a9ed185444a7",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/938050a7d27757ed77ff6239500a50d3a0723a22/src/content/knowledge-context/context-before-model-performance.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X09",
+    "path": "src/content/knowledge-context/context-before-model-performance.md",
+    "commit": "5d3c701ca6dbff22fa27fc84527f0012267327ce",
+    "sha256": "eae0b06dcf5e3e9871ea8583438a425217b4ec61b880262b3024b0ce07f44f84",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/5d3c701ca6dbff22fa27fc84527f0012267327ce/src/content/knowledge-context/context-before-model-performance.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X09",
+    "path": "src/content/knowledge-context/context-before-model-performance.md",
+    "commit": "1c95425f8da84f67685bf2dc748a963344814d5d",
+    "sha256": "62fc4e481539cd561f88c52b82b32020b298bd9b554bc55cdcb0b58770faffa2",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/1c95425f8da84f67685bf2dc748a963344814d5d/src/content/knowledge-context/context-before-model-performance.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X09",
+    "path": "src/content/knowledge-context/context-before-model-performance.md",
+    "commit": "d64663d29949763fa6f77bb06a20b31ad30a8cc5",
+    "sha256": "3b3dc553a8849bd9ba37f92578c18305c4f5710a570200fa24ae69136cffd3d7",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/d64663d29949763fa6f77bb06a20b31ad30a8cc5/src/content/knowledge-context/context-before-model-performance.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X09",
+    "path": "src/content/knowledge-context/context-before-model-performance.md",
+    "commit": "0c5ea973052c012c59d5dd7cd70c26399cc31c49",
+    "sha256": "fe65ee96981dfc9e8438d0a0d6314778ebd2a90bb5425b690f2bf72276518e8c",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/0c5ea973052c012c59d5dd7cd70c26399cc31c49/src/content/knowledge-context/context-before-model-performance.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X09",
+    "path": "src/content/knowledge-context/context-before-model-performance.md",
+    "commit": "5fcbb09450683bf5bf259949df238779a29ccc58",
+    "sha256": "dec1fc962045734c346345e18f05cad627333fa41910a36144984aa44f73cb31",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/5fcbb09450683bf5bf259949df238779a29ccc58/src/content/knowledge-context/context-before-model-performance.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X09",
+    "path": "src/content/knowledge-context/context-before-model-performance.md",
+    "commit": "ba6a865492a24ab2964e0093fd42036f3ccdc1b4",
+    "sha256": "ebe9d4b4df3958d1e576791b005741599f6dc3ff22aa811d770d614fff6259a1",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/ba6a865492a24ab2964e0093fd42036f3ccdc1b4/src/content/knowledge-context/context-before-model-performance.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X10",
+    "path": "src/content/knowledge-context/human-and-ai-documentation.md",
+    "commit": "c86afe9d7e76447e7e379b2fb85241571dbb68d8",
+    "sha256": "af14d81602497abbfed0a6fb74cce4948f83e69228f8ed8f5f0fac080f959df8",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/c86afe9d7e76447e7e379b2fb85241571dbb68d8/src/content/knowledge-context/human-and-ai-documentation.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X10",
+    "path": "src/content/knowledge-context/human-and-ai-documentation.md",
+    "commit": "4387eae701921f41cc55e3e293960ae4ab637ceb",
+    "sha256": "1bcab93bb4c355e1c7c0a55ebf7dfe83741566afe7428e7b54541d16c84b7675",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/4387eae701921f41cc55e3e293960ae4ab637ceb/src/content/knowledge-context/human-and-ai-documentation.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X10",
+    "path": "src/content/knowledge-context/human-and-ai-documentation.md",
+    "commit": "47b1a6512f60f663b379ba4cf5cff6c514046c29",
+    "sha256": "34459fe9bf1d2a6ca67e77292f1fa6a9c0ca7dd029a3681cf59dffbab3f91d5b",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/47b1a6512f60f663b379ba4cf5cff6c514046c29/src/content/knowledge-context/human-and-ai-documentation.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X10",
+    "path": "src/content/knowledge-context/human-and-ai-documentation.md",
+    "commit": "b6e4785427c4d8f68fe67c347a8f4783a60b9959",
+    "sha256": "a8cbc0f3f230c7028d4111d1742bace82c45b0cd81bbf80d099774ce750dc211",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/b6e4785427c4d8f68fe67c347a8f4783a60b9959/src/content/knowledge-context/human-and-ai-documentation.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X10",
+    "path": "src/content/knowledge-context/human-and-ai-documentation.md",
+    "commit": "96e44f7ffa33a9e20da0479301a08d4ed742b5df",
+    "sha256": "fc3d664ca6f96dbcb924d44c5ddf33d2d8d00d440ee711beec1d939ff2deb2e6",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/96e44f7ffa33a9e20da0479301a08d4ed742b5df/src/content/knowledge-context/human-and-ai-documentation.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X10",
+    "path": "src/content/knowledge-context/human-and-ai-documentation.md",
+    "commit": "f2473a020c036b45687237e2c09f2d25b4d5853f",
+    "sha256": "d6c95897f03498aac1d4894155493ae0fea242f6bef043b2a4f5661ab950efe5",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/f2473a020c036b45687237e2c09f2d25b4d5853f/src/content/knowledge-context/human-and-ai-documentation.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X10",
+    "path": "src/content/knowledge-context/human-and-ai-documentation.md",
+    "commit": "949c39c7f18e98edced37bf069b36de1ea7b6c55",
+    "sha256": "4aaa22d79f6cd544f3a6dc7bcd17cea73d50d9e8092dad12aeb18246eda64516",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/949c39c7f18e98edced37bf069b36de1ea7b6c55/src/content/knowledge-context/human-and-ai-documentation.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X10",
+    "path": "src/content/knowledge-context/human-and-ai-documentation.md",
+    "commit": "efa2a8262251ccf0d5caa2ddae3d51a69282c33e",
+    "sha256": "01f5b8d23193e882ca82a3f92244df7c500dc1706785bf648c67fc8dd496d669",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/efa2a8262251ccf0d5caa2ddae3d51a69282c33e/src/content/knowledge-context/human-and-ai-documentation.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X10",
+    "path": "src/content/knowledge-context/human-and-ai-documentation.md",
+    "commit": "ec9efdea1da3c75ee53389a574ba09b541d3f344",
+    "sha256": "42a4bf306403e0f9454bed6ef001d526888ef3db19a509bb1549e53b09a87431",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/ec9efdea1da3c75ee53389a574ba09b541d3f344/src/content/knowledge-context/human-and-ai-documentation.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X10",
+    "path": "src/content/knowledge-context/human-and-ai-documentation.md",
+    "commit": "ae8d6b5be128f332ba6a7be4e158cde1f8a937d4",
+    "sha256": "c466802c4fdbc485689971886581b04613ed9fc2f4582ee8a756a1d14ec38790",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/ae8d6b5be128f332ba6a7be4e158cde1f8a937d4/src/content/knowledge-context/human-and-ai-documentation.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X10",
+    "path": "src/content/knowledge-context/human-and-ai-documentation.md",
+    "commit": "1c95425f8da84f67685bf2dc748a963344814d5d",
+    "sha256": "8b868cd9164cd1facbf947e772ba7cab9e6b3bce53a8851932feebe9f16ab0fc",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/1c95425f8da84f67685bf2dc748a963344814d5d/src/content/knowledge-context/human-and-ai-documentation.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X10",
+    "path": "src/content/knowledge-context/human-and-ai-documentation.md",
+    "commit": "d64663d29949763fa6f77bb06a20b31ad30a8cc5",
+    "sha256": "54f55174e11956077c90ac1c3a31699f2ae119aeaee8e91a40f6b722276c6247",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/d64663d29949763fa6f77bb06a20b31ad30a8cc5/src/content/knowledge-context/human-and-ai-documentation.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X10",
+    "path": "src/content/knowledge-context/human-and-ai-documentation.md",
+    "commit": "90430e4b53b81d018b6a4381adf6fd358008867c",
+    "sha256": "feeee5c8ab880140f2b9356dcadfb47db8f5e5fecd9c6a6fbb96eb559378b335",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/90430e4b53b81d018b6a4381adf6fd358008867c/src/content/knowledge-context/human-and-ai-documentation.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X10",
+    "path": "src/content/knowledge-context/human-and-ai-documentation.md",
+    "commit": "5fcbb09450683bf5bf259949df238779a29ccc58",
+    "sha256": "4a7c7cb86cef00b10211214a8630e03937628d1ff01e0df0df466128d0467010",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/5fcbb09450683bf5bf259949df238779a29ccc58/src/content/knowledge-context/human-and-ai-documentation.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X10",
+    "path": "src/content/knowledge-context/human-and-ai-documentation.md",
+    "commit": "ba6a865492a24ab2964e0093fd42036f3ccdc1b4",
+    "sha256": "3bc47507c51989f9dd6462e2218704faeed99ff65aa04ee4797941f4682bd730",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/ba6a865492a24ab2964e0093fd42036f3ccdc1b4/src/content/knowledge-context/human-and-ai-documentation.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X11",
+    "path": "src/content/knowledge-context/instruction-knowledge-evidence.md",
+    "commit": "66073b7037c42df37c8d4ce6eb3c91444066661d",
+    "sha256": "6b1b0d30dedca35bb413f24d0e4841e0197aa2c114d2e93f1f138051dfaf6cea",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/66073b7037c42df37c8d4ce6eb3c91444066661d/src/content/knowledge-context/instruction-knowledge-evidence.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X11",
+    "path": "src/content/knowledge-context/instruction-knowledge-evidence.md",
+    "commit": "4387eae701921f41cc55e3e293960ae4ab637ceb",
+    "sha256": "805d26201a39ce021ccf47bbfc15ba6432b7f1edfc966b62a3a3f45d07eef984",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/4387eae701921f41cc55e3e293960ae4ab637ceb/src/content/knowledge-context/instruction-knowledge-evidence.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X11",
+    "path": "src/content/knowledge-context/instruction-knowledge-evidence.md",
+    "commit": "47b1a6512f60f663b379ba4cf5cff6c514046c29",
+    "sha256": "30c5b12369db2b0e877be76b1dbed133f7776e2961c2d2329b69e1f03de7a881",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/47b1a6512f60f663b379ba4cf5cff6c514046c29/src/content/knowledge-context/instruction-knowledge-evidence.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X11",
+    "path": "src/content/knowledge-context/instruction-knowledge-evidence.md",
+    "commit": "96e44f7ffa33a9e20da0479301a08d4ed742b5df",
+    "sha256": "853bc88553221395fea090984f67518a239fc4abf702f0a0d069692dd9a65a96",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/96e44f7ffa33a9e20da0479301a08d4ed742b5df/src/content/knowledge-context/instruction-knowledge-evidence.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X11",
+    "path": "src/content/knowledge-context/instruction-knowledge-evidence.md",
+    "commit": "f2473a020c036b45687237e2c09f2d25b4d5853f",
+    "sha256": "a922a958ec57a892d6299e6441b3ed6ff5a9d0386169f9029b36e334a7b5a8a6",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/f2473a020c036b45687237e2c09f2d25b4d5853f/src/content/knowledge-context/instruction-knowledge-evidence.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X11",
+    "path": "src/content/knowledge-context/instruction-knowledge-evidence.md",
+    "commit": "ec9efdea1da3c75ee53389a574ba09b541d3f344",
+    "sha256": "206b0d3949c9cc7e4056d1d423acf51cd08d27afbb5df94e9fcf001b7bd659ec",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/ec9efdea1da3c75ee53389a574ba09b541d3f344/src/content/knowledge-context/instruction-knowledge-evidence.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X11",
+    "path": "src/content/knowledge-context/instruction-knowledge-evidence.md",
+    "commit": "ae8d6b5be128f332ba6a7be4e158cde1f8a937d4",
+    "sha256": "ae23f8e594b610eb2a5559f987d96829df5ad71bca61e0ebb8089bef6bff6d39",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/ae8d6b5be128f332ba6a7be4e158cde1f8a937d4/src/content/knowledge-context/instruction-knowledge-evidence.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X11",
+    "path": "src/content/knowledge-context/instruction-knowledge-evidence.md",
+    "commit": "1c95425f8da84f67685bf2dc748a963344814d5d",
+    "sha256": "37d60e5fa77f6908a04c9b3c7f9d8c407aee2b053b8ad66ce112e4d6483ca25a",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/1c95425f8da84f67685bf2dc748a963344814d5d/src/content/knowledge-context/instruction-knowledge-evidence.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X11",
+    "path": "src/content/knowledge-context/instruction-knowledge-evidence.md",
+    "commit": "d64663d29949763fa6f77bb06a20b31ad30a8cc5",
+    "sha256": "f6c0fb19ca92175b44482789341e83385c0d4a6d39845ecddf482bb435a7cd91",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/d64663d29949763fa6f77bb06a20b31ad30a8cc5/src/content/knowledge-context/instruction-knowledge-evidence.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X11",
+    "path": "src/content/knowledge-context/instruction-knowledge-evidence.md",
+    "commit": "90430e4b53b81d018b6a4381adf6fd358008867c",
+    "sha256": "6d62dbe8cc0be48e9b230debd4777df77c8d90b37a9c4d53a568a6336f377344",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/90430e4b53b81d018b6a4381adf6fd358008867c/src/content/knowledge-context/instruction-knowledge-evidence.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X11",
+    "path": "src/content/knowledge-context/instruction-knowledge-evidence.md",
+    "commit": "5fcbb09450683bf5bf259949df238779a29ccc58",
+    "sha256": "3bdf31b4de6b6ba6250cd23ba4baf6c85c8edad26d8847973100f58edfb43313",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/5fcbb09450683bf5bf259949df238779a29ccc58/src/content/knowledge-context/instruction-knowledge-evidence.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X11",
+    "path": "src/content/knowledge-context/instruction-knowledge-evidence.md",
+    "commit": "ba6a865492a24ab2964e0093fd42036f3ccdc1b4",
+    "sha256": "db34e3ad57f8feef7717e9b6f585aa44dd6fe7e74c08ecb29576ca9e1ea8ae42",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/ba6a865492a24ab2964e0093fd42036f3ccdc1b4/src/content/knowledge-context/instruction-knowledge-evidence.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X12",
+    "path": "src/content/practices/adoption-governance.md",
+    "commit": "66073b7037c42df37c8d4ce6eb3c91444066661d",
+    "sha256": "e8ef85e0b9f73e40df11d4895f345fd46ff5e14f4e1e6ba7a00a29f348a7c2ba",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/66073b7037c42df37c8d4ce6eb3c91444066661d/src/content/practices/adoption-governance.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X12",
+    "path": "src/content/practices/adoption-governance.md",
+    "commit": "f132bb5fb2bfe2c893dc68def282d8bc681e8ec4",
+    "sha256": "a20440a382ce2158b09e5a937f135bc0d2c1e6eee0b54070fd708f4709b1ad66",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/f132bb5fb2bfe2c893dc68def282d8bc681e8ec4/src/content/practices/adoption-governance.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X12",
+    "path": "src/content/practices/adoption-governance.md",
+    "commit": "c8a3aa796006169bfac700e829d0426e857ee914",
+    "sha256": "f86f3f40859c6702ef0ff6bf8082587d815062abf976a98674abf9112022af54",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/c8a3aa796006169bfac700e829d0426e857ee914/src/content/practices/adoption-governance.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X12",
+    "path": "src/content/practices/adoption-governance.md",
+    "commit": "4a8db9b9727b1a744ccbb97e8cfbba2b7623400a",
+    "sha256": "3f760947021059c7418a5491da93d2506f638e64dc84f323a953ecaa057d7706",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/4a8db9b9727b1a744ccbb97e8cfbba2b7623400a/src/content/practices/adoption-governance.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X12",
+    "path": "src/content/practices/adoption-governance.md",
+    "commit": "d41d64d6200034329905cce907b3bea59ef142e2",
+    "sha256": "4762e3fc0ae2edb49b359e5dbe799ae244082c4b5866ac7b2a54c41ea7a7c83b",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/d41d64d6200034329905cce907b3bea59ef142e2/src/content/practices/adoption-governance.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X12",
+    "path": "src/content/practices/adoption-governance.md",
+    "commit": "96e44f7ffa33a9e20da0479301a08d4ed742b5df",
+    "sha256": "2d9887ce4c4f5938a8b94d6b3b22489361098a2e959605c23b8c8874bf89b2ef",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/96e44f7ffa33a9e20da0479301a08d4ed742b5df/src/content/practices/adoption-governance.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X12",
+    "path": "src/content/practices/adoption-governance.md",
+    "commit": "e75ab5d4e88d0f512baed7f0086b9336639ca6f8",
+    "sha256": "e5ff45e157af04ee9b7d546447f14541fcaee869ca494d81d3d321c0dcc16938",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/e75ab5d4e88d0f512baed7f0086b9336639ca6f8/src/content/practices/adoption-governance.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X12",
+    "path": "src/content/practices/adoption-governance.md",
+    "commit": "a310744df289dc94422c4792620c43b64cba8c7e",
+    "sha256": "c1ba077c66be00831c7bb1cf1350ba85a97c8e5938def5113da5f608056fdf81",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/a310744df289dc94422c4792620c43b64cba8c7e/src/content/practices/adoption-governance.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X12",
+    "path": "src/content/practices/adoption-governance.md",
+    "commit": "f2473a020c036b45687237e2c09f2d25b4d5853f",
+    "sha256": "ce6e51ca841c6a89f018c4328598bf6b8fe77f6867cea521f99e0db1f578b410",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/f2473a020c036b45687237e2c09f2d25b4d5853f/src/content/practices/adoption-governance.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X12",
+    "path": "src/content/practices/adoption-governance.md",
+    "commit": "206c89386ef1d46bf71eee4ad68d4b4d8e11de97",
+    "sha256": "2f3dbf2953f9080f0785b86360327fc39b3019ffc798bb552bb1884480382e7f",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/206c89386ef1d46bf71eee4ad68d4b4d8e11de97/src/content/practices/adoption-governance.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X12",
+    "path": "src/content/practices/adoption-governance.md",
+    "commit": "ae8d6b5be128f332ba6a7be4e158cde1f8a937d4",
+    "sha256": "4cf43fe30c2e05f94c881b9a00b72acf5ab7d708872d41ada37c8b1526262cb0",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/ae8d6b5be128f332ba6a7be4e158cde1f8a937d4/src/content/practices/adoption-governance.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X12",
+    "path": "src/content/practices/adoption-governance.md",
+    "commit": "68dd024e245e5897fad7a682f792113e036c1f7d",
+    "sha256": "31fda1e4d842ee6ea95e701d9ee28ea2c324fb542ee78c723368ffe885168be0",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/68dd024e245e5897fad7a682f792113e036c1f7d/src/content/practices/adoption-governance.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X12",
+    "path": "src/content/practices/adoption-governance.md",
+    "commit": "1c95425f8da84f67685bf2dc748a963344814d5d",
+    "sha256": "0c151d2e18df81dd7197edfb5cc925a2cdb3d03519070effb8273b223b8b9aa4",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/1c95425f8da84f67685bf2dc748a963344814d5d/src/content/practices/adoption-governance.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X12",
+    "path": "src/content/practices/adoption-governance.md",
+    "commit": "d64663d29949763fa6f77bb06a20b31ad30a8cc5",
+    "sha256": "6a2b72d8e005a3f9c3acdb735de6e2d67b41f1f09a02f47b6eaf4ea6ca864f62",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/d64663d29949763fa6f77bb06a20b31ad30a8cc5/src/content/practices/adoption-governance.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X12",
+    "path": "src/content/practices/adoption-governance.md",
+    "commit": "33de22bbb3ec1b2a3db9e0e26f1670f4bdecb2fe",
+    "sha256": "251172471ce43f8682a2f3060f0b8d52d1f22b75a7338b86ab911defd7c7b897",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/33de22bbb3ec1b2a3db9e0e26f1670f4bdecb2fe/src/content/practices/adoption-governance.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X12",
+    "path": "src/content/practices/adoption-governance.md",
+    "commit": "cc8ef239409de57de4abfe3996da5b7eb7140ed1",
+    "sha256": "af31fd4be01af688d143212a11b974451c0cefdba3d2d53725039b285c5787ae",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/cc8ef239409de57de4abfe3996da5b7eb7140ed1/src/content/practices/adoption-governance.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X12",
+    "path": "src/content/practices/adoption-governance.md",
+    "commit": "4956b8355946a311e4733cea863c583ada6422bd",
+    "sha256": "f3e98e5abec7d8bac1bacf0fd3ea2b5d523f54c3c1eafc706192debbcc407bef",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/4956b8355946a311e4733cea863c583ada6422bd/src/content/practices/adoption-governance.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X13",
+    "path": "src/content/practices/ai-adoption-and-effective-use.md",
+    "commit": "f9321e6e006ebfd0f5aac5d30273b48b8f2e3816",
+    "sha256": "5d7589018b9c3349e1c6d23959c1bcc306485eb15a794b2313338b619adc121d",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/f9321e6e006ebfd0f5aac5d30273b48b8f2e3816/src/content/practices/ai-adoption-and-effective-use.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X13",
+    "path": "src/content/practices/ai-adoption-and-effective-use.md",
+    "commit": "578f5b84a73dd5892337d7922f17cab1d7ec3708",
+    "sha256": "dc52909136bdf0a711b9e084aa759fedb533c63d72fe972a0df2b3da62b7682f",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/578f5b84a73dd5892337d7922f17cab1d7ec3708/src/content/practices/ai-adoption-and-effective-use.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X13",
+    "path": "src/content/practices/ai-adoption-and-effective-use.md",
+    "commit": "e75ab5d4e88d0f512baed7f0086b9336639ca6f8",
+    "sha256": "9b7b18dd02ad566e13c6bd9531182bef9640234d00d0f9889c30ee0f6d903bb4",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/e75ab5d4e88d0f512baed7f0086b9336639ca6f8/src/content/practices/ai-adoption-and-effective-use.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X13",
+    "path": "src/content/practices/ai-adoption-and-effective-use.md",
+    "commit": "d58c2bf743c4919eda8a9002d8b0dd2897ebbee4",
+    "sha256": "4abd36bd183730d428d04cd78d0956a24e1d836eb0f6b85a79cdba26b0d93683",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/d58c2bf743c4919eda8a9002d8b0dd2897ebbee4/src/content/practices/ai-adoption-and-effective-use.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X13",
+    "path": "src/content/practices/ai-adoption-and-effective-use.md",
+    "commit": "bd53ca6e00712a8f0933514c5c5efbf1f5af1856",
+    "sha256": "6a42e958f892aa9c6ee11cd19ae8fd0e42674ae75d38e275f66c6a4c702990d4",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/bd53ca6e00712a8f0933514c5c5efbf1f5af1856/src/content/practices/ai-adoption-and-effective-use.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X13",
+    "path": "src/content/practices/ai-adoption-and-effective-use.md",
+    "commit": "abc1d0ad93156b7700f6930539f324185c5ef8f7",
+    "sha256": "3c089a6a68faf8be7bf2baba799ad8ddaf803bf5a409d5f041e7f4cc10ba5a2e",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/abc1d0ad93156b7700f6930539f324185c5ef8f7/src/content/practices/ai-adoption-and-effective-use.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X13",
+    "path": "src/content/practices/ai-adoption-and-effective-use.md",
+    "commit": "f2473a020c036b45687237e2c09f2d25b4d5853f",
+    "sha256": "cc99a47d32308baebae4fdc0852b737425339e1755f711b4666bd3b96bf960af",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/f2473a020c036b45687237e2c09f2d25b4d5853f/src/content/practices/ai-adoption-and-effective-use.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X13",
+    "path": "src/content/practices/ai-adoption-and-effective-use.md",
+    "commit": "938050a7d27757ed77ff6239500a50d3a0723a22",
+    "sha256": "4d5df31fa6e0a342b3dd9972b48b2e42a3a3d93601f6a4783167546b1099b8d1",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/938050a7d27757ed77ff6239500a50d3a0723a22/src/content/practices/ai-adoption-and-effective-use.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X13",
+    "path": "src/content/practices/ai-adoption-and-effective-use.md",
+    "commit": "206c89386ef1d46bf71eee4ad68d4b4d8e11de97",
+    "sha256": "cab12825b29606bd36d335785d6090d577b10dfccfc0e383839bded2c9df2bed",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/206c89386ef1d46bf71eee4ad68d4b4d8e11de97/src/content/practices/ai-adoption-and-effective-use.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X13",
+    "path": "src/content/practices/ai-adoption-and-effective-use.md",
+    "commit": "ae8d6b5be128f332ba6a7be4e158cde1f8a937d4",
+    "sha256": "6989911fb9a2e166ce94660ac1539934cd22de98ea911714c2e1616db642aad5",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/ae8d6b5be128f332ba6a7be4e158cde1f8a937d4/src/content/practices/ai-adoption-and-effective-use.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X13",
+    "path": "src/content/practices/ai-adoption-and-effective-use.md",
+    "commit": "5d3c701ca6dbff22fa27fc84527f0012267327ce",
+    "sha256": "3d0d641471c33db303010bf3843f18a52b127b5de6d9785f25b17f915f460bde",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/5d3c701ca6dbff22fa27fc84527f0012267327ce/src/content/practices/ai-adoption-and-effective-use.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X13",
+    "path": "src/content/practices/ai-adoption-and-effective-use.md",
+    "commit": "68dd024e245e5897fad7a682f792113e036c1f7d",
+    "sha256": "703755c075f935d120569d71a664d2b22cb64aa37d86b2a13f37670a6283d482",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/68dd024e245e5897fad7a682f792113e036c1f7d/src/content/practices/ai-adoption-and-effective-use.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X13",
+    "path": "src/content/practices/ai-adoption-and-effective-use.md",
+    "commit": "1c95425f8da84f67685bf2dc748a963344814d5d",
+    "sha256": "0547443ff4489b9c182bb3a3be597f9d12f1d57a998a262b37af4683d4ebf788",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/1c95425f8da84f67685bf2dc748a963344814d5d/src/content/practices/ai-adoption-and-effective-use.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X13",
+    "path": "src/content/practices/ai-adoption-and-effective-use.md",
+    "commit": "d64663d29949763fa6f77bb06a20b31ad30a8cc5",
+    "sha256": "9203425c493b9a22181bf3f78f54dfd3c09141736d52bafcfcc24b6e6d44b5f8",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/d64663d29949763fa6f77bb06a20b31ad30a8cc5/src/content/practices/ai-adoption-and-effective-use.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X13",
+    "path": "src/content/practices/ai-adoption-and-effective-use.md",
+    "commit": "33de22bbb3ec1b2a3db9e0e26f1670f4bdecb2fe",
+    "sha256": "57ccc8b4c2ba1e5fcfb09175c8bb178c5d4a1fe053456b97f5f6a64130d3791b",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/33de22bbb3ec1b2a3db9e0e26f1670f4bdecb2fe/src/content/practices/ai-adoption-and-effective-use.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X13",
+    "path": "src/content/practices/ai-adoption-and-effective-use.md",
+    "commit": "cc8ef239409de57de4abfe3996da5b7eb7140ed1",
+    "sha256": "f5e37ffa6ffcf2b8fd3fd1e6ee2c3321c25d2730b8d08445dc7e9afc21e807b9",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/cc8ef239409de57de4abfe3996da5b7eb7140ed1/src/content/practices/ai-adoption-and-effective-use.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X13",
+    "path": "src/content/practices/ai-adoption-and-effective-use.md",
+    "commit": "4956b8355946a311e4733cea863c583ada6422bd",
+    "sha256": "6cdce2436de0a63fc51926548408d89d55855a6668c52d72624d7899dbf6b2b8",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/4956b8355946a311e4733cea863c583ada6422bd/src/content/practices/ai-adoption-and-effective-use.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X13",
+    "path": "src/content/practices/ai-adoption-and-effective-use.md",
+    "commit": "0c5ea973052c012c59d5dd7cd70c26399cc31c49",
+    "sha256": "902d8bfd2ff977400ea387924f9135756ee4846dbf034c474e6a026c6c40cc8f",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/0c5ea973052c012c59d5dd7cd70c26399cc31c49/src/content/practices/ai-adoption-and-effective-use.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X13",
+    "path": "src/content/practices/ai-adoption-and-effective-use.md",
+    "commit": "5fcbb09450683bf5bf259949df238779a29ccc58",
+    "sha256": "d9710605202fd72693d4237e44a5343dd70c03fce233eda7fddba0f33ea922dd",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/5fcbb09450683bf5bf259949df238779a29ccc58/src/content/practices/ai-adoption-and-effective-use.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X13",
+    "path": "src/content/practices/ai-adoption-and-effective-use.md",
+    "commit": "ba6a865492a24ab2964e0093fd42036f3ccdc1b4",
+    "sha256": "7499b57fe83a8ee437714f459d5fecddbca18a3f8240117ede9214c0ebb231f4",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/ba6a865492a24ab2964e0093fd42036f3ccdc1b4/src/content/practices/ai-adoption-and-effective-use.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X14",
+    "path": "src/content/practices/ai-education-principles.md",
+    "commit": "f9321e6e006ebfd0f5aac5d30273b48b8f2e3816",
+    "sha256": "e3cd352aff4d8ff9e5b3d991297911d943a4c69660e7356810b91aa9d861334c",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/f9321e6e006ebfd0f5aac5d30273b48b8f2e3816/src/content/practices/ai-education-principles.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X14",
+    "path": "src/content/practices/ai-education-principles.md",
+    "commit": "2de4466445b7eea42ac45d66b14f9431e43719e5",
+    "sha256": "bee9b85df216e73c7d6925f3754862ab063c38b1308f20be0589e9630aac633a",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/2de4466445b7eea42ac45d66b14f9431e43719e5/src/content/practices/ai-education-principles.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X14",
+    "path": "src/content/practices/ai-education-principles.md",
+    "commit": "abc1d0ad93156b7700f6930539f324185c5ef8f7",
+    "sha256": "4f13b3f5250b082069a5f6aa1dbbaa5fb14bbd8b5edbb32b70303d97e0bfeb55",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/abc1d0ad93156b7700f6930539f324185c5ef8f7/src/content/practices/ai-education-principles.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X14",
+    "path": "src/content/practices/ai-education-principles.md",
+    "commit": "206c89386ef1d46bf71eee4ad68d4b4d8e11de97",
+    "sha256": "7cf0d34779d940d12ac6aec98029927b63e2bcc761f20671a645a7d4efebbaca",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/206c89386ef1d46bf71eee4ad68d4b4d8e11de97/src/content/practices/ai-education-principles.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X14",
+    "path": "src/content/practices/ai-education-principles.md",
+    "commit": "ec9efdea1da3c75ee53389a574ba09b541d3f344",
+    "sha256": "a4eb99c39911570ae9bc811abd373f46e39bd6a6604cc9e92b8ce87fae22cfce",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/ec9efdea1da3c75ee53389a574ba09b541d3f344/src/content/practices/ai-education-principles.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X14",
+    "path": "src/content/practices/ai-education-principles.md",
+    "commit": "68dd024e245e5897fad7a682f792113e036c1f7d",
+    "sha256": "a94ddcd33760ca30d2dc6b0e8eae7cc5285287e2589284b400146a25c59ce758",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/68dd024e245e5897fad7a682f792113e036c1f7d/src/content/practices/ai-education-principles.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X14",
+    "path": "src/content/practices/ai-education-principles.md",
+    "commit": "1c95425f8da84f67685bf2dc748a963344814d5d",
+    "sha256": "ac8bfecaf561e94223d8543ef3aa65dc50dd024b52d166698732764a37e5637b",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/1c95425f8da84f67685bf2dc748a963344814d5d/src/content/practices/ai-education-principles.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X14",
+    "path": "src/content/practices/ai-education-principles.md",
+    "commit": "d64663d29949763fa6f77bb06a20b31ad30a8cc5",
+    "sha256": "46495d040816aafe42b3f1895e9b8086bc31e383b2ff4319744348fa5f19f7cb",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/d64663d29949763fa6f77bb06a20b31ad30a8cc5/src/content/practices/ai-education-principles.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X14",
+    "path": "src/content/practices/ai-education-principles.md",
+    "commit": "33de22bbb3ec1b2a3db9e0e26f1670f4bdecb2fe",
+    "sha256": "fa08767b4a858cb5795518715b34ddb29ac30e533d32ed305fe8e26ab4a68717",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/33de22bbb3ec1b2a3db9e0e26f1670f4bdecb2fe/src/content/practices/ai-education-principles.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X14",
+    "path": "src/content/practices/ai-education-principles.md",
+    "commit": "cc8ef239409de57de4abfe3996da5b7eb7140ed1",
+    "sha256": "2320b2580e922b2a1b5063cbff4a79e3d14e07192d24d172de3dc52241412f16",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/cc8ef239409de57de4abfe3996da5b7eb7140ed1/src/content/practices/ai-education-principles.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X14",
+    "path": "src/content/practices/ai-education-principles.md",
+    "commit": "0c5ea973052c012c59d5dd7cd70c26399cc31c49",
+    "sha256": "319bc4628551e7b3ef072bc113c783ce08583f432c072defc56835875a94d0c8",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/0c5ea973052c012c59d5dd7cd70c26399cc31c49/src/content/practices/ai-education-principles.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X14",
+    "path": "src/content/practices/ai-education-principles.md",
+    "commit": "5fcbb09450683bf5bf259949df238779a29ccc58",
+    "sha256": "a829dfa4d0ae9a8d5e0fcbf83d439292a40ffafdbd7ff6ba3f0ef0c8fd4e80ac",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/5fcbb09450683bf5bf259949df238779a29ccc58/src/content/practices/ai-education-principles.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X14",
+    "path": "src/content/practices/ai-education-principles.md",
+    "commit": "ba6a865492a24ab2964e0093fd42036f3ccdc1b4",
+    "sha256": "face6cc292d4b17f5c785db57958fe4c9349f62c4769494f8a1f5bc37905ef39",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/ba6a865492a24ab2964e0093fd42036f3ccdc1b4/src/content/practices/ai-education-principles.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X15",
+    "path": "src/content/practices/ai-generation-and-work-completion.md",
+    "commit": "d58c2bf743c4919eda8a9002d8b0dd2897ebbee4",
+    "sha256": "e93d0d9127176f8b05af26dc0fc890878ea75d3fe377dad0571a5b37827b8e6e",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/d58c2bf743c4919eda8a9002d8b0dd2897ebbee4/src/content/practices/ai-generation-and-work-completion.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X16",
+    "path": "src/content/practices/education-and-capability.md",
+    "commit": "66073b7037c42df37c8d4ce6eb3c91444066661d",
+    "sha256": "1d0f24e6a5e35038ec06460f59d64925fbab928cefcba10b2015097a76f389f0",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/66073b7037c42df37c8d4ce6eb3c91444066661d/src/content/practices/education-and-capability.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X16",
+    "path": "src/content/practices/education-and-capability.md",
+    "commit": "c8a3aa796006169bfac700e829d0426e857ee914",
+    "sha256": "61c7ec646bb75037e0a1340e85d34211c3455cd517ca03165e19554cb85c1704",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/c8a3aa796006169bfac700e829d0426e857ee914/src/content/practices/education-and-capability.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X16",
+    "path": "src/content/practices/education-and-capability.md",
+    "commit": "4a8db9b9727b1a744ccbb97e8cfbba2b7623400a",
+    "sha256": "e4eddbf1c59e5ab5b5c8af45531535c2e88b5f949d17428f738bd0a090accfb9",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/4a8db9b9727b1a744ccbb97e8cfbba2b7623400a/src/content/practices/education-and-capability.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X16",
+    "path": "src/content/practices/education-and-capability.md",
+    "commit": "d41d64d6200034329905cce907b3bea59ef142e2",
+    "sha256": "9e246f2af10a4796be1b206bed414a747005c0f016bea42b1038cfcae889e5be",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/d41d64d6200034329905cce907b3bea59ef142e2/src/content/practices/education-and-capability.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X16",
+    "path": "src/content/practices/education-and-capability.md",
+    "commit": "96e44f7ffa33a9e20da0479301a08d4ed742b5df",
+    "sha256": "828080b20158516106e5fb6438087e86637a474370f40ece724ba1681cfc208b",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/96e44f7ffa33a9e20da0479301a08d4ed742b5df/src/content/practices/education-and-capability.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X16",
+    "path": "src/content/practices/education-and-capability.md",
+    "commit": "2de4466445b7eea42ac45d66b14f9431e43719e5",
+    "sha256": "10ca005169f32c6e8830d20f59318180047e46b1aed897b91463afc928f01176",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/2de4466445b7eea42ac45d66b14f9431e43719e5/src/content/practices/education-and-capability.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X16",
+    "path": "src/content/practices/education-and-capability.md",
+    "commit": "e75ab5d4e88d0f512baed7f0086b9336639ca6f8",
+    "sha256": "2289c4d35fccc3b47d5e52d114a92e0dfd04d04e83011a5f29fcbda95faa6970",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/e75ab5d4e88d0f512baed7f0086b9336639ca6f8/src/content/practices/education-and-capability.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X16",
+    "path": "src/content/practices/education-and-capability.md",
+    "commit": "f2473a020c036b45687237e2c09f2d25b4d5853f",
+    "sha256": "0816c6f896d8a0b677409d6acb5186bf3768c329eb91b331ea18b722f7152d6a",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/f2473a020c036b45687237e2c09f2d25b4d5853f/src/content/practices/education-and-capability.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X16",
+    "path": "src/content/practices/education-and-capability.md",
+    "commit": "938050a7d27757ed77ff6239500a50d3a0723a22",
+    "sha256": "dd17fda4f211d5fcc36078d199c549072afc15e57ba85971309ceb857e72ab83",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/938050a7d27757ed77ff6239500a50d3a0723a22/src/content/practices/education-and-capability.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X16",
+    "path": "src/content/practices/education-and-capability.md",
+    "commit": "206c89386ef1d46bf71eee4ad68d4b4d8e11de97",
+    "sha256": "60c596920da468616a16fcf374fd87bf968f12ed2f75525dcdfe39ef3ef2b0f7",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/206c89386ef1d46bf71eee4ad68d4b4d8e11de97/src/content/practices/education-and-capability.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X16",
+    "path": "src/content/practices/education-and-capability.md",
+    "commit": "ae8d6b5be128f332ba6a7be4e158cde1f8a937d4",
+    "sha256": "76592e0dd1aab7cb4ce6b0f486441b943fb221ca53e5884112645b42cead1885",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/ae8d6b5be128f332ba6a7be4e158cde1f8a937d4/src/content/practices/education-and-capability.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X16",
+    "path": "src/content/practices/education-and-capability.md",
+    "commit": "68dd024e245e5897fad7a682f792113e036c1f7d",
+    "sha256": "2edbf7994fffc9d2415bded58d3fe37067a6f5b0240d360c3330a56a9adc42d2",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/68dd024e245e5897fad7a682f792113e036c1f7d/src/content/practices/education-and-capability.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X16",
+    "path": "src/content/practices/education-and-capability.md",
+    "commit": "1c95425f8da84f67685bf2dc748a963344814d5d",
+    "sha256": "67db498df4c92e83f1a8c30cf5a7a0f360bb92d12b711d5dfb9a7e11a71dae3c",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/1c95425f8da84f67685bf2dc748a963344814d5d/src/content/practices/education-and-capability.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X16",
+    "path": "src/content/practices/education-and-capability.md",
+    "commit": "d64663d29949763fa6f77bb06a20b31ad30a8cc5",
+    "sha256": "d98112acc2eb558e4fe795241fe5eab8fca3939fc2ad1a12ea451dcb632ffd7b",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/d64663d29949763fa6f77bb06a20b31ad30a8cc5/src/content/practices/education-and-capability.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X16",
+    "path": "src/content/practices/education-and-capability.md",
+    "commit": "33de22bbb3ec1b2a3db9e0e26f1670f4bdecb2fe",
+    "sha256": "bf6fbc81d0134e7a3c6d6ae442aacde3f3e57147256c82738c0484b704272189",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/33de22bbb3ec1b2a3db9e0e26f1670f4bdecb2fe/src/content/practices/education-and-capability.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X16",
+    "path": "src/content/practices/education-and-capability.md",
+    "commit": "cc8ef239409de57de4abfe3996da5b7eb7140ed1",
+    "sha256": "01ef7bf46febe0862694591df98fcdeac3c05db445739ba713cc2b895791ec25",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/cc8ef239409de57de4abfe3996da5b7eb7140ed1/src/content/practices/education-and-capability.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X16",
+    "path": "src/content/practices/education-and-capability.md",
+    "commit": "a228e39c32daab5b4f4992109d7140f00bc922d8",
+    "sha256": "35846d06c35a7e34b1b2e8f3f0cbf0f375dfdd6128805e873a660ec6bbede0e5",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/a228e39c32daab5b4f4992109d7140f00bc922d8/src/content/practices/education-and-capability.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X16",
+    "path": "src/content/practices/education-and-capability.md",
+    "commit": "4956b8355946a311e4733cea863c583ada6422bd",
+    "sha256": "9cd9379a8709c27e7fa169ca105cc467363431758f05ad6eb179e33a32cc6027",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/4956b8355946a311e4733cea863c583ada6422bd/src/content/practices/education-and-capability.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X17",
+    "path": "src/content/practices/transferring-ai-practices.md",
+    "commit": "f9321e6e006ebfd0f5aac5d30273b48b8f2e3816",
+    "sha256": "2b527f110bd52a57e9bc711d8228e3d6e3ed1862afae24a62dacb8bccd8f9199",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/f9321e6e006ebfd0f5aac5d30273b48b8f2e3816/src/content/practices/transferring-ai-practices.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X17",
+    "path": "src/content/practices/transferring-ai-practices.md",
+    "commit": "2de4466445b7eea42ac45d66b14f9431e43719e5",
+    "sha256": "1be792f03934725757a7eba61a85d7a68d4a0acab49cdbfaf12efbc7a24132c9",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/2de4466445b7eea42ac45d66b14f9431e43719e5/src/content/practices/transferring-ai-practices.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X17",
+    "path": "src/content/practices/transferring-ai-practices.md",
+    "commit": "abc1d0ad93156b7700f6930539f324185c5ef8f7",
+    "sha256": "a0845fa7a585453348803dc01a5401b25d7db86608614e2454091a80234f0d53",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/abc1d0ad93156b7700f6930539f324185c5ef8f7/src/content/practices/transferring-ai-practices.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X17",
+    "path": "src/content/practices/transferring-ai-practices.md",
+    "commit": "f2473a020c036b45687237e2c09f2d25b4d5853f",
+    "sha256": "3cdca6a0e4f27bed610eab479ec775776ccc15f86165763e0e8e9b9c319adeff",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/f2473a020c036b45687237e2c09f2d25b4d5853f/src/content/practices/transferring-ai-practices.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X17",
+    "path": "src/content/practices/transferring-ai-practices.md",
+    "commit": "949c39c7f18e98edced37bf069b36de1ea7b6c55",
+    "sha256": "f093956f73c64e8700453468914b71904033026cb228c8062cad462459801647",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/949c39c7f18e98edced37bf069b36de1ea7b6c55/src/content/practices/transferring-ai-practices.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X17",
+    "path": "src/content/practices/transferring-ai-practices.md",
+    "commit": "206c89386ef1d46bf71eee4ad68d4b4d8e11de97",
+    "sha256": "cedde68db87227ad8a9201eca0a32e14790746b464e1b99ad6ec4ef2b883a11d",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/206c89386ef1d46bf71eee4ad68d4b4d8e11de97/src/content/practices/transferring-ai-practices.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X17",
+    "path": "src/content/practices/transferring-ai-practices.md",
+    "commit": "9491e2b62b5882f8b25dc809b53a8c93711d8d1f",
+    "sha256": "95f221cc583c76fb14e9ad414b1a8870974ae886987315e927bfca8bd3d36563",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/9491e2b62b5882f8b25dc809b53a8c93711d8d1f/src/content/practices/transferring-ai-practices.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X17",
+    "path": "src/content/practices/transferring-ai-practices.md",
+    "commit": "937125c8100e29fc156e56bf25f3740b22017c2c",
+    "sha256": "a1bee1e0a6232ced44007cb3f738c2151adc229b0199d82fee4fe21eba6c80dc",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/937125c8100e29fc156e56bf25f3740b22017c2c/src/content/practices/transferring-ai-practices.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X17",
+    "path": "src/content/practices/transferring-ai-practices.md",
+    "commit": "68dd024e245e5897fad7a682f792113e036c1f7d",
+    "sha256": "4092493c1673424aa68b310fb9fbeda4f1c6aff45de902d56ed10db3cba0fe06",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/68dd024e245e5897fad7a682f792113e036c1f7d/src/content/practices/transferring-ai-practices.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X17",
+    "path": "src/content/practices/transferring-ai-practices.md",
+    "commit": "1c95425f8da84f67685bf2dc748a963344814d5d",
+    "sha256": "868fbe0630aa661ea0ad4bb01de5c607dfbbe5fe463744e1fa8c2d76a20c56d5",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/1c95425f8da84f67685bf2dc748a963344814d5d/src/content/practices/transferring-ai-practices.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X17",
+    "path": "src/content/practices/transferring-ai-practices.md",
+    "commit": "d64663d29949763fa6f77bb06a20b31ad30a8cc5",
+    "sha256": "4417fd87bf724ea2f6c8aa35fba30619b0796114c20a080bc3ac28cabe52375c",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/d64663d29949763fa6f77bb06a20b31ad30a8cc5/src/content/practices/transferring-ai-practices.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X17",
+    "path": "src/content/practices/transferring-ai-practices.md",
+    "commit": "33de22bbb3ec1b2a3db9e0e26f1670f4bdecb2fe",
+    "sha256": "f2872994e9ce8a3aae5c26f8b40cfa07cb01e69f8c864dab833cd60b2dc8ff17",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/33de22bbb3ec1b2a3db9e0e26f1670f4bdecb2fe/src/content/practices/transferring-ai-practices.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X17",
+    "path": "src/content/practices/transferring-ai-practices.md",
+    "commit": "cc8ef239409de57de4abfe3996da5b7eb7140ed1",
+    "sha256": "1c1b298562047fa3bedfb7e4eaab99120596b97cafcb9fef7c8c0482edcdd5e8",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/cc8ef239409de57de4abfe3996da5b7eb7140ed1/src/content/practices/transferring-ai-practices.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X17",
+    "path": "src/content/practices/transferring-ai-practices.md",
+    "commit": "4956b8355946a311e4733cea863c583ada6422bd",
+    "sha256": "a05a7c9c95f5da4d43d9ace4fcc5a61db558d8736c8e6b0a727e52b266dcd4e6",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/4956b8355946a311e4733cea863c583ada6422bd/src/content/practices/transferring-ai-practices.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X17",
+    "path": "src/content/practices/transferring-ai-practices.md",
+    "commit": "0c5ea973052c012c59d5dd7cd70c26399cc31c49",
+    "sha256": "e28a8d70da8416ecae60ab589e734924379b78f3759870880087f0cdaaeae25c",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/0c5ea973052c012c59d5dd7cd70c26399cc31c49/src/content/practices/transferring-ai-practices.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X17",
+    "path": "src/content/practices/transferring-ai-practices.md",
+    "commit": "5fcbb09450683bf5bf259949df238779a29ccc58",
+    "sha256": "b4ba95c453347d971c022a636e671d30b8ecea4d7b70b8d6a612c453b6fb5f9e",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/5fcbb09450683bf5bf259949df238779a29ccc58/src/content/practices/transferring-ai-practices.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X17",
+    "path": "src/content/practices/transferring-ai-practices.md",
+    "commit": "ba6a865492a24ab2964e0093fd42036f3ccdc1b4",
+    "sha256": "28708fd05c61cb610f8f907cfb092f1453037cf6a70183a263077701955891fc",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/ba6a865492a24ab2964e0093fd42036f3ccdc1b4/src/content/practices/transferring-ai-practices.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X18",
+    "path": "src/content/practices/transferring-practices.md",
+    "commit": "b173fadd13cd1809f80f6adb7809625a966c14af",
+    "sha256": "550baa9a6e65a24fdf997289a490f4027d1fdbc02ff6f5be1f9808b506bcb820",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/b173fadd13cd1809f80f6adb7809625a966c14af/src/content/practices/transferring-practices.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X18",
+    "path": "src/content/practices/transferring-practices.md",
+    "commit": "96e44f7ffa33a9e20da0479301a08d4ed742b5df",
+    "sha256": "13eca3083a4c577013f804e619b656e9a7ed97243611e8b2c5adec0c2fa00294",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/96e44f7ffa33a9e20da0479301a08d4ed742b5df/src/content/practices/transferring-practices.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X18",
+    "path": "src/content/practices/transferring-practices.md",
+    "commit": "2de4466445b7eea42ac45d66b14f9431e43719e5",
+    "sha256": "714b00ce9bedcaa106b7182bf4cf17dbceb36c777ff067977809ff6f9bd06590",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/2de4466445b7eea42ac45d66b14f9431e43719e5/src/content/practices/transferring-practices.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X18",
+    "path": "src/content/practices/transferring-practices.md",
+    "commit": "f2473a020c036b45687237e2c09f2d25b4d5853f",
+    "sha256": "c70bc9c6d8695ad772aad6252ae63aaf7926bf2a8aba3bbaabde81f74117ca86",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/f2473a020c036b45687237e2c09f2d25b4d5853f/src/content/practices/transferring-practices.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X18",
+    "path": "src/content/practices/transferring-practices.md",
+    "commit": "206c89386ef1d46bf71eee4ad68d4b4d8e11de97",
+    "sha256": "d0350c067bfb7b9afc831a01f581e7fc0c71c9246ef629b423f6acd45bfe3364",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/206c89386ef1d46bf71eee4ad68d4b4d8e11de97/src/content/practices/transferring-practices.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X18",
+    "path": "src/content/practices/transferring-practices.md",
+    "commit": "ae8d6b5be128f332ba6a7be4e158cde1f8a937d4",
+    "sha256": "b8a589a9dd41624333d16760a19346502f1ec7975b4c3fdfe384f5443e35e6a8",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/ae8d6b5be128f332ba6a7be4e158cde1f8a937d4/src/content/practices/transferring-practices.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X18",
+    "path": "src/content/practices/transferring-practices.md",
+    "commit": "68dd024e245e5897fad7a682f792113e036c1f7d",
+    "sha256": "69abd94f9ac24e7ad1207d7cb38da861289713338db368120999a860cf1255e6",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/68dd024e245e5897fad7a682f792113e036c1f7d/src/content/practices/transferring-practices.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X18",
+    "path": "src/content/practices/transferring-practices.md",
+    "commit": "1c95425f8da84f67685bf2dc748a963344814d5d",
+    "sha256": "0695f8e0fc422d017e8234e3fd1393dd8c7e8414da17546c4c4b6a12792442b0",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/1c95425f8da84f67685bf2dc748a963344814d5d/src/content/practices/transferring-practices.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X18",
+    "path": "src/content/practices/transferring-practices.md",
+    "commit": "d64663d29949763fa6f77bb06a20b31ad30a8cc5",
+    "sha256": "2defc14926ac1ddef667c0d9786b45f6b2266fa53fad861424407ffbbbc26aa5",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/d64663d29949763fa6f77bb06a20b31ad30a8cc5/src/content/practices/transferring-practices.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X18",
+    "path": "src/content/practices/transferring-practices.md",
+    "commit": "33de22bbb3ec1b2a3db9e0e26f1670f4bdecb2fe",
+    "sha256": "322fca5aabfce88d4c9c153ea4605187e01ee704691dbbdb2d35b4231fdfa108",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/33de22bbb3ec1b2a3db9e0e26f1670f4bdecb2fe/src/content/practices/transferring-practices.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X18",
+    "path": "src/content/practices/transferring-practices.md",
+    "commit": "cc8ef239409de57de4abfe3996da5b7eb7140ed1",
+    "sha256": "b07b5cf6e6f3edc7ebb516217716c75bb0688c6fe46c79fd98158acd54ca81a1",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/cc8ef239409de57de4abfe3996da5b7eb7140ed1/src/content/practices/transferring-practices.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X18",
+    "path": "src/content/practices/transferring-practices.md",
+    "commit": "4956b8355946a311e4733cea863c583ada6422bd",
+    "sha256": "aa1e32c73262cacf0e968df75529818a0a396b4a328d2cf28e711275edcc5d4d",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/4956b8355946a311e4733cea863c583ada6422bd/src/content/practices/transferring-practices.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X19",
+    "path": "src/content/software-engineering/ai-design-assistance.md",
+    "commit": "6e02ea1647d37cbbce25163d30130ecd18c5bc23",
+    "sha256": "06e6a7aefa554c5e71d3f592e758e7a992a34befc4b9aa6083a496932ccac2ea",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/6e02ea1647d37cbbce25163d30130ecd18c5bc23/src/content/software-engineering/ai-design-assistance.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X19",
+    "path": "src/content/software-engineering/ai-design-assistance.md",
+    "commit": "f1784922f1a711d4ae1071cd3599e8667f17f51f",
+    "sha256": "31112ee9030adc8a392051188c86d39a428f7c56065269fb50f1454220093605",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/f1784922f1a711d4ae1071cd3599e8667f17f51f/src/content/software-engineering/ai-design-assistance.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X19",
+    "path": "src/content/software-engineering/ai-design-assistance.md",
+    "commit": "abc1d0ad93156b7700f6930539f324185c5ef8f7",
+    "sha256": "8fcfb41ce839e17ceed7e447913a5a31d6673c0e469d1d1a37191044d68f500a",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/abc1d0ad93156b7700f6930539f324185c5ef8f7/src/content/software-engineering/ai-design-assistance.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X19",
+    "path": "src/content/software-engineering/ai-design-assistance.md",
+    "commit": "937125c8100e29fc156e56bf25f3740b22017c2c",
+    "sha256": "2bc4b3b5f417de439c0efb3a5dc342bc222e8571062e4970c3f4a5a62160d011",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/937125c8100e29fc156e56bf25f3740b22017c2c/src/content/software-engineering/ai-design-assistance.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X19",
+    "path": "src/content/software-engineering/ai-design-assistance.md",
+    "commit": "1c95425f8da84f67685bf2dc748a963344814d5d",
+    "sha256": "15cf24f7204598f8d15312804502aa33e3f2e6bd03f0912e2125b3c19b2a3d7f",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/1c95425f8da84f67685bf2dc748a963344814d5d/src/content/software-engineering/ai-design-assistance.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X19",
+    "path": "src/content/software-engineering/ai-design-assistance.md",
+    "commit": "d64663d29949763fa6f77bb06a20b31ad30a8cc5",
+    "sha256": "cf33b806f53cf324461c6af497fb3745eb53fadf7a3081154b069bccd177a831",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/d64663d29949763fa6f77bb06a20b31ad30a8cc5/src/content/software-engineering/ai-design-assistance.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X19",
+    "path": "src/content/software-engineering/ai-design-assistance.md",
+    "commit": "0c5ea973052c012c59d5dd7cd70c26399cc31c49",
+    "sha256": "dfb0f3196ad889be3beeaa8ed8edd4f084ec52eb5e2b1d43e18f2a7a9122e4c5",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/0c5ea973052c012c59d5dd7cd70c26399cc31c49/src/content/software-engineering/ai-design-assistance.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X19",
+    "path": "src/content/software-engineering/ai-design-assistance.md",
+    "commit": "5fcbb09450683bf5bf259949df238779a29ccc58",
+    "sha256": "304c3e0fc1d664d63a7e4ef775ea011494bd33b7267220733fc0ef128bf05e67",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/5fcbb09450683bf5bf259949df238779a29ccc58/src/content/software-engineering/ai-design-assistance.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X19",
+    "path": "src/content/software-engineering/ai-design-assistance.md",
+    "commit": "ba6a865492a24ab2964e0093fd42036f3ccdc1b4",
+    "sha256": "e31a35da257fceb4bcbedc639a575520851028c848dee64d8d8ebe3149b9f166",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/ba6a865492a24ab2964e0093fd42036f3ccdc1b4/src/content/software-engineering/ai-design-assistance.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X20",
+    "path": "src/content/software-engineering/ai-driven-development.md",
+    "commit": "f9321e6e006ebfd0f5aac5d30273b48b8f2e3816",
+    "sha256": "e0d1adeb9e42d1c31ae3c50a455cd91546ef4338e99a55a2a06c11982c2e1bf9",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/f9321e6e006ebfd0f5aac5d30273b48b8f2e3816/src/content/software-engineering/ai-driven-development.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X20",
+    "path": "src/content/software-engineering/ai-driven-development.md",
+    "commit": "6e02ea1647d37cbbce25163d30130ecd18c5bc23",
+    "sha256": "bb0916500449e7bc1e38e3b342bd7ae3e606386ac867ad0ca547a982f6f0a921",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/6e02ea1647d37cbbce25163d30130ecd18c5bc23/src/content/software-engineering/ai-driven-development.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X20",
+    "path": "src/content/software-engineering/ai-driven-development.md",
+    "commit": "5d48cad1b103b4b8a632d556b3b37c8e40feb82a",
+    "sha256": "a6f1f26926d3688cc08aef86f15a8571804d588c3fe9431ca21c78865467b07d",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/5d48cad1b103b4b8a632d556b3b37c8e40feb82a/src/content/software-engineering/ai-driven-development.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X20",
+    "path": "src/content/software-engineering/ai-driven-development.md",
+    "commit": "4663cf80e2bef48e6e28c072b34ec009c44774d2",
+    "sha256": "419bcb3ae55c313d9da3517a385be9b51074417538d6ed9b1b9426963a2b7ee7",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/4663cf80e2bef48e6e28c072b34ec009c44774d2/src/content/software-engineering/ai-driven-development.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X20",
+    "path": "src/content/software-engineering/ai-driven-development.md",
+    "commit": "abc1d0ad93156b7700f6930539f324185c5ef8f7",
+    "sha256": "556b3d9f6a8c9d7ef4ac1122a1afb9e53adf4965173810ebfb319feccd419b81",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/abc1d0ad93156b7700f6930539f324185c5ef8f7/src/content/software-engineering/ai-driven-development.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X20",
+    "path": "src/content/software-engineering/ai-driven-development.md",
+    "commit": "efa2a8262251ccf0d5caa2ddae3d51a69282c33e",
+    "sha256": "f3a9b8d18f752f9f57425b7ef2274314e43f04ae8234ed60cd33ab59334e59a3",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/efa2a8262251ccf0d5caa2ddae3d51a69282c33e/src/content/software-engineering/ai-driven-development.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X20",
+    "path": "src/content/software-engineering/ai-driven-development.md",
+    "commit": "6250bb8611562aa2972f7dec185ef0b797bea17a",
+    "sha256": "97e4f4a66f4efb1ba8aeb0fe438c00656c54e7a4a600edf64c7dba273d844c04",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/6250bb8611562aa2972f7dec185ef0b797bea17a/src/content/software-engineering/ai-driven-development.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X20",
+    "path": "src/content/software-engineering/ai-driven-development.md",
+    "commit": "1c95425f8da84f67685bf2dc748a963344814d5d",
+    "sha256": "084f016ae08c4bda81c21b591072cd1a1e6ff6fc3d1cd2f891d8298617b272d6",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/1c95425f8da84f67685bf2dc748a963344814d5d/src/content/software-engineering/ai-driven-development.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X20",
+    "path": "src/content/software-engineering/ai-driven-development.md",
+    "commit": "d64663d29949763fa6f77bb06a20b31ad30a8cc5",
+    "sha256": "5774321e728058153943dec9e1e6bb0a6441974b18bcbf4e047c4799f3b56dc8",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/d64663d29949763fa6f77bb06a20b31ad30a8cc5/src/content/software-engineering/ai-driven-development.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X20",
+    "path": "src/content/software-engineering/ai-driven-development.md",
+    "commit": "4956b8355946a311e4733cea863c583ada6422bd",
+    "sha256": "e62b9c365975cfd0067b363dc753a057a4a7b558cf85483d662b7854246593e6",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/4956b8355946a311e4733cea863c583ada6422bd/src/content/software-engineering/ai-driven-development.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X20",
+    "path": "src/content/software-engineering/ai-driven-development.md",
+    "commit": "0c5ea973052c012c59d5dd7cd70c26399cc31c49",
+    "sha256": "50d8f3ce6f85e662b8898ae7e08599532a2e8810b0a84f15ebec502f0857cd78",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/0c5ea973052c012c59d5dd7cd70c26399cc31c49/src/content/software-engineering/ai-driven-development.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X20",
+    "path": "src/content/software-engineering/ai-driven-development.md",
+    "commit": "5fcbb09450683bf5bf259949df238779a29ccc58",
+    "sha256": "fdb0ceff0df53e216f9ecd2eb229b8713c2665876e483d67512c264b560c0dba",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/5fcbb09450683bf5bf259949df238779a29ccc58/src/content/software-engineering/ai-driven-development.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X20",
+    "path": "src/content/software-engineering/ai-driven-development.md",
+    "commit": "ba6a865492a24ab2964e0093fd42036f3ccdc1b4",
+    "sha256": "cae868aef6e0e19284a100417db6e71ffc472b2faecbdc659318fe88d12e688a",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/ba6a865492a24ab2964e0093fd42036f3ccdc1b4/src/content/software-engineering/ai-driven-development.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X21",
+    "path": "src/content/software-engineering/code-generation-and-work-design.md",
+    "commit": "f47fabfb566f2d8db903d58a01aee70e513c1de1",
+    "sha256": "cb522b9e9e19daf59a0829f4134f22f0252a65b9609d7fc81652fdf7705459c4",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/f47fabfb566f2d8db903d58a01aee70e513c1de1/src/content/software-engineering/code-generation-and-work-design.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X21",
+    "path": "src/content/software-engineering/code-generation-and-work-design.md",
+    "commit": "f9321e6e006ebfd0f5aac5d30273b48b8f2e3816",
+    "sha256": "d9da0c8ff9d361a3579cbbdabad7cb3119dd4ceff55b8315915bd3cf7049a103",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/f9321e6e006ebfd0f5aac5d30273b48b8f2e3816/src/content/software-engineering/code-generation-and-work-design.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X21",
+    "path": "src/content/software-engineering/code-generation-and-work-design.md",
+    "commit": "1edf11fbaa1962cb3e1b6181cab9eaa0a3d15246",
+    "sha256": "65f9b13591e4322cac752ddf797a47d5a546db478612c04065185a485ac49ed5",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/1edf11fbaa1962cb3e1b6181cab9eaa0a3d15246/src/content/software-engineering/code-generation-and-work-design.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X21",
+    "path": "src/content/software-engineering/code-generation-and-work-design.md",
+    "commit": "f1784922f1a711d4ae1071cd3599e8667f17f51f",
+    "sha256": "cd16661fc3c1d7e475391515f2adf862788435d16094f088366df67872d04050",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/f1784922f1a711d4ae1071cd3599e8667f17f51f/src/content/software-engineering/code-generation-and-work-design.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X21",
+    "path": "src/content/software-engineering/code-generation-and-work-design.md",
+    "commit": "a310744df289dc94422c4792620c43b64cba8c7e",
+    "sha256": "a4f32af0fb3a9856a809214a9913ef766add8c675cde5d28494d2039c2f11fdf",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/a310744df289dc94422c4792620c43b64cba8c7e/src/content/software-engineering/code-generation-and-work-design.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X21",
+    "path": "src/content/software-engineering/code-generation-and-work-design.md",
+    "commit": "abc1d0ad93156b7700f6930539f324185c5ef8f7",
+    "sha256": "8f5d6de499be45627877a11a70088c931f1484d6440e12bea13a3b4a85b064ed",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/abc1d0ad93156b7700f6930539f324185c5ef8f7/src/content/software-engineering/code-generation-and-work-design.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X21",
+    "path": "src/content/software-engineering/code-generation-and-work-design.md",
+    "commit": "206c89386ef1d46bf71eee4ad68d4b4d8e11de97",
+    "sha256": "d4d9783acce2d2ef73d05249005683202f6a2584e6ccc1b333a9ae0eb143b7de",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/206c89386ef1d46bf71eee4ad68d4b4d8e11de97/src/content/software-engineering/code-generation-and-work-design.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X21",
+    "path": "src/content/software-engineering/code-generation-and-work-design.md",
+    "commit": "68dd024e245e5897fad7a682f792113e036c1f7d",
+    "sha256": "a6defc9748d59a3382eca9544e43f8f6d2ef5f5a3cce0cf9be8ec7d12e9bb107",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/68dd024e245e5897fad7a682f792113e036c1f7d/src/content/software-engineering/code-generation-and-work-design.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X21",
+    "path": "src/content/software-engineering/code-generation-and-work-design.md",
+    "commit": "1c95425f8da84f67685bf2dc748a963344814d5d",
+    "sha256": "8f3e5cad20aa54ab6dcbe3d1cf1fee47caa62c83cbde3bb518889c773c538f33",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/1c95425f8da84f67685bf2dc748a963344814d5d/src/content/software-engineering/code-generation-and-work-design.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X21",
+    "path": "src/content/software-engineering/code-generation-and-work-design.md",
+    "commit": "d64663d29949763fa6f77bb06a20b31ad30a8cc5",
+    "sha256": "cc612bc0e21ec9539d9cd7e61ed7f2c9496d22a91e4b4f3bbd36cb980f73a53f",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/d64663d29949763fa6f77bb06a20b31ad30a8cc5/src/content/software-engineering/code-generation-and-work-design.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X21",
+    "path": "src/content/software-engineering/code-generation-and-work-design.md",
+    "commit": "33de22bbb3ec1b2a3db9e0e26f1670f4bdecb2fe",
+    "sha256": "b8e3ea6a47307303582301808f98bb4e4284f2b574744e06467e9bf92ff92db6",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/33de22bbb3ec1b2a3db9e0e26f1670f4bdecb2fe/src/content/software-engineering/code-generation-and-work-design.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X21",
+    "path": "src/content/software-engineering/code-generation-and-work-design.md",
+    "commit": "cc8ef239409de57de4abfe3996da5b7eb7140ed1",
+    "sha256": "e00101762827c6129eb6960458fb468ef4ab65a0485080e2a4e591a4c99afcd4",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/cc8ef239409de57de4abfe3996da5b7eb7140ed1/src/content/software-engineering/code-generation-and-work-design.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X21",
+    "path": "src/content/software-engineering/code-generation-and-work-design.md",
+    "commit": "0c5ea973052c012c59d5dd7cd70c26399cc31c49",
+    "sha256": "8c7b85aecca3ed3609b5f137d1880080718d143994e88d8b35ee2652e0a9b43f",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/0c5ea973052c012c59d5dd7cd70c26399cc31c49/src/content/software-engineering/code-generation-and-work-design.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X21",
+    "path": "src/content/software-engineering/code-generation-and-work-design.md",
+    "commit": "5fcbb09450683bf5bf259949df238779a29ccc58",
+    "sha256": "5aa954f772a193c79cb1115f3067da2dc07c7053dd7545109a9cead91488b679",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/5fcbb09450683bf5bf259949df238779a29ccc58/src/content/software-engineering/code-generation-and-work-design.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X21",
+    "path": "src/content/software-engineering/code-generation-and-work-design.md",
+    "commit": "ba6a865492a24ab2964e0093fd42036f3ccdc1b4",
+    "sha256": "ca8286377041088f7e1c699678807d114e03ca04eefcc66c7538260f84862fd1",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/ba6a865492a24ab2964e0093fd42036f3ccdc1b4/src/content/software-engineering/code-generation-and-work-design.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X22",
+    "path": "src/content/software-engineering/code-generation-boundaries.md",
+    "commit": "96e44f7ffa33a9e20da0479301a08d4ed742b5df",
+    "sha256": "53ab784a830eafa7e6ebdbc42d7bd350a9f648e6082bcefe61dbc49344a2104e",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/96e44f7ffa33a9e20da0479301a08d4ed742b5df/src/content/software-engineering/code-generation-boundaries.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X22",
+    "path": "src/content/software-engineering/code-generation-boundaries.md",
+    "commit": "1edf11fbaa1962cb3e1b6181cab9eaa0a3d15246",
+    "sha256": "bdf3945b57c85d28a6d8749be5c6d8f1d6f5c48ef5d608d8d26fafe0ff3feb21",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/1edf11fbaa1962cb3e1b6181cab9eaa0a3d15246/src/content/software-engineering/code-generation-boundaries.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X22",
+    "path": "src/content/software-engineering/code-generation-boundaries.md",
+    "commit": "b9aae52f8747b4ffa7e9a863b5b02d5bacb533d8",
+    "sha256": "09f6f2e40b9debcfaeadaa22c350fa7612e4d1e1cf9d607dae7ca8fb5e9fa4ff",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/b9aae52f8747b4ffa7e9a863b5b02d5bacb533d8/src/content/software-engineering/code-generation-boundaries.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X22",
+    "path": "src/content/software-engineering/code-generation-boundaries.md",
+    "commit": "f2473a020c036b45687237e2c09f2d25b4d5853f",
+    "sha256": "9c4335adec815ae090caff56714775ff4a38eab67d377f8a69bd5e058a3bf207",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/f2473a020c036b45687237e2c09f2d25b4d5853f/src/content/software-engineering/code-generation-boundaries.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X22",
+    "path": "src/content/software-engineering/code-generation-boundaries.md",
+    "commit": "949c39c7f18e98edced37bf069b36de1ea7b6c55",
+    "sha256": "7b620690f1fc55b4fe46736a0e42804d92703f4f6390ec4b1964e15ff1ba66ee",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/949c39c7f18e98edced37bf069b36de1ea7b6c55/src/content/software-engineering/code-generation-boundaries.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X22",
+    "path": "src/content/software-engineering/code-generation-boundaries.md",
+    "commit": "ec9efdea1da3c75ee53389a574ba09b541d3f344",
+    "sha256": "dd13f9d4427dea20bcbab7e20906226ee911829ec59c86aa4cdf829aa79a862e",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/ec9efdea1da3c75ee53389a574ba09b541d3f344/src/content/software-engineering/code-generation-boundaries.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X22",
+    "path": "src/content/software-engineering/code-generation-boundaries.md",
+    "commit": "ae8d6b5be128f332ba6a7be4e158cde1f8a937d4",
+    "sha256": "631c2d9a116dfb8489309fa59fb4ce914d5667e51e9ee1b5cc213f5fa30190b5",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/ae8d6b5be128f332ba6a7be4e158cde1f8a937d4/src/content/software-engineering/code-generation-boundaries.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X22",
+    "path": "src/content/software-engineering/code-generation-boundaries.md",
+    "commit": "1c95425f8da84f67685bf2dc748a963344814d5d",
+    "sha256": "433481e229feead5683d6757ba0d0dd07992f2b2a25e6873bdd530555272ef8a",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/1c95425f8da84f67685bf2dc748a963344814d5d/src/content/software-engineering/code-generation-boundaries.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X22",
+    "path": "src/content/software-engineering/code-generation-boundaries.md",
+    "commit": "d64663d29949763fa6f77bb06a20b31ad30a8cc5",
+    "sha256": "9839a4f9f9351870f29b7f2be06381ea52e11354d5fade8e3d4c8b4b35d3a1dc",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/d64663d29949763fa6f77bb06a20b31ad30a8cc5/src/content/software-engineering/code-generation-boundaries.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X22",
+    "path": "src/content/software-engineering/code-generation-boundaries.md",
+    "commit": "90430e4b53b81d018b6a4381adf6fd358008867c",
+    "sha256": "c07010fae36969add230a3c0405e1cc98c01b4880e8f66ceaae979830006eaba",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/90430e4b53b81d018b6a4381adf6fd358008867c/src/content/software-engineering/code-generation-boundaries.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X22",
+    "path": "src/content/software-engineering/code-generation-boundaries.md",
+    "commit": "5fcbb09450683bf5bf259949df238779a29ccc58",
+    "sha256": "6c2de33221f73faa67d6ead8b805bfc806e5f253ef10bf5df36cf7a53a16f0e3",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/5fcbb09450683bf5bf259949df238779a29ccc58/src/content/software-engineering/code-generation-boundaries.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X22",
+    "path": "src/content/software-engineering/code-generation-boundaries.md",
+    "commit": "ba6a865492a24ab2964e0093fd42036f3ccdc1b4",
+    "sha256": "03cab1bd37a948bccdd53f8f7e7c1d084339fcdb355b1609afac0f232f226388",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/ba6a865492a24ab2964e0093fd42036f3ccdc1b4/src/content/software-engineering/code-generation-boundaries.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X23",
+    "path": "src/content/software-engineering/development-workflow.md",
+    "commit": "c86afe9d7e76447e7e379b2fb85241571dbb68d8",
+    "sha256": "da3247604e7b2082b5014829a256241fc2eddf127ac079e8e8cc5ae3445abdea",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/c86afe9d7e76447e7e379b2fb85241571dbb68d8/src/content/software-engineering/development-workflow.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X23",
+    "path": "src/content/software-engineering/development-workflow.md",
+    "commit": "4387eae701921f41cc55e3e293960ae4ab637ceb",
+    "sha256": "e72c86cb9cbeb3c4e6d73f7f8a9f53cc78fc2af64d62df0b1bc5d1a1aa4fe453",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/4387eae701921f41cc55e3e293960ae4ab637ceb/src/content/software-engineering/development-workflow.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X23",
+    "path": "src/content/software-engineering/development-workflow.md",
+    "commit": "47b1a6512f60f663b379ba4cf5cff6c514046c29",
+    "sha256": "d0bee66c026e656429ddcb30d2f8e85d6c8c97aeb975fb303b147abe61407e51",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/47b1a6512f60f663b379ba4cf5cff6c514046c29/src/content/software-engineering/development-workflow.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X23",
+    "path": "src/content/software-engineering/development-workflow.md",
+    "commit": "1d2e3f1b0080dd622f68432ed56aa2e94af80933",
+    "sha256": "7abbf6c47e66af0a4dc195735d1cef03d11a713dac12017f9c77ab9ddecd11f2",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/1d2e3f1b0080dd622f68432ed56aa2e94af80933/src/content/software-engineering/development-workflow.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X23",
+    "path": "src/content/software-engineering/development-workflow.md",
+    "commit": "eaf27213c0cd9e871e22ad30015e40047875b7a3",
+    "sha256": "a1db81fa290bd242d10a62c832690a91ed92be1d7dbcaab606e7a8ba61e805cf",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/eaf27213c0cd9e871e22ad30015e40047875b7a3/src/content/software-engineering/development-workflow.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X23",
+    "path": "src/content/software-engineering/development-workflow.md",
+    "commit": "96e44f7ffa33a9e20da0479301a08d4ed742b5df",
+    "sha256": "2ddea124dff97945e275dbaac7d2a28dae34b21692ee98a4fb2219fa19052c70",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/96e44f7ffa33a9e20da0479301a08d4ed742b5df/src/content/software-engineering/development-workflow.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X23",
+    "path": "src/content/software-engineering/development-workflow.md",
+    "commit": "6e02ea1647d37cbbce25163d30130ecd18c5bc23",
+    "sha256": "440f7e7a52d2d4d800c6530cdf12f9c0288eb5af2074bcc9542ceb9c00f36a69",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/6e02ea1647d37cbbce25163d30130ecd18c5bc23/src/content/software-engineering/development-workflow.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X23",
+    "path": "src/content/software-engineering/development-workflow.md",
+    "commit": "1edf11fbaa1962cb3e1b6181cab9eaa0a3d15246",
+    "sha256": "fe8a0e2b77dd2a2824766f2a8542e5bc1aa4740a5503504f8c3cabfd294d2e6a",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/1edf11fbaa1962cb3e1b6181cab9eaa0a3d15246/src/content/software-engineering/development-workflow.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X23",
+    "path": "src/content/software-engineering/development-workflow.md",
+    "commit": "f2473a020c036b45687237e2c09f2d25b4d5853f",
+    "sha256": "07b86a192d386e6d3f97c1624ea630356b7a155ebccc883881d226e25d8fe2e8",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/f2473a020c036b45687237e2c09f2d25b4d5853f/src/content/software-engineering/development-workflow.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X23",
+    "path": "src/content/software-engineering/development-workflow.md",
+    "commit": "949c39c7f18e98edced37bf069b36de1ea7b6c55",
+    "sha256": "103004038897878876b0721a48b2019d1b333ae33eade092427aa50ae2c0f5f2",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/949c39c7f18e98edced37bf069b36de1ea7b6c55/src/content/software-engineering/development-workflow.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X23",
+    "path": "src/content/software-engineering/development-workflow.md",
+    "commit": "ae8d6b5be128f332ba6a7be4e158cde1f8a937d4",
+    "sha256": "2f7d72d1e43e3a3e3bbf7b5d967ef823c140ff1e3d7fed3a1f63130180e41be8",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/ae8d6b5be128f332ba6a7be4e158cde1f8a937d4/src/content/software-engineering/development-workflow.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X23",
+    "path": "src/content/software-engineering/development-workflow.md",
+    "commit": "1c95425f8da84f67685bf2dc748a963344814d5d",
+    "sha256": "09863c1b22cb10a0a4444dcfc042278026fb0ce64ead830520ecdfa3a1ed01a9",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/1c95425f8da84f67685bf2dc748a963344814d5d/src/content/software-engineering/development-workflow.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X23",
+    "path": "src/content/software-engineering/development-workflow.md",
+    "commit": "d64663d29949763fa6f77bb06a20b31ad30a8cc5",
+    "sha256": "eff90206e47711a4fe75832f54afef578f25b0f83e5ff41d159f5aeb6bf77567",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/d64663d29949763fa6f77bb06a20b31ad30a8cc5/src/content/software-engineering/development-workflow.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X23",
+    "path": "src/content/software-engineering/development-workflow.md",
+    "commit": "5fcbb09450683bf5bf259949df238779a29ccc58",
+    "sha256": "4482bcdb1706bf99134190c1b014b44e285668b5e74c13c522065d0f33d234b0",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/5fcbb09450683bf5bf259949df238779a29ccc58/src/content/software-engineering/development-workflow.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X23",
+    "path": "src/content/software-engineering/development-workflow.md",
+    "commit": "ba6a865492a24ab2964e0093fd42036f3ccdc1b4",
+    "sha256": "b2f1f6f1d4e8d3e664f3f0f7714c4fa5bd2f045118abe38c9f02dd1b56fdd174",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/ba6a865492a24ab2964e0093fd42036f3ccdc1b4/src/content/software-engineering/development-workflow.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X24",
+    "path": "src/content/software-engineering/engineering-judgment-in-ai-code-review.md",
+    "commit": "1d2e3f1b0080dd622f68432ed56aa2e94af80933",
+    "sha256": "8ad4fa54894e5e91348cbd0fb92f63f2431d3921fcc2ab359f5a56042366eb26",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/1d2e3f1b0080dd622f68432ed56aa2e94af80933/src/content/software-engineering/engineering-judgment-in-ai-code-review.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X24",
+    "path": "src/content/software-engineering/engineering-judgment-in-ai-code-review.md",
+    "commit": "9bcd8329ad6fe35929a09bbbc0638368d067bd54",
+    "sha256": "f3a9a5b2ef3b6b169563d92cb7e2221ed4f8b3e93f768f2929e78886833b23a9",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/9bcd8329ad6fe35929a09bbbc0638368d067bd54/src/content/software-engineering/engineering-judgment-in-ai-code-review.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X24",
+    "path": "src/content/software-engineering/engineering-judgment-in-ai-code-review.md",
+    "commit": "10bf058c3d452cb87c10af60dde7433664afbdd1",
+    "sha256": "90a02b65660951bad56e233750784811b624d39a43b5472d7fe8e27c7d833519",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/10bf058c3d452cb87c10af60dde7433664afbdd1/src/content/software-engineering/engineering-judgment-in-ai-code-review.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X24",
+    "path": "src/content/software-engineering/engineering-judgment-in-ai-code-review.md",
+    "commit": "b487cf0bab56ce796a8ce999f14cf61999b599a7",
+    "sha256": "4c0613aca02b6d5cf7ea1d7b4496ad7728cfb67e6b05633222efa68ce5948ad4",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/b487cf0bab56ce796a8ce999f14cf61999b599a7/src/content/software-engineering/engineering-judgment-in-ai-code-review.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X24",
+    "path": "src/content/software-engineering/engineering-judgment-in-ai-code-review.md",
+    "commit": "49d418a00bac71bd0268167566353a0ec207c0d0",
+    "sha256": "5a0bd05cf9d0fe40ee8e25a729d843c52d425ec3b0a274d2df45eb3f89de1f89",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/49d418a00bac71bd0268167566353a0ec207c0d0/src/content/software-engineering/engineering-judgment-in-ai-code-review.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X24",
+    "path": "src/content/software-engineering/engineering-judgment-in-ai-code-review.md",
+    "commit": "879b2c670320969724aa3d44a742308604d041e7",
+    "sha256": "8e6c5f6c90d07e90ad264099b82a77e771c111492694037ea88acfa6497db36a",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/879b2c670320969724aa3d44a742308604d041e7/src/content/software-engineering/engineering-judgment-in-ai-code-review.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X24",
+    "path": "src/content/software-engineering/engineering-judgment-in-ai-code-review.md",
+    "commit": "1ed6b46b2cf578b6c185b4dd8ea3cc6650a7bdb6",
+    "sha256": "c314669dcfd2103ae228237995fa99a8e17bbfa6076c92a0bee6d164bf995225",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/1ed6b46b2cf578b6c185b4dd8ea3cc6650a7bdb6/src/content/software-engineering/engineering-judgment-in-ai-code-review.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X24",
+    "path": "src/content/software-engineering/engineering-judgment-in-ai-code-review.md",
+    "commit": "d7715d528afd3eaccd46bc0a2c1d676a05f55026",
+    "sha256": "be36c7889f2d759b9b363845e55f03e1571be93452bac81f68ef96195e55eda4",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/d7715d528afd3eaccd46bc0a2c1d676a05f55026/src/content/software-engineering/engineering-judgment-in-ai-code-review.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X24",
+    "path": "src/content/software-engineering/engineering-judgment-in-ai-code-review.md",
+    "commit": "eaf27213c0cd9e871e22ad30015e40047875b7a3",
+    "sha256": "703cc9f5b8ea6f18edf4686764a361da62e9233a7d7335ce8f70512ea222f31b",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/eaf27213c0cd9e871e22ad30015e40047875b7a3/src/content/software-engineering/engineering-judgment-in-ai-code-review.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X25",
+    "path": "src/content/software-engineering/multi-ai-orchestration.md",
+    "commit": "c86afe9d7e76447e7e379b2fb85241571dbb68d8",
+    "sha256": "ba8e02ab9602f8b99feff414f09b5454114f26331cbbf0f409d329c67e55250e",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/c86afe9d7e76447e7e379b2fb85241571dbb68d8/src/content/software-engineering/multi-ai-orchestration.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X25",
+    "path": "src/content/software-engineering/multi-ai-orchestration.md",
+    "commit": "4387eae701921f41cc55e3e293960ae4ab637ceb",
+    "sha256": "e251b986ebf47164ddcc73bcaacb01e887a9d92bb83bd7f270008009f8fba849",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/4387eae701921f41cc55e3e293960ae4ab637ceb/src/content/software-engineering/multi-ai-orchestration.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X25",
+    "path": "src/content/software-engineering/multi-ai-orchestration.md",
+    "commit": "47b1a6512f60f663b379ba4cf5cff6c514046c29",
+    "sha256": "9261314c07739281cb6b605331b4c1665d174efe5ef146dbd714063ab397ea4d",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/47b1a6512f60f663b379ba4cf5cff6c514046c29/src/content/software-engineering/multi-ai-orchestration.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X25",
+    "path": "src/content/software-engineering/multi-ai-orchestration.md",
+    "commit": "96e44f7ffa33a9e20da0479301a08d4ed742b5df",
+    "sha256": "70286627e4cf41196351aa9fc3958d5edc1e202e15c6bec841e13a129f4c5e7e",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/96e44f7ffa33a9e20da0479301a08d4ed742b5df/src/content/software-engineering/multi-ai-orchestration.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X25",
+    "path": "src/content/software-engineering/multi-ai-orchestration.md",
+    "commit": "2de4466445b7eea42ac45d66b14f9431e43719e5",
+    "sha256": "0dd3498d096ec6849f468dbb824b595a8496a58ab67ec9bb64a2e0b3b76e313b",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/2de4466445b7eea42ac45d66b14f9431e43719e5/src/content/software-engineering/multi-ai-orchestration.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X25",
+    "path": "src/content/software-engineering/multi-ai-orchestration.md",
+    "commit": "b9aae52f8747b4ffa7e9a863b5b02d5bacb533d8",
+    "sha256": "c6c94ce6f9bc7b8345637273ce218607315d35b216af617f4d8d604a76eb2cdd",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/b9aae52f8747b4ffa7e9a863b5b02d5bacb533d8/src/content/software-engineering/multi-ai-orchestration.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X25",
+    "path": "src/content/software-engineering/multi-ai-orchestration.md",
+    "commit": "f2473a020c036b45687237e2c09f2d25b4d5853f",
+    "sha256": "0db48848c408f8562c4393478620f7861dba43ef234491ec839c073fcdb40ffe",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/f2473a020c036b45687237e2c09f2d25b4d5853f/src/content/software-engineering/multi-ai-orchestration.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X25",
+    "path": "src/content/software-engineering/multi-ai-orchestration.md",
+    "commit": "949c39c7f18e98edced37bf069b36de1ea7b6c55",
+    "sha256": "7126f65888c634611aad5e7b34c84b120008f8000729139fa8a00e6e070adbfa",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/949c39c7f18e98edced37bf069b36de1ea7b6c55/src/content/software-engineering/multi-ai-orchestration.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X25",
+    "path": "src/content/software-engineering/multi-ai-orchestration.md",
+    "commit": "ec9efdea1da3c75ee53389a574ba09b541d3f344",
+    "sha256": "d47f1d1257684a63afa34d5deba6d9da90a9ef9b2e8da00ca505b70b87f20670",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/ec9efdea1da3c75ee53389a574ba09b541d3f344/src/content/software-engineering/multi-ai-orchestration.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X25",
+    "path": "src/content/software-engineering/multi-ai-orchestration.md",
+    "commit": "ae8d6b5be128f332ba6a7be4e158cde1f8a937d4",
+    "sha256": "e1593376c1188f4ef5211e30795b925d774a01560f34c1df01a2fbad290a0052",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/ae8d6b5be128f332ba6a7be4e158cde1f8a937d4/src/content/software-engineering/multi-ai-orchestration.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X25",
+    "path": "src/content/software-engineering/multi-ai-orchestration.md",
+    "commit": "1c95425f8da84f67685bf2dc748a963344814d5d",
+    "sha256": "a274156686d5d7f010c3ef26a798122f4b217880ab04cfc647f7a239038ae45b",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/1c95425f8da84f67685bf2dc748a963344814d5d/src/content/software-engineering/multi-ai-orchestration.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X25",
+    "path": "src/content/software-engineering/multi-ai-orchestration.md",
+    "commit": "d64663d29949763fa6f77bb06a20b31ad30a8cc5",
+    "sha256": "98a74ca65d9ad36964b41a6c03a0463fb6a442ac23701596e522433910edfc50",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/d64663d29949763fa6f77bb06a20b31ad30a8cc5/src/content/software-engineering/multi-ai-orchestration.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X25",
+    "path": "src/content/software-engineering/multi-ai-orchestration.md",
+    "commit": "90430e4b53b81d018b6a4381adf6fd358008867c",
+    "sha256": "deed1bec0fd461b13fc641b42c7dd1f49443664f314bce0c96284119a2cbc05b",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/90430e4b53b81d018b6a4381adf6fd358008867c/src/content/software-engineering/multi-ai-orchestration.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X25",
+    "path": "src/content/software-engineering/multi-ai-orchestration.md",
+    "commit": "5fcbb09450683bf5bf259949df238779a29ccc58",
+    "sha256": "7b3dd1214f5f9c1005baad0b1606281f8a5e515e84d62ba1898fd0c3c9264d5d",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/5fcbb09450683bf5bf259949df238779a29ccc58/src/content/software-engineering/multi-ai-orchestration.md",
+    "fullTextRetrieved": true
+  },
+  {
+    "id": "X25",
+    "path": "src/content/software-engineering/multi-ai-orchestration.md",
+    "commit": "ba6a865492a24ab2964e0093fd42036f3ccdc1b4",
+    "sha256": "f7e1cf6021fd01637b40f45790779ed90fbde763d1e2bf215a6a5139e9afd567",
+    "url": "https://github.com/nullcontroller/Rosarium/blob/ba6a865492a24ab2964e0093fd42036f3ccdc1b4/src/content/software-engineering/multi-ai-orchestration.md",
+    "fullTextRetrieved": true
+  }
+]
