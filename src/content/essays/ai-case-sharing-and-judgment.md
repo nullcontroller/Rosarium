@@ -14,6 +14,11 @@ created_at: "2026-11-24"
 last_updated: "2026-12-14"
 published_at: "2026-11-25"
 ---
+<figure class="essay-illustration essay-hero" data-essay-visual="knowledge-hero">
+  <img src="/assets/essay-visuals/knowledge-hero.webp" alt="完成した椅子だけでなく、接合の仕方と選んだ理由を見せ合う職人の概念イラスト。" width="704" height="396" />
+  <figcaption>出来上がったものと、そう作った理由を共有する</figcaption>
+</figure>
+
 
 成功した作業と、再利用できる判断知識の違い
 
@@ -96,6 +101,11 @@ AI活用事例を共有する際には、成果物や操作手順に加えて、
 この四つがあれば、読み手は作業を模倣するだけでなく、自分の状況に適用できるかを判断しやすくなる。
 
 ただし、記録を充実させるほど、作成や理解にかかる負担も増える。すべての事例に詳細な分析を求めることが合理的とは限らない。繰り返し発生する問題や、他の業務への応用が期待できる事例を優先するなど、共有する情報の深さも選択する必要がある。
+
+<figure class="essay-illustration" data-essay-visual="knowledge-conditions">
+  <img src="/assets/essay-visuals/knowledge-conditions.webp" alt="植物の根と育て方の記録を確かめ、別の鉢の条件へ合わせる概念イラスト。" width="704" height="396" />
+  <figcaption>同じ方法を写す前に、適用する条件を確かめる</figcaption>
+</figure>
 
 ## 再利用する原則と、定義し直す条件を分ける
 

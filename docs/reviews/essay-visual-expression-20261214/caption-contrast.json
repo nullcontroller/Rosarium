@@ -1,0 +1,750 @@
+[
+  {
+    "id": "essays/ai-investment-and-organizational-judgment",
+    "width": 1440,
+    "theme": "light",
+    "heroBeforeContents": true,
+    "captions": [
+      {
+        "color": [
+          73,
+          48,
+          68
+        ],
+        "background": [
+          255,
+          250,
+          252
+        ],
+        "ratio": 11.361486999845514
+      },
+      {
+        "color": [
+          73,
+          48,
+          68
+        ],
+        "background": [
+          255,
+          250,
+          252
+        ],
+        "ratio": 11.361486999845514
+      },
+      {
+        "color": [
+          73,
+          48,
+          68
+        ],
+        "background": [
+          255,
+          250,
+          252
+        ],
+        "ratio": 11.361486999845514
+      }
+    ]
+  },
+  {
+    "id": "essays/ai-technical-debt-and-maintenance",
+    "width": 1440,
+    "theme": "light",
+    "heroBeforeContents": true,
+    "captions": [
+      {
+        "color": [
+          73,
+          48,
+          68
+        ],
+        "background": [
+          255,
+          250,
+          252
+        ],
+        "ratio": 11.361486999845514
+      }
+    ]
+  },
+  {
+    "id": "essays/it-strategy-and-not-building",
+    "width": 1440,
+    "theme": "light",
+    "heroBeforeContents": true,
+    "captions": [
+      {
+        "color": [
+          73,
+          48,
+          68
+        ],
+        "background": [
+          255,
+          250,
+          252
+        ],
+        "ratio": 11.361486999845514
+      }
+    ]
+  },
+  {
+    "id": "essays/ai-verification-cost-and-learning",
+    "width": 1440,
+    "theme": "light",
+    "heroBeforeContents": true,
+    "captions": [
+      {
+        "color": [
+          73,
+          48,
+          68
+        ],
+        "background": [
+          255,
+          250,
+          252
+        ],
+        "ratio": 11.361486999845514
+      },
+      {
+        "color": [
+          73,
+          48,
+          68
+        ],
+        "background": [
+          255,
+          250,
+          252
+        ],
+        "ratio": 11.361486999845514
+      }
+    ]
+  },
+  {
+    "id": "essays/legacy-change-and-retirement",
+    "width": 1440,
+    "theme": "light",
+    "heroBeforeContents": true,
+    "captions": [
+      {
+        "color": [
+          73,
+          48,
+          68
+        ],
+        "background": [
+          255,
+          250,
+          252
+        ],
+        "ratio": 11.361486999845514
+      },
+      {
+        "color": [
+          73,
+          48,
+          68
+        ],
+        "background": [
+          255,
+          250,
+          252
+        ],
+        "ratio": 11.361486999845514
+      }
+    ]
+  },
+  {
+    "id": "essays/ai-roles-beyond-fde",
+    "width": 1440,
+    "theme": "light",
+    "heroBeforeContents": true,
+    "captions": [
+      {
+        "color": [
+          73,
+          48,
+          68
+        ],
+        "background": [
+          255,
+          250,
+          252
+        ],
+        "ratio": 11.361486999845514
+      },
+      {
+        "color": [
+          73,
+          48,
+          68
+        ],
+        "background": [
+          255,
+          250,
+          252
+        ],
+        "ratio": 11.361486999845514
+      }
+    ]
+  },
+  {
+    "id": "essays/ai-capability-and-organization",
+    "width": 1440,
+    "theme": "light",
+    "heroBeforeContents": true,
+    "captions": [
+      {
+        "color": [
+          73,
+          48,
+          68
+        ],
+        "background": [
+          255,
+          250,
+          252
+        ],
+        "ratio": 11.361486999845514
+      },
+      {
+        "color": [
+          73,
+          48,
+          68
+        ],
+        "background": [
+          255,
+          250,
+          252
+        ],
+        "ratio": 11.361486999845514
+      }
+    ]
+  },
+  {
+    "id": "essays/ai-case-sharing-and-judgment",
+    "width": 1440,
+    "theme": "light",
+    "heroBeforeContents": true,
+    "captions": [
+      {
+        "color": [
+          73,
+          48,
+          68
+        ],
+        "background": [
+          255,
+          250,
+          252
+        ],
+        "ratio": 11.361486999845514
+      },
+      {
+        "color": [
+          73,
+          48,
+          68
+        ],
+        "background": [
+          255,
+          250,
+          252
+        ],
+        "ratio": 11.361486999845514
+      }
+    ]
+  },
+  {
+    "id": "essays/from-ai-efficiency-to-value",
+    "width": 1440,
+    "theme": "light",
+    "heroBeforeContents": true,
+    "captions": [
+      {
+        "color": [
+          73,
+          48,
+          68
+        ],
+        "background": [
+          255,
+          250,
+          252
+        ],
+        "ratio": 11.361486999845514
+      },
+      {
+        "color": [
+          73,
+          48,
+          68
+        ],
+        "background": [
+          255,
+          250,
+          252
+        ],
+        "ratio": 11.361486999845514
+      }
+    ]
+  },
+  {
+    "id": "essays/human-ai-collaborative-review",
+    "width": 1440,
+    "theme": "light",
+    "heroBeforeContents": true,
+    "captions": [
+      {
+        "color": [
+          73,
+          48,
+          68
+        ],
+        "background": [
+          255,
+          250,
+          252
+        ],
+        "ratio": 11.361486999845514
+      },
+      {
+        "color": [
+          73,
+          48,
+          68
+        ],
+        "background": [
+          255,
+          250,
+          252
+        ],
+        "ratio": 11.361486999845514
+      }
+    ]
+  },
+  {
+    "id": "foundations/ai-business-design/evaluating-business-efficiency",
+    "width": 1440,
+    "theme": "light",
+    "heroBeforeContents": true,
+    "captions": [
+      {
+        "color": [
+          73,
+          48,
+          68
+        ],
+        "background": [
+          255,
+          250,
+          252
+        ],
+        "ratio": 11.361486999845514
+      },
+      {
+        "color": [
+          98,
+          76,
+          92
+        ],
+        "background": [
+          255,
+          250,
+          252
+        ],
+        "ratio": 7.509051403802051
+      },
+      {
+        "color": [
+          73,
+          48,
+          68
+        ],
+        "background": [
+          255,
+          250,
+          252
+        ],
+        "ratio": 11.361486999845514
+      }
+    ]
+  },
+  {
+    "id": "essays/ai-investment-and-organizational-judgment",
+    "width": 390,
+    "theme": "dark",
+    "heroBeforeContents": true,
+    "captions": [
+      {
+        "color": [
+          244,
+          234,
+          240
+        ],
+        "background": [
+          45,
+          39,
+          48
+        ],
+        "ratio": 12.374129195777709
+      },
+      {
+        "color": [
+          244,
+          234,
+          240
+        ],
+        "background": [
+          45,
+          39,
+          48
+        ],
+        "ratio": 12.374129195777709
+      },
+      {
+        "color": [
+          244,
+          234,
+          240
+        ],
+        "background": [
+          45,
+          39,
+          48
+        ],
+        "ratio": 12.374129195777709
+      }
+    ]
+  },
+  {
+    "id": "essays/ai-technical-debt-and-maintenance",
+    "width": 390,
+    "theme": "dark",
+    "heroBeforeContents": true,
+    "captions": [
+      {
+        "color": [
+          244,
+          234,
+          240
+        ],
+        "background": [
+          45,
+          39,
+          48
+        ],
+        "ratio": 12.374129195777709
+      }
+    ]
+  },
+  {
+    "id": "essays/it-strategy-and-not-building",
+    "width": 390,
+    "theme": "dark",
+    "heroBeforeContents": true,
+    "captions": [
+      {
+        "color": [
+          244,
+          234,
+          240
+        ],
+        "background": [
+          45,
+          39,
+          48
+        ],
+        "ratio": 12.374129195777709
+      }
+    ]
+  },
+  {
+    "id": "essays/ai-verification-cost-and-learning",
+    "width": 390,
+    "theme": "dark",
+    "heroBeforeContents": true,
+    "captions": [
+      {
+        "color": [
+          244,
+          234,
+          240
+        ],
+        "background": [
+          45,
+          39,
+          48
+        ],
+        "ratio": 12.374129195777709
+      },
+      {
+        "color": [
+          244,
+          234,
+          240
+        ],
+        "background": [
+          45,
+          39,
+          48
+        ],
+        "ratio": 12.374129195777709
+      }
+    ]
+  },
+  {
+    "id": "essays/legacy-change-and-retirement",
+    "width": 390,
+    "theme": "dark",
+    "heroBeforeContents": true,
+    "captions": [
+      {
+        "color": [
+          244,
+          234,
+          240
+        ],
+        "background": [
+          45,
+          39,
+          48
+        ],
+        "ratio": 12.374129195777709
+      },
+      {
+        "color": [
+          244,
+          234,
+          240
+        ],
+        "background": [
+          45,
+          39,
+          48
+        ],
+        "ratio": 12.374129195777709
+      }
+    ]
+  },
+  {
+    "id": "essays/ai-roles-beyond-fde",
+    "width": 390,
+    "theme": "dark",
+    "heroBeforeContents": true,
+    "captions": [
+      {
+        "color": [
+          244,
+          234,
+          240
+        ],
+        "background": [
+          45,
+          39,
+          48
+        ],
+        "ratio": 12.374129195777709
+      },
+      {
+        "color": [
+          244,
+          234,
+          240
+        ],
+        "background": [
+          45,
+          39,
+          48
+        ],
+        "ratio": 12.374129195777709
+      }
+    ]
+  },
+  {
+    "id": "essays/ai-capability-and-organization",
+    "width": 390,
+    "theme": "dark",
+    "heroBeforeContents": true,
+    "captions": [
+      {
+        "color": [
+          244,
+          234,
+          240
+        ],
+        "background": [
+          45,
+          39,
+          48
+        ],
+        "ratio": 12.374129195777709
+      },
+      {
+        "color": [
+          244,
+          234,
+          240
+        ],
+        "background": [
+          45,
+          39,
+          48
+        ],
+        "ratio": 12.374129195777709
+      }
+    ]
+  },
+  {
+    "id": "essays/ai-case-sharing-and-judgment",
+    "width": 390,
+    "theme": "dark",
+    "heroBeforeContents": true,
+    "captions": [
+      {
+        "color": [
+          244,
+          234,
+          240
+        ],
+        "background": [
+          45,
+          39,
+          48
+        ],
+        "ratio": 12.374129195777709
+      },
+      {
+        "color": [
+          244,
+          234,
+          240
+        ],
+        "background": [
+          45,
+          39,
+          48
+        ],
+        "ratio": 12.374129195777709
+      }
+    ]
+  },
+  {
+    "id": "essays/from-ai-efficiency-to-value",
+    "width": 390,
+    "theme": "dark",
+    "heroBeforeContents": true,
+    "captions": [
+      {
+        "color": [
+          244,
+          234,
+          240
+        ],
+        "background": [
+          45,
+          39,
+          48
+        ],
+        "ratio": 12.374129195777709
+      },
+      {
+        "color": [
+          244,
+          234,
+          240
+        ],
+        "background": [
+          45,
+          39,
+          48
+        ],
+        "ratio": 12.374129195777709
+      }
+    ]
+  },
+  {
+    "id": "essays/human-ai-collaborative-review",
+    "width": 390,
+    "theme": "dark",
+    "heroBeforeContents": true,
+    "captions": [
+      {
+        "color": [
+          244,
+          234,
+          240
+        ],
+        "background": [
+          45,
+          39,
+          48
+        ],
+        "ratio": 12.374129195777709
+      },
+      {
+        "color": [
+          244,
+          234,
+          240
+        ],
+        "background": [
+          45,
+          39,
+          48
+        ],
+        "ratio": 12.374129195777709
+      }
+    ]
+  },
+  {
+    "id": "foundations/ai-business-design/evaluating-business-efficiency",
+    "width": 390,
+    "theme": "dark",
+    "heroBeforeContents": true,
+    "captions": [
+      {
+        "color": [
+          244,
+          234,
+          240
+        ],
+        "background": [
+          45,
+          39,
+          48
+        ],
+        "ratio": 12.374129195777709
+      },
+      {
+        "color": [
+          209,
+          186,
+          200
+        ],
+        "background": [
+          45,
+          39,
+          48
+        ],
+        "ratio": 8.008949676309914
+      },
+      {
+        "color": [
+          244,
+          234,
+          240
+        ],
+        "background": [
+          45,
+          39,
+          48
+        ],
+        "ratio": 12.374129195777709
+      }
+    ]
+  }
+]

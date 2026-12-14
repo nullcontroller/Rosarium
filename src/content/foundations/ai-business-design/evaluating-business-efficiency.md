@@ -43,6 +43,11 @@ order: 10
 updated_at: "2026-10-08"
 update_type: revised
 ---
+<figure class="essay-illustration essay-hero" data-essay-visual="completion-hero">
+  <img src="/assets/essay-visuals/completion-hero.webp" alt="整った書類の向こうで、人々が模型と説明を照らし合わせる概念イラスト。" width="704" height="396" />
+  <figcaption>生成の先にある、理解・説明・合意までを見る</figcaption>
+</figure>
+
 
 AI導入によって、業務全体は本当に効率化したのでしょうか。評価の対象は、AIが生成する工程だけでなく、確認・説明・合意を経て成果物が使える状態になるまでです。
 
@@ -100,6 +105,18 @@ Markdownは、AIとの情報交換や要件の構造化、中間成果物とし�
 | 差し戻し対応 | 30分 |
 | 工程時間の合計 | 100分 |
 
+<figure class="diagram diagram-static editorial-figure" data-essay-visual="completion-chart">
+  <div class="editorial-wide">
+    <img class="diagram-light" src="/assets/essay-visuals/completion-time-wide-light.svg" alt="従来60分に対し、AI生成10分、内容確認20分、修正20分、説明準備20分、差し戻し30分で合計100分となる説明用の仮例。" width="660" height="258" />
+    <img class="diagram-dark" src="/assets/essay-visuals/completion-time-wide-dark.svg" alt="従来60分に対し、AI生成10分、内容確認20分、修正20分、説明準備20分、差し戻し30分で合計100分となる説明用の仮例。" width="660" height="258" />
+  </div>
+  <div class="editorial-narrow">
+    <img class="diagram-light" src="/assets/essay-visuals/completion-time-narrow-light.svg" alt="従来60分に対し、AI生成10分、内容確認20分、修正20分、説明準備20分、差し戻し30分で合計100分となる説明用の仮例。" width="280" height="356" />
+    <img class="diagram-dark" src="/assets/essay-visuals/completion-time-narrow-dark.svg" alt="従来60分に対し、AI生成10分、内容確認20分、修正20分、説明準備20分、差し戻し30分で合計100分となる説明用の仮例。" width="280" height="356" />
+  </div>
+  <figcaption>同じ完成条件で比べる工程時間（並行作業・待ち時間のない仮例）</figcaption>
+</figure>
+
 この仮例では、並行作業も待ち時間もないため、経過時間も100分になります。生成が10分でも、後工程が増えれば仕事は早く終わりません。この数字から実際の削減率やROIを主張することはできません。
 
 ## 人間によるレビューにもコストがある
@@ -109,6 +126,11 @@ Markdownは、AIとの情報交換や要件の構造化、中間成果物とし�
 必要な承認を省くことが解決にはなりません。根拠や差分を添える、確認しやすい形式にする、生成範囲を小さくするなど、責任を持ってレビューできる仕事へAIの役割を縮めます。
 
 誰が承認し、どの条件でAIを止め、人へ判断を戻すかは、AI出力の責任境界とHITLの設計対象です。その確認工程を含めても価値があるかを評価し、委任範囲へ戻します。範囲の選び方はAI適用可否と委任レベルの設計で整理しています。
+
+<figure class="essay-illustration" data-essay-visual="completion-explain">
+  <img src="/assets/essay-visuals/completion-explain.webp" alt="設計者が資料と小さな構造模型を使い、相手へ仕組みを説明する概念イラスト。" width="704" height="396" />
+  <figcaption>相手に説明することで、自分の理解も確かめる</figcaption>
+</figure>
 
 ## 自分の言葉で説明できることを確かめる
 

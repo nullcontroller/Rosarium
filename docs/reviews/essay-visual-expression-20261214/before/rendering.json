@@ -1,0 +1,134 @@
+[
+  {
+    "id": "essays/ai-investment-and-organizational-judgment",
+    "width": 1440,
+    "theme": "light",
+    "screenshot": "ai-investment-and-organizational-judgment-1440-light.jpg"
+  },
+  {
+    "id": "essays/ai-technical-debt-and-maintenance",
+    "width": 1440,
+    "theme": "light",
+    "screenshot": "ai-technical-debt-and-maintenance-1440-light.jpg"
+  },
+  {
+    "id": "essays/it-strategy-and-not-building",
+    "width": 1440,
+    "theme": "light",
+    "screenshot": "it-strategy-and-not-building-1440-light.jpg"
+  },
+  {
+    "id": "essays/ai-verification-cost-and-learning",
+    "width": 1440,
+    "theme": "light",
+    "screenshot": "ai-verification-cost-and-learning-1440-light.jpg"
+  },
+  {
+    "id": "essays/legacy-change-and-retirement",
+    "width": 1440,
+    "theme": "light",
+    "screenshot": "legacy-change-and-retirement-1440-light.jpg"
+  },
+  {
+    "id": "essays/ai-roles-beyond-fde",
+    "width": 1440,
+    "theme": "light",
+    "screenshot": "ai-roles-beyond-fde-1440-light.jpg"
+  },
+  {
+    "id": "essays/ai-capability-and-organization",
+    "width": 1440,
+    "theme": "light",
+    "screenshot": "ai-capability-and-organization-1440-light.jpg"
+  },
+  {
+    "id": "essays/ai-case-sharing-and-judgment",
+    "width": 1440,
+    "theme": "light",
+    "screenshot": "ai-case-sharing-and-judgment-1440-light.jpg"
+  },
+  {
+    "id": "essays/from-ai-efficiency-to-value",
+    "width": 1440,
+    "theme": "light",
+    "screenshot": "from-ai-efficiency-to-value-1440-light.jpg"
+  },
+  {
+    "id": "essays/human-ai-collaborative-review",
+    "width": 1440,
+    "theme": "light",
+    "screenshot": "human-ai-collaborative-review-1440-light.jpg"
+  },
+  {
+    "id": "foundations/ai-business-design/evaluating-business-efficiency",
+    "width": 1440,
+    "theme": "light",
+    "screenshot": "evaluating-business-efficiency-1440-light.jpg"
+  },
+  {
+    "id": "essays/ai-investment-and-organizational-judgment",
+    "width": 390,
+    "theme": "dark",
+    "screenshot": "ai-investment-and-organizational-judgment-390-dark.jpg"
+  },
+  {
+    "id": "essays/ai-technical-debt-and-maintenance",
+    "width": 390,
+    "theme": "dark",
+    "screenshot": "ai-technical-debt-and-maintenance-390-dark.jpg"
+  },
+  {
+    "id": "essays/it-strategy-and-not-building",
+    "width": 390,
+    "theme": "dark",
+    "screenshot": "it-strategy-and-not-building-390-dark.jpg"
+  },
+  {
+    "id": "essays/ai-verification-cost-and-learning",
+    "width": 390,
+    "theme": "dark",
+    "screenshot": "ai-verification-cost-and-learning-390-dark.jpg"
+  },
+  {
+    "id": "essays/legacy-change-and-retirement",
+    "width": 390,
+    "theme": "dark",
+    "screenshot": "legacy-change-and-retirement-390-dark.jpg"
+  },
+  {
+    "id": "essays/ai-roles-beyond-fde",
+    "width": 390,
+    "theme": "dark",
+    "screenshot": "ai-roles-beyond-fde-390-dark.jpg"
+  },
+  {
+    "id": "essays/ai-capability-and-organization",
+    "width": 390,
+    "theme": "dark",
+    "screenshot": "ai-capability-and-organization-390-dark.jpg"
+  },
+  {
+    "id": "essays/ai-case-sharing-and-judgment",
+    "width": 390,
+    "theme": "dark",
+    "screenshot": "ai-case-sharing-and-judgment-390-dark.jpg"
+  },
+  {
+    "id": "essays/from-ai-efficiency-to-value",
+    "width": 390,
+    "theme": "dark",
+    "screenshot": "from-ai-efficiency-to-value-390-dark.jpg"
+  },
+  {
+    "id": "essays/human-ai-collaborative-review",
+    "width": 390,
+    "theme": "dark",
+    "screenshot": "human-ai-collaborative-review-390-dark.jpg"
+  },
+  {
+    "id": "foundations/ai-business-design/evaluating-business-efficiency",
+    "width": 390,
+    "theme": "dark",
+    "screenshot": "evaluating-business-efficiency-390-dark.jpg"
+  }
+]

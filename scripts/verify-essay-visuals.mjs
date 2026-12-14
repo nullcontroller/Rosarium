@@ -1,0 +1,16 @@
+import fs from 'node:fs';import path from 'node:path';import assert from 'node:assert/strict';import {execFileSync}from'node:child_process';import {load}from'cheerio';import {visualPlan,visualHash,verifyEssayVisualSources,beforeEssayVisuals}from'./essay-visual-fixture.mjs';
+verifyEssayVisualSources();
+const images=JSON.parse(fs.readFileSync('docs/reviews/essay-visual-expression-20261214/images.json','utf8')),previous=JSON.parse(fs.readFileSync('docs/reviews/essay-visual-expression-20261214/before-text.json','utf8'));
+assert.equal(visualPlan.articles.length,11);assert.equal(images.length,21);assert.equal(new Set(images.map(e=>e.sha256)).size,21);
+let total=0;for(const e of images){const bytes=fs.readFileSync(e.file);assert.equal(visualHash(bytes),e.sha256,e.file);assert.equal(bytes.length,e.bytes);assert.equal(e.width,704);assert.equal(e.height,396);assert(e.bytes<60*1024,e.file);total+=e.bytes;}assert(total<750*1024,'All new raster artwork stays below 750 KiB.');
+const walk=d=>fs.readdirSync(d,{withFileTypes:true}).flatMap(e=>e.isDirectory()?walk(path.join(d,e.name)):[path.join(d,e.name)]);
+const files=walk('src/content').filter(f=>f.endsWith('.md'));assert.equal(files.length,80);for(const f of files){const file=f.replaceAll('\\','/'),raw=beforeEssayVisuals(file,fs.readFileSync(f,'utf8').replaceAll('\r\n','\n'));assert.equal(raw,execFileSync('git',['show',visualPlan.baseline+':'+file],{encoding:'utf8'}).replaceAll('\r\n','\n'),file+': original text/metadata preserved');}
+execFileSync('git',['diff','--exit-code',visualPlan.baseline,'--','public/diagrams','public/assets/imported'],{stdio:'pipe'});
+const root=process.argv.includes('--source-only')?null:process.argv[2]??'dist';
+if(root)for(const e of visualPlan.articles){
+ const $=load(fs.readFileSync(path.join(root,e.id,'index.html'),'utf8'));const expected=e.images.length+(e.chart?1:0);assert.equal($('[data-essay-visual]').length,expected,e.id+': visual count');
+ const hero=e.images.find(i=>!i.beforeHeading),figure=$('.document-header [data-essay-visual="'+hero.key+'"]');assert.equal(figure.length,1,e.id+': hero before contents');const image=figure.find('img');assert.equal(image.attr('loading'),'eager');assert.equal(image.attr('fetchpriority'),'high');
+ for(const i of e.images){const fig=$('[data-essay-visual="'+i.key+'"]');assert.equal(fig.find('img').attr('alt'),i.alt,e.id);assert.equal(fig.find('img').attr('width'),'704');assert.equal(fig.find('img').attr('height'),'396');assert.equal(fig.find('button,[role=button],[tabindex]').length,0);if(i.beforeHeading)assert.equal(fig.find('img').attr('loading'),'lazy');}
+ $('[data-essay-visual]').remove();const text=$('.prose').text().replace(/\s+/g,' ').trim();const before=previous.find(r=>r.id===e.id);assert.equal(visualHash(text),before.proseSha256,e.id+': full rendered prose');assert.deepEqual($('main h2,main h3').map((_,h)=>({id:$(h).attr('id'),text:$(h).text()})).get(),before.headings,e.id+': heading structure');
+}
+console.log(`Essay visuals: 11 complete essays, 21 original illustrations (${(total/1024).toFixed(1)} KiB), one four-variant chart; all 80 original manuscripts, metadata, headings and existing diagrams preserved${root?'; rendered output verified':''}.`);

@@ -41,6 +41,11 @@ primaryCategory: "business-transformation"
 entry_points: ["ai", "dx"]
 created_at: "2026-09-21"
 ---
+<figure class="essay-illustration essay-hero" data-essay-visual="roles-hero">
+  <img src="/assets/essay-visuals/roles-hero.webp" alt="異なる楽器の奏者が同じ楽譜を確かめ、それぞれの役割を合わせる概念イラスト。" width="704" height="396" />
+  <figcaption>必要な責任から、専門性と体制を組み合わせる</figcaption>
+</figure>
+
 
 AIを導入するとき、「AIに詳しい人を置く」という方針だけでは、必要な仕事も責任も決まらない。何を改善するのか、どの情報を根拠にするのか、どこまで自動化するのか、誰が品質を確かめるのかを具体化する必要がある。
 
@@ -91,6 +96,11 @@ AIが回答案を作れても、その案を確定値として保存するか、
 自宅PCのストレージ整理では、保存先の散在、重複、バックアップ運用の不足に対し、AIへ分類ルール、フォルダ構造、命名規則、同期方針の案を求めた。私が保存先の役割と運用を決め、バックアップ用HDDを追加し、定型の同期にはFreeFileSyncとWindowsタスクスケジューラを使った。
 
 この構成では、情報整理や方針の比較をAIが支援し、決まった処理の実行を既存ツールへ置いた。AIが実行できるかという能力の限界を決めるのではなく、対象の仕事に必要な柔軟性、実行権限、運用方法から分担を選んだ。動的に道具を選ぶ処理をAIへ任せる場合には、実行可能な対象と確認・停止条件も設計する。
+
+<figure class="essay-illustration" data-essay-visual="roles-handoff">
+  <img src="/assets/essay-visuals/roles-handoff.webp" alt="付箋を付けた資料と確認の道具を、次の担当者へ手渡す概念イラスト。" width="704" height="396" />
+  <figcaption>成果物とともに、根拠と確認の状態を渡す</figcaption>
+</figure>
 
 ## AI間の分担と、検証の独立性を分ける
 

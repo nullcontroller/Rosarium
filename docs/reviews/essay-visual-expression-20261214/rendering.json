@@ -1,0 +1,4501 @@
+{
+  "readerEvaluation": "未実施",
+  "physicalMobile": "未実施",
+  "rows": [
+    {
+      "path": "/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/about/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/career/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/ai-technical-investigation/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/ai-technical-investigation/background/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/ai-technical-investigation/crash-resolution/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/ai-technical-investigation/findings-and-evaluation/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/ai-technical-investigation/initial-investigation/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/ai-technical-investigation/investigation-input/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/ai-technical-investigation/investigation-scope/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/ai-technical-investigation/memory-leak-investigation/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/ai-technical-investigation/reusable-method/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/ai-technical-investigation/shared-library-investigation/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/asset-management-app-a-architecture/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/asset-management-app-a-architecture/business-requirements/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/asset-management-app-a-architecture/cashflow-and-input/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/asset-management-app-a-architecture/development-management/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/asset-management-app-a-architecture/market-data/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/asset-management-app-a-architecture/requirements/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/asset-management-app-a-architecture/review-and-quality/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/customer-support-ai-dx/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/customer-support-ai-dx/customer-experience/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/customer-support-ai-dx/design-principles/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/customer-support-ai-dx/executive-summary/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/customer-support-ai-dx/human-handoff/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/customer-support-ai-dx/knowledge-design/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/customer-support-ai-dx/poc-effect-evaluation/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/customer-support-ai-dx/poc-evaluation/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/customer-support-ai-dx/poc-metadata-improvement/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/customer-support-ai-dx/responsibility-boundary/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/customer-support-ai-dx/stopping-conditions/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/customer-support-ai-dx/why-ai/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/specification-debt-review/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/system-understanding/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/system-understanding/connecting-ui-and-internals/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/system-understanding/human-and-ai-knowledge/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/system-understanding/project-structure/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/system-understanding/qa-case-study/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/system-understanding/qa-evaluation/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/system-understanding/qa-operations/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/system-understanding/rag-implementation/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/system-understanding/rag-improvement/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/system-understanding/recovering-code-structure/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/system-understanding/system-understanding-problems/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/system-understanding/visualizing-process-flows/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/three-ai-maintenance/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/three-ai-maintenance/code-generation-and-unit-tests/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/three-ai-maintenance/cryptography-and-failure-modes/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/three-ai-maintenance/implementation-design/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/three-ai-maintenance/results-and-reflections/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/three-ai-maintenance/reviewable-specifications/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/three-ai-maintenance/sharing-current-specifications/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/three-ai-maintenance/structuring-failure-handling/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/essays/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/essays/ai-capability-and-organization/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [
+        {
+          "key": "organization-hero",
+          "width": 672,
+          "left": 541.1875,
+          "center": 877.1875,
+          "articleCenter": 877.1875,
+          "images": [
+            {
+              "ok": true,
+              "alt": "工房で回転台だけでなく、材料の準備、造形、検査を共同で整える概念イラスト。",
+              "width": 672
+            }
+          ],
+          "caption": "center"
+        },
+        {
+          "key": "organization-cycle",
+          "width": 672,
+          "left": 541.1875,
+          "center": 877.1875,
+          "articleCenter": 877.1875,
+          "images": [
+            {
+              "ok": true,
+              "alt": "工房の試作品と観察記録を囲み、次の作り方を学び直す概念イラスト。",
+              "width": 672
+            }
+          ],
+          "caption": "center"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "/essays/ai-case-sharing-and-judgment/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [
+        {
+          "key": "knowledge-hero",
+          "width": 672,
+          "left": 541.1875,
+          "center": 877.1875,
+          "articleCenter": 877.1875,
+          "images": [
+            {
+              "ok": true,
+              "alt": "完成した椅子だけでなく、接合の仕方と選んだ理由を見せ合う職人の概念イラスト。",
+              "width": 672
+            }
+          ],
+          "caption": "center"
+        },
+        {
+          "key": "knowledge-conditions",
+          "width": 672,
+          "left": 541.1875,
+          "center": 877.1875,
+          "articleCenter": 877.1875,
+          "images": [
+            {
+              "ok": true,
+              "alt": "植物の根と育て方の記録を確かめ、別の鉢の条件へ合わせる概念イラスト。",
+              "width": 672
+            }
+          ],
+          "caption": "center"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "/essays/ai-investment-and-organizational-judgment/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [
+        {
+          "key": "investment-hero",
+          "width": 672,
+          "left": 541.1875,
+          "center": 877.1875,
+          "articleCenter": 877.1875,
+          "images": [
+            {
+              "ok": true,
+              "alt": "書物と設計模型を囲む人々が、必要な仕組みと次の改革をともに考える概念イラスト。",
+              "width": 672
+            }
+          ],
+          "caption": "center"
+        },
+        {
+          "key": "investment-work",
+          "width": 672,
+          "left": 541.1875,
+          "center": 877.1875,
+          "articleCenter": 877.1875,
+          "images": [
+            {
+              "ok": true,
+              "alt": "複雑な紙の作業を机上で整理し、必要な仕事の形を考え直す概念イラスト。",
+              "width": 672
+            }
+          ],
+          "caption": "center"
+        },
+        {
+          "key": "investment-inheritance",
+          "width": 672,
+          "left": 541.1875,
+          "center": 877.1875,
+          "articleCenter": 877.1875,
+          "images": [
+            {
+              "ok": true,
+              "alt": "経験を記した書物を手渡し、異なる計画へ生かそうとする人々の概念イラスト。",
+              "width": 672
+            }
+          ],
+          "caption": "center"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "/essays/ai-roles-beyond-fde/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [
+        {
+          "key": "roles-hero",
+          "width": 672,
+          "left": 541.1875,
+          "center": 877.1875,
+          "articleCenter": 877.1875,
+          "images": [
+            {
+              "ok": true,
+              "alt": "異なる楽器の奏者が同じ楽譜を確かめ、それぞれの役割を合わせる概念イラスト。",
+              "width": 672
+            }
+          ],
+          "caption": "center"
+        },
+        {
+          "key": "roles-handoff",
+          "width": 672,
+          "left": 541.1875,
+          "center": 877.1875,
+          "articleCenter": 877.1875,
+          "images": [
+            {
+              "ok": true,
+              "alt": "付箋を付けた資料と確認の道具を、次の担当者へ手渡す概念イラスト。",
+              "width": 672
+            }
+          ],
+          "caption": "center"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "/essays/ai-technical-debt-and-maintenance/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [
+        {
+          "key": "debt-hero",
+          "width": 672,
+          "left": 541.1875,
+          "center": 877.1875,
+          "articleCenter": 877.1875,
+          "images": [
+            {
+              "ok": true,
+              "alt": "木組みの構造を調べ、必要な接合部だけを慎重に補修する職人の概念イラスト。",
+              "width": 672
+            }
+          ],
+          "caption": "center"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "/essays/ai-verification-cost-and-learning/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [
+        {
+          "key": "verification-hero",
+          "width": 672,
+          "left": 541.1875,
+          "center": 877.1875,
+          "articleCenter": 877.1875,
+          "images": [
+            {
+              "ok": true,
+              "alt": "いくつかの小さな実験候補を前に、観察道具と記録を確かめる人の概念イラスト。",
+              "width": 672
+            }
+          ],
+          "caption": "center"
+        },
+        {
+          "key": "verification-learning",
+          "width": 672,
+          "left": 541.1875,
+          "center": 877.1875,
+          "articleCenter": 877.1875,
+          "images": [
+            {
+              "ok": true,
+              "alt": "異なる観察道具のそばで、確かめた知見を一冊の野帳へ整理する概念イラスト。",
+              "width": 672
+            }
+          ],
+          "caption": "center"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "/essays/from-ai-efficiency-to-value/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [
+        {
+          "key": "time-hero",
+          "width": 672,
+          "left": 541.1875,
+          "center": 877.1875,
+          "articleCenter": 877.1875,
+          "images": [
+            {
+              "ok": true,
+              "alt": "砂時計のそばに本、手入れ道具、小さな苗、空いた椅子が並ぶ概念イラスト。",
+              "width": 672
+            }
+          ],
+          "caption": "center"
+        },
+        {
+          "key": "time-allocation",
+          "width": 672,
+          "left": 541.1875,
+          "center": 877.1875,
+          "articleCenter": 877.1875,
+          "images": [
+            {
+              "ok": true,
+              "alt": "人々が作業用の小片を机に配置し、空白の時間も残しながら計画する概念イラスト。",
+              "width": 672
+            }
+          ],
+          "caption": "center"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "/essays/human-ai-collaborative-review/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [
+        {
+          "key": "review-hero",
+          "width": 672,
+          "left": 541.1875,
+          "center": 877.1875,
+          "articleCenter": 877.1875,
+          "images": [
+            {
+              "ok": true,
+              "alt": "同じ資料を二つの視点で読み、参照資料と確かめ合わせる概念イラスト。",
+              "width": 672
+            }
+          ],
+          "caption": "center"
+        },
+        {
+          "key": "review-author",
+          "width": 672,
+          "left": 541.1875,
+          "center": 877.1875,
+          "articleCenter": 877.1875,
+          "images": [
+            {
+              "ok": true,
+              "alt": "書き手が複数の参照資料へ戻り、原稿の内容を自ら確認する概念イラスト。",
+              "width": 672
+            }
+          ],
+          "caption": "center"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "/essays/it-strategy-and-not-building/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [
+        {
+          "key": "scope-hero",
+          "width": 672,
+          "left": 541.1875,
+          "center": 877.1875,
+          "articleCenter": 877.1875,
+          "images": [
+            {
+              "ok": true,
+              "alt": "設計者が模型の一部を組み立て、既製の道具と何も置かない余白も残す概念イラスト。",
+              "width": 672
+            }
+          ],
+          "caption": "center"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "/essays/legacy-change-and-retirement/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [
+        {
+          "key": "lifecycle-hero",
+          "width": 672,
+          "left": 541.1875,
+          "center": 877.1875,
+          "articleCenter": 877.1875,
+          "images": [
+            {
+              "ok": true,
+              "alt": "古い橋と後継の橋を、人の往来を保ちながら手入れする概念イラスト。",
+              "width": 672
+            }
+          ],
+          "caption": "center"
+        },
+        {
+          "key": "lifecycle-transfer",
+          "width": 672,
+          "left": 541.1875,
+          "center": 877.1875,
+          "articleCenter": 877.1875,
+          "images": [
+            {
+              "ok": true,
+              "alt": "一本の織物を二つの織機の間で丁寧に受け渡す概念イラスト。",
+              "width": 672
+            }
+          ],
+          "caption": "center"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "/essays/strategy-and-design/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/essays/work-and-ai/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/foundations/ai-business-design/evaluating-business-efficiency/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [
+        {
+          "key": "completion-hero",
+          "width": 672,
+          "left": 541.1875,
+          "center": 877.1875,
+          "articleCenter": 877.1875,
+          "images": [
+            {
+              "ok": true,
+              "alt": "整った書類の向こうで、人々が模型と説明を照らし合わせる概念イラスト。",
+              "width": 672
+            }
+          ],
+          "caption": "center"
+        },
+        {
+          "key": "completion-chart",
+          "width": 832,
+          "left": 461.1875,
+          "center": 877.1875,
+          "articleCenter": 877.1875,
+          "images": [
+            {
+              "ok": true,
+              "alt": "従来60分に対し、AI生成10分、内容確認20分、修正20分、説明準備20分、差し戻し30分で合計100分となる説明用の仮例。",
+              "width": 660
+            }
+          ],
+          "caption": "center"
+        },
+        {
+          "key": "completion-explain",
+          "width": 672,
+          "left": 541.1875,
+          "center": 877.1875,
+          "articleCenter": 877.1875,
+          "images": [
+            {
+              "ok": true,
+              "alt": "設計者が資料と小さな構造模型を使い、相手へ仕組みを説明する概念イラスト。",
+              "width": 672
+            }
+          ],
+          "caption": "center"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "/garden-notes/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/projects/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/sitemap/",
+      "width": 1440,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/about/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/career/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/ai-technical-investigation/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/ai-technical-investigation/background/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/ai-technical-investigation/crash-resolution/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/ai-technical-investigation/findings-and-evaluation/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/ai-technical-investigation/initial-investigation/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/ai-technical-investigation/investigation-input/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/ai-technical-investigation/investigation-scope/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/ai-technical-investigation/memory-leak-investigation/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/ai-technical-investigation/reusable-method/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/ai-technical-investigation/shared-library-investigation/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/asset-management-app-a-architecture/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/asset-management-app-a-architecture/business-requirements/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/asset-management-app-a-architecture/cashflow-and-input/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/asset-management-app-a-architecture/development-management/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/asset-management-app-a-architecture/market-data/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/asset-management-app-a-architecture/requirements/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/asset-management-app-a-architecture/review-and-quality/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/customer-support-ai-dx/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/customer-support-ai-dx/customer-experience/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/customer-support-ai-dx/design-principles/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/customer-support-ai-dx/executive-summary/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/customer-support-ai-dx/human-handoff/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/customer-support-ai-dx/knowledge-design/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/customer-support-ai-dx/poc-effect-evaluation/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/customer-support-ai-dx/poc-evaluation/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/customer-support-ai-dx/poc-metadata-improvement/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/customer-support-ai-dx/responsibility-boundary/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/customer-support-ai-dx/stopping-conditions/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/customer-support-ai-dx/why-ai/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/specification-debt-review/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/system-understanding/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/system-understanding/connecting-ui-and-internals/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/system-understanding/human-and-ai-knowledge/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/system-understanding/project-structure/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/system-understanding/qa-case-study/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/system-understanding/qa-evaluation/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/system-understanding/qa-operations/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/system-understanding/rag-implementation/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/system-understanding/rag-improvement/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/system-understanding/recovering-code-structure/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/system-understanding/system-understanding-problems/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/system-understanding/visualizing-process-flows/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/three-ai-maintenance/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/three-ai-maintenance/code-generation-and-unit-tests/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/three-ai-maintenance/cryptography-and-failure-modes/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/three-ai-maintenance/implementation-design/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/three-ai-maintenance/results-and-reflections/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/three-ai-maintenance/reviewable-specifications/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/three-ai-maintenance/sharing-current-specifications/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/three-ai-maintenance/structuring-failure-handling/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/essays/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/essays/ai-capability-and-organization/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [
+        {
+          "key": "organization-hero",
+          "width": 672,
+          "left": 541.1875,
+          "center": 877.1875,
+          "articleCenter": 877.1875,
+          "images": [
+            {
+              "ok": true,
+              "alt": "工房で回転台だけでなく、材料の準備、造形、検査を共同で整える概念イラスト。",
+              "width": 672
+            }
+          ],
+          "caption": "center"
+        },
+        {
+          "key": "organization-cycle",
+          "width": 672,
+          "left": 541.1875,
+          "center": 877.1875,
+          "articleCenter": 877.1875,
+          "images": [
+            {
+              "ok": true,
+              "alt": "工房の試作品と観察記録を囲み、次の作り方を学び直す概念イラスト。",
+              "width": 672
+            }
+          ],
+          "caption": "center"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "/essays/ai-case-sharing-and-judgment/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [
+        {
+          "key": "knowledge-hero",
+          "width": 672,
+          "left": 541.1875,
+          "center": 877.1875,
+          "articleCenter": 877.1875,
+          "images": [
+            {
+              "ok": true,
+              "alt": "完成した椅子だけでなく、接合の仕方と選んだ理由を見せ合う職人の概念イラスト。",
+              "width": 672
+            }
+          ],
+          "caption": "center"
+        },
+        {
+          "key": "knowledge-conditions",
+          "width": 672,
+          "left": 541.1875,
+          "center": 877.1875,
+          "articleCenter": 877.1875,
+          "images": [
+            {
+              "ok": true,
+              "alt": "植物の根と育て方の記録を確かめ、別の鉢の条件へ合わせる概念イラスト。",
+              "width": 672
+            }
+          ],
+          "caption": "center"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "/essays/ai-investment-and-organizational-judgment/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [
+        {
+          "key": "investment-hero",
+          "width": 672,
+          "left": 541.1875,
+          "center": 877.1875,
+          "articleCenter": 877.1875,
+          "images": [
+            {
+              "ok": true,
+              "alt": "書物と設計模型を囲む人々が、必要な仕組みと次の改革をともに考える概念イラスト。",
+              "width": 672
+            }
+          ],
+          "caption": "center"
+        },
+        {
+          "key": "investment-work",
+          "width": 672,
+          "left": 541.1875,
+          "center": 877.1875,
+          "articleCenter": 877.1875,
+          "images": [
+            {
+              "ok": true,
+              "alt": "複雑な紙の作業を机上で整理し、必要な仕事の形を考え直す概念イラスト。",
+              "width": 672
+            }
+          ],
+          "caption": "center"
+        },
+        {
+          "key": "investment-inheritance",
+          "width": 672,
+          "left": 541.1875,
+          "center": 877.1875,
+          "articleCenter": 877.1875,
+          "images": [
+            {
+              "ok": true,
+              "alt": "経験を記した書物を手渡し、異なる計画へ生かそうとする人々の概念イラスト。",
+              "width": 672
+            }
+          ],
+          "caption": "center"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "/essays/ai-roles-beyond-fde/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [
+        {
+          "key": "roles-hero",
+          "width": 672,
+          "left": 541.1875,
+          "center": 877.1875,
+          "articleCenter": 877.1875,
+          "images": [
+            {
+              "ok": true,
+              "alt": "異なる楽器の奏者が同じ楽譜を確かめ、それぞれの役割を合わせる概念イラスト。",
+              "width": 672
+            }
+          ],
+          "caption": "center"
+        },
+        {
+          "key": "roles-handoff",
+          "width": 672,
+          "left": 541.1875,
+          "center": 877.1875,
+          "articleCenter": 877.1875,
+          "images": [
+            {
+              "ok": true,
+              "alt": "付箋を付けた資料と確認の道具を、次の担当者へ手渡す概念イラスト。",
+              "width": 672
+            }
+          ],
+          "caption": "center"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "/essays/ai-technical-debt-and-maintenance/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [
+        {
+          "key": "debt-hero",
+          "width": 672,
+          "left": 541.1875,
+          "center": 877.1875,
+          "articleCenter": 877.1875,
+          "images": [
+            {
+              "ok": true,
+              "alt": "木組みの構造を調べ、必要な接合部だけを慎重に補修する職人の概念イラスト。",
+              "width": 672
+            }
+          ],
+          "caption": "center"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "/essays/ai-verification-cost-and-learning/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [
+        {
+          "key": "verification-hero",
+          "width": 672,
+          "left": 541.1875,
+          "center": 877.1875,
+          "articleCenter": 877.1875,
+          "images": [
+            {
+              "ok": true,
+              "alt": "いくつかの小さな実験候補を前に、観察道具と記録を確かめる人の概念イラスト。",
+              "width": 672
+            }
+          ],
+          "caption": "center"
+        },
+        {
+          "key": "verification-learning",
+          "width": 672,
+          "left": 541.1875,
+          "center": 877.1875,
+          "articleCenter": 877.1875,
+          "images": [
+            {
+              "ok": true,
+              "alt": "異なる観察道具のそばで、確かめた知見を一冊の野帳へ整理する概念イラスト。",
+              "width": 672
+            }
+          ],
+          "caption": "center"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "/essays/from-ai-efficiency-to-value/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [
+        {
+          "key": "time-hero",
+          "width": 672,
+          "left": 541.1875,
+          "center": 877.1875,
+          "articleCenter": 877.1875,
+          "images": [
+            {
+              "ok": true,
+              "alt": "砂時計のそばに本、手入れ道具、小さな苗、空いた椅子が並ぶ概念イラスト。",
+              "width": 672
+            }
+          ],
+          "caption": "center"
+        },
+        {
+          "key": "time-allocation",
+          "width": 672,
+          "left": 541.1875,
+          "center": 877.1875,
+          "articleCenter": 877.1875,
+          "images": [
+            {
+              "ok": true,
+              "alt": "人々が作業用の小片を机に配置し、空白の時間も残しながら計画する概念イラスト。",
+              "width": 672
+            }
+          ],
+          "caption": "center"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "/essays/human-ai-collaborative-review/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [
+        {
+          "key": "review-hero",
+          "width": 672,
+          "left": 541.1875,
+          "center": 877.1875,
+          "articleCenter": 877.1875,
+          "images": [
+            {
+              "ok": true,
+              "alt": "同じ資料を二つの視点で読み、参照資料と確かめ合わせる概念イラスト。",
+              "width": 672
+            }
+          ],
+          "caption": "center"
+        },
+        {
+          "key": "review-author",
+          "width": 672,
+          "left": 541.1875,
+          "center": 877.1875,
+          "articleCenter": 877.1875,
+          "images": [
+            {
+              "ok": true,
+              "alt": "書き手が複数の参照資料へ戻り、原稿の内容を自ら確認する概念イラスト。",
+              "width": 672
+            }
+          ],
+          "caption": "center"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "/essays/it-strategy-and-not-building/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [
+        {
+          "key": "scope-hero",
+          "width": 672,
+          "left": 541.1875,
+          "center": 877.1875,
+          "articleCenter": 877.1875,
+          "images": [
+            {
+              "ok": true,
+              "alt": "設計者が模型の一部を組み立て、既製の道具と何も置かない余白も残す概念イラスト。",
+              "width": 672
+            }
+          ],
+          "caption": "center"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "/essays/legacy-change-and-retirement/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [
+        {
+          "key": "lifecycle-hero",
+          "width": 672,
+          "left": 541.1875,
+          "center": 877.1875,
+          "articleCenter": 877.1875,
+          "images": [
+            {
+              "ok": true,
+              "alt": "古い橋と後継の橋を、人の往来を保ちながら手入れする概念イラスト。",
+              "width": 672
+            }
+          ],
+          "caption": "center"
+        },
+        {
+          "key": "lifecycle-transfer",
+          "width": 672,
+          "left": 541.1875,
+          "center": 877.1875,
+          "articleCenter": 877.1875,
+          "images": [
+            {
+              "ok": true,
+              "alt": "一本の織物を二つの織機の間で丁寧に受け渡す概念イラスト。",
+              "width": 672
+            }
+          ],
+          "caption": "center"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "/essays/strategy-and-design/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/essays/work-and-ai/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/foundations/ai-business-design/evaluating-business-efficiency/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [
+        {
+          "key": "completion-hero",
+          "width": 672,
+          "left": 541.1875,
+          "center": 877.1875,
+          "articleCenter": 877.1875,
+          "images": [
+            {
+              "ok": true,
+              "alt": "整った書類の向こうで、人々が模型と説明を照らし合わせる概念イラスト。",
+              "width": 672
+            }
+          ],
+          "caption": "center"
+        },
+        {
+          "key": "completion-chart",
+          "width": 832,
+          "left": 461.1875,
+          "center": 877.1875,
+          "articleCenter": 877.1875,
+          "images": [
+            {
+              "ok": true,
+              "alt": "従来60分に対し、AI生成10分、内容確認20分、修正20分、説明準備20分、差し戻し30分で合計100分となる説明用の仮例。",
+              "width": 660
+            }
+          ],
+          "caption": "center"
+        },
+        {
+          "key": "completion-explain",
+          "width": 672,
+          "left": 541.1875,
+          "center": 877.1875,
+          "articleCenter": 877.1875,
+          "images": [
+            {
+              "ok": true,
+              "alt": "設計者が資料と小さな構造模型を使い、相手へ仕組みを説明する概念イラスト。",
+              "width": 672
+            }
+          ],
+          "caption": "center"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "/garden-notes/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/projects/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/sitemap/",
+      "width": 1440,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/",
+      "width": 390,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/about/",
+      "width": 390,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/career/",
+      "width": 390,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/",
+      "width": 390,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/ai-technical-investigation/",
+      "width": 390,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/ai-technical-investigation/background/",
+      "width": 390,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/ai-technical-investigation/crash-resolution/",
+      "width": 390,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/ai-technical-investigation/findings-and-evaluation/",
+      "width": 390,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/ai-technical-investigation/initial-investigation/",
+      "width": 390,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/ai-technical-investigation/investigation-input/",
+      "width": 390,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/ai-technical-investigation/investigation-scope/",
+      "width": 390,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/ai-technical-investigation/memory-leak-investigation/",
+      "width": 390,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/ai-technical-investigation/reusable-method/",
+      "width": 390,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/ai-technical-investigation/shared-library-investigation/",
+      "width": 390,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/asset-management-app-a-architecture/",
+      "width": 390,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/asset-management-app-a-architecture/business-requirements/",
+      "width": 390,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/asset-management-app-a-architecture/cashflow-and-input/",
+      "width": 390,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/asset-management-app-a-architecture/development-management/",
+      "width": 390,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/asset-management-app-a-architecture/market-data/",
+      "width": 390,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/asset-management-app-a-architecture/requirements/",
+      "width": 390,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/asset-management-app-a-architecture/review-and-quality/",
+      "width": 390,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/customer-support-ai-dx/",
+      "width": 390,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/customer-support-ai-dx/customer-experience/",
+      "width": 390,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/customer-support-ai-dx/design-principles/",
+      "width": 390,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/customer-support-ai-dx/executive-summary/",
+      "width": 390,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/customer-support-ai-dx/human-handoff/",
+      "width": 390,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/customer-support-ai-dx/knowledge-design/",
+      "width": 390,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/customer-support-ai-dx/poc-effect-evaluation/",
+      "width": 390,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/customer-support-ai-dx/poc-evaluation/",
+      "width": 390,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/customer-support-ai-dx/poc-metadata-improvement/",
+      "width": 390,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/customer-support-ai-dx/responsibility-boundary/",
+      "width": 390,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/customer-support-ai-dx/stopping-conditions/",
+      "width": 390,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/customer-support-ai-dx/why-ai/",
+      "width": 390,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/specification-debt-review/",
+      "width": 390,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/system-understanding/",
+      "width": 390,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/system-understanding/connecting-ui-and-internals/",
+      "width": 390,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/system-understanding/human-and-ai-knowledge/",
+      "width": 390,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/system-understanding/project-structure/",
+      "width": 390,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/system-understanding/qa-case-study/",
+      "width": 390,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/system-understanding/qa-evaluation/",
+      "width": 390,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/system-understanding/qa-operations/",
+      "width": 390,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/system-understanding/rag-implementation/",
+      "width": 390,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/system-understanding/rag-improvement/",
+      "width": 390,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/system-understanding/recovering-code-structure/",
+      "width": 390,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/system-understanding/system-understanding-problems/",
+      "width": 390,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/system-understanding/visualizing-process-flows/",
+      "width": 390,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/three-ai-maintenance/",
+      "width": 390,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/three-ai-maintenance/code-generation-and-unit-tests/",
+      "width": 390,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/three-ai-maintenance/cryptography-and-failure-modes/",
+      "width": 390,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/three-ai-maintenance/implementation-design/",
+      "width": 390,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/three-ai-maintenance/results-and-reflections/",
+      "width": 390,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/three-ai-maintenance/reviewable-specifications/",
+      "width": 390,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/three-ai-maintenance/sharing-current-specifications/",
+      "width": 390,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/three-ai-maintenance/structuring-failure-handling/",
+      "width": 390,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/essays/",
+      "width": 390,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/essays/ai-capability-and-organization/",
+      "width": 390,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [
+        {
+          "key": "organization-hero",
+          "width": 358,
+          "left": 16,
+          "center": 195,
+          "articleCenter": 195,
+          "images": [
+            {
+              "ok": true,
+              "alt": "工房で回転台だけでなく、材料の準備、造形、検査を共同で整える概念イラスト。",
+              "width": 358
+            }
+          ],
+          "caption": "center"
+        },
+        {
+          "key": "organization-cycle",
+          "width": 358,
+          "left": 16,
+          "center": 195,
+          "articleCenter": 195,
+          "images": [
+            {
+              "ok": true,
+              "alt": "工房の試作品と観察記録を囲み、次の作り方を学び直す概念イラスト。",
+              "width": 358
+            }
+          ],
+          "caption": "center"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "/essays/ai-case-sharing-and-judgment/",
+      "width": 390,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [
+        {
+          "key": "knowledge-hero",
+          "width": 358,
+          "left": 16,
+          "center": 195,
+          "articleCenter": 195,
+          "images": [
+            {
+              "ok": true,
+              "alt": "完成した椅子だけでなく、接合の仕方と選んだ理由を見せ合う職人の概念イラスト。",
+              "width": 358
+            }
+          ],
+          "caption": "center"
+        },
+        {
+          "key": "knowledge-conditions",
+          "width": 358,
+          "left": 16,
+          "center": 195,
+          "articleCenter": 195,
+          "images": [
+            {
+              "ok": true,
+              "alt": "植物の根と育て方の記録を確かめ、別の鉢の条件へ合わせる概念イラスト。",
+              "width": 358
+            }
+          ],
+          "caption": "center"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "/essays/ai-investment-and-organizational-judgment/",
+      "width": 390,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [
+        {
+          "key": "investment-hero",
+          "width": 358,
+          "left": 16,
+          "center": 195,
+          "articleCenter": 195,
+          "images": [
+            {
+              "ok": true,
+              "alt": "書物と設計模型を囲む人々が、必要な仕組みと次の改革をともに考える概念イラスト。",
+              "width": 358
+            }
+          ],
+          "caption": "center"
+        },
+        {
+          "key": "investment-work",
+          "width": 358,
+          "left": 16,
+          "center": 195,
+          "articleCenter": 195,
+          "images": [
+            {
+              "ok": true,
+              "alt": "複雑な紙の作業を机上で整理し、必要な仕事の形を考え直す概念イラスト。",
+              "width": 358
+            }
+          ],
+          "caption": "center"
+        },
+        {
+          "key": "investment-inheritance",
+          "width": 358,
+          "left": 16,
+          "center": 195,
+          "articleCenter": 195,
+          "images": [
+            {
+              "ok": true,
+              "alt": "経験を記した書物を手渡し、異なる計画へ生かそうとする人々の概念イラスト。",
+              "width": 358
+            }
+          ],
+          "caption": "center"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "/essays/ai-roles-beyond-fde/",
+      "width": 390,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [
+        {
+          "key": "roles-hero",
+          "width": 358,
+          "left": 16,
+          "center": 195,
+          "articleCenter": 195,
+          "images": [
+            {
+              "ok": true,
+              "alt": "異なる楽器の奏者が同じ楽譜を確かめ、それぞれの役割を合わせる概念イラスト。",
+              "width": 358
+            }
+          ],
+          "caption": "center"
+        },
+        {
+          "key": "roles-handoff",
+          "width": 358,
+          "left": 16,
+          "center": 195,
+          "articleCenter": 195,
+          "images": [
+            {
+              "ok": true,
+              "alt": "付箋を付けた資料と確認の道具を、次の担当者へ手渡す概念イラスト。",
+              "width": 358
+            }
+          ],
+          "caption": "center"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "/essays/ai-technical-debt-and-maintenance/",
+      "width": 390,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [
+        {
+          "key": "debt-hero",
+          "width": 358,
+          "left": 16,
+          "center": 195,
+          "articleCenter": 195,
+          "images": [
+            {
+              "ok": true,
+              "alt": "木組みの構造を調べ、必要な接合部だけを慎重に補修する職人の概念イラスト。",
+              "width": 358
+            }
+          ],
+          "caption": "center"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "/essays/ai-verification-cost-and-learning/",
+      "width": 390,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [
+        {
+          "key": "verification-hero",
+          "width": 358,
+          "left": 16,
+          "center": 195,
+          "articleCenter": 195,
+          "images": [
+            {
+              "ok": true,
+              "alt": "いくつかの小さな実験候補を前に、観察道具と記録を確かめる人の概念イラスト。",
+              "width": 358
+            }
+          ],
+          "caption": "center"
+        },
+        {
+          "key": "verification-learning",
+          "width": 358,
+          "left": 16,
+          "center": 195,
+          "articleCenter": 195,
+          "images": [
+            {
+              "ok": true,
+              "alt": "異なる観察道具のそばで、確かめた知見を一冊の野帳へ整理する概念イラスト。",
+              "width": 358
+            }
+          ],
+          "caption": "center"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "/essays/from-ai-efficiency-to-value/",
+      "width": 390,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [
+        {
+          "key": "time-hero",
+          "width": 358,
+          "left": 16,
+          "center": 195,
+          "articleCenter": 195,
+          "images": [
+            {
+              "ok": true,
+              "alt": "砂時計のそばに本、手入れ道具、小さな苗、空いた椅子が並ぶ概念イラスト。",
+              "width": 358
+            }
+          ],
+          "caption": "center"
+        },
+        {
+          "key": "time-allocation",
+          "width": 358,
+          "left": 16,
+          "center": 195,
+          "articleCenter": 195,
+          "images": [
+            {
+              "ok": true,
+              "alt": "人々が作業用の小片を机に配置し、空白の時間も残しながら計画する概念イラスト。",
+              "width": 358
+            }
+          ],
+          "caption": "center"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "/essays/human-ai-collaborative-review/",
+      "width": 390,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [
+        {
+          "key": "review-hero",
+          "width": 358,
+          "left": 16,
+          "center": 195,
+          "articleCenter": 195,
+          "images": [
+            {
+              "ok": true,
+              "alt": "同じ資料を二つの視点で読み、参照資料と確かめ合わせる概念イラスト。",
+              "width": 358
+            }
+          ],
+          "caption": "center"
+        },
+        {
+          "key": "review-author",
+          "width": 358,
+          "left": 16,
+          "center": 195,
+          "articleCenter": 195,
+          "images": [
+            {
+              "ok": true,
+              "alt": "書き手が複数の参照資料へ戻り、原稿の内容を自ら確認する概念イラスト。",
+              "width": 358
+            }
+          ],
+          "caption": "center"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "/essays/it-strategy-and-not-building/",
+      "width": 390,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [
+        {
+          "key": "scope-hero",
+          "width": 358,
+          "left": 16,
+          "center": 195,
+          "articleCenter": 195,
+          "images": [
+            {
+              "ok": true,
+              "alt": "設計者が模型の一部を組み立て、既製の道具と何も置かない余白も残す概念イラスト。",
+              "width": 358
+            }
+          ],
+          "caption": "center"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "/essays/legacy-change-and-retirement/",
+      "width": 390,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [
+        {
+          "key": "lifecycle-hero",
+          "width": 358,
+          "left": 16,
+          "center": 195,
+          "articleCenter": 195,
+          "images": [
+            {
+              "ok": true,
+              "alt": "古い橋と後継の橋を、人の往来を保ちながら手入れする概念イラスト。",
+              "width": 358
+            }
+          ],
+          "caption": "center"
+        },
+        {
+          "key": "lifecycle-transfer",
+          "width": 358,
+          "left": 16,
+          "center": 195,
+          "articleCenter": 195,
+          "images": [
+            {
+              "ok": true,
+              "alt": "一本の織物を二つの織機の間で丁寧に受け渡す概念イラスト。",
+              "width": 358
+            }
+          ],
+          "caption": "center"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "/essays/strategy-and-design/",
+      "width": 390,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/essays/work-and-ai/",
+      "width": 390,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/foundations/ai-business-design/evaluating-business-efficiency/",
+      "width": 390,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [
+        {
+          "key": "completion-hero",
+          "width": 358,
+          "left": 16,
+          "center": 195,
+          "articleCenter": 195,
+          "images": [
+            {
+              "ok": true,
+              "alt": "整った書類の向こうで、人々が模型と説明を照らし合わせる概念イラスト。",
+              "width": 358
+            }
+          ],
+          "caption": "center"
+        },
+        {
+          "key": "completion-chart",
+          "width": 358,
+          "left": 16,
+          "center": 195,
+          "articleCenter": 195,
+          "images": [
+            {
+              "ok": true,
+              "alt": "従来60分に対し、AI生成10分、内容確認20分、修正20分、説明準備20分、差し戻し30分で合計100分となる説明用の仮例。",
+              "width": 280
+            }
+          ],
+          "caption": "center"
+        },
+        {
+          "key": "completion-explain",
+          "width": 358,
+          "left": 16,
+          "center": 195,
+          "articleCenter": 195,
+          "images": [
+            {
+              "ok": true,
+              "alt": "設計者が資料と小さな構造模型を使い、相手へ仕組みを説明する概念イラスト。",
+              "width": 358
+            }
+          ],
+          "caption": "center"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "/garden-notes/",
+      "width": 390,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/projects/",
+      "width": 390,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/sitemap/",
+      "width": 390,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/about/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/career/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/ai-technical-investigation/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/ai-technical-investigation/background/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/ai-technical-investigation/crash-resolution/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/ai-technical-investigation/findings-and-evaluation/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/ai-technical-investigation/initial-investigation/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/ai-technical-investigation/investigation-input/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/ai-technical-investigation/investigation-scope/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/ai-technical-investigation/memory-leak-investigation/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/ai-technical-investigation/reusable-method/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/ai-technical-investigation/shared-library-investigation/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/asset-management-app-a-architecture/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/asset-management-app-a-architecture/business-requirements/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/asset-management-app-a-architecture/cashflow-and-input/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/asset-management-app-a-architecture/development-management/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/asset-management-app-a-architecture/market-data/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/asset-management-app-a-architecture/requirements/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/asset-management-app-a-architecture/review-and-quality/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/customer-support-ai-dx/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/customer-support-ai-dx/customer-experience/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/customer-support-ai-dx/design-principles/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/customer-support-ai-dx/executive-summary/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/customer-support-ai-dx/human-handoff/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/customer-support-ai-dx/knowledge-design/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/customer-support-ai-dx/poc-effect-evaluation/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/customer-support-ai-dx/poc-evaluation/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/customer-support-ai-dx/poc-metadata-improvement/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/customer-support-ai-dx/responsibility-boundary/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/customer-support-ai-dx/stopping-conditions/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/customer-support-ai-dx/why-ai/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/specification-debt-review/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/system-understanding/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/system-understanding/connecting-ui-and-internals/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/system-understanding/human-and-ai-knowledge/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/system-understanding/project-structure/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/system-understanding/qa-case-study/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/system-understanding/qa-evaluation/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/system-understanding/qa-operations/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/system-understanding/rag-implementation/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/system-understanding/rag-improvement/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/system-understanding/recovering-code-structure/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/system-understanding/system-understanding-problems/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/system-understanding/visualizing-process-flows/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/three-ai-maintenance/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/three-ai-maintenance/code-generation-and-unit-tests/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/three-ai-maintenance/cryptography-and-failure-modes/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/three-ai-maintenance/implementation-design/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/three-ai-maintenance/results-and-reflections/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/three-ai-maintenance/reviewable-specifications/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/three-ai-maintenance/sharing-current-specifications/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/cases/three-ai-maintenance/structuring-failure-handling/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/essays/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/essays/ai-capability-and-organization/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [
+        {
+          "key": "organization-hero",
+          "width": 358,
+          "left": 16,
+          "center": 195,
+          "articleCenter": 195,
+          "images": [
+            {
+              "ok": true,
+              "alt": "工房で回転台だけでなく、材料の準備、造形、検査を共同で整える概念イラスト。",
+              "width": 358
+            }
+          ],
+          "caption": "center"
+        },
+        {
+          "key": "organization-cycle",
+          "width": 358,
+          "left": 16,
+          "center": 195,
+          "articleCenter": 195,
+          "images": [
+            {
+              "ok": true,
+              "alt": "工房の試作品と観察記録を囲み、次の作り方を学び直す概念イラスト。",
+              "width": 358
+            }
+          ],
+          "caption": "center"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "/essays/ai-case-sharing-and-judgment/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [
+        {
+          "key": "knowledge-hero",
+          "width": 358,
+          "left": 16,
+          "center": 195,
+          "articleCenter": 195,
+          "images": [
+            {
+              "ok": true,
+              "alt": "完成した椅子だけでなく、接合の仕方と選んだ理由を見せ合う職人の概念イラスト。",
+              "width": 358
+            }
+          ],
+          "caption": "center"
+        },
+        {
+          "key": "knowledge-conditions",
+          "width": 358,
+          "left": 16,
+          "center": 195,
+          "articleCenter": 195,
+          "images": [
+            {
+              "ok": true,
+              "alt": "植物の根と育て方の記録を確かめ、別の鉢の条件へ合わせる概念イラスト。",
+              "width": 358
+            }
+          ],
+          "caption": "center"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "/essays/ai-investment-and-organizational-judgment/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [
+        {
+          "key": "investment-hero",
+          "width": 358,
+          "left": 16,
+          "center": 195,
+          "articleCenter": 195,
+          "images": [
+            {
+              "ok": true,
+              "alt": "書物と設計模型を囲む人々が、必要な仕組みと次の改革をともに考える概念イラスト。",
+              "width": 358
+            }
+          ],
+          "caption": "center"
+        },
+        {
+          "key": "investment-work",
+          "width": 358,
+          "left": 16,
+          "center": 195,
+          "articleCenter": 195,
+          "images": [
+            {
+              "ok": true,
+              "alt": "複雑な紙の作業を机上で整理し、必要な仕事の形を考え直す概念イラスト。",
+              "width": 358
+            }
+          ],
+          "caption": "center"
+        },
+        {
+          "key": "investment-inheritance",
+          "width": 358,
+          "left": 16,
+          "center": 195,
+          "articleCenter": 195,
+          "images": [
+            {
+              "ok": true,
+              "alt": "経験を記した書物を手渡し、異なる計画へ生かそうとする人々の概念イラスト。",
+              "width": 358
+            }
+          ],
+          "caption": "center"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "/essays/ai-roles-beyond-fde/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [
+        {
+          "key": "roles-hero",
+          "width": 358,
+          "left": 16,
+          "center": 195,
+          "articleCenter": 195,
+          "images": [
+            {
+              "ok": true,
+              "alt": "異なる楽器の奏者が同じ楽譜を確かめ、それぞれの役割を合わせる概念イラスト。",
+              "width": 358
+            }
+          ],
+          "caption": "center"
+        },
+        {
+          "key": "roles-handoff",
+          "width": 358,
+          "left": 16,
+          "center": 195,
+          "articleCenter": 195,
+          "images": [
+            {
+              "ok": true,
+              "alt": "付箋を付けた資料と確認の道具を、次の担当者へ手渡す概念イラスト。",
+              "width": 358
+            }
+          ],
+          "caption": "center"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "/essays/ai-technical-debt-and-maintenance/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [
+        {
+          "key": "debt-hero",
+          "width": 358,
+          "left": 16,
+          "center": 195,
+          "articleCenter": 195,
+          "images": [
+            {
+              "ok": true,
+              "alt": "木組みの構造を調べ、必要な接合部だけを慎重に補修する職人の概念イラスト。",
+              "width": 358
+            }
+          ],
+          "caption": "center"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "/essays/ai-verification-cost-and-learning/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [
+        {
+          "key": "verification-hero",
+          "width": 358,
+          "left": 16,
+          "center": 195,
+          "articleCenter": 195,
+          "images": [
+            {
+              "ok": true,
+              "alt": "いくつかの小さな実験候補を前に、観察道具と記録を確かめる人の概念イラスト。",
+              "width": 358
+            }
+          ],
+          "caption": "center"
+        },
+        {
+          "key": "verification-learning",
+          "width": 358,
+          "left": 16,
+          "center": 195,
+          "articleCenter": 195,
+          "images": [
+            {
+              "ok": true,
+              "alt": "異なる観察道具のそばで、確かめた知見を一冊の野帳へ整理する概念イラスト。",
+              "width": 358
+            }
+          ],
+          "caption": "center"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "/essays/from-ai-efficiency-to-value/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [
+        {
+          "key": "time-hero",
+          "width": 358,
+          "left": 16,
+          "center": 195,
+          "articleCenter": 195,
+          "images": [
+            {
+              "ok": true,
+              "alt": "砂時計のそばに本、手入れ道具、小さな苗、空いた椅子が並ぶ概念イラスト。",
+              "width": 358
+            }
+          ],
+          "caption": "center"
+        },
+        {
+          "key": "time-allocation",
+          "width": 358,
+          "left": 16,
+          "center": 195,
+          "articleCenter": 195,
+          "images": [
+            {
+              "ok": true,
+              "alt": "人々が作業用の小片を机に配置し、空白の時間も残しながら計画する概念イラスト。",
+              "width": 358
+            }
+          ],
+          "caption": "center"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "/essays/human-ai-collaborative-review/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [
+        {
+          "key": "review-hero",
+          "width": 358,
+          "left": 16,
+          "center": 195,
+          "articleCenter": 195,
+          "images": [
+            {
+              "ok": true,
+              "alt": "同じ資料を二つの視点で読み、参照資料と確かめ合わせる概念イラスト。",
+              "width": 358
+            }
+          ],
+          "caption": "center"
+        },
+        {
+          "key": "review-author",
+          "width": 358,
+          "left": 16,
+          "center": 195,
+          "articleCenter": 195,
+          "images": [
+            {
+              "ok": true,
+              "alt": "書き手が複数の参照資料へ戻り、原稿の内容を自ら確認する概念イラスト。",
+              "width": 358
+            }
+          ],
+          "caption": "center"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "/essays/it-strategy-and-not-building/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [
+        {
+          "key": "scope-hero",
+          "width": 358,
+          "left": 16,
+          "center": 195,
+          "articleCenter": 195,
+          "images": [
+            {
+              "ok": true,
+              "alt": "設計者が模型の一部を組み立て、既製の道具と何も置かない余白も残す概念イラスト。",
+              "width": 358
+            }
+          ],
+          "caption": "center"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "/essays/legacy-change-and-retirement/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [
+        {
+          "key": "lifecycle-hero",
+          "width": 358,
+          "left": 16,
+          "center": 195,
+          "articleCenter": 195,
+          "images": [
+            {
+              "ok": true,
+              "alt": "古い橋と後継の橋を、人の往来を保ちながら手入れする概念イラスト。",
+              "width": 358
+            }
+          ],
+          "caption": "center"
+        },
+        {
+          "key": "lifecycle-transfer",
+          "width": 358,
+          "left": 16,
+          "center": 195,
+          "articleCenter": 195,
+          "images": [
+            {
+              "ok": true,
+              "alt": "一本の織物を二つの織機の間で丁寧に受け渡す概念イラスト。",
+              "width": 358
+            }
+          ],
+          "caption": "center"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "/essays/strategy-and-design/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/essays/work-and-ai/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/foundations/ai-business-design/evaluating-business-efficiency/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [
+        {
+          "key": "completion-hero",
+          "width": 358,
+          "left": 16,
+          "center": 195,
+          "articleCenter": 195,
+          "images": [
+            {
+              "ok": true,
+              "alt": "整った書類の向こうで、人々が模型と説明を照らし合わせる概念イラスト。",
+              "width": 358
+            }
+          ],
+          "caption": "center"
+        },
+        {
+          "key": "completion-chart",
+          "width": 358,
+          "left": 16,
+          "center": 195,
+          "articleCenter": 195,
+          "images": [
+            {
+              "ok": true,
+              "alt": "従来60分に対し、AI生成10分、内容確認20分、修正20分、説明準備20分、差し戻し30分で合計100分となる説明用の仮例。",
+              "width": 280
+            }
+          ],
+          "caption": "center"
+        },
+        {
+          "key": "completion-explain",
+          "width": 358,
+          "left": 16,
+          "center": 195,
+          "articleCenter": 195,
+          "images": [
+            {
+              "ok": true,
+              "alt": "設計者が資料と小さな構造模型を使い、相手へ仕組みを説明する概念イラスト。",
+              "width": 358
+            }
+          ],
+          "caption": "center"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "/garden-notes/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/projects/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/sitemap/",
+      "width": 390,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [],
+      "errors": []
+    },
+    {
+      "path": "/essays/ai-investment-and-organizational-judgment/",
+      "width": 320,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [
+        {
+          "key": "investment-hero",
+          "width": 288,
+          "left": 16,
+          "center": 160,
+          "articleCenter": 160,
+          "images": [
+            {
+              "ok": true,
+              "alt": "書物と設計模型を囲む人々が、必要な仕組みと次の改革をともに考える概念イラスト。",
+              "width": 288
+            }
+          ],
+          "caption": "center"
+        },
+        {
+          "key": "investment-work",
+          "width": 288,
+          "left": 16,
+          "center": 160,
+          "articleCenter": 160,
+          "images": [
+            {
+              "ok": true,
+              "alt": "複雑な紙の作業を机上で整理し、必要な仕事の形を考え直す概念イラスト。",
+              "width": 288
+            }
+          ],
+          "caption": "center"
+        },
+        {
+          "key": "investment-inheritance",
+          "width": 288,
+          "left": 16,
+          "center": 160,
+          "articleCenter": 160,
+          "images": [
+            {
+              "ok": true,
+              "alt": "経験を記した書物を手渡し、異なる計画へ生かそうとする人々の概念イラスト。",
+              "width": 288
+            }
+          ],
+          "caption": "center"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "/essays/ai-technical-debt-and-maintenance/",
+      "width": 320,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [
+        {
+          "key": "debt-hero",
+          "width": 288,
+          "left": 16,
+          "center": 160,
+          "articleCenter": 160,
+          "images": [
+            {
+              "ok": true,
+              "alt": "木組みの構造を調べ、必要な接合部だけを慎重に補修する職人の概念イラスト。",
+              "width": 288
+            }
+          ],
+          "caption": "center"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "/essays/it-strategy-and-not-building/",
+      "width": 320,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [
+        {
+          "key": "scope-hero",
+          "width": 288,
+          "left": 16,
+          "center": 160,
+          "articleCenter": 160,
+          "images": [
+            {
+              "ok": true,
+              "alt": "設計者が模型の一部を組み立て、既製の道具と何も置かない余白も残す概念イラスト。",
+              "width": 288
+            }
+          ],
+          "caption": "center"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "/essays/ai-verification-cost-and-learning/",
+      "width": 320,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [
+        {
+          "key": "verification-hero",
+          "width": 288,
+          "left": 16,
+          "center": 160,
+          "articleCenter": 160,
+          "images": [
+            {
+              "ok": true,
+              "alt": "いくつかの小さな実験候補を前に、観察道具と記録を確かめる人の概念イラスト。",
+              "width": 288
+            }
+          ],
+          "caption": "center"
+        },
+        {
+          "key": "verification-learning",
+          "width": 288,
+          "left": 16,
+          "center": 160,
+          "articleCenter": 160,
+          "images": [
+            {
+              "ok": true,
+              "alt": "異なる観察道具のそばで、確かめた知見を一冊の野帳へ整理する概念イラスト。",
+              "width": 288
+            }
+          ],
+          "caption": "center"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "/essays/legacy-change-and-retirement/",
+      "width": 320,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [
+        {
+          "key": "lifecycle-hero",
+          "width": 288,
+          "left": 16,
+          "center": 160,
+          "articleCenter": 160,
+          "images": [
+            {
+              "ok": true,
+              "alt": "古い橋と後継の橋を、人の往来を保ちながら手入れする概念イラスト。",
+              "width": 288
+            }
+          ],
+          "caption": "center"
+        },
+        {
+          "key": "lifecycle-transfer",
+          "width": 288,
+          "left": 16,
+          "center": 160,
+          "articleCenter": 160,
+          "images": [
+            {
+              "ok": true,
+              "alt": "一本の織物を二つの織機の間で丁寧に受け渡す概念イラスト。",
+              "width": 288
+            }
+          ],
+          "caption": "center"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "/essays/ai-roles-beyond-fde/",
+      "width": 320,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [
+        {
+          "key": "roles-hero",
+          "width": 288,
+          "left": 16,
+          "center": 160,
+          "articleCenter": 160,
+          "images": [
+            {
+              "ok": true,
+              "alt": "異なる楽器の奏者が同じ楽譜を確かめ、それぞれの役割を合わせる概念イラスト。",
+              "width": 288
+            }
+          ],
+          "caption": "center"
+        },
+        {
+          "key": "roles-handoff",
+          "width": 288,
+          "left": 16,
+          "center": 160,
+          "articleCenter": 160,
+          "images": [
+            {
+              "ok": true,
+              "alt": "付箋を付けた資料と確認の道具を、次の担当者へ手渡す概念イラスト。",
+              "width": 288
+            }
+          ],
+          "caption": "center"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "/essays/ai-capability-and-organization/",
+      "width": 320,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [
+        {
+          "key": "organization-hero",
+          "width": 288,
+          "left": 16,
+          "center": 160,
+          "articleCenter": 160,
+          "images": [
+            {
+              "ok": true,
+              "alt": "工房で回転台だけでなく、材料の準備、造形、検査を共同で整える概念イラスト。",
+              "width": 288
+            }
+          ],
+          "caption": "center"
+        },
+        {
+          "key": "organization-cycle",
+          "width": 288,
+          "left": 16,
+          "center": 160,
+          "articleCenter": 160,
+          "images": [
+            {
+              "ok": true,
+              "alt": "工房の試作品と観察記録を囲み、次の作り方を学び直す概念イラスト。",
+              "width": 288
+            }
+          ],
+          "caption": "center"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "/essays/ai-case-sharing-and-judgment/",
+      "width": 320,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [
+        {
+          "key": "knowledge-hero",
+          "width": 288,
+          "left": 16,
+          "center": 160,
+          "articleCenter": 160,
+          "images": [
+            {
+              "ok": true,
+              "alt": "完成した椅子だけでなく、接合の仕方と選んだ理由を見せ合う職人の概念イラスト。",
+              "width": 288
+            }
+          ],
+          "caption": "center"
+        },
+        {
+          "key": "knowledge-conditions",
+          "width": 288,
+          "left": 16,
+          "center": 160,
+          "articleCenter": 160,
+          "images": [
+            {
+              "ok": true,
+              "alt": "植物の根と育て方の記録を確かめ、別の鉢の条件へ合わせる概念イラスト。",
+              "width": 288
+            }
+          ],
+          "caption": "center"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "/essays/from-ai-efficiency-to-value/",
+      "width": 320,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [
+        {
+          "key": "time-hero",
+          "width": 288,
+          "left": 16,
+          "center": 160,
+          "articleCenter": 160,
+          "images": [
+            {
+              "ok": true,
+              "alt": "砂時計のそばに本、手入れ道具、小さな苗、空いた椅子が並ぶ概念イラスト。",
+              "width": 288
+            }
+          ],
+          "caption": "center"
+        },
+        {
+          "key": "time-allocation",
+          "width": 288,
+          "left": 16,
+          "center": 160,
+          "articleCenter": 160,
+          "images": [
+            {
+              "ok": true,
+              "alt": "人々が作業用の小片を机に配置し、空白の時間も残しながら計画する概念イラスト。",
+              "width": 288
+            }
+          ],
+          "caption": "center"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "/essays/human-ai-collaborative-review/",
+      "width": 320,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [
+        {
+          "key": "review-hero",
+          "width": 288,
+          "left": 16,
+          "center": 160,
+          "articleCenter": 160,
+          "images": [
+            {
+              "ok": true,
+              "alt": "同じ資料を二つの視点で読み、参照資料と確かめ合わせる概念イラスト。",
+              "width": 288
+            }
+          ],
+          "caption": "center"
+        },
+        {
+          "key": "review-author",
+          "width": 288,
+          "left": 16,
+          "center": 160,
+          "articleCenter": 160,
+          "images": [
+            {
+              "ok": true,
+              "alt": "書き手が複数の参照資料へ戻り、原稿の内容を自ら確認する概念イラスト。",
+              "width": 288
+            }
+          ],
+          "caption": "center"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "/foundations/ai-business-design/evaluating-business-efficiency/",
+      "width": 320,
+      "theme": "light",
+      "overflow": 0,
+      "figures": [
+        {
+          "key": "completion-hero",
+          "width": 288,
+          "left": 16,
+          "center": 160,
+          "articleCenter": 160,
+          "images": [
+            {
+              "ok": true,
+              "alt": "整った書類の向こうで、人々が模型と説明を照らし合わせる概念イラスト。",
+              "width": 288
+            }
+          ],
+          "caption": "center"
+        },
+        {
+          "key": "completion-chart",
+          "width": 288,
+          "left": 16,
+          "center": 160,
+          "articleCenter": 160,
+          "images": [
+            {
+              "ok": true,
+              "alt": "従来60分に対し、AI生成10分、内容確認20分、修正20分、説明準備20分、差し戻し30分で合計100分となる説明用の仮例。",
+              "width": 280
+            }
+          ],
+          "caption": "center"
+        },
+        {
+          "key": "completion-explain",
+          "width": 288,
+          "left": 16,
+          "center": 160,
+          "articleCenter": 160,
+          "images": [
+            {
+              "ok": true,
+              "alt": "設計者が資料と小さな構造模型を使い、相手へ仕組みを説明する概念イラスト。",
+              "width": 288
+            }
+          ],
+          "caption": "center"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "/essays/ai-investment-and-organizational-judgment/",
+      "width": 320,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [
+        {
+          "key": "investment-hero",
+          "width": 288,
+          "left": 16,
+          "center": 160,
+          "articleCenter": 160,
+          "images": [
+            {
+              "ok": true,
+              "alt": "書物と設計模型を囲む人々が、必要な仕組みと次の改革をともに考える概念イラスト。",
+              "width": 288
+            }
+          ],
+          "caption": "center"
+        },
+        {
+          "key": "investment-work",
+          "width": 288,
+          "left": 16,
+          "center": 160,
+          "articleCenter": 160,
+          "images": [
+            {
+              "ok": true,
+              "alt": "複雑な紙の作業を机上で整理し、必要な仕事の形を考え直す概念イラスト。",
+              "width": 288
+            }
+          ],
+          "caption": "center"
+        },
+        {
+          "key": "investment-inheritance",
+          "width": 288,
+          "left": 16,
+          "center": 160,
+          "articleCenter": 160,
+          "images": [
+            {
+              "ok": true,
+              "alt": "経験を記した書物を手渡し、異なる計画へ生かそうとする人々の概念イラスト。",
+              "width": 288
+            }
+          ],
+          "caption": "center"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "/essays/ai-technical-debt-and-maintenance/",
+      "width": 320,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [
+        {
+          "key": "debt-hero",
+          "width": 288,
+          "left": 16,
+          "center": 160,
+          "articleCenter": 160,
+          "images": [
+            {
+              "ok": true,
+              "alt": "木組みの構造を調べ、必要な接合部だけを慎重に補修する職人の概念イラスト。",
+              "width": 288
+            }
+          ],
+          "caption": "center"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "/essays/it-strategy-and-not-building/",
+      "width": 320,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [
+        {
+          "key": "scope-hero",
+          "width": 288,
+          "left": 16,
+          "center": 160,
+          "articleCenter": 160,
+          "images": [
+            {
+              "ok": true,
+              "alt": "設計者が模型の一部を組み立て、既製の道具と何も置かない余白も残す概念イラスト。",
+              "width": 288
+            }
+          ],
+          "caption": "center"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "/essays/ai-verification-cost-and-learning/",
+      "width": 320,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [
+        {
+          "key": "verification-hero",
+          "width": 288,
+          "left": 16,
+          "center": 160,
+          "articleCenter": 160,
+          "images": [
+            {
+              "ok": true,
+              "alt": "いくつかの小さな実験候補を前に、観察道具と記録を確かめる人の概念イラスト。",
+              "width": 288
+            }
+          ],
+          "caption": "center"
+        },
+        {
+          "key": "verification-learning",
+          "width": 288,
+          "left": 16,
+          "center": 160,
+          "articleCenter": 160,
+          "images": [
+            {
+              "ok": true,
+              "alt": "異なる観察道具のそばで、確かめた知見を一冊の野帳へ整理する概念イラスト。",
+              "width": 288
+            }
+          ],
+          "caption": "center"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "/essays/legacy-change-and-retirement/",
+      "width": 320,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [
+        {
+          "key": "lifecycle-hero",
+          "width": 288,
+          "left": 16,
+          "center": 160,
+          "articleCenter": 160,
+          "images": [
+            {
+              "ok": true,
+              "alt": "古い橋と後継の橋を、人の往来を保ちながら手入れする概念イラスト。",
+              "width": 288
+            }
+          ],
+          "caption": "center"
+        },
+        {
+          "key": "lifecycle-transfer",
+          "width": 288,
+          "left": 16,
+          "center": 160,
+          "articleCenter": 160,
+          "images": [
+            {
+              "ok": true,
+              "alt": "一本の織物を二つの織機の間で丁寧に受け渡す概念イラスト。",
+              "width": 288
+            }
+          ],
+          "caption": "center"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "/essays/ai-roles-beyond-fde/",
+      "width": 320,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [
+        {
+          "key": "roles-hero",
+          "width": 288,
+          "left": 16,
+          "center": 160,
+          "articleCenter": 160,
+          "images": [
+            {
+              "ok": true,
+              "alt": "異なる楽器の奏者が同じ楽譜を確かめ、それぞれの役割を合わせる概念イラスト。",
+              "width": 288
+            }
+          ],
+          "caption": "center"
+        },
+        {
+          "key": "roles-handoff",
+          "width": 288,
+          "left": 16,
+          "center": 160,
+          "articleCenter": 160,
+          "images": [
+            {
+              "ok": true,
+              "alt": "付箋を付けた資料と確認の道具を、次の担当者へ手渡す概念イラスト。",
+              "width": 288
+            }
+          ],
+          "caption": "center"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "/essays/ai-capability-and-organization/",
+      "width": 320,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [
+        {
+          "key": "organization-hero",
+          "width": 288,
+          "left": 16,
+          "center": 160,
+          "articleCenter": 160,
+          "images": [
+            {
+              "ok": true,
+              "alt": "工房で回転台だけでなく、材料の準備、造形、検査を共同で整える概念イラスト。",
+              "width": 288
+            }
+          ],
+          "caption": "center"
+        },
+        {
+          "key": "organization-cycle",
+          "width": 288,
+          "left": 16,
+          "center": 160,
+          "articleCenter": 160,
+          "images": [
+            {
+              "ok": true,
+              "alt": "工房の試作品と観察記録を囲み、次の作り方を学び直す概念イラスト。",
+              "width": 288
+            }
+          ],
+          "caption": "center"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "/essays/ai-case-sharing-and-judgment/",
+      "width": 320,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [
+        {
+          "key": "knowledge-hero",
+          "width": 288,
+          "left": 16,
+          "center": 160,
+          "articleCenter": 160,
+          "images": [
+            {
+              "ok": true,
+              "alt": "完成した椅子だけでなく、接合の仕方と選んだ理由を見せ合う職人の概念イラスト。",
+              "width": 288
+            }
+          ],
+          "caption": "center"
+        },
+        {
+          "key": "knowledge-conditions",
+          "width": 288,
+          "left": 16,
+          "center": 160,
+          "articleCenter": 160,
+          "images": [
+            {
+              "ok": true,
+              "alt": "植物の根と育て方の記録を確かめ、別の鉢の条件へ合わせる概念イラスト。",
+              "width": 288
+            }
+          ],
+          "caption": "center"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "/essays/from-ai-efficiency-to-value/",
+      "width": 320,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [
+        {
+          "key": "time-hero",
+          "width": 288,
+          "left": 16,
+          "center": 160,
+          "articleCenter": 160,
+          "images": [
+            {
+              "ok": true,
+              "alt": "砂時計のそばに本、手入れ道具、小さな苗、空いた椅子が並ぶ概念イラスト。",
+              "width": 288
+            }
+          ],
+          "caption": "center"
+        },
+        {
+          "key": "time-allocation",
+          "width": 288,
+          "left": 16,
+          "center": 160,
+          "articleCenter": 160,
+          "images": [
+            {
+              "ok": true,
+              "alt": "人々が作業用の小片を机に配置し、空白の時間も残しながら計画する概念イラスト。",
+              "width": 288
+            }
+          ],
+          "caption": "center"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "/essays/human-ai-collaborative-review/",
+      "width": 320,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [
+        {
+          "key": "review-hero",
+          "width": 288,
+          "left": 16,
+          "center": 160,
+          "articleCenter": 160,
+          "images": [
+            {
+              "ok": true,
+              "alt": "同じ資料を二つの視点で読み、参照資料と確かめ合わせる概念イラスト。",
+              "width": 288
+            }
+          ],
+          "caption": "center"
+        },
+        {
+          "key": "review-author",
+          "width": 288,
+          "left": 16,
+          "center": 160,
+          "articleCenter": 160,
+          "images": [
+            {
+              "ok": true,
+              "alt": "書き手が複数の参照資料へ戻り、原稿の内容を自ら確認する概念イラスト。",
+              "width": 288
+            }
+          ],
+          "caption": "center"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "/foundations/ai-business-design/evaluating-business-efficiency/",
+      "width": 320,
+      "theme": "dark",
+      "overflow": 0,
+      "figures": [
+        {
+          "key": "completion-hero",
+          "width": 288,
+          "left": 16,
+          "center": 160,
+          "articleCenter": 160,
+          "images": [
+            {
+              "ok": true,
+              "alt": "整った書類の向こうで、人々が模型と説明を照らし合わせる概念イラスト。",
+              "width": 288
+            }
+          ],
+          "caption": "center"
+        },
+        {
+          "key": "completion-chart",
+          "width": 288,
+          "left": 16,
+          "center": 160,
+          "articleCenter": 160,
+          "images": [
+            {
+              "ok": true,
+              "alt": "従来60分に対し、AI生成10分、内容確認20分、修正20分、説明準備20分、差し戻し30分で合計100分となる説明用の仮例。",
+              "width": 280
+            }
+          ],
+          "caption": "center"
+        },
+        {
+          "key": "completion-explain",
+          "width": 288,
+          "left": 16,
+          "center": 160,
+          "articleCenter": 160,
+          "images": [
+            {
+              "ok": true,
+              "alt": "設計者が資料と小さな構造模型を使い、相手へ仕組みを説明する概念イラスト。",
+              "width": 288
+            }
+          ],
+          "caption": "center"
+        }
+      ],
+      "errors": []
+    }
+  ],
+  "javaScriptDisabled": 11
+}

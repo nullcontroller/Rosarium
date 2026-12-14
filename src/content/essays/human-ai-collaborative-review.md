@@ -13,6 +13,11 @@ last_updated: "2026-12-14"
 entry_points: [ai]
 tags: [品質保証, HITL, AI評価, レビュー]
 ---
+<figure class="essay-illustration essay-hero" data-essay-visual="review-hero">
+  <img src="/assets/essay-visuals/review-hero.webp" alt="同じ資料を二つの視点で読み、参照資料と確かめ合わせる概念イラスト。" width="704" height="396" />
+  <figcaption>同じ成果物を見て、判断と根拠を持ち寄る</figcaption>
+</figure>
+
 
 AIに実装を頼み、別のAIにレビューを頼む。それでも自分で成果物を確認するのは、なぜでしょうか。
 
@@ -80,6 +85,11 @@ RosariumでEssayをBookへ再構成したことや、動いていた独自更新
 <span id="正確さだけでなく必要性まで問い直す" aria-hidden="true"></span>
 <span id="同じ成果物を見て判断を持ち寄る" aria-hidden="true"></span>
 <span id="承認係にも追認係にもしない" aria-hidden="true"></span>
+
+<figure class="essay-illustration" data-essay-visual="review-author">
+  <img src="/assets/essay-visuals/review-author.webp" alt="書き手が複数の参照資料へ戻り、原稿の内容を自ら確認する概念イラスト。" width="704" height="396" />
+  <figcaption>理解し、根拠を確かめ、公開する内容を決める</figcaption>
+</figure>
 
 ## 著者が理解し、公開する内容を確定する
 

@@ -20,6 +20,11 @@ source:
   type: repository
   url: https://github.com/nullcontroller/Rosarium/blob/master/src/content/essays/it-strategy-and-not-building.md
 ---
+<figure class="essay-illustration essay-hero" data-essay-visual="scope-hero">
+  <img src="/assets/essay-visuals/scope-hero.webp" alt="設計者が模型の一部を組み立て、既製の道具と何も置かない余白も残す概念イラスト。" width="704" height="396" />
+  <figcaption>作る・使う・作らないを選び、維持する範囲を定める</figcaption>
+</figure>
+
 
 AIの実装支援によって、以前なら見送っていた機能も作れるようになってきました。それでも私は、作れる機能をすべて自分のシステムに取り込むことは選んでいません。個人の資産管理でも、株価を自動取得する機能は作り、リアルタイムの価格確認は既製の資産管理サービスに任せています。
 

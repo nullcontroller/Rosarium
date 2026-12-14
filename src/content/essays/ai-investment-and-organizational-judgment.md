@@ -20,6 +20,11 @@ last_updated: "2026-12-14"
 update_type: revised
 update_note: "11作品の編集方針に沿い、PR60候補へ判断権限と独立統制の分析を補強"
 ---
+<figure class="essay-illustration essay-hero" data-essay-visual="investment-hero">
+  <img src="/assets/essay-visuals/investment-hero.webp" alt="書物と設計模型を囲む人々が、必要な仕組みと次の改革をともに考える概念イラスト。" width="704" height="396" />
+  <figcaption>必要な仕組みを作り、次の改革を考える力を育てる</figcaption>
+</figure>
+
 
 私は、AI時代のIT投資を、必要なシステムを実現すると同時に、企業自身が次の業務改革を構想できる能力を育てる投資として考えています。技術を選び、業務を分析し、成果を評価して改善を続ける判断力を、人材と組織に蓄積することが重要です。
 
@@ -194,6 +199,11 @@ FDE（Forward Deployed Engineer）は、顧客の現場へ深く関わり、課�
 <span id="第ⅱ部現業担当者はどう改革を構想するか" aria-hidden="true"></span>
 
 <span id="目的と業務の見直し" aria-hidden="true"></span>
+
+<figure class="essay-illustration" data-essay-visual="investment-work">
+  <img src="/assets/essay-visuals/investment-work.webp" alt="複雑な紙の作業を机上で整理し、必要な仕事の形を考え直す概念イラスト。" width="704" height="396" />
+  <figcaption>道具を選ぶ前に、仕事の目的と流れを見直す</figcaption>
+</figure>
 
 ## 第Ⅱ部：現業担当者が業務改革を構想する
 
@@ -475,6 +485,11 @@ AI向けの検索データだけに知識を閉じ込めず、人間が正本と
 削減工数に単価を掛けた試算と、実際に支出が減ったことを区別します。空いた時間を何に再配分したか、品質が維持されたかまで確認します。モデル変更や規程改訂後も評価を続け、効果が見えなければ方式や対象範囲を戻せるようにします。
 
 <span id="第ⅲ部企業は改革を継続する何へ投資するか" aria-hidden="true"></span>
+
+<figure class="essay-illustration" data-essay-visual="investment-inheritance">
+  <img src="/assets/essay-visuals/investment-inheritance.webp" alt="経験を記した書物を手渡し、異なる計画へ生かそうとする人々の概念イラスト。" width="704" height="396" />
+  <figcaption>判断の理由を、次の改革を担う人へ</figcaption>
+</figure>
 
 ## 第Ⅲ部：判断力を企業の資産にする
 

@@ -14,6 +14,11 @@ created_at: "2026-11-24"
 last_updated: "2026-12-14"
 published_at: "2026-11-25"
 ---
+<figure class="essay-illustration essay-hero" data-essay-visual="organization-hero">
+  <img src="/assets/essay-visuals/organization-hero.webp" alt="工房で回転台だけでなく、材料の準備、造形、検査を共同で整える概念イラスト。" width="704" height="396" />
+  <figcaption>良い道具を、仕事として生かせる仕組みへ</figcaption>
+</figure>
+
 
 AIの進歩を前提に、組織の仕事を再設計する
 
@@ -129,6 +134,11 @@ AIが高度化すれば、現在は人間が担っている問題設定や評価
 重要なのは、AIの能力が変化したとき、それまでの役割分担や確認方法を再評価できることである。
 
 また、組織を再設計すること自体が目的になってもいけない。既存の業務方式が合理的であれば、維持する判断もあり得る。変えるべきなのは、古い仕組みをすべて捨てることではなく、現在の技術と業務目的に照らして、仕組みを選び直すことである。
+
+<figure class="essay-illustration" data-essay-visual="organization-cycle">
+  <img src="/assets/essay-visuals/organization-cycle.webp" alt="工房の試作品と観察記録を囲み、次の作り方を学び直す概念イラスト。" width="704" height="396" />
+  <figcaption>現場の結果を、役割・資料・学びへ戻す</figcaption>
+</figure>
 
 ## 教育と運用を、一つの更新サイクルにする
 

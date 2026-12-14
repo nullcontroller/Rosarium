@@ -2646,3 +2646,7 @@ article figure svg, .prose > svg { display: block; margin-inline: auto; }
 article figcaption, article figcaption p { text-align: center; }
 article figure > p, .prose .figure-note { text-align: left; }
 .prose .section-visual { float: none; margin-inline: auto; }
+
+/* Essay illustrations share the article media rules and retain a compact reading width. */
+.essay-illustration { width: min(100%, 42rem); margin: 1.5rem auto; }
+.essay-illustration img { border-radius: .35rem; }
