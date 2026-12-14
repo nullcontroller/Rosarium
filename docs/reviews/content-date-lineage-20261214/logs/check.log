@@ -1,0 +1,197 @@
+
+> check
+> astro check && node scripts/verify-content.mjs && node scripts/verify-content-health.mjs && node scripts/verify-prose-layout.mjs && node scripts/verify-content-ids.mjs && node scripts/verify-creation-dates.mjs --source-only
+
+10:50:28 [content] Syncing content
+10:50:28 [content] Synced content
+10:50:28 [types] Generated 644ms
+10:50:28 [check] Getting diagnostics for Astro files in D:\99.Codexdata\.codex\worktrees\legacy-zenn-restore\Rosarium...
+[96mdocs/approved-ui-release-20261209/validate.mjs[0m:[93m1[0m:[93m26[0m - [93mwarning[0m[90m ts(6133): [0m'path' is declared but its value is never read.
+
+[7m1[0m import fs from 'node:fs';import path from 'node:path';import assert from 'node:assert/strict';import {load} from 'cheerio';import {execFileSync} from 'node:child_process';import {stripTypeScriptTypes} from 'node:module';import {recentGrowth} from '../../src/data/recent-growth.ts';
+[7m [0m [93m                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96mdocs/entry-diagram-correction-20261205/verify-preservation.mjs[0m:[93m2[0m:[93m1438[0m - [93mwarning[0m[90m ts(6133): [0m'audit' is declared but its value is never read.
+
+[7m2[0m const dir='docs/entry-diagram-correction-20261205',art='../review-artifacts/entry-diagram-correction-20261205',before=JSON.parse(fs.readFileSync(art+'/before/browser.json')),after=JSON.parse(fs.readFileSync(art+'/after/browser.json'));const comparisons=[];for(const r of before.rows){const next=after.rows.find(n=>n.route===r.route&&n.width===r.width&&n.theme===r.theme);assert(next);assert.deepEqual(next.anchors,r.anchors);assert.deepEqual(next.caseCards,r.caseCards);comparisons.push({route:r.route,width:r.width,theme:r.theme,anchorsPreserved:true,caseCardsPreserved:true});}const changed=execFileSync('git',['diff','--name-only','9d42ddc','--','src/content']).toString().trim();assert.equal(changed,'');const pages=[];for(const name of ['cases','about']){const old=fs.readFileSync(art+'/before-live-'+name+'.html'),html=fs.readFileSync('dist/'+name+'/index.html'),a=load(old),b=load(html);const oldMain=a('main').clone(),newMain=b('main').clone();oldMain.find('figure').remove();newMain.find('figure').remove();assert.equal(newMain.text().replace(/\s+/g,' ').trim(),oldMain.text().replace(/\s+/g,' ').trim());assert.deepEqual(newMain.find('a').map((_,n)=>a(n).attr('href')).get(),oldMain.find('a').map((_,n)=>a(n).attr('href')).get());pages.push({page:name,nonFigureTextPreserved:true,linksPreserved:true,oldHtmlBytes:old.length,newHtmlBytes:html.length,oldGzipBytes:gzipSync(old).length,newGzipBytes:gzipSync(html).length});}const audit=JSON.parse(fs.readFileSync(dir+'/source-production-audit.json'));const sizes=JSON.parse(fs.readFileSync(dir+'/figures.json')).map(r=>({file:r.file,beforeBytes:fs.statSync(art+'/before-assets/'+r.file).size,afterBytes:fs.statSync('public/diagrams/editorial/'+r.file).size}));const data={pass:true,allArticleSourcesUnchanged:true,pages,assets:sizes,comparisons};fs.writeFileSync(dir+'/preservation-and-capacity.json',JSON.stringify(data,null,2));console.log(JSON.stringify({pass:true,pages,conditions:comparisons.length}));
+[7m [0m [93m                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             ~~~~~[0m
+
+[96mdocs/garden-notes-reader-history-20261206/stage.mjs[0m:[93m1[0m:[93m25[0m - [93mwarning[0m[90m ts(6133): [0m'path' is declared but its value is never read.
+
+[7m1[0m import fs from'node:fs';import path from'node:path';import{load}from'cheerio';
+[7m [0m [93m                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96mdocs/publish-investment-reform-20261206/verify-release.mjs[0m:[93m3[0m:[93m1277[0m - [93mwarning[0m[90m ts(6133): [0m'i' is declared but its value is never read.
+
+[7m3[0m for(const item of sources){const file='src/content/'+item.id+'.md',now=split(fs.readFileSync(file,'utf8')),before=split(execFileSync('git',['show',item.sha+':'+file]).toString('utf8'));assert.equal(now.body,before.body,item.id+': body');for(const key of Object.keys(before.data).filter(k=>!['status','public','last_updated','published_at'].includes(k)))assert.deepEqual(now.data[key],before.data[key],item.id+': '+key);assert.equal(now.data.status,'published');assert.equal(now.data.public,true);assert.equal(now.data.published_at,'2026-12-06');assert.equal(now.data.last_updated,'2026-12-06');assert.equal(domainAssignments[item.id].primary,'planning');const $=load(fs.readFileSync('dist/'+item.id+'/index.html','utf8'));assert.equal($('h1').text(),now.data.title);assert.equal($('main figure').length,item.figures);assert.equal($('link[rel=canonical]').attr('href'),'https://rosarium-tech.com/'+item.id+'/');assert(!($('meta[name=robots]').attr('content')??'').includes('noindex'));assert.equal($('.header-primary a[href="/planning/"][aria-current="page"]').length,1);const old=load(fs.readFileSync(snapshot+'/reviews/'+item.review+'/index.html','utf8'));const oldIds=old('main h2[id],main h3[id],main span[id]').map((i,e)=>old(e).attr('id')).get();const ids=$('[id]').map((i,e)=>$(e).attr('id')).get();assert.equal(ids.length,new Set(ids).size);for(const id of oldIds)assert(ids.includes(id),id);const assets=[...new Set([...now.body.matchAll(/(?:src|href)="(\/diagrams\/editorial\/[^\"]+\.svg)"/g)].map(m=>m[1]))];for(const asset of assets){assert.deepEqual(fs.readFileSync('public'+asset),execFileSync('git',['show',item.sha+':public'+asset]));assert.deepEqual(fs.readFileSync('dist'+asset),fs.readFileSync('public'+asset));allAssets.add(asset);}const sitemap=fs.readFileSync('dist/sitemap.xml','utf8');assert.equal(sitemap.split('<loc>https://rosarium-tech.com/'+item.id+'/</loc>').length-1,1);const planning=load(fs.readFileSync('dist/planning/index.html','utf8'));assert(planning('a[href="/'+item.id+'/"]').length);const catalog=fs.readFileSync('dist/bookmarks.json','utf8');assert(catalog.includes(item.id));rows.push({id:item.id,approvedSha:item.sha,bodyIdentical:true,metadataAllowedChangesOnly:true,anchors:oldIds.length,svgVariants:assets.length,published:true,planningListed:true,sitemap:true,bookmarkCatalog:true});}
+[7m [0m [93m                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            ~[0m
+[96mdocs/publish-investment-reform-20261206/verify-release.mjs[0m:[93m3[0m:[93m1221[0m - [93mwarning[0m[90m ts(6133): [0m'i' is declared but its value is never read.
+
+[7m3[0m for(const item of sources){const file='src/content/'+item.id+'.md',now=split(fs.readFileSync(file,'utf8')),before=split(execFileSync('git',['show',item.sha+':'+file]).toString('utf8'));assert.equal(now.body,before.body,item.id+': body');for(const key of Object.keys(before.data).filter(k=>!['status','public','last_updated','published_at'].includes(k)))assert.deepEqual(now.data[key],before.data[key],item.id+': '+key);assert.equal(now.data.status,'published');assert.equal(now.data.public,true);assert.equal(now.data.published_at,'2026-12-06');assert.equal(now.data.last_updated,'2026-12-06');assert.equal(domainAssignments[item.id].primary,'planning');const $=load(fs.readFileSync('dist/'+item.id+'/index.html','utf8'));assert.equal($('h1').text(),now.data.title);assert.equal($('main figure').length,item.figures);assert.equal($('link[rel=canonical]').attr('href'),'https://rosarium-tech.com/'+item.id+'/');assert(!($('meta[name=robots]').attr('content')??'').includes('noindex'));assert.equal($('.header-primary a[href="/planning/"][aria-current="page"]').length,1);const old=load(fs.readFileSync(snapshot+'/reviews/'+item.review+'/index.html','utf8'));const oldIds=old('main h2[id],main h3[id],main span[id]').map((i,e)=>old(e).attr('id')).get();const ids=$('[id]').map((i,e)=>$(e).attr('id')).get();assert.equal(ids.length,new Set(ids).size);for(const id of oldIds)assert(ids.includes(id),id);const assets=[...new Set([...now.body.matchAll(/(?:src|href)="(\/diagrams\/editorial\/[^\"]+\.svg)"/g)].map(m=>m[1]))];for(const asset of assets){assert.deepEqual(fs.readFileSync('public'+asset),execFileSync('git',['show',item.sha+':public'+asset]));assert.deepEqual(fs.readFileSync('dist'+asset),fs.readFileSync('public'+asset));allAssets.add(asset);}const sitemap=fs.readFileSync('dist/sitemap.xml','utf8');assert.equal(sitemap.split('<loc>https://rosarium-tech.com/'+item.id+'/</loc>').length-1,1);const planning=load(fs.readFileSync('dist/planning/index.html','utf8'));assert(planning('a[href="/'+item.id+'/"]').length);const catalog=fs.readFileSync('dist/bookmarks.json','utf8');assert(catalog.includes(item.id));rows.push({id:item.id,approvedSha:item.sha,bodyIdentical:true,metadataAllowedChangesOnly:true,anchors:oldIds.length,svgVariants:assets.length,published:true,planningListed:true,sitemap:true,bookmarkCatalog:true});}
+[7m [0m [93m                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    ~[0m
+
+[96mdocs/standalone-integration/compose.mjs[0m:[93m45[0m:[93m145[0m - [93mwarning[0m[90m ts(6133): [0m'm' is declared but its value is never read.
+
+[7m45[0m  if(moved){text=text.replace(/\bid=(['"])([^'"]+)\1/g,(m,q,v)=>v===headingId?m:'id='+q+prefix+v+q);text=text.replace(/href=(['"])#([^'"]+)\1/g,(m,q,v)=>'href='+q+'#'+prefix+v+q);}
+[7m  [0m [93m                                                                                                                                                ~[0m
+
+[96mscripts/approved-retirement.test.mjs[0m:[93m15[0m:[93m7[0m - [93mwarning[0m[90m ts(6133): [0m'body' is declared but its value is never read.
+
+[7m15[0m const body=t=>t.slice(t.indexOf("\n---",4)+4);
+[7m  [0m [93m      ~~~~[0m
+[96mscripts/approved-retirement.test.mjs[0m:[93m2[0m:[93m1[0m - [93mwarning[0m[90m ts(6133): [0m'standaloneIntegrationPlans' is declared but its value is never read.
+
+[7m2[0m import { standaloneIntegrationPlans } from "../src/data/standalone-integrations.mjs";
+[7m [0m [93m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96mscripts/case-classification.test.mjs[0m:[93m1[0m:[93m1[0m - [93mwarning[0m[90m ts(6192): [0mAll imports in import declaration are unused.
+
+[7m1[0m import {beforeDesignRevision,readBeforeDesignRevision} from './design-revision-fixture.mjs';
+[7m [0m [93m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96mscripts/creation-date.test.mjs[0m:[93m1[0m:[93m9[0m - [93mwarning[0m[90m ts(6133): [0m'investmentRestoration' is declared but its value is never read.
+
+[7m1[0m import {investmentRestoration,verifyInvestmentRestoration,restoredEssayIds} from './investment-restoration-fixture.mjs';
+[7m [0m [93m        ~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96mscripts/editorial-preservation.mjs[0m:[93m5[0m:[93m7[0m - [93mwarning[0m[90m ts(6133): [0m'sha' is declared but its value is never read.
+
+[7m5[0m const sha=b=>createHash('sha256').update(b).digest('hex');
+[7m [0m [93m      ~~~[0m
+
+[96mscripts/garden-notes-reader-history.test.mjs[0m:[93m2[0m:[93m9[0m - [93mwarning[0m[90m ts(6133): [0m'investmentRestoration' is declared but its value is never read.
+
+[7m2[0m import {investmentRestoration,verifyInvestmentRestoration,restoredEssayIds} from './investment-restoration-fixture.mjs';
+[7m [0m [93m        ~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96mscripts/generate-connected-flows.mjs[0m:[93m4[0m:[93m1[0m - [93mwarning[0m[90m ts(6133): [0m'visualLabelTokens' is declared but its value is never read.
+
+[7m4[0m import {visualLabelTokens} from '../src/lib/visual-labels.mjs';
+[7m [0m [93m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96mscripts/investigation-retirement.test.mjs[0m:[93m8[0m:[93m1[0m - [93mwarning[0m[90m ts(6133): [0m'createHash' is declared but its value is never read.
+
+[7m8[0m import {createHash} from 'node:crypto';
+[7m [0m [93m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mscripts/investigation-retirement.test.mjs[0m:[93m2[0m:[93m1[0m - [93mwarning[0m[90m ts(6133): [0m'standaloneIntegrationPlans' is declared but its value is never read.
+
+[7m2[0m import { standaloneIntegrationPlans } from "../src/data/standalone-integrations.mjs";
+[7m [0m [93m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96mscripts/investment-reform-integration.test.mjs[0m:[93m1[0m:[93m95[0m - [93mwarning[0m[90m ts(6133): [0m'execFileSync' is declared but its value is never read.
+
+[7m1[0m import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';import {execFileSync}from'node:child_process';import YAML from 'yaml';import{investmentReformIntegration as plan}from'../src/data/investment-reform-integration.mjs';import{compatibilityFor,compatibilityDestination}from'../src/data/compatibility-urls.mjs';const read=id=>fs.readFileSync('src/content/'+id+'.md','utf8').replaceAll('\r\n','\n'),split=s=>{const m=s.match(/^---\n([\s\S]*?)\n---\n/);return{data:YAML.parse(m[1]),body:s.slice(m[0].length)}};
+[7m [0m [93m                                                                                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96mscripts/it-investment-book.test.mjs[0m:[93m8[0m:[93m28[0m - [93mwarning[0m[90m ts(6133): [0m'compatibilityDestination' is declared but its value is never read.
+
+[7m8[0m import { compatibilityFor, compatibilityDestination } from '../src/data/compatibility-urls.mjs';
+[7m [0m [93m                           ~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96mscripts/legacy-restoration.test.mjs[0m:[93m3[0m:[93m9[0m - [93mwarning[0m[90m ts(6133): [0m'beforeDesignRevision' is declared but its value is never read.
+
+[7m3[0m import {beforeDesignRevision,readBeforeDesignRevision} from './design-revision-fixture.mjs';
+[7m [0m [93m        ~~~~~~~~~~~~~~~~~~~~[0m
+
+[96mscripts/standalone-integrations.test.mjs[0m:[93m12[0m:[93m7[0m - [93mwarning[0m[90m ts(6133): [0m'base' is declared but its value is never read.
+
+[7m12[0m const base='f132bb5fb2bfe2c893dc68def282d8bc681e8ec4';
+[7m  [0m [93m      ~~~~[0m
+[96mscripts/standalone-integrations.test.mjs[0m:[93m11[0m:[93m7[0m - [93mwarning[0m[90m ts(6133): [0m'body' is declared but its value is never read.
+
+[7m11[0m const body=raw=>raw.replaceAll('\r\n','\n').replace(/^---\r?\n[\s\S]*?\r?\n---\r?\n/,'');
+[7m  [0m [93m      ~~~~[0m
+
+[96mscripts/verify-content-ids.mjs[0m:[93m1[0m:[93m9[0m - [93mwarning[0m[90m ts(6133): [0m'investmentRestoration' is declared but its value is never read.
+
+[7m1[0m import {investmentRestoration,verifyInvestmentRestoration,restoredEssayIds} from './investment-restoration-fixture.mjs';
+[7m [0m [93m        ~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96mscripts/verify-content-lifecycle.mjs[0m:[93m10[0m:[93m1[0m - [93mwarning[0m[90m ts(6192): [0mAll imports in import declaration are unused.
+
+[7m10[0m import { getArchiveGroup, archiveLifecycles } from "../src/lib/archive.ts";
+[7m  [0m [93m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96mscripts/verify-creation-dates.mjs[0m:[93m1[0m:[93m211[0m - [93mwarning[0m[90m ts(6133): [0m'YAML' is declared but its value is never read.
+
+[7m1[0m import {createHash} from 'node:crypto';import fs from 'node:fs';import path from 'node:path';import assert from 'node:assert/strict';import {execFileSync} from 'node:child_process';import {load} from 'cheerio';import YAML from 'yaml';
+[7m [0m [93m                                                                                                                                                                                                                  ~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96mscripts/verify-index.mjs[0m:[93m11[0m:[93m1[0m - [93mwarning[0m[90m ts(6192): [0mAll imports in import declaration are unused.
+
+[7m11[0m import {primaryDomain,domainEntries} from '../src/data/knowledge-domains.mjs';
+[7m  [0m [93m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mscripts/verify-index.mjs[0m:[93m10[0m:[93m1[0m - [93mwarning[0m[90m ts(6133): [0m'aiKnowledgeGroups' is declared but its value is never read.
+
+[7m10[0m import {aiKnowledgeGroups} from '../src/data/ai-knowledge-groups.mjs';
+[7m  [0m [93m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96mscripts/verify-reader-sitemap.mjs[0m:[93m15[0m:[93m7[0m - [93mwarning[0m[90m ts(6133): [0m'links' is declared but its value is never read.
+
+[7m15[0m const links=guide.find("a[href]").map((_,el)=>$(el).attr("href")).get();
+[7m  [0m [93m      ~~~~~[0m
+[96mscripts/verify-reader-sitemap.mjs[0m:[93m5[0m:[93m1[0m - [93mwarning[0m[90m ts(6192): [0mAll imports in import declaration are unused.
+
+[7m5[0m import {domainLabels,domainResponsibilities} from "../src/data/knowledge-domains.mjs";
+[7m [0m [93m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96mscripts/verify-renewal-contract.mjs[0m:[93m1[0m:[93m9[0m - [93mwarning[0m[90m ts(6133): [0m'investmentRestoration' is declared but its value is never read.
+
+[7m1[0m import {investmentRestoration,verifyInvestmentRestoration,restoredEssayIds} from './investment-restoration-fixture.mjs';
+[7m [0m [93m        ~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96mscripts/visual-flow-palette.mjs[0m:[93m9[0m:[93m1[0m - [93mwarning[0m[90m ts(6133): [0m'createHash' is declared but its value is never read.
+
+[7m9[0m import { createHash } from 'node:crypto';
+[7m [0m [93m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/components/PublicationLink.astro[0m:[93m22[0m:[93m7[0m - [93mwarning[0m[90m ts(6133): [0m'caseStudy' is declared but its value is never read.
+
+[7m22[0m const caseStudy = caseStudies.find((study) => study.book === entry.id);
+[7m  [0m [93m      ~~~~~~~~~[0m
+
+[96msrc/data/recent-growth.ts[0m:[93m49[0m:[93m7[0m - [93mwarning[0m[90m ts(6133): [0m'informationArchitectureChanges' is declared but its value is never read.
+
+[7m49[0m const informationArchitectureChanges = [
+[7m  [0m [93m      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/lib/breadcrumbs.mjs[0m:[93m12[0m:[93m97[0m - [93mwarning[0m[90m ts(6133): [0m'designStudyIds' is declared but its value is never read.
+
+[7m12[0m export function buildBreadcrumbs({ pathname, title, entries, labels, primaryPath, archiveGroup, designStudyIds }) {
+[7m  [0m [93m                                                                                                ~~~~~~~~~~~~~~[0m
+
+[96msrc/lib/navigation.ts[0m:[93m8[0m:[93m39[0m - [93mwarning[0m[90m ts(6133): [0m'domainResponsibilities' is declared but its value is never read.
+
+[7m8[0m import { domainLabels, primaryDomain, domainResponsibilities } from "../data/knowledge-domains.mjs";
+[7m [0m [93m                                      ~~~~~~~~~~~~~~~~~~~~~~[0m
+[96msrc/lib/navigation.ts[0m:[93m6[0m:[93m1[0m - [93mwarning[0m[90m ts(6133): [0m'dxCategories' is declared but its value is never read.
+
+[7m6[0m import { dxCategories } from "./dx";
+[7m [0m [93m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96msrc/lib/navigation.ts[0m:[93m5[0m:[93m1[0m - [93mwarning[0m[90m ts(6133): [0m'archiveTitle' is declared but its value is never read.
+
+[7m5[0m import { archiveTitle } from "./archive";
+[7m [0m [93m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/pages/[...id].astro[0m:[93m231[0m:[93m70[0m - [93mwarning[0m[90m ts(2570): [0mCould not find name 'legacyPocFragments'. Did you mean 'followLegacyPocFragment'?
+
+[7m231[0m       if (Object.hasOwn(legacyPocFragments, alias)) location.replace(legacyPocFragments[alias]);
+[7m   [0m [93m                                                                     ~~~~~~~~~~~~~~~~~~[0m
+[96msrc/pages/[...id].astro[0m:[93m231[0m:[93m25[0m - [93mwarning[0m[90m ts(2570): [0mCould not find name 'legacyPocFragments'. Did you mean 'followLegacyPocFragment'?
+
+[7m231[0m       if (Object.hasOwn(legacyPocFragments, alias)) location.replace(legacyPocFragments[alias]);
+[7m   [0m [93m                        ~~~~~~~~~~~~~~~~~~[0m
+
+Result (352 files):
+- 0 errors
+- 0 warnings
+- 37 hints
+
+Verified: 1 articles, 2 books, 20 chapters, 0 Wiki pages, 13 assets; provenance metadata, coverage audits, order and slugs.
+Verified the public Career gateway, retired private profile and provenance.
+Revision-date diff check: 80 manuscripts against HEAD; editorial date 2026-12-14.
+Verified content health: 80 audited Markdown pages, 80 public pages, 0 canonical references, 0 canonical practices; entry points AI-only=39, DX-only=1, AI+DX=39.
+Verified explicit primary domains for all manuscripts; legacy metadata does not determine ownership.
+Prose layout: 80 sources, 0 structural breaks preserved, 0 HTML pages checked
+Content ID guard: 80 current identities; 78 ever-public identities protected; 115 historical deleted identities reserved; no unauthorized duplicate, rename or reuse.
+80 creation dates verified against original identities and explicit author fallback; publication/update/body preservation and source-only dates verified.

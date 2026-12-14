@@ -15,6 +15,7 @@ tags: [IT投資戦略, AI投資, TCO, FDE, 要求定義, 要件定義, 人材育
 published_at: "2026-12-06"
 publication_status: published
 created_at: "2026-12-06"
+republished_at: "2026-12-14"
 last_updated: "2026-12-14"
 update_type: revised
 update_note: "11作品の編集方針に沿い、PR60候補へ判断権限と独立統制の分析を補強"

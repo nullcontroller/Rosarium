@@ -1,0 +1,4930 @@
+[
+  {
+    "route": "/",
+    "width": 1440,
+    "theme": "light",
+    "scrollWidth": 1440,
+    "cards": [
+      {
+        "id": "cases/customer-support-ai-dx",
+        "created": "2026-09-28"
+      },
+      {
+        "id": "cases/asset-management-app-a-architecture",
+        "created": "2026-11-28"
+      },
+      {
+        "id": "essays/it-strategy-and-not-building",
+        "created": "2026-10-03"
+      }
+    ],
+    "ga": 0,
+    "errors": []
+  },
+  {
+    "route": "/about/",
+    "width": 1440,
+    "theme": "light",
+    "scrollWidth": 1440,
+    "cards": [],
+    "ga": 0,
+    "errors": []
+  },
+  {
+    "route": "/career/",
+    "width": 1440,
+    "theme": "light",
+    "scrollWidth": 1440,
+    "cards": [],
+    "ga": 0,
+    "published": "2026-09-22",
+    "errors": []
+  },
+  {
+    "route": "/cases/",
+    "width": 1440,
+    "theme": "light",
+    "scrollWidth": 1440,
+    "cards": [
+      {
+        "id": "cases/customer-support-ai-dx",
+        "created": "2026-09-28"
+      },
+      {
+        "id": "cases/system-understanding",
+        "created": "2026-09-21"
+      },
+      {
+        "id": "cases/ai-technical-investigation",
+        "created": "2026-10-29"
+      },
+      {
+        "id": "cases/specification-debt-review",
+        "created": "2026-10-07"
+      },
+      {
+        "id": "cases/three-ai-maintenance",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "errors": []
+  },
+  {
+    "route": "/cases/ai-technical-investigation/",
+    "width": 1440,
+    "theme": "light",
+    "scrollWidth": 1440,
+    "created": "2026-10-29",
+    "cards": [
+      {
+        "id": "cases/ai-technical-investigation/background",
+        "created": "2026-10-29"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-10-29",
+    "errors": []
+  },
+  {
+    "route": "/cases/ai-technical-investigation/background/",
+    "width": 1440,
+    "theme": "light",
+    "scrollWidth": 1440,
+    "created": "2026-10-29",
+    "cards": [
+      {
+        "id": "cases/ai-technical-investigation/investigation-scope",
+        "created": "2026-11-25"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-10-29",
+    "errors": []
+  },
+  {
+    "route": "/cases/ai-technical-investigation/crash-resolution/",
+    "width": 1440,
+    "theme": "light",
+    "scrollWidth": 1440,
+    "created": "2026-10-29",
+    "cards": [
+      {
+        "id": "cases/ai-technical-investigation/shared-library-investigation",
+        "created": "2026-10-29"
+      },
+      {
+        "id": "cases/ai-technical-investigation/memory-leak-investigation",
+        "created": "2026-10-29"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-10-29",
+    "errors": []
+  },
+  {
+    "route": "/cases/ai-technical-investigation/findings-and-evaluation/",
+    "width": 1440,
+    "theme": "light",
+    "scrollWidth": 1440,
+    "created": "2026-11-25",
+    "cards": [
+      {
+        "id": "cases/ai-technical-investigation/memory-leak-investigation",
+        "created": "2026-10-29"
+      },
+      {
+        "id": "cases/ai-technical-investigation/reusable-method",
+        "created": "2026-11-25"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-11-26",
+    "errors": []
+  },
+  {
+    "route": "/cases/ai-technical-investigation/initial-investigation/",
+    "width": 1440,
+    "theme": "light",
+    "scrollWidth": 1440,
+    "created": "2026-10-29",
+    "cards": [
+      {
+        "id": "cases/ai-technical-investigation/investigation-input",
+        "created": "2026-11-25"
+      },
+      {
+        "id": "cases/ai-technical-investigation/shared-library-investigation",
+        "created": "2026-10-29"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-10-29",
+    "errors": []
+  },
+  {
+    "route": "/cases/ai-technical-investigation/investigation-input/",
+    "width": 1440,
+    "theme": "light",
+    "scrollWidth": 1440,
+    "created": "2026-11-25",
+    "cards": [
+      {
+        "id": "cases/ai-technical-investigation/investigation-scope",
+        "created": "2026-11-25"
+      },
+      {
+        "id": "cases/ai-technical-investigation/initial-investigation",
+        "created": "2026-10-29"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-11-26",
+    "errors": []
+  },
+  {
+    "route": "/cases/ai-technical-investigation/investigation-scope/",
+    "width": 1440,
+    "theme": "light",
+    "scrollWidth": 1440,
+    "created": "2026-11-25",
+    "cards": [
+      {
+        "id": "cases/ai-technical-investigation/background",
+        "created": "2026-10-29"
+      },
+      {
+        "id": "cases/ai-technical-investigation/investigation-input",
+        "created": "2026-11-25"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-11-26",
+    "errors": []
+  },
+  {
+    "route": "/cases/ai-technical-investigation/memory-leak-investigation/",
+    "width": 1440,
+    "theme": "light",
+    "scrollWidth": 1440,
+    "created": "2026-10-29",
+    "cards": [
+      {
+        "id": "cases/ai-technical-investigation/crash-resolution",
+        "created": "2026-10-29"
+      },
+      {
+        "id": "cases/ai-technical-investigation/findings-and-evaluation",
+        "created": "2026-11-25"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-10-29",
+    "errors": []
+  },
+  {
+    "route": "/cases/ai-technical-investigation/reusable-method/",
+    "width": 1440,
+    "theme": "light",
+    "scrollWidth": 1440,
+    "created": "2026-11-25",
+    "cards": [
+      {
+        "id": "cases/ai-technical-investigation/findings-and-evaluation",
+        "created": "2026-11-25"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-11-26",
+    "errors": []
+  },
+  {
+    "route": "/cases/ai-technical-investigation/shared-library-investigation/",
+    "width": 1440,
+    "theme": "light",
+    "scrollWidth": 1440,
+    "created": "2026-10-29",
+    "cards": [
+      {
+        "id": "cases/ai-technical-investigation/initial-investigation",
+        "created": "2026-10-29"
+      },
+      {
+        "id": "cases/ai-technical-investigation/crash-resolution",
+        "created": "2026-10-29"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-10-29",
+    "errors": []
+  },
+  {
+    "route": "/cases/asset-management-app-a-architecture/",
+    "width": 1440,
+    "theme": "light",
+    "scrollWidth": 1440,
+    "created": "2026-11-28",
+    "cards": [
+      {
+        "id": "cases/asset-management-app-a-architecture/requirements",
+        "created": "2026-11-28"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-11-28",
+    "errors": []
+  },
+  {
+    "route": "/cases/asset-management-app-a-architecture/business-requirements/",
+    "width": 1440,
+    "theme": "light",
+    "scrollWidth": 1440,
+    "created": "2026-12-10",
+    "cards": [
+      {
+        "id": "cases/asset-management-app-a-architecture/requirements",
+        "created": "2026-11-28"
+      },
+      {
+        "id": "cases/asset-management-app-a-architecture/cashflow-and-input",
+        "created": "2026-11-28"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-12-11",
+    "errors": []
+  },
+  {
+    "route": "/cases/asset-management-app-a-architecture/cashflow-and-input/",
+    "width": 1440,
+    "theme": "light",
+    "scrollWidth": 1440,
+    "created": "2026-11-28",
+    "cards": [
+      {
+        "id": "cases/asset-management-app-a-architecture/business-requirements",
+        "created": "2026-12-10"
+      },
+      {
+        "id": "cases/asset-management-app-a-architecture/market-data",
+        "created": "2026-11-28"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-11-28",
+    "errors": []
+  },
+  {
+    "route": "/cases/asset-management-app-a-architecture/development-management/",
+    "width": 1440,
+    "theme": "light",
+    "scrollWidth": 1440,
+    "created": "2026-11-28",
+    "cards": [
+      {
+        "id": "cases/asset-management-app-a-architecture/market-data",
+        "created": "2026-11-28"
+      },
+      {
+        "id": "cases/asset-management-app-a-architecture/review-and-quality",
+        "created": "2026-11-28"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-11-28",
+    "errors": []
+  },
+  {
+    "route": "/cases/asset-management-app-a-architecture/market-data/",
+    "width": 1440,
+    "theme": "light",
+    "scrollWidth": 1440,
+    "created": "2026-11-28",
+    "cards": [
+      {
+        "id": "cases/asset-management-app-a-architecture/cashflow-and-input",
+        "created": "2026-11-28"
+      },
+      {
+        "id": "cases/asset-management-app-a-architecture/development-management",
+        "created": "2026-11-28"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-11-28",
+    "errors": []
+  },
+  {
+    "route": "/cases/asset-management-app-a-architecture/requirements/",
+    "width": 1440,
+    "theme": "light",
+    "scrollWidth": 1440,
+    "created": "2026-11-28",
+    "cards": [
+      {
+        "id": "cases/asset-management-app-a-architecture/business-requirements",
+        "created": "2026-12-10"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-11-28",
+    "errors": []
+  },
+  {
+    "route": "/cases/asset-management-app-a-architecture/review-and-quality/",
+    "width": 1440,
+    "theme": "light",
+    "scrollWidth": 1440,
+    "created": "2026-11-28",
+    "cards": [
+      {
+        "id": "cases/asset-management-app-a-architecture/development-management",
+        "created": "2026-11-28"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-11-28",
+    "errors": []
+  },
+  {
+    "route": "/cases/customer-support-ai-dx/",
+    "width": 1440,
+    "theme": "light",
+    "scrollWidth": 1440,
+    "created": "2026-09-28",
+    "cards": [
+      {
+        "id": "cases/customer-support-ai-dx/executive-summary",
+        "created": "2026-09-28"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-09-28",
+    "errors": []
+  },
+  {
+    "route": "/cases/customer-support-ai-dx/customer-experience/",
+    "width": 1440,
+    "theme": "light",
+    "scrollWidth": 1440,
+    "created": "2026-09-28",
+    "cards": [
+      {
+        "id": "cases/customer-support-ai-dx/responsibility-boundary",
+        "created": "2026-09-28"
+      },
+      {
+        "id": "cases/customer-support-ai-dx/human-handoff",
+        "created": "2026-09-28"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-09-28",
+    "errors": []
+  },
+  {
+    "route": "/cases/customer-support-ai-dx/design-principles/",
+    "width": 1440,
+    "theme": "light",
+    "scrollWidth": 1440,
+    "created": "2026-09-28",
+    "cards": [
+      {
+        "id": "cases/customer-support-ai-dx/knowledge-design",
+        "created": "2026-09-28"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-09-28",
+    "errors": []
+  },
+  {
+    "route": "/cases/customer-support-ai-dx/executive-summary/",
+    "width": 1440,
+    "theme": "light",
+    "scrollWidth": 1440,
+    "created": "2026-09-28",
+    "cards": [
+      {
+        "id": "cases/customer-support-ai-dx/why-ai",
+        "created": "2026-09-28"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-09-28",
+    "errors": []
+  },
+  {
+    "route": "/cases/customer-support-ai-dx/human-handoff/",
+    "width": 1440,
+    "theme": "light",
+    "scrollWidth": 1440,
+    "created": "2026-09-28",
+    "cards": [
+      {
+        "id": "cases/customer-support-ai-dx/customer-experience",
+        "created": "2026-09-28"
+      },
+      {
+        "id": "cases/customer-support-ai-dx/poc-evaluation",
+        "created": "2026-09-28"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-09-28",
+    "errors": []
+  },
+  {
+    "route": "/cases/customer-support-ai-dx/knowledge-design/",
+    "width": 1440,
+    "theme": "light",
+    "scrollWidth": 1440,
+    "created": "2026-09-28",
+    "cards": [
+      {
+        "id": "cases/customer-support-ai-dx/poc-metadata-improvement",
+        "created": "2026-10-19"
+      },
+      {
+        "id": "cases/customer-support-ai-dx/design-principles",
+        "created": "2026-09-28"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-09-28",
+    "errors": []
+  },
+  {
+    "route": "/cases/customer-support-ai-dx/poc-effect-evaluation/",
+    "width": 1440,
+    "theme": "light",
+    "scrollWidth": 1440,
+    "created": "2026-10-19",
+    "cards": [
+      {
+        "id": "cases/customer-support-ai-dx/poc-evaluation",
+        "created": "2026-09-28"
+      },
+      {
+        "id": "cases/customer-support-ai-dx/stopping-conditions",
+        "created": "2026-09-28"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-10-19",
+    "errors": []
+  },
+  {
+    "route": "/cases/customer-support-ai-dx/poc-evaluation/",
+    "width": 1440,
+    "theme": "light",
+    "scrollWidth": 1440,
+    "created": "2026-09-28",
+    "cards": [
+      {
+        "id": "cases/customer-support-ai-dx/human-handoff",
+        "created": "2026-09-28"
+      },
+      {
+        "id": "cases/customer-support-ai-dx/poc-effect-evaluation",
+        "created": "2026-10-19"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-09-28",
+    "errors": []
+  },
+  {
+    "route": "/cases/customer-support-ai-dx/poc-metadata-improvement/",
+    "width": 1440,
+    "theme": "light",
+    "scrollWidth": 1440,
+    "created": "2026-10-19",
+    "cards": [
+      {
+        "id": "cases/customer-support-ai-dx/stopping-conditions",
+        "created": "2026-09-28"
+      },
+      {
+        "id": "cases/customer-support-ai-dx/knowledge-design",
+        "created": "2026-09-28"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-10-19",
+    "errors": []
+  },
+  {
+    "route": "/cases/customer-support-ai-dx/responsibility-boundary/",
+    "width": 1440,
+    "theme": "light",
+    "scrollWidth": 1440,
+    "created": "2026-09-28",
+    "cards": [
+      {
+        "id": "cases/customer-support-ai-dx/why-ai",
+        "created": "2026-09-28"
+      },
+      {
+        "id": "cases/customer-support-ai-dx/customer-experience",
+        "created": "2026-09-28"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-09-28",
+    "errors": []
+  },
+  {
+    "route": "/cases/customer-support-ai-dx/stopping-conditions/",
+    "width": 1440,
+    "theme": "light",
+    "scrollWidth": 1440,
+    "created": "2026-09-28",
+    "cards": [
+      {
+        "id": "cases/customer-support-ai-dx/poc-effect-evaluation",
+        "created": "2026-10-19"
+      },
+      {
+        "id": "cases/customer-support-ai-dx/poc-metadata-improvement",
+        "created": "2026-10-19"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-09-28",
+    "errors": []
+  },
+  {
+    "route": "/cases/customer-support-ai-dx/why-ai/",
+    "width": 1440,
+    "theme": "light",
+    "scrollWidth": 1440,
+    "created": "2026-09-28",
+    "cards": [
+      {
+        "id": "cases/customer-support-ai-dx/executive-summary",
+        "created": "2026-09-28"
+      },
+      {
+        "id": "cases/customer-support-ai-dx/responsibility-boundary",
+        "created": "2026-09-28"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-09-28",
+    "errors": []
+  },
+  {
+    "route": "/cases/specification-debt-review/",
+    "width": 1440,
+    "theme": "light",
+    "scrollWidth": 1440,
+    "created": "2026-10-07",
+    "cards": [],
+    "ga": 0,
+    "published": "2026-10-07",
+    "errors": []
+  },
+  {
+    "route": "/cases/system-understanding/",
+    "width": 1440,
+    "theme": "light",
+    "scrollWidth": 1440,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/system-understanding/system-understanding-problems",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-02",
+    "errors": []
+  },
+  {
+    "route": "/cases/system-understanding/connecting-ui-and-internals/",
+    "width": 1440,
+    "theme": "light",
+    "scrollWidth": 1440,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/system-understanding/human-and-ai-knowledge",
+        "created": "2026-09-21"
+      },
+      {
+        "id": "cases/system-understanding/rag-implementation",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-03",
+    "errors": []
+  },
+  {
+    "route": "/cases/system-understanding/human-and-ai-knowledge/",
+    "width": 1440,
+    "theme": "light",
+    "scrollWidth": 1440,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/system-understanding/visualizing-process-flows",
+        "created": "2026-09-21"
+      },
+      {
+        "id": "cases/system-understanding/connecting-ui-and-internals",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-03",
+    "errors": []
+  },
+  {
+    "route": "/cases/system-understanding/project-structure/",
+    "width": 1440,
+    "theme": "light",
+    "scrollWidth": 1440,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/system-understanding/qa-case-study",
+        "created": "2026-09-21"
+      },
+      {
+        "id": "cases/system-understanding/recovering-code-structure",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-03",
+    "errors": []
+  },
+  {
+    "route": "/cases/system-understanding/qa-case-study/",
+    "width": 1440,
+    "theme": "light",
+    "scrollWidth": 1440,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/system-understanding/system-understanding-problems",
+        "created": "2026-09-21"
+      },
+      {
+        "id": "cases/system-understanding/project-structure",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-03",
+    "errors": []
+  },
+  {
+    "route": "/cases/system-understanding/qa-evaluation/",
+    "width": 1440,
+    "theme": "light",
+    "scrollWidth": 1440,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/system-understanding/rag-implementation",
+        "created": "2026-09-21"
+      },
+      {
+        "id": "cases/system-understanding/rag-improvement",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-03",
+    "errors": []
+  },
+  {
+    "route": "/cases/system-understanding/qa-operations/",
+    "width": 1440,
+    "theme": "light",
+    "scrollWidth": 1440,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/system-understanding/rag-improvement",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-03",
+    "errors": []
+  },
+  {
+    "route": "/cases/system-understanding/rag-implementation/",
+    "width": 1440,
+    "theme": "light",
+    "scrollWidth": 1440,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/system-understanding/connecting-ui-and-internals",
+        "created": "2026-09-21"
+      },
+      {
+        "id": "cases/system-understanding/qa-evaluation",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-03",
+    "errors": []
+  },
+  {
+    "route": "/cases/system-understanding/rag-improvement/",
+    "width": 1440,
+    "theme": "light",
+    "scrollWidth": 1440,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/system-understanding/qa-evaluation",
+        "created": "2026-09-21"
+      },
+      {
+        "id": "cases/system-understanding/qa-operations",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-03",
+    "errors": []
+  },
+  {
+    "route": "/cases/system-understanding/recovering-code-structure/",
+    "width": 1440,
+    "theme": "light",
+    "scrollWidth": 1440,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/system-understanding/project-structure",
+        "created": "2026-09-21"
+      },
+      {
+        "id": "cases/system-understanding/visualizing-process-flows",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-03",
+    "errors": []
+  },
+  {
+    "route": "/cases/system-understanding/system-understanding-problems/",
+    "width": 1440,
+    "theme": "light",
+    "scrollWidth": 1440,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/system-understanding/qa-case-study",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-03",
+    "errors": []
+  },
+  {
+    "route": "/cases/system-understanding/visualizing-process-flows/",
+    "width": 1440,
+    "theme": "light",
+    "scrollWidth": 1440,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/system-understanding/recovering-code-structure",
+        "created": "2026-09-21"
+      },
+      {
+        "id": "cases/system-understanding/human-and-ai-knowledge",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-03",
+    "errors": []
+  },
+  {
+    "route": "/cases/three-ai-maintenance/",
+    "width": 1440,
+    "theme": "light",
+    "scrollWidth": 1440,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/three-ai-maintenance/cryptography-and-failure-modes",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-07",
+    "errors": [],
+    "screenshot": "3-1440-light.png"
+  },
+  {
+    "route": "/cases/three-ai-maintenance/code-generation-and-unit-tests/",
+    "width": 1440,
+    "theme": "light",
+    "scrollWidth": 1440,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/three-ai-maintenance/sharing-current-specifications",
+        "created": "2026-09-21"
+      },
+      {
+        "id": "cases/three-ai-maintenance/results-and-reflections",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-08",
+    "errors": []
+  },
+  {
+    "route": "/cases/three-ai-maintenance/cryptography-and-failure-modes/",
+    "width": 1440,
+    "theme": "light",
+    "scrollWidth": 1440,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/three-ai-maintenance/structuring-failure-handling",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-08",
+    "errors": []
+  },
+  {
+    "route": "/cases/three-ai-maintenance/implementation-design/",
+    "width": 1440,
+    "theme": "light",
+    "scrollWidth": 1440,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/three-ai-maintenance/structuring-failure-handling",
+        "created": "2026-09-21"
+      },
+      {
+        "id": "cases/three-ai-maintenance/reviewable-specifications",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-08",
+    "errors": []
+  },
+  {
+    "route": "/cases/three-ai-maintenance/results-and-reflections/",
+    "width": 1440,
+    "theme": "light",
+    "scrollWidth": 1440,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/three-ai-maintenance/code-generation-and-unit-tests",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-08",
+    "errors": []
+  },
+  {
+    "route": "/cases/three-ai-maintenance/reviewable-specifications/",
+    "width": 1440,
+    "theme": "light",
+    "scrollWidth": 1440,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/three-ai-maintenance/implementation-design",
+        "created": "2026-09-21"
+      },
+      {
+        "id": "cases/three-ai-maintenance/sharing-current-specifications",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-08",
+    "errors": []
+  },
+  {
+    "route": "/cases/three-ai-maintenance/sharing-current-specifications/",
+    "width": 1440,
+    "theme": "light",
+    "scrollWidth": 1440,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/three-ai-maintenance/reviewable-specifications",
+        "created": "2026-09-21"
+      },
+      {
+        "id": "cases/three-ai-maintenance/code-generation-and-unit-tests",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-08",
+    "errors": []
+  },
+  {
+    "route": "/cases/three-ai-maintenance/structuring-failure-handling/",
+    "width": 1440,
+    "theme": "light",
+    "scrollWidth": 1440,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/three-ai-maintenance/cryptography-and-failure-modes",
+        "created": "2026-09-21"
+      },
+      {
+        "id": "cases/three-ai-maintenance/implementation-design",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-08",
+    "errors": []
+  },
+  {
+    "route": "/essays/",
+    "width": 1440,
+    "theme": "light",
+    "scrollWidth": 1440,
+    "cards": [],
+    "ga": 0,
+    "errors": []
+  },
+  {
+    "route": "/essays/ai-capability-and-organization/",
+    "width": 1440,
+    "theme": "light",
+    "scrollWidth": 1440,
+    "created": "2026-11-24",
+    "cards": [],
+    "ga": 0,
+    "published": "2026-11-25",
+    "errors": []
+  },
+  {
+    "route": "/essays/ai-case-sharing-and-judgment/",
+    "width": 1440,
+    "theme": "light",
+    "scrollWidth": 1440,
+    "created": "2026-11-24",
+    "cards": [],
+    "ga": 0,
+    "published": "2026-11-25",
+    "errors": []
+  },
+  {
+    "route": "/essays/ai-investment-and-organizational-judgment/",
+    "width": 1440,
+    "theme": "light",
+    "scrollWidth": 1440,
+    "created": "2026-12-06",
+    "cards": [],
+    "ga": 0,
+    "published": "2026-12-06",
+    "errors": []
+  },
+  {
+    "route": "/essays/ai-roles-beyond-fde/",
+    "width": 1440,
+    "theme": "light",
+    "scrollWidth": 1440,
+    "created": "2026-09-21",
+    "cards": [],
+    "ga": 0,
+    "published": "2026-08-17 07:26",
+    "errors": []
+  },
+  {
+    "route": "/essays/ai-technical-debt-and-maintenance/",
+    "width": 1440,
+    "theme": "light",
+    "scrollWidth": 1440,
+    "created": "2026-12-08",
+    "cards": [],
+    "ga": 0,
+    "published": "2026-12-14",
+    "errors": [],
+    "screenshot": "1-1440-light.png"
+  },
+  {
+    "route": "/essays/ai-verification-cost-and-learning/",
+    "width": 1440,
+    "theme": "light",
+    "scrollWidth": 1440,
+    "created": "2026-11-24",
+    "cards": [],
+    "ga": 0,
+    "published": "2026-11-25",
+    "errors": []
+  },
+  {
+    "route": "/essays/from-ai-efficiency-to-value/",
+    "width": 1440,
+    "theme": "light",
+    "scrollWidth": 1440,
+    "created": "2026-10-16",
+    "cards": [],
+    "ga": 0,
+    "published": "2026-10-16",
+    "errors": []
+  },
+  {
+    "route": "/essays/human-ai-collaborative-review/",
+    "width": 1440,
+    "theme": "light",
+    "scrollWidth": 1440,
+    "created": "2026-12-08",
+    "cards": [],
+    "ga": 0,
+    "published": "2026-12-14",
+    "errors": [],
+    "screenshot": "2-1440-light.png"
+  },
+  {
+    "route": "/essays/it-strategy-and-not-building/",
+    "width": 1440,
+    "theme": "light",
+    "scrollWidth": 1440,
+    "created": "2026-10-03",
+    "cards": [],
+    "ga": 0,
+    "published": "2026-10-03",
+    "errors": []
+  },
+  {
+    "route": "/essays/legacy-change-and-retirement/",
+    "width": 1440,
+    "theme": "light",
+    "scrollWidth": 1440,
+    "created": "2026-10-03",
+    "cards": [],
+    "ga": 0,
+    "published": "2026-10-03",
+    "errors": []
+  },
+  {
+    "route": "/essays/strategy-and-design/",
+    "width": 1440,
+    "theme": "light",
+    "scrollWidth": 1440,
+    "cards": [
+      {
+        "id": "essays/ai-technical-debt-and-maintenance",
+        "created": "2026-12-08"
+      },
+      {
+        "id": "essays/ai-investment-and-organizational-judgment",
+        "created": "2026-12-06"
+      },
+      {
+        "id": "essays/ai-verification-cost-and-learning",
+        "created": "2026-11-24"
+      },
+      {
+        "id": "essays/it-strategy-and-not-building",
+        "created": "2026-10-03"
+      },
+      {
+        "id": "essays/legacy-change-and-retirement",
+        "created": "2026-10-03"
+      }
+    ],
+    "ga": 0,
+    "errors": []
+  },
+  {
+    "route": "/essays/work-and-ai/",
+    "width": 1440,
+    "theme": "light",
+    "scrollWidth": 1440,
+    "cards": [
+      {
+        "id": "essays/human-ai-collaborative-review",
+        "created": "2026-12-08"
+      },
+      {
+        "id": "essays/ai-capability-and-organization",
+        "created": "2026-11-24"
+      },
+      {
+        "id": "essays/ai-case-sharing-and-judgment",
+        "created": "2026-11-24"
+      },
+      {
+        "id": "essays/from-ai-efficiency-to-value",
+        "created": "2026-10-16"
+      },
+      {
+        "id": "essays/ai-roles-beyond-fde",
+        "created": "2026-09-21"
+      },
+      {
+        "id": "foundations/ai-business-design/evaluating-business-efficiency",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "errors": []
+  },
+  {
+    "route": "/foundations/ai-business-design/evaluating-business-efficiency/",
+    "width": 1440,
+    "theme": "light",
+    "scrollWidth": 1440,
+    "created": "2026-09-21",
+    "cards": [],
+    "ga": 0,
+    "published": "2026-08",
+    "errors": []
+  },
+  {
+    "route": "/garden-notes/",
+    "width": 1440,
+    "theme": "light",
+    "scrollWidth": 1440,
+    "cards": [],
+    "ga": 0,
+    "errors": [],
+    "screenshot": "4-1440-light.png"
+  },
+  {
+    "route": "/projects/",
+    "width": 1440,
+    "theme": "light",
+    "scrollWidth": 1440,
+    "cards": [
+      {
+        "id": "cases/asset-management-app-a-architecture",
+        "created": "2026-11-28"
+      }
+    ],
+    "ga": 0,
+    "errors": []
+  },
+  {
+    "route": "/sitemap/",
+    "width": 1440,
+    "theme": "light",
+    "scrollWidth": 1440,
+    "cards": [],
+    "ga": 0,
+    "errors": []
+  },
+  {
+    "route": "/",
+    "width": 1440,
+    "theme": "dark",
+    "scrollWidth": 1440,
+    "cards": [
+      {
+        "id": "cases/customer-support-ai-dx",
+        "created": "2026-09-28"
+      },
+      {
+        "id": "cases/asset-management-app-a-architecture",
+        "created": "2026-11-28"
+      },
+      {
+        "id": "essays/it-strategy-and-not-building",
+        "created": "2026-10-03"
+      }
+    ],
+    "ga": 0,
+    "errors": []
+  },
+  {
+    "route": "/about/",
+    "width": 1440,
+    "theme": "dark",
+    "scrollWidth": 1440,
+    "cards": [],
+    "ga": 0,
+    "errors": []
+  },
+  {
+    "route": "/career/",
+    "width": 1440,
+    "theme": "dark",
+    "scrollWidth": 1440,
+    "cards": [],
+    "ga": 0,
+    "published": "2026-09-22",
+    "errors": []
+  },
+  {
+    "route": "/cases/",
+    "width": 1440,
+    "theme": "dark",
+    "scrollWidth": 1440,
+    "cards": [
+      {
+        "id": "cases/customer-support-ai-dx",
+        "created": "2026-09-28"
+      },
+      {
+        "id": "cases/system-understanding",
+        "created": "2026-09-21"
+      },
+      {
+        "id": "cases/ai-technical-investigation",
+        "created": "2026-10-29"
+      },
+      {
+        "id": "cases/specification-debt-review",
+        "created": "2026-10-07"
+      },
+      {
+        "id": "cases/three-ai-maintenance",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "errors": []
+  },
+  {
+    "route": "/cases/ai-technical-investigation/",
+    "width": 1440,
+    "theme": "dark",
+    "scrollWidth": 1440,
+    "created": "2026-10-29",
+    "cards": [
+      {
+        "id": "cases/ai-technical-investigation/background",
+        "created": "2026-10-29"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-10-29",
+    "errors": []
+  },
+  {
+    "route": "/cases/ai-technical-investigation/background/",
+    "width": 1440,
+    "theme": "dark",
+    "scrollWidth": 1440,
+    "created": "2026-10-29",
+    "cards": [
+      {
+        "id": "cases/ai-technical-investigation/investigation-scope",
+        "created": "2026-11-25"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-10-29",
+    "errors": []
+  },
+  {
+    "route": "/cases/ai-technical-investigation/crash-resolution/",
+    "width": 1440,
+    "theme": "dark",
+    "scrollWidth": 1440,
+    "created": "2026-10-29",
+    "cards": [
+      {
+        "id": "cases/ai-technical-investigation/shared-library-investigation",
+        "created": "2026-10-29"
+      },
+      {
+        "id": "cases/ai-technical-investigation/memory-leak-investigation",
+        "created": "2026-10-29"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-10-29",
+    "errors": []
+  },
+  {
+    "route": "/cases/ai-technical-investigation/findings-and-evaluation/",
+    "width": 1440,
+    "theme": "dark",
+    "scrollWidth": 1440,
+    "created": "2026-11-25",
+    "cards": [
+      {
+        "id": "cases/ai-technical-investigation/memory-leak-investigation",
+        "created": "2026-10-29"
+      },
+      {
+        "id": "cases/ai-technical-investigation/reusable-method",
+        "created": "2026-11-25"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-11-26",
+    "errors": []
+  },
+  {
+    "route": "/cases/ai-technical-investigation/initial-investigation/",
+    "width": 1440,
+    "theme": "dark",
+    "scrollWidth": 1440,
+    "created": "2026-10-29",
+    "cards": [
+      {
+        "id": "cases/ai-technical-investigation/investigation-input",
+        "created": "2026-11-25"
+      },
+      {
+        "id": "cases/ai-technical-investigation/shared-library-investigation",
+        "created": "2026-10-29"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-10-29",
+    "errors": []
+  },
+  {
+    "route": "/cases/ai-technical-investigation/investigation-input/",
+    "width": 1440,
+    "theme": "dark",
+    "scrollWidth": 1440,
+    "created": "2026-11-25",
+    "cards": [
+      {
+        "id": "cases/ai-technical-investigation/investigation-scope",
+        "created": "2026-11-25"
+      },
+      {
+        "id": "cases/ai-technical-investigation/initial-investigation",
+        "created": "2026-10-29"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-11-26",
+    "errors": []
+  },
+  {
+    "route": "/cases/ai-technical-investigation/investigation-scope/",
+    "width": 1440,
+    "theme": "dark",
+    "scrollWidth": 1440,
+    "created": "2026-11-25",
+    "cards": [
+      {
+        "id": "cases/ai-technical-investigation/background",
+        "created": "2026-10-29"
+      },
+      {
+        "id": "cases/ai-technical-investigation/investigation-input",
+        "created": "2026-11-25"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-11-26",
+    "errors": []
+  },
+  {
+    "route": "/cases/ai-technical-investigation/memory-leak-investigation/",
+    "width": 1440,
+    "theme": "dark",
+    "scrollWidth": 1440,
+    "created": "2026-10-29",
+    "cards": [
+      {
+        "id": "cases/ai-technical-investigation/crash-resolution",
+        "created": "2026-10-29"
+      },
+      {
+        "id": "cases/ai-technical-investigation/findings-and-evaluation",
+        "created": "2026-11-25"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-10-29",
+    "errors": []
+  },
+  {
+    "route": "/cases/ai-technical-investigation/reusable-method/",
+    "width": 1440,
+    "theme": "dark",
+    "scrollWidth": 1440,
+    "created": "2026-11-25",
+    "cards": [
+      {
+        "id": "cases/ai-technical-investigation/findings-and-evaluation",
+        "created": "2026-11-25"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-11-26",
+    "errors": []
+  },
+  {
+    "route": "/cases/ai-technical-investigation/shared-library-investigation/",
+    "width": 1440,
+    "theme": "dark",
+    "scrollWidth": 1440,
+    "created": "2026-10-29",
+    "cards": [
+      {
+        "id": "cases/ai-technical-investigation/initial-investigation",
+        "created": "2026-10-29"
+      },
+      {
+        "id": "cases/ai-technical-investigation/crash-resolution",
+        "created": "2026-10-29"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-10-29",
+    "errors": []
+  },
+  {
+    "route": "/cases/asset-management-app-a-architecture/",
+    "width": 1440,
+    "theme": "dark",
+    "scrollWidth": 1440,
+    "created": "2026-11-28",
+    "cards": [
+      {
+        "id": "cases/asset-management-app-a-architecture/requirements",
+        "created": "2026-11-28"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-11-28",
+    "errors": []
+  },
+  {
+    "route": "/cases/asset-management-app-a-architecture/business-requirements/",
+    "width": 1440,
+    "theme": "dark",
+    "scrollWidth": 1440,
+    "created": "2026-12-10",
+    "cards": [
+      {
+        "id": "cases/asset-management-app-a-architecture/requirements",
+        "created": "2026-11-28"
+      },
+      {
+        "id": "cases/asset-management-app-a-architecture/cashflow-and-input",
+        "created": "2026-11-28"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-12-11",
+    "errors": []
+  },
+  {
+    "route": "/cases/asset-management-app-a-architecture/cashflow-and-input/",
+    "width": 1440,
+    "theme": "dark",
+    "scrollWidth": 1440,
+    "created": "2026-11-28",
+    "cards": [
+      {
+        "id": "cases/asset-management-app-a-architecture/business-requirements",
+        "created": "2026-12-10"
+      },
+      {
+        "id": "cases/asset-management-app-a-architecture/market-data",
+        "created": "2026-11-28"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-11-28",
+    "errors": []
+  },
+  {
+    "route": "/cases/asset-management-app-a-architecture/development-management/",
+    "width": 1440,
+    "theme": "dark",
+    "scrollWidth": 1440,
+    "created": "2026-11-28",
+    "cards": [
+      {
+        "id": "cases/asset-management-app-a-architecture/market-data",
+        "created": "2026-11-28"
+      },
+      {
+        "id": "cases/asset-management-app-a-architecture/review-and-quality",
+        "created": "2026-11-28"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-11-28",
+    "errors": []
+  },
+  {
+    "route": "/cases/asset-management-app-a-architecture/market-data/",
+    "width": 1440,
+    "theme": "dark",
+    "scrollWidth": 1440,
+    "created": "2026-11-28",
+    "cards": [
+      {
+        "id": "cases/asset-management-app-a-architecture/cashflow-and-input",
+        "created": "2026-11-28"
+      },
+      {
+        "id": "cases/asset-management-app-a-architecture/development-management",
+        "created": "2026-11-28"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-11-28",
+    "errors": []
+  },
+  {
+    "route": "/cases/asset-management-app-a-architecture/requirements/",
+    "width": 1440,
+    "theme": "dark",
+    "scrollWidth": 1440,
+    "created": "2026-11-28",
+    "cards": [
+      {
+        "id": "cases/asset-management-app-a-architecture/business-requirements",
+        "created": "2026-12-10"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-11-28",
+    "errors": []
+  },
+  {
+    "route": "/cases/asset-management-app-a-architecture/review-and-quality/",
+    "width": 1440,
+    "theme": "dark",
+    "scrollWidth": 1440,
+    "created": "2026-11-28",
+    "cards": [
+      {
+        "id": "cases/asset-management-app-a-architecture/development-management",
+        "created": "2026-11-28"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-11-28",
+    "errors": []
+  },
+  {
+    "route": "/cases/customer-support-ai-dx/",
+    "width": 1440,
+    "theme": "dark",
+    "scrollWidth": 1440,
+    "created": "2026-09-28",
+    "cards": [
+      {
+        "id": "cases/customer-support-ai-dx/executive-summary",
+        "created": "2026-09-28"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-09-28",
+    "errors": []
+  },
+  {
+    "route": "/cases/customer-support-ai-dx/customer-experience/",
+    "width": 1440,
+    "theme": "dark",
+    "scrollWidth": 1440,
+    "created": "2026-09-28",
+    "cards": [
+      {
+        "id": "cases/customer-support-ai-dx/responsibility-boundary",
+        "created": "2026-09-28"
+      },
+      {
+        "id": "cases/customer-support-ai-dx/human-handoff",
+        "created": "2026-09-28"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-09-28",
+    "errors": []
+  },
+  {
+    "route": "/cases/customer-support-ai-dx/design-principles/",
+    "width": 1440,
+    "theme": "dark",
+    "scrollWidth": 1440,
+    "created": "2026-09-28",
+    "cards": [
+      {
+        "id": "cases/customer-support-ai-dx/knowledge-design",
+        "created": "2026-09-28"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-09-28",
+    "errors": []
+  },
+  {
+    "route": "/cases/customer-support-ai-dx/executive-summary/",
+    "width": 1440,
+    "theme": "dark",
+    "scrollWidth": 1440,
+    "created": "2026-09-28",
+    "cards": [
+      {
+        "id": "cases/customer-support-ai-dx/why-ai",
+        "created": "2026-09-28"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-09-28",
+    "errors": []
+  },
+  {
+    "route": "/cases/customer-support-ai-dx/human-handoff/",
+    "width": 1440,
+    "theme": "dark",
+    "scrollWidth": 1440,
+    "created": "2026-09-28",
+    "cards": [
+      {
+        "id": "cases/customer-support-ai-dx/customer-experience",
+        "created": "2026-09-28"
+      },
+      {
+        "id": "cases/customer-support-ai-dx/poc-evaluation",
+        "created": "2026-09-28"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-09-28",
+    "errors": []
+  },
+  {
+    "route": "/cases/customer-support-ai-dx/knowledge-design/",
+    "width": 1440,
+    "theme": "dark",
+    "scrollWidth": 1440,
+    "created": "2026-09-28",
+    "cards": [
+      {
+        "id": "cases/customer-support-ai-dx/poc-metadata-improvement",
+        "created": "2026-10-19"
+      },
+      {
+        "id": "cases/customer-support-ai-dx/design-principles",
+        "created": "2026-09-28"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-09-28",
+    "errors": []
+  },
+  {
+    "route": "/cases/customer-support-ai-dx/poc-effect-evaluation/",
+    "width": 1440,
+    "theme": "dark",
+    "scrollWidth": 1440,
+    "created": "2026-10-19",
+    "cards": [
+      {
+        "id": "cases/customer-support-ai-dx/poc-evaluation",
+        "created": "2026-09-28"
+      },
+      {
+        "id": "cases/customer-support-ai-dx/stopping-conditions",
+        "created": "2026-09-28"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-10-19",
+    "errors": []
+  },
+  {
+    "route": "/cases/customer-support-ai-dx/poc-evaluation/",
+    "width": 1440,
+    "theme": "dark",
+    "scrollWidth": 1440,
+    "created": "2026-09-28",
+    "cards": [
+      {
+        "id": "cases/customer-support-ai-dx/human-handoff",
+        "created": "2026-09-28"
+      },
+      {
+        "id": "cases/customer-support-ai-dx/poc-effect-evaluation",
+        "created": "2026-10-19"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-09-28",
+    "errors": []
+  },
+  {
+    "route": "/cases/customer-support-ai-dx/poc-metadata-improvement/",
+    "width": 1440,
+    "theme": "dark",
+    "scrollWidth": 1440,
+    "created": "2026-10-19",
+    "cards": [
+      {
+        "id": "cases/customer-support-ai-dx/stopping-conditions",
+        "created": "2026-09-28"
+      },
+      {
+        "id": "cases/customer-support-ai-dx/knowledge-design",
+        "created": "2026-09-28"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-10-19",
+    "errors": []
+  },
+  {
+    "route": "/cases/customer-support-ai-dx/responsibility-boundary/",
+    "width": 1440,
+    "theme": "dark",
+    "scrollWidth": 1440,
+    "created": "2026-09-28",
+    "cards": [
+      {
+        "id": "cases/customer-support-ai-dx/why-ai",
+        "created": "2026-09-28"
+      },
+      {
+        "id": "cases/customer-support-ai-dx/customer-experience",
+        "created": "2026-09-28"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-09-28",
+    "errors": []
+  },
+  {
+    "route": "/cases/customer-support-ai-dx/stopping-conditions/",
+    "width": 1440,
+    "theme": "dark",
+    "scrollWidth": 1440,
+    "created": "2026-09-28",
+    "cards": [
+      {
+        "id": "cases/customer-support-ai-dx/poc-effect-evaluation",
+        "created": "2026-10-19"
+      },
+      {
+        "id": "cases/customer-support-ai-dx/poc-metadata-improvement",
+        "created": "2026-10-19"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-09-28",
+    "errors": []
+  },
+  {
+    "route": "/cases/customer-support-ai-dx/why-ai/",
+    "width": 1440,
+    "theme": "dark",
+    "scrollWidth": 1440,
+    "created": "2026-09-28",
+    "cards": [
+      {
+        "id": "cases/customer-support-ai-dx/executive-summary",
+        "created": "2026-09-28"
+      },
+      {
+        "id": "cases/customer-support-ai-dx/responsibility-boundary",
+        "created": "2026-09-28"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-09-28",
+    "errors": []
+  },
+  {
+    "route": "/cases/specification-debt-review/",
+    "width": 1440,
+    "theme": "dark",
+    "scrollWidth": 1440,
+    "created": "2026-10-07",
+    "cards": [],
+    "ga": 0,
+    "published": "2026-10-07",
+    "errors": []
+  },
+  {
+    "route": "/cases/system-understanding/",
+    "width": 1440,
+    "theme": "dark",
+    "scrollWidth": 1440,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/system-understanding/system-understanding-problems",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-02",
+    "errors": []
+  },
+  {
+    "route": "/cases/system-understanding/connecting-ui-and-internals/",
+    "width": 1440,
+    "theme": "dark",
+    "scrollWidth": 1440,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/system-understanding/human-and-ai-knowledge",
+        "created": "2026-09-21"
+      },
+      {
+        "id": "cases/system-understanding/rag-implementation",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-03",
+    "errors": []
+  },
+  {
+    "route": "/cases/system-understanding/human-and-ai-knowledge/",
+    "width": 1440,
+    "theme": "dark",
+    "scrollWidth": 1440,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/system-understanding/visualizing-process-flows",
+        "created": "2026-09-21"
+      },
+      {
+        "id": "cases/system-understanding/connecting-ui-and-internals",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-03",
+    "errors": []
+  },
+  {
+    "route": "/cases/system-understanding/project-structure/",
+    "width": 1440,
+    "theme": "dark",
+    "scrollWidth": 1440,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/system-understanding/qa-case-study",
+        "created": "2026-09-21"
+      },
+      {
+        "id": "cases/system-understanding/recovering-code-structure",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-03",
+    "errors": []
+  },
+  {
+    "route": "/cases/system-understanding/qa-case-study/",
+    "width": 1440,
+    "theme": "dark",
+    "scrollWidth": 1440,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/system-understanding/system-understanding-problems",
+        "created": "2026-09-21"
+      },
+      {
+        "id": "cases/system-understanding/project-structure",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-03",
+    "errors": []
+  },
+  {
+    "route": "/cases/system-understanding/qa-evaluation/",
+    "width": 1440,
+    "theme": "dark",
+    "scrollWidth": 1440,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/system-understanding/rag-implementation",
+        "created": "2026-09-21"
+      },
+      {
+        "id": "cases/system-understanding/rag-improvement",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-03",
+    "errors": []
+  },
+  {
+    "route": "/cases/system-understanding/qa-operations/",
+    "width": 1440,
+    "theme": "dark",
+    "scrollWidth": 1440,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/system-understanding/rag-improvement",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-03",
+    "errors": []
+  },
+  {
+    "route": "/cases/system-understanding/rag-implementation/",
+    "width": 1440,
+    "theme": "dark",
+    "scrollWidth": 1440,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/system-understanding/connecting-ui-and-internals",
+        "created": "2026-09-21"
+      },
+      {
+        "id": "cases/system-understanding/qa-evaluation",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-03",
+    "errors": []
+  },
+  {
+    "route": "/cases/system-understanding/rag-improvement/",
+    "width": 1440,
+    "theme": "dark",
+    "scrollWidth": 1440,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/system-understanding/qa-evaluation",
+        "created": "2026-09-21"
+      },
+      {
+        "id": "cases/system-understanding/qa-operations",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-03",
+    "errors": []
+  },
+  {
+    "route": "/cases/system-understanding/recovering-code-structure/",
+    "width": 1440,
+    "theme": "dark",
+    "scrollWidth": 1440,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/system-understanding/project-structure",
+        "created": "2026-09-21"
+      },
+      {
+        "id": "cases/system-understanding/visualizing-process-flows",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-03",
+    "errors": []
+  },
+  {
+    "route": "/cases/system-understanding/system-understanding-problems/",
+    "width": 1440,
+    "theme": "dark",
+    "scrollWidth": 1440,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/system-understanding/qa-case-study",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-03",
+    "errors": []
+  },
+  {
+    "route": "/cases/system-understanding/visualizing-process-flows/",
+    "width": 1440,
+    "theme": "dark",
+    "scrollWidth": 1440,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/system-understanding/recovering-code-structure",
+        "created": "2026-09-21"
+      },
+      {
+        "id": "cases/system-understanding/human-and-ai-knowledge",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-03",
+    "errors": []
+  },
+  {
+    "route": "/cases/three-ai-maintenance/",
+    "width": 1440,
+    "theme": "dark",
+    "scrollWidth": 1440,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/three-ai-maintenance/cryptography-and-failure-modes",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-07",
+    "errors": [],
+    "screenshot": "3-1440-dark.png"
+  },
+  {
+    "route": "/cases/three-ai-maintenance/code-generation-and-unit-tests/",
+    "width": 1440,
+    "theme": "dark",
+    "scrollWidth": 1440,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/three-ai-maintenance/sharing-current-specifications",
+        "created": "2026-09-21"
+      },
+      {
+        "id": "cases/three-ai-maintenance/results-and-reflections",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-08",
+    "errors": []
+  },
+  {
+    "route": "/cases/three-ai-maintenance/cryptography-and-failure-modes/",
+    "width": 1440,
+    "theme": "dark",
+    "scrollWidth": 1440,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/three-ai-maintenance/structuring-failure-handling",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-08",
+    "errors": []
+  },
+  {
+    "route": "/cases/three-ai-maintenance/implementation-design/",
+    "width": 1440,
+    "theme": "dark",
+    "scrollWidth": 1440,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/three-ai-maintenance/structuring-failure-handling",
+        "created": "2026-09-21"
+      },
+      {
+        "id": "cases/three-ai-maintenance/reviewable-specifications",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-08",
+    "errors": []
+  },
+  {
+    "route": "/cases/three-ai-maintenance/results-and-reflections/",
+    "width": 1440,
+    "theme": "dark",
+    "scrollWidth": 1440,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/three-ai-maintenance/code-generation-and-unit-tests",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-08",
+    "errors": []
+  },
+  {
+    "route": "/cases/three-ai-maintenance/reviewable-specifications/",
+    "width": 1440,
+    "theme": "dark",
+    "scrollWidth": 1440,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/three-ai-maintenance/implementation-design",
+        "created": "2026-09-21"
+      },
+      {
+        "id": "cases/three-ai-maintenance/sharing-current-specifications",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-08",
+    "errors": []
+  },
+  {
+    "route": "/cases/three-ai-maintenance/sharing-current-specifications/",
+    "width": 1440,
+    "theme": "dark",
+    "scrollWidth": 1440,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/three-ai-maintenance/reviewable-specifications",
+        "created": "2026-09-21"
+      },
+      {
+        "id": "cases/three-ai-maintenance/code-generation-and-unit-tests",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-08",
+    "errors": []
+  },
+  {
+    "route": "/cases/three-ai-maintenance/structuring-failure-handling/",
+    "width": 1440,
+    "theme": "dark",
+    "scrollWidth": 1440,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/three-ai-maintenance/cryptography-and-failure-modes",
+        "created": "2026-09-21"
+      },
+      {
+        "id": "cases/three-ai-maintenance/implementation-design",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-08",
+    "errors": []
+  },
+  {
+    "route": "/essays/",
+    "width": 1440,
+    "theme": "dark",
+    "scrollWidth": 1440,
+    "cards": [],
+    "ga": 0,
+    "errors": []
+  },
+  {
+    "route": "/essays/ai-capability-and-organization/",
+    "width": 1440,
+    "theme": "dark",
+    "scrollWidth": 1440,
+    "created": "2026-11-24",
+    "cards": [],
+    "ga": 0,
+    "published": "2026-11-25",
+    "errors": []
+  },
+  {
+    "route": "/essays/ai-case-sharing-and-judgment/",
+    "width": 1440,
+    "theme": "dark",
+    "scrollWidth": 1440,
+    "created": "2026-11-24",
+    "cards": [],
+    "ga": 0,
+    "published": "2026-11-25",
+    "errors": []
+  },
+  {
+    "route": "/essays/ai-investment-and-organizational-judgment/",
+    "width": 1440,
+    "theme": "dark",
+    "scrollWidth": 1440,
+    "created": "2026-12-06",
+    "cards": [],
+    "ga": 0,
+    "published": "2026-12-06",
+    "errors": []
+  },
+  {
+    "route": "/essays/ai-roles-beyond-fde/",
+    "width": 1440,
+    "theme": "dark",
+    "scrollWidth": 1440,
+    "created": "2026-09-21",
+    "cards": [],
+    "ga": 0,
+    "published": "2026-08-17 07:26",
+    "errors": []
+  },
+  {
+    "route": "/essays/ai-technical-debt-and-maintenance/",
+    "width": 1440,
+    "theme": "dark",
+    "scrollWidth": 1440,
+    "created": "2026-12-08",
+    "cards": [],
+    "ga": 0,
+    "published": "2026-12-14",
+    "errors": [],
+    "screenshot": "1-1440-dark.png"
+  },
+  {
+    "route": "/essays/ai-verification-cost-and-learning/",
+    "width": 1440,
+    "theme": "dark",
+    "scrollWidth": 1440,
+    "created": "2026-11-24",
+    "cards": [],
+    "ga": 0,
+    "published": "2026-11-25",
+    "errors": []
+  },
+  {
+    "route": "/essays/from-ai-efficiency-to-value/",
+    "width": 1440,
+    "theme": "dark",
+    "scrollWidth": 1440,
+    "created": "2026-10-16",
+    "cards": [],
+    "ga": 0,
+    "published": "2026-10-16",
+    "errors": []
+  },
+  {
+    "route": "/essays/human-ai-collaborative-review/",
+    "width": 1440,
+    "theme": "dark",
+    "scrollWidth": 1440,
+    "created": "2026-12-08",
+    "cards": [],
+    "ga": 0,
+    "published": "2026-12-14",
+    "errors": [],
+    "screenshot": "2-1440-dark.png"
+  },
+  {
+    "route": "/essays/it-strategy-and-not-building/",
+    "width": 1440,
+    "theme": "dark",
+    "scrollWidth": 1440,
+    "created": "2026-10-03",
+    "cards": [],
+    "ga": 0,
+    "published": "2026-10-03",
+    "errors": []
+  },
+  {
+    "route": "/essays/legacy-change-and-retirement/",
+    "width": 1440,
+    "theme": "dark",
+    "scrollWidth": 1440,
+    "created": "2026-10-03",
+    "cards": [],
+    "ga": 0,
+    "published": "2026-10-03",
+    "errors": []
+  },
+  {
+    "route": "/essays/strategy-and-design/",
+    "width": 1440,
+    "theme": "dark",
+    "scrollWidth": 1440,
+    "cards": [
+      {
+        "id": "essays/ai-technical-debt-and-maintenance",
+        "created": "2026-12-08"
+      },
+      {
+        "id": "essays/ai-investment-and-organizational-judgment",
+        "created": "2026-12-06"
+      },
+      {
+        "id": "essays/ai-verification-cost-and-learning",
+        "created": "2026-11-24"
+      },
+      {
+        "id": "essays/it-strategy-and-not-building",
+        "created": "2026-10-03"
+      },
+      {
+        "id": "essays/legacy-change-and-retirement",
+        "created": "2026-10-03"
+      }
+    ],
+    "ga": 0,
+    "errors": []
+  },
+  {
+    "route": "/essays/work-and-ai/",
+    "width": 1440,
+    "theme": "dark",
+    "scrollWidth": 1440,
+    "cards": [
+      {
+        "id": "essays/human-ai-collaborative-review",
+        "created": "2026-12-08"
+      },
+      {
+        "id": "essays/ai-capability-and-organization",
+        "created": "2026-11-24"
+      },
+      {
+        "id": "essays/ai-case-sharing-and-judgment",
+        "created": "2026-11-24"
+      },
+      {
+        "id": "essays/from-ai-efficiency-to-value",
+        "created": "2026-10-16"
+      },
+      {
+        "id": "essays/ai-roles-beyond-fde",
+        "created": "2026-09-21"
+      },
+      {
+        "id": "foundations/ai-business-design/evaluating-business-efficiency",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "errors": []
+  },
+  {
+    "route": "/foundations/ai-business-design/evaluating-business-efficiency/",
+    "width": 1440,
+    "theme": "dark",
+    "scrollWidth": 1440,
+    "created": "2026-09-21",
+    "cards": [],
+    "ga": 0,
+    "published": "2026-08",
+    "errors": []
+  },
+  {
+    "route": "/garden-notes/",
+    "width": 1440,
+    "theme": "dark",
+    "scrollWidth": 1440,
+    "cards": [],
+    "ga": 0,
+    "errors": [],
+    "screenshot": "4-1440-dark.png"
+  },
+  {
+    "route": "/projects/",
+    "width": 1440,
+    "theme": "dark",
+    "scrollWidth": 1440,
+    "cards": [
+      {
+        "id": "cases/asset-management-app-a-architecture",
+        "created": "2026-11-28"
+      }
+    ],
+    "ga": 0,
+    "errors": []
+  },
+  {
+    "route": "/sitemap/",
+    "width": 1440,
+    "theme": "dark",
+    "scrollWidth": 1440,
+    "cards": [],
+    "ga": 0,
+    "errors": []
+  },
+  {
+    "route": "/",
+    "width": 390,
+    "theme": "light",
+    "scrollWidth": 390,
+    "cards": [
+      {
+        "id": "cases/customer-support-ai-dx",
+        "created": "2026-09-28"
+      },
+      {
+        "id": "cases/asset-management-app-a-architecture",
+        "created": "2026-11-28"
+      },
+      {
+        "id": "essays/it-strategy-and-not-building",
+        "created": "2026-10-03"
+      }
+    ],
+    "ga": 0,
+    "errors": []
+  },
+  {
+    "route": "/about/",
+    "width": 390,
+    "theme": "light",
+    "scrollWidth": 390,
+    "cards": [],
+    "ga": 0,
+    "errors": []
+  },
+  {
+    "route": "/career/",
+    "width": 390,
+    "theme": "light",
+    "scrollWidth": 390,
+    "cards": [],
+    "ga": 0,
+    "published": "2026-09-22",
+    "errors": []
+  },
+  {
+    "route": "/cases/",
+    "width": 390,
+    "theme": "light",
+    "scrollWidth": 390,
+    "cards": [
+      {
+        "id": "cases/customer-support-ai-dx",
+        "created": "2026-09-28"
+      },
+      {
+        "id": "cases/system-understanding",
+        "created": "2026-09-21"
+      },
+      {
+        "id": "cases/ai-technical-investigation",
+        "created": "2026-10-29"
+      },
+      {
+        "id": "cases/specification-debt-review",
+        "created": "2026-10-07"
+      },
+      {
+        "id": "cases/three-ai-maintenance",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "errors": []
+  },
+  {
+    "route": "/cases/ai-technical-investigation/",
+    "width": 390,
+    "theme": "light",
+    "scrollWidth": 390,
+    "created": "2026-10-29",
+    "cards": [
+      {
+        "id": "cases/ai-technical-investigation/background",
+        "created": "2026-10-29"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-10-29",
+    "errors": []
+  },
+  {
+    "route": "/cases/ai-technical-investigation/background/",
+    "width": 390,
+    "theme": "light",
+    "scrollWidth": 390,
+    "created": "2026-10-29",
+    "cards": [
+      {
+        "id": "cases/ai-technical-investigation/investigation-scope",
+        "created": "2026-11-25"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-10-29",
+    "errors": []
+  },
+  {
+    "route": "/cases/ai-technical-investigation/crash-resolution/",
+    "width": 390,
+    "theme": "light",
+    "scrollWidth": 390,
+    "created": "2026-10-29",
+    "cards": [
+      {
+        "id": "cases/ai-technical-investigation/shared-library-investigation",
+        "created": "2026-10-29"
+      },
+      {
+        "id": "cases/ai-technical-investigation/memory-leak-investigation",
+        "created": "2026-10-29"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-10-29",
+    "errors": []
+  },
+  {
+    "route": "/cases/ai-technical-investigation/findings-and-evaluation/",
+    "width": 390,
+    "theme": "light",
+    "scrollWidth": 390,
+    "created": "2026-11-25",
+    "cards": [
+      {
+        "id": "cases/ai-technical-investigation/memory-leak-investigation",
+        "created": "2026-10-29"
+      },
+      {
+        "id": "cases/ai-technical-investigation/reusable-method",
+        "created": "2026-11-25"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-11-26",
+    "errors": []
+  },
+  {
+    "route": "/cases/ai-technical-investigation/initial-investigation/",
+    "width": 390,
+    "theme": "light",
+    "scrollWidth": 390,
+    "created": "2026-10-29",
+    "cards": [
+      {
+        "id": "cases/ai-technical-investigation/investigation-input",
+        "created": "2026-11-25"
+      },
+      {
+        "id": "cases/ai-technical-investigation/shared-library-investigation",
+        "created": "2026-10-29"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-10-29",
+    "errors": []
+  },
+  {
+    "route": "/cases/ai-technical-investigation/investigation-input/",
+    "width": 390,
+    "theme": "light",
+    "scrollWidth": 390,
+    "created": "2026-11-25",
+    "cards": [
+      {
+        "id": "cases/ai-technical-investigation/investigation-scope",
+        "created": "2026-11-25"
+      },
+      {
+        "id": "cases/ai-technical-investigation/initial-investigation",
+        "created": "2026-10-29"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-11-26",
+    "errors": []
+  },
+  {
+    "route": "/cases/ai-technical-investigation/investigation-scope/",
+    "width": 390,
+    "theme": "light",
+    "scrollWidth": 390,
+    "created": "2026-11-25",
+    "cards": [
+      {
+        "id": "cases/ai-technical-investigation/background",
+        "created": "2026-10-29"
+      },
+      {
+        "id": "cases/ai-technical-investigation/investigation-input",
+        "created": "2026-11-25"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-11-26",
+    "errors": []
+  },
+  {
+    "route": "/cases/ai-technical-investigation/memory-leak-investigation/",
+    "width": 390,
+    "theme": "light",
+    "scrollWidth": 390,
+    "created": "2026-10-29",
+    "cards": [
+      {
+        "id": "cases/ai-technical-investigation/crash-resolution",
+        "created": "2026-10-29"
+      },
+      {
+        "id": "cases/ai-technical-investigation/findings-and-evaluation",
+        "created": "2026-11-25"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-10-29",
+    "errors": []
+  },
+  {
+    "route": "/cases/ai-technical-investigation/reusable-method/",
+    "width": 390,
+    "theme": "light",
+    "scrollWidth": 390,
+    "created": "2026-11-25",
+    "cards": [
+      {
+        "id": "cases/ai-technical-investigation/findings-and-evaluation",
+        "created": "2026-11-25"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-11-26",
+    "errors": []
+  },
+  {
+    "route": "/cases/ai-technical-investigation/shared-library-investigation/",
+    "width": 390,
+    "theme": "light",
+    "scrollWidth": 390,
+    "created": "2026-10-29",
+    "cards": [
+      {
+        "id": "cases/ai-technical-investigation/initial-investigation",
+        "created": "2026-10-29"
+      },
+      {
+        "id": "cases/ai-technical-investigation/crash-resolution",
+        "created": "2026-10-29"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-10-29",
+    "errors": []
+  },
+  {
+    "route": "/cases/asset-management-app-a-architecture/",
+    "width": 390,
+    "theme": "light",
+    "scrollWidth": 390,
+    "created": "2026-11-28",
+    "cards": [
+      {
+        "id": "cases/asset-management-app-a-architecture/requirements",
+        "created": "2026-11-28"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-11-28",
+    "errors": []
+  },
+  {
+    "route": "/cases/asset-management-app-a-architecture/business-requirements/",
+    "width": 390,
+    "theme": "light",
+    "scrollWidth": 390,
+    "created": "2026-12-10",
+    "cards": [
+      {
+        "id": "cases/asset-management-app-a-architecture/requirements",
+        "created": "2026-11-28"
+      },
+      {
+        "id": "cases/asset-management-app-a-architecture/cashflow-and-input",
+        "created": "2026-11-28"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-12-11",
+    "errors": []
+  },
+  {
+    "route": "/cases/asset-management-app-a-architecture/cashflow-and-input/",
+    "width": 390,
+    "theme": "light",
+    "scrollWidth": 390,
+    "created": "2026-11-28",
+    "cards": [
+      {
+        "id": "cases/asset-management-app-a-architecture/business-requirements",
+        "created": "2026-12-10"
+      },
+      {
+        "id": "cases/asset-management-app-a-architecture/market-data",
+        "created": "2026-11-28"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-11-28",
+    "errors": []
+  },
+  {
+    "route": "/cases/asset-management-app-a-architecture/development-management/",
+    "width": 390,
+    "theme": "light",
+    "scrollWidth": 390,
+    "created": "2026-11-28",
+    "cards": [
+      {
+        "id": "cases/asset-management-app-a-architecture/market-data",
+        "created": "2026-11-28"
+      },
+      {
+        "id": "cases/asset-management-app-a-architecture/review-and-quality",
+        "created": "2026-11-28"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-11-28",
+    "errors": []
+  },
+  {
+    "route": "/cases/asset-management-app-a-architecture/market-data/",
+    "width": 390,
+    "theme": "light",
+    "scrollWidth": 390,
+    "created": "2026-11-28",
+    "cards": [
+      {
+        "id": "cases/asset-management-app-a-architecture/cashflow-and-input",
+        "created": "2026-11-28"
+      },
+      {
+        "id": "cases/asset-management-app-a-architecture/development-management",
+        "created": "2026-11-28"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-11-28",
+    "errors": []
+  },
+  {
+    "route": "/cases/asset-management-app-a-architecture/requirements/",
+    "width": 390,
+    "theme": "light",
+    "scrollWidth": 390,
+    "created": "2026-11-28",
+    "cards": [
+      {
+        "id": "cases/asset-management-app-a-architecture/business-requirements",
+        "created": "2026-12-10"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-11-28",
+    "errors": []
+  },
+  {
+    "route": "/cases/asset-management-app-a-architecture/review-and-quality/",
+    "width": 390,
+    "theme": "light",
+    "scrollWidth": 390,
+    "created": "2026-11-28",
+    "cards": [
+      {
+        "id": "cases/asset-management-app-a-architecture/development-management",
+        "created": "2026-11-28"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-11-28",
+    "errors": []
+  },
+  {
+    "route": "/cases/customer-support-ai-dx/",
+    "width": 390,
+    "theme": "light",
+    "scrollWidth": 390,
+    "created": "2026-09-28",
+    "cards": [
+      {
+        "id": "cases/customer-support-ai-dx/executive-summary",
+        "created": "2026-09-28"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-09-28",
+    "errors": []
+  },
+  {
+    "route": "/cases/customer-support-ai-dx/customer-experience/",
+    "width": 390,
+    "theme": "light",
+    "scrollWidth": 390,
+    "created": "2026-09-28",
+    "cards": [
+      {
+        "id": "cases/customer-support-ai-dx/responsibility-boundary",
+        "created": "2026-09-28"
+      },
+      {
+        "id": "cases/customer-support-ai-dx/human-handoff",
+        "created": "2026-09-28"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-09-28",
+    "errors": []
+  },
+  {
+    "route": "/cases/customer-support-ai-dx/design-principles/",
+    "width": 390,
+    "theme": "light",
+    "scrollWidth": 390,
+    "created": "2026-09-28",
+    "cards": [
+      {
+        "id": "cases/customer-support-ai-dx/knowledge-design",
+        "created": "2026-09-28"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-09-28",
+    "errors": []
+  },
+  {
+    "route": "/cases/customer-support-ai-dx/executive-summary/",
+    "width": 390,
+    "theme": "light",
+    "scrollWidth": 390,
+    "created": "2026-09-28",
+    "cards": [
+      {
+        "id": "cases/customer-support-ai-dx/why-ai",
+        "created": "2026-09-28"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-09-28",
+    "errors": []
+  },
+  {
+    "route": "/cases/customer-support-ai-dx/human-handoff/",
+    "width": 390,
+    "theme": "light",
+    "scrollWidth": 390,
+    "created": "2026-09-28",
+    "cards": [
+      {
+        "id": "cases/customer-support-ai-dx/customer-experience",
+        "created": "2026-09-28"
+      },
+      {
+        "id": "cases/customer-support-ai-dx/poc-evaluation",
+        "created": "2026-09-28"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-09-28",
+    "errors": []
+  },
+  {
+    "route": "/cases/customer-support-ai-dx/knowledge-design/",
+    "width": 390,
+    "theme": "light",
+    "scrollWidth": 390,
+    "created": "2026-09-28",
+    "cards": [
+      {
+        "id": "cases/customer-support-ai-dx/poc-metadata-improvement",
+        "created": "2026-10-19"
+      },
+      {
+        "id": "cases/customer-support-ai-dx/design-principles",
+        "created": "2026-09-28"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-09-28",
+    "errors": []
+  },
+  {
+    "route": "/cases/customer-support-ai-dx/poc-effect-evaluation/",
+    "width": 390,
+    "theme": "light",
+    "scrollWidth": 390,
+    "created": "2026-10-19",
+    "cards": [
+      {
+        "id": "cases/customer-support-ai-dx/poc-evaluation",
+        "created": "2026-09-28"
+      },
+      {
+        "id": "cases/customer-support-ai-dx/stopping-conditions",
+        "created": "2026-09-28"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-10-19",
+    "errors": []
+  },
+  {
+    "route": "/cases/customer-support-ai-dx/poc-evaluation/",
+    "width": 390,
+    "theme": "light",
+    "scrollWidth": 390,
+    "created": "2026-09-28",
+    "cards": [
+      {
+        "id": "cases/customer-support-ai-dx/human-handoff",
+        "created": "2026-09-28"
+      },
+      {
+        "id": "cases/customer-support-ai-dx/poc-effect-evaluation",
+        "created": "2026-10-19"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-09-28",
+    "errors": []
+  },
+  {
+    "route": "/cases/customer-support-ai-dx/poc-metadata-improvement/",
+    "width": 390,
+    "theme": "light",
+    "scrollWidth": 390,
+    "created": "2026-10-19",
+    "cards": [
+      {
+        "id": "cases/customer-support-ai-dx/stopping-conditions",
+        "created": "2026-09-28"
+      },
+      {
+        "id": "cases/customer-support-ai-dx/knowledge-design",
+        "created": "2026-09-28"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-10-19",
+    "errors": []
+  },
+  {
+    "route": "/cases/customer-support-ai-dx/responsibility-boundary/",
+    "width": 390,
+    "theme": "light",
+    "scrollWidth": 390,
+    "created": "2026-09-28",
+    "cards": [
+      {
+        "id": "cases/customer-support-ai-dx/why-ai",
+        "created": "2026-09-28"
+      },
+      {
+        "id": "cases/customer-support-ai-dx/customer-experience",
+        "created": "2026-09-28"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-09-28",
+    "errors": []
+  },
+  {
+    "route": "/cases/customer-support-ai-dx/stopping-conditions/",
+    "width": 390,
+    "theme": "light",
+    "scrollWidth": 390,
+    "created": "2026-09-28",
+    "cards": [
+      {
+        "id": "cases/customer-support-ai-dx/poc-effect-evaluation",
+        "created": "2026-10-19"
+      },
+      {
+        "id": "cases/customer-support-ai-dx/poc-metadata-improvement",
+        "created": "2026-10-19"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-09-28",
+    "errors": []
+  },
+  {
+    "route": "/cases/customer-support-ai-dx/why-ai/",
+    "width": 390,
+    "theme": "light",
+    "scrollWidth": 390,
+    "created": "2026-09-28",
+    "cards": [
+      {
+        "id": "cases/customer-support-ai-dx/executive-summary",
+        "created": "2026-09-28"
+      },
+      {
+        "id": "cases/customer-support-ai-dx/responsibility-boundary",
+        "created": "2026-09-28"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-09-28",
+    "errors": []
+  },
+  {
+    "route": "/cases/specification-debt-review/",
+    "width": 390,
+    "theme": "light",
+    "scrollWidth": 390,
+    "created": "2026-10-07",
+    "cards": [],
+    "ga": 0,
+    "published": "2026-10-07",
+    "errors": []
+  },
+  {
+    "route": "/cases/system-understanding/",
+    "width": 390,
+    "theme": "light",
+    "scrollWidth": 390,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/system-understanding/system-understanding-problems",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-02",
+    "errors": []
+  },
+  {
+    "route": "/cases/system-understanding/connecting-ui-and-internals/",
+    "width": 390,
+    "theme": "light",
+    "scrollWidth": 390,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/system-understanding/human-and-ai-knowledge",
+        "created": "2026-09-21"
+      },
+      {
+        "id": "cases/system-understanding/rag-implementation",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-03",
+    "errors": []
+  },
+  {
+    "route": "/cases/system-understanding/human-and-ai-knowledge/",
+    "width": 390,
+    "theme": "light",
+    "scrollWidth": 390,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/system-understanding/visualizing-process-flows",
+        "created": "2026-09-21"
+      },
+      {
+        "id": "cases/system-understanding/connecting-ui-and-internals",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-03",
+    "errors": []
+  },
+  {
+    "route": "/cases/system-understanding/project-structure/",
+    "width": 390,
+    "theme": "light",
+    "scrollWidth": 390,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/system-understanding/qa-case-study",
+        "created": "2026-09-21"
+      },
+      {
+        "id": "cases/system-understanding/recovering-code-structure",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-03",
+    "errors": []
+  },
+  {
+    "route": "/cases/system-understanding/qa-case-study/",
+    "width": 390,
+    "theme": "light",
+    "scrollWidth": 390,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/system-understanding/system-understanding-problems",
+        "created": "2026-09-21"
+      },
+      {
+        "id": "cases/system-understanding/project-structure",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-03",
+    "errors": []
+  },
+  {
+    "route": "/cases/system-understanding/qa-evaluation/",
+    "width": 390,
+    "theme": "light",
+    "scrollWidth": 390,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/system-understanding/rag-implementation",
+        "created": "2026-09-21"
+      },
+      {
+        "id": "cases/system-understanding/rag-improvement",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-03",
+    "errors": []
+  },
+  {
+    "route": "/cases/system-understanding/qa-operations/",
+    "width": 390,
+    "theme": "light",
+    "scrollWidth": 390,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/system-understanding/rag-improvement",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-03",
+    "errors": []
+  },
+  {
+    "route": "/cases/system-understanding/rag-implementation/",
+    "width": 390,
+    "theme": "light",
+    "scrollWidth": 390,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/system-understanding/connecting-ui-and-internals",
+        "created": "2026-09-21"
+      },
+      {
+        "id": "cases/system-understanding/qa-evaluation",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-03",
+    "errors": []
+  },
+  {
+    "route": "/cases/system-understanding/rag-improvement/",
+    "width": 390,
+    "theme": "light",
+    "scrollWidth": 390,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/system-understanding/qa-evaluation",
+        "created": "2026-09-21"
+      },
+      {
+        "id": "cases/system-understanding/qa-operations",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-03",
+    "errors": []
+  },
+  {
+    "route": "/cases/system-understanding/recovering-code-structure/",
+    "width": 390,
+    "theme": "light",
+    "scrollWidth": 390,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/system-understanding/project-structure",
+        "created": "2026-09-21"
+      },
+      {
+        "id": "cases/system-understanding/visualizing-process-flows",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-03",
+    "errors": []
+  },
+  {
+    "route": "/cases/system-understanding/system-understanding-problems/",
+    "width": 390,
+    "theme": "light",
+    "scrollWidth": 390,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/system-understanding/qa-case-study",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-03",
+    "errors": []
+  },
+  {
+    "route": "/cases/system-understanding/visualizing-process-flows/",
+    "width": 390,
+    "theme": "light",
+    "scrollWidth": 390,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/system-understanding/recovering-code-structure",
+        "created": "2026-09-21"
+      },
+      {
+        "id": "cases/system-understanding/human-and-ai-knowledge",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-03",
+    "errors": []
+  },
+  {
+    "route": "/cases/three-ai-maintenance/",
+    "width": 390,
+    "theme": "light",
+    "scrollWidth": 390,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/three-ai-maintenance/cryptography-and-failure-modes",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-07",
+    "errors": [],
+    "screenshot": "3-390-light.png"
+  },
+  {
+    "route": "/cases/three-ai-maintenance/code-generation-and-unit-tests/",
+    "width": 390,
+    "theme": "light",
+    "scrollWidth": 390,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/three-ai-maintenance/sharing-current-specifications",
+        "created": "2026-09-21"
+      },
+      {
+        "id": "cases/three-ai-maintenance/results-and-reflections",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-08",
+    "errors": []
+  },
+  {
+    "route": "/cases/three-ai-maintenance/cryptography-and-failure-modes/",
+    "width": 390,
+    "theme": "light",
+    "scrollWidth": 390,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/three-ai-maintenance/structuring-failure-handling",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-08",
+    "errors": []
+  },
+  {
+    "route": "/cases/three-ai-maintenance/implementation-design/",
+    "width": 390,
+    "theme": "light",
+    "scrollWidth": 390,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/three-ai-maintenance/structuring-failure-handling",
+        "created": "2026-09-21"
+      },
+      {
+        "id": "cases/three-ai-maintenance/reviewable-specifications",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-08",
+    "errors": []
+  },
+  {
+    "route": "/cases/three-ai-maintenance/results-and-reflections/",
+    "width": 390,
+    "theme": "light",
+    "scrollWidth": 390,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/three-ai-maintenance/code-generation-and-unit-tests",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-08",
+    "errors": []
+  },
+  {
+    "route": "/cases/three-ai-maintenance/reviewable-specifications/",
+    "width": 390,
+    "theme": "light",
+    "scrollWidth": 390,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/three-ai-maintenance/implementation-design",
+        "created": "2026-09-21"
+      },
+      {
+        "id": "cases/three-ai-maintenance/sharing-current-specifications",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-08",
+    "errors": []
+  },
+  {
+    "route": "/cases/three-ai-maintenance/sharing-current-specifications/",
+    "width": 390,
+    "theme": "light",
+    "scrollWidth": 390,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/three-ai-maintenance/reviewable-specifications",
+        "created": "2026-09-21"
+      },
+      {
+        "id": "cases/three-ai-maintenance/code-generation-and-unit-tests",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-08",
+    "errors": []
+  },
+  {
+    "route": "/cases/three-ai-maintenance/structuring-failure-handling/",
+    "width": 390,
+    "theme": "light",
+    "scrollWidth": 390,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/three-ai-maintenance/cryptography-and-failure-modes",
+        "created": "2026-09-21"
+      },
+      {
+        "id": "cases/three-ai-maintenance/implementation-design",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-08",
+    "errors": []
+  },
+  {
+    "route": "/essays/",
+    "width": 390,
+    "theme": "light",
+    "scrollWidth": 390,
+    "cards": [],
+    "ga": 0,
+    "errors": []
+  },
+  {
+    "route": "/essays/ai-capability-and-organization/",
+    "width": 390,
+    "theme": "light",
+    "scrollWidth": 390,
+    "created": "2026-11-24",
+    "cards": [],
+    "ga": 0,
+    "published": "2026-11-25",
+    "errors": []
+  },
+  {
+    "route": "/essays/ai-case-sharing-and-judgment/",
+    "width": 390,
+    "theme": "light",
+    "scrollWidth": 390,
+    "created": "2026-11-24",
+    "cards": [],
+    "ga": 0,
+    "published": "2026-11-25",
+    "errors": []
+  },
+  {
+    "route": "/essays/ai-investment-and-organizational-judgment/",
+    "width": 390,
+    "theme": "light",
+    "scrollWidth": 390,
+    "created": "2026-12-06",
+    "cards": [],
+    "ga": 0,
+    "published": "2026-12-06",
+    "errors": []
+  },
+  {
+    "route": "/essays/ai-roles-beyond-fde/",
+    "width": 390,
+    "theme": "light",
+    "scrollWidth": 390,
+    "created": "2026-09-21",
+    "cards": [],
+    "ga": 0,
+    "published": "2026-08-17 07:26",
+    "errors": []
+  },
+  {
+    "route": "/essays/ai-technical-debt-and-maintenance/",
+    "width": 390,
+    "theme": "light",
+    "scrollWidth": 390,
+    "created": "2026-12-08",
+    "cards": [],
+    "ga": 0,
+    "published": "2026-12-14",
+    "errors": [],
+    "screenshot": "1-390-light.png"
+  },
+  {
+    "route": "/essays/ai-verification-cost-and-learning/",
+    "width": 390,
+    "theme": "light",
+    "scrollWidth": 390,
+    "created": "2026-11-24",
+    "cards": [],
+    "ga": 0,
+    "published": "2026-11-25",
+    "errors": []
+  },
+  {
+    "route": "/essays/from-ai-efficiency-to-value/",
+    "width": 390,
+    "theme": "light",
+    "scrollWidth": 390,
+    "created": "2026-10-16",
+    "cards": [],
+    "ga": 0,
+    "published": "2026-10-16",
+    "errors": []
+  },
+  {
+    "route": "/essays/human-ai-collaborative-review/",
+    "width": 390,
+    "theme": "light",
+    "scrollWidth": 390,
+    "created": "2026-12-08",
+    "cards": [],
+    "ga": 0,
+    "published": "2026-12-14",
+    "errors": [],
+    "screenshot": "2-390-light.png"
+  },
+  {
+    "route": "/essays/it-strategy-and-not-building/",
+    "width": 390,
+    "theme": "light",
+    "scrollWidth": 390,
+    "created": "2026-10-03",
+    "cards": [],
+    "ga": 0,
+    "published": "2026-10-03",
+    "errors": []
+  },
+  {
+    "route": "/essays/legacy-change-and-retirement/",
+    "width": 390,
+    "theme": "light",
+    "scrollWidth": 390,
+    "created": "2026-10-03",
+    "cards": [],
+    "ga": 0,
+    "published": "2026-10-03",
+    "errors": []
+  },
+  {
+    "route": "/essays/strategy-and-design/",
+    "width": 390,
+    "theme": "light",
+    "scrollWidth": 390,
+    "cards": [
+      {
+        "id": "essays/ai-technical-debt-and-maintenance",
+        "created": "2026-12-08"
+      },
+      {
+        "id": "essays/ai-investment-and-organizational-judgment",
+        "created": "2026-12-06"
+      },
+      {
+        "id": "essays/ai-verification-cost-and-learning",
+        "created": "2026-11-24"
+      },
+      {
+        "id": "essays/it-strategy-and-not-building",
+        "created": "2026-10-03"
+      },
+      {
+        "id": "essays/legacy-change-and-retirement",
+        "created": "2026-10-03"
+      }
+    ],
+    "ga": 0,
+    "errors": []
+  },
+  {
+    "route": "/essays/work-and-ai/",
+    "width": 390,
+    "theme": "light",
+    "scrollWidth": 390,
+    "cards": [
+      {
+        "id": "essays/human-ai-collaborative-review",
+        "created": "2026-12-08"
+      },
+      {
+        "id": "essays/ai-capability-and-organization",
+        "created": "2026-11-24"
+      },
+      {
+        "id": "essays/ai-case-sharing-and-judgment",
+        "created": "2026-11-24"
+      },
+      {
+        "id": "essays/from-ai-efficiency-to-value",
+        "created": "2026-10-16"
+      },
+      {
+        "id": "essays/ai-roles-beyond-fde",
+        "created": "2026-09-21"
+      },
+      {
+        "id": "foundations/ai-business-design/evaluating-business-efficiency",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "errors": []
+  },
+  {
+    "route": "/foundations/ai-business-design/evaluating-business-efficiency/",
+    "width": 390,
+    "theme": "light",
+    "scrollWidth": 390,
+    "created": "2026-09-21",
+    "cards": [],
+    "ga": 0,
+    "published": "2026-08",
+    "errors": []
+  },
+  {
+    "route": "/garden-notes/",
+    "width": 390,
+    "theme": "light",
+    "scrollWidth": 390,
+    "cards": [],
+    "ga": 0,
+    "errors": [],
+    "screenshot": "4-390-light.png"
+  },
+  {
+    "route": "/projects/",
+    "width": 390,
+    "theme": "light",
+    "scrollWidth": 390,
+    "cards": [
+      {
+        "id": "cases/asset-management-app-a-architecture",
+        "created": "2026-11-28"
+      }
+    ],
+    "ga": 0,
+    "errors": []
+  },
+  {
+    "route": "/sitemap/",
+    "width": 390,
+    "theme": "light",
+    "scrollWidth": 390,
+    "cards": [],
+    "ga": 0,
+    "errors": []
+  },
+  {
+    "route": "/",
+    "width": 390,
+    "theme": "dark",
+    "scrollWidth": 390,
+    "cards": [
+      {
+        "id": "cases/customer-support-ai-dx",
+        "created": "2026-09-28"
+      },
+      {
+        "id": "cases/asset-management-app-a-architecture",
+        "created": "2026-11-28"
+      },
+      {
+        "id": "essays/it-strategy-and-not-building",
+        "created": "2026-10-03"
+      }
+    ],
+    "ga": 0,
+    "errors": []
+  },
+  {
+    "route": "/about/",
+    "width": 390,
+    "theme": "dark",
+    "scrollWidth": 390,
+    "cards": [],
+    "ga": 0,
+    "errors": []
+  },
+  {
+    "route": "/career/",
+    "width": 390,
+    "theme": "dark",
+    "scrollWidth": 390,
+    "cards": [],
+    "ga": 0,
+    "published": "2026-09-22",
+    "errors": []
+  },
+  {
+    "route": "/cases/",
+    "width": 390,
+    "theme": "dark",
+    "scrollWidth": 390,
+    "cards": [
+      {
+        "id": "cases/customer-support-ai-dx",
+        "created": "2026-09-28"
+      },
+      {
+        "id": "cases/system-understanding",
+        "created": "2026-09-21"
+      },
+      {
+        "id": "cases/ai-technical-investigation",
+        "created": "2026-10-29"
+      },
+      {
+        "id": "cases/specification-debt-review",
+        "created": "2026-10-07"
+      },
+      {
+        "id": "cases/three-ai-maintenance",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "errors": []
+  },
+  {
+    "route": "/cases/ai-technical-investigation/",
+    "width": 390,
+    "theme": "dark",
+    "scrollWidth": 390,
+    "created": "2026-10-29",
+    "cards": [
+      {
+        "id": "cases/ai-technical-investigation/background",
+        "created": "2026-10-29"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-10-29",
+    "errors": []
+  },
+  {
+    "route": "/cases/ai-technical-investigation/background/",
+    "width": 390,
+    "theme": "dark",
+    "scrollWidth": 390,
+    "created": "2026-10-29",
+    "cards": [
+      {
+        "id": "cases/ai-technical-investigation/investigation-scope",
+        "created": "2026-11-25"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-10-29",
+    "errors": []
+  },
+  {
+    "route": "/cases/ai-technical-investigation/crash-resolution/",
+    "width": 390,
+    "theme": "dark",
+    "scrollWidth": 390,
+    "created": "2026-10-29",
+    "cards": [
+      {
+        "id": "cases/ai-technical-investigation/shared-library-investigation",
+        "created": "2026-10-29"
+      },
+      {
+        "id": "cases/ai-technical-investigation/memory-leak-investigation",
+        "created": "2026-10-29"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-10-29",
+    "errors": []
+  },
+  {
+    "route": "/cases/ai-technical-investigation/findings-and-evaluation/",
+    "width": 390,
+    "theme": "dark",
+    "scrollWidth": 390,
+    "created": "2026-11-25",
+    "cards": [
+      {
+        "id": "cases/ai-technical-investigation/memory-leak-investigation",
+        "created": "2026-10-29"
+      },
+      {
+        "id": "cases/ai-technical-investigation/reusable-method",
+        "created": "2026-11-25"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-11-26",
+    "errors": []
+  },
+  {
+    "route": "/cases/ai-technical-investigation/initial-investigation/",
+    "width": 390,
+    "theme": "dark",
+    "scrollWidth": 390,
+    "created": "2026-10-29",
+    "cards": [
+      {
+        "id": "cases/ai-technical-investigation/investigation-input",
+        "created": "2026-11-25"
+      },
+      {
+        "id": "cases/ai-technical-investigation/shared-library-investigation",
+        "created": "2026-10-29"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-10-29",
+    "errors": []
+  },
+  {
+    "route": "/cases/ai-technical-investigation/investigation-input/",
+    "width": 390,
+    "theme": "dark",
+    "scrollWidth": 390,
+    "created": "2026-11-25",
+    "cards": [
+      {
+        "id": "cases/ai-technical-investigation/investigation-scope",
+        "created": "2026-11-25"
+      },
+      {
+        "id": "cases/ai-technical-investigation/initial-investigation",
+        "created": "2026-10-29"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-11-26",
+    "errors": []
+  },
+  {
+    "route": "/cases/ai-technical-investigation/investigation-scope/",
+    "width": 390,
+    "theme": "dark",
+    "scrollWidth": 390,
+    "created": "2026-11-25",
+    "cards": [
+      {
+        "id": "cases/ai-technical-investigation/background",
+        "created": "2026-10-29"
+      },
+      {
+        "id": "cases/ai-technical-investigation/investigation-input",
+        "created": "2026-11-25"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-11-26",
+    "errors": []
+  },
+  {
+    "route": "/cases/ai-technical-investigation/memory-leak-investigation/",
+    "width": 390,
+    "theme": "dark",
+    "scrollWidth": 390,
+    "created": "2026-10-29",
+    "cards": [
+      {
+        "id": "cases/ai-technical-investigation/crash-resolution",
+        "created": "2026-10-29"
+      },
+      {
+        "id": "cases/ai-technical-investigation/findings-and-evaluation",
+        "created": "2026-11-25"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-10-29",
+    "errors": []
+  },
+  {
+    "route": "/cases/ai-technical-investigation/reusable-method/",
+    "width": 390,
+    "theme": "dark",
+    "scrollWidth": 390,
+    "created": "2026-11-25",
+    "cards": [
+      {
+        "id": "cases/ai-technical-investigation/findings-and-evaluation",
+        "created": "2026-11-25"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-11-26",
+    "errors": []
+  },
+  {
+    "route": "/cases/ai-technical-investigation/shared-library-investigation/",
+    "width": 390,
+    "theme": "dark",
+    "scrollWidth": 390,
+    "created": "2026-10-29",
+    "cards": [
+      {
+        "id": "cases/ai-technical-investigation/initial-investigation",
+        "created": "2026-10-29"
+      },
+      {
+        "id": "cases/ai-technical-investigation/crash-resolution",
+        "created": "2026-10-29"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-10-29",
+    "errors": []
+  },
+  {
+    "route": "/cases/asset-management-app-a-architecture/",
+    "width": 390,
+    "theme": "dark",
+    "scrollWidth": 390,
+    "created": "2026-11-28",
+    "cards": [
+      {
+        "id": "cases/asset-management-app-a-architecture/requirements",
+        "created": "2026-11-28"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-11-28",
+    "errors": []
+  },
+  {
+    "route": "/cases/asset-management-app-a-architecture/business-requirements/",
+    "width": 390,
+    "theme": "dark",
+    "scrollWidth": 390,
+    "created": "2026-12-10",
+    "cards": [
+      {
+        "id": "cases/asset-management-app-a-architecture/requirements",
+        "created": "2026-11-28"
+      },
+      {
+        "id": "cases/asset-management-app-a-architecture/cashflow-and-input",
+        "created": "2026-11-28"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-12-11",
+    "errors": []
+  },
+  {
+    "route": "/cases/asset-management-app-a-architecture/cashflow-and-input/",
+    "width": 390,
+    "theme": "dark",
+    "scrollWidth": 390,
+    "created": "2026-11-28",
+    "cards": [
+      {
+        "id": "cases/asset-management-app-a-architecture/business-requirements",
+        "created": "2026-12-10"
+      },
+      {
+        "id": "cases/asset-management-app-a-architecture/market-data",
+        "created": "2026-11-28"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-11-28",
+    "errors": []
+  },
+  {
+    "route": "/cases/asset-management-app-a-architecture/development-management/",
+    "width": 390,
+    "theme": "dark",
+    "scrollWidth": 390,
+    "created": "2026-11-28",
+    "cards": [
+      {
+        "id": "cases/asset-management-app-a-architecture/market-data",
+        "created": "2026-11-28"
+      },
+      {
+        "id": "cases/asset-management-app-a-architecture/review-and-quality",
+        "created": "2026-11-28"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-11-28",
+    "errors": []
+  },
+  {
+    "route": "/cases/asset-management-app-a-architecture/market-data/",
+    "width": 390,
+    "theme": "dark",
+    "scrollWidth": 390,
+    "created": "2026-11-28",
+    "cards": [
+      {
+        "id": "cases/asset-management-app-a-architecture/cashflow-and-input",
+        "created": "2026-11-28"
+      },
+      {
+        "id": "cases/asset-management-app-a-architecture/development-management",
+        "created": "2026-11-28"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-11-28",
+    "errors": []
+  },
+  {
+    "route": "/cases/asset-management-app-a-architecture/requirements/",
+    "width": 390,
+    "theme": "dark",
+    "scrollWidth": 390,
+    "created": "2026-11-28",
+    "cards": [
+      {
+        "id": "cases/asset-management-app-a-architecture/business-requirements",
+        "created": "2026-12-10"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-11-28",
+    "errors": []
+  },
+  {
+    "route": "/cases/asset-management-app-a-architecture/review-and-quality/",
+    "width": 390,
+    "theme": "dark",
+    "scrollWidth": 390,
+    "created": "2026-11-28",
+    "cards": [
+      {
+        "id": "cases/asset-management-app-a-architecture/development-management",
+        "created": "2026-11-28"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-11-28",
+    "errors": []
+  },
+  {
+    "route": "/cases/customer-support-ai-dx/",
+    "width": 390,
+    "theme": "dark",
+    "scrollWidth": 390,
+    "created": "2026-09-28",
+    "cards": [
+      {
+        "id": "cases/customer-support-ai-dx/executive-summary",
+        "created": "2026-09-28"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-09-28",
+    "errors": []
+  },
+  {
+    "route": "/cases/customer-support-ai-dx/customer-experience/",
+    "width": 390,
+    "theme": "dark",
+    "scrollWidth": 390,
+    "created": "2026-09-28",
+    "cards": [
+      {
+        "id": "cases/customer-support-ai-dx/responsibility-boundary",
+        "created": "2026-09-28"
+      },
+      {
+        "id": "cases/customer-support-ai-dx/human-handoff",
+        "created": "2026-09-28"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-09-28",
+    "errors": []
+  },
+  {
+    "route": "/cases/customer-support-ai-dx/design-principles/",
+    "width": 390,
+    "theme": "dark",
+    "scrollWidth": 390,
+    "created": "2026-09-28",
+    "cards": [
+      {
+        "id": "cases/customer-support-ai-dx/knowledge-design",
+        "created": "2026-09-28"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-09-28",
+    "errors": []
+  },
+  {
+    "route": "/cases/customer-support-ai-dx/executive-summary/",
+    "width": 390,
+    "theme": "dark",
+    "scrollWidth": 390,
+    "created": "2026-09-28",
+    "cards": [
+      {
+        "id": "cases/customer-support-ai-dx/why-ai",
+        "created": "2026-09-28"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-09-28",
+    "errors": []
+  },
+  {
+    "route": "/cases/customer-support-ai-dx/human-handoff/",
+    "width": 390,
+    "theme": "dark",
+    "scrollWidth": 390,
+    "created": "2026-09-28",
+    "cards": [
+      {
+        "id": "cases/customer-support-ai-dx/customer-experience",
+        "created": "2026-09-28"
+      },
+      {
+        "id": "cases/customer-support-ai-dx/poc-evaluation",
+        "created": "2026-09-28"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-09-28",
+    "errors": []
+  },
+  {
+    "route": "/cases/customer-support-ai-dx/knowledge-design/",
+    "width": 390,
+    "theme": "dark",
+    "scrollWidth": 390,
+    "created": "2026-09-28",
+    "cards": [
+      {
+        "id": "cases/customer-support-ai-dx/poc-metadata-improvement",
+        "created": "2026-10-19"
+      },
+      {
+        "id": "cases/customer-support-ai-dx/design-principles",
+        "created": "2026-09-28"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-09-28",
+    "errors": []
+  },
+  {
+    "route": "/cases/customer-support-ai-dx/poc-effect-evaluation/",
+    "width": 390,
+    "theme": "dark",
+    "scrollWidth": 390,
+    "created": "2026-10-19",
+    "cards": [
+      {
+        "id": "cases/customer-support-ai-dx/poc-evaluation",
+        "created": "2026-09-28"
+      },
+      {
+        "id": "cases/customer-support-ai-dx/stopping-conditions",
+        "created": "2026-09-28"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-10-19",
+    "errors": []
+  },
+  {
+    "route": "/cases/customer-support-ai-dx/poc-evaluation/",
+    "width": 390,
+    "theme": "dark",
+    "scrollWidth": 390,
+    "created": "2026-09-28",
+    "cards": [
+      {
+        "id": "cases/customer-support-ai-dx/human-handoff",
+        "created": "2026-09-28"
+      },
+      {
+        "id": "cases/customer-support-ai-dx/poc-effect-evaluation",
+        "created": "2026-10-19"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-09-28",
+    "errors": []
+  },
+  {
+    "route": "/cases/customer-support-ai-dx/poc-metadata-improvement/",
+    "width": 390,
+    "theme": "dark",
+    "scrollWidth": 390,
+    "created": "2026-10-19",
+    "cards": [
+      {
+        "id": "cases/customer-support-ai-dx/stopping-conditions",
+        "created": "2026-09-28"
+      },
+      {
+        "id": "cases/customer-support-ai-dx/knowledge-design",
+        "created": "2026-09-28"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-10-19",
+    "errors": []
+  },
+  {
+    "route": "/cases/customer-support-ai-dx/responsibility-boundary/",
+    "width": 390,
+    "theme": "dark",
+    "scrollWidth": 390,
+    "created": "2026-09-28",
+    "cards": [
+      {
+        "id": "cases/customer-support-ai-dx/why-ai",
+        "created": "2026-09-28"
+      },
+      {
+        "id": "cases/customer-support-ai-dx/customer-experience",
+        "created": "2026-09-28"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-09-28",
+    "errors": []
+  },
+  {
+    "route": "/cases/customer-support-ai-dx/stopping-conditions/",
+    "width": 390,
+    "theme": "dark",
+    "scrollWidth": 390,
+    "created": "2026-09-28",
+    "cards": [
+      {
+        "id": "cases/customer-support-ai-dx/poc-effect-evaluation",
+        "created": "2026-10-19"
+      },
+      {
+        "id": "cases/customer-support-ai-dx/poc-metadata-improvement",
+        "created": "2026-10-19"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-09-28",
+    "errors": []
+  },
+  {
+    "route": "/cases/customer-support-ai-dx/why-ai/",
+    "width": 390,
+    "theme": "dark",
+    "scrollWidth": 390,
+    "created": "2026-09-28",
+    "cards": [
+      {
+        "id": "cases/customer-support-ai-dx/executive-summary",
+        "created": "2026-09-28"
+      },
+      {
+        "id": "cases/customer-support-ai-dx/responsibility-boundary",
+        "created": "2026-09-28"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-09-28",
+    "errors": []
+  },
+  {
+    "route": "/cases/specification-debt-review/",
+    "width": 390,
+    "theme": "dark",
+    "scrollWidth": 390,
+    "created": "2026-10-07",
+    "cards": [],
+    "ga": 0,
+    "published": "2026-10-07",
+    "errors": []
+  },
+  {
+    "route": "/cases/system-understanding/",
+    "width": 390,
+    "theme": "dark",
+    "scrollWidth": 390,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/system-understanding/system-understanding-problems",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-02",
+    "errors": []
+  },
+  {
+    "route": "/cases/system-understanding/connecting-ui-and-internals/",
+    "width": 390,
+    "theme": "dark",
+    "scrollWidth": 390,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/system-understanding/human-and-ai-knowledge",
+        "created": "2026-09-21"
+      },
+      {
+        "id": "cases/system-understanding/rag-implementation",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-03",
+    "errors": []
+  },
+  {
+    "route": "/cases/system-understanding/human-and-ai-knowledge/",
+    "width": 390,
+    "theme": "dark",
+    "scrollWidth": 390,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/system-understanding/visualizing-process-flows",
+        "created": "2026-09-21"
+      },
+      {
+        "id": "cases/system-understanding/connecting-ui-and-internals",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-03",
+    "errors": []
+  },
+  {
+    "route": "/cases/system-understanding/project-structure/",
+    "width": 390,
+    "theme": "dark",
+    "scrollWidth": 390,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/system-understanding/qa-case-study",
+        "created": "2026-09-21"
+      },
+      {
+        "id": "cases/system-understanding/recovering-code-structure",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-03",
+    "errors": []
+  },
+  {
+    "route": "/cases/system-understanding/qa-case-study/",
+    "width": 390,
+    "theme": "dark",
+    "scrollWidth": 390,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/system-understanding/system-understanding-problems",
+        "created": "2026-09-21"
+      },
+      {
+        "id": "cases/system-understanding/project-structure",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-03",
+    "errors": []
+  },
+  {
+    "route": "/cases/system-understanding/qa-evaluation/",
+    "width": 390,
+    "theme": "dark",
+    "scrollWidth": 390,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/system-understanding/rag-implementation",
+        "created": "2026-09-21"
+      },
+      {
+        "id": "cases/system-understanding/rag-improvement",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-03",
+    "errors": []
+  },
+  {
+    "route": "/cases/system-understanding/qa-operations/",
+    "width": 390,
+    "theme": "dark",
+    "scrollWidth": 390,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/system-understanding/rag-improvement",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-03",
+    "errors": []
+  },
+  {
+    "route": "/cases/system-understanding/rag-implementation/",
+    "width": 390,
+    "theme": "dark",
+    "scrollWidth": 390,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/system-understanding/connecting-ui-and-internals",
+        "created": "2026-09-21"
+      },
+      {
+        "id": "cases/system-understanding/qa-evaluation",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-03",
+    "errors": []
+  },
+  {
+    "route": "/cases/system-understanding/rag-improvement/",
+    "width": 390,
+    "theme": "dark",
+    "scrollWidth": 390,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/system-understanding/qa-evaluation",
+        "created": "2026-09-21"
+      },
+      {
+        "id": "cases/system-understanding/qa-operations",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-03",
+    "errors": []
+  },
+  {
+    "route": "/cases/system-understanding/recovering-code-structure/",
+    "width": 390,
+    "theme": "dark",
+    "scrollWidth": 390,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/system-understanding/project-structure",
+        "created": "2026-09-21"
+      },
+      {
+        "id": "cases/system-understanding/visualizing-process-flows",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-03",
+    "errors": []
+  },
+  {
+    "route": "/cases/system-understanding/system-understanding-problems/",
+    "width": 390,
+    "theme": "dark",
+    "scrollWidth": 390,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/system-understanding/qa-case-study",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-03",
+    "errors": []
+  },
+  {
+    "route": "/cases/system-understanding/visualizing-process-flows/",
+    "width": 390,
+    "theme": "dark",
+    "scrollWidth": 390,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/system-understanding/recovering-code-structure",
+        "created": "2026-09-21"
+      },
+      {
+        "id": "cases/system-understanding/human-and-ai-knowledge",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-03",
+    "errors": []
+  },
+  {
+    "route": "/cases/three-ai-maintenance/",
+    "width": 390,
+    "theme": "dark",
+    "scrollWidth": 390,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/three-ai-maintenance/cryptography-and-failure-modes",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-07",
+    "errors": [],
+    "screenshot": "3-390-dark.png"
+  },
+  {
+    "route": "/cases/three-ai-maintenance/code-generation-and-unit-tests/",
+    "width": 390,
+    "theme": "dark",
+    "scrollWidth": 390,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/three-ai-maintenance/sharing-current-specifications",
+        "created": "2026-09-21"
+      },
+      {
+        "id": "cases/three-ai-maintenance/results-and-reflections",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-08",
+    "errors": []
+  },
+  {
+    "route": "/cases/three-ai-maintenance/cryptography-and-failure-modes/",
+    "width": 390,
+    "theme": "dark",
+    "scrollWidth": 390,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/three-ai-maintenance/structuring-failure-handling",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-08",
+    "errors": []
+  },
+  {
+    "route": "/cases/three-ai-maintenance/implementation-design/",
+    "width": 390,
+    "theme": "dark",
+    "scrollWidth": 390,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/three-ai-maintenance/structuring-failure-handling",
+        "created": "2026-09-21"
+      },
+      {
+        "id": "cases/three-ai-maintenance/reviewable-specifications",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-08",
+    "errors": []
+  },
+  {
+    "route": "/cases/three-ai-maintenance/results-and-reflections/",
+    "width": 390,
+    "theme": "dark",
+    "scrollWidth": 390,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/three-ai-maintenance/code-generation-and-unit-tests",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-08",
+    "errors": []
+  },
+  {
+    "route": "/cases/three-ai-maintenance/reviewable-specifications/",
+    "width": 390,
+    "theme": "dark",
+    "scrollWidth": 390,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/three-ai-maintenance/implementation-design",
+        "created": "2026-09-21"
+      },
+      {
+        "id": "cases/three-ai-maintenance/sharing-current-specifications",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-08",
+    "errors": []
+  },
+  {
+    "route": "/cases/three-ai-maintenance/sharing-current-specifications/",
+    "width": 390,
+    "theme": "dark",
+    "scrollWidth": 390,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/three-ai-maintenance/reviewable-specifications",
+        "created": "2026-09-21"
+      },
+      {
+        "id": "cases/three-ai-maintenance/code-generation-and-unit-tests",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-08",
+    "errors": []
+  },
+  {
+    "route": "/cases/three-ai-maintenance/structuring-failure-handling/",
+    "width": 390,
+    "theme": "dark",
+    "scrollWidth": 390,
+    "created": "2026-09-21",
+    "cards": [
+      {
+        "id": "cases/three-ai-maintenance/cryptography-and-failure-modes",
+        "created": "2026-09-21"
+      },
+      {
+        "id": "cases/three-ai-maintenance/implementation-design",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "published": "2026-08",
+    "errors": []
+  },
+  {
+    "route": "/essays/",
+    "width": 390,
+    "theme": "dark",
+    "scrollWidth": 390,
+    "cards": [],
+    "ga": 0,
+    "errors": []
+  },
+  {
+    "route": "/essays/ai-capability-and-organization/",
+    "width": 390,
+    "theme": "dark",
+    "scrollWidth": 390,
+    "created": "2026-11-24",
+    "cards": [],
+    "ga": 0,
+    "published": "2026-11-25",
+    "errors": []
+  },
+  {
+    "route": "/essays/ai-case-sharing-and-judgment/",
+    "width": 390,
+    "theme": "dark",
+    "scrollWidth": 390,
+    "created": "2026-11-24",
+    "cards": [],
+    "ga": 0,
+    "published": "2026-11-25",
+    "errors": []
+  },
+  {
+    "route": "/essays/ai-investment-and-organizational-judgment/",
+    "width": 390,
+    "theme": "dark",
+    "scrollWidth": 390,
+    "created": "2026-12-06",
+    "cards": [],
+    "ga": 0,
+    "published": "2026-12-06",
+    "errors": []
+  },
+  {
+    "route": "/essays/ai-roles-beyond-fde/",
+    "width": 390,
+    "theme": "dark",
+    "scrollWidth": 390,
+    "created": "2026-09-21",
+    "cards": [],
+    "ga": 0,
+    "published": "2026-08-17 07:26",
+    "errors": []
+  },
+  {
+    "route": "/essays/ai-technical-debt-and-maintenance/",
+    "width": 390,
+    "theme": "dark",
+    "scrollWidth": 390,
+    "created": "2026-12-08",
+    "cards": [],
+    "ga": 0,
+    "published": "2026-12-14",
+    "errors": [],
+    "screenshot": "1-390-dark.png"
+  },
+  {
+    "route": "/essays/ai-verification-cost-and-learning/",
+    "width": 390,
+    "theme": "dark",
+    "scrollWidth": 390,
+    "created": "2026-11-24",
+    "cards": [],
+    "ga": 0,
+    "published": "2026-11-25",
+    "errors": []
+  },
+  {
+    "route": "/essays/from-ai-efficiency-to-value/",
+    "width": 390,
+    "theme": "dark",
+    "scrollWidth": 390,
+    "created": "2026-10-16",
+    "cards": [],
+    "ga": 0,
+    "published": "2026-10-16",
+    "errors": []
+  },
+  {
+    "route": "/essays/human-ai-collaborative-review/",
+    "width": 390,
+    "theme": "dark",
+    "scrollWidth": 390,
+    "created": "2026-12-08",
+    "cards": [],
+    "ga": 0,
+    "published": "2026-12-14",
+    "errors": [],
+    "screenshot": "2-390-dark.png"
+  },
+  {
+    "route": "/essays/it-strategy-and-not-building/",
+    "width": 390,
+    "theme": "dark",
+    "scrollWidth": 390,
+    "created": "2026-10-03",
+    "cards": [],
+    "ga": 0,
+    "published": "2026-10-03",
+    "errors": []
+  },
+  {
+    "route": "/essays/legacy-change-and-retirement/",
+    "width": 390,
+    "theme": "dark",
+    "scrollWidth": 390,
+    "created": "2026-10-03",
+    "cards": [],
+    "ga": 0,
+    "published": "2026-10-03",
+    "errors": []
+  },
+  {
+    "route": "/essays/strategy-and-design/",
+    "width": 390,
+    "theme": "dark",
+    "scrollWidth": 390,
+    "cards": [
+      {
+        "id": "essays/ai-technical-debt-and-maintenance",
+        "created": "2026-12-08"
+      },
+      {
+        "id": "essays/ai-investment-and-organizational-judgment",
+        "created": "2026-12-06"
+      },
+      {
+        "id": "essays/ai-verification-cost-and-learning",
+        "created": "2026-11-24"
+      },
+      {
+        "id": "essays/it-strategy-and-not-building",
+        "created": "2026-10-03"
+      },
+      {
+        "id": "essays/legacy-change-and-retirement",
+        "created": "2026-10-03"
+      }
+    ],
+    "ga": 0,
+    "errors": []
+  },
+  {
+    "route": "/essays/work-and-ai/",
+    "width": 390,
+    "theme": "dark",
+    "scrollWidth": 390,
+    "cards": [
+      {
+        "id": "essays/human-ai-collaborative-review",
+        "created": "2026-12-08"
+      },
+      {
+        "id": "essays/ai-capability-and-organization",
+        "created": "2026-11-24"
+      },
+      {
+        "id": "essays/ai-case-sharing-and-judgment",
+        "created": "2026-11-24"
+      },
+      {
+        "id": "essays/from-ai-efficiency-to-value",
+        "created": "2026-10-16"
+      },
+      {
+        "id": "essays/ai-roles-beyond-fde",
+        "created": "2026-09-21"
+      },
+      {
+        "id": "foundations/ai-business-design/evaluating-business-efficiency",
+        "created": "2026-09-21"
+      }
+    ],
+    "ga": 0,
+    "errors": []
+  },
+  {
+    "route": "/foundations/ai-business-design/evaluating-business-efficiency/",
+    "width": 390,
+    "theme": "dark",
+    "scrollWidth": 390,
+    "created": "2026-09-21",
+    "cards": [],
+    "ga": 0,
+    "published": "2026-08",
+    "errors": []
+  },
+  {
+    "route": "/garden-notes/",
+    "width": 390,
+    "theme": "dark",
+    "scrollWidth": 390,
+    "cards": [],
+    "ga": 0,
+    "errors": [],
+    "screenshot": "4-390-dark.png"
+  },
+  {
+    "route": "/projects/",
+    "width": 390,
+    "theme": "dark",
+    "scrollWidth": 390,
+    "cards": [
+      {
+        "id": "cases/asset-management-app-a-architecture",
+        "created": "2026-11-28"
+      }
+    ],
+    "ga": 0,
+    "errors": []
+  },
+  {
+    "route": "/sitemap/",
+    "width": 390,
+    "theme": "dark",
+    "scrollWidth": 390,
+    "cards": [],
+    "ga": 0,
+    "errors": []
+  }
+]

@@ -8,6 +8,7 @@ section: essays
 status: published
 public: true
 published_at: "2026-12-14"
+created_at: "2026-12-08"
 last_updated: "2026-12-14"
 primaryCategory: continuous-value
 entry_points: [ai, dx]

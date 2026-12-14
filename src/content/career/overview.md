@@ -4,14 +4,13 @@ seo_title: "著者について | 立林裕太朗のソフトウェア開発・�
 summary: "立林裕太朗の専門性、技術的バックグラウンド、代表実績と担当範囲、今後のキャリアを紹介します。詳細な経歴・資格・スキルセットはLinkedInにまとめています。"
 layer: career
 status: stable
-created_at: "2026-09-22"
+created_at: "2026-09-19"
 last_updated: "2026-12-13"
 source:
   type: repository
   url: https://github.com/nullcontroller/Rosarium/blob/master/src/content/career/overview.md
   commit: "ae8d6b5be128f332ba6a7be4e158cde1f8a937d4"
-published_at: "2026-09-23"
-publication_date_basis: fallback
+published_at: "2026-09-22"
 ---
 
 <span id="何をする人か" aria-hidden="true"></span>

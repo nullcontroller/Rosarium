@@ -1,3 +1,4 @@
+import {dateLineage} from './date-lineage-fixture.mjs';
 import {restoredEssayIds} from './investment-restoration-fixture.mjs';
 import test from "node:test";
 import assert from "node:assert/strict";
@@ -8,7 +9,7 @@ import { recentGrowth, growthChangeText, growthChangeTargets, growthPublishedTar
 import { originalHistory, contentExists, changeText, changeTargets } from './renewal-test-helpers.mjs';
 const previous=originalHistory();
 const priorDay=date=>previous.find(row=>row.date===date);
-const retainedTargets=(date,action)=>priorDay(date).changes.filter(c=>!action||c.action===action).flatMap(changeTargets).filter(id=>!restoredEssayIds().includes(id)).filter(id=>!restoredEssayIds().includes(id)).filter(id=>id==='cases/design-studies'||id.startsWith('cases/design-studies/')||contentExists(id)&&YAML.parse(fs.readFileSync(`src/content/${id}.md`,"utf8").split("---")[1]).public!==false);
+const retainedTargets=(date,action)=>priorDay(date).changes.filter(c=>!action||c.action===action).flatMap(changeTargets).filter(id=>!restoredEssayIds().includes(id)||dateLineage.restoredHistoryIds.includes(id)).filter(id=>id==='cases/design-studies'||id.startsWith('cases/design-studies/')||contentExists(id)&&YAML.parse(fs.readFileSync(`src/content/${id}.md`,"utf8").split("---")[1]).public!==false);
 const entry = changes => ({ date: "2026-10-06", type: "integrated", title: "Integration", changes, category: "Rosarium" });
 test("recorded revisions reject stale dates and unpublished targets", () => {
   const records = [entry([{ action: "revised", text: "revision", contentIds: ["cases/example"] }])];
