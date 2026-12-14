@@ -317,8 +317,8 @@ const curatedRecentGrowth = [
           "essays/ai-investment-strategy"
         ]
       },
-      "IT投資戦略と業務改革の旧EssayをBookへ統合",
-      "AI時代のIT投資戦略と、企業に蓄積する判断能力に関する論考を追加",
+      { action: "integrated", text: "IT投資戦略と業務改革の旧EssayをBookへ統合", contentIds: ["essays/ai-investment-and-organizational-judgment"] },
+      { action: "published", text: "AI時代のIT投資戦略と、企業に蓄積する判断能力に関する論考を追加", contentIds: ["essays/ai-investment-and-organizational-judgment"] },
       "AI時代の業務改革と、現業担当者に求められるストラテジストとしての判断能力に関する論考を追加"
     ],
     "topics": [
@@ -1484,7 +1484,7 @@ const curatedRecentGrowth = [
     "type": "revised",
     "title": "価値創出とAI時代のシステム化判断を改訂",
     "changes": [
-      "改訂。FDEを含むAI専門職の役割分化と、顧客自身が継続改善できる仕組みを設計する役割を整理した",
+      { action: "revised", text: "改訂。FDEを含むAI専門職の役割分化と、顧客自身が継続改善できる仕組みを設計する役割を整理した", contentIds: ["essays/ai-roles-beyond-fde"] },
       "改訂。AIによる効率化を、価値の高い仕事への時間再配分につなげる考えを整理した",
       "改訂。AI・人間・既存システムの責任分界と業務設計を、効率化後の時間再配分も含めて整理した",
       "改訂。生成コスト低下後に重要になる選択・維持・統合・終了判断について整理した",

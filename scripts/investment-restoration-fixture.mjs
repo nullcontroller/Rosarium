@@ -1,3 +1,4 @@
+import {beforeDateRestoration,verifyDateRestoration} from './date-lineage-fixture.mjs';
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
@@ -7,6 +8,7 @@ export const investmentRestoration=JSON.parse(fs.readFileSync(new URL('../migrat
 const hash=s=>createHash('sha256').update(s).digest('hex');
 export function verifyInvestmentRestoration(){
  const m=investmentRestoration;
+ verifyDateRestoration();
  verifyEssayRelease();
  for(const r of m.additionalRestorations??[]){
   assert.equal(r.file,"src/content/"+r.id+".md");
@@ -41,6 +43,7 @@ export function beforeEssayEditorial(file,source){
 
 // A release changes publication metadata only; reviewed prose remains byte-exact.
 export function beforeEssayRelease(file,source){
+ source=beforeDateRestoration(file,source);
  const row=[...(investmentRestoration.release?.entries??[]),...(investmentRestoration.release?.supportingChanges??[])].find(r=>r.file===file);
  if(!row)return source;
  if(hash(source)===row.beforeSha256||row.historicalInputSha256?.includes(hash(source)))return source;
@@ -51,9 +54,9 @@ export function beforeEssayRelease(file,source){
 export function verifyEssayRelease(){
  const release=investmentRestoration.release;if(!release)return;
  assert.equal(release.entries.length,4);
- for(const row of release.supportingChanges){const raw=fs.readFileSync(row.file,'utf8').replaceAll('\r\n','\n');assert.equal(hash(raw),row.afterSha256,row.file);const old=beforeEssayRelease(row.file,raw);if(row.bodySha256){const body=s=>s.replace(/^---\n[\s\S]*?\n---\n/,'');assert.equal(body(raw),body(old),row.file);assert.equal(hash(body(raw)),row.bodySha256);}}
+ for(const row of release.supportingChanges){const raw=beforeDateRestoration(row.file,fs.readFileSync(row.file,'utf8').replaceAll('\r\n','\n'));assert.equal(hash(raw),row.afterSha256,row.file);const old=beforeEssayRelease(row.file,raw);if(row.bodySha256){const body=s=>s.replace(/^---\n[\s\S]*?\n---\n/,'');assert.equal(body(raw),body(old),row.file);assert.equal(hash(body(raw)),row.bodySha256);}}
  for(const row of release.entries){
-  const raw=fs.readFileSync(row.file,'utf8').replaceAll('\r\n','\n');assert.equal(hash(raw),row.afterSha256,row.file);
+  const raw=beforeDateRestoration(row.file,fs.readFileSync(row.file,'utf8').replaceAll('\r\n','\n'));assert.equal(hash(raw),row.afterSha256,row.file);
   const old=beforeEssayRelease(row.file,raw);const split=s=>s.match(/^---\n([\s\S]*?)\n---\n([\s\S]*)/);
   assert.equal(split(raw)[2],split(old)[2],row.file+': reviewed body changed');assert.equal(hash(split(raw)[2]),row.bodySha256);
   const current=YAML.parse(split(raw)[1]),previous=YAML.parse(split(old)[1]);assert.equal(current.status,'published');assert.equal(current.public,true);

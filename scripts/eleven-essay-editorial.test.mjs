@@ -1,3 +1,4 @@
+import {beforeDateRestoration} from './date-lineage-fixture.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -5,7 +6,7 @@ import {execFileSync} from 'node:child_process';
 import {createHash} from 'node:crypto';
 import {investmentRestoration,verifyInvestmentRestoration,beforeEssayEditorial,beforeEssayRelease} from './investment-restoration-fixture.mjs';
 const works=JSON.parse(fs.readFileSync('docs/reviews/eleven-essay-editorial-20261214/works.json','utf8'));
-const read=f=>fs.readFileSync(f,'utf8').replaceAll('\r\n','\n');
+const read=f=>beforeDateRestoration(f,fs.readFileSync(f,'utf8').replaceAll('\r\n','\n'));
 const original=f=>execFileSync('git',['show','1f9585abe1ed2fc96cbbbf551863f013b0225992:'+f],{encoding:'utf8'}).replaceAll('\r\n','\n');
 const body=s=>s.replace(/^---\n[\s\S]*?\n---\n/,'');
 test('Celine editorial plan keeps nine core and two supporting works without E03 or E41 revival',()=>{
@@ -36,5 +37,5 @@ test('author-approved release publishes four exact reviewed bodies and preserves
  const routes=JSON.parse(read('docs/reviews/eleven-essay-editorial-20261214/release-urls.json'));
  assert.equal(routes.length,16);assert.equal(new Set(routes.map(r=>r.from)).size,16);
  for(const row of routes){const file='src/content'+row.from.slice(0,-1)+'.md';const old=execFileSync('git',['show',investmentRestoration.release.reviewedCommit+':'+file],{encoding:'utf8'}).replaceAll('\r\n','\n');assert.equal(beforeEssayRelease(file,read(file)),old,file);}
- for(const row of investmentRestoration.release.entries){assert.throws(()=>beforeEssayRelease(row.file,read(row.file)+'unauthorized'),/unrecognized release/);}
+ for(const row of investmentRestoration.release.entries){assert.throws(()=>beforeEssayRelease(row.file,read(row.file)+'unauthorized'),/unrecognized (?:release|date-restoration)/);}
 });

@@ -7,6 +7,7 @@ kind: essay
 section: essays
 status: "published"
 lifecycle: "active"
+republished_at: "2026-12-14"
 last_updated: "2026-12-14"
 tags:
   - キャリア

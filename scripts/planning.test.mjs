@@ -45,7 +45,7 @@ test("historical pre-timeline: planning publication and Career aspirations retai
   const text = fs.readFileSync("src/content/career/overview.md", "utf8");
   const data = YAML.parse(text.match(/^---\r?\n([\s\S]*?)\r?\n---/)[1]);
   const events = contentHistory("career/overview", data);
-  assert.equal(events[0].date, "2026-09-23");
+  assert.equal(events[0].date, "2026-09-22");
   assert(events.some(event => event.date === "2026-10-12"));
   assert(events.some(event => event.date === "2026-11-24"));
   assert(events.some(event => event.date === "2026-11-26"));

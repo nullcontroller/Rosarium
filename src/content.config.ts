@@ -76,6 +76,7 @@ const pages = defineCollection({
       secondaryCategories: z.array(dxCategory).default([]),
       featuredInCategory: z.boolean().default(false),
       published_at: z.string().nullable().optional(),
+      republished_at: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional(),
       publication_date_basis: z.enum(["fallback"]).optional(),
       updated_at: z.string().nullable().optional(),
       update_type: z

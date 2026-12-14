@@ -1,0 +1,34 @@
+[
+  {
+    "id": "career/overview",
+    "date": "2026-09-22",
+    "commit": "0c5ea973052c012c59d5dd7cd70c26399cc31c49",
+    "run": 35651274834,
+    "buildJob": 106504013932,
+    "deployJob": 106504233678,
+    "buildLines": [
+      "2026-09-21T20:28:55.6571643Z \u001b[2m20:28:55\u001b[22m   \u001b[34m├─\u001b[39m \u001b[2m/career/index.html\u001b[22m \u001b[2m(+6ms)\u001b[22m ",
+      "2026-09-21T20:28:59.7860388Z ./career/index.html"
+    ],
+    "deployLines": [
+      "2026-09-21T20:29:13.5836527Z Created deployment for 0c5ea973052c012c59d5dd7cd70c26399cc31c49, ID: 0c5ea973052c012c59d5dd7cd70c26399cc31c49",
+      "2026-09-21T20:29:18.8509685Z Reported success!"
+    ]
+  },
+  {
+    "id": "cases/asset-management-app-a-architecture/business-requirements",
+    "date": "2026-12-11",
+    "commit": "b7a158cc986d838b25d205a64c93e8dd834b6404",
+    "run": 48802464456,
+    "buildJob": 150043855128,
+    "deployJob": 150044402290,
+    "buildLines": [
+      "2026-12-11T14:27:43.1285649Z \u001b[2m14:27:43\u001b[22m   \u001b[34m├─\u001b[39m \u001b[2m/cases/asset-management-app-a-architecture/business-requirements/index.html\u001b[22m \u001b[2m(+7ms)\u001b[22m ",
+      "2026-12-11T14:27:54.3613183Z ./cases/asset-management-app-a-architecture/business-requirements/index.html"
+    ],
+    "deployLines": [
+      "2026-12-11T14:28:13.2306446Z Created deployment for b7a158cc986d838b25d205a64c93e8dd834b6404, ID: b7a158cc986d838b25d205a64c93e8dd834b6404",
+      "2026-12-11T14:28:18.4967689Z Reported success!"
+    ]
+  }
+]
