@@ -29,7 +29,8 @@ const fragments = fs.readdirSync(path.join(root, 'pagefind/fragment')).map(file 
 for (const file of removed) {
   const id = file.slice('src/content/'.length, -3), href = `/${id}/`;
   if (restoredEssayIds().includes(id)) {
-    assert.equal(root === "dist-review" ? fs.existsSync(path.join(root, id, "index.html")) : !fs.existsSync(path.join(root, id, "index.html")), true, href);
+    assert(fs.existsSync(path.join(root,id,"index.html")),href);
+    assert(publishedRoutes.has(href),href);assert(fragments.some(fragment=>fragment.url===href),href);continue;
   } else {
     assert(!fs.existsSync(file), file);
     assert(!fs.existsSync(path.join(root, id, "index.html")), href);
@@ -44,4 +45,4 @@ for (const id of ['', 'cases', 'projects', 'essays', 'career', 'about', 'garden-
   assert.equal($('a[href="/reference/"],a[href^="/reference/glossary"],[data-reference-search]').length, 0, id);
 }
 assert(fs.existsSync(path.join(root, '404.html')));
-console.log('Renewal contract: 80 sources; four specifically authorized draft restorations; all 93 checkpoint removals remain absent from public HTML, feeds and search; other deleted sources remain absent.');
+console.log('Renewal contract: 80 sources; four author-authorized same-identity publications are present in HTML, feeds and search; all other checkpoint removals remain absent.');

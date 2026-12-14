@@ -5,8 +5,8 @@ layer: publication
 publication_format: essay
 kind: essay
 section: essays
-status: draft
-public: false
+status: published
+public: true
 lifecycle: active
 primaryCategory: value-design
 secondaryCategories: [selection-retirement, business-transformation]

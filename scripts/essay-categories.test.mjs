@@ -1,3 +1,4 @@
+import {publicEntry} from '../src/lib/site.ts';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -6,10 +7,10 @@ import { essayCategories, essayCategoryFor, essayCategoryPath } from '../src/dat
 import { buildBreadcrumbs } from '../src/lib/breadcrumbs.mjs';
 const sources=fs.readdirSync('src/content',{recursive:true}).filter(file=>file.endsWith('.md')).map(file=>({id:file.replaceAll('\\','/').slice(0,-3),data:YAML.parse(fs.readFileSync('src/content/'+file,'utf8').match(/^---\r?\n([\s\S]*?)\r?\n---/)[1])}));
 test('all retained essay entrances belong to exactly one reading purpose; chapters inherit the cover',()=>{
- const essays=sources.filter(e=>!e.id.startsWith('cases/')&&!e.id.startsWith('career/')&&e.data.status!=='draft'&&e.data.public!==false);
+ const essays=sources.filter(e=>!e.id.startsWith('cases/')&&!e.id.startsWith('career/')&&publicEntry(e));
  const roots=essays.filter(e=>!e.data.series||e.data.order===0);
  const ids=essayCategories.flatMap(category=>category.ids);
- assert.equal(new Set(ids).size,ids.length);
+ assert.equal(ids.length,11);assert.equal(ids.length,11);assert.equal(new Set(ids).size,ids.length);
  assert.deepEqual([...ids].sort(),roots.map(e=>e.id).sort());
  for(const entry of essays){const category=essayCategoryFor(entry);assert(category,entry.id);if(entry.data.series){const cover=roots.find(e=>e.data.series===entry.data.series);assert.equal(category,essayCategoryFor(cover),entry.id);}}
  assert.equal(essayCategoryFor({id:'cases/system-understanding',data:{}}),undefined);

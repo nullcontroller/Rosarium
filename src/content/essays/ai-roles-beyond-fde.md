@@ -5,7 +5,7 @@ layer: publication
 title: "AIの業務適用を、職種名ではなく責任から設計する"
 kind: essay
 section: essays
-status: "draft"
+status: "published"
 lifecycle: "active"
 last_updated: "2026-12-14"
 tags:
@@ -34,7 +34,7 @@ source:
     topics: ["キャリア","fde","生成ai","aiエンジニア","aiアーキテクチャ"]
     published: true
     published_at: 2026-08-17 07:26
-public: false
+public: true
 publication_status: published
 primaryCategory: "business-transformation"
 entry_points: ["ai", "dx"]

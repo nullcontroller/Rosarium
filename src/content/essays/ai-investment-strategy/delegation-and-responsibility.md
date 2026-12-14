@@ -7,7 +7,7 @@ kind: guide
 section: essays
 status: published
 public: true
-lifecycle: active
+lifecycle: retired
 primaryCategory: value-design
 secondaryCategories: [selection-retirement]
 entry_points: [ai, dx]
@@ -18,6 +18,7 @@ last_updated: "2026-12-13"
 series: ai-investment-strategy
 series_title: "AI時代のIT投資戦略 ― 企業が蓄積すべきは技術ではなく判断力である"
 order: 5
+lifecycle_reason: "著者の承認に基づき、論点を統合先へ集約しました。"
 ---
 
 ## 人間・AI・システムへ、何を任せるか

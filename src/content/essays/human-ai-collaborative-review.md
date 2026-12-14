@@ -5,8 +5,9 @@ layer: publication
 publication_format: essay
 kind: essay
 section: essays
-status: draft
-public: false
+status: published
+public: true
+published_at: "2026-12-14"
 last_updated: "2026-12-14"
 entry_points: [ai]
 tags: [品質保証, HITL, AI評価, レビュー]

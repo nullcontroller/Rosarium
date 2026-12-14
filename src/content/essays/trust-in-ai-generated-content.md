@@ -6,7 +6,7 @@ title: AI生成コンテンツは、なぜ信頼されにくいのか
 kind: essay
 section: essays
 status: published
-lifecycle: active
+lifecycle: retired
 created_at: "2026-09-21"
 last_updated: "2026-09-28"
 tags:
@@ -35,6 +35,7 @@ source:
     topics: ["レビュー","生成ai","情報発信","ai活用","文書術"]
     published: true
     published_at: 2026-08-23 11:47
+lifecycle_reason: "著者の承認に基づき、論点を統合先へ集約しました。"
 ---
 
 ### 人間の未レビュー文章との違いから考える

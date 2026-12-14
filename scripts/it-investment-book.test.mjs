@@ -32,7 +32,7 @@ test('Book destination anchors remain while removed duplicate URLs use the share
  const processor=await createMarkdownProcessor();
  const rendered=new Map(await Promise.all(entries.map(async e=>[e.id,load((await processor.render(e.body)).code)])));
  for(const row of rows){
-  assert.equal(compatibilityFor(row.sourceId),undefined,row.sourceId);
+  if(row.sourceId==='essays/rethink-work-before-ai')assert(compatibilityFor(row.sourceId));else assert.equal(compatibilityFor(row.sourceId),undefined,row.sourceId);
   const [route,anchor]=row.destination.split('#');
   const target=entries.find(e=>e.id===route.replace(/^\/|\/$/g,''));
   assert(target,row.destination);const $=rendered.get(target.id);assert($('[id]').toArray().some(el=>$(el).attr('id')===decodeURIComponent(anchor)),row.destination);

@@ -49,7 +49,6 @@ export const domainAssignments = {
   "essays/ai-investment-strategy/conclusion": { primary: "planning", reason: "IT投資・現業改革・組織能力を扱う三部構成のBook。" },
   "essays/ai-investment-strategy/references": { primary: "planning", reason: "IT投資・現業改革・組織能力を扱う三部構成のBook。" },
   "essays/ai-operational-reform-and-strategist": { primary: "planning", reason: "著者指定によりIT戦略・企画へ配置。現業の改革能力を育成し、専門家・AI・投資をどう組み合わせるかを扱う。" },
-  "essays/ai-roles-beyond-fde": { primary: "system-design", reason: "AI適用に必要な業務・方式・検証・運用・育成の責任を明確にし、担当工程と判断から専門性を評価する論考。" },
   "essays/ai-technical-debt-and-maintenance": { primary: "system-design", reason: "技術的負債の元本・利息と残存利用期間、変更頻度、リスクから返済対象を選ぶ論考。" },
   "essays/human-ai-collaborative-review": { primary: "system-design", reason: "実体験、独立した期待値、誤りの相関、V&Vから成果物の受入条件と公開責任を設計する論考。" },
   "essays/ai-investment-and-organizational-judgment": { primary: "planning", reason: "技術の経済的寿命と、自社に残す要求・要件の判断能力から企業の投資対象を論じる。" },
@@ -123,8 +122,8 @@ export const domainAssignments = {
     "reason": "基準となる既存手段、増分便益、総費用と撤退条件から投資を判断する。"
   },
   "essays/ai-roles-beyond-fde": {
-    "primary": "ai",
-    "reason": "旧・退役記事として現状を保全。現役の専門領域へ移行せず、品質監査の処遇判断を待つ。"
+    "primary": "system-design",
+    "reason": "AI適用の業務・方式・検証・運用・育成の責任と担当工程から専門性を評価する。"
   },
   "essays/ai-use-and-operation": {
     "primary": "dx",
@@ -352,7 +351,7 @@ export const primaryDomain = entry => {
   return assignment.primary;
 };
 export const planningGroups = [
-  { id: "reading", title: "業務課題から投資と対象範囲を判断する", summary: "仕事の必要性と価値を問い、作る・使う・作らないを総コストと維持責任から選ぶ。", ids: ["essays/it-strategy-and-not-building", "essays/ai-investment-strategy"] }
+  { id: "reading", title: "業務課題から投資と対象範囲を判断する", summary: "仕事の必要性と価値を問い、作る・使う・作らないを総コストと維持責任から選ぶ。", ids: ["essays/it-strategy-and-not-building", "essays/ai-investment-and-organizational-judgment"] }
 ];
 export const systemDesignGroups = [
   {
