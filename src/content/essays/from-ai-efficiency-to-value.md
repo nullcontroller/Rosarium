@@ -17,6 +17,17 @@ primaryCategory: continuous-value
 tags: [業務設計, 業務改善, 価値創造, IT戦略]
 ---
 
+<figure class="diagram diagram-static editorial-figure portfolio-concept" data-portfolio-concept="time" data-essay-visual="time">
+<div class="editorial-wide">
+<img class="diagram-light" src="/assets/portfolio-concepts/time-wide-light.svg" width="660" height="256" alt="生まれた時間の配分先を選ぶという主張を示す概念イラスト。" />
+<img class="diagram-dark" src="/assets/portfolio-concepts/time-wide-dark.svg" width="660" height="256" alt="生まれた時間の配分先を選ぶという主張を示す概念イラスト。" />
+</div>
+<div class="editorial-narrow">
+<img class="diagram-light" src="/assets/portfolio-concepts/time-narrow-light.svg" width="280" height="374" alt="生まれた時間の配分先を選ぶという主張を示す概念イラスト。" />
+<img class="diagram-dark" src="/assets/portfolio-concepts/time-narrow-dark.svg" width="280" height="374" alt="生まれた時間の配分先を選ぶという主張を示す概念イラスト。" />
+</div>
+<figcaption>空いた時間の配分を決め、成果を確かめる（概念図）</figcaption></figure>
+
 ## 効率化が確認できた後に、何を決めるか
 
 「AIで8時間削減できた。その8時間を、誰の判断で、何のために使うのか？」ここでの8時間は説明用の仮定であり、実測成果でも、必ず再配分できる時間でもない。

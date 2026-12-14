@@ -15,6 +15,17 @@ last_updated: "2026-12-14"
 published_at: "2026-11-25"
 ---
 
+<figure class="diagram diagram-static editorial-figure portfolio-concept" data-portfolio-concept="verification" data-essay-visual="verification">
+<div class="editorial-wide">
+<img class="diagram-light" src="/assets/portfolio-concepts/verification-wide-light.svg" width="660" height="256" alt="検証の目的・試す対象・学び・撤退の関係を示す概念イラスト。" />
+<img class="diagram-dark" src="/assets/portfolio-concepts/verification-wide-dark.svg" width="660" height="256" alt="検証の目的・試す対象・学び・撤退の関係を示す概念イラスト。" />
+</div>
+<div class="editorial-narrow">
+<img class="diagram-light" src="/assets/portfolio-concepts/verification-narrow-light.svg" width="280" height="374" alt="検証の目的・試す対象・学び・撤退の関係を示す概念イラスト。" />
+<img class="diagram-dark" src="/assets/portfolio-concepts/verification-narrow-dark.svg" width="280" height="374" alt="検証の目的・試す対象・学び・撤退の関係を示す概念イラスト。" />
+</div>
+<figcaption>何を試し、何を学び、いつ見送るかを決める（概念図）</figcaption></figure>
+
 限られた経営資源を、次の判断に役立つ検証へ配分する
 
 ## はじめに｜何を試すかも、投資判断である

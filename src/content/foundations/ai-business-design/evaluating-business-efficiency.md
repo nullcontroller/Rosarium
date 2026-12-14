@@ -44,6 +44,17 @@ updated_at: "2026-10-08"
 update_type: revised
 ---
 
+<figure class="diagram diagram-static editorial-figure portfolio-concept" data-portfolio-concept="completion" data-essay-visual="completion">
+<div class="editorial-wide">
+<img class="diagram-light" src="/assets/portfolio-concepts/completion-wide-light.svg" width="660" height="256" alt="生成後の理解・説明・合意を完成条件へ含める概念イラスト。" />
+<img class="diagram-dark" src="/assets/portfolio-concepts/completion-wide-dark.svg" width="660" height="256" alt="生成後の理解・説明・合意を完成条件へ含める概念イラスト。" />
+</div>
+<div class="editorial-narrow">
+<img class="diagram-light" src="/assets/portfolio-concepts/completion-narrow-light.svg" width="280" height="374" alt="生成後の理解・説明・合意を完成条件へ含める概念イラスト。" />
+<img class="diagram-dark" src="/assets/portfolio-concepts/completion-narrow-dark.svg" width="280" height="374" alt="生成後の理解・説明・合意を完成条件へ含める概念イラスト。" />
+</div>
+<figcaption>生成から、理解・説明・合意までを仕事に含める（概念図）</figcaption></figure>
+
 AI導入によって、業務全体は本当に効率化したのでしょうか。評価の対象は、AIが生成する工程だけでなく、確認・説明・合意を経て成果物が使える状態になるまでです。
 
 ## AIが速くても、仕事が速いとは限らない

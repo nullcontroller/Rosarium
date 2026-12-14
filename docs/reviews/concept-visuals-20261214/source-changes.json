@@ -1,0 +1,90 @@
+{
+  "baseline": "5856f739172d93c981c3bed10569300cf1bdc5cf",
+  "files": [
+    {
+      "file": "docs/authoring-guide.md",
+      "beforeSha256": "57b6dbb98f009ad5050d42edbe40a7b594b839ffdbdbfe59a4b2edb6ae2552cc",
+      "afterSha256": "1e174b8867617c17a9d9936530a448276e6ec83976b5b26f3a710717d08240f9"
+    },
+    {
+      "file": "package.json",
+      "beforeSha256": "fb190b8a3f73cedde79bc3ee92345c84322a5b7121aa9a3beb6b8fff573f1c46",
+      "afterSha256": "b1ad7b8a5f92390c1f6d4085052b270751681a10b0ce450460addf2573419bf4"
+    },
+    {
+      "file": "scripts/listing-order-fixture.mjs",
+      "beforeSha256": "0951ab68b7a4de95c928e43da25a390b8ad7a10a782af3a1efaed9b17631a7da",
+      "afterSha256": "9e5b181c6a13282606ea0ed611cc1390194eabafe1a632907d4e0a05e009abe5"
+    },
+    {
+      "file": "scripts/verify-listing-order.mjs",
+      "beforeSha256": "fca773c1d0159254208fa8dd52001be5ad606c6e3fb5ca5bc452dd03dc845d17",
+      "afterSha256": "b6b144f79ef429bd535f774a1746fee0714bf8d3cd89ed65a5028711230949de"
+    },
+    {
+      "file": "src/content/cases/customer-support-ai-dx.md",
+      "beforeSha256": "4ca4a7eba0eb67e2cd0d416cea34f2af75872125b915e3f146ee0ee536cb5c21",
+      "afterSha256": "ead9ec31e629a9ef9f20cc4b454516eb85c898c8c992bd194db5337c44600c56"
+    },
+    {
+      "file": "src/content/cases/system-understanding.md",
+      "beforeSha256": "c1f516882435fa49ab809c334c4a613ba0a2778b4a62a7bd05c6d6bbf680601e",
+      "afterSha256": "5b492e2cc0c25ed87a4c63b4a4fc8147d68debb976c07dbb5165bbdbaf9b0832"
+    },
+    {
+      "file": "src/content/cases/three-ai-maintenance.md",
+      "beforeSha256": "0edc05e308f6ea4d0b52cedd48fcfc355b4ca5181631ccf26d04b9b3a922cfcf",
+      "afterSha256": "c0f4829f594dc0fc29614afb4d62975fab33e2834918804ca0bbb544aefd0f97"
+    },
+    {
+      "file": "src/content/essays/ai-capability-and-organization.md",
+      "beforeSha256": "430edac01ab3e0c30d32f683b05edcc7162248faec4c7aff8be6f2689d76798d",
+      "afterSha256": "56c2856140a250697e22e7d6890e70a7a73201b70211cc46bbe6e2f57504d25d"
+    },
+    {
+      "file": "src/content/essays/ai-case-sharing-and-judgment.md",
+      "beforeSha256": "cc48d70f0224ce37d951267b836163779b883f32235b16bcb57f4df389cfc4b7",
+      "afterSha256": "324903e7336502fb8861b29923b89ef147da279e4b2efef4c61b57c7d90c1153"
+    },
+    {
+      "file": "src/content/essays/ai-roles-beyond-fde.md",
+      "beforeSha256": "34db2b994987ff376713ff938f8fee5d262576c6644957bd0cb11b7c289ba00d",
+      "afterSha256": "c14c25ce07059a6f59dba904dd03fbdfac9519241d368081d5885ea918210baa"
+    },
+    {
+      "file": "src/content/essays/ai-verification-cost-and-learning.md",
+      "beforeSha256": "f954a4cdcd8abde31c8344bfe4453c8b7b0a53ef00849e4c216fe3ae00795743",
+      "afterSha256": "0b9c24e408b83681edaac645743f83aec4094c5f8b1760cda0921c5d7c0409df"
+    },
+    {
+      "file": "src/content/essays/from-ai-efficiency-to-value.md",
+      "beforeSha256": "2a73fa1b9a62e42a090397829920156f5acba6c254970ef4f49cb91145f0df60",
+      "afterSha256": "0aaf3dd3353828a59e86cd83ed1f17a3d28a373b6da4fb3db87a4ec16d34f0d0"
+    },
+    {
+      "file": "src/content/essays/human-ai-collaborative-review.md",
+      "beforeSha256": "27c339ff923de33f6a89c785d42fd55299a103c66ef15a16ec8c6d439bd3c738",
+      "afterSha256": "478cb5c465999b5d48cbeae0e2d3dbed2ff76f1b0e53dcdeb038d3fb3a021feb"
+    },
+    {
+      "file": "src/content/essays/legacy-change-and-retirement.md",
+      "beforeSha256": "2d01666e16c89075df650f05ca00328c1388c3fd2ae8b79d654d174092974364",
+      "afterSha256": "ef41e6be576852969fd0a6be1cc76aa44c89ee70de4c3368ccc055eff69d098a"
+    },
+    {
+      "file": "src/content/foundations/ai-business-design/evaluating-business-efficiency.md",
+      "beforeSha256": "277fe0867388dbe0cbcb51cc001c5245e68bce9d0b3a7270f8fc629d60b27958",
+      "afterSha256": "5e10344d838358f263cd9b6af44c51cb7b2bc0b74056a098e50ac0473db06377"
+    },
+    {
+      "file": "src/pages/[...id].astro",
+      "beforeSha256": "f5c12b887167e956e4ec4d8fe978af01428ece5619e31603100048b2136c149c",
+      "afterSha256": "d17aa2db9031978ccc93c9f81cc00c012444862ec272d007ce7489b0a0d32b96"
+    },
+    {
+      "file": "src/styles/global.css",
+      "beforeSha256": "7172d055a98024c1c31df90696b60548e60d79ac00260f96d5dbf8085720da83",
+      "afterSha256": "0514b5aa4d3096ce35bbe5c9a27008a0be4261dffcd4e813db7ba8abf06a2451"
+    }
+  ]
+}

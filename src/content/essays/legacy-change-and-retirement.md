@@ -21,6 +21,17 @@ source:
   url: https://github.com/nullcontroller/Rosarium/blob/master/src/content/essays/legacy-change-and-retirement.md
 ---
 
+<figure class="diagram diagram-static editorial-figure portfolio-concept" data-portfolio-concept="lifecycle" data-essay-visual="lifecycle">
+<div class="editorial-wide">
+<img class="diagram-light" src="/assets/portfolio-concepts/lifecycle-wide-light.svg" width="660" height="256" alt="機能を継続しながら実装の役割を移す関係を示す概念イラスト。" />
+<img class="diagram-dark" src="/assets/portfolio-concepts/lifecycle-wide-dark.svg" width="660" height="256" alt="機能を継続しながら実装の役割を移す関係を示す概念イラスト。" />
+</div>
+<div class="editorial-narrow">
+<img class="diagram-light" src="/assets/portfolio-concepts/lifecycle-narrow-light.svg" width="280" height="374" alt="機能を継続しながら実装の役割を移す関係を示す概念イラスト。" />
+<img class="diagram-dark" src="/assets/portfolio-concepts/lifecycle-narrow-dark.svg" width="280" height="374" alt="機能を継続しながら実装の役割を移す関係を示す概念イラスト。" />
+</div>
+<figcaption>機能を維持しながら、実装の役割を段階的に移す（概念図）</figcaption></figure>
+
 最近、私はレガシーシステムについて、
 **どう終わらせるか**
 そして、

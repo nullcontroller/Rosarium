@@ -1,0 +1,22 @@
+[
+  {
+    "form": "wide",
+    "theme": "light",
+    "errors": []
+  },
+  {
+    "form": "wide",
+    "theme": "dark",
+    "errors": []
+  },
+  {
+    "form": "narrow",
+    "theme": "light",
+    "errors": []
+  },
+  {
+    "form": "narrow",
+    "theme": "dark",
+    "errors": []
+  }
+]

@@ -72,6 +72,17 @@ show_cover: false
 cover_alt: 複数AIを仕様調査・コード探索・実装支援へ分担し、人間がレビューと最終判断を行う保守フロー
 ---
 
+<figure class="diagram diagram-static editorial-figure portfolio-concept" data-portfolio-concept="maintenance-cover" data-essay-visual="maintenance-cover">
+<div class="editorial-wide">
+<img class="diagram-light" src="/assets/portfolio-concepts/maintenance-cover-wide-light.svg" width="660" height="256" alt="三つのAIの担当、人間の判断、要件定義8人日、UT評価までの内製と評価工程のみの委託を表す概念イラスト。" />
+<img class="diagram-dark" src="/assets/portfolio-concepts/maintenance-cover-wide-dark.svg" width="660" height="256" alt="三つのAIの担当、人間の判断、要件定義8人日、UT評価までの内製と評価工程のみの委託を表す概念イラスト。" />
+</div>
+<div class="editorial-narrow">
+<img class="diagram-light" src="/assets/portfolio-concepts/maintenance-cover-narrow-light.svg" width="280" height="438" alt="三つのAIの担当、人間の判断、要件定義8人日、UT評価までの内製と評価工程のみの委託を表す概念イラスト。" />
+<img class="diagram-dark" src="/assets/portfolio-concepts/maintenance-cover-narrow-dark.svg" width="280" height="438" alt="三つのAIの担当、人間の判断、要件定義8人日、UT評価までの内製と評価工程のみの委託を表す概念イラスト。" />
+</div>
+<figcaption>複数AIの役割分担と、人間による判断・品質確認（概念図）</figcaption></figure>
+
 本書では、CRA対応に伴うセキュリティ要件の強化を契機として、レガシーシステムの暗号処理と異常系を見直した事例を扱う。
 
 ## 暗号処理と異常系の見直し

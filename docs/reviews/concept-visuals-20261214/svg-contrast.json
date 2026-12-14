@@ -1,0 +1,490 @@
+[
+  {
+    "file": "public/assets/portfolio-concepts/completion-narrow-dark.svg",
+    "minimumTextContrast": 9.872809208125101,
+    "backgrounds": [
+      "#2d2330",
+      "#493547"
+    ],
+    "textColors": [
+      "#f7eff3"
+    ]
+  },
+  {
+    "file": "public/assets/portfolio-concepts/completion-narrow-light.svg",
+    "minimumTextContrast": 9.159003831449121,
+    "backgrounds": [
+      "#fffaf6",
+      "#efdfE8"
+    ],
+    "textColors": [
+      "#493044"
+    ]
+  },
+  {
+    "file": "public/assets/portfolio-concepts/completion-wide-dark.svg",
+    "minimumTextContrast": 9.872809208125101,
+    "backgrounds": [
+      "#2d2330",
+      "#493547"
+    ],
+    "textColors": [
+      "#f7eff3"
+    ]
+  },
+  {
+    "file": "public/assets/portfolio-concepts/completion-wide-light.svg",
+    "minimumTextContrast": 9.159003831449121,
+    "backgrounds": [
+      "#fffaf6",
+      "#efdfE8"
+    ],
+    "textColors": [
+      "#493044"
+    ]
+  },
+  {
+    "file": "public/assets/portfolio-concepts/knowledge-narrow-dark.svg",
+    "minimumTextContrast": 9.872809208125101,
+    "backgrounds": [
+      "#2d2330",
+      "#493547"
+    ],
+    "textColors": [
+      "#f7eff3"
+    ]
+  },
+  {
+    "file": "public/assets/portfolio-concepts/knowledge-narrow-light.svg",
+    "minimumTextContrast": 9.159003831449121,
+    "backgrounds": [
+      "#fffaf6",
+      "#efdfE8"
+    ],
+    "textColors": [
+      "#493044"
+    ]
+  },
+  {
+    "file": "public/assets/portfolio-concepts/knowledge-wide-dark.svg",
+    "minimumTextContrast": 9.872809208125101,
+    "backgrounds": [
+      "#2d2330",
+      "#493547"
+    ],
+    "textColors": [
+      "#f7eff3"
+    ]
+  },
+  {
+    "file": "public/assets/portfolio-concepts/knowledge-wide-light.svg",
+    "minimumTextContrast": 9.159003831449121,
+    "backgrounds": [
+      "#fffaf6",
+      "#efdfE8"
+    ],
+    "textColors": [
+      "#493044"
+    ]
+  },
+  {
+    "file": "public/assets/portfolio-concepts/lifecycle-narrow-dark.svg",
+    "minimumTextContrast": 6.891519552715101,
+    "backgrounds": [
+      "#2d2330",
+      "#493547"
+    ],
+    "textColors": [
+      "#dcc5d4",
+      "#f7eff3"
+    ]
+  },
+  {
+    "file": "public/assets/portfolio-concepts/lifecycle-narrow-light.svg",
+    "minimumTextContrast": 5.243021279576997,
+    "backgrounds": [
+      "#fffaf6",
+      "#efdfE8"
+    ],
+    "textColors": [
+      "#493044",
+      "#705368"
+    ]
+  },
+  {
+    "file": "public/assets/portfolio-concepts/lifecycle-wide-dark.svg",
+    "minimumTextContrast": 6.891519552715101,
+    "backgrounds": [
+      "#2d2330",
+      "#493547"
+    ],
+    "textColors": [
+      "#dcc5d4",
+      "#f7eff3"
+    ]
+  },
+  {
+    "file": "public/assets/portfolio-concepts/lifecycle-wide-light.svg",
+    "minimumTextContrast": 5.243021279576997,
+    "backgrounds": [
+      "#fffaf6",
+      "#efdfE8"
+    ],
+    "textColors": [
+      "#493044",
+      "#705368"
+    ]
+  },
+  {
+    "file": "public/assets/portfolio-concepts/maintenance-cover-narrow-dark.svg",
+    "minimumTextContrast": 9.872809208125101,
+    "backgrounds": [
+      "#2d2330",
+      "#493547"
+    ],
+    "textColors": [
+      "#f7eff3"
+    ]
+  },
+  {
+    "file": "public/assets/portfolio-concepts/maintenance-cover-narrow-light.svg",
+    "minimumTextContrast": 9.159003831449121,
+    "backgrounds": [
+      "#fffaf6",
+      "#efdfE8"
+    ],
+    "textColors": [
+      "#493044"
+    ]
+  },
+  {
+    "file": "public/assets/portfolio-concepts/maintenance-cover-wide-dark.svg",
+    "minimumTextContrast": 9.872809208125101,
+    "backgrounds": [
+      "#2d2330",
+      "#493547"
+    ],
+    "textColors": [
+      "#f7eff3"
+    ]
+  },
+  {
+    "file": "public/assets/portfolio-concepts/maintenance-cover-wide-light.svg",
+    "minimumTextContrast": 9.159003831449121,
+    "backgrounds": [
+      "#fffaf6",
+      "#efdfE8"
+    ],
+    "textColors": [
+      "#493044"
+    ]
+  },
+  {
+    "file": "public/assets/portfolio-concepts/organization-narrow-dark.svg",
+    "minimumTextContrast": 9.872809208125101,
+    "backgrounds": [
+      "#2d2330",
+      "#493547"
+    ],
+    "textColors": [
+      "#f7eff3"
+    ]
+  },
+  {
+    "file": "public/assets/portfolio-concepts/organization-narrow-light.svg",
+    "minimumTextContrast": 9.159003831449121,
+    "backgrounds": [
+      "#fffaf6",
+      "#efdfE8"
+    ],
+    "textColors": [
+      "#493044"
+    ]
+  },
+  {
+    "file": "public/assets/portfolio-concepts/organization-wide-dark.svg",
+    "minimumTextContrast": 9.872809208125101,
+    "backgrounds": [
+      "#2d2330",
+      "#493547"
+    ],
+    "textColors": [
+      "#f7eff3"
+    ]
+  },
+  {
+    "file": "public/assets/portfolio-concepts/organization-wide-light.svg",
+    "minimumTextContrast": 9.159003831449121,
+    "backgrounds": [
+      "#fffaf6",
+      "#efdfE8"
+    ],
+    "textColors": [
+      "#493044"
+    ]
+  },
+  {
+    "file": "public/assets/portfolio-concepts/review-narrow-dark.svg",
+    "minimumTextContrast": 9.872809208125101,
+    "backgrounds": [
+      "#2d2330",
+      "#493547"
+    ],
+    "textColors": [
+      "#f7eff3"
+    ]
+  },
+  {
+    "file": "public/assets/portfolio-concepts/review-narrow-light.svg",
+    "minimumTextContrast": 9.159003831449121,
+    "backgrounds": [
+      "#fffaf6",
+      "#efdfE8"
+    ],
+    "textColors": [
+      "#493044"
+    ]
+  },
+  {
+    "file": "public/assets/portfolio-concepts/review-wide-dark.svg",
+    "minimumTextContrast": 9.872809208125101,
+    "backgrounds": [
+      "#2d2330",
+      "#493547"
+    ],
+    "textColors": [
+      "#f7eff3"
+    ]
+  },
+  {
+    "file": "public/assets/portfolio-concepts/review-wide-light.svg",
+    "minimumTextContrast": 9.159003831449121,
+    "backgrounds": [
+      "#fffaf6",
+      "#efdfE8"
+    ],
+    "textColors": [
+      "#493044"
+    ]
+  },
+  {
+    "file": "public/assets/portfolio-concepts/roles-narrow-dark.svg",
+    "minimumTextContrast": 9.872809208125101,
+    "backgrounds": [
+      "#2d2330",
+      "#493547"
+    ],
+    "textColors": [
+      "#f7eff3"
+    ]
+  },
+  {
+    "file": "public/assets/portfolio-concepts/roles-narrow-light.svg",
+    "minimumTextContrast": 9.159003831449121,
+    "backgrounds": [
+      "#fffaf6",
+      "#efdfE8"
+    ],
+    "textColors": [
+      "#493044"
+    ]
+  },
+  {
+    "file": "public/assets/portfolio-concepts/roles-wide-dark.svg",
+    "minimumTextContrast": 9.872809208125101,
+    "backgrounds": [
+      "#2d2330",
+      "#493547"
+    ],
+    "textColors": [
+      "#f7eff3"
+    ]
+  },
+  {
+    "file": "public/assets/portfolio-concepts/roles-wide-light.svg",
+    "minimumTextContrast": 9.159003831449121,
+    "backgrounds": [
+      "#fffaf6",
+      "#efdfE8"
+    ],
+    "textColors": [
+      "#493044"
+    ]
+  },
+  {
+    "file": "public/assets/portfolio-concepts/support-cover-narrow-dark.svg",
+    "minimumTextContrast": 9.872809208125101,
+    "backgrounds": [
+      "#2d2330",
+      "#493547"
+    ],
+    "textColors": [
+      "#f7eff3"
+    ]
+  },
+  {
+    "file": "public/assets/portfolio-concepts/support-cover-narrow-light.svg",
+    "minimumTextContrast": 9.159003831449121,
+    "backgrounds": [
+      "#fffaf6",
+      "#efdfE8"
+    ],
+    "textColors": [
+      "#493044"
+    ]
+  },
+  {
+    "file": "public/assets/portfolio-concepts/support-cover-wide-dark.svg",
+    "minimumTextContrast": 9.872809208125101,
+    "backgrounds": [
+      "#2d2330",
+      "#493547"
+    ],
+    "textColors": [
+      "#f7eff3"
+    ]
+  },
+  {
+    "file": "public/assets/portfolio-concepts/support-cover-wide-light.svg",
+    "minimumTextContrast": 9.159003831449121,
+    "backgrounds": [
+      "#fffaf6",
+      "#efdfE8"
+    ],
+    "textColors": [
+      "#493044"
+    ]
+  },
+  {
+    "file": "public/assets/portfolio-concepts/system-cover-narrow-dark.svg",
+    "minimumTextContrast": 9.872809208125101,
+    "backgrounds": [
+      "#2d2330",
+      "#493547"
+    ],
+    "textColors": [
+      "#f7eff3"
+    ]
+  },
+  {
+    "file": "public/assets/portfolio-concepts/system-cover-narrow-light.svg",
+    "minimumTextContrast": 9.159003831449121,
+    "backgrounds": [
+      "#fffaf6",
+      "#efdfE8"
+    ],
+    "textColors": [
+      "#493044"
+    ]
+  },
+  {
+    "file": "public/assets/portfolio-concepts/system-cover-wide-dark.svg",
+    "minimumTextContrast": 9.872809208125101,
+    "backgrounds": [
+      "#2d2330",
+      "#493547"
+    ],
+    "textColors": [
+      "#f7eff3"
+    ]
+  },
+  {
+    "file": "public/assets/portfolio-concepts/system-cover-wide-light.svg",
+    "minimumTextContrast": 9.159003831449121,
+    "backgrounds": [
+      "#fffaf6",
+      "#efdfE8"
+    ],
+    "textColors": [
+      "#493044"
+    ]
+  },
+  {
+    "file": "public/assets/portfolio-concepts/time-narrow-dark.svg",
+    "minimumTextContrast": 9.872809208125101,
+    "backgrounds": [
+      "#2d2330",
+      "#493547"
+    ],
+    "textColors": [
+      "#f7eff3"
+    ]
+  },
+  {
+    "file": "public/assets/portfolio-concepts/time-narrow-light.svg",
+    "minimumTextContrast": 9.159003831449121,
+    "backgrounds": [
+      "#fffaf6",
+      "#efdfE8"
+    ],
+    "textColors": [
+      "#493044"
+    ]
+  },
+  {
+    "file": "public/assets/portfolio-concepts/time-wide-dark.svg",
+    "minimumTextContrast": 9.872809208125101,
+    "backgrounds": [
+      "#2d2330",
+      "#493547"
+    ],
+    "textColors": [
+      "#f7eff3"
+    ]
+  },
+  {
+    "file": "public/assets/portfolio-concepts/time-wide-light.svg",
+    "minimumTextContrast": 9.159003831449121,
+    "backgrounds": [
+      "#fffaf6",
+      "#efdfE8"
+    ],
+    "textColors": [
+      "#493044"
+    ]
+  },
+  {
+    "file": "public/assets/portfolio-concepts/verification-narrow-dark.svg",
+    "minimumTextContrast": 9.872809208125101,
+    "backgrounds": [
+      "#2d2330",
+      "#493547"
+    ],
+    "textColors": [
+      "#f7eff3"
+    ]
+  },
+  {
+    "file": "public/assets/portfolio-concepts/verification-narrow-light.svg",
+    "minimumTextContrast": 9.159003831449121,
+    "backgrounds": [
+      "#fffaf6",
+      "#efdfE8"
+    ],
+    "textColors": [
+      "#493044"
+    ]
+  },
+  {
+    "file": "public/assets/portfolio-concepts/verification-wide-dark.svg",
+    "minimumTextContrast": 9.872809208125101,
+    "backgrounds": [
+      "#2d2330",
+      "#493547"
+    ],
+    "textColors": [
+      "#f7eff3"
+    ]
+  },
+  {
+    "file": "public/assets/portfolio-concepts/verification-wide-light.svg",
+    "minimumTextContrast": 9.159003831449121,
+    "backgrounds": [
+      "#fffaf6",
+      "#efdfE8"
+    ],
+    "textColors": [
+      "#493044"
+    ]
+  }
+]

@@ -42,6 +42,17 @@ entry_points: ["ai", "dx"]
 created_at: "2026-09-21"
 ---
 
+<figure class="diagram diagram-static editorial-figure portfolio-concept" data-portfolio-concept="roles" data-essay-visual="roles">
+<div class="editorial-wide">
+<img class="diagram-light" src="/assets/portfolio-concepts/roles-wide-light.svg" width="660" height="256" alt="職種名と担当責任を分け、六つの責任を組み合わせる概念イラスト。" />
+<img class="diagram-dark" src="/assets/portfolio-concepts/roles-wide-dark.svg" width="660" height="256" alt="職種名と担当責任を分け、六つの責任を組み合わせる概念イラスト。" />
+</div>
+<div class="editorial-narrow">
+<img class="diagram-light" src="/assets/portfolio-concepts/roles-narrow-light.svg" width="280" height="374" alt="職種名と担当責任を分け、六つの責任を組み合わせる概念イラスト。" />
+<img class="diagram-dark" src="/assets/portfolio-concepts/roles-narrow-dark.svg" width="280" height="374" alt="職種名と担当責任を分け、六つの責任を組み合わせる概念イラスト。" />
+</div>
+<figcaption>担当する責任から、必要な専門性を組み合わせる（概念図）</figcaption></figure>
+
 AIを導入するとき、「AIに詳しい人を置く」という方針だけでは、必要な仕事も責任も決まらない。何を改善するのか、どの情報を根拠にするのか、どこまで自動化するのか、誰が品質を確かめるのかを具体化する必要がある。
 
 私は、AI人材を職種名から探す前に、業務を成立させるための責任を整理するべきだと考えている。ひとりが複数の役割を担う場合にも、採用する方式、成果物の受入条件、実行権限、運用後の変更責任を明らかにする。そこから、必要な専門性と組み合わせる体制を決めたい。

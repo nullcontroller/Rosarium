@@ -35,6 +35,17 @@ show_cover: false
 cover_alt: 顧客問い合わせから参照資料の検索、RAG、生成AI、人間レビュー、回答、評価・改善までの顧客サポートDX全体フロー
 ---
 
+<figure class="diagram diagram-static editorial-figure portfolio-concept" data-portfolio-concept="support-cover" data-essay-visual="support-cover">
+<div class="editorial-wide">
+<img class="diagram-light" src="/assets/portfolio-concepts/support-cover-wide-light.svg" width="660" height="256" alt="業務分析・PoC・原因分析・検索方式の改善・運用保守設計の関係を表す概念イラスト。" />
+<img class="diagram-dark" src="/assets/portfolio-concepts/support-cover-wide-dark.svg" width="660" height="256" alt="業務分析・PoC・原因分析・検索方式の改善・運用保守設計の関係を表す概念イラスト。" />
+</div>
+<div class="editorial-narrow">
+<img class="diagram-light" src="/assets/portfolio-concepts/support-cover-narrow-light.svg" width="280" height="374" alt="業務分析・PoC・原因分析・検索方式の改善・運用保守設計の関係を表す概念イラスト。" />
+<img class="diagram-dark" src="/assets/portfolio-concepts/support-cover-narrow-dark.svg" width="280" height="374" alt="業務分析・PoC・原因分析・検索方式の改善・運用保守設計の関係を表す概念イラスト。" />
+</div>
+<figcaption>業務の課題から、検証と設計改善を経て品質を維持する仕組みへ（概念図）</figcaption></figure>
+
 <a id="業務課題と制約" aria-hidden="true"></a>
 <a id="このbookで検討する設計判断" aria-hidden="true"></a>
 <a id="シナリオの評価と効果試算" aria-hidden="true"></a>

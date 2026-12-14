@@ -1,0 +1,28 @@
+# 旧24画像の個別再評価
+
+| 旧画像 | 旧版の確認 | 対応 | 理由 |
+| --- | --- | --- | --- |
+| investment-hero | [旧画像](https://github.com/nullcontroller/Rosarium/blob/7c2a67b3445da74e038291f95eb1824649019d8c/public/assets/essay-visuals/investment-hero.webp) | 既存図表を活用し、追加しない | 共同で建築模型を見る情景は組織能力を象徴するが、三つの内製化と判断の蓄積先は既存の比較図で直接示せる。 |
+| investment-work | [旧画像](https://github.com/nullcontroller/Rosarium/blob/7c2a67b3445da74e038291f95eb1824649019d8c/public/assets/essay-visuals/investment-work.webp) | 既存図表を活用し、追加しない | 机上の資料や作業を描く情景より、既存のECRS・要求設計・責務分担の図が改革の方法を具体的に伝える。 |
+| investment-inheritance | [旧画像](https://github.com/nullcontroller/Rosarium/blob/7c2a67b3445da74e038291f95eb1824649019d8c/public/assets/essay-visuals/investment-inheritance.webp) | 既存図表を活用し、追加しない | 書物を手渡す人物画の象徴を繰り返さず、既存の組織モデル・知識継承の説明を活用する。 |
+| debt-hero | [旧画像](https://github.com/nullcontroller/Rosarium/blob/7c2a67b3445da74e038291f95eb1824649019d8c/public/assets/essay-visuals/debt-hero.webp) | 既存図表を活用し、追加しない | 木工の修復は保守の比喩になるが、元本・利息・返済条件の比較は既存図の方が直接的である。 |
+| scope-hero | [旧画像](https://github.com/nullcontroller/Rosarium/blob/7c2a67b3445da74e038291f95eb1824649019d8c/public/assets/essay-visuals/scope-hero.webp) | 既存図表を活用し、追加しない | 模型と空間の情景を追加するより、既存の作る/使う/作らない・保守範囲の図を活用する。 |
+| verification-hero | [旧画像](https://github.com/nullcontroller/Rosarium/blob/7c2a67b3445da74e038291f95eb1824649019d8c/public/assets/essay-visuals/verification-hero.webp) | 主題を継承して簡潔な概念イラストへ再設計 | 自然観察の人物画を、目的・試す対象・学び・撤退という判断の関係へ簡略化する。 |
+| verification-learning | [旧画像](https://github.com/nullcontroller/Rosarium/blob/7c2a67b3445da74e038291f95eb1824649019d8c/public/assets/essay-visuals/verification-learning.webp) | 新しい主題図または既存図へ統合 | 観察記録の情景は単独の挿絵にせず、主題図の「学びを残す」に統合する。 |
+| lifecycle-hero | [旧画像](https://github.com/nullcontroller/Rosarium/blob/7c2a67b3445da74e038291f95eb1824649019d8c/public/assets/essay-visuals/lifecycle-hero.webp) | 主題を継承して簡潔な概念イラストへ再設計 | 橋の風景による継続の象徴を、必要な機能と移し替える実装の役割の関係へ置き換える。 |
+| lifecycle-transfer | [旧画像](https://github.com/nullcontroller/Rosarium/blob/7c2a67b3445da74e038291f95eb1824649019d8c/public/assets/essay-visuals/lifecycle-transfer.webp) | 新しい主題図または既存図へ統合 | 織機の間で布を移す比喩を、主題図の既存実装から次の実装への役割移行へ統合する。 |
+| roles-hero | [旧画像](https://github.com/nullcontroller/Rosarium/blob/7c2a67b3445da74e038291f95eb1824649019d8c/public/assets/essay-visuals/roles-hero.webp) | 主題を継承して簡潔な概念イラストへ再設計 | 合奏する人物画を、業務分析・設計・実装・評価・運用・育成の責任を組み合わせる概念イラストへ変える。 |
+| roles-handoff | [旧画像](https://github.com/nullcontroller/Rosarium/blob/7c2a67b3445da74e038291f95eb1824649019d8c/public/assets/essay-visuals/roles-handoff.webp) | 新しい主題図または既存図へ統合 | 資料の受渡しの情景は独立した挿絵にせず、役割と責任を組み合わせる主題図と本文で扱う。 |
+| organization-hero | [旧画像](https://github.com/nullcontroller/Rosarium/blob/7c2a67b3445da74e038291f95eb1824649019d8c/public/assets/essay-visuals/organization-hero.webp) | 主題を継承して簡潔な概念イラストへ再設計 | 工房の協働風景を、AI能力と組織能力を責任分担・教育・運用でつなぐ関係へ簡略化する。 |
+| organization-cycle | [旧画像](https://github.com/nullcontroller/Rosarium/blob/7c2a67b3445da74e038291f95eb1824649019d8c/public/assets/essay-visuals/organization-cycle.webp) | 新しい主題図または既存図へ統合 | 試作品や改訂を描く工房の情景を、主題図の教育・運用・学習と本文の更新サイクルへ統合する。 |
+| knowledge-hero | [旧画像](https://github.com/nullcontroller/Rosarium/blob/7c2a67b3445da74e038291f95eb1824649019d8c/public/assets/essay-visuals/knowledge-hero.webp) | 主題を継承して簡潔な概念イラストへ再設計 | 椅子の接合を教える情景を、手順・判断理由・適用条件を関連付ける概念イラストへ変える。 |
+| knowledge-conditions | [旧画像](https://github.com/nullcontroller/Rosarium/blob/7c2a67b3445da74e038291f95eb1824649019d8c/public/assets/essay-visuals/knowledge-conditions.webp) | 新しい主題図または既存図へ統合 | 植物の根と土壌の比喩を、主題図の適用条件へ統合して対象との対応を直接示す。 |
+| time-hero | [旧画像](https://github.com/nullcontroller/Rosarium/blob/7c2a67b3445da74e038291f95eb1824649019d8c/public/assets/essay-visuals/time-hero.webp) | 主題を継承して簡潔な概念イラストへ再設計 | 砂時計・書物・植物等の象徴の集合を、時間の配分先を選ぶという関係へ変える。 |
+| time-allocation | [旧画像](https://github.com/nullcontroller/Rosarium/blob/7c2a67b3445da74e038291f95eb1824649019d8c/public/assets/essay-visuals/time-allocation.webp) | 新しい主題図または既存図へ統合 | 作業片を相談して配る人物画を、主題図の品質・育成・次の改善の選択へ統合する。 |
+| review-hero | [旧画像](https://github.com/nullcontroller/Rosarium/blob/7c2a67b3445da74e038291f95eb1824649019d8c/public/assets/essay-visuals/review-hero.webp) | 主題を継承して簡潔な概念イラストへ再設計 | 二人が原稿を見る情景を、独立した根拠・成果物・確認・受入判断の経路で示す。 |
+| review-author | [旧画像](https://github.com/nullcontroller/Rosarium/blob/7c2a67b3445da74e038291f95eb1824649019d8c/public/assets/essay-visuals/review-author.webp) | 新しい主題図または既存図へ統合 | 著者が資料を確認する人物画を、主題図の根拠照合と受入判断、本文の公開責任へ統合する。 |
+| completion-hero | [旧画像](https://github.com/nullcontroller/Rosarium/blob/7c2a67b3445da74e038291f95eb1824649019d8c/public/assets/essay-visuals/completion-hero.webp) | 主題を継承して簡潔な概念イラストへ再設計 | 文書と模型を見る場面を、生成された文書に理解・説明・合意を加える関係へ変える。 |
+| completion-explain | [旧画像](https://github.com/nullcontroller/Rosarium/blob/7c2a67b3445da74e038291f95eb1824649019d8c/public/assets/essay-visuals/completion-explain.webp) | 新しい主題図または既存図へ統合 | 模型を説明する人物画を、主題図の理解・説明・合意という完成条件へ統合する。 |
+| customer-support-ai-dx-overview | [旧画像](https://github.com/nullcontroller/Rosarium/blob/7c2a67b3445da74e038291f95eb1824649019d8c/public/assets/cases/customer-support-ai-dx-overview.jpg) | 主題を継承して簡潔なベクター表紙へ再設計 | 人物と発光する処理経路を省き、業務課題・PoC/原因分析・品質維持を簡潔に示す。 |
+| system-understanding-hero | [旧画像](https://github.com/nullcontroller/Rosarium/blob/7c2a67b3445da74e038291f95eb1824649019d8c/public/assets/cases/system-understanding-hero.jpg) | 主題を継承して簡潔なベクター表紙へ再設計 | 多数の窓や背景情報を省き、既存プロジェクト・二つの分析方法・Markdown仕様文書へ焦点を絞る。 |
+| three-ai-maintenance-hero | [旧画像](https://github.com/nullcontroller/Rosarium/blob/7c2a67b3445da74e038291f95eb1824649019d8c/public/assets/cases/three-ai-maintenance-hero.jpg) | 主題を継承して簡潔なベクター表紙へ再設計 | 匿名のAIと未来的な背景を、実際の三つのAIの役割・人間の判断・内製/委託範囲へ整理する。 |

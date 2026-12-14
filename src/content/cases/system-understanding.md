@@ -95,6 +95,17 @@ order: 0
 show_cover: false
 cover_alt: 分散したコード・資料・既存システムを解析し、現行仕様の文書へ整理する流れ
 ---
+<figure class="diagram diagram-static editorial-figure portfolio-concept" data-portfolio-concept="system-cover" data-essay-visual="system-cover">
+<div class="editorial-wide">
+<img class="diagram-light" src="/assets/portfolio-concepts/system-cover-wide-light.svg" width="660" height="256" alt="既存C#プロジェクトを構造とユースケースの両面から分析しMarkdown仕様文書へ整理する関係を表す概念イラスト。" />
+<img class="diagram-dark" src="/assets/portfolio-concepts/system-cover-wide-dark.svg" width="660" height="256" alt="既存C#プロジェクトを構造とユースケースの両面から分析しMarkdown仕様文書へ整理する関係を表す概念イラスト。" />
+</div>
+<div class="editorial-narrow">
+<img class="diagram-light" src="/assets/portfolio-concepts/system-cover-narrow-light.svg" width="280" height="374" alt="既存C#プロジェクトを構造とユースケースの両面から分析しMarkdown仕様文書へ整理する関係を表す概念イラスト。" />
+<img class="diagram-dark" src="/assets/portfolio-concepts/system-cover-narrow-dark.svg" width="280" height="374" alt="既存C#プロジェクトを構造とユースケースの両面から分析しMarkdown仕様文書へ整理する関係を表す概念イラスト。" />
+</div>
+<figcaption>既存コードを二つの視点から分析し、現行仕様を文書化する（概念図）</figcaption></figure>
+
 <p class="lead">生成AIを活用したシステム分析と知識の可視化</p>
 
 ## 使い続けるために、まず現行仕様へ到達できるようにする
