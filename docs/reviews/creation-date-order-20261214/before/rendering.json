@@ -1,0 +1,218 @@
+[
+  {
+    "route": "/",
+    "width": 1440,
+    "theme": "light",
+    "scrollWidth": 1440,
+    "cards": [
+      {
+        "id": "cases/customer-support-ai-dx",
+        "created": "2026-09-28"
+      },
+      {
+        "id": "cases/asset-management-app-a-architecture",
+        "created": "2026-11-28"
+      },
+      {
+        "id": "essays/it-strategy-and-not-building",
+        "created": "2026-10-03"
+      }
+    ],
+    "ga": 0,
+    "errors": [],
+    "screenshot": "1-1440-light.png"
+  },
+  {
+    "route": "/essays/strategy-and-design/",
+    "width": 1440,
+    "theme": "light",
+    "scrollWidth": 1440,
+    "cards": [
+      {
+        "id": "essays/ai-technical-debt-and-maintenance",
+        "created": "2026-12-08"
+      },
+      {
+        "id": "essays/ai-investment-and-organizational-judgment",
+        "created": "2026-12-06"
+      },
+      {
+        "id": "essays/ai-verification-cost-and-learning",
+        "created": "2026-11-24"
+      },
+      {
+        "id": "essays/it-strategy-and-not-building",
+        "created": "2026-10-03"
+      },
+      {
+        "id": "essays/legacy-change-and-retirement",
+        "created": "2026-10-03"
+      }
+    ],
+    "ga": 0,
+    "errors": [],
+    "screenshot": "2-1440-light.png"
+  },
+  {
+    "route": "/",
+    "width": 1440,
+    "theme": "dark",
+    "scrollWidth": 1440,
+    "cards": [
+      {
+        "id": "cases/customer-support-ai-dx",
+        "created": "2026-09-28"
+      },
+      {
+        "id": "cases/asset-management-app-a-architecture",
+        "created": "2026-11-28"
+      },
+      {
+        "id": "essays/it-strategy-and-not-building",
+        "created": "2026-10-03"
+      }
+    ],
+    "ga": 0,
+    "errors": [],
+    "screenshot": "1-1440-dark.png"
+  },
+  {
+    "route": "/essays/strategy-and-design/",
+    "width": 1440,
+    "theme": "dark",
+    "scrollWidth": 1440,
+    "cards": [
+      {
+        "id": "essays/ai-technical-debt-and-maintenance",
+        "created": "2026-12-08"
+      },
+      {
+        "id": "essays/ai-investment-and-organizational-judgment",
+        "created": "2026-12-06"
+      },
+      {
+        "id": "essays/ai-verification-cost-and-learning",
+        "created": "2026-11-24"
+      },
+      {
+        "id": "essays/it-strategy-and-not-building",
+        "created": "2026-10-03"
+      },
+      {
+        "id": "essays/legacy-change-and-retirement",
+        "created": "2026-10-03"
+      }
+    ],
+    "ga": 0,
+    "errors": [],
+    "screenshot": "2-1440-dark.png"
+  },
+  {
+    "route": "/",
+    "width": 390,
+    "theme": "light",
+    "scrollWidth": 390,
+    "cards": [
+      {
+        "id": "cases/customer-support-ai-dx",
+        "created": "2026-09-28"
+      },
+      {
+        "id": "cases/asset-management-app-a-architecture",
+        "created": "2026-11-28"
+      },
+      {
+        "id": "essays/it-strategy-and-not-building",
+        "created": "2026-10-03"
+      }
+    ],
+    "ga": 0,
+    "errors": [],
+    "screenshot": "1-390-light.png"
+  },
+  {
+    "route": "/essays/strategy-and-design/",
+    "width": 390,
+    "theme": "light",
+    "scrollWidth": 390,
+    "cards": [
+      {
+        "id": "essays/ai-technical-debt-and-maintenance",
+        "created": "2026-12-08"
+      },
+      {
+        "id": "essays/ai-investment-and-organizational-judgment",
+        "created": "2026-12-06"
+      },
+      {
+        "id": "essays/ai-verification-cost-and-learning",
+        "created": "2026-11-24"
+      },
+      {
+        "id": "essays/it-strategy-and-not-building",
+        "created": "2026-10-03"
+      },
+      {
+        "id": "essays/legacy-change-and-retirement",
+        "created": "2026-10-03"
+      }
+    ],
+    "ga": 0,
+    "errors": [],
+    "screenshot": "2-390-light.png"
+  },
+  {
+    "route": "/",
+    "width": 390,
+    "theme": "dark",
+    "scrollWidth": 390,
+    "cards": [
+      {
+        "id": "cases/customer-support-ai-dx",
+        "created": "2026-09-28"
+      },
+      {
+        "id": "cases/asset-management-app-a-architecture",
+        "created": "2026-11-28"
+      },
+      {
+        "id": "essays/it-strategy-and-not-building",
+        "created": "2026-10-03"
+      }
+    ],
+    "ga": 0,
+    "errors": [],
+    "screenshot": "1-390-dark.png"
+  },
+  {
+    "route": "/essays/strategy-and-design/",
+    "width": 390,
+    "theme": "dark",
+    "scrollWidth": 390,
+    "cards": [
+      {
+        "id": "essays/ai-technical-debt-and-maintenance",
+        "created": "2026-12-08"
+      },
+      {
+        "id": "essays/ai-investment-and-organizational-judgment",
+        "created": "2026-12-06"
+      },
+      {
+        "id": "essays/ai-verification-cost-and-learning",
+        "created": "2026-11-24"
+      },
+      {
+        "id": "essays/it-strategy-and-not-building",
+        "created": "2026-10-03"
+      },
+      {
+        "id": "essays/legacy-change-and-retirement",
+        "created": "2026-10-03"
+      }
+    ],
+    "ga": 0,
+    "errors": [],
+    "screenshot": "2-390-dark.png"
+  }
+]

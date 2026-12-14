@@ -1,3 +1,4 @@
+import { compareCreationDate } from "./creation-date.mjs";
 // Legacy metadata vocabulary; retained for unchanged manuscript validation, not navigation.
 export const aiThemeIds = ["ai-design", "ai-theory", "ai-mathematics", "knowledge-context", "evaluation-hitl", "practices"] as const;
 import { primaryDomain } from "../data/knowledge-domains.mjs";
@@ -9,7 +10,7 @@ export const domainSerialGroups = (entries: CollectionEntry<"pages">[], domain: 
     ["published", "stable"].includes(entry.data.status) && entry.data.lifecycle === "active");
   return visible.filter(entry => entry.data.publication_format === "series" &&
     entry.data.order === 0 && entry.data.series && primaryDomain(entry) === domain)
-    .sort((a,b) => (b.data.published_at ?? "").localeCompare(a.data.published_at ?? "") || a.id.localeCompare(b.id))
+    .sort(compareCreationDate)
     .map(entry => ({entry, chapterCount:visible.filter(chapter => chapter.data.series === entry.data.series && (chapter.data.order ?? 0) > 0).length}));
 };
 

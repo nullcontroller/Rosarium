@@ -1,3 +1,4 @@
+import { compareCreationDate } from "./creation-date.mjs";
 import { load } from "cheerio";
 
 // Exclude explicitly named navigation sections from the rendered body.
@@ -53,3 +54,24 @@ export function caseEvidenceLinks(id, html, pageUrl, studies, activeIds) {
   return [...new Set(candidates)].filter(target => target !== id && activeIds.has(target) && !existing.has(`/${target}/`)).slice(0, study ? 3 : 2);
 }
 
+
+// Sort explicit lists of known articles without changing membership or ordinary prose links.
+export function sortArticleLists(html, entries, selector = "ul,ol") {
+  const $ = load(html, null, false), byId = new Map(entries.map(entry => [entry.id, entry]));
+  $(selector).each((_, list) => {
+    const rows = $(list).children().toArray().map(node => {
+      const links = $(node).find("a[href]");
+      if (links.length !== 1) return null;
+      const href = links.attr("href");
+      if (!href.startsWith("/") || href.includes("#") || href.includes("?")) return null;
+      const id = decodeURIComponent(href).replace(/^\/Rosarium(?=\/)/, "").replace(/^\/+|\/+$/g, "");
+      const entry = byId.get(id);
+      return entry ? {node, entry} : null;
+    });
+    if (rows.length < 2 || rows.some(row => !row)) return;
+    // A Book's chapter list keeps its authored sequence.
+    if (rows.every(row => row.entry.data.series && row.entry.data.series === rows[0].entry.data.series)) return;
+    rows.sort((a,b) => compareCreationDate(a.entry,b.entry)).forEach(row => $(list).append(row.node));
+  });
+  return $.html();
+}

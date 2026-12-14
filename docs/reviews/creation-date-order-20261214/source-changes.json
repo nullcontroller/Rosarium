@@ -1,0 +1,85 @@
+{
+  "baseline": "a31ec6405d9de9c6dabc6a854950b24cf59ac89f",
+  "files": [
+    {
+      "file": "docs/authoring-guide.md",
+      "beforeSha256": "7771056f6c8c98407546d2b69e2a6959f7f391ef59a58a89ce7bc731455ad78a",
+      "afterSha256": "57b6dbb98f009ad5050d42edbe40a7b594b839ffdbdbfe59a4b2edb6ae2552cc"
+    },
+    {
+      "file": "package.json",
+      "beforeSha256": "c262fdbb6a4afcdb953286194e8b1db4ca4f0b7b25ffc93d655a985525866ecc",
+      "afterSha256": "fb190b8a3f73cedde79bc3ee92345c84322a5b7121aa9a3beb6b8fff573f1c46"
+    },
+    {
+      "file": "scripts/creation-date.test.mjs",
+      "beforeSha256": "d468ef2b39a01f6e4dcaeca54dc8e0acd6cad62efc535912322b5e62b84544c6",
+      "afterSha256": "de0be091ad73d70f4f991ffaa33bcd34f10cd2c54e1afa7ed8f6f196f2d741de"
+    },
+    {
+      "file": "scripts/related-content.test.mjs",
+      "beforeSha256": "b13d502c29e299a52077813f05526ca1fbf774ddeb765681c1ed72a2a0196719",
+      "afterSha256": "0fb9319a05b6f411c91dca5cff2c1c5d7dbd40ddd576ed5017fb997680a9ec9f"
+    },
+    {
+      "file": "src/components/CareerPage.astro",
+      "beforeSha256": "9cab56ecd7fc156dd79c82bc6f703688213d93d5118505299e938ccb8d36717f",
+      "afterSha256": "2de78cd424af4589b8b10381701802243adb17fa58418f93123bb1b1edcb7c52"
+    },
+    {
+      "file": "src/components/ContentIndex.astro",
+      "beforeSha256": "67f364741b7317af2dc8e799e389506a9fbead8febdb21b47c888ee9c27d378c",
+      "afterSha256": "0c33363e0321b68a1c0ad4d9abb8ef434954c849ea40a9b36bd56b1b78930e8b"
+    },
+    {
+      "file": "src/components/MarkdownBody.astro",
+      "beforeSha256": "9ff5f84ab4130776b54a6906d3119531b1b8f8c50815cb79cd743b1b1d4852e1",
+      "afterSha256": "73122322e973e9d7d7bcdd278c949faec9d7250d19a649c9ce3e44320386ea28"
+    },
+    {
+      "file": "src/lib/ai.ts",
+      "beforeSha256": "6997bcfe8ca05242249da331c4ca29e9ba918a52759f2f7c5992afe19cb902ad",
+      "afterSha256": "058b4255464af74311675f3c040b4f95322ef2acd956c46ef96439e7d1e92964"
+    },
+    {
+      "file": "src/lib/creation-date.mjs",
+      "beforeSha256": "bfcdce4fe01764d17455f8178a45d542e072e10c296b2005c5ddc6920975a4ca",
+      "afterSha256": "ef61349c9c2a9e69cd33ef7c04a048ac1255f1b4cae7b8673cf7ee5dd10b52da"
+    },
+    {
+      "file": "src/lib/dx.ts",
+      "beforeSha256": "3f20113f42e7cc4fcef8bb77f106eed322a0c6bf331d91ef46dcf81993e87c0d",
+      "afterSha256": "f61754b51254e081c189bd75fb39cfd2d16b91378ae665d65cf591bcb431a052"
+    },
+    {
+      "file": "src/lib/new-publications.mjs",
+      "beforeSha256": "3e6006e6100a7c8cd6d42c3eea3653bbe293179715e9e7f158d2f6caf69fedb9",
+      "afterSha256": "82d006b3298c8179623ad1e65dd0674ed8189a636a048d3c47fc70d5f927df79"
+    },
+    {
+      "file": "src/lib/related-content.mjs",
+      "beforeSha256": "9dfe6a647edd7c94cb7866a963efc44867346539e243e6c68096596f6e944357",
+      "afterSha256": "e50f31ac54f121316799c07ec32b92e9b30568ef103846e6ec26a507adc19160"
+    },
+    {
+      "file": "src/lib/use-cases.ts",
+      "beforeSha256": "570210e4e28560b72292f2537b57d0aa0a89885807fc904122fb27a015cbeff2",
+      "afterSha256": "e65cca5df7c7b830e53924320bd3825ab85bd899c6480c21661ced761f751527"
+    },
+    {
+      "file": "src/pages/[...id].astro",
+      "beforeSha256": "624d745d738aaf7349b6c327218c611e1399f48713352e86de67e21c51490e4c",
+      "afterSha256": "f5c12b887167e956e4ec4d8fe978af01428ece5619e31603100048b2136c149c"
+    },
+    {
+      "file": "src/pages/essays/[category].astro",
+      "beforeSha256": "2ec38d5c0c42ad8d249829a506a9b2360ccfd54eb506525473326596d84271a5",
+      "afterSha256": "00244fdbcd195342944f3c9293c303ef3cd78420c2dbcb836fa940ea1b419ae7"
+    },
+    {
+      "file": "src/pages/index.astro",
+      "beforeSha256": "b7239fe08a3fde64ae7c036d40f59f5e03c9b8da961d1819b10d6562893f21c2",
+      "afterSha256": "4a82eaa69c39a96481a728fa2c09dfbe22a30d2419d518033fab2ccc936ec6d4"
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+
+> build
+> node scripts/verify-content-ids.mjs && astro build && node scripts/generate-compatibility.mjs && pagefind --site dist && node scripts/verify-links.mjs && node scripts/verify-index.mjs && node scripts/verify-content-lifecycle.mjs && node scripts/verify-navigation.mjs && node scripts/verify-public-site.mjs && node scripts/verify-brand-assets.mjs && npm run accessibility:check && npm run performance:check && npm run seo:check && node scripts/verify-analytics.mjs && node scripts/verify-last-updated.mjs && node scripts/verify-toc.mjs && node scripts/verify-breadcrumbs.mjs && node scripts/verify-renewal-contract.mjs && node scripts/verify-prose-layout.mjs dist && node scripts/verify-domain-classification.mjs && node scripts/verify-reader-sitemap.mjs && node scripts/verify-browser-site.mjs && node scripts/verify-client-id.mjs && node scripts/verify-creation-dates.mjs dist && node scripts/verify-listing-order.mjs dist
+
+Content ID guard: 80 current identities; 78 ever-public identities protected; 115 historical deleted identities reserved; no unauthorized duplicate, rename or reuse.
+11:54:17 [content] Syncing content
+11:54:17 [content] Synced content
+11:54:17 [types] Generated 703ms
+11:54:17 [build] output: "static"
+11:54:17 [build] mode: "static"
+11:54:17 [build] directory: D:\99.Codexdata\.codex\worktrees\legacy-zenn-restore\Rosarium\dist\
+11:54:17 [build] Collecting build info...
+11:54:17 [build] ✓ Completed in 743ms.
+11:54:18 [build] Building static entrypoints...
+11:54:18 [vite] ✓ built in 487ms
+11:54:19 [vite] ✓ built in 372ms
+11:54:19 [build] Rearranging server assets...
+
+ generating static routes
+11:54:19   ├─ /404.html (+43ms)
+11:54:19   ├─ /about/index.html (+14ms)
+11:54:19   ├─ /career/index.html (+173ms)
+11:54:19   ├─ /cases/index.html (+15ms)
+11:54:19   ├─ /essays/strategy-and-design/index.html (+9ms)
+11:54:19   ├─ /essays/work-and-ai/index.html (+9ms)
+11:54:19   ├─ /essays/index.html (+6ms)
+11:54:19   ├─ /feed.json (+6ms)
+11:54:19   ├─ /feed.xml (+6ms)
+11:54:19   ├─ /garden-notes/index.html (+81ms)
+11:54:20   ├─ /llms.txt (+4ms)
+11:54:20   ├─ /opensearch.xml (+3ms)
+11:54:20   ├─ /projects/index.html (+8ms)
+11:54:20   ├─ /robots.txt (+3ms)
+11:54:20   ├─ /rss.xml (+4ms)
+11:54:20   ├─ /site.webmanifest (+3ms)
+11:54:20   ├─ /sitemap/index.html (+11ms)
+11:54:20   ├─ /sitemap.xml (+4ms)
+11:54:20   ├─ /tools/client-id/index.html (+11ms)
+11:54:20   ├─ /index.html (+11ms)
+11:54:20   ├─ /cases/ai-technical-investigation/index.html (+14ms)
+11:54:20   ├─ /cases/ai-technical-investigation/background/index.html (+9ms)
+11:54:20   ├─ /cases/ai-technical-investigation/crash-resolution/index.html (+13ms)
+11:54:20   ├─ /cases/ai-technical-investigation/findings-and-evaluation/index.html (+12ms)
+11:54:20   ├─ /cases/ai-technical-investigation/initial-investigation/index.html (+12ms)
+11:54:20   ├─ /cases/ai-technical-investigation/investigation-input/index.html (+29ms)
+11:54:20   ├─ /cases/ai-technical-investigation/investigation-scope/index.html (+11ms)
+11:54:20   ├─ /cases/ai-technical-investigation/memory-leak-investigation/index.html (+23ms)
+11:54:20   ├─ /cases/ai-technical-investigation/reusable-method/index.html (+18ms)
+11:54:20   ├─ /cases/ai-technical-investigation/shared-library-investigation/index.html (+12ms)
+11:54:20   ├─ /cases/asset-management-app-a-architecture/index.html (+10ms)
+11:54:20   ├─ /cases/asset-management-app-a-architecture/business-requirements/index.html (+13ms)
+11:54:20   ├─ /cases/asset-management-app-a-architecture/cashflow-and-input/index.html (+15ms)
+11:54:20   ├─ /cases/asset-management-app-a-architecture/development-management/index.html (+7ms)
+11:54:20   ├─ /cases/asset-management-app-a-architecture/market-data/index.html (+13ms)
+11:54:20   ├─ /cases/asset-management-app-a-architecture/requirements/index.html (+17ms)
+11:54:20   ├─ /cases/asset-management-app-a-architecture/review-and-quality/index.html (+7ms)
+11:54:20   ├─ /cases/customer-support-ai-dx/index.html (+17ms)
+11:54:20   ├─ /cases/customer-support-ai-dx/customer-experience/index.html (+15ms)
+11:54:20   ├─ /cases/customer-support-ai-dx/design-principles/index.html (+9ms)
+11:54:20   ├─ /cases/customer-support-ai-dx/executive-summary/index.html (+9ms)
+11:54:20   ├─ /cases/customer-support-ai-dx/human-handoff/index.html (+11ms)
+11:54:20   ├─ /cases/customer-support-ai-dx/knowledge-design/index.html (+25ms)
+11:54:20   ├─ /cases/customer-support-ai-dx/poc-effect-evaluation/index.html (+13ms)
+11:54:20   ├─ /cases/customer-support-ai-dx/poc-evaluation/index.html (+8ms)
+11:54:20   ├─ /cases/customer-support-ai-dx/poc-metadata-improvement/index.html (+12ms)
+11:54:20   ├─ /cases/customer-support-ai-dx/responsibility-boundary/index.html (+15ms)
+11:54:20   ├─ /cases/customer-support-ai-dx/stopping-conditions/index.html (+16ms)
+11:54:20   ├─ /cases/customer-support-ai-dx/why-ai/index.html (+23ms)
+11:54:20   ├─ /cases/specification-debt-review/index.html (+64ms)
+11:54:20   ├─ /cases/system-understanding/index.html (+13ms)
+11:54:20   ├─ /cases/system-understanding/connecting-ui-and-internals/index.html (+10ms)
+11:54:20   ├─ /cases/system-understanding/human-and-ai-knowledge/index.html (+11ms)
+11:54:20   ├─ /cases/system-understanding/project-structure/index.html (+18ms)
+11:54:20   ├─ /cases/system-understanding/qa-case-study/index.html (+9ms)
+11:54:20   ├─ /cases/system-understanding/qa-evaluation/index.html (+9ms)
+11:54:20   ├─ /cases/system-understanding/qa-operations/index.html (+9ms)
+11:54:20   ├─ /cases/system-understanding/rag-implementation/index.html (+10ms)
+11:54:20   ├─ /cases/system-understanding/rag-improvement/index.html (+8ms)
+11:54:20   ├─ /cases/system-understanding/recovering-code-structure/index.html (+11ms)
+11:54:20   ├─ /cases/system-understanding/system-understanding-problems/index.html (+8ms)
+11:54:20   ├─ /cases/system-understanding/visualizing-process-flows/index.html (+17ms)
+11:54:20   ├─ /cases/three-ai-maintenance/index.html (+19ms)
+11:54:20   ├─ /cases/three-ai-maintenance/code-generation-and-unit-tests/index.html (+23ms)
+11:54:20   ├─ /cases/three-ai-maintenance/cryptography-and-failure-modes/index.html (+24ms)
+11:54:20   ├─ /cases/three-ai-maintenance/implementation-design/index.html (+25ms)
+11:54:20   ├─ /cases/three-ai-maintenance/results-and-reflections/index.html (+21ms)
+11:54:20   ├─ /cases/three-ai-maintenance/reviewable-specifications/index.html (+28ms)
+11:54:20   ├─ /cases/three-ai-maintenance/sharing-current-specifications/index.html (+21ms)
+11:54:20   ├─ /cases/three-ai-maintenance/structuring-failure-handling/index.html (+19ms)
+11:54:20   ├─ /essays/ai-capability-and-organization/index.html (+17ms)
+11:54:20   ├─ /essays/ai-case-sharing-and-judgment/index.html (+17ms)
+11:54:20   ├─ /essays/ai-investment-and-organizational-judgment/index.html (+122ms)
+11:54:21   ├─ /essays/ai-roles-beyond-fde/index.html (+26ms)
+11:54:21   ├─ /essays/ai-technical-debt-and-maintenance/index.html (+31ms)
+11:54:21   ├─ /essays/ai-verification-cost-and-learning/index.html (+11ms)
+11:54:21   ├─ /essays/from-ai-efficiency-to-value/index.html (+12ms)
+11:54:21   ├─ /essays/human-ai-collaborative-review/index.html (+8ms)
+11:54:21   ├─ /essays/it-strategy-and-not-building/index.html (+31ms)
+11:54:21   ├─ /essays/legacy-change-and-retirement/index.html (+16ms)
+11:54:21   ├─ /foundations/ai-business-design/evaluating-business-efficiency/index.html (+12ms)
+11:54:21 ✓ Completed in 1.82s.
+
+11:54:21 [build] ✓ Completed in 3.03s.
+11:54:21 [build] 73 page(s) built in 4.01s
+11:54:21 [build] Complete!
+
+Running Pagefind v1.5.2 (Extended)
+Running from: "D:\\99.Codexdata\\.codex\\worktrees\\legacy-zenn-restore\\Rosarium"
+Source:       "dist"
+Output:       "dist\\pagefind"
+
+[Walking source directory]
+Found 100 files matching **/*.{html}
+
+[Parsing files]
+Found a data-pagefind-body element on the site.
+↳ Ignoring pages without this tag.
+
+[Reading languages]
+1 page found without an <html> element.
+Pages without an outer <html> element will not be processed by default.
+If adding this element is not possible, use the root selector config to target a different root element.
+  * "/google57af630fc0ce16af.html" has no <html> element
+Discovered 1 language: ja
+
+[Building search indexes]
+Total:
+  Indexed 1 language
+  Indexed 62 pages
+  Indexed 3618 words
+  Indexed 1 filter
+  Indexed 0 sorts
+Note: Pagefind doesn't support stemming for the language ja.
+Search will still work, but will not match across root words.
+Note: Pagefind doesn't support stemming for the language ja.
+Search will still work, but will not match across root words.
+
+Finished in 0.941 seconds
+Verified 99 HTML pages and 3951 local links/assets, including anchors and base path.
+Case contents: all 6 published case entrances verified
+Book contents: 5 covers and 44 detail pages verified
+Portfolio acceptance: 80 retained sources, role indexes, Career evidence, chapters and shared UI verified.
+Lifecycle audit: retained source snapshots, publication dates and visible historical context verified; approved removals absent from serving, sitemap and feeds.
+Navigation audit: 71 public pages, max 3 steps, 0 orphan pages, 0 pages over five steps, 2 fallback dates.
+Public HTML audit: 73 pages; only Career portfolio repository link allowed, external Career=0; removed routes absent.
+Before integration: {"github":223,"career":1,"zenn":86}
+Verified consolidated Career, retired Details redirect and canonical/OGP/JSON-LD.
+Verified browser favicons and opaque shortcut icon references on every page; new header icon and OGP icon replacements verified.
+
+> accessibility:check
+> node scripts/verify-accessibility.mjs
+
+Accessibility audit: 73 HTML pages and 306 images verified.
+
+> performance:check
+> node scripts/verify-performance-budget.mjs
+
+Performance budget: HTML 135.3 KiB, JS 171.4 KiB, CSS 96.7 KiB, image 1001.1 KiB, total 15.02 MiB / 16.00 MiB (100 pages).
+
+> seo:check
+> node scripts/verify-seo.mjs
+
+SEO audit: 99 HTML pages, 61 TechArticles, 71 sitemap URLs, no indexable orphans, RSS/JSON Feed/robots/OpenSearch/llms.txt verified. 1 shared description group(s) retained where context is equivalent.
+Verified Home brand identity, social metadata and single author relationship.
+Analytics audit: 99 HTML pages, guarded production loader/config; automation, localhost, Tailscale and explicit/persistent opt-out excluded.
+Last-updated audit: 73 HTML pages, explicit dates and consistent visible/JSON-LD/sitemap values.
+TOC audit: 73 pages; contents=62; unique anchors, nonempty top contents, no retired right panel.
+No-TOC reading candidates: [{"route":"/cases/three-ai-maintenance/cryptography-and-failure-modes/","title":"第1章　暗号方式の変更によって顕在化した異常系","indexable":true,"toc":false,"reason":"short-page","majorCount":1,"items":0,"words":2634}]
+Category path audit: 73 pages; category links exclude search, Garden Notes and breadcrumbs.
+Verified 72 non-Home HTML pages: one breadcrumb, real parent links, unlinked current page, heading order and matching BreadcrumbList.
+Renewal contract: 80 sources; four author-authorized same-identity publications are present in HTML, feeds and search; all other checkpoint removals remain absent.
+Prose layout: 80 sources, 0 structural breaks preserved, 100 HTML pages checked
+Domain audit: 80 manuscripts; all active public articles reachable from their primary domains; 0 AI foundations; series ownership, search and breadcrumbs agree.
+Portfolio sitemap and shared header/mobile/footer navigation verified.
+Browser-only audit: 100 HTML; browser-only icon manifest, no worker, install/update control or retired PWA assets.
+Client ID diagnostic: noindex, no sitemap/search/navigation document, existing measurement ID, no tag loader or measurement events.
+80 creation dates verified against original identities and explicit author fallback; publication/update/body preservation and dist dates verified.
+Listing order: 74 HTML pages; creation-date order, membership, chapter navigation, history order and all content metadata preserved.

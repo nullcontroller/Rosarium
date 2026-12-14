@@ -1,0 +1,2 @@
+import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';import {listingOrder,verifyListingOrderSources,beforeListingOrder} from './listing-order-fixture.mjs';
+test('listing-only changes are exact and leave unknown edits visible to historical guards',()=>{verifyListingOrderSources();const row=listingOrder.files.find(e=>e.file==='src/pages/index.astro');const altered=fs.readFileSync(row.file,'utf8')+'unapproved';assert.equal(beforeListingOrder(row.file,altered),altered);});

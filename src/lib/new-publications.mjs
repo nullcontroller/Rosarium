@@ -1,3 +1,4 @@
+import { compareCreationDate } from "./creation-date.mjs";
 /** Select actual first publications, independently of revision/history events.
  * Callers additionally exclude compatibility URLs using the site's publicEntry guard.
  * @template {{ id: string, data: { published_at?: string | null, publication_date_basis?: string, status?: string, public?: boolean, lifecycle?: string, series?: string, order?: number } }} T
@@ -14,6 +15,6 @@ export function newPublications(date, contents) {
         (data.series && data.order !== 0)) return false;
     seen.add(id);
     return true;
-  });
+  }).sort(compareCreationDate);
 }
 

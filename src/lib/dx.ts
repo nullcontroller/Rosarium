@@ -1,3 +1,4 @@
+import { compareCreationDate } from "./creation-date.mjs";
 import { primaryDomain } from "../data/knowledge-domains.mjs";
 import type { CollectionEntry } from "astro:content";
 
@@ -96,11 +97,7 @@ export const dxEntriesForCategory = (
         (entry.data.primaryCategory ?? ({ "practices/education-and-capability": "continuous-value", "practices/adoption-governance": "continuous-value", "practices/transferring-practices": "continuous-value", "essays/trust-in-ai-generated-content": "continuous-value" } as Record<string,string>)[entry.id]) === categoryId &&
         (!entry.data.series || (entry.data.order ?? 0) === 0),
     )
-    .sort(
-      (a, b) =>
-        b.data.last_updated.localeCompare(a.data.last_updated) ||
-        a.data.title.localeCompare(b.data.title, "ja"),
-    );
+    .sort(compareCreationDate);
 
 export const dxFeaturedArticles = (
   entries: PageEntry[],
