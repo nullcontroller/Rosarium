@@ -1,3 +1,4 @@
+import {restoredEssayIds,verifyInvestmentRestoration} from './investment-restoration-fixture.mjs';
 import {beforePresentationRevision} from './presentation-revision-fixture.mjs';
 import { compatibilityFor } from "../src/data/compatibility-urls.mjs";
 import fs from "node:fs";
@@ -50,6 +51,15 @@ for (const record of report.entries) {
     for (const feed of feeds) assert(!feed.includes(`https://rosarium-tech.com/${record.destination}/`));
     continue;
   }
+  if(restoredEssayIds().includes(record.destination)){
+    verifyInvestmentRestoration();
+    const current=YAML.parse(fs.readFileSync(`src/content/${record.destination}.md`,"utf8").match(/^---\r?\n([\s\S]*?)\r?\n---/)[1]);
+    assert.equal(current.status,"published");assert.equal(current.public,true);
+    assert(fs.existsSync(`dist/${record.destination}/index.html`));
+    assert(sitemap.includes(`https://rosarium-tech.com/${record.destination}/`));
+    for(const feed of feeds)assert(feed.includes(`https://rosarium-tech.com/${record.destination}/`));
+    continue;
+  }
   const raw = beforePresentationRevision(`src/content/${record.destination}.md`, fs.readFileSync(`src/content/${record.destination}.md`, "utf8").replace(/\r\n/g, "\n"));
   const match = raw.match(/^---\n([\s\S]*?)\n---\n/);
   const data = YAML.parse(match[1]);
@@ -66,6 +76,11 @@ for (const record of report.entries) {
   const html = fs.readFileSync(`dist/${record.destination}/index.html`, "utf8");
   const $ = load(html);
   const canonical = `https://rosarium-tech.com/${record.destination}/`;
+  if(compatibilityFor(record.destination) && !integratedEntries.has(record.destination)){
+    const route=compatibilityFor(record.destination);assert.match($('meta[name="robots"]').attr('content'),/noindex/);
+    assert.equal($('meta[http-equiv="refresh"]').attr('content'),'0;url='+route.to);
+    assert(!sitemap.includes(canonical));for(const feed of feeds)assert(!feed.includes(canonical));continue;
+  }
   if (!integratedEntries.has(record.destination)) assert.equal($("h1").text(), data.title);
   if (!integratedEntries.has(record.destination)) assert.equal($('link[rel="canonical"]').attr("href"), canonical);
   if (integratedEntries.has(record.destination)) {

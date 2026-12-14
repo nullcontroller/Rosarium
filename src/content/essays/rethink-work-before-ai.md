@@ -20,6 +20,8 @@ update_type: new
 source:
   type: repository
   url: https://github.com/nullcontroller/Rosarium/blob/master/src/content/essays/rethink-work-before-ai.md
+lifecycle: retired
+lifecycle_reason: "著者の承認に基づき、論点を統合先へ集約しました。"
 ---
 
 生成AIが広がるにつれて、「この業務にAIを使えないか」という話を聞く機会が増えました。AIによって効率化できる業務はありますが、私は、最初に何をAI化するかを決めるのは順序が逆ではないかと考えています。

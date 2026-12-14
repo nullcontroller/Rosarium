@@ -444,3 +444,12 @@ status:draft・public:false・初回公開日なしでレビューする。通�
 ## 最新DXレビュー版の再採用
 
 - `src/content/cases/asset-management-app-a-architecture/business-requirements.md`：著者の最新版指定に従い、7aaa985の「02. 要求分析と要件定義」を本文・メタデータのバイト一致で採用。新規の加筆は行わず、6章構成に必要な現行章として含める。
+
+
+## 2026-12-14：独立評価後の11作品候補
+
+次の同一IDを非公開Draftとして復元し、既存原稿から責任設計・返済判断・受入条件を再編する。公開終了候補は承認前の状態を維持する。
+
+- `src/content/essays/ai-roles-beyond-fde.md`：非公開レビュー原稿。旧版の出典・保持内容・未統合論点は11作品のレビュー資料へ記録。
+- `src/content/essays/ai-technical-debt-and-maintenance.md`：非公開レビュー原稿。旧版の出典・保持内容・未統合論点は11作品のレビュー資料へ記録。
+- `src/content/essays/human-ai-collaborative-review.md`：非公開レビュー原稿。旧版の出典・保持内容・未統合論点は11作品のレビュー資料へ記録。

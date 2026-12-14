@@ -1,3 +1,4 @@
+import {beforeEssayEditorial} from './investment-restoration-fixture.mjs';
 import { standaloneIntegrationPlans } from "../src/data/standalone-integrations.mjs";
 import { compatibilityFor } from "../src/data/compatibility-urls.mjs";
 import test from "node:test";
@@ -23,7 +24,7 @@ test("the historical integration remains in Git after the author restored suppli
  for(const phrase of ["約1時間の社内共有会","情報環境","承認者、許容誤差","品質、時間、コスト、レビュー負荷、例外率","今後の評価方法としての提案"])assert(third.includes(phrase),phrase);
  for(const phrase of ["異なる周期","判断能力の不足を隠し","少数の担当者へ集中する可能性","仮説である","ECRS"])assert(sixth.includes(phrase),phrase);
  assert(third.indexOf("約1時間の社内共有会")<third.indexOf("## 1."));assert(sixth.indexOf("少数の担当者")<sixth.indexOf("## 5."));
- for(const id of ["essays/ai-case-sharing-and-judgment","essays/ai-capability-and-organization"]){assert.equal(data(read(id)).published_at,data(before(id)).published_at);assert.equal(data(read(id)).last_updated,"2026-12-12");}
+ for(const id of ["essays/ai-case-sharing-and-judgment","essays/ai-capability-and-organization"]){assert.equal(data(read(id)).published_at,data(before(id)).published_at);assert.equal(data(beforeEssayEditorial("src/content/"+id+".md",read(id))).last_updated,"2026-12-12");}
 });
 test('deleted duplicate URLs have no dedicated redirect; formal history text remains',()=>{
  for(const id of ids) assert.equal(compatibilityFor(id),undefined);

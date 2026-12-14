@@ -1,0 +1,405 @@
+{
+  "baseline": "c4cff90b43126049feb400901dbd3ab286d5fad6",
+  "files": [
+    {
+      "file": "src/content/career/overview.md",
+      "bodySha256": "c65a1c404893c344842b1103ef64fdd03312588f3a9cc33d842f55b97bed4d50",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/cases/ai-technical-investigation/background.md",
+      "bodySha256": "9e6e421c2479a08f3f9e0f9d50656a35f355d5f68b54c7e021ae58bda3bb2c65",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/cases/ai-technical-investigation/crash-resolution.md",
+      "bodySha256": "c0aebcb2541a020818aff7efb82142f5b6773cc9a3439b65e21554ea44a0c5a4",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/cases/ai-technical-investigation/findings-and-evaluation.md",
+      "bodySha256": "ea72644bf569ed12f5787d7cdbf8a7d4aa0dd2e864c89403520b47afd957441f",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/cases/ai-technical-investigation/initial-investigation.md",
+      "bodySha256": "04adcd8c0a03723c17cceda8ca4f3c9f7272cb904ca518ed10cb0d82dd7f4ee9",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/cases/ai-technical-investigation/investigation-input.md",
+      "bodySha256": "0e6e1d53c60016780c945adce4670c2662df87ab27de7689dafb2e4e2e444b63",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/cases/ai-technical-investigation/investigation-scope.md",
+      "bodySha256": "31fa75163a31650db6e174bdb5583d6b51cc0207153f5c4fe62d9b7b39624be7",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/cases/ai-technical-investigation/memory-leak-investigation.md",
+      "bodySha256": "947d361e03edb08f897820043660ec54cf73b8a7735acd94fcb73d3a0bb62189",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/cases/ai-technical-investigation/reusable-method.md",
+      "bodySha256": "b3ef464da10122c82486989683af3c0b104daef545ad18d54bff1851f2ffac8c",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/cases/ai-technical-investigation/shared-library-investigation.md",
+      "bodySha256": "7121d8bc100cae8d4112ba53b29db51a1e648ff1c9e75575ca04fce70e3dcfec",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/cases/ai-technical-investigation.md",
+      "bodySha256": "337deea78fa458db0dcf067398532a183e229321ebbf9bb0a65126f2bc956b70",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/cases/asset-management-app-a-architecture/architecture.md",
+      "bodySha256": "927fb6d7769e5dc7bd42afb07a383de04985aed5e77a17c8bca96be6324ce491",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/cases/asset-management-app-a-architecture/backup-and-recovery.md",
+      "bodySha256": "e5082b8de6df029729f1db1a2dd59d7645fd4867455f39d0c4afd4d24b6f33a2",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/cases/asset-management-app-a-architecture/business-requirements.md",
+      "bodySha256": "ddb21860229ef3489870596824f7f919d6d448b1c6b879a3f6fc79c4142e7fc9",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/cases/asset-management-app-a-architecture/cashflow-and-input.md",
+      "bodySha256": "47db011886ec12ff05cf33b2c79a163f8e06ad8c569bb6b5f9c545918c13df78",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/cases/asset-management-app-a-architecture/development-management.md",
+      "bodySha256": "9fc2bdb3d7aeff675565f4aecad8770ff32f20774b147a8973b78daf1d530768",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/cases/asset-management-app-a-architecture/market-data.md",
+      "bodySha256": "aea31df4bb7737b13939c7615e9ff2ce93d61e99bd0020c2dcd5a579a7c99235",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/cases/asset-management-app-a-architecture/requirements.md",
+      "bodySha256": "f85a9ed0eb9eefb240e105c385917f1af3bd8a2ae3680a1509f54a9077c9596d",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/cases/asset-management-app-a-architecture/review-and-quality.md",
+      "bodySha256": "a0c81ec1048aa03a938d869f9c8904e66b3ddabcd04fcd7bca0af131d8d04ae5",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/cases/asset-management-app-a-architecture.md",
+      "bodySha256": "8c727f7b044467d71cac4cba10b21bcb65dceb12ae59d9b3817ba353141eb328",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/cases/customer-support-ai-dx/customer-experience.md",
+      "bodySha256": "9b8763be35cb42de1afbf17d21157bd1f8c307224fedbe55eb0088248e9c68af",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/cases/customer-support-ai-dx/design-principles.md",
+      "bodySha256": "ed8eeae0900a856bd2cbfa5c65abfc6377d8fd10835e4c4ad0b4247a1fd242e3",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/cases/customer-support-ai-dx/executive-summary.md",
+      "bodySha256": "54bf74ef279c9d630b33b915185806604402f75b5044fe21096c96adc36eb3fc",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/cases/customer-support-ai-dx/human-handoff.md",
+      "bodySha256": "e26a9b011898e7d6ba1dd19051c3598deaebead1ec60cc1e11b53a58e8a0e7e0",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/cases/customer-support-ai-dx/knowledge-design.md",
+      "bodySha256": "ea5b29ad680be6664af7cc55a72b0e8225a44286755e8be9e574f75247f1ea67",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/cases/customer-support-ai-dx/poc-effect-evaluation.md",
+      "bodySha256": "27a4787a4063f1fe3d7ef18c00dd7cebfc982170391ac17a0f3847a125742ee8",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/cases/customer-support-ai-dx/poc-evaluation.md",
+      "bodySha256": "6a495ff7474ebb0f38a571527c6bfd9bd85ae6949151ec93143f47df859120c8",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/cases/customer-support-ai-dx/poc-metadata-improvement.md",
+      "bodySha256": "47bdde1594f2fb667afe78c1bbf8909fad1823aff59c6c2e21d3e297b3bf6815",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/cases/customer-support-ai-dx/responsibility-boundary.md",
+      "bodySha256": "d696677299e4880accd1883674766e209ae20b4047fc608c35363c06fc35f5eb",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/cases/customer-support-ai-dx/stopping-conditions.md",
+      "bodySha256": "cefadf03acfe55b2bf365e2fa46c42b8ebf90ef22a75d0fbdcf448ec99ba280f",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/cases/customer-support-ai-dx/why-ai.md",
+      "bodySha256": "030cdc4b120f1eb73074cd96d9045be79c76c58a0d1c230027cbe362b74a52d1",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/cases/customer-support-ai-dx.md",
+      "bodySha256": "e135f96b394d5f4936857c08555bcb89411b3abea5a2c309f1108038cc05be39",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/cases/specification-debt-review.md",
+      "bodySha256": "e16397e75843b8bde67d0ca23f72cb76881ef95b70cf8b24a7676864a1c7ec9d",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/cases/system-understanding/connecting-ui-and-internals.md",
+      "bodySha256": "7ebc8ce43a9b3d97a94dd6467613429f915e787694cfb6294a65527d54cbc80e",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/cases/system-understanding/human-and-ai-knowledge.md",
+      "bodySha256": "9c414e0c49d20447abda4f13cd0949ed2ae54bcfa0599fe681c2291b3c4ce6dd",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/cases/system-understanding/project-structure.md",
+      "bodySha256": "01b36cbab78ee8a937a1926f1fb217434875ca20d240268d2512aa3e2960a6b5",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/cases/system-understanding/qa-case-study.md",
+      "bodySha256": "8fa083508d66a195fb7c8dbc170bdb6e3d5b83832bbb0f6da0409a583b79a339",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/cases/system-understanding/qa-evaluation.md",
+      "bodySha256": "e2e31732f54acc1594f3f5699456bbc9b72481fe321a1bf1590e8b3b927e798e",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/cases/system-understanding/qa-operations.md",
+      "bodySha256": "5c5d18d1aea074698b4258ad492d003f96e5df6135bc0a0a17fefbc4cc5936ce",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/cases/system-understanding/rag-implementation.md",
+      "bodySha256": "93652241b846d1a9e850bc4bf55104e9e78c11bea256c2b82c1eb74e4beea1c1",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/cases/system-understanding/rag-improvement.md",
+      "bodySha256": "3bdac10a595d2095c3cb693b7cf12c3bfb9d058f5633c3527d33c1500498566a",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/cases/system-understanding/recovering-code-structure.md",
+      "bodySha256": "6439a85ca7ad79321b0ac154fb857ecc59045a4e8c891809ee52888c8c7a2aef",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/cases/system-understanding/system-understanding-problems.md",
+      "bodySha256": "a609b660f39f7e72268b55c6de7f5694de0b3e650430b7512500b7344b1d84f4",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/cases/system-understanding/visualizing-process-flows.md",
+      "bodySha256": "58300a52ae900cfa5b08b114bef5abc9ffd1bc9865d77c8925b7b491dfe657ac",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/cases/system-understanding.md",
+      "bodySha256": "af490e78ae6730413e3a860fb92cb7cc95aa2236ac20b7a5504f250741533b83",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/cases/three-ai-maintenance/code-generation-and-unit-tests.md",
+      "bodySha256": "129ea8d2f4af05ca88b92bb907d73efbda822c131904128d178e89504f9bcd33",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/cases/three-ai-maintenance/cryptography-and-failure-modes.md",
+      "bodySha256": "84de87c6b952bee1112b983f86cfb96b660f5fb23ebbe5ec4b1389a49dc6b8ff",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/cases/three-ai-maintenance/implementation-design.md",
+      "bodySha256": "9f3ba878e773bb5f63be9a1c49329396fb4a3d91d41155a1c5124d7e5ba1c08c",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/cases/three-ai-maintenance/results-and-reflections.md",
+      "bodySha256": "4c974901e63d1db5f2a75caefe7e8a37832386bbcf52b64ef209cc950b05445f",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/cases/three-ai-maintenance/reviewable-specifications.md",
+      "bodySha256": "a133d4cab3e6da032b00595e216af942f70c2490428f946bdbe0699c35d1ea1e",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/cases/three-ai-maintenance/sharing-current-specifications.md",
+      "bodySha256": "c32c5aa864685a9400b85a1bb7f9104e7cdb92ffc51fd2b0413194371c88f0bb",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/cases/three-ai-maintenance/structuring-failure-handling.md",
+      "bodySha256": "c311308f8cfb8e5a82242d715227b9f00a0178b50f82c2ab6698fccaaccfabd1",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/cases/three-ai-maintenance.md",
+      "bodySha256": "0ab0e4cc36c9a3b33ae6dad292a387ab01e8e10a90c49a5cb7808bae7265866e",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/essays/ai-capability-and-organization.md",
+      "bodySha256": "788d49e43582f9e232e09184e8a5bdc672d32f7a1eb2cf4bbf6913f706af24d4",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/essays/ai-case-sharing-and-judgment.md",
+      "bodySha256": "04bd4623ddb9699e40aa5c556182c33452cbbfad4e15851d0f18daa6e131c7e0",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/essays/ai-investment-and-organizational-judgment.md",
+      "bodySha256": "d65a0f3654772a848e15f5bdc54120fea705e1e7fda7033541ffbcfb5958b034",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/essays/ai-investment-strategy/business-analysis.md",
+      "bodySha256": "16f65ddb046001554b7e0d035cefed5625e5f07d465e4fddc10f196257d49661",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/essays/ai-investment-strategy/conclusion.md",
+      "bodySha256": "383a2328d933a798c1db275d99e51e6d9432124ec5c1a0cee680e373e85bddbd",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/essays/ai-investment-strategy/delegation-and-responsibility.md",
+      "bodySha256": "7a390ba94d65b02f622c4bfdd90b2f3cfeb8e18fc304fb323840032ba4c7107c",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/essays/ai-investment-strategy/fde-and-capabilities.md",
+      "bodySha256": "a26be8c8aadf1eac811e2b06a7a800571b19c8928a5f81dcbebaab4d99446602",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/essays/ai-investment-strategy/governance-and-risks.md",
+      "bodySha256": "6c7435a0facc11d86eab3f635710d3114f0b9c5fdbdc12527975886c0ccbf193",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/essays/ai-investment-strategy/investment-lifetime.md",
+      "bodySha256": "475bb4f381b933a35cbbe7cd1dc61d3b38fa7a2df8a169bf655e84fc33c1c716",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/essays/ai-investment-strategy/knowledge-and-context.md",
+      "bodySha256": "d429d4f47083b2d19443dd0dd8e9bf9fdde2d9c6d0192a48a6bf52912ed5420c",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/essays/ai-investment-strategy/learning-and-inheritance.md",
+      "bodySha256": "49bd798ba42305fd30abfd48180aa6562b22d58e6730342c5341b7eec3854069",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/essays/ai-investment-strategy/organization-models.md",
+      "bodySha256": "0ae34e8d0777d2f35f3e695bb4035e1b768bdd75bbc98bac5f9616439b291ea3",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/essays/ai-investment-strategy/references.md",
+      "bodySha256": "70a87ab375c7e4f76b1ad24d56df24b1492764fe59b167fb8f28c6469284713e",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/essays/ai-investment-strategy/resource-allocation.md",
+      "bodySha256": "852fa835ec6daedcf14b62e805f96980f29500e287713f570d2f5c40d0077ea9",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/essays/ai-investment-strategy/to-be-and-requirements.md",
+      "bodySha256": "ecdeb4e51e97b848dd00025d3dc13cb59f4dc7416c0a67049203a0769197de1f",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/essays/ai-investment-strategy/validation-and-outcomes.md",
+      "bodySha256": "b88d522cd6f87aa01768d448a8d516f41b0ea00ffb291b6245140f369e40405f",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/essays/ai-investment-strategy.md",
+      "bodySha256": "ccabe47d17c19e131a3c4e84c95eeb4be082170b803385dcb3bffc2bb6573bca",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/essays/ai-roles-beyond-fde.md",
+      "bodySha256": "25fb32d9b41f8bf16bb7c5abd85a5101e99ab34ea077ab3c18c21bfac47c4785",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/essays/ai-technical-debt-and-maintenance.md",
+      "bodySha256": "7c21bc9386bb7d78a1bf2b5ea1b3ab711b87f3fd6ccd0dc69ea92a729aa6b764",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/essays/ai-verification-cost-and-learning.md",
+      "bodySha256": "af447798eafba4905b6e92d67569ce3a8a00c5ba046e0f4ee2f4d5bba8c341b0",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/essays/from-ai-efficiency-to-value.md",
+      "bodySha256": "88fa04aa73f0838f35a8f4facdeb8426c19a7458cdddea284fa237444689f031",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/essays/human-ai-collaborative-review.md",
+      "bodySha256": "1260434460efe1c1d568e73d1dacf9eeb0d5b7456e61975441f378e27090ef60",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/essays/it-strategy-and-not-building.md",
+      "bodySha256": "82b40c134f341a4ef98c31fd6cbe855348bb2f94008aab7c3a7fea1145405bde",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/essays/legacy-change-and-retirement.md",
+      "bodySha256": "36e293a88cd2d7e764e3b0c4c1994b2782cbbfe66b4fe369bca8ce9113fe263d",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/essays/rethink-work-before-ai.md",
+      "bodySha256": "304788c143e2113d5d37e45c08bec5d9c5d17e74f0d3f00a8d9eb486a4f86787",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/essays/trust-in-ai-generated-content.md",
+      "bodySha256": "dc43adbdd62a339adccc81b5c28d6c5b7610a670b921a91acf13ab4a8d80c44b",
+      "bodyUnchanged": true
+    },
+    {
+      "file": "src/content/foundations/ai-business-design/evaluating-business-efficiency.md",
+      "bodySha256": "1ace2cb1ede781724562b9d2fcf4be4a3e259e2b6b37d59f57480fb8f4b9a6db",
+      "bodyUnchanged": true
+    }
+  ]
+}

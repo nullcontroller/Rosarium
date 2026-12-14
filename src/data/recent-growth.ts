@@ -62,6 +62,76 @@ const informationArchitectureChanges = [
   "記事の見出し階層を整え、図解リンクと補助パネルをキーボードで操作した際の移動・フォーカス復帰を改善した",
 ];
 const curatedRecentGrowth = [
+{
+  "date": "2026-12-14",
+  "type": "revised",
+  "title": "論考を11作品へ再編",
+  "category": "論考",
+  "icon": "updates",
+  "readerDetails": [],
+  "summaryChanges": [
+    "IT投資・業務改革・責任設計・品質保証を軸に、論考を11作品へ再編しました。"
+  ],
+  "topics": [
+    {
+      "title": "判断力と組織能力を考える論考を再編",
+      "summary": "IT投資戦略を三部構成の代表論考へ集約し、AIの責任設計、技術的負債の返済判断、人間とAIの協働レビューを整理しました。統合元のURLからは対応する論考へ移動できます。",
+      "links": [
+        {
+          "path": "essays",
+          "title": "論考"
+        }
+      ]
+    }
+  ],
+  "changes": [
+    {
+      "action": "published",
+      "text": "IT投資戦略・責任設計・技術的負債・協働レビューの論考を公開しました。",
+      "contentIds": [
+        "essays/ai-investment-and-organizational-judgment",
+        "essays/ai-roles-beyond-fde",
+        "essays/ai-technical-debt-and-maintenance",
+        "essays/human-ai-collaborative-review"
+      ]
+    },
+    {
+      "action": "revised",
+      "text": "論考の主題と論証を整理しました。",
+      "contentIds": [
+        "essays/ai-capability-and-organization",
+        "essays/ai-verification-cost-and-learning",
+        "essays/ai-case-sharing-and-judgment",
+        "essays/it-strategy-and-not-building",
+        "essays/legacy-change-and-retirement",
+        "essays/from-ai-efficiency-to-value",
+        "foundations/ai-business-design/evaluating-business-efficiency"
+      ]
+    },
+    {
+      "action": "integrated",
+      "text": "ECRS論考とIT投資戦略Bookを代表論考へ、AI生成文章の公開責任を協働レビュー論へ統合しました。",
+      "contentIds": [
+        "essays/ai-investment-strategy",
+        "essays/ai-investment-strategy/business-analysis",
+        "essays/ai-investment-strategy/conclusion",
+        "essays/ai-investment-strategy/delegation-and-responsibility",
+        "essays/ai-investment-strategy/fde-and-capabilities",
+        "essays/ai-investment-strategy/governance-and-risks",
+        "essays/ai-investment-strategy/investment-lifetime",
+        "essays/ai-investment-strategy/knowledge-and-context",
+        "essays/ai-investment-strategy/learning-and-inheritance",
+        "essays/ai-investment-strategy/organization-models",
+        "essays/ai-investment-strategy/references",
+        "essays/ai-investment-strategy/resource-allocation",
+        "essays/ai-investment-strategy/to-be-and-requirements",
+        "essays/ai-investment-strategy/validation-and-outcomes",
+        "essays/rethink-work-before-ai",
+        "essays/trust-in-ai-generated-content"
+      ]
+    }
+  ]
+},
   {
     date: "2026-12-13",
     type: "revised",

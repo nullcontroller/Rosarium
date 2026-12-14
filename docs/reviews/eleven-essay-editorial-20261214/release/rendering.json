@@ -1,0 +1,1442 @@
+[
+  {
+    "id": "essays/ai-investment-and-organizational-judgment",
+    "width": 1440,
+    "theme": "light",
+    "title": "AI時代のIT投資戦略 ― 判断力を企業の資産にする",
+    "geometry": {
+      "pageWidth": 1440,
+      "scrollWidth": 1440,
+      "theme": "light",
+      "figures": [
+        {
+          "width": 640,
+          "height": 1220.15625
+        },
+        {
+          "width": 832,
+          "height": 520.15625
+        },
+        {
+          "width": 640,
+          "height": 398.15625
+        },
+        {
+          "width": 640,
+          "height": 550.15625
+        },
+        {
+          "width": 640,
+          "height": 852.15625
+        },
+        {
+          "width": 640,
+          "height": 482.15625
+        },
+        {
+          "width": 640,
+          "height": 566.15625
+        },
+        {
+          "width": 640,
+          "height": 634.15625
+        },
+        {
+          "width": 640,
+          "height": 624.15625
+        },
+        {
+          "width": 640,
+          "height": 450.15625
+        },
+        {
+          "width": 640,
+          "height": 1084.15625
+        },
+        {
+          "width": 640,
+          "height": 450.15625
+        },
+        {
+          "width": 640,
+          "height": 550.15625
+        }
+      ],
+      "brokenImages": [],
+      "tables": [
+        {
+          "caption": "表1　現業主体の業務改革で重視する観点",
+          "scrollContainer": true
+        },
+        {
+          "caption": "表2　業務を分析する視点と申請業務への適用",
+          "scrollContainer": true
+        },
+        {
+          "caption": "表3　業務を人間・AI・システムへ割り当てる判断基準",
+          "scrollContainer": true
+        },
+        {
+          "caption": "表4　仮想の申請業務で検証する品質と成果",
+          "scrollContainer": true
+        },
+        {
+          "caption": "表5　三つの組織モデルを評価する観点",
+          "scrollContainer": true
+        },
+        {
+          "caption": "表6　システム投資と組織能力投資の違い",
+          "scrollContainer": true
+        },
+        {
+          "caption": "表7　組織能力を高める投資対象",
+          "scrollContainer": true
+        },
+        {
+          "caption": "表8　業務改革の支援者への投資と評価対象",
+          "scrollContainer": true
+        }
+      ],
+      "panelCount": 0
+    },
+    "errors": [],
+    "screenshot": "01-1440-light.png"
+  },
+  {
+    "id": "essays/ai-roles-beyond-fde",
+    "width": 1440,
+    "theme": "light",
+    "title": "AIの業務適用を、職種名ではなく責任から設計する",
+    "geometry": {
+      "pageWidth": 1440,
+      "scrollWidth": 1440,
+      "theme": "light",
+      "figures": [],
+      "brokenImages": [],
+      "tables": [
+        {
+          "caption": "表1　AIの業務適用に必要な責任と工程間の成果物",
+          "scrollContainer": true
+        }
+      ],
+      "panelCount": 0
+    },
+    "errors": [],
+    "screenshot": "02-1440-light.png"
+  },
+  {
+    "id": "essays/ai-capability-and-organization",
+    "width": 1440,
+    "theme": "light",
+    "title": "AIの進化を、組織の業務能力へつなげる",
+    "geometry": {
+      "pageWidth": 1440,
+      "scrollWidth": 1440,
+      "theme": "light",
+      "figures": [],
+      "brokenImages": [],
+      "tables": [
+        {
+          "caption": "表1　AIの能力と組織の活用能力",
+          "scrollContainer": true
+        },
+        {
+          "caption": "表2　AI活用で見直す五つの設計対象",
+          "scrollContainer": true
+        }
+      ],
+      "panelCount": 0
+    },
+    "errors": [],
+    "screenshot": "03-1440-light.png"
+  },
+  {
+    "id": "essays/ai-verification-cost-and-learning",
+    "width": 1440,
+    "theme": "light",
+    "title": "AI時代の技術検証戦略 ― 何を試し、何を学び、いつ撤退するか",
+    "geometry": {
+      "pageWidth": 1440,
+      "scrollWidth": 1440,
+      "theme": "light",
+      "figures": [],
+      "brokenImages": [],
+      "tables": [
+        {
+          "caption": "表1　従来方式とAI活用時の作業工程",
+          "scrollContainer": true
+        },
+        {
+          "caption": "表2　AIを試す目的と検証終了の判断項目",
+          "scrollContainer": true
+        }
+      ],
+      "panelCount": 0
+    },
+    "errors": [],
+    "screenshot": "04-1440-light.png"
+  },
+  {
+    "id": "essays/ai-case-sharing-and-judgment",
+    "width": 1440,
+    "theme": "light",
+    "title": "AI活用事例は、なぜノウハウにならないのか",
+    "geometry": {
+      "pageWidth": 1440,
+      "scrollWidth": 1440,
+      "theme": "light",
+      "figures": [],
+      "brokenImages": [],
+      "tables": [
+        {
+          "caption": "表1　AI活用事例を共有するための記録項目",
+          "scrollContainer": true
+        }
+      ],
+      "panelCount": 0
+    },
+    "errors": [],
+    "screenshot": "05-1440-light.png"
+  },
+  {
+    "id": "essays/it-strategy-and-not-building",
+    "width": 1440,
+    "theme": "light",
+    "title": "AIで作れる時代に、保守できる範囲を設計する ― 作る・使う・作らないの判断",
+    "geometry": {
+      "pageWidth": 1440,
+      "scrollWidth": 1440,
+      "theme": "light",
+      "figures": [
+        {
+          "width": 640,
+          "height": 380
+        },
+        {
+          "width": 640,
+          "height": 360
+        }
+      ],
+      "brokenImages": [],
+      "tables": [
+        {
+          "caption": "表1　内製・既製品・作らない場合の判断基準",
+          "scrollContainer": true
+        }
+      ],
+      "panelCount": 0
+    },
+    "errors": [],
+    "screenshot": "06-1440-light.png"
+  },
+  {
+    "id": "essays/ai-technical-debt-and-maintenance",
+    "width": 1440,
+    "theme": "light",
+    "title": "技術的負債を、何を根拠に返すのか",
+    "geometry": {
+      "pageWidth": 1440,
+      "scrollWidth": 1440,
+      "theme": "light",
+      "figures": [
+        {
+          "width": 832,
+          "height": 290
+        },
+        {
+          "width": 832,
+          "height": 320
+        }
+      ],
+      "brokenImages": [],
+      "tables": [
+        {
+          "caption": "表1　架空の負債Aと負債Bの単純回収期間",
+          "scrollContainer": true
+        },
+        {
+          "caption": "表2　コード以外の成果物に生じる負債の条件",
+          "scrollContainer": true
+        }
+      ],
+      "panelCount": 0
+    },
+    "errors": [],
+    "screenshot": "07-1440-light.png"
+  },
+  {
+    "id": "essays/legacy-change-and-retirement",
+    "width": 1440,
+    "theme": "light",
+    "title": "レガシーシステムは、変えやすくしながら終わらせる",
+    "geometry": {
+      "pageWidth": 1440,
+      "scrollWidth": 1440,
+      "theme": "light",
+      "figures": [],
+      "brokenImages": [],
+      "tables": [],
+      "panelCount": 0
+    },
+    "errors": [],
+    "screenshot": "08-1440-light.png"
+  },
+  {
+    "id": "essays/human-ai-collaborative-review",
+    "width": 1440,
+    "theme": "light",
+    "title": "人間とAIのレビューを、受入条件から設計する",
+    "geometry": {
+      "pageWidth": 1440,
+      "scrollWidth": 1440,
+      "theme": "light",
+      "figures": [
+        {
+          "width": 832,
+          "height": 352
+        }
+      ],
+      "brokenImages": [],
+      "tables": [],
+      "panelCount": 0
+    },
+    "errors": [],
+    "screenshot": "09-1440-light.png"
+  },
+  {
+    "id": "essays/from-ai-efficiency-to-value",
+    "width": 1440,
+    "theme": "light",
+    "title": "AIで生まれた時間を、何へ配分するか",
+    "geometry": {
+      "pageWidth": 1440,
+      "scrollWidth": 1440,
+      "theme": "light",
+      "figures": [],
+      "brokenImages": [],
+      "tables": [
+        {
+          "caption": "表1　工数短縮で生まれた時間の使途と成果",
+          "scrollContainer": true
+        },
+        {
+          "caption": "表2　個人の改善を組織の判断につなぐ役割分担",
+          "scrollContainer": true
+        },
+        {
+          "caption": "表3　作業効率と時間の使途を評価する指標",
+          "scrollContainer": true
+        }
+      ],
+      "panelCount": 0
+    },
+    "errors": [],
+    "screenshot": "10-1440-light.png"
+  },
+  {
+    "id": "foundations/ai-business-design/evaluating-business-efficiency",
+    "width": 1440,
+    "theme": "light",
+    "title": "AIで速く作れても、仕事は速く終わらない",
+    "geometry": {
+      "pageWidth": 1440,
+      "scrollWidth": 1440,
+      "theme": "light",
+      "figures": [],
+      "brokenImages": [],
+      "tables": [
+        {
+          "caption": "表1　業務効率化を評価する工数と経過時間",
+          "scrollContainer": true
+        },
+        {
+          "caption": "表2　AI生成と検証を含む仮の作業時間",
+          "scrollContainer": true
+        }
+      ],
+      "panelCount": 0
+    },
+    "errors": [],
+    "screenshot": "11-1440-light.png"
+  },
+  {
+    "id": "essays/ai-investment-and-organizational-judgment",
+    "width": 1440,
+    "theme": "dark",
+    "title": "AI時代のIT投資戦略 ― 判断力を企業の資産にする",
+    "geometry": {
+      "pageWidth": 1440,
+      "scrollWidth": 1440,
+      "theme": "dark",
+      "figures": [
+        {
+          "width": 640,
+          "height": 1220.15625
+        },
+        {
+          "width": 832,
+          "height": 520.15625
+        },
+        {
+          "width": 640,
+          "height": 398.15625
+        },
+        {
+          "width": 640,
+          "height": 550.15625
+        },
+        {
+          "width": 640,
+          "height": 852.15625
+        },
+        {
+          "width": 640,
+          "height": 482.15625
+        },
+        {
+          "width": 640,
+          "height": 566.15625
+        },
+        {
+          "width": 640,
+          "height": 634.15625
+        },
+        {
+          "width": 640,
+          "height": 624.15625
+        },
+        {
+          "width": 640,
+          "height": 450.15625
+        },
+        {
+          "width": 640,
+          "height": 1084.15625
+        },
+        {
+          "width": 640,
+          "height": 450.15625
+        },
+        {
+          "width": 640,
+          "height": 550.15625
+        }
+      ],
+      "brokenImages": [],
+      "tables": [
+        {
+          "caption": "表1　現業主体の業務改革で重視する観点",
+          "scrollContainer": true
+        },
+        {
+          "caption": "表2　業務を分析する視点と申請業務への適用",
+          "scrollContainer": true
+        },
+        {
+          "caption": "表3　業務を人間・AI・システムへ割り当てる判断基準",
+          "scrollContainer": true
+        },
+        {
+          "caption": "表4　仮想の申請業務で検証する品質と成果",
+          "scrollContainer": true
+        },
+        {
+          "caption": "表5　三つの組織モデルを評価する観点",
+          "scrollContainer": true
+        },
+        {
+          "caption": "表6　システム投資と組織能力投資の違い",
+          "scrollContainer": true
+        },
+        {
+          "caption": "表7　組織能力を高める投資対象",
+          "scrollContainer": true
+        },
+        {
+          "caption": "表8　業務改革の支援者への投資と評価対象",
+          "scrollContainer": true
+        }
+      ],
+      "panelCount": 0
+    },
+    "errors": [],
+    "screenshot": "01-1440-dark.png"
+  },
+  {
+    "id": "essays/ai-roles-beyond-fde",
+    "width": 1440,
+    "theme": "dark",
+    "title": "AIの業務適用を、職種名ではなく責任から設計する",
+    "geometry": {
+      "pageWidth": 1440,
+      "scrollWidth": 1440,
+      "theme": "dark",
+      "figures": [],
+      "brokenImages": [],
+      "tables": [
+        {
+          "caption": "表1　AIの業務適用に必要な責任と工程間の成果物",
+          "scrollContainer": true
+        }
+      ],
+      "panelCount": 0
+    },
+    "errors": [],
+    "screenshot": "02-1440-dark.png"
+  },
+  {
+    "id": "essays/ai-capability-and-organization",
+    "width": 1440,
+    "theme": "dark",
+    "title": "AIの進化を、組織の業務能力へつなげる",
+    "geometry": {
+      "pageWidth": 1440,
+      "scrollWidth": 1440,
+      "theme": "dark",
+      "figures": [],
+      "brokenImages": [],
+      "tables": [
+        {
+          "caption": "表1　AIの能力と組織の活用能力",
+          "scrollContainer": true
+        },
+        {
+          "caption": "表2　AI活用で見直す五つの設計対象",
+          "scrollContainer": true
+        }
+      ],
+      "panelCount": 0
+    },
+    "errors": [],
+    "screenshot": "03-1440-dark.png"
+  },
+  {
+    "id": "essays/ai-verification-cost-and-learning",
+    "width": 1440,
+    "theme": "dark",
+    "title": "AI時代の技術検証戦略 ― 何を試し、何を学び、いつ撤退するか",
+    "geometry": {
+      "pageWidth": 1440,
+      "scrollWidth": 1440,
+      "theme": "dark",
+      "figures": [],
+      "brokenImages": [],
+      "tables": [
+        {
+          "caption": "表1　従来方式とAI活用時の作業工程",
+          "scrollContainer": true
+        },
+        {
+          "caption": "表2　AIを試す目的と検証終了の判断項目",
+          "scrollContainer": true
+        }
+      ],
+      "panelCount": 0
+    },
+    "errors": [],
+    "screenshot": "04-1440-dark.png"
+  },
+  {
+    "id": "essays/ai-case-sharing-and-judgment",
+    "width": 1440,
+    "theme": "dark",
+    "title": "AI活用事例は、なぜノウハウにならないのか",
+    "geometry": {
+      "pageWidth": 1440,
+      "scrollWidth": 1440,
+      "theme": "dark",
+      "figures": [],
+      "brokenImages": [],
+      "tables": [
+        {
+          "caption": "表1　AI活用事例を共有するための記録項目",
+          "scrollContainer": true
+        }
+      ],
+      "panelCount": 0
+    },
+    "errors": [],
+    "screenshot": "05-1440-dark.png"
+  },
+  {
+    "id": "essays/it-strategy-and-not-building",
+    "width": 1440,
+    "theme": "dark",
+    "title": "AIで作れる時代に、保守できる範囲を設計する ― 作る・使う・作らないの判断",
+    "geometry": {
+      "pageWidth": 1440,
+      "scrollWidth": 1440,
+      "theme": "dark",
+      "figures": [
+        {
+          "width": 640,
+          "height": 380
+        },
+        {
+          "width": 640,
+          "height": 360
+        }
+      ],
+      "brokenImages": [],
+      "tables": [
+        {
+          "caption": "表1　内製・既製品・作らない場合の判断基準",
+          "scrollContainer": true
+        }
+      ],
+      "panelCount": 0
+    },
+    "errors": [],
+    "screenshot": "06-1440-dark.png"
+  },
+  {
+    "id": "essays/ai-technical-debt-and-maintenance",
+    "width": 1440,
+    "theme": "dark",
+    "title": "技術的負債を、何を根拠に返すのか",
+    "geometry": {
+      "pageWidth": 1440,
+      "scrollWidth": 1440,
+      "theme": "dark",
+      "figures": [
+        {
+          "width": 832,
+          "height": 290
+        },
+        {
+          "width": 832,
+          "height": 320
+        }
+      ],
+      "brokenImages": [],
+      "tables": [
+        {
+          "caption": "表1　架空の負債Aと負債Bの単純回収期間",
+          "scrollContainer": true
+        },
+        {
+          "caption": "表2　コード以外の成果物に生じる負債の条件",
+          "scrollContainer": true
+        }
+      ],
+      "panelCount": 0
+    },
+    "errors": [],
+    "screenshot": "07-1440-dark.png"
+  },
+  {
+    "id": "essays/legacy-change-and-retirement",
+    "width": 1440,
+    "theme": "dark",
+    "title": "レガシーシステムは、変えやすくしながら終わらせる",
+    "geometry": {
+      "pageWidth": 1440,
+      "scrollWidth": 1440,
+      "theme": "dark",
+      "figures": [],
+      "brokenImages": [],
+      "tables": [],
+      "panelCount": 0
+    },
+    "errors": [],
+    "screenshot": "08-1440-dark.png"
+  },
+  {
+    "id": "essays/human-ai-collaborative-review",
+    "width": 1440,
+    "theme": "dark",
+    "title": "人間とAIのレビューを、受入条件から設計する",
+    "geometry": {
+      "pageWidth": 1440,
+      "scrollWidth": 1440,
+      "theme": "dark",
+      "figures": [
+        {
+          "width": 832,
+          "height": 352
+        }
+      ],
+      "brokenImages": [],
+      "tables": [],
+      "panelCount": 0
+    },
+    "errors": [],
+    "screenshot": "09-1440-dark.png"
+  },
+  {
+    "id": "essays/from-ai-efficiency-to-value",
+    "width": 1440,
+    "theme": "dark",
+    "title": "AIで生まれた時間を、何へ配分するか",
+    "geometry": {
+      "pageWidth": 1440,
+      "scrollWidth": 1440,
+      "theme": "dark",
+      "figures": [],
+      "brokenImages": [],
+      "tables": [
+        {
+          "caption": "表1　工数短縮で生まれた時間の使途と成果",
+          "scrollContainer": true
+        },
+        {
+          "caption": "表2　個人の改善を組織の判断につなぐ役割分担",
+          "scrollContainer": true
+        },
+        {
+          "caption": "表3　作業効率と時間の使途を評価する指標",
+          "scrollContainer": true
+        }
+      ],
+      "panelCount": 0
+    },
+    "errors": [],
+    "screenshot": "10-1440-dark.png"
+  },
+  {
+    "id": "foundations/ai-business-design/evaluating-business-efficiency",
+    "width": 1440,
+    "theme": "dark",
+    "title": "AIで速く作れても、仕事は速く終わらない",
+    "geometry": {
+      "pageWidth": 1440,
+      "scrollWidth": 1440,
+      "theme": "dark",
+      "figures": [],
+      "brokenImages": [],
+      "tables": [
+        {
+          "caption": "表1　業務効率化を評価する工数と経過時間",
+          "scrollContainer": true
+        },
+        {
+          "caption": "表2　AI生成と検証を含む仮の作業時間",
+          "scrollContainer": true
+        }
+      ],
+      "panelCount": 0
+    },
+    "errors": [],
+    "screenshot": "11-1440-dark.png"
+  },
+  {
+    "id": "essays/ai-investment-and-organizational-judgment",
+    "width": 390,
+    "theme": "light",
+    "title": "AI時代のIT投資戦略 ― 判断力を企業の資産にする",
+    "geometry": {
+      "pageWidth": 390,
+      "scrollWidth": 390,
+      "theme": "light",
+      "figures": [
+        {
+          "width": 358,
+          "height": 1351.703125
+        },
+        {
+          "width": 358,
+          "height": 770.15625
+        },
+        {
+          "width": 358,
+          "height": 566.15625
+        },
+        {
+          "width": 358,
+          "height": 622.15625
+        },
+        {
+          "width": 358,
+          "height": 1046.15625
+        },
+        {
+          "width": 358,
+          "height": 563.703125
+        },
+        {
+          "width": 358,
+          "height": 620.15625
+        },
+        {
+          "width": 358,
+          "height": 714.15625
+        },
+        {
+          "width": 358,
+          "height": 733.703125
+        },
+        {
+          "width": 358,
+          "height": 656.15625
+        },
+        {
+          "width": 358,
+          "height": 1059.703125
+        },
+        {
+          "width": 358,
+          "height": 568.15625
+        },
+        {
+          "width": 358,
+          "height": 602.15625
+        }
+      ],
+      "brokenImages": [],
+      "tables": [
+        {
+          "caption": "表1　現業主体の業務改革で重視する観点",
+          "scrollContainer": true
+        },
+        {
+          "caption": "表2　業務を分析する視点と申請業務への適用",
+          "scrollContainer": true
+        },
+        {
+          "caption": "表3　業務を人間・AI・システムへ割り当てる判断基準",
+          "scrollContainer": true
+        },
+        {
+          "caption": "表4　仮想の申請業務で検証する品質と成果",
+          "scrollContainer": true
+        },
+        {
+          "caption": "表5　三つの組織モデルを評価する観点",
+          "scrollContainer": true
+        },
+        {
+          "caption": "表6　システム投資と組織能力投資の違い",
+          "scrollContainer": true
+        },
+        {
+          "caption": "表7　組織能力を高める投資対象",
+          "scrollContainer": true
+        },
+        {
+          "caption": "表8　業務改革の支援者への投資と評価対象",
+          "scrollContainer": true
+        }
+      ],
+      "panelCount": 0
+    },
+    "errors": [],
+    "screenshot": "01-390-light.png"
+  },
+  {
+    "id": "essays/ai-roles-beyond-fde",
+    "width": 390,
+    "theme": "light",
+    "title": "AIの業務適用を、職種名ではなく責任から設計する",
+    "geometry": {
+      "pageWidth": 390,
+      "scrollWidth": 390,
+      "theme": "light",
+      "figures": [],
+      "brokenImages": [],
+      "tables": [
+        {
+          "caption": "表1　AIの業務適用に必要な責任と工程間の成果物",
+          "scrollContainer": true
+        }
+      ],
+      "panelCount": 0
+    },
+    "errors": [],
+    "screenshot": "02-390-light.png"
+  },
+  {
+    "id": "essays/ai-capability-and-organization",
+    "width": 390,
+    "theme": "light",
+    "title": "AIの進化を、組織の業務能力へつなげる",
+    "geometry": {
+      "pageWidth": 390,
+      "scrollWidth": 390,
+      "theme": "light",
+      "figures": [],
+      "brokenImages": [],
+      "tables": [
+        {
+          "caption": "表1　AIの能力と組織の活用能力",
+          "scrollContainer": true
+        },
+        {
+          "caption": "表2　AI活用で見直す五つの設計対象",
+          "scrollContainer": true
+        }
+      ],
+      "panelCount": 0
+    },
+    "errors": [],
+    "screenshot": "03-390-light.png"
+  },
+  {
+    "id": "essays/ai-verification-cost-and-learning",
+    "width": 390,
+    "theme": "light",
+    "title": "AI時代の技術検証戦略 ― 何を試し、何を学び、いつ撤退するか",
+    "geometry": {
+      "pageWidth": 390,
+      "scrollWidth": 390,
+      "theme": "light",
+      "figures": [],
+      "brokenImages": [],
+      "tables": [
+        {
+          "caption": "表1　従来方式とAI活用時の作業工程",
+          "scrollContainer": true
+        },
+        {
+          "caption": "表2　AIを試す目的と検証終了の判断項目",
+          "scrollContainer": true
+        }
+      ],
+      "panelCount": 0
+    },
+    "errors": [],
+    "screenshot": "04-390-light.png"
+  },
+  {
+    "id": "essays/ai-case-sharing-and-judgment",
+    "width": 390,
+    "theme": "light",
+    "title": "AI活用事例は、なぜノウハウにならないのか",
+    "geometry": {
+      "pageWidth": 390,
+      "scrollWidth": 390,
+      "theme": "light",
+      "figures": [],
+      "brokenImages": [],
+      "tables": [
+        {
+          "caption": "表1　AI活用事例を共有するための記録項目",
+          "scrollContainer": true
+        }
+      ],
+      "panelCount": 0
+    },
+    "errors": [],
+    "screenshot": "05-390-light.png"
+  },
+  {
+    "id": "essays/it-strategy-and-not-building",
+    "width": 390,
+    "theme": "light",
+    "title": "AIで作れる時代に、保守できる範囲を設計する ― 作る・使う・作らないの判断",
+    "geometry": {
+      "pageWidth": 390,
+      "scrollWidth": 390,
+      "theme": "light",
+      "figures": [
+        {
+          "width": 358,
+          "height": 476
+        },
+        {
+          "width": 358,
+          "height": 432
+        }
+      ],
+      "brokenImages": [],
+      "tables": [
+        {
+          "caption": "表1　内製・既製品・作らない場合の判断基準",
+          "scrollContainer": true
+        }
+      ],
+      "panelCount": 0
+    },
+    "errors": [],
+    "screenshot": "06-390-light.png"
+  },
+  {
+    "id": "essays/ai-technical-debt-and-maintenance",
+    "width": 390,
+    "theme": "light",
+    "title": "技術的負債を、何を根拠に返すのか",
+    "geometry": {
+      "pageWidth": 390,
+      "scrollWidth": 390,
+      "theme": "light",
+      "figures": [
+        {
+          "width": 358,
+          "height": 468
+        },
+        {
+          "width": 358,
+          "height": 538
+        }
+      ],
+      "brokenImages": [],
+      "tables": [
+        {
+          "caption": "表1　架空の負債Aと負債Bの単純回収期間",
+          "scrollContainer": true
+        },
+        {
+          "caption": "表2　コード以外の成果物に生じる負債の条件",
+          "scrollContainer": true
+        }
+      ],
+      "panelCount": 0
+    },
+    "errors": [],
+    "screenshot": "07-390-light.png"
+  },
+  {
+    "id": "essays/legacy-change-and-retirement",
+    "width": 390,
+    "theme": "light",
+    "title": "レガシーシステムは、変えやすくしながら終わらせる",
+    "geometry": {
+      "pageWidth": 390,
+      "scrollWidth": 390,
+      "theme": "light",
+      "figures": [],
+      "brokenImages": [],
+      "tables": [],
+      "panelCount": 0
+    },
+    "errors": [],
+    "screenshot": "08-390-light.png"
+  },
+  {
+    "id": "essays/human-ai-collaborative-review",
+    "width": 390,
+    "theme": "light",
+    "title": "人間とAIのレビューを、受入条件から設計する",
+    "geometry": {
+      "pageWidth": 390,
+      "scrollWidth": 390,
+      "theme": "light",
+      "figures": [
+        {
+          "width": 358,
+          "height": 528
+        }
+      ],
+      "brokenImages": [],
+      "tables": [],
+      "panelCount": 0
+    },
+    "errors": [],
+    "screenshot": "09-390-light.png"
+  },
+  {
+    "id": "essays/from-ai-efficiency-to-value",
+    "width": 390,
+    "theme": "light",
+    "title": "AIで生まれた時間を、何へ配分するか",
+    "geometry": {
+      "pageWidth": 390,
+      "scrollWidth": 390,
+      "theme": "light",
+      "figures": [],
+      "brokenImages": [],
+      "tables": [
+        {
+          "caption": "表1　工数短縮で生まれた時間の使途と成果",
+          "scrollContainer": true
+        },
+        {
+          "caption": "表2　個人の改善を組織の判断につなぐ役割分担",
+          "scrollContainer": true
+        },
+        {
+          "caption": "表3　作業効率と時間の使途を評価する指標",
+          "scrollContainer": true
+        }
+      ],
+      "panelCount": 0
+    },
+    "errors": [],
+    "screenshot": "10-390-light.png"
+  },
+  {
+    "id": "foundations/ai-business-design/evaluating-business-efficiency",
+    "width": 390,
+    "theme": "light",
+    "title": "AIで速く作れても、仕事は速く終わらない",
+    "geometry": {
+      "pageWidth": 390,
+      "scrollWidth": 390,
+      "theme": "light",
+      "figures": [],
+      "brokenImages": [],
+      "tables": [
+        {
+          "caption": "表1　業務効率化を評価する工数と経過時間",
+          "scrollContainer": true
+        },
+        {
+          "caption": "表2　AI生成と検証を含む仮の作業時間",
+          "scrollContainer": true
+        }
+      ],
+      "panelCount": 0
+    },
+    "errors": [],
+    "screenshot": "11-390-light.png"
+  },
+  {
+    "id": "essays/ai-investment-and-organizational-judgment",
+    "width": 390,
+    "theme": "dark",
+    "title": "AI時代のIT投資戦略 ― 判断力を企業の資産にする",
+    "geometry": {
+      "pageWidth": 390,
+      "scrollWidth": 390,
+      "theme": "dark",
+      "figures": [
+        {
+          "width": 358,
+          "height": 1351.703125
+        },
+        {
+          "width": 358,
+          "height": 770.15625
+        },
+        {
+          "width": 358,
+          "height": 566.15625
+        },
+        {
+          "width": 358,
+          "height": 622.15625
+        },
+        {
+          "width": 358,
+          "height": 1046.15625
+        },
+        {
+          "width": 358,
+          "height": 563.703125
+        },
+        {
+          "width": 358,
+          "height": 620.15625
+        },
+        {
+          "width": 358,
+          "height": 714.15625
+        },
+        {
+          "width": 358,
+          "height": 733.703125
+        },
+        {
+          "width": 358,
+          "height": 656.15625
+        },
+        {
+          "width": 358,
+          "height": 1059.703125
+        },
+        {
+          "width": 358,
+          "height": 568.15625
+        },
+        {
+          "width": 358,
+          "height": 602.15625
+        }
+      ],
+      "brokenImages": [],
+      "tables": [
+        {
+          "caption": "表1　現業主体の業務改革で重視する観点",
+          "scrollContainer": true
+        },
+        {
+          "caption": "表2　業務を分析する視点と申請業務への適用",
+          "scrollContainer": true
+        },
+        {
+          "caption": "表3　業務を人間・AI・システムへ割り当てる判断基準",
+          "scrollContainer": true
+        },
+        {
+          "caption": "表4　仮想の申請業務で検証する品質と成果",
+          "scrollContainer": true
+        },
+        {
+          "caption": "表5　三つの組織モデルを評価する観点",
+          "scrollContainer": true
+        },
+        {
+          "caption": "表6　システム投資と組織能力投資の違い",
+          "scrollContainer": true
+        },
+        {
+          "caption": "表7　組織能力を高める投資対象",
+          "scrollContainer": true
+        },
+        {
+          "caption": "表8　業務改革の支援者への投資と評価対象",
+          "scrollContainer": true
+        }
+      ],
+      "panelCount": 0
+    },
+    "errors": [],
+    "screenshot": "01-390-dark.png"
+  },
+  {
+    "id": "essays/ai-roles-beyond-fde",
+    "width": 390,
+    "theme": "dark",
+    "title": "AIの業務適用を、職種名ではなく責任から設計する",
+    "geometry": {
+      "pageWidth": 390,
+      "scrollWidth": 390,
+      "theme": "dark",
+      "figures": [],
+      "brokenImages": [],
+      "tables": [
+        {
+          "caption": "表1　AIの業務適用に必要な責任と工程間の成果物",
+          "scrollContainer": true
+        }
+      ],
+      "panelCount": 0
+    },
+    "errors": [],
+    "screenshot": "02-390-dark.png"
+  },
+  {
+    "id": "essays/ai-capability-and-organization",
+    "width": 390,
+    "theme": "dark",
+    "title": "AIの進化を、組織の業務能力へつなげる",
+    "geometry": {
+      "pageWidth": 390,
+      "scrollWidth": 390,
+      "theme": "dark",
+      "figures": [],
+      "brokenImages": [],
+      "tables": [
+        {
+          "caption": "表1　AIの能力と組織の活用能力",
+          "scrollContainer": true
+        },
+        {
+          "caption": "表2　AI活用で見直す五つの設計対象",
+          "scrollContainer": true
+        }
+      ],
+      "panelCount": 0
+    },
+    "errors": [],
+    "screenshot": "03-390-dark.png"
+  },
+  {
+    "id": "essays/ai-verification-cost-and-learning",
+    "width": 390,
+    "theme": "dark",
+    "title": "AI時代の技術検証戦略 ― 何を試し、何を学び、いつ撤退するか",
+    "geometry": {
+      "pageWidth": 390,
+      "scrollWidth": 390,
+      "theme": "dark",
+      "figures": [],
+      "brokenImages": [],
+      "tables": [
+        {
+          "caption": "表1　従来方式とAI活用時の作業工程",
+          "scrollContainer": true
+        },
+        {
+          "caption": "表2　AIを試す目的と検証終了の判断項目",
+          "scrollContainer": true
+        }
+      ],
+      "panelCount": 0
+    },
+    "errors": [],
+    "screenshot": "04-390-dark.png"
+  },
+  {
+    "id": "essays/ai-case-sharing-and-judgment",
+    "width": 390,
+    "theme": "dark",
+    "title": "AI活用事例は、なぜノウハウにならないのか",
+    "geometry": {
+      "pageWidth": 390,
+      "scrollWidth": 390,
+      "theme": "dark",
+      "figures": [],
+      "brokenImages": [],
+      "tables": [
+        {
+          "caption": "表1　AI活用事例を共有するための記録項目",
+          "scrollContainer": true
+        }
+      ],
+      "panelCount": 0
+    },
+    "errors": [],
+    "screenshot": "05-390-dark.png"
+  },
+  {
+    "id": "essays/it-strategy-and-not-building",
+    "width": 390,
+    "theme": "dark",
+    "title": "AIで作れる時代に、保守できる範囲を設計する ― 作る・使う・作らないの判断",
+    "geometry": {
+      "pageWidth": 390,
+      "scrollWidth": 390,
+      "theme": "dark",
+      "figures": [
+        {
+          "width": 358,
+          "height": 476
+        },
+        {
+          "width": 358,
+          "height": 432
+        }
+      ],
+      "brokenImages": [],
+      "tables": [
+        {
+          "caption": "表1　内製・既製品・作らない場合の判断基準",
+          "scrollContainer": true
+        }
+      ],
+      "panelCount": 0
+    },
+    "errors": [],
+    "screenshot": "06-390-dark.png"
+  },
+  {
+    "id": "essays/ai-technical-debt-and-maintenance",
+    "width": 390,
+    "theme": "dark",
+    "title": "技術的負債を、何を根拠に返すのか",
+    "geometry": {
+      "pageWidth": 390,
+      "scrollWidth": 390,
+      "theme": "dark",
+      "figures": [
+        {
+          "width": 358,
+          "height": 468
+        },
+        {
+          "width": 358,
+          "height": 538
+        }
+      ],
+      "brokenImages": [],
+      "tables": [
+        {
+          "caption": "表1　架空の負債Aと負債Bの単純回収期間",
+          "scrollContainer": true
+        },
+        {
+          "caption": "表2　コード以外の成果物に生じる負債の条件",
+          "scrollContainer": true
+        }
+      ],
+      "panelCount": 0
+    },
+    "errors": [],
+    "screenshot": "07-390-dark.png"
+  },
+  {
+    "id": "essays/legacy-change-and-retirement",
+    "width": 390,
+    "theme": "dark",
+    "title": "レガシーシステムは、変えやすくしながら終わらせる",
+    "geometry": {
+      "pageWidth": 390,
+      "scrollWidth": 390,
+      "theme": "dark",
+      "figures": [],
+      "brokenImages": [],
+      "tables": [],
+      "panelCount": 0
+    },
+    "errors": [],
+    "screenshot": "08-390-dark.png"
+  },
+  {
+    "id": "essays/human-ai-collaborative-review",
+    "width": 390,
+    "theme": "dark",
+    "title": "人間とAIのレビューを、受入条件から設計する",
+    "geometry": {
+      "pageWidth": 390,
+      "scrollWidth": 390,
+      "theme": "dark",
+      "figures": [
+        {
+          "width": 358,
+          "height": 528
+        }
+      ],
+      "brokenImages": [],
+      "tables": [],
+      "panelCount": 0
+    },
+    "errors": [],
+    "screenshot": "09-390-dark.png"
+  },
+  {
+    "id": "essays/from-ai-efficiency-to-value",
+    "width": 390,
+    "theme": "dark",
+    "title": "AIで生まれた時間を、何へ配分するか",
+    "geometry": {
+      "pageWidth": 390,
+      "scrollWidth": 390,
+      "theme": "dark",
+      "figures": [],
+      "brokenImages": [],
+      "tables": [
+        {
+          "caption": "表1　工数短縮で生まれた時間の使途と成果",
+          "scrollContainer": true
+        },
+        {
+          "caption": "表2　個人の改善を組織の判断につなぐ役割分担",
+          "scrollContainer": true
+        },
+        {
+          "caption": "表3　作業効率と時間の使途を評価する指標",
+          "scrollContainer": true
+        }
+      ],
+      "panelCount": 0
+    },
+    "errors": [],
+    "screenshot": "10-390-dark.png"
+  },
+  {
+    "id": "foundations/ai-business-design/evaluating-business-efficiency",
+    "width": 390,
+    "theme": "dark",
+    "title": "AIで速く作れても、仕事は速く終わらない",
+    "geometry": {
+      "pageWidth": 390,
+      "scrollWidth": 390,
+      "theme": "dark",
+      "figures": [],
+      "brokenImages": [],
+      "tables": [
+        {
+          "caption": "表1　業務効率化を評価する工数と経過時間",
+          "scrollContainer": true
+        },
+        {
+          "caption": "表2　AI生成と検証を含む仮の作業時間",
+          "scrollContainer": true
+        }
+      ],
+      "panelCount": 0
+    },
+    "errors": [],
+    "screenshot": "11-390-dark.png"
+  }
+]

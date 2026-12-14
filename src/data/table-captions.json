@@ -25,8 +25,7 @@
     "作業効率と時間の使途を評価する指標"
   ],
   "/essays/it-strategy-and-not-building/": [
-    "内製・既製品・作らない場合の判断基準",
-    "情報環境に応じた三つのAIの使い分け"
+    "内製・既製品・作らない場合の判断基準"
   ],
   "/essays/trust-in-ai-generated-content/": [
     "業務文書と公開コンテンツの読まれ方"
@@ -141,5 +140,22 @@
   "/foundations/ai-business-design/evaluating-business-efficiency/": [
     "業務効率化を評価する工数と経過時間",
     "AI生成と検証を含む仮の作業時間"
+  ],
+  "/essays/ai-investment-and-organizational-judgment/": [
+    "現業主体の業務改革で重視する観点",
+    "業務を分析する視点と申請業務への適用",
+    "業務を人間・AI・システムへ割り当てる判断基準",
+    "仮想の申請業務で検証する品質と成果",
+    "三つの組織モデルを評価する観点",
+    "システム投資と組織能力投資の違い",
+    "組織能力を高める投資対象",
+    "業務改革の支援者への投資と評価対象"
+  ],
+  "/essays/ai-roles-beyond-fde/": [
+    "AIの業務適用に必要な責任と工程間の成果物"
+  ],
+  "/essays/ai-technical-debt-and-maintenance/": [
+    "架空の負債Aと負債Bの単純回収期間",
+    "コード以外の成果物に生じる負債の条件"
   ]
 }

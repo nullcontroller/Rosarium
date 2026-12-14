@@ -1,3 +1,4 @@
+import {investmentRestoration,verifyInvestmentRestoration} from './investment-restoration-fixture.mjs';
 import { primaryDomain, domainAssignments } from "../src/data/knowledge-domains.mjs";
 import fs from "node:fs";
 import path from "node:path";
@@ -138,19 +139,20 @@ assert.ok(
   "General adoption, education and transfer guides have been removed by the author",
 );
 assert(!fs.existsSync(`${root}/software-engineering/development-workflow.md`), "General development workflow guide must remain removed");
-assert.equal(aiOnly.length, 38, "Renewal entries plus the latest asset DX requirements chapter retain their existing AI entry metadata");
+assert.equal(aiOnly.length, 39, "Renewal entries plus the latest asset DX requirements chapter retain their existing AI entry metadata");
 assert.equal(
   dxOnly.length,
   1,
   "Legacy lifecycle essay has a DX entry point; AI case links remain discovery paths",
 );
-assert.equal(aiAndDx.length, 36, "Author-selected two standalone essays remain public; four rejected originals are removed");
-assert.equal(files.length, 76, "Renewal sources plus the author-selected latest asset DX requirements chapter");
+assert.equal(aiAndDx.length, 39, "Author-selected two standalone essays remain public; four rejected originals are removed");
+assert.equal(files.length, 80, "76 retained manuscripts plus four same-identity editorial review drafts");
 const bookPages = files.filter(file => file.includes("essays/ai-investment-strategy"));
 assert.equal(bookPages.length, 14);
 for (const file of bookPages) { const {data} = parse(file); assert.equal(data.status, "published"); assert.equal(data.public, true); assert.equal(data.publication_format, "book"); assert.equal(data.series, "ai-investment-strategy"); }
 for (const id of ["essays/ai-investment-and-organizational-judgment", "essays/ai-operational-reform-and-strategist"]) {
-  assert(!fs.existsSync(`${root}/${id}.md`), "Integrated duplicate must remain removed; the investment Book is retained");
+  if (id === investmentRestoration.id) verifyInvestmentRestoration();
+  else assert(!fs.existsSync(`${root}/${id}.md`), "Integrated duplicate must remain removed; the investment Book is retained");
 }
 for (const id of ["what-is-ai", "cognitive-surrender"]) {
   assert(!fs.existsSync(`${root}/essays/${id}.md`), `Rejected manuscript must stay removed: ${id}`);

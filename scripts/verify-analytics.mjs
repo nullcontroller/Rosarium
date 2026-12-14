@@ -15,8 +15,8 @@ const pages = walk("dist").filter((file) => file.endsWith(".html") && !file.ends
 const representativeTypes = new Map([
   ["/", "home"], ["/about/", "about"],
   ["/projects/", "index"], ["/essays/", "index"],
-  ["/essays/rethink-work-before-ai/", "article"],
-  ["/essays/ai-investment-strategy/", "book"],
+  ["/essays/ai-investment-and-organizational-judgment/", "article"],
+  ["/cases/three-ai-maintenance/", "case"],
   ["/cases/customer-support-ai-dx/", "case"],
   ["/career/", "career"], ["/garden-notes/", "garden_notes"],
 

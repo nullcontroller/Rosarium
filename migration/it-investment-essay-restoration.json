@@ -1,0 +1,1267 @@
+{
+  "baseline": "1f9585abe1ed2fc96cbbbf551863f013b0225992",
+  "id": "essays/ai-investment-and-organizational-judgment",
+  "file": "src/content/essays/ai-investment-and-organizational-judgment.md",
+  "sourceCommit": "4ccaf28e1b419d14363c11f91837285547154683^",
+  "sourceSha256": "4c3a92da555aa751ac8c55d3e4f45bdf49a00bfd536218580cf8a556ef8cb050",
+  "draftSha256": "d250deb8c62d787a134cf3af2382731653d411d99b0c87a99c3fecb8ce1ff417",
+  "authorization": "Author accepted Celine editorial plan of 11 works, 2026-12-14. Same identities restored for staging review only; no production publication or retirement authorized.",
+  "assets": [
+    {
+      "path": "/diagrams/editorial/ecrs-handoff-narrow-dark.svg",
+      "sha256": "dd1e85847ea15215df741b0dca438d8b7968b6764457feeb0788ce73166cc9e9"
+    },
+    {
+      "path": "/diagrams/editorial/ecrs-handoff-narrow-light.svg",
+      "sha256": "369ca9ab865950983ed6b8307a2de5f939764c5ae72db1e5c97b707444f94893"
+    },
+    {
+      "path": "/diagrams/editorial/ecrs-handoff-wide-dark.svg",
+      "sha256": "29df992be1d20544853b4acea1bb1f9b1d5644eeb60c2cb723141d7041c6ae77"
+    },
+    {
+      "path": "/diagrams/editorial/ecrs-handoff-wide-light.svg",
+      "sha256": "dc3ae94444d96bd752cfe89959d518bf6dd772a4d8e888a7fce5c48721a65d5b"
+    },
+    {
+      "path": "/diagrams/editorial/it-investment-boundary-narrow-dark.svg",
+      "sha256": "f44542bda049ed7b2c341f6665105e1f0cf7327742f8afb6b779ac51479ac0e5"
+    },
+    {
+      "path": "/diagrams/editorial/it-investment-boundary-narrow-light.svg",
+      "sha256": "8857299f7f25e3f780ddd28eb3f4739490467ea6883220193de66105859f921f"
+    },
+    {
+      "path": "/diagrams/editorial/it-investment-boundary-wide-dark.svg",
+      "sha256": "14f87a4c5656a3d836d81c6a89f057ba4c831d05ee433dbaff2a7b2b1a121a2c"
+    },
+    {
+      "path": "/diagrams/editorial/it-investment-boundary-wide-light.svg",
+      "sha256": "df4f401acea55ce177f1e004fc4f75c1199498b714b8a9b9600f3b1401c025a9"
+    },
+    {
+      "path": "/diagrams/editorial/it-investment-capability-narrow-dark.svg",
+      "sha256": "ae839922c7eb7d76f5a90c440baf0b561250c311c0d400e6933df3d518e30e7a"
+    },
+    {
+      "path": "/diagrams/editorial/it-investment-capability-narrow-light.svg",
+      "sha256": "e42413b607d4a1d62d84ddb11ea349ac12d001a50b73bf216e5c9ad5aa009008"
+    },
+    {
+      "path": "/diagrams/editorial/it-investment-capability-wide-dark.svg",
+      "sha256": "d97936945f6b9e435a0358d4aafb7ea6054bdac9e19618a023b56b997525b4ac"
+    },
+    {
+      "path": "/diagrams/editorial/it-investment-capability-wide-light.svg",
+      "sha256": "ddbb2ba7c14ff6c5f32fc4308ca4665fcb572ffc711973151683c764b5ff65b9"
+    },
+    {
+      "path": "/diagrams/editorial/it-investment-cycle-narrow-dark.svg",
+      "sha256": "7eb11394ce0bd8a2095aa24e14dff8f8ce916f894b02b8fdbd21f944a59ef0e9"
+    },
+    {
+      "path": "/diagrams/editorial/it-investment-cycle-narrow-light.svg",
+      "sha256": "d42a76929348f227ae6bfba36a017289296d1670d4909f251282fc819450b473"
+    },
+    {
+      "path": "/diagrams/editorial/it-investment-cycle-wide-dark.svg",
+      "sha256": "2eb24dc05f78b67fc5049177dcd98d3262c506e17d01be8240aa41e1de0c371f"
+    },
+    {
+      "path": "/diagrams/editorial/it-investment-cycle-wide-light.svg",
+      "sha256": "54ea468652dc3726fe9243578ec90638f02cd9b0a0bc8c4501acc71925f9ef87"
+    },
+    {
+      "path": "/diagrams/editorial/it-investment-internalization-narrow-dark.svg",
+      "sha256": "3268744cee919ae001dd0058398ef36907f04f6038f4e690618268e7a2cd11eb"
+    },
+    {
+      "path": "/diagrams/editorial/it-investment-internalization-narrow-light.svg",
+      "sha256": "ed04246fb73795184688a82bb6662a9982880d8ab6bcaf01f9e4fd06c62f9edf"
+    },
+    {
+      "path": "/diagrams/editorial/it-investment-internalization-wide-dark.svg",
+      "sha256": "636814486ccb15327a1d815e9bf4797d67b35f2f8954d605cf3efecb8d9b7458"
+    },
+    {
+      "path": "/diagrams/editorial/it-investment-internalization-wide-light.svg",
+      "sha256": "167bf5ea38e7ae7db8dee2ec8af8edeaadb5b04cb43287144c2f122d6628c700"
+    },
+    {
+      "path": "/diagrams/editorial/it-investment-knowledge-boundaries-narrow-dark.svg",
+      "sha256": "2bbd096a04c1e93e70270d0b0dbd884e3888cac19f2d7c3ba93770e24732fea1"
+    },
+    {
+      "path": "/diagrams/editorial/it-investment-knowledge-boundaries-narrow-light.svg",
+      "sha256": "4c498a02c9c4853dc319798939e73d7bd49230555ba1958125bf0392b279d39e"
+    },
+    {
+      "path": "/diagrams/editorial/it-investment-knowledge-boundaries-wide-dark.svg",
+      "sha256": "8e7a87e067ee7ed7fee73c81ea292d2a7b393d94f2e6ca2244422b5c8824e374"
+    },
+    {
+      "path": "/diagrams/editorial/it-investment-knowledge-boundaries-wide-light.svg",
+      "sha256": "45c7d588467903065b8b8419da132608a8ce16564e6b69f5d71147245f45e17e"
+    },
+    {
+      "path": "/diagrams/editorial/it-investment-lifetime-narrow-dark.svg",
+      "sha256": "cbe1befcbbca878eda3d10eb0e0f94d4ffd0ac3202f06b967f1d89c9763409d7"
+    },
+    {
+      "path": "/diagrams/editorial/it-investment-lifetime-narrow-light.svg",
+      "sha256": "2964d8766db33e86f6742adfa20a1ab386a75c4418be020bf9ffca0c8aa8beef"
+    },
+    {
+      "path": "/diagrams/editorial/it-investment-lifetime-wide-dark.svg",
+      "sha256": "644bd3fc7ff381a1f72c2136d4d87cc1bf9e4a723a033b8583564deb8373a837"
+    },
+    {
+      "path": "/diagrams/editorial/it-investment-lifetime-wide-light.svg",
+      "sha256": "8b7af1fbe63f061dd8beda8b078eefc129fa37cf50d0dceabc2c7c34cffd1683"
+    },
+    {
+      "path": "/diagrams/editorial/it-investment-models-narrow-dark.svg",
+      "sha256": "5144a20799e5bb476165ffe62fab38dffea1672e17943bf76c6b755f8f8e647f"
+    },
+    {
+      "path": "/diagrams/editorial/it-investment-models-narrow-light.svg",
+      "sha256": "f980de0298eacc38b6672c8df0f32cce6fd65b4ea6df1ef660d1a1874f613438"
+    },
+    {
+      "path": "/diagrams/editorial/it-investment-models-wide-dark.svg",
+      "sha256": "3bd6cfc8f42f77cd7c5c321bc342c9aea2b8d0df1217a9ec404c6652faaf14ce"
+    },
+    {
+      "path": "/diagrams/editorial/it-investment-models-wide-light.svg",
+      "sha256": "951b90fc0c4e99741bdddcbe55975582350fb8da0be8564675de1a2a4fdf4582"
+    },
+    {
+      "path": "/diagrams/editorial/operational-reform-analysis-narrow-dark.svg",
+      "sha256": "7faaca9b8b821cf6809c33cc8d441cf511729e95618882fd30f0e2b8ea06d312"
+    },
+    {
+      "path": "/diagrams/editorial/operational-reform-analysis-narrow-light.svg",
+      "sha256": "e8fd53110973204827cc7896df19011b16aeccac6b8667d0a029600c7b4bbdd5"
+    },
+    {
+      "path": "/diagrams/editorial/operational-reform-analysis-wide-dark.svg",
+      "sha256": "164ef2bf225e8e50854e955866505cb1b65aae4a1b3b3a435d5e672da21ba82c"
+    },
+    {
+      "path": "/diagrams/editorial/operational-reform-analysis-wide-light.svg",
+      "sha256": "351dd08b4089aad1778b024dbbce4ee5a8d3a96bda4b5112a254f1e65b9f0030"
+    },
+    {
+      "path": "/diagrams/editorial/operational-reform-delegation-narrow-dark.svg",
+      "sha256": "a33c0184ffa9dc3bfe6de968163450b6fef1a70fdc2016604dd7148a13b8c96f"
+    },
+    {
+      "path": "/diagrams/editorial/operational-reform-delegation-narrow-light.svg",
+      "sha256": "a4d61201138e11c301bc9924b458a74e3a2c689fcc1798b26cad87e470381f3b"
+    },
+    {
+      "path": "/diagrams/editorial/operational-reform-delegation-wide-dark.svg",
+      "sha256": "a2eaa72bdf9f38867a9f9f9d2e77f976fd06c238752b0d876a969db58fd8a931"
+    },
+    {
+      "path": "/diagrams/editorial/operational-reform-delegation-wide-light.svg",
+      "sha256": "b7e547a1963e09d02ede0d432f56af1661f132c2eee23eb010d6ff19cc478785"
+    },
+    {
+      "path": "/diagrams/editorial/operational-reform-evaluation-narrow-dark.svg",
+      "sha256": "39393615b4e7c567cf70cb7187ac3bb0184e9599e4a1945735b4d89983dd17d6"
+    },
+    {
+      "path": "/diagrams/editorial/operational-reform-evaluation-narrow-light.svg",
+      "sha256": "b779ea10ccf59e05362d96d8ec139d48594b44b19c2b8b3b52988a5a383ed37c"
+    },
+    {
+      "path": "/diagrams/editorial/operational-reform-evaluation-wide-dark.svg",
+      "sha256": "2f21cdd406fc658a2cf3df83d46a555514f45f4af11b7054592ddd2210591103"
+    },
+    {
+      "path": "/diagrams/editorial/operational-reform-evaluation-wide-light.svg",
+      "sha256": "b381d87139bc6564047d394fc230641d036a78604c8567297089c52614974a84"
+    },
+    {
+      "path": "/diagrams/editorial/operational-reform-knowledge-narrow-dark.svg",
+      "sha256": "e831c7e24bdac311269c0120150b46f32a6ed2b3b2f3ba57c17ade7d5feb8ebc"
+    },
+    {
+      "path": "/diagrams/editorial/operational-reform-knowledge-narrow-light.svg",
+      "sha256": "844624a39323dbe2a73cef05cc6660d2449845e4b608dc13313d07ae95fc6be1"
+    },
+    {
+      "path": "/diagrams/editorial/operational-reform-knowledge-wide-dark.svg",
+      "sha256": "6f566cb5af45741f06e5b12c7f23a579922a11d04082c40f6056dc2d999d89c4"
+    },
+    {
+      "path": "/diagrams/editorial/operational-reform-knowledge-wide-light.svg",
+      "sha256": "f6d27718cab5445c098ba60900292df9167828cff10133caead98f51097b3384"
+    },
+    {
+      "path": "/diagrams/editorial/operational-reform-redesign-narrow-dark.svg",
+      "sha256": "58c4a11e6c0a9869284667bdee3f8d1831409169bf210a1c28d90c504e31aad9"
+    },
+    {
+      "path": "/diagrams/editorial/operational-reform-redesign-narrow-light.svg",
+      "sha256": "3ab7d74c55533cff573b487271c45abd82825e20d1ff05a23e6a823dc0c0fb46"
+    },
+    {
+      "path": "/diagrams/editorial/operational-reform-redesign-wide-dark.svg",
+      "sha256": "49bd2e6dd01f4537a98eb3b653d138f3a6b9e6557e71e158ab8c28a22e776bd8"
+    },
+    {
+      "path": "/diagrams/editorial/operational-reform-redesign-wide-light.svg",
+      "sha256": "121dd65a789add182958467d756faefd579685410aa355b54669f4fc5b2291a5"
+    },
+    {
+      "path": "/diagrams/ai-design-essays/debt-capacity-narrow-dark.svg",
+      "sha256": "4adcf05a76e4f0fcd701bdf445e6782d1795cd936c7b1e7ae73a395d066badc6"
+    },
+    {
+      "path": "/diagrams/ai-design-essays/debt-capacity-narrow-light.svg",
+      "sha256": "e5ce90915720b6eec61142c2879c2885df55a0f6fbc661fd79f4d0ee8c4c81e3"
+    },
+    {
+      "path": "/diagrams/ai-design-essays/debt-capacity-wide-dark.svg",
+      "sha256": "a2df8f043207171df8e1c6dadbf990d4274087caea05fc0df3eff7cb49e8f988"
+    },
+    {
+      "path": "/diagrams/ai-design-essays/debt-capacity-wide-light.svg",
+      "sha256": "a2be68be693ca445287af298b15c613b0136e4a2d6771b5b503fb21f707be3c5"
+    },
+    {
+      "path": "/diagrams/ai-design-essays/debt-principal-narrow-dark.svg",
+      "sha256": "6c950a19bacce5a4d57d9ad036a4e82e213f13f934c585440556bfa17f3468d8"
+    },
+    {
+      "path": "/diagrams/ai-design-essays/debt-principal-narrow-light.svg",
+      "sha256": "ff10f158052cfabac111ef12e73fe9635541a11afd4cae38db0dd2b2827d548a"
+    },
+    {
+      "path": "/diagrams/ai-design-essays/debt-principal-wide-dark.svg",
+      "sha256": "e9b868bdb53fa0caab9e649c16053469900c83a96c06203b26682460d3a59515"
+    },
+    {
+      "path": "/diagrams/ai-design-essays/debt-principal-wide-light.svg",
+      "sha256": "74ca175f76cebc127cea98bba7fdac1c076e1783db6e9747bd8b3e305ed6bf59"
+    },
+    {
+      "path": "/diagrams/ai-design-essays/review-oracle-narrow-dark.svg",
+      "sha256": "0fc2ca71d91e638ee8cdacdd28d76fe243ac5aeb290302f51afcef2942fb0902"
+    },
+    {
+      "path": "/diagrams/ai-design-essays/review-oracle-narrow-light.svg",
+      "sha256": "aa8aee1309669d75fdf847e7ae73546136132718f4e7dfc79ef6e33e73287032"
+    },
+    {
+      "path": "/diagrams/ai-design-essays/review-oracle-wide-dark.svg",
+      "sha256": "af21773eeae15d6d0933b444f9f5ef323ee9759ea3c2c9abca405e9ef68c92cb"
+    },
+    {
+      "path": "/diagrams/ai-design-essays/review-oracle-wide-light.svg",
+      "sha256": "623033b8c90b1b0b47c7aad1ac8db066c348d1789572611b390754f4a79f1c61"
+    }
+  ],
+  "protectedFiles": {
+    "src/content/essays/rethink-work-before-ai.md": "1a83befeedb621feac7e428b9ac1191a59cafeba1094dc3478b3c333b9b1aa0c",
+    "src/content/essays/ai-investment-strategy.md": "23f8c72af7e027457a09caeb0cfb90b1ae249df613dca828df55cb2754f78ad6",
+    "src/content/essays/ai-investment-strategy/business-analysis.md": "e64bec3cfe5ea0beb8f8e60642c7388d99152cb77114ce739b543a6c4bda373f",
+    "src/content/essays/ai-investment-strategy/conclusion.md": "419d4b8c1f63da647e325ee15a667035168ca989d4173bb3479d10d9c6a0f130",
+    "src/content/essays/ai-investment-strategy/delegation-and-responsibility.md": "260cec392f5dc77b82cf28b026c4794d16a89fd2b0c2363fd995ce7db0d0b4d0",
+    "src/content/essays/ai-investment-strategy/fde-and-capabilities.md": "689b53eeaca3416815e2be049794f0f5818ca3427c36c771829264a0d80e18bf",
+    "src/content/essays/ai-investment-strategy/governance-and-risks.md": "4382fa8937e7bbdb7fa452e13490171cb40318051359738fe8dddbedf726f533",
+    "src/content/essays/ai-investment-strategy/investment-lifetime.md": "1d4f3fc0c12260896bdcc2f0dc8efdad4c892d1924d86d5f6c04359d31c37faf",
+    "src/content/essays/ai-investment-strategy/knowledge-and-context.md": "22f3e94314477a412c8853db4e5c02272579439775b6f26c5692d2c560d4b342",
+    "src/content/essays/ai-investment-strategy/learning-and-inheritance.md": "19fabaca50572c067cedc9ecd2436b27453e281eb530f3d4180c1afb1ba9f674",
+    "src/content/essays/ai-investment-strategy/organization-models.md": "ad3beadf6c764f0bfb946662c28a3a7b2afe2edcd397f328266c22a455ee9872",
+    "src/content/essays/ai-investment-strategy/references.md": "d8a96ba84ef886b340c7a2701454f1af36431fb0d070e157372840dc9a15bb28",
+    "src/content/essays/ai-investment-strategy/resource-allocation.md": "5eb3884315ebd3300855c6ead2fd1d7015cba766191353d5eca73cbd6cc9fab7",
+    "src/content/essays/ai-investment-strategy/to-be-and-requirements.md": "ed7e91b4c815cd6ef859a8f516fa6fda0016eebe0f230d64402d3f749fdad4d9",
+    "src/content/essays/ai-investment-strategy/validation-and-outcomes.md": "5e79f967830ad7a3bd40d969632c52f117240629d4b97de70a40fc82db6f7a3a",
+    "src/data/recent-growth.ts": "6cc137ffdae475b2d4822cfe741c9887773bc22e04ae76b576e8500c13e5d0d8"
+  },
+  "pendingRetirement": "essays/rethink-work-before-ai",
+  "publicationStatus": "draft-review-only",
+  "oldExplicitAnchors": [
+    "aiの進化によって投資すべき能力が変わる",
+    "ai技術の陳腐化と投資回収",
+    "fdeへの投資によって企業に何が残るのか",
+    "fdeを活用することとfdeに依存することは違う",
+    "it投資の判断チェック",
+    "it投資戦略との接続",
+    "tcoは作った後まで含める",
+    "to-be業務を要求と実現条件に分ける",
+    "システムへの投資と組織能力への投資",
+    "人材育成と評価制度を改革の実践へ結び付ける",
+    "人材育成を成立させる組織設計",
+    "人間aiシステムの役割を選び直す",
+    "依頼先ではなく改革の主体を変える",
+    "依頼先ではなく業務改革の習慣を変える",
+    "判断能力の属人化",
+    "参考資料と本稿の位置づけ",
+    "同じ会社でも業務分析は省略できない",
+    "委任する作業と残る責任を設計する",
+    "小さく試し結果から設計へ戻る",
+    "技術的専門性の不足",
+    "既存業務への固執",
+    "業務知識をaiと組織の両方で使える形にする",
+    "現業と横断的専門支援を組み合わせる",
+    "現業を理解する社員をストラテジストへ育成する",
+    "現業主体と横断的専門支援を両立する",
+    "現業主体にもあるリスクを抑える",
+    "現業主体の改革にも弱点がある",
+    "現業担当者から改革を構想するストラテジストへ",
+    "現業担当者の業務改革チェック",
+    "現状を目的に応じた見方で分析する",
+    "社内fdeを設置すれば解決するのか",
+    "精度利用業務成果を分けて評価する",
+    "自動化の前に残す仕事を選ぶ",
+    "要件定義書を得ることと要件定義能力を得ることは違う",
+    "部門単位の局所最適"
+  ],
+  "preservedHeadingAnchors": [
+    "第ⅰ部なぜ業務改革の習慣を変えるのか",
+    "技術の寿命と総コストから投資回収を考える",
+    "動く期間と維持する合理性がある期間を分ける",
+    "総コストは作った後まで含める",
+    "fdeへの投資と三つの内製化",
+    "内製化するものを三つに分ける",
+    "社内fdeでも越える必要がある業務知識の境界",
+    "企業固有の知識を再利用できる利点",
+    "第ⅱ部現業担当者はどう改革を構想するか",
+    "目的境界タスクから現状を理解する",
+    "不要な仕事を見直しto-beと要件を具体化する",
+    "人間aiシステムへ何を任せるか",
+    "業務知識とコンテキストを更新継承できる形にする",
+    "小さく検証し出力ではなく業務成果まで評価する",
+    "第ⅲ部企業は改革を継続する何へ投資するか",
+    "三つの組織モデルを判断能力が残る場所から比較する",
+    "現業の自律性と横断的専門支援統制を両立する",
+    "現業主体にもあるリスクを組織で抑える",
+    "育成評価知識継承を日常の改革へ結び付ける",
+    "システムと組織能力へ経営資源を配分する",
+    "支援者の配置も費用と残る能力で評価する",
+    "it投資と業務改革の判断チェック",
+    "目的と業務の見直し",
+    "実現方式と責任",
+    "費用成果継承",
+    "まとめ",
+    "ai時代に変えるべきは業務改革の習慣である",
+    "参考資料",
+    "ecrsで残す仕事を見極める",
+    "eliminate--まず消せないか",
+    "combine--まとめられないか",
+    "rearrange--業務の順序や責任を変えられないか",
+    "simplify--aiを使う前に単純化できないか",
+    "その後で何を自動化するかを考える",
+    "aiが向いている仕事既存ソフトウェアが向いている仕事",
+    "aiはdxの一部でしかない",
+    "it戦略とは技術を増やすことではなく選択すること",
+    "何でもai化しない"
+  ],
+  "addedAnchorAliases": [
+    {
+      "id": "第ⅱ部現業担当者はどう改革を構想するか",
+      "target": "## 第Ⅱ部：現業担当者が業務改革を構想する"
+    },
+    {
+      "id": "it投資と業務改革の判断チェック",
+      "target": "### システムと組織能力へ、経営資源を配分する"
+    },
+    {
+      "id": "目的と業務の見直し",
+      "target": "## 第Ⅱ部：現業担当者が業務改革を構想する"
+    },
+    {
+      "id": "実現方式と責任",
+      "target": "### 人間・AI・システムへ、何を任せるか"
+    },
+    {
+      "id": "費用成果継承",
+      "target": "### システムと組織能力へ、経営資源を配分する"
+    },
+    {
+      "id": "ai時代に変えるべきは業務改革の習慣である",
+      "target": "### 判断力を企業の資産として育てる"
+    },
+    {
+      "id": "ecrsで残す仕事を見極める",
+      "target": "#### 残す業務をECRSで見直す"
+    },
+    {
+      "id": "aiはdxの一部でしかない",
+      "target": "### 判断力を企業の資産として育てる"
+    },
+    {
+      "id": "it戦略とは技術を増やすことではなく選択すること",
+      "target": "### 判断力を企業の資産として育てる"
+    },
+    {
+      "id": "何でもai化しない",
+      "target": "#### 残す業務をECRSで見直す"
+    }
+  ],
+  "reviewDatePresentation": "Already-published historical essays keep their first publication date; the existing publication_status metadata prevents labelling that past date as a future publication plan.",
+  "textHashNormalization": "UTF-8 text, CRLF normalized to LF; compared to the immutable baseline Git objects. No other whitespace normalization.",
+  "additionalRestorations": [
+    {
+      "id": "essays/ai-roles-beyond-fde",
+      "file": "src/content/essays/ai-roles-beyond-fde.md",
+      "sourceCommit": "f9321e6e006ebfd0f5aac5d30273b48b8f2e3816",
+      "sourceSha256": "01fadf2ed6f2e427e35870327685f49b2798084d5b6248a3cecaa0ed30e33a28",
+      "draftSha256": "4e1ea0f461ab6a30e792d4a8144c69b91c4126dbb825819311571eea7f9a1380"
+    },
+    {
+      "id": "essays/ai-technical-debt-and-maintenance",
+      "file": "src/content/essays/ai-technical-debt-and-maintenance.md",
+      "sourceCommit": "c10403b8e5570620c57c8005f25e55de56edb978",
+      "sourceSha256": "5fd1a92d52be328d53e97cf5e59f8cfd6cf50374ef53feafce6b2184580fec2e",
+      "draftSha256": "30ee0dc2c34051e1fbd30116ae724c7bd79ebe80274f605b41d3294d96634db1"
+    },
+    {
+      "id": "essays/human-ai-collaborative-review",
+      "file": "src/content/essays/human-ai-collaborative-review.md",
+      "sourceCommit": "e35135ff4811fa7417eb9eab0794ef2b1080dc75",
+      "sourceSha256": "b39cd83780c338f262ee564160aec437c15eca046206c76aa11213522c49fb45",
+      "draftSha256": "24a268bf2d2a5f9e5509d7dea7868a1d26e78d888d172261c391f30ea9a08fb1"
+    }
+  ],
+  "editorialBaseline": "87b131d5b66a67ecc333debb587a296c736dcb4c",
+  "editorialChanges": [
+    {
+      "file": "src/content/essays/ai-capability-and-organization.md",
+      "beforeSha256": "5611f5bdac21d352640bd6e0e61251e3b6d3e1b9a08ad33f9071fca76fc5ab21",
+      "afterSha256": "430edac01ab3e0c30d32f683b05edcc7162248faec4c7aff8be6f2689d76798d",
+      "historicalInputSha256": [
+        "50354941e82037e40424d453b949d80d2c92b22aaaa591e788daa90f16adaaa8",
+        "5611f5bdac21d352640bd6e0e61251e3b6d3e1b9a08ad33f9071fca76fc5ab21",
+        "bdf37e182c10ec511119d2bee57e551f2c86c82e333694adcdbddb2a565d9e87",
+        "d520783f0146999ebe4ef7e3059d0e4fc627930997345fa5139bf44e0126d54a",
+        "e758b31e01bb75a12e84b51fc5000a7e6b4e06ace38ae962d9a21a3d6ba5f9fb",
+        "e840c98b0b2adba54cc8a04148f15182ab260faaecd4a27d3a103e1a80de549a",
+        "e9286f1324337c562b67738eca3e339242d33bd4549e09c0d300b6aab4b716c2"
+      ]
+    },
+    {
+      "file": "src/content/essays/ai-case-sharing-and-judgment.md",
+      "beforeSha256": "a1b7ddc5708934b04d7ab92b51d4a0b7f71665deae6e58250c8159ea1f5bebbe",
+      "afterSha256": "cc48d70f0224ce37d951267b836163779b883f32235b16bcb57f4df389cfc4b7",
+      "historicalInputSha256": [
+        "37e8ec326e7c0828e50c61707f117b454571fd0e56e8384dacba523c9dcfd5ba",
+        "3f50d63ec8925d22568d92bfb75d6504a020ecfa93b0c8d2850857b96e385066",
+        "83f436b37ee327e33cccb3e96072c9491320f4f6a1e369862950ec2a26f1d8ca",
+        "a1b7ddc5708934b04d7ab92b51d4a0b7f71665deae6e58250c8159ea1f5bebbe",
+        "ab8f938a11cd9f0a3e798ad1a599c0c50f1bc73f06ebadcbb3c5072f1f915106",
+        "b59dd6970b28e2436922e809a7809afce7ad1cc3c5169fa2a9111637116020f4",
+        "b66dd7b673f144bb64a2098ddecd118a9f5484a9d46bb8524ce49ff76d0af8e9"
+      ]
+    },
+    {
+      "file": "src/content/essays/ai-verification-cost-and-learning.md",
+      "beforeSha256": "51ecacaaaa78ce461f68ffdf8a7a3beb71905b91549a370e616428e0ec5a0858",
+      "afterSha256": "f954a4cdcd8abde31c8344bfe4453c8b7b0a53ef00849e4c216fe3ae00795743",
+      "historicalInputSha256": [
+        "490e58aba78fdbad7f26f6c2a2638b5d30fca84c7ca5015761cfb7adb20407a9",
+        "51ecacaaaa78ce461f68ffdf8a7a3beb71905b91549a370e616428e0ec5a0858",
+        "a3e2d1e7ac364ace9e64a43f17661707335b711bf9ce5243ad9c6b627474d005",
+        "a5838ad5f6732a0565d89d99b057f7c02814da363d76c0189861b82d2670bb77",
+        "ada95c9adfc2531f260636e96f4bba77cf83fcd49d6edf56e28fca7c33c91b9a",
+        "c5936e90a29f54a70a625fd019a8e514457269b6300a2b02e0f28beed4aa922d",
+        "eadf4e258a0b40ee02ab4083bf991dd279f55c72068b4cf006118a8b5729dbbb"
+      ]
+    },
+    {
+      "file": "src/content/essays/from-ai-efficiency-to-value.md",
+      "beforeSha256": "1c84f7bd66c5a9d8ba76fbc6bf5af4e286f2b039df0d381ed9e5d9c9e307d621",
+      "afterSha256": "2a73fa1b9a62e42a090397829920156f5acba6c254970ef4f49cb91145f0df60",
+      "historicalInputSha256": [
+        "01c072bf9b011c2af34f6e7dcbf834fa247a0519831bbb6c45b68232457f75c3",
+        "04d6f5323986ff82b7cd3e735c248eb44485300bc515061c0b61263ebceec5f2",
+        "1c84f7bd66c5a9d8ba76fbc6bf5af4e286f2b039df0d381ed9e5d9c9e307d621",
+        "22eaa5e49cddaf64dc3dab63a70a7bfd0bd3b970337638cdeb51ac21992710aa",
+        "9c2d6ff5823e8fbfbbc5d1054394497c3df68988811c4f36fe8c48e56fae5e41",
+        "b4ec6b86b46a795a73b80d13795cc7b6f15e4f7bc0ec7d9c33a33cb6f75ae6dc",
+        "be67dddf0c3a6780b3a07a2b0592fdbdc10798d08bea82aaa507ff57fa83ddc0",
+        "c26ea81550c48242de496c9992b88e96b8db289992985db3642fafd4a61ff2da",
+        "d481720cf2a11e3b2c1ec70482a61808af0508c7cba039cb28aa10f2ae9b1d3c",
+        "d4ffd244e7fb893cc4c9173db90b88deb10bed143a0e6967745463c21de24d58"
+      ]
+    },
+    {
+      "file": "src/content/essays/it-strategy-and-not-building.md",
+      "beforeSha256": "4480b419687057fe05af7446b67161dd80744a4e54e9dcbe8662e44842329521",
+      "afterSha256": "e1372b83759c5e63a8c42bc6e1b8330c8952cdf96b44a5f3c446c110a9229518",
+      "historicalInputSha256": [
+        "246ad8d530a2970e8f21e0b1cc522a6ab0feafebda7f482e4f1c43e65779c6a9",
+        "2db3a26a370288472d2d86048f3fd4d934b278ce70a251f8f4ad51cb81ae77de",
+        "4480b419687057fe05af7446b67161dd80744a4e54e9dcbe8662e44842329521",
+        "4be4a155ef58184f7ca0b15fe34029059a1067baa9652a3d47b9f215b86801a7",
+        "4ce1a518347e69890cc87f904b4398965a6cbc525c5fadb31760ec540fd1d7bf",
+        "5177d47c73d226ef316f3b3a41786e044d4e6ea7a3d96b1e40dc872afd6fd534",
+        "57ebff35c1936f37b6788950b8337e88a3d24a976a231d26f3371e2baa16e2f9",
+        "61ab374a0e5af575741405759a5041d74e8d21d45518cd72f78618325f32a688",
+        "6606b5fd818aa83d8dbdc0d1188a91cb90f0cfa5bcc06aa4df53bf7efe33b32d",
+        "677590711176fe4aaf92dda11dfd5191e55e493c44c9eb880cdce54eb33338f1",
+        "bc06e4715dd23789cca66e321be6f086518201ffbb686a2e945cdb6f2bd92602",
+        "cb55f80515310d3c015c08d84c40676937d97c6a9b652377bd61881f532f070f",
+        "dd3c99b5276305b9222d56a00612025245d47d105697a7d6e938d0495a4ec825"
+      ]
+    },
+    {
+      "file": "src/content/essays/legacy-change-and-retirement.md",
+      "beforeSha256": "9a86fccac5ba22170c4c4afba894e6aa7458cf2ea574eadf1ad477b6a17cb4f3",
+      "afterSha256": "2d01666e16c89075df650f05ca00328c1388c3fd2ae8b79d654d174092974364",
+      "historicalInputSha256": [
+        "1232900698610d54cb61e13d71dbd11c717a34487d0877729f90d92dee1f68aa",
+        "7913c93b125adc08db310db6b1070609f3ea1716c80fa146b811cbfa7955ec48",
+        "7a47289d723c6325c37ee1b6818e4ff020dde14a2effb784ff708bcc92e16387",
+        "92aedf38226adc901a0b6a2e32e8ad81faf2a3e107fa4e6b9bc3858f5d7261fe",
+        "92e51969944631bc0cc818854911211a16a4d3d9c6117586857ebe8c2c1f3762",
+        "9a048d2f237cc4b8654a64b06bd21a5eb9ed98118dc6026c468c30bfa2f764a3",
+        "9a86fccac5ba22170c4c4afba894e6aa7458cf2ea574eadf1ad477b6a17cb4f3",
+        "bf4b74b7362a174279053bdc7de63cb90be40fba8fa62e400763f1fdc7c98ccf",
+        "d26ce713440a4b960cd871cedb4fc5b645bb2dcdff4cca074ba9bf66ed587da5",
+        "dabb9dddc370748c91c51bb18c229fa34ed3b17df84a6001ef0842d6ceb9bbd8"
+      ]
+    },
+    {
+      "file": "src/data/table-captions.json",
+      "beforeSha256": "7dce5828392899a188c03e1746055497f318e87c95f99d4f121b4926cd212855",
+      "afterSha256": "98d3dbf8c891b572e79c17ce82c8765e582892beec4f3d00f03c4053b2193e60",
+      "historicalInputSha256": [
+        "7dce5828392899a188c03e1746055497f318e87c95f99d4f121b4926cd212855"
+      ]
+    },
+    {
+      "file": "src/lib/site.ts",
+      "beforeSha256": "6d1c89b501b6b57ae8458b543154a9011bbf20447d0bcdc2fd18847f1e621bcb",
+      "afterSha256": "cac0b726b306ffc68a56004ba50a632eb3b2ac27c9bb7eac0e9aba8d632d01a2",
+      "historicalInputSha256": [
+        "013f9e11fb61411ade23d65de29f4ebbf2ca406e3e204a8b2e4b4a0d782c176c",
+        "050f7fbd3d5d9b14097e8f3d4d23c5e1c20b18dda98916e49702abd567e3a334",
+        "08272558b0a7dc30735ccc982a84c4cb75ccbb4c1a3fecea432a32cea37eca26",
+        "0a6b8e7db8bd537dc121096daf2060b47347aa48b765bcafd3125a830b4eadc0",
+        "0f6cdfab12bf571039642a54515d0045ae1104cfeec6cf73e5297bc52139feac",
+        "11231e69138b6a3224ac022f926fe054aafb0ac25a3a268ec07e21898e8e0df3",
+        "112b6ec9c7caad0cd5ef4ca0e122b7e79a18bf33366df62165a70433ec533f2c",
+        "1248942d8e5141190d4a7b64994072e4a28b96f5362be20b4a78ed9f4f20d98b",
+        "16b08d7f2e8f762dc14d8a25771521dd6f2c74210e74de76aeb3f116031b7f23",
+        "17948efc4e654ee7601e59d91f5f9ac8c8effeaa09e1a385e995a2654eb78940",
+        "17fde2a2a16a4844a090268479eb66f8dd8240fa5e4439a2f38221a9051a4023",
+        "190753a72bc368ea3609e64cb66f9e82aaa592716ab2b60a00d8419a155da20e",
+        "1ab32d449f1238b55ff3395c7d5e0e30f79c92de37a021a2d15026b7fc2f6c97",
+        "1d901318366b7f685dd42d30cae876d45a56619f2bf7c37df153c37407cc1d6c",
+        "1dd455d34eddb7f9a91b504ed105bee0e199fa318427e8773e4f3dd47adb3d08",
+        "212b5e8c72a416728af683b39205b13e61f4f7a5e239c9483ee8a6e0cf05e294",
+        "21d0b8feb13e710534fc27c0d575ede647a8f2f83ff984d616ec76dceab54d94",
+        "228a99f70d0f710a8e156072e20e0b443aa4c3bcaae2ba3169edd1ea48883d1a",
+        "2a05712a6af085dcd452a6fb1a3a516aa328365a98b0bd1d1419ba847deeef70",
+        "2b47495c394709b71e328b5a7d1f49313f4afee88f3d32bb9894445402b6e018",
+        "2b570247cec2ff6063e7cc52cb77cf1c5f14d098fe20d4674137006e863bf2b0",
+        "3275825f110eb0674cdb40eb91155c815418d1d12c1979ff8f678b2fa14db42f",
+        "33625b6cd3c5d7869133f4aa55d6d99403f4eac6bd77b2de53eada9598dfe5ca",
+        "363356d785f39ffce6c0277278e2d29de02e04729765ea03f34133e9ccc35c73",
+        "3b11b5a7fb4a3cd0e50d3e7ec60e783f32b2d9b5d1feee0dbff9304b3715bedd",
+        "3b90bc6c48e3cf9fd0f26e17db83800b2f88bf5238a3775b70d05327cf7a0455",
+        "42ae0ba3672f0d31e1e09e9c074c45f901b6405f7c41051ee5a95a8dd4ca77fd",
+        "43b5e3de0ba38393510649e3a6e97164ef7c0f43e9fb54eb492684b0398f6b80",
+        "4b20bbf6be7003f2612e92079d93cf940d7823699d38997ef601db6a40d92747",
+        "4b6c73b374108effdba308b2bfa1b99d2c48b75dac05c743a077e057794d05e9",
+        "4f473816f0ce41012cc1b6b4d0891737aee9adeefb0a1361b832a8a02b100a74",
+        "50ca56bbd6b66ed16a36ddee139a4a49a403e9ea98ec5bc950bf76bc1fdbb368",
+        "54a72762a12c5ae684028040250d1e0316b168882c8a4f83ceff851ffc6079de",
+        "5b7eac688b18a3a38b3a10059a87893ceec994f5071fd902352162efbf01f0ae",
+        "5d1615524fb13607391bdd4570a7b1140e1fc0f840fb06a7781c4bf94cb86074",
+        "61b0e51a8fd224a513e8e17fba0b37897618fd342f79db19988a76fe0a954118",
+        "631393faadc849f23bd723eedb9e9e0b5f13a8fb82a5fbc44637abb8d36c5c2d",
+        "64a9ca6cfe73eece688165ba547d4dea0834cca082855ec168a72b13fc0accfb",
+        "68187dcc305496fb598115056eda7532188dc2ae6aeab42168d5e8c97c058fcd",
+        "6895ee4afc13272020c96f6efc1bfd9f8036b651f3d96c282adbf9891e4249a6",
+        "6af74afff9f7a2d28dc6ede6e896d17484b0efc27d1758460a41024bb45be370",
+        "6b961f1cf9f8ad82ed3ee9265ea8c2ad82c84eeaf83800df5a7579a55eb17dac",
+        "6ce248730e465220096ce97729f61bd792eedc1a0e1926587bb09e22d0201afd",
+        "6d1c89b501b6b57ae8458b543154a9011bbf20447d0bcdc2fd18847f1e621bcb",
+        "6fec9856d2f336d58e066440f7df9b078ffee7d504e606606830f908e4ced425",
+        "71b89ba631da7ccbcbf3772ca93ffc4a8286ac5eda039a66f81b85ffa07e9419",
+        "727b2b72557e59112299825411284e9c23a5c46cbbcf6fdf299ec60c673cdfb7",
+        "7329b828843b7a3f20132b8b00075e2f66bc5554d3b98a6cc0c1c08394f20cce",
+        "73303c7faad1c3d1c68c6a2ace496b0ad03af1279cd7b82de4f084ffb4b7a2ac",
+        "73711bc79cc33a111930ab7308b2d54448a0d5b6c403ddcf39b1971f9e79d7c5",
+        "7fb826400027e95a2889135c136814628ee8caffb7bb3abd8cb919e5d2a74309",
+        "7fbb437e2ef681a7637832fd4987679d89907cd82fe7544d09d02acef9fa0584",
+        "8083b13d4e836c60731dc3bb74683d210c4f11c75d81ecd715bc5709704154d9",
+        "86bc2de77de88d85e8d5ee540748c16fdddce8521c6caf1efb4232f9de9e163a",
+        "88f94cecfc5f45a0c21ee6be1f00eb61d2a652b674676fd50fda0be361969e26",
+        "8abba0c0e6ddee7cf8b4dff1db37c0e0f8e2d92fcf3605debf6e335f10eb7a9e",
+        "8dbdf57d10448b7f0dbe020a8b5f1bd39596884b2673ce72df35b497aab41d8c",
+        "90bbec189a66eec49e13b42dc80df320b09542f495638818067cd6421d0575d6",
+        "930691b73ee50d883efadd32c5619ab82bcbd164edf9944aa15a84057a4e17bc",
+        "938f3176bb84a3e7724532151cb88bc08a1ecb79dda417d6312cd4c6067fbcc4",
+        "956bb3f04bba33bf02827c7d4efc1271bab52762da5fdc41cff63a59f21f8578",
+        "957e6a72510abbafef7d342b4ff55befdff139f6064cd7db64d93c04c62a219d",
+        "96674bd20a128b1453381c2fe638129eb31d2f47fc07b93efa6ccca2afd422eb",
+        "983e4f7a5a332e249fe1871a7c177822a5d12491b4f99a5c0116ecf449954ccc",
+        "985d2741c6afcdb7818cfd980a63ecbb7efcc2fc259264bdb8ae2d53e74d1667",
+        "98f4acbf1155b47a4778fde5e5482ddc6045f7b3d813c5055f0b2fb7168552bc",
+        "9ab7f5f7e5162d274e6f1f6d894d2e3d227d9d9a21c9621ee09efcf0584b555a",
+        "9b8ba965a15900437fcebc040ca27e23278afcb4f8670a7b76b98e8b90b7154a",
+        "9c430379db4d20b244f916a256890720ce6999408c54ca68fa7ad161f8005d70",
+        "9d50a3f36ca7648ed55f4b2850dd0e6d27f18f2cb9a7497f608e9c767c317808",
+        "9f8c3895dc4ad957289d825876bdd07b53159dc6522823826f1894e6dc4ac571",
+        "a6954ed6ebd466c8b2fb3f0f050a40655fc6fd31eda7a27eb5020cf2a7b6de44",
+        "abb53c12542f1fcb6a357b42619f2b2a461c88472814cce57efec41b05a75d2d",
+        "abb8dabec3455973fbfe5179ce4161575dd0608f170ae9e25a1288ec77934639",
+        "ae2f293f3ec0d41044a72f504f62b34d6dcefad47c3e75da54ebdc952947a218",
+        "aeb5cedaf2037f10370ab3b4d0ec8a6fd7d91e47e6ab40855810d1da8a2056ee",
+        "b15e51cd38f5c03f01b64fff5dc5f0fa42a7cf472aa4ef404b43434f8d020dee",
+        "b1673c1f517e695a1d39037334a0099cd79c8c5db44d08b6a550fdb036bd1163",
+        "b4c157c4b550c39c7ec6dae8b9c04b10f124f7c96592e77789cd2655a7233465",
+        "b87b66c95e99bc7e9c810f8a0da999edbed656a4a6b8f0ea730e7d518f6a4b05",
+        "b8b3c160a34857fe072c81d1280ac6410e3b06776aad8a66b8aed9c92e886daf",
+        "ba5c1f94d8395812a9ebaa056da6f988c10859e65f16077ad0ec7b39a9deee2e",
+        "bafefc1446b11e57110bb921d2a40c66cfe347cfc1b77213ac023d12939e73a5",
+        "c3d4300d7b6298b5c876b61f4baedc580515641405b21c280748dcc8f4202e8d",
+        "c64c10ae2fe0b7ff49088c94c720eea523f1832799b3f9e87f1138b96e16d21e",
+        "c7643682135af177c74f99bde74eea19e2ca131727203b75733800a547bea0df",
+        "ca4f858214835852117cf0000fe26ba7de156e1a56c67e1e657edf1690294946",
+        "ca8945c58a6018ad6e69cfca6b8f16bfca0acd2f7b52ea06b6c5cb560089c838",
+        "cb1fc2404b1143db57cb58e977a5f03fe6ac438288ed87b5fe51e7533ccd9421",
+        "cc71045343136a076159d0402105efe41efdd8c00a63f8c013a2bd823c8534aa",
+        "cd7b6e24de546ba21b7ffae36eb73fc2002396532523cdffc85e7fbe8c33d4df",
+        "cfccf1bb31d73c149cc46d55ff935945093c9798e743f91c392c73dbd14ccf13",
+        "d3e8b9991792d8b4327ed6500c7beb68e13cfae70ba1bfdfba1143739345ea25",
+        "d58c096319c4310f9426f153929cd01fa3beee7b340fc110f2a1869da3075688",
+        "d8773642aab20641c60d5fd151a82b47dea89552c53eeaa06b56d7f862d53221",
+        "dc060f166a25faaf068457b539095577e963932c69bd3fad7d2b85dfba7ebd37",
+        "dc484e2eb3586819c7cc0ec152316fcb94213d8cb5fbaed0aee699ca1fabbe06",
+        "dd883878b33da7b607fd33e854658dc86efe788909cbde62923cac39991494a0",
+        "e46bd843e8e614e6fa5a011ca46e94356f674e9b22ec0715163eeece9f93c6dc",
+        "e4cbcf53d3e3bc2a845bdecea6a595dcf3e63d215d84ec351c096411dd87d4b1",
+        "e5492de6fea39b40bb64c29bf4e9b3bf6ae4d9d2be73b5c8248c91184e5bfa5b",
+        "e7e7e2446434246fa43ccfc505dc2bd26d43f0757cddcbc7f3022af0f2e2d30a",
+        "e89643e28440014e0e83cae25c651b7976426f4c45157ae192a8423797aad09a",
+        "ed493fead5854e622283a569b1c6bc0104c6f4529b030e61f3191b44d35f4283",
+        "ed4df2d853e6083ff070187d49e9705b2fe210b8ce4af67e9c31c05f0afd28cd",
+        "ee53a976d24aac77bf7f9c63e709f26cea7157ccf661ffd244bc180e9d404d10",
+        "f345fa16aec9cf47ee24d25750126054d962e153b4e2e38cd43ac48d946797ca",
+        "f44ed00f99958895d4ab1cdc4640a246d8174271d3b9d061207ea148d314ca1b",
+        "f4f3c9f6487d309571ace81d6a002363f6293c7162b0d09ec33f0220f95ce1e6",
+        "f87e20ca25a112f2d42c90d8535c8116d25bd37be89317885a999c8441de124a",
+        "fde99163513c0653ad50edd53269dc70f800dabf82ed0a77a18a60357e66e655",
+        "ff0d35854962794b4c39bda11a137d4f7c73083e2fc3182450d3b110278afa13"
+      ]
+    },
+    {
+      "file": "src/content/foundations/ai-business-design/evaluating-business-efficiency.md",
+      "beforeSha256": "9d5dcb99b8f21f1b81fccad151bf8eba145e8cd6dd6fe34731c25280fabf61d3",
+      "afterSha256": "277fe0867388dbe0cbcb51cc001c5245e68bce9d0b3a7270f8fc629d60b27958",
+      "historicalInputSha256": [
+        "07a08083454de3f0a30c4b0fec5259d41064c05b8f4b6795469c6831aef1ac39",
+        "0e4e5c5878f0fd79543402bd29092a530273d10126ef4ec38bdb4a6391ec8fdd",
+        "24e5cc84bf87a3b3b7bce4687754405e9bf51ee8dc8da0226cacde5c945eefe1",
+        "30228fb264131f197afc658ffa00a35bf7ef9a9cf226e2b2c3d5aaee8546ccd7",
+        "3616bc8d7d8124080520dec71b8caae617d6e57fa3ac6e7f996134b439516bb6",
+        "49928f89095008d4321dafa4f132625fac942cbec1c7b18fc0a742a69b8194c4",
+        "5be0d50e14fce6c2ed21e424d59d29d820557a9f06e4f846b9dab96d8fa136b4",
+        "645f9759b9fe74863dddb2773ec8c24d91bb4757efe0eafa6c9c052e80fe8e59",
+        "876764f8ed50995774c45bbee51a2bcb6bab2f98819890d39f1f443b4f6f28f8",
+        "9766f6ae7815515b01c21e92de0b8ccfd7bd582b57ea09d7ede9b7034cf79bd1",
+        "9d5dcb99b8f21f1b81fccad151bf8eba145e8cd6dd6fe34731c25280fabf61d3",
+        "b2a87f5f728a8f7c6000eceea9384856bbdde7983beccb67c43cf76ff85ee016",
+        "ba4bb88a2ff66fff13db405b7f5bab81eef3eb8a970e7baf80e461b2e525d31f",
+        "c7aae8bf90b0d9761b1da651d90ef892f8d817abe048cdd6c2fe19efc82a4fd4",
+        "d661b48de86bc653dfe1c47748398460ee379ea5f4a28dfbfab88337dd49ff20",
+        "e330a8f648f54148c36922eaa3a37e09c7e03256d6a50667dbd51c2c1aa70017"
+      ]
+    }
+  ],
+  "pendingRetirements": [
+    "essays/rethink-work-before-ai",
+    "essays/ai-investment-strategy",
+    "essays/trust-in-ai-generated-content"
+  ],
+  "release": {
+    "reviewedCommit": "c4cff90b43126049feb400901dbd3ab286d5fad6",
+    "date": "2026-12-14",
+    "authorization": "裕太朗の明示指示「本番公開せよ」。セリーヌの制作物レビュー記録は未確認。",
+    "entries": [
+      {
+        "file": "src/content/essays/ai-investment-and-organizational-judgment.md",
+        "beforeSha256": "d250deb8c62d787a134cf3af2382731653d411d99b0c87a99c3fecb8ce1ff417",
+        "afterSha256": "88f596cce2850c828a480f63350113730477cf4c086eb9d52a3ac2260746277e",
+        "bodySha256": "d65a0f3654772a848e15f5bdc54120fea705e1e7fda7033541ffbcfb5958b034"
+      },
+      {
+        "file": "src/content/essays/ai-roles-beyond-fde.md",
+        "beforeSha256": "4e1ea0f461ab6a30e792d4a8144c69b91c4126dbb825819311571eea7f9a1380",
+        "afterSha256": "254a886e72fef026aa1dee9fa0f3026d9d39dd1b03e6be8795cd36b51069b9e9",
+        "bodySha256": "25fb32d9b41f8bf16bb7c5abd85a5101e99ab34ea077ab3c18c21bfac47c4785"
+      },
+      {
+        "file": "src/content/essays/ai-technical-debt-and-maintenance.md",
+        "beforeSha256": "30ee0dc2c34051e1fbd30116ae724c7bd79ebe80274f605b41d3294d96634db1",
+        "afterSha256": "dfc4089dd3f0527699c884851f3ef45fb186bc47d615b2fa43f4406c00acbd43",
+        "bodySha256": "7c21bc9386bb7d78a1bf2b5ea1b3ab711b87f3fd6ccd0dc69ea92a729aa6b764"
+      },
+      {
+        "file": "src/content/essays/human-ai-collaborative-review.md",
+        "beforeSha256": "24a268bf2d2a5f9e5509d7dea7868a1d26e78d888d172261c391f30ea9a08fb1",
+        "afterSha256": "6e25dd9f0e1f0a4eec077047fd8e6eced03a932f959e16f3c190afb7d9b83caf",
+        "bodySha256": "1260434460efe1c1d568e73d1dacf9eeb0d5b7456e61975441f378e27090ef60"
+      }
+    ],
+    "supportingChanges": [
+      {
+        "file": "src/data/recent-growth.ts",
+        "beforeSha256": "6cc137ffdae475b2d4822cfe741c9887773bc22e04ae76b576e8500c13e5d0d8",
+        "afterSha256": "94d11ce19fd413789a2f96978add9d2622a5139131cb150a2c07dfd2600d398b",
+        "historicalInputSha256": [
+          "00adba23ceeaa5083f40b75ff1832f54e2f6f04420a1f22d66389bddf4df7937",
+          "032939e5ee93cd022b170a4a38090329b4b771bdd86f378d74ae54b272cd2549",
+          "0422a80f373c862895465f34c063c364c0b4b2349f4d2969b182cf5fda5f61fe",
+          "06a411686b9d5983165358a42f33b7465ce86173d2752a0c2d4dc962219016b2",
+          "0787081856cc0732f2bb636b996e0a55a80758a7018586453aad8d858eb12681",
+          "083bae747c9c5c8bbb94cf929c48e461836520f7d4758bf0aefe821f4b4c3a27",
+          "08797c3f17f1e0b6cf3068d571b7b9a4647f67581e11d85dd701b1e2522c44d6",
+          "09c7e8f9ad1baf2260960f058d0a143106eb0f874246ae746d2f1a3f1e35a628",
+          "0b5b98d129a7536eb603509961ed8a9084dff6dfc0f3c7a85ab680b0e01013fe",
+          "0c67b760864e08bb9833ee96debfd271ccd17dc49c2cd836e1686cf2f1a92a25",
+          "0cb14dd4c12f6366f5008f1023f1020061ff3cd84d195f70641866a5a02252a3",
+          "0e8d355ffa8c7e8d3e9f921dffafcd55a1f7c4a961eeab775da9f6490a3f1fa1",
+          "10170964d598c956b6090386c286a034df47bcd71ba1530690d55ec38118d6e4",
+          "131794f3d22391287d44d688067bdf23b94efbeefa225dd2fe353d362292be0d",
+          "1387e5c1cb525bb9009fa6e00d576c461bef031c515aeb9967b5895b654bfa21",
+          "19a7461a2af5e4095589943111357c564c3dba07017fcded67095119bf3a4bff",
+          "1c16532b3fd703a7a903c9710efa5cbdf91db43b5eb84617e0bd6bab4487b14d",
+          "231309ca15b60f25456d821fa39528ae355a0ef9bad719d3b4b7aab9b6803c48",
+          "25a71bc659326921dca19fbe9c2862538f47f6f71e6e94fcdb5820ab9c840e64",
+          "28150ce7bc386d19584fc465ab529161cce9eda1f8f08148e9e6d8c296540365",
+          "2a4cd67db97174a14d4184e991c33b661b022bbf4a83419320abc36d3e9803c1",
+          "2b5864f903aefadcc9ca31f766a69b35ec716a285b7ef91873ff09f6a36453f9",
+          "2c0c8c6f1c0551e2c8ea42151b0b6fa9bb9ae2ddfc43c2e1c7c02140a48570d7",
+          "2e1e7db4b257fda4d7dc17e80f427a0f5a6289edac3ee48dd0173599d6f7b875",
+          "2e3320c1dee49aa9fa8e8bed8a9a3f4dacdb4e7527c063f16a510add95be3499",
+          "30495e861ff2023f1b9dd10fd02755465962a3b351ff977836f637bb2fb847bc",
+          "318da6168eb50d69241d66be70211cb762cccb00ab9ad23d709f566d63a3fa1a",
+          "31d5e0abd790c6defc7015819aa5e1d50359cd965c116554fcf7fd903ca94b10",
+          "31ffba05ea5ab46bcbab9b75e40c316536c8c25b1df562a1db8b17223314f114",
+          "32904d1d69bdd3b75da0f581c611a3ce7e84eebd188184502e3373881326b236",
+          "33a3516b0e4848d8dcb642be84e71531ee47ed3905afb6a587c7446727c5088a",
+          "357c3a66f575d8a7230957e5619f5c9107445b2796fff8406fbf138cc0c5237b",
+          "36aa109e3c7a44a96a3308665764160f46fbfe8ebda544fa92ea78a871032090",
+          "36fe3de0193e8e86ca6e396377d82fb387ea6389d630c1ca2b6a3f9d3b1b2507",
+          "3768348dc592fad3fa95a577b72f3d3c60dcea09f303d71933e974b808b6a834",
+          "3784d73639515abb9a5c9cc5eab5ae06aab34749be45ba13841f566320a053f9",
+          "37925cc587310b9dd7a33dd55846946e3f6f76db12cc33001a12cba913979a36",
+          "3eacc81b755b40bfefac9bb60cb564f03a1602ecfde9208b524444df6697645b",
+          "421b0f358c9d91181b4515c825f87c8453623fd493acd86d0c9d99e5695cea7c",
+          "431b3e262b86cca8e0da25f0cac765d19c47a06e68b7421d7ae706a783326bd3",
+          "451f506eb462910030bd7f186aac18d36109b2c636669e3a74f2bcbdc7e20794",
+          "459207af8b2f768e2ae9ecc1d142a9c3e52e3443d2059b83824e47f38451a315",
+          "459df58c7d13103ec1161d79cbc803b176f0f3fa530e3ed371b34a9e16a29634",
+          "467d9574e996de6fb57bbbcc0bcb2cf1bab11c572c9bcce213d5797905accd81",
+          "471daec360ca5c33673ecab1be5bf29e85ef2ac3886a8035209942b3f8f84e01",
+          "493fef834e8262e59d6a05ed821ac6a7347a096ffdf6c60086b320877de43fad",
+          "4b4d0996ddcb1143f4163a58280f89311437d13980464d0e93befe58a87aac16",
+          "4bcfcb6e836d84a401f6c1644731583adc924fa6484c7a769cca4f2c4bfa4618",
+          "4c63f232414481493b889c9d1961c40ee2058beb140c1e899a92cb11d3e8d201",
+          "4dc8b97d8e10b0244dc56ec649392016d4d1b6cac8c10166c2e373baf41e3db5",
+          "4dcfb4e9afe769dbbe17947b55412a244ba1a59f06c60e3ecaa9385c2943cfe7",
+          "508d3f1ff0be8ed11fd547db573c9fa8b101e24c99bc615166c8977c17095c66",
+          "518b5c0829e920865d76d14cf42f95edad4b94513dcfde7dc64c2c4d822e2760",
+          "53baf2b364217e088540132781eb36ca1f342628ec475bdb4b851b928fd6a4ff",
+          "571d328eee000bc8c8b7a42a5da7cae8c4a464d304ccbe0bb5c6bd9eb0abe874",
+          "5b7ae206cdce77f547113b6cb26f65d16b1b2decbce5f289e2ad92ea052df7b2",
+          "5f5e0b66eaba088ffa97f541c00c6fd46c2419d350363d7f2c978a5162b0f351",
+          "619b57e9724a243aef608962477544fb8418a29e4274267a932ce4be43110972",
+          "61ae5bdf7556eb70214b7b5bb00a6873b59c07ab385271e61ca6a05e17bae20f",
+          "640ccd31d1a0beacd46c3fe651ba003c4e82ff0eded8bc60eca5bec80b26cd0d",
+          "66077ca7a9834a5f988f0381846068cf816a9d7749dc60c18090f6fb7c37ba4e",
+          "685aae324dc80907f90a2abff685abff823ec6e50450424ff8237ed5c39debec",
+          "6934b52943b87f0f15e8974a4c32e573ccc6c4b44f88a19287946c67d9671c9e",
+          "69559fd16c1c37ab8dd378c9e2afc08fd1d9f63caf435c90dcbbc6ba6689ec9f",
+          "6ae1fc5c8fd483e0b668963d2c9726524e0366f1118dda440c67723568b909c8",
+          "6cc137ffdae475b2d4822cfe741c9887773bc22e04ae76b576e8500c13e5d0d8",
+          "6cfb7a6ec55a93ac2f0e0d6d301f4e760b3c37db70fac68bb9e0f8136d90be97",
+          "75165dcf28f6c23e7893af402e7038e85b38a8bce243c26ed2152bd01cb19a62",
+          "772b77b3c26372adf038855960e086354552e9e3fa8006421d5b4738a75bbec6",
+          "78342661264dbbd14fb2cc3e59aa84c79dce70216bbadadac73e58b6d012c2ef",
+          "7b5a284fe745450aa79a958bd71d46c3e83414a5c2c80877c4d965950de2eae3",
+          "7d839b0cc7806fedb34f8ca7a04702ecf8c87010f1c1ade78246151b675f4b8f",
+          "7ecbb85c3466679d7dfa36fcb94d5b60e022907a27c1712c97aad07b488828c3",
+          "7f3d6ab05c4ac465a4bdc074c1b1bdb6d36be9b3ea7a75078dae4854f6dfd5a3",
+          "801fa01b7b12f3b3d7025012553ebfa779d3b01901025b8825d562e78cebe126",
+          "80af7ef44c3c30d4e770496cda2512b21cde6ebd23704fa251dd993575752552",
+          "84dc100b883d34ca2125e8510f2832dbeadcf3cab651013b1a7b1871eecd86b3",
+          "860f3b8a81d7116dc0360e79e54f22b5f9316c1af633c9ee5329fa7e3e4e9521",
+          "863f45646aeb82f17630c3e4c8061db4b7cb7de0b86c7877653653245ac00432",
+          "86eb00dbdae8cc40144782bae3e44e05899ea1b2d4da71a8c559b1fa072bf287",
+          "879c16cc4bfe8cf213e4ea45b011bd1c753a8e2bb468e0d907560a8b2b9db655",
+          "88099bffef0e6108c58909493b9f458f735882ad756c4dca21fd4c17d16edf9c",
+          "8abe29cae496040bfaa5dbca9437ea8a846d184547c58437dfa64e7519536896",
+          "90b55fc649d2992f98ce77283a03e9795e1bc62dc8dae9a250d5d687ce873644",
+          "95133f2952277f8ea4e6b46799d4382c483a20c1cd3c1caf4e432183e743bc36",
+          "9517087b031a0642391e50290d468ff5d855a1cc1aa453b7a72ef0a0e5c2c851",
+          "986d9d79e809f8343ec906e7d394878a7fde055a4e5b111cc90afca5da0c2445",
+          "9919d0bef8d8bdf17a4e8b8799ef3ce89abd013ce4f90425e471414019ca66ce",
+          "998f04be96b04b1f1d54e43929982f8f9474939dfa0a336537a42d984ee1fc79",
+          "9c2809404497b2d4c230d6aa5ee11a2921766c8d0bd4496f4384dcd503293659",
+          "9ec5c28125940e88d9d5e5b35d6dede1291592321b1cf9c82c0492e7f2b07ce3",
+          "9edefdd8f69df39cea1a1d04a5fa652ea3ad714a5f225e8dd8a1f29a202f9294",
+          "a1896ff90335ef1fe6ffb91cd9a11aa99a169d9dd6ddf702845df3511dae016f",
+          "a50640b7f522b7e5b16aae9eb4d4c63837723b406a874f6bb0f9b7a0a0f1402c",
+          "a621d631e8bd0a4b17911ae317ac1a8b9faa92ae0af65c582e12397269bb42d3",
+          "a704339312044c56617926dac0be1b2ad3346c335ea0d3cffab4be6a440e8349",
+          "a7308c7a2c4dda7168869f1e706e2271ad6ed79130c2bf00d5bac59bb8b92d9b",
+          "a99252d3ab09ff1a88dee31d9815384781fa71d64c76d07c75ba1dd8722c9e66",
+          "a9e21737e305c180513ee88b6ef1ae1b41e2482a752e0564cf44a68160318630",
+          "aaa94ea99aaf014ac72711ff8c7453f3581843aecdb4d4e37fa4fc00db41515e",
+          "aad3fdb14c6e21d29a2047fdd39eaedb41a2a8fb0a490a46f75d75bda9dca728",
+          "aadee314ceaadbdda4021cfe0b52b97bc5aa337d1a7171d1708915abcf8b901d",
+          "abb0d08e5462655001145572b754e56509857da2cc9dfe70123ce10c3bb20e64",
+          "abd3da2b156f29bbb26f05dd60027d90f711f863818345d35a7f9ad94528fcce",
+          "ad7b2fa85130bfab3ab2e7f0696777922d4bc3ff1760e30c576192b4972b1699",
+          "ad8c4c701793ceeda9e0d0d5e498801183b0b3aaa2408626d33b6e5820677ad3",
+          "ae6c35abf39f7108824d5961b448aa207046460356f8a07d840e46a21bed0a4d",
+          "b168e65280a43d2cecb97518167e82dc6596d932a917c8bdcb0b0eb9c214206c",
+          "b2c0f5c2e5c4c604d4c1a279149496d488aa036d80d46e7dafb55338fb8782a3",
+          "b3e75c1cdd222a1b8b4628b39ff3d905f71c0b6b4ebfcda6174b8a618daab603",
+          "b65ba808192ab3a28ff7e061c32d33a77a4180efb7e5ac96ee9946f08ae4ecaf",
+          "b724944070a41b66b82d78b7c6e23988acf2dcd4e3c7b191a2f7d778b8c850d2",
+          "b76fcd3c6b1325aa7765bcea16401a67116786ad95eaa5325ad36d41192cdc7d",
+          "b8368f0012772dc363af546dd70fd6ddb2186e202ab9f508b5ca8d5d6b0d7a7d",
+          "b90d92b7ed89ae7704edc815b97d09849374f1e5c32c6752b97652037ee6d715",
+          "bae41a10a5e145ac7be0f5ca556ea6c661e270ad84ae6b020e61e9d0d5e4cf82",
+          "bc469377e21014f09e645bb96fd901f134d6e2595ccf4421e5b1445b535c9867",
+          "bd8582981b0b4de768d1447d15bb050ac8b0363eadf5588c2f3c759d84b3a163",
+          "bec83a5a44d9a2ba2992eaaea5197dba94fcef22ceff3420decf759aff71c6ac",
+          "c035205e4209106cf3b78f748f93355f77ea35ab8b2d7d6e65fac40447350bcc",
+          "c0be3c866c85810056c5c5eb670f2071ce0e0ea65eca8d47396a584e2f652cdd",
+          "c169ad1203862177a03295ed9ef21f3fe064b8f40454b65aae30eb9b5f7a81dc",
+          "c355c2cdc9c03ce81cc804574b3abbcf30f46218cf9adab74e6101a27bce61b3",
+          "c64a1f9b0a19b55b42ab646f50c595b593a92c0bfa1df8dea02ea8022baa0b66",
+          "c6c6a0aabee65d675fa686edd6990b550017a7bcfc9a3034fd7c87e7e534f032",
+          "c75579596d5019db0b240595f2b331f1d0755d05e88e5c746a6455362df81157",
+          "c77a814d2693106929e4b1082359f1dafa5b9a5178045b1e22ccabb03b04dd6a",
+          "c889a9e9d27d93f7bcff48701acbfc317da312a4cce4a2fc747f53a12aa22435",
+          "c9513d32e5ac6476d97b0a1fd769b5e2d99ea13c395dccaf8a169b11cb440d73",
+          "c9982a7bf22d9bc5a0351b5171be75d78250fedc053b580f4f9c49bf75570e8c",
+          "ca4e8bcc5a7de103f25bfa757a553480168a7c24ba12486c8a5083da6681858e",
+          "ca8dfb1c3fdd6b826c2a5163159870480dacc5513f06e33cf8cbd632eb7e706e",
+          "cc0f62b920b97d49256ba42b1a1743612dcaa0dad45d142f154154faca30e639",
+          "ccfef122d56fca872d72c058f61e4a42eec0b463bfb3eb7e3fe0ae17154be834",
+          "cdf9250eff63d11f297dff6a56bb452936edbf546a2b5cdd876a02e456f06dea",
+          "ce4872661c9582a70e55d038b1d2bab19dd1f30ccd420ca1116204ac8a393bf8",
+          "cf96dd6076d6d120d1e2b8eef35a64003d5ebc47928f3e92106cad201d8c819b",
+          "d26be100c40b5fcc9f2a395d39fd8bab8ee4298d392d22034483b81ebd7aa669",
+          "d2de60f3e881f4db4dc5107bcddefe136740bfd8a3f3a94ec558f8aa7b37d56d",
+          "daf54438cc2c8b3cb1fe6a144adee487111bea0e3ddf1b976c7bd8a0ed76acb9",
+          "df792a2c70d80210812d14bb08f7820fb06767438426ad9a22b6ac63db625968",
+          "e06be915c953721c9c0153076f15cf9e9402e12be4bf38f42197d125ffc1d31b",
+          "e3684e30d627d6e3391b86109108842047cc57289742158522b5fb4819506eeb",
+          "e466f80eac0f7949bae05dd307905bd08dc2012c3bee16f98d98b1d85951417b",
+          "e5b0f8061a607a354396ef88cc9b71e4a65102d0c05233c63dcd0d261a0716e5",
+          "e90b09dd3ee2f1b15e079aed59f949d1631e1caa36e45ff2b97c3e0b3d2336a6",
+          "e941470c81c5397b74086e44f23994af49ba352a114f897dc4b7352bee76981d",
+          "e970bcbdf6469ce05e017139d28c31609710f72f84d816e74097d9f3df8e53c3",
+          "ea8d9aa85699b57e8341454afcaca046d48de9333017b32b9d1fe15e80133c44",
+          "eb7dffbd6358c28b7a72f342c5b7df7618dc284fddd686f30182ed1bf0542e7f",
+          "ec417fce2fa152ecd196379dffcd2573acd6fe1cbcf677f42fd87490a5dd4140",
+          "ed4fac4fe59dbedacecd8ff7d530c673fcf58c95eda84ec54b906457ef9bc7f6",
+          "eeb4cf4fbab7b79989133dbd5a5a7763d34f8d710b058e44aced4b63f1ad59b5",
+          "f0e6bc6761bd9c67db03d809fab55f134723057b7c3897eae06a77a91e490225",
+          "f1ff6e31c148f4ed9806618e540e1018fff3576e942e10cc992df1ed64dd0c62",
+          "f3a9921412ceb4c611fe02bd44b1bbe95b8d25d48e03c62fa42e3bfc43e5238c",
+          "f4535de2617af9fc159b153a5ef992642c9f1a88251021685befdfa4d3661b3c",
+          "f480af84f8fbd6db5608b071bb87049afcb40537bd89ba70fe8c040a92ddee03",
+          "f5b3751527933a4e0e9f89f436e853599c1381f5ca85897f69b0aafa0d412f17",
+          "f6aa49a93e0e2089563688c29b075a7267b14d7693605f19bd3a6ea9eb412e30",
+          "ff256f5c9b2ee0e9a7748251d0410ad1f091aaf000260fb86ae1a9065329eb3b",
+          "ffae2b5bf9aa535a57b918f75d3a4e5b3a0aa5a6c5bc984248b4c3644ff88129",
+          "ffcd7acd7c912f10377b1195fd158685d407a0ba1b9697b6c1cdbc1a7603d29b"
+        ]
+      },
+      {
+        "file": "src/data/compatibility-urls.mjs",
+        "beforeSha256": "4ac3b00ef031fac2c2d3c96f64142eed627c76f201721bb142e9d6741b1a91fd",
+        "afterSha256": "f284a2a65f734a0f1a864808be4ab8b45f5dff92d7d6566725c2fd51ab114e37",
+        "historicalInputSha256": [
+          "09ead904e3665e30b8b470333a7449b30c15262d484df2794103e5b42b73fa0f",
+          "31f3c7a319f89f92771e431ab46b509d6eb3e8015697a41eb88cd675d5340ce5",
+          "4ac3b00ef031fac2c2d3c96f64142eed627c76f201721bb142e9d6741b1a91fd",
+          "4b975f57bab332dcc7da940ae8c4cc69db40ea00fea312ce639bba6056c7c535",
+          "4f117e21adda226f4cb23f5d882df9d7ac0886616129a99a819b6f9655c9cf23",
+          "999b6cb503a59830f1a6f3fccaf740ebc13e9a6a5d0ee769f4d8d0f553d49c30",
+          "c119c32024824db46be29544b65ecfce79cdd6e9deddc6965503e9d141ca434c",
+          "ed3e9889d33d94f1d4b47ce1b462642ea58c8b6a3458fcbfe340daac0702ddbe",
+          "f8144bb2fd685776b108ced5a6506a2e78781fdefeb21dc0515842ec651fab6a"
+        ]
+      },
+      {
+        "file": "src/data/essay-categories.mjs",
+        "beforeSha256": "a6d1fb5b390225108ee99aa518431519b99b8a4f045fa66906c9fd4e88d5b4a5",
+        "afterSha256": "fbf0c53ddb0ff9900c288da1f364f13f990f958a1189b065d010a7d3f5857ca9",
+        "historicalInputSha256": [
+          "a6d1fb5b390225108ee99aa518431519b99b8a4f045fa66906c9fd4e88d5b4a5",
+          "f360a83f06f5eee35e853affc018d9feb085a50fb2541b84cec9b3859d6e8033"
+        ]
+      },
+      {
+        "file": "src/data/knowledge-domains.mjs",
+        "beforeSha256": "b62327aabf95f05ad72c45f98bed1fa4e12c23400dc5789e974ab1c97d228b85",
+        "afterSha256": "33b50579c2e94d2d3e55d74d001809a0b46950a75a35dd402c8626d776a733cd",
+        "historicalInputSha256": [
+          "083e6cd4d432d6d8fa846ec65a4226cc6cb2f3b93854294201cc02a79561e913",
+          "0df2c03a38bca578e56e1e0469323f04ceec9f414e92b4d0f07ec247613ade64",
+          "11e6181646a2398e0c65d960d490dc2b66f963ca0f22721e1b0da36af1ebb093",
+          "20ad1d86ed4511797a7ff8938a49236572edffee28caac424249841b9e57bcd1",
+          "3a0e36683ae7f38b1e20139171e87fc01d567379b61add0f1936104c40aa3a35",
+          "3c4a895821e701668c76bb36836d389663b575d0c891bf9219ba2538db7ae997",
+          "4bd4b1edd9f47ebf1ded011ff55807d5342a768c0e433457be8d1bd0be8e5906",
+          "559b47aa6fa2d3c1735b545705f28c86c8fd551db4e6622a12aa1fed8b3d3ebd",
+          "5677300473c3d11fbf62a141003149befff3ac26fb24f6c102521f2cf5a3e51d",
+          "58dcea949a32555e820d1d0e598a7a9bcf38a335c9a20bf1038b332edd27bd03",
+          "833651aea0a237836f899d6d3bbfa441090ed40f30eaf2ddb90cf4584f3e5e36",
+          "839d2baa14b8baaae27f663d9032239ece31073b7377a6e237056a88437ddd53",
+          "862e747579fbeed0f2391ba1613805a754033e524ebd4f62fde85146a205e374",
+          "91812ea6becd2ac5f0454d560128d13ef354afffb5a63002eac4af568d248662",
+          "9ab3605972dc7304cd7b9657cdb510cf67d19f70902fd3272c8ebf004536a443",
+          "a6e7d90026ad5edef4520f30eb2d9116550a52d3c3867b2cead991e4a13cecce",
+          "a894e22b2786d9e67c6e77db36e416846c7631a24976e6b551ed15f42e68830c",
+          "b62327aabf95f05ad72c45f98bed1fa4e12c23400dc5789e974ab1c97d228b85",
+          "b8e0e39e94d27ac59fb726d8e61adb823adaa337866213b23a4b7e5b04feca4f",
+          "bd72d289f6332a9dda6c2d79f9b148e8780b9bf486c29105905bf9362ee45d6f",
+          "cba53e23b1d2b82979b23f548e391fadac68343ad165de054dc2684b3457003e",
+          "d30abb141194806f2561bbd027020ed0100a33621e707c4b45a21e106ff12ef1",
+          "df400dc8f9e594e28ff0eeeecf8cc1d5967eb4ec9e32b309cdf625dd07046f91"
+        ]
+      },
+      {
+        "file": "src/lib/site.ts",
+        "beforeSha256": "cac0b726b306ffc68a56004ba50a632eb3b2ac27c9bb7eac0e9aba8d632d01a2",
+        "afterSha256": "e56b9fd8339364246ddd863bc82e39bb3c652d38b8eea2f2c07d5a7d248221da",
+        "historicalInputSha256": [
+          "013f9e11fb61411ade23d65de29f4ebbf2ca406e3e204a8b2e4b4a0d782c176c",
+          "050f7fbd3d5d9b14097e8f3d4d23c5e1c20b18dda98916e49702abd567e3a334",
+          "08272558b0a7dc30735ccc982a84c4cb75ccbb4c1a3fecea432a32cea37eca26",
+          "0a6b8e7db8bd537dc121096daf2060b47347aa48b765bcafd3125a830b4eadc0",
+          "0f6cdfab12bf571039642a54515d0045ae1104cfeec6cf73e5297bc52139feac",
+          "11231e69138b6a3224ac022f926fe054aafb0ac25a3a268ec07e21898e8e0df3",
+          "1248942d8e5141190d4a7b64994072e4a28b96f5362be20b4a78ed9f4f20d98b",
+          "16b08d7f2e8f762dc14d8a25771521dd6f2c74210e74de76aeb3f116031b7f23",
+          "17948efc4e654ee7601e59d91f5f9ac8c8effeaa09e1a385e995a2654eb78940",
+          "17fde2a2a16a4844a090268479eb66f8dd8240fa5e4439a2f38221a9051a4023",
+          "190753a72bc368ea3609e64cb66f9e82aaa592716ab2b60a00d8419a155da20e",
+          "1ab32d449f1238b55ff3395c7d5e0e30f79c92de37a021a2d15026b7fc2f6c97",
+          "1d901318366b7f685dd42d30cae876d45a56619f2bf7c37df153c37407cc1d6c",
+          "1dd455d34eddb7f9a91b504ed105bee0e199fa318427e8773e4f3dd47adb3d08",
+          "212b5e8c72a416728af683b39205b13e61f4f7a5e239c9483ee8a6e0cf05e294",
+          "21d0b8feb13e710534fc27c0d575ede647a8f2f83ff984d616ec76dceab54d94",
+          "228a99f70d0f710a8e156072e20e0b443aa4c3bcaae2ba3169edd1ea48883d1a",
+          "2a05712a6af085dcd452a6fb1a3a516aa328365a98b0bd1d1419ba847deeef70",
+          "2b47495c394709b71e328b5a7d1f49313f4afee88f3d32bb9894445402b6e018",
+          "2b570247cec2ff6063e7cc52cb77cf1c5f14d098fe20d4674137006e863bf2b0",
+          "33625b6cd3c5d7869133f4aa55d6d99403f4eac6bd77b2de53eada9598dfe5ca",
+          "363356d785f39ffce6c0277278e2d29de02e04729765ea03f34133e9ccc35c73",
+          "3b11b5a7fb4a3cd0e50d3e7ec60e783f32b2d9b5d1feee0dbff9304b3715bedd",
+          "3b90bc6c48e3cf9fd0f26e17db83800b2f88bf5238a3775b70d05327cf7a0455",
+          "42ae0ba3672f0d31e1e09e9c074c45f901b6405f7c41051ee5a95a8dd4ca77fd",
+          "43b5e3de0ba38393510649e3a6e97164ef7c0f43e9fb54eb492684b0398f6b80",
+          "4b20bbf6be7003f2612e92079d93cf940d7823699d38997ef601db6a40d92747",
+          "4b6c73b374108effdba308b2bfa1b99d2c48b75dac05c743a077e057794d05e9",
+          "4f473816f0ce41012cc1b6b4d0891737aee9adeefb0a1361b832a8a02b100a74",
+          "50ca56bbd6b66ed16a36ddee139a4a49a403e9ea98ec5bc950bf76bc1fdbb368",
+          "54a72762a12c5ae684028040250d1e0316b168882c8a4f83ceff851ffc6079de",
+          "5b7eac688b18a3a38b3a10059a87893ceec994f5071fd902352162efbf01f0ae",
+          "5d1615524fb13607391bdd4570a7b1140e1fc0f840fb06a7781c4bf94cb86074",
+          "61b0e51a8fd224a513e8e17fba0b37897618fd342f79db19988a76fe0a954118",
+          "631393faadc849f23bd723eedb9e9e0b5f13a8fb82a5fbc44637abb8d36c5c2d",
+          "64a9ca6cfe73eece688165ba547d4dea0834cca082855ec168a72b13fc0accfb",
+          "68187dcc305496fb598115056eda7532188dc2ae6aeab42168d5e8c97c058fcd",
+          "6af74afff9f7a2d28dc6ede6e896d17484b0efc27d1758460a41024bb45be370",
+          "6b961f1cf9f8ad82ed3ee9265ea8c2ad82c84eeaf83800df5a7579a55eb17dac",
+          "6ce248730e465220096ce97729f61bd792eedc1a0e1926587bb09e22d0201afd",
+          "6d1c89b501b6b57ae8458b543154a9011bbf20447d0bcdc2fd18847f1e621bcb",
+          "727b2b72557e59112299825411284e9c23a5c46cbbcf6fdf299ec60c673cdfb7",
+          "73303c7faad1c3d1c68c6a2ace496b0ad03af1279cd7b82de4f084ffb4b7a2ac",
+          "7fb826400027e95a2889135c136814628ee8caffb7bb3abd8cb919e5d2a74309",
+          "7fbb437e2ef681a7637832fd4987679d89907cd82fe7544d09d02acef9fa0584",
+          "8083b13d4e836c60731dc3bb74683d210c4f11c75d81ecd715bc5709704154d9",
+          "86bc2de77de88d85e8d5ee540748c16fdddce8521c6caf1efb4232f9de9e163a",
+          "88f94cecfc5f45a0c21ee6be1f00eb61d2a652b674676fd50fda0be361969e26",
+          "8abba0c0e6ddee7cf8b4dff1db37c0e0f8e2d92fcf3605debf6e335f10eb7a9e",
+          "8dbdf57d10448b7f0dbe020a8b5f1bd39596884b2673ce72df35b497aab41d8c",
+          "90bbec189a66eec49e13b42dc80df320b09542f495638818067cd6421d0575d6",
+          "930691b73ee50d883efadd32c5619ab82bcbd164edf9944aa15a84057a4e17bc",
+          "938f3176bb84a3e7724532151cb88bc08a1ecb79dda417d6312cd4c6067fbcc4",
+          "956bb3f04bba33bf02827c7d4efc1271bab52762da5fdc41cff63a59f21f8578",
+          "957e6a72510abbafef7d342b4ff55befdff139f6064cd7db64d93c04c62a219d",
+          "96674bd20a128b1453381c2fe638129eb31d2f47fc07b93efa6ccca2afd422eb",
+          "983e4f7a5a332e249fe1871a7c177822a5d12491b4f99a5c0116ecf449954ccc",
+          "985d2741c6afcdb7818cfd980a63ecbb7efcc2fc259264bdb8ae2d53e74d1667",
+          "98f4acbf1155b47a4778fde5e5482ddc6045f7b3d813c5055f0b2fb7168552bc",
+          "9ab7f5f7e5162d274e6f1f6d894d2e3d227d9d9a21c9621ee09efcf0584b555a",
+          "9b8ba965a15900437fcebc040ca27e23278afcb4f8670a7b76b98e8b90b7154a",
+          "9c430379db4d20b244f916a256890720ce6999408c54ca68fa7ad161f8005d70",
+          "9d50a3f36ca7648ed55f4b2850dd0e6d27f18f2cb9a7497f608e9c767c317808",
+          "9f8c3895dc4ad957289d825876bdd07b53159dc6522823826f1894e6dc4ac571",
+          "a6954ed6ebd466c8b2fb3f0f050a40655fc6fd31eda7a27eb5020cf2a7b6de44",
+          "abb53c12542f1fcb6a357b42619f2b2a461c88472814cce57efec41b05a75d2d",
+          "abb8dabec3455973fbfe5179ce4161575dd0608f170ae9e25a1288ec77934639",
+          "ae2f293f3ec0d41044a72f504f62b34d6dcefad47c3e75da54ebdc952947a218",
+          "aeb5cedaf2037f10370ab3b4d0ec8a6fd7d91e47e6ab40855810d1da8a2056ee",
+          "b15e51cd38f5c03f01b64fff5dc5f0fa42a7cf472aa4ef404b43434f8d020dee",
+          "b1673c1f517e695a1d39037334a0099cd79c8c5db44d08b6a550fdb036bd1163",
+          "b4c157c4b550c39c7ec6dae8b9c04b10f124f7c96592e77789cd2655a7233465",
+          "b87b66c95e99bc7e9c810f8a0da999edbed656a4a6b8f0ea730e7d518f6a4b05",
+          "b8b3c160a34857fe072c81d1280ac6410e3b06776aad8a66b8aed9c92e886daf",
+          "ba5c1f94d8395812a9ebaa056da6f988c10859e65f16077ad0ec7b39a9deee2e",
+          "bafefc1446b11e57110bb921d2a40c66cfe347cfc1b77213ac023d12939e73a5",
+          "c3d4300d7b6298b5c876b61f4baedc580515641405b21c280748dcc8f4202e8d",
+          "c64c10ae2fe0b7ff49088c94c720eea523f1832799b3f9e87f1138b96e16d21e",
+          "ca4f858214835852117cf0000fe26ba7de156e1a56c67e1e657edf1690294946",
+          "ca8945c58a6018ad6e69cfca6b8f16bfca0acd2f7b52ea06b6c5cb560089c838",
+          "cac0b726b306ffc68a56004ba50a632eb3b2ac27c9bb7eac0e9aba8d632d01a2",
+          "cb1fc2404b1143db57cb58e977a5f03fe6ac438288ed87b5fe51e7533ccd9421",
+          "cc71045343136a076159d0402105efe41efdd8c00a63f8c013a2bd823c8534aa",
+          "cd7b6e24de546ba21b7ffae36eb73fc2002396532523cdffc85e7fbe8c33d4df",
+          "cfccf1bb31d73c149cc46d55ff935945093c9798e743f91c392c73dbd14ccf13",
+          "d3e8b9991792d8b4327ed6500c7beb68e13cfae70ba1bfdfba1143739345ea25",
+          "d58c096319c4310f9426f153929cd01fa3beee7b340fc110f2a1869da3075688",
+          "d8773642aab20641c60d5fd151a82b47dea89552c53eeaa06b56d7f862d53221",
+          "dc484e2eb3586819c7cc0ec152316fcb94213d8cb5fbaed0aee699ca1fabbe06",
+          "dd883878b33da7b607fd33e854658dc86efe788909cbde62923cac39991494a0",
+          "e46bd843e8e614e6fa5a011ca46e94356f674e9b22ec0715163eeece9f93c6dc",
+          "e4cbcf53d3e3bc2a845bdecea6a595dcf3e63d215d84ec351c096411dd87d4b1",
+          "e5492de6fea39b40bb64c29bf4e9b3bf6ae4d9d2be73b5c8248c91184e5bfa5b",
+          "e7e7e2446434246fa43ccfc505dc2bd26d43f0757cddcbc7f3022af0f2e2d30a",
+          "e89643e28440014e0e83cae25c651b7976426f4c45157ae192a8423797aad09a",
+          "ed493fead5854e622283a569b1c6bc0104c6f4529b030e61f3191b44d35f4283",
+          "ed4df2d853e6083ff070187d49e9705b2fe210b8ce4af67e9c31c05f0afd28cd",
+          "ee53a976d24aac77bf7f9c63e709f26cea7157ccf661ffd244bc180e9d404d10",
+          "f345fa16aec9cf47ee24d25750126054d962e153b4e2e38cd43ac48d946797ca",
+          "f44ed00f99958895d4ab1cdc4640a246d8174271d3b9d061207ea148d314ca1b",
+          "f4f3c9f6487d309571ace81d6a002363f6293c7162b0d09ec33f0220f95ce1e6",
+          "f87e20ca25a112f2d42c90d8535c8116d25bd37be89317885a999c8441de124a",
+          "fde99163513c0653ad50edd53269dc70f800dabf82ed0a77a18a60357e66e655",
+          "ff0d35854962794b4c39bda11a137d4f7c73083e2fc3182450d3b110278afa13"
+        ]
+      },
+      {
+        "file": "src/content/essays/ai-investment-strategy.md",
+        "beforeSha256": "23f8c72af7e027457a09caeb0cfb90b1ae249df613dca828df55cb2754f78ad6",
+        "afterSha256": "4900c29b0cb2019d06bfea3336848474e4522cabec4d5077de13919abf3ddfb4",
+        "bodySha256": "ccabe47d17c19e131a3c4e84c95eeb4be082170b803385dcb3bffc2bb6573bca",
+        "historicalInputSha256": [
+          "2023ff6b90c3a2660a1c8141402f0385821559226aed6bd56fc6e80efa19f7d1",
+          "23f8c72af7e027457a09caeb0cfb90b1ae249df613dca828df55cb2754f78ad6",
+          "415240f9286780797d794383f25b9bfcb562d5fe00f7c51c1d4a9e6cfc813611",
+          "4d3281b2cfd16576e0890a55a65acd549d0af96dc5a0c20dde536929eed144f8",
+          "81c8b48b06645e4b6346c2b642c5bab599c0e6f598d3debe81ce64b6c5cec3fe"
+        ]
+      },
+      {
+        "file": "src/content/essays/ai-investment-strategy/business-analysis.md",
+        "beforeSha256": "e64bec3cfe5ea0beb8f8e60642c7388d99152cb77114ce739b543a6c4bda373f",
+        "afterSha256": "d1d639a48b9d0ddf05f6ccb2c3b94eb3a132f8e9893c06d39fa139d562143ec9",
+        "bodySha256": "16f65ddb046001554b7e0d035cefed5625e5f07d465e4fddc10f196257d49661",
+        "historicalInputSha256": [
+          "04760fce85222b3e1eea73351c401f2c619601ba9731fb7dfa64447781f0be64",
+          "736be1a3aa6a76846bedec0ab8fd2597610465a60555fad2d50af4f573e42b5c",
+          "cf1f879b992a5c3e20eca03b20e0532c6482b49b8538840c4ee7433ee4017b9f",
+          "e64bec3cfe5ea0beb8f8e60642c7388d99152cb77114ce739b543a6c4bda373f"
+        ]
+      },
+      {
+        "file": "src/content/essays/ai-investment-strategy/conclusion.md",
+        "beforeSha256": "419d4b8c1f63da647e325ee15a667035168ca989d4173bb3479d10d9c6a0f130",
+        "afterSha256": "66c82b1deb18e3c4d8773900cefb5814d467ea89782fb4658823464bab42b887",
+        "bodySha256": "383a2328d933a798c1db275d99e51e6d9432124ec5c1a0cee680e373e85bddbd",
+        "historicalInputSha256": [
+          "419d4b8c1f63da647e325ee15a667035168ca989d4173bb3479d10d9c6a0f130",
+          "438985656983e192f723fdf6c3b037e45c4cc37b509370e98ced441f921b0972",
+          "a22d514d145bb0c2238bf4fa8431ea84be7ff3e950ece8a6287dcbc25be92884",
+          "adf8c5ca723eb80e974f29602761f4341a48e78746ba8ebdad49f4bd3d9fa78b",
+          "c34261b52717d6be169e760ec1ab5fa87f615cf18626a25c5390001c0bb1c4e7"
+        ]
+      },
+      {
+        "file": "src/content/essays/ai-investment-strategy/delegation-and-responsibility.md",
+        "beforeSha256": "260cec392f5dc77b82cf28b026c4794d16a89fd2b0c2363fd995ce7db0d0b4d0",
+        "afterSha256": "b0033204b0a938787a48d54b7687f106fa11622c0619a9e4416fa92a18b4f07d",
+        "bodySha256": "7a390ba94d65b02f622c4bfdd90b2f3cfeb8e18fc304fb323840032ba4c7107c",
+        "historicalInputSha256": [
+          "1ce2da623842475514423b88d8325d737caa61452166f63721f523d4c9cdcf11",
+          "1eb6a7e013aef736d986a195e50744415a299243eba952ca8c2a7d8a51a283ef",
+          "260cec392f5dc77b82cf28b026c4794d16a89fd2b0c2363fd995ce7db0d0b4d0",
+          "67cd2c4f1005102e88ad5f6845d39b26e77022700f16b92d42776dfedbb88d5f",
+          "84f7aa0608f12e3dcfdd91b3e59f09b07a43c05e6ecb561ef5d44fc68886840b"
+        ]
+      },
+      {
+        "file": "src/content/essays/ai-investment-strategy/fde-and-capabilities.md",
+        "beforeSha256": "689b53eeaca3416815e2be049794f0f5818ca3427c36c771829264a0d80e18bf",
+        "afterSha256": "297254875954676a027118b9a5edd60a29d8eb6d3cd0435ab76dae3c11b424d8",
+        "bodySha256": "a26be8c8aadf1eac811e2b06a7a800571b19c8928a5f81dcbebaab4d99446602",
+        "historicalInputSha256": [
+          "0eb87348e909032d2076756445ca5d1341959626bd9357fdfb6afcf08af4b962",
+          "689b53eeaca3416815e2be049794f0f5818ca3427c36c771829264a0d80e18bf",
+          "83d480a8077eb669e837e0e29e7640473ad1d0e96759875680b19dc6353d8e92",
+          "a9fc3f2aadd35c29a1b7e1be5d332d8c248790f1dc8f86da44c23b5aeb58da91",
+          "f27b00439701624d964eb38613789d0a90c89d83d0fd6d7eb7e047e313461ece"
+        ]
+      },
+      {
+        "file": "src/content/essays/ai-investment-strategy/governance-and-risks.md",
+        "beforeSha256": "4382fa8937e7bbdb7fa452e13490171cb40318051359738fe8dddbedf726f533",
+        "afterSha256": "461f5d6adbcb2260d3e02b38d49cb3d23de26de90406487a5eb5eb41514da9c5",
+        "bodySha256": "6c7435a0facc11d86eab3f635710d3114f0b9c5fdbdc12527975886c0ccbf193",
+        "historicalInputSha256": [
+          "1e5dcabe52d68f40bc772ab659dedc93993fa937ddfeee374e8eb8546ee9e9a7",
+          "4382fa8937e7bbdb7fa452e13490171cb40318051359738fe8dddbedf726f533",
+          "4e4e35aa83b2b8b4f7ce1a123e8d882a6a8c4537b438d172ef45f8c506cd10b5",
+          "c716279e35103946fa57fa9e0ed87f87391087a5449e697c427c372b7ed2bf13",
+          "e7fd68d794a77210eefb942152f599b510e431b4ffd075d7ad504a7fe0d2af1a",
+          "fda65f14bc7a11020ac1c7928314183b0b058b906516762a161c391c6ad42813"
+        ]
+      },
+      {
+        "file": "src/content/essays/ai-investment-strategy/investment-lifetime.md",
+        "beforeSha256": "1d4f3fc0c12260896bdcc2f0dc8efdad4c892d1924d86d5f6c04359d31c37faf",
+        "afterSha256": "2e3376e009fff40ec12bd7ee0b16da533b0602ea32548b5ed92d762c89d102e0",
+        "bodySha256": "475bb4f381b933a35cbbe7cd1dc61d3b38fa7a2df8a169bf655e84fc33c1c716",
+        "historicalInputSha256": [
+          "1b0b60d17cfc050633d8aeac33ccfc0a26dbf7afc12650c61b90bf53c66436fd",
+          "1d4f3fc0c12260896bdcc2f0dc8efdad4c892d1924d86d5f6c04359d31c37faf",
+          "bfc1296fe324590953d786b9337c3e5891a85a27f69837a06e99cda66546793a"
+        ]
+      },
+      {
+        "file": "src/content/essays/ai-investment-strategy/knowledge-and-context.md",
+        "beforeSha256": "22f3e94314477a412c8853db4e5c02272579439775b6f26c5692d2c560d4b342",
+        "afterSha256": "de8e2f83808e74ec684786b756f5dc9d5a4b6605e1b689067a12ce22d4e5a9dd",
+        "bodySha256": "d429d4f47083b2d19443dd0dd8e9bf9fdde2d9c6d0192a48a6bf52912ed5420c",
+        "historicalInputSha256": [
+          "15e74f0065f5fc10a82ee8bbab042cd71a37a66d31f6c963386a6eb0043971aa",
+          "227afc63d1557a25449f4759fc9466d9a3776928fa5b1b1840d3144fced26cd3",
+          "22f3e94314477a412c8853db4e5c02272579439775b6f26c5692d2c560d4b342",
+          "33eb93717b0534e06274d41d3053c2209d6d3f5246106b8ed777d14ac994c4a7",
+          "a9268f4480ab3e57c5b2312f945eb395a24dabaca004725e54b7bf089c2afb44",
+          "f397e1bb7bdbb64d6c7001a49a0063ab519e6d7d66ce708c6f97cc8fe49a24b6"
+        ]
+      },
+      {
+        "file": "src/content/essays/ai-investment-strategy/learning-and-inheritance.md",
+        "beforeSha256": "19fabaca50572c067cedc9ecd2436b27453e281eb530f3d4180c1afb1ba9f674",
+        "afterSha256": "04e7baa7dac6cf75df482253265a81d1fca0aabd1756d83ce2f7499478369d9d",
+        "bodySha256": "49bd798ba42305fd30abfd48180aa6562b22d58e6730342c5341b7eec3854069",
+        "historicalInputSha256": [
+          "19fabaca50572c067cedc9ecd2436b27453e281eb530f3d4180c1afb1ba9f674",
+          "3373fbe6dbd5e40af4ab6deeaa75652f34dc042e8c52e7c00c238f86ad3c76d9",
+          "741752361a9348a9ca95084fe59e37e2b36ff1a1799a8ab45181b0f456355a1b",
+          "a97f8bd69975a0b22e69b27605c64e049d2b58116be8a866dec4123d8be3f40f",
+          "d875ea92412f13fc624a2e50799ec431557d68f0bb7c16272723153c5d26e79c"
+        ]
+      },
+      {
+        "file": "src/content/essays/ai-investment-strategy/organization-models.md",
+        "beforeSha256": "ad3beadf6c764f0bfb946662c28a3a7b2afe2edcd397f328266c22a455ee9872",
+        "afterSha256": "af57178c47cf859b15a806c8548aa071fe694ff5a9b54368a74b85dc73f9a62d",
+        "bodySha256": "0ae34e8d0777d2f35f3e695bb4035e1b768bdd75bbc98bac5f9616439b291ea3",
+        "historicalInputSha256": [
+          "26e5854b3b0175dd5b5018edc4fa0e37b6a1f80d345beabb8f9bd468e448956c",
+          "4bf3a6d8ec941eb086b690850ed8e1ba391e6e802f87496d36fc1e4bcc462c6f",
+          "a08ced880e1f9850a6eeb1f608d9b900a05ba8b08793e136f4a59a194a8a164a",
+          "ad3beadf6c764f0bfb946662c28a3a7b2afe2edcd397f328266c22a455ee9872"
+        ]
+      },
+      {
+        "file": "src/content/essays/ai-investment-strategy/references.md",
+        "beforeSha256": "d8a96ba84ef886b340c7a2701454f1af36431fb0d070e157372840dc9a15bb28",
+        "afterSha256": "6b9d9a8809b165f65f3c820f58122c438c16e3acff70774fa03e60a67bb202af",
+        "bodySha256": "70a87ab375c7e4f76b1ad24d56df24b1492764fe59b167fb8f28c6469284713e",
+        "historicalInputSha256": [
+          "51f1be21093ef909f2e292d76a9b49f8488ee401afdb32ce1f1108aad4266c06",
+          "59bd39239be35e40555141c4539f1e000d3b3f2098848c01ce519c70816aaca9",
+          "7e397f373543160b236d94c1cefa38a5e553a253f1582e5521acd541c3cbf297",
+          "b32e1be922d7fc0ddb22166156f2f56232c68b2c4332a2683a7cfd2d6626a44c",
+          "d8a96ba84ef886b340c7a2701454f1af36431fb0d070e157372840dc9a15bb28"
+        ]
+      },
+      {
+        "file": "src/content/essays/ai-investment-strategy/resource-allocation.md",
+        "beforeSha256": "5eb3884315ebd3300855c6ead2fd1d7015cba766191353d5eca73cbd6cc9fab7",
+        "afterSha256": "5992d40bb5bcf4d3457ff773f71db2a84dca2933dda9f4d011d056815579f905",
+        "bodySha256": "852fa835ec6daedcf14b62e805f96980f29500e287713f570d2f5c40d0077ea9",
+        "historicalInputSha256": [
+          "14ed55097259b0ec05af569fde42b274afde3291356b61e9dbc377115ae622c1",
+          "26cfc556704e18d787dfde1ba2cd1c1d431ac14478cb676aa82bfc3d816b5b1f",
+          "5eb3884315ebd3300855c6ead2fd1d7015cba766191353d5eca73cbd6cc9fab7",
+          "a8da5598cf0e338a756a275930fda177d3fa6b2e740d91285750071fa88c1169"
+        ]
+      },
+      {
+        "file": "src/content/essays/ai-investment-strategy/to-be-and-requirements.md",
+        "beforeSha256": "ed7e91b4c815cd6ef859a8f516fa6fda0016eebe0f230d64402d3f749fdad4d9",
+        "afterSha256": "5bcfb3e9ea408aa1d114f3240828cc15f34ca0b48e755f41ab053b525954bfa0",
+        "bodySha256": "ecdeb4e51e97b848dd00025d3dc13cb59f4dc7416c0a67049203a0769197de1f",
+        "historicalInputSha256": [
+          "405cdd4dac07ee813327b19a385998b16e8c024eea4d450553313542fb9cb5d2",
+          "422c2d89c26c42a7a3601728d4516db520a5cdb734aa42653853a3560dbfe0e7",
+          "96778de3738085443cd819ad7f3baeedc42fe9e1acf2f6feeed19a98e168349e",
+          "e9a6fe9bff374029a3c9b48606d73d8e5f8834b35168635930ef9df50e98e58d",
+          "ed7e91b4c815cd6ef859a8f516fa6fda0016eebe0f230d64402d3f749fdad4d9"
+        ]
+      },
+      {
+        "file": "src/content/essays/ai-investment-strategy/validation-and-outcomes.md",
+        "beforeSha256": "5e79f967830ad7a3bd40d969632c52f117240629d4b97de70a40fc82db6f7a3a",
+        "afterSha256": "dd34394798c237b8ad2629367edbf0f28f695016664a085438416e49170b3ba4",
+        "bodySha256": "b88d522cd6f87aa01768d448a8d516f41b0ea00ffb291b6245140f369e40405f",
+        "historicalInputSha256": [
+          "23ba4189c2342a7b7a41d2e5407115cfc92ec812d722abf0db2d2ae6927f3dda",
+          "432299913d665451ff9644751737c1442224714270882b6281fa169aa19f0f83",
+          "5e79f967830ad7a3bd40d969632c52f117240629d4b97de70a40fc82db6f7a3a"
+        ]
+      },
+      {
+        "file": "src/content/essays/rethink-work-before-ai.md",
+        "beforeSha256": "1a83befeedb621feac7e428b9ac1191a59cafeba1094dc3478b3c333b9b1aa0c",
+        "afterSha256": "189f58b94a271ce4896640a6fcb52776d32d965f8f601c7a4cca514afe61ca7d",
+        "bodySha256": "304788c143e2113d5d37e45c08bec5d9c5d17e74f0d3f00a8d9eb486a4f86787",
+        "historicalInputSha256": [
+          "1a83befeedb621feac7e428b9ac1191a59cafeba1094dc3478b3c333b9b1aa0c",
+          "1be106cdcaa915c09670c6cd731ac165005f359312a748af3d2eb95357605963",
+          "3b55e9c5a9eed4db6605e7b4fba59c470312e3b6e3df9ffa7c2522072cf9e7e2",
+          "51fb662c69128ece631e7515cd0afb3aa47d12759ca7c589a56aa8fd5c9da1bc",
+          "5dffcb84871dc67fbc08e9bf6ed8f54f6f0b2f1593a8e08021dd345df017dc0d",
+          "ca55994b934029242dd356189167c37027802fbfe98c0757e988712a07db3ca7",
+          "d606cca713cee7787e4bd0b689d918b98805bf354becb9eb0ddf1556adc13da0",
+          "f18f906a080bef9f4b235cda13799f5399beb4a571b753a7ec813ecc4476fc29",
+          "f81509449ad26ea82a1237bbc9dfda4ec111b2149bf9d30e1c8d2d0e8bb40b87"
+        ]
+      },
+      {
+        "file": "src/content/essays/trust-in-ai-generated-content.md",
+        "beforeSha256": "5bad101426c494b03b6d710a4a7fa779a26c78ac238b24367af6e65cfba06313",
+        "afterSha256": "d97744120cb09dfe0ce61808018dea8bf99d818fd8c1879ac6c6c08a43e657e2",
+        "bodySha256": "dc43adbdd62a339adccc81b5c28d6c5b7610a670b921a91acf13ab4a8d80c44b",
+        "historicalInputSha256": [
+          "3bd001b0c9342371234e37a9a730ba087942a0b48b330c6d5ee875a1521e454b",
+          "3f4c3194be8e979f9fa0271c191cc611e795ec6de8eea08e622d66145b658316",
+          "424ed28ccb0c0ba6d103ba8bb4b59251cceaf70bfa204b57ef417292bab74964",
+          "4e9eebd3cec3cce15998d5a008dc2437b7c6a6802fb3ad26c75e6fefc50a3fd3",
+          "5bad101426c494b03b6d710a4a7fa779a26c78ac238b24367af6e65cfba06313",
+          "6f2d8d68993fa7009be7d93c0a646ee71609cb401293d64fd59dc012834fc962",
+          "785f0c2db11975ba99f99bf50c0fd23ada1cebb868e02bce830ade5de14f5fe7",
+          "87fb9725d520e3bb118fa456c23144a77224fb4871547990ec054e72a69457d6",
+          "dab4961ab96244e9f8fe3896e6eb1c336a6e7bc8bddb3ce7b1e560fe01c59f48",
+          "df16992c6771309d6e137109dc487d0b404d96449a43a5d2aa06a4081c418333",
+          "fb2abbce655a4933d9978bd285c08d9ea23ffaa4aa9ae26c6b3985378eba1161"
+        ]
+      }
+    ]
+  }
+}

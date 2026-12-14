@@ -32,7 +32,7 @@ export function verifyPublicReviewTarget({ id, data, productionHtml, reviewHtml,
   }
   for (const $ of [production, review]) {
     assert.equal($("h1").text(), data.title, `${id}: article title`);
-    assert.equal($('link[rel="canonical"]').attr("href"), data.canonical || `https://rosarium-tech.com/${id}/`);
+    assert.equal($('link[rel="canonical"]').attr("href"), (data.canonical && new URL(data.canonical).origin === "https://rosarium-tech.com" ? data.canonical : `https://rosarium-tech.com/${id}/`));
     if (historical) {
       assert.equal($(".content-lifecycle-note").attr("data-lifecycle"), data.lifecycle);
       assert($(".content-lifecycle-note").text().includes(data.lifecycle_reason));
