@@ -1,0 +1,677 @@
+[
+  {
+    "file": "404.html",
+    "cards": [],
+    "groups": 0,
+    "chapterOrderPreserved": true,
+    "membershipPreserved": true
+  },
+  {
+    "file": "about/index.html",
+    "cards": [],
+    "groups": 0,
+    "chapterOrderPreserved": true,
+    "membershipPreserved": true
+  },
+  {
+    "file": "career/index.html",
+    "cards": [],
+    "groups": 1,
+    "chapterOrderPreserved": true,
+    "membershipPreserved": true
+  },
+  {
+    "file": "cases/ai-technical-investigation/background/index.html",
+    "cards": [
+      "cases/ai-technical-investigation/investigation-scope"
+    ],
+    "groups": 0,
+    "chapterOrderPreserved": true,
+    "membershipPreserved": true
+  },
+  {
+    "file": "cases/ai-technical-investigation/crash-resolution/index.html",
+    "cards": [
+      "cases/ai-technical-investigation/shared-library-investigation",
+      "cases/ai-technical-investigation/memory-leak-investigation"
+    ],
+    "groups": 0,
+    "chapterOrderPreserved": true,
+    "membershipPreserved": true
+  },
+  {
+    "file": "cases/ai-technical-investigation/findings-and-evaluation/index.html",
+    "cards": [
+      "cases/ai-technical-investigation/memory-leak-investigation",
+      "cases/ai-technical-investigation/reusable-method"
+    ],
+    "groups": 0,
+    "chapterOrderPreserved": true,
+    "membershipPreserved": true
+  },
+  {
+    "file": "cases/ai-technical-investigation/index.html",
+    "cards": [
+      "cases/ai-technical-investigation/background"
+    ],
+    "groups": 1,
+    "chapterOrderPreserved": true,
+    "membershipPreserved": true
+  },
+  {
+    "file": "cases/ai-technical-investigation/initial-investigation/index.html",
+    "cards": [
+      "cases/ai-technical-investigation/investigation-input",
+      "cases/ai-technical-investigation/shared-library-investigation"
+    ],
+    "groups": 0,
+    "chapterOrderPreserved": true,
+    "membershipPreserved": true
+  },
+  {
+    "file": "cases/ai-technical-investigation/investigation-input/index.html",
+    "cards": [
+      "cases/ai-technical-investigation/investigation-scope",
+      "cases/ai-technical-investigation/initial-investigation"
+    ],
+    "groups": 0,
+    "chapterOrderPreserved": true,
+    "membershipPreserved": true
+  },
+  {
+    "file": "cases/ai-technical-investigation/investigation-scope/index.html",
+    "cards": [
+      "cases/ai-technical-investigation/background",
+      "cases/ai-technical-investigation/investigation-input"
+    ],
+    "groups": 0,
+    "chapterOrderPreserved": true,
+    "membershipPreserved": true
+  },
+  {
+    "file": "cases/ai-technical-investigation/memory-leak-investigation/index.html",
+    "cards": [
+      "cases/ai-technical-investigation/crash-resolution",
+      "cases/ai-technical-investigation/findings-and-evaluation"
+    ],
+    "groups": 0,
+    "chapterOrderPreserved": true,
+    "membershipPreserved": true
+  },
+  {
+    "file": "cases/ai-technical-investigation/reusable-method/index.html",
+    "cards": [
+      "cases/ai-technical-investigation/findings-and-evaluation"
+    ],
+    "groups": 0,
+    "chapterOrderPreserved": true,
+    "membershipPreserved": true
+  },
+  {
+    "file": "cases/ai-technical-investigation/shared-library-investigation/index.html",
+    "cards": [
+      "cases/ai-technical-investigation/initial-investigation",
+      "cases/ai-technical-investigation/crash-resolution"
+    ],
+    "groups": 0,
+    "chapterOrderPreserved": true,
+    "membershipPreserved": true
+  },
+  {
+    "file": "cases/asset-management-app-a-architecture/business-requirements/index.html",
+    "cards": [
+      "cases/asset-management-app-a-architecture/requirements",
+      "cases/asset-management-app-a-architecture/cashflow-and-input"
+    ],
+    "groups": 0,
+    "chapterOrderPreserved": true,
+    "membershipPreserved": true
+  },
+  {
+    "file": "cases/asset-management-app-a-architecture/cashflow-and-input/index.html",
+    "cards": [
+      "cases/asset-management-app-a-architecture/business-requirements",
+      "cases/asset-management-app-a-architecture/market-data"
+    ],
+    "groups": 0,
+    "chapterOrderPreserved": true,
+    "membershipPreserved": true
+  },
+  {
+    "file": "cases/asset-management-app-a-architecture/development-management/index.html",
+    "cards": [
+      "cases/asset-management-app-a-architecture/market-data",
+      "cases/asset-management-app-a-architecture/review-and-quality"
+    ],
+    "groups": 0,
+    "chapterOrderPreserved": true,
+    "membershipPreserved": true
+  },
+  {
+    "file": "cases/asset-management-app-a-architecture/index.html",
+    "cards": [
+      "cases/asset-management-app-a-architecture/requirements"
+    ],
+    "groups": 1,
+    "chapterOrderPreserved": true,
+    "membershipPreserved": true
+  },
+  {
+    "file": "cases/asset-management-app-a-architecture/market-data/index.html",
+    "cards": [
+      "cases/asset-management-app-a-architecture/cashflow-and-input",
+      "cases/asset-management-app-a-architecture/development-management"
+    ],
+    "groups": 0,
+    "chapterOrderPreserved": true,
+    "membershipPreserved": true
+  },
+  {
+    "file": "cases/asset-management-app-a-architecture/requirements/index.html",
+    "cards": [
+      "cases/asset-management-app-a-architecture/business-requirements"
+    ],
+    "groups": 0,
+    "chapterOrderPreserved": true,
+    "membershipPreserved": true
+  },
+  {
+    "file": "cases/asset-management-app-a-architecture/review-and-quality/index.html",
+    "cards": [
+      "cases/asset-management-app-a-architecture/development-management"
+    ],
+    "groups": 0,
+    "chapterOrderPreserved": true,
+    "membershipPreserved": true
+  },
+  {
+    "file": "cases/customer-support-ai-dx/customer-experience/index.html",
+    "cards": [
+      "cases/customer-support-ai-dx/responsibility-boundary",
+      "cases/customer-support-ai-dx/human-handoff"
+    ],
+    "groups": 0,
+    "chapterOrderPreserved": true,
+    "membershipPreserved": true
+  },
+  {
+    "file": "cases/customer-support-ai-dx/design-principles/index.html",
+    "cards": [
+      "cases/customer-support-ai-dx/knowledge-design"
+    ],
+    "groups": 0,
+    "chapterOrderPreserved": true,
+    "membershipPreserved": true
+  },
+  {
+    "file": "cases/customer-support-ai-dx/executive-summary/index.html",
+    "cards": [
+      "cases/customer-support-ai-dx/why-ai"
+    ],
+    "groups": 0,
+    "chapterOrderPreserved": true,
+    "membershipPreserved": true
+  },
+  {
+    "file": "cases/customer-support-ai-dx/human-handoff/index.html",
+    "cards": [
+      "cases/customer-support-ai-dx/customer-experience",
+      "cases/customer-support-ai-dx/poc-evaluation"
+    ],
+    "groups": 0,
+    "chapterOrderPreserved": true,
+    "membershipPreserved": true
+  },
+  {
+    "file": "cases/customer-support-ai-dx/index.html",
+    "cards": [
+      "cases/customer-support-ai-dx/executive-summary"
+    ],
+    "groups": 1,
+    "chapterOrderPreserved": true,
+    "membershipPreserved": true
+  },
+  {
+    "file": "cases/customer-support-ai-dx/knowledge-design/index.html",
+    "cards": [
+      "cases/customer-support-ai-dx/poc-metadata-improvement",
+      "cases/customer-support-ai-dx/design-principles"
+    ],
+    "groups": 0,
+    "chapterOrderPreserved": true,
+    "membershipPreserved": true
+  },
+  {
+    "file": "cases/customer-support-ai-dx/poc-effect-evaluation/index.html",
+    "cards": [
+      "cases/customer-support-ai-dx/poc-evaluation",
+      "cases/customer-support-ai-dx/stopping-conditions"
+    ],
+    "groups": 0,
+    "chapterOrderPreserved": true,
+    "membershipPreserved": true
+  },
+  {
+    "file": "cases/customer-support-ai-dx/poc-evaluation/index.html",
+    "cards": [
+      "cases/customer-support-ai-dx/human-handoff",
+      "cases/customer-support-ai-dx/poc-effect-evaluation"
+    ],
+    "groups": 0,
+    "chapterOrderPreserved": true,
+    "membershipPreserved": true
+  },
+  {
+    "file": "cases/customer-support-ai-dx/poc-metadata-improvement/index.html",
+    "cards": [
+      "cases/customer-support-ai-dx/stopping-conditions",
+      "cases/customer-support-ai-dx/knowledge-design"
+    ],
+    "groups": 0,
+    "chapterOrderPreserved": true,
+    "membershipPreserved": true
+  },
+  {
+    "file": "cases/customer-support-ai-dx/responsibility-boundary/index.html",
+    "cards": [
+      "cases/customer-support-ai-dx/why-ai",
+      "cases/customer-support-ai-dx/customer-experience"
+    ],
+    "groups": 0,
+    "chapterOrderPreserved": true,
+    "membershipPreserved": true
+  },
+  {
+    "file": "cases/customer-support-ai-dx/stopping-conditions/index.html",
+    "cards": [
+      "cases/customer-support-ai-dx/poc-effect-evaluation",
+      "cases/customer-support-ai-dx/poc-metadata-improvement"
+    ],
+    "groups": 0,
+    "chapterOrderPreserved": true,
+    "membershipPreserved": true
+  },
+  {
+    "file": "cases/customer-support-ai-dx/why-ai/index.html",
+    "cards": [
+      "cases/customer-support-ai-dx/executive-summary",
+      "cases/customer-support-ai-dx/responsibility-boundary"
+    ],
+    "groups": 0,
+    "chapterOrderPreserved": true,
+    "membershipPreserved": true
+  },
+  {
+    "file": "cases/index.html",
+    "cards": [
+      "cases/customer-support-ai-dx",
+      "cases/system-understanding",
+      "cases/ai-technical-investigation",
+      "cases/specification-debt-review",
+      "cases/three-ai-maintenance"
+    ],
+    "groups": 2,
+    "chapterOrderPreserved": true,
+    "membershipPreserved": true
+  },
+  {
+    "file": "cases/specification-debt-review/index.html",
+    "cards": [],
+    "groups": 0,
+    "chapterOrderPreserved": true,
+    "membershipPreserved": true
+  },
+  {
+    "file": "cases/system-understanding/connecting-ui-and-internals/index.html",
+    "cards": [
+      "cases/system-understanding/human-and-ai-knowledge",
+      "cases/system-understanding/rag-implementation"
+    ],
+    "groups": 0,
+    "chapterOrderPreserved": true,
+    "membershipPreserved": true
+  },
+  {
+    "file": "cases/system-understanding/human-and-ai-knowledge/index.html",
+    "cards": [
+      "cases/system-understanding/visualizing-process-flows",
+      "cases/system-understanding/connecting-ui-and-internals"
+    ],
+    "groups": 0,
+    "chapterOrderPreserved": true,
+    "membershipPreserved": true
+  },
+  {
+    "file": "cases/system-understanding/index.html",
+    "cards": [
+      "cases/system-understanding/system-understanding-problems"
+    ],
+    "groups": 1,
+    "chapterOrderPreserved": true,
+    "membershipPreserved": true
+  },
+  {
+    "file": "cases/system-understanding/project-structure/index.html",
+    "cards": [
+      "cases/system-understanding/qa-case-study",
+      "cases/system-understanding/recovering-code-structure"
+    ],
+    "groups": 0,
+    "chapterOrderPreserved": true,
+    "membershipPreserved": true
+  },
+  {
+    "file": "cases/system-understanding/qa-case-study/index.html",
+    "cards": [
+      "cases/system-understanding/system-understanding-problems",
+      "cases/system-understanding/project-structure"
+    ],
+    "groups": 0,
+    "chapterOrderPreserved": true,
+    "membershipPreserved": true
+  },
+  {
+    "file": "cases/system-understanding/qa-evaluation/index.html",
+    "cards": [
+      "cases/system-understanding/rag-implementation",
+      "cases/system-understanding/rag-improvement"
+    ],
+    "groups": 0,
+    "chapterOrderPreserved": true,
+    "membershipPreserved": true
+  },
+  {
+    "file": "cases/system-understanding/qa-operations/index.html",
+    "cards": [
+      "cases/system-understanding/rag-improvement"
+    ],
+    "groups": 0,
+    "chapterOrderPreserved": true,
+    "membershipPreserved": true
+  },
+  {
+    "file": "cases/system-understanding/rag-implementation/index.html",
+    "cards": [
+      "cases/system-understanding/connecting-ui-and-internals",
+      "cases/system-understanding/qa-evaluation"
+    ],
+    "groups": 0,
+    "chapterOrderPreserved": true,
+    "membershipPreserved": true
+  },
+  {
+    "file": "cases/system-understanding/rag-improvement/index.html",
+    "cards": [
+      "cases/system-understanding/qa-evaluation",
+      "cases/system-understanding/qa-operations"
+    ],
+    "groups": 0,
+    "chapterOrderPreserved": true,
+    "membershipPreserved": true
+  },
+  {
+    "file": "cases/system-understanding/recovering-code-structure/index.html",
+    "cards": [
+      "cases/system-understanding/project-structure",
+      "cases/system-understanding/visualizing-process-flows"
+    ],
+    "groups": 0,
+    "chapterOrderPreserved": true,
+    "membershipPreserved": true
+  },
+  {
+    "file": "cases/system-understanding/system-understanding-problems/index.html",
+    "cards": [
+      "cases/system-understanding/qa-case-study"
+    ],
+    "groups": 0,
+    "chapterOrderPreserved": true,
+    "membershipPreserved": true
+  },
+  {
+    "file": "cases/system-understanding/visualizing-process-flows/index.html",
+    "cards": [
+      "cases/system-understanding/recovering-code-structure",
+      "cases/system-understanding/human-and-ai-knowledge"
+    ],
+    "groups": 0,
+    "chapterOrderPreserved": true,
+    "membershipPreserved": true
+  },
+  {
+    "file": "cases/three-ai-maintenance/code-generation-and-unit-tests/index.html",
+    "cards": [
+      "cases/three-ai-maintenance/sharing-current-specifications",
+      "cases/three-ai-maintenance/results-and-reflections"
+    ],
+    "groups": 0,
+    "chapterOrderPreserved": true,
+    "membershipPreserved": true
+  },
+  {
+    "file": "cases/three-ai-maintenance/cryptography-and-failure-modes/index.html",
+    "cards": [
+      "cases/three-ai-maintenance/structuring-failure-handling"
+    ],
+    "groups": 0,
+    "chapterOrderPreserved": true,
+    "membershipPreserved": true
+  },
+  {
+    "file": "cases/three-ai-maintenance/implementation-design/index.html",
+    "cards": [
+      "cases/three-ai-maintenance/structuring-failure-handling",
+      "cases/three-ai-maintenance/reviewable-specifications"
+    ],
+    "groups": 0,
+    "chapterOrderPreserved": true,
+    "membershipPreserved": true
+  },
+  {
+    "file": "cases/three-ai-maintenance/index.html",
+    "cards": [
+      "cases/three-ai-maintenance/cryptography-and-failure-modes"
+    ],
+    "groups": 1,
+    "chapterOrderPreserved": true,
+    "membershipPreserved": true
+  },
+  {
+    "file": "cases/three-ai-maintenance/results-and-reflections/index.html",
+    "cards": [
+      "cases/three-ai-maintenance/code-generation-and-unit-tests"
+    ],
+    "groups": 0,
+    "chapterOrderPreserved": true,
+    "membershipPreserved": true
+  },
+  {
+    "file": "cases/three-ai-maintenance/reviewable-specifications/index.html",
+    "cards": [
+      "cases/three-ai-maintenance/implementation-design",
+      "cases/three-ai-maintenance/sharing-current-specifications"
+    ],
+    "groups": 0,
+    "chapterOrderPreserved": true,
+    "membershipPreserved": true
+  },
+  {
+    "file": "cases/three-ai-maintenance/sharing-current-specifications/index.html",
+    "cards": [
+      "cases/three-ai-maintenance/reviewable-specifications",
+      "cases/three-ai-maintenance/code-generation-and-unit-tests"
+    ],
+    "groups": 0,
+    "chapterOrderPreserved": true,
+    "membershipPreserved": true
+  },
+  {
+    "file": "cases/three-ai-maintenance/structuring-failure-handling/index.html",
+    "cards": [
+      "cases/three-ai-maintenance/cryptography-and-failure-modes",
+      "cases/three-ai-maintenance/implementation-design"
+    ],
+    "groups": 0,
+    "chapterOrderPreserved": true,
+    "membershipPreserved": true
+  },
+  {
+    "file": "essays/ai-capability-and-organization/index.html",
+    "cards": [],
+    "groups": 0,
+    "chapterOrderPreserved": true,
+    "membershipPreserved": true
+  },
+  {
+    "file": "essays/ai-case-sharing-and-judgment/index.html",
+    "cards": [],
+    "groups": 0,
+    "chapterOrderPreserved": true,
+    "membershipPreserved": true
+  },
+  {
+    "file": "essays/ai-investment-and-organizational-judgment/index.html",
+    "cards": [],
+    "groups": 0,
+    "chapterOrderPreserved": true,
+    "membershipPreserved": true
+  },
+  {
+    "file": "essays/ai-roles-beyond-fde/index.html",
+    "cards": [],
+    "groups": 0,
+    "chapterOrderPreserved": true,
+    "membershipPreserved": true
+  },
+  {
+    "file": "essays/ai-technical-debt-and-maintenance/index.html",
+    "cards": [],
+    "groups": 0,
+    "chapterOrderPreserved": true,
+    "membershipPreserved": true
+  },
+  {
+    "file": "essays/ai-verification-cost-and-learning/index.html",
+    "cards": [],
+    "groups": 0,
+    "chapterOrderPreserved": true,
+    "membershipPreserved": true
+  },
+  {
+    "file": "essays/from-ai-efficiency-to-value/index.html",
+    "cards": [],
+    "groups": 0,
+    "chapterOrderPreserved": true,
+    "membershipPreserved": true
+  },
+  {
+    "file": "essays/human-ai-collaborative-review/index.html",
+    "cards": [],
+    "groups": 0,
+    "chapterOrderPreserved": true,
+    "membershipPreserved": true
+  },
+  {
+    "file": "essays/index.html",
+    "cards": [],
+    "groups": 0,
+    "chapterOrderPreserved": true,
+    "membershipPreserved": true
+  },
+  {
+    "file": "essays/it-strategy-and-not-building/index.html",
+    "cards": [],
+    "groups": 0,
+    "chapterOrderPreserved": true,
+    "membershipPreserved": true
+  },
+  {
+    "file": "essays/legacy-change-and-retirement/index.html",
+    "cards": [],
+    "groups": 0,
+    "chapterOrderPreserved": true,
+    "membershipPreserved": true
+  },
+  {
+    "file": "essays/strategy-and-design/index.html",
+    "cards": [
+      "essays/ai-technical-debt-and-maintenance",
+      "essays/ai-investment-and-organizational-judgment",
+      "essays/ai-verification-cost-and-learning",
+      "essays/it-strategy-and-not-building",
+      "essays/legacy-change-and-retirement"
+    ],
+    "groups": 1,
+    "chapterOrderPreserved": true,
+    "membershipPreserved": true
+  },
+  {
+    "file": "essays/work-and-ai/index.html",
+    "cards": [
+      "essays/human-ai-collaborative-review",
+      "essays/ai-capability-and-organization",
+      "essays/ai-case-sharing-and-judgment",
+      "essays/from-ai-efficiency-to-value",
+      "essays/ai-roles-beyond-fde",
+      "foundations/ai-business-design/evaluating-business-efficiency"
+    ],
+    "groups": 1,
+    "chapterOrderPreserved": true,
+    "membershipPreserved": true
+  },
+  {
+    "file": "foundations/ai-business-design/evaluating-business-efficiency/index.html",
+    "cards": [],
+    "groups": 0,
+    "chapterOrderPreserved": true,
+    "membershipPreserved": true
+  },
+  {
+    "file": "garden-notes/index.html",
+    "cards": [],
+    "groups": 0,
+    "chapterOrderPreserved": true,
+    "membershipPreserved": true
+  },
+  {
+    "file": "google57af630fc0ce16af.html",
+    "cards": [],
+    "groups": 0,
+    "chapterOrderPreserved": true,
+    "membershipPreserved": true
+  },
+  {
+    "file": "index.html",
+    "cards": [
+      "cases/asset-management-app-a-architecture",
+      "essays/it-strategy-and-not-building",
+      "cases/customer-support-ai-dx"
+    ],
+    "groups": 1,
+    "chapterOrderPreserved": true,
+    "membershipPreserved": true
+  },
+  {
+    "file": "projects/index.html",
+    "cards": [
+      "cases/asset-management-app-a-architecture"
+    ],
+    "groups": 1,
+    "chapterOrderPreserved": true,
+    "membershipPreserved": true
+  },
+  {
+    "file": "sitemap/index.html",
+    "cards": [],
+    "groups": 3,
+    "chapterOrderPreserved": true,
+    "membershipPreserved": true
+  },
+  {
+    "file": "tools/client-id/index.html",
+    "cards": [],
+    "groups": 0,
+    "chapterOrderPreserved": true,
+    "membershipPreserved": true
+  }
+]

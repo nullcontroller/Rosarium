@@ -1,4 +1,5 @@
 ---
+import { compareCreationDate } from "../lib/creation-date.mjs";
 import nativeDiagrams from "../data/editorial-native-diagrams.json";
 import { isInlineIllustrationAdopted } from "../lib/visual-image-decisions.mjs";
 import { compatibilityFor } from "../data/compatibility-urls.mjs";
@@ -61,7 +62,7 @@ const { headings } = await render(entry);
 const all = await getCollection("pages", publicEntry);
 const activeIds = new Set(all.filter(item => item.data.lifecycle === "active").map(item => item.id));
 const evidenceLinks = caseEvidenceLinks(entry.id, content.body, Astro.url, caseStudies.filter(study => activeIds.has(study.book)), activeIds)
-  .map((id: string) => all.find(item => item.id === id)!).filter(item => primaryDomain(item) === primaryDomain(entry));
+  .map((id: string) => all.find(item => item.id === id)!).filter(item => primaryDomain(item) === primaryDomain(entry)).sort(compareCreationDate);
 const series = d.series
   ? (await getCollection("pages", item => publicEntry(item) || isDraftPreview(item, process.env.ROSARIUM_DRAFT_PREVIEW)))
       .filter((e) => e.data.series === d.series)

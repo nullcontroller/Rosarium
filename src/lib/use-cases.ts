@@ -1,3 +1,4 @@
+import { compareCreationDate } from "./creation-date.mjs";
 import { isPlanningKnowledge } from "./planning";
 import type { CollectionEntry } from "astro:content";
 
@@ -227,5 +228,5 @@ export function recommendedEntries(
   const useCase = useCaseById(useCaseId);
   return (useCase?.[kind] || [])
     .map((id) => all.find((entry) => entry.id === id))
-    .filter((entry): entry is Entry => Boolean(entry));
+    .filter((entry): entry is Entry => Boolean(entry)).sort(compareCreationDate);
 }

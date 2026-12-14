@@ -1,0 +1,1953 @@
+{
+  "404.html": {
+    "cards": [],
+    "chapters": [],
+    "links": [
+      "/",
+      "/",
+      "/cases/"
+    ],
+    "growth": []
+  },
+  "about/index.html": {
+    "cards": [],
+    "chapters": [],
+    "links": [
+      "/",
+      "/",
+      "/career/",
+      "/garden-notes/"
+    ],
+    "growth": []
+  },
+  "career/index.html": {
+    "cards": [],
+    "chapters": [],
+    "links": [
+      "#プロフィール",
+      "#仕事で重視すること",
+      "#代表実績設計事例",
+      "#個人開発で示す能力",
+      "#実務経験経歴",
+      "#現在の専門性",
+      "#目指すキャリア",
+      "#職歴保有資格の詳細",
+      "/",
+      "/cases/ai-technical-investigation/",
+      "/cases/asset-management-app-a-architecture/",
+      "/cases/customer-support-ai-dx/",
+      "/cases/specification-debt-review/",
+      "/cases/three-ai-maintenance/",
+      "https://www.linkedin.com/in/%E8%A3%95%E5%A4%AA%E6%9C%97-%E7%AB%8B%E6%9E%97-99076b352/"
+    ],
+    "growth": []
+  },
+  "cases/ai-technical-investigation/background/index.html": {
+    "cards": [
+      "cases/ai-technical-investigation/investigation-scope"
+    ],
+    "chapters": [
+      "/cases/ai-technical-investigation/investigation-scope/"
+    ],
+    "links": [
+      "#更新前後で何が変わったか",
+      "#結合評価中のクラッシュと私が担当していた範囲",
+      "#調査目的と自分が確認できる範囲",
+      "/",
+      "/cases/",
+      "/cases/ai-technical-investigation/",
+      "/cases/ai-technical-investigation/investigation-scope/",
+      "/diagrams/connected/investigation--architecture-narrow-dark.svg",
+      "/diagrams/connected/investigation--architecture-narrow-light.svg",
+      "/diagrams/connected/investigation--architecture-wide-dark.svg",
+      "/diagrams/connected/investigation--architecture-wide-light.svg"
+    ],
+    "growth": []
+  },
+  "cases/ai-technical-investigation/crash-resolution/index.html": {
+    "cards": [
+      "cases/ai-technical-investigation/shared-library-investigation",
+      "cases/ai-technical-investigation/memory-leak-investigation"
+    ],
+    "chapters": [
+      "/cases/ai-technical-investigation/shared-library-investigation/",
+      "/cases/ai-technical-investigation/memory-leak-investigation/"
+    ],
+    "links": [
+      "#判断と実施事項蓄積された結果から調査を再開する",
+      "#報告された原因oss更新とcの既存カスタマイズとの不整合",
+      "#外部ライブラリ更新に伴う互換性の問題が特定された",
+      "#観測事実クラッシュ修正後にもリークが報告された",
+      "#観測事実担当チームから原因特定と修正が報告された",
+      "#解消していない別の現象を次の調査対象にした",
+      "#評価先に見つかった不具合を直接原因と扱わない",
+      "/",
+      "/cases/",
+      "/cases/ai-technical-investigation/",
+      "/cases/ai-technical-investigation/memory-leak-investigation/",
+      "/cases/ai-technical-investigation/shared-library-investigation/",
+      "/diagrams/connected/investigation--separate-problems-narrow-dark.svg",
+      "/diagrams/connected/investigation--separate-problems-narrow-light.svg",
+      "/diagrams/connected/investigation--separate-problems-wide-dark.svg",
+      "/diagrams/connected/investigation--separate-problems-wide-light.svg",
+      "/diagrams/connected/investigation--swimlanes-narrow-dark.svg",
+      "/diagrams/connected/investigation--swimlanes-narrow-light.svg",
+      "/diagrams/connected/investigation--swimlanes-wide-dark.svg",
+      "/diagrams/connected/investigation--swimlanes-wide-light.svg",
+      "/diagrams/connected/investigation--variable-management-narrow-dark.svg",
+      "/diagrams/connected/investigation--variable-management-narrow-light.svg",
+      "/diagrams/connected/investigation--variable-management-wide-dark.svg",
+      "/diagrams/connected/investigation--variable-management-wide-light.svg"
+    ],
+    "growth": []
+  },
+  "cases/ai-technical-investigation/findings-and-evaluation/index.html": {
+    "cards": [
+      "cases/ai-technical-investigation/memory-leak-investigation",
+      "cases/ai-technical-investigation/reusable-method"
+    ],
+    "chapters": [
+      "/cases/ai-technical-investigation/memory-leak-investigation/",
+      "/cases/ai-technical-investigation/reusable-method/"
+    ],
+    "links": [
+      "#確認できた成果を対象の現象ごとに整理する",
+      "#私の稼働工数2人日と定量評価の限界",
+      "#私生成ai関係担当者が担ったこと",
+      "/",
+      "/cases/",
+      "/cases/ai-technical-investigation/",
+      "/cases/ai-technical-investigation/memory-leak-investigation/",
+      "/cases/ai-technical-investigation/reusable-method/"
+    ],
+    "growth": []
+  },
+  "cases/ai-technical-investigation/index.html": {
+    "cards": [
+      "cases/ai-technical-investigation/background"
+    ],
+    "chapters": [
+      "/cases/ai-technical-investigation/background/",
+      "/cases/ai-technical-investigation/investigation-scope/",
+      "/cases/ai-technical-investigation/investigation-input/",
+      "/cases/ai-technical-investigation/initial-investigation/",
+      "/cases/ai-technical-investigation/shared-library-investigation/",
+      "/cases/ai-technical-investigation/crash-resolution/",
+      "/cases/ai-technical-investigation/memory-leak-investigation/",
+      "/cases/ai-technical-investigation/findings-and-evaluation/",
+      "/cases/ai-technical-investigation/reusable-method/",
+      "/cases/ai-technical-investigation/background/"
+    ],
+    "links": [
+      "/",
+      "/cases/",
+      "/cases/ai-technical-investigation/background/",
+      "/cases/ai-technical-investigation/background/",
+      "/cases/ai-technical-investigation/crash-resolution/",
+      "/cases/ai-technical-investigation/findings-and-evaluation/",
+      "/cases/ai-technical-investigation/initial-investigation/",
+      "/cases/ai-technical-investigation/investigation-input/",
+      "/cases/ai-technical-investigation/investigation-scope/",
+      "/cases/ai-technical-investigation/memory-leak-investigation/",
+      "/cases/ai-technical-investigation/reusable-method/",
+      "/cases/ai-technical-investigation/shared-library-investigation/"
+    ],
+    "growth": []
+  },
+  "cases/ai-technical-investigation/initial-investigation/index.html": {
+    "cards": [
+      "cases/ai-technical-investigation/investigation-input",
+      "cases/ai-technical-investigation/shared-library-investigation"
+    ],
+    "chapters": [
+      "/cases/ai-technical-investigation/investigation-input/",
+      "/cases/ai-technical-investigation/shared-library-investigation/"
+    ],
+    "links": [
+      "#判断所有権の解放とオブジェクトの破棄を区別する",
+      "#同期制御の解放順序の不備をコードで確認した",
+      "#実施事項修正内容と理由を確認してから依頼した",
+      "#実行時の証拠を集め引き継ぎ情報を作った",
+      "#結果と評価実在するバグを直しても対象障害は残った",
+      "#観測事実とaiの指摘",
+      "/",
+      "/cases/",
+      "/cases/ai-technical-investigation/",
+      "/cases/ai-technical-investigation/investigation-input/",
+      "/cases/ai-technical-investigation/shared-library-investigation/",
+      "/diagrams/connected/investigation--lock-paths-narrow-dark.svg",
+      "/diagrams/connected/investigation--lock-paths-narrow-light.svg",
+      "/diagrams/connected/investigation--lock-paths-wide-dark.svg",
+      "/diagrams/connected/investigation--lock-paths-wide-light.svg",
+      "https://learn.microsoft.com/en-us/windows/win32/api/synchapi/nf-synchapi-deletecriticalsection"
+    ],
+    "growth": []
+  },
+  "cases/ai-technical-investigation/investigation-input/index.html": {
+    "cards": [
+      "cases/ai-technical-investigation/investigation-scope",
+      "cases/ai-technical-investigation/initial-investigation"
+    ],
+    "chapters": [
+      "/cases/ai-technical-investigation/investigation-scope/",
+      "/cases/ai-technical-investigation/initial-investigation/"
+    ],
+    "links": [
+      "#仮説私の要約が必要な情報を落とした可能性",
+      "#判断と実施事項説明の言い換えより判断材料を追加する",
+      "#観測事実初回回答では次の確認箇所を決められなかった",
+      "#評価情報を増やすだけでなく依頼する作業を変える",
+      "/",
+      "/cases/",
+      "/cases/ai-technical-investigation/",
+      "/cases/ai-technical-investigation/initial-investigation/",
+      "/cases/ai-technical-investigation/investigation-scope/",
+      "/diagrams/connected/investigation--input-narrow-dark.svg",
+      "/diagrams/connected/investigation--input-narrow-light.svg",
+      "/diagrams/connected/investigation--input-wide-dark.svg",
+      "/diagrams/connected/investigation--input-wide-light.svg"
+    ],
+    "growth": []
+  },
+  "cases/ai-technical-investigation/investigation-scope/index.html": {
+    "cards": [
+      "cases/ai-technical-investigation/background",
+      "cases/ai-technical-investigation/investigation-input"
+    ],
+    "chapters": [
+      "/cases/ai-technical-investigation/background/",
+      "/cases/ai-technical-investigation/investigation-input/"
+    ],
+    "links": [
+      "#仮説更新箇所と以前から存在する不具合の両方を疑う",
+      "#判断自分が回答を評価できるbを先に調べる",
+      "#実施事項bの実装を踏まえた調査方針を求める",
+      "#結果と評価範囲を決めても調査は始まったばかりである",
+      "#観測事実cの更新後に発生したクラッシュ",
+      "/",
+      "/cases/",
+      "/cases/ai-technical-investigation/",
+      "/cases/ai-technical-investigation/background/",
+      "/cases/ai-technical-investigation/investigation-input/",
+      "/diagrams/connected/investigation--scope-narrow-dark.svg",
+      "/diagrams/connected/investigation--scope-narrow-light.svg",
+      "/diagrams/connected/investigation--scope-wide-dark.svg",
+      "/diagrams/connected/investigation--scope-wide-light.svg"
+    ],
+    "growth": []
+  },
+  "cases/ai-technical-investigation/memory-leak-investigation/index.html": {
+    "cards": [
+      "cases/ai-technical-investigation/crash-resolution",
+      "cases/ai-technical-investigation/findings-and-evaluation"
+    ],
+    "chapters": [
+      "/cases/ai-technical-investigation/crash-resolution/",
+      "/cases/ai-technical-investigation/findings-and-evaluation/"
+    ],
+    "links": [
+      "#仮説変更箇所に残存リークを説明する手掛かりがある",
+      "#判断と実施事項回答を関連コードとも照合する",
+      "#判断確認できた候補を変更権限と検証環境を持つ担当者へ渡す",
+      "#実施事項と評価複数の候補から根拠を確認できる箇所を選ぶ",
+      "#根拠付きの修正候補を渡し担当チームが改善を検証した",
+      "#結果担当者の確認修正検証により解決へ至った",
+      "#観測事実調査範囲は既に狭まっていた",
+      "#調査経緯を欠落させないため関連するやり取りをまとめて渡した",
+      "/",
+      "/cases/",
+      "/cases/ai-technical-investigation/",
+      "/cases/ai-technical-investigation/crash-resolution/",
+      "/cases/ai-technical-investigation/findings-and-evaluation/",
+      "/diagrams/connected/investigation--leak-investigation-narrow-dark.svg",
+      "/diagrams/connected/investigation--leak-investigation-narrow-light.svg",
+      "/diagrams/connected/investigation--leak-investigation-wide-dark.svg",
+      "/diagrams/connected/investigation--leak-investigation-wide-light.svg",
+      "/diagrams/connected/investigation--scope-comparison-narrow-dark.svg",
+      "/diagrams/connected/investigation--scope-comparison-narrow-light.svg",
+      "/diagrams/connected/investigation--scope-comparison-wide-dark.svg",
+      "/diagrams/connected/investigation--scope-comparison-wide-light.svg",
+      "/diagrams/connected/investigation--version-diff-narrow-dark.svg",
+      "/diagrams/connected/investigation--version-diff-narrow-light.svg",
+      "/diagrams/connected/investigation--version-diff-wide-dark.svg",
+      "/diagrams/connected/investigation--version-diff-wide-light.svg"
+    ],
+    "growth": []
+  },
+  "cases/ai-technical-investigation/reusable-method/index.html": {
+    "cards": [
+      "cases/ai-technical-investigation/findings-and-evaluation"
+    ],
+    "chapters": [
+      "/cases/ai-technical-investigation/findings-and-evaluation/"
+    ],
+    "links": [
+      "#aiへ任せる作業と人間が担う判断を分離する",
+      "#この経験から導ける調査の進め方",
+      "#今後の改善提案実施済みの成果とは分ける",
+      "#具体的な入力と対象へアクセスできる環境を選ぶ",
+      "#回答をコードログテスト結果と照合し採用判断を残す",
+      "#情報と作業の両方を見直す",
+      "#指示は目的に合わせて範囲と判断材料を渡すことである",
+      "#文脈を共有していないaiへ前提を伝える",
+      "#範囲と比較条件を調査の進展に応じて変える",
+      "#結び",
+      "#自分が評価できる範囲を起点にする",
+      "#観測仮説確認結果を同じ言葉で扱わない",
+      "#調査文脈と責任境界を引き継ぐ",
+      "#静的なコード確認と実行時の証拠を接続する",
+      "/",
+      "/cases/",
+      "/cases/ai-technical-investigation/",
+      "/cases/ai-technical-investigation/findings-and-evaluation/",
+      "/diagrams/connected/investigation--method-narrow-dark.svg",
+      "/diagrams/connected/investigation--method-narrow-light.svg",
+      "/diagrams/connected/investigation--method-wide-dark.svg",
+      "/diagrams/connected/investigation--method-wide-light.svg"
+    ],
+    "growth": []
+  },
+  "cases/ai-technical-investigation/shared-library-investigation/index.html": {
+    "cards": [
+      "cases/ai-technical-investigation/initial-investigation",
+      "cases/ai-technical-investigation/crash-resolution"
+    ],
+    "chapters": [
+      "/cases/ai-technical-investigation/initial-investigation/",
+      "/cases/ai-technical-investigation/crash-resolution/"
+    ],
+    "links": [
+      "#仮説c側のメモリ管理と呼出し境界を候補とする",
+      "#判断と実施事項別のコードベースへ調査文脈を渡す",
+      "#判断発生箇所の候補と採用する修正を分ける",
+      "#結果と評価候補は確認されてもクラッシュとの因果は別である",
+      "#観測事実bの修正後もクラッシュした",
+      "#証拠と仮説を照合し担当チームの判断につなぐ",
+      "#詳細な回答が返っても自分が評価できるとは限らなかった",
+      "/",
+      "/cases/",
+      "/cases/ai-technical-investigation/",
+      "/cases/ai-technical-investigation/crash-resolution/",
+      "/cases/ai-technical-investigation/initial-investigation/",
+      "/diagrams/connected/investigation--handoff-narrow-dark.svg",
+      "/diagrams/connected/investigation--handoff-narrow-light.svg",
+      "/diagrams/connected/investigation--handoff-wide-dark.svg",
+      "/diagrams/connected/investigation--handoff-wide-light.svg"
+    ],
+    "growth": []
+  },
+  "cases/asset-management-app-a-architecture/business-requirements/index.html": {
+    "cards": [
+      "cases/asset-management-app-a-architecture/requirements",
+      "cases/asset-management-app-a-architecture/cashflow-and-input"
+    ],
+    "chapters": [
+      "/cases/asset-management-app-a-architecture/requirements/",
+      "/cases/asset-management-app-a-architecture/cashflow-and-input/"
+    ],
+    "links": [
+      "#21-業務要件",
+      "#22-システム要件と金融計算要件",
+      "#23-個人利用に必要な非機能品質",
+      "#24-設計制約",
+      "/",
+      "/cases/asset-management-app-a-architecture/",
+      "/cases/asset-management-app-a-architecture/cashflow-and-input/",
+      "/cases/asset-management-app-a-architecture/requirements/",
+      "/projects/"
+    ],
+    "growth": []
+  },
+  "cases/asset-management-app-a-architecture/cashflow-and-input/index.html": {
+    "cards": [
+      "cases/asset-management-app-a-architecture/business-requirements",
+      "cases/asset-management-app-a-architecture/market-data"
+    ],
+    "chapters": [
+      "/cases/asset-management-app-a-architecture/business-requirements/",
+      "/cases/asset-management-app-a-architecture/market-data/"
+    ],
+    "links": [
+      "#31-必要な鮮度から情報取得と自動化を選ぶ",
+      "#32-投資判断支援と金融取引を分離する",
+      "#33-既存pcとweb方式で基盤を限定する",
+      "#34-json正本と共通金融計算を品質対策と一体で設計する",
+      "#35-aiとの直接接続を持たず情報出力を境界にする",
+      "#36-必要な範囲で実装を止める",
+      "/",
+      "/assets/personal-asset-dx/portfolio-05-markdown.webp",
+      "/cases/asset-management-app-a-architecture/",
+      "/cases/asset-management-app-a-architecture/business-requirements/",
+      "/cases/asset-management-app-a-architecture/market-data/",
+      "/diagrams/connected/personal-asset--responsibilities-narrow-dark.svg",
+      "/diagrams/connected/personal-asset--responsibilities-narrow-light.svg",
+      "/diagrams/connected/personal-asset--responsibilities-wide-dark.svg",
+      "/diagrams/connected/personal-asset--responsibilities-wide-light.svg",
+      "/projects/"
+    ],
+    "growth": []
+  },
+  "cases/asset-management-app-a-architecture/development-management/index.html": {
+    "cards": [
+      "cases/asset-management-app-a-architecture/market-data",
+      "cases/asset-management-app-a-architecture/review-and-quality"
+    ],
+    "chapters": [
+      "/cases/asset-management-app-a-architecture/market-data/",
+      "/cases/asset-management-app-a-architecture/review-and-quality/"
+    ],
+    "links": [
+      "#51-要求と採否を著者が担う開発体制",
+      "#52-範囲の決定から実装実利用へ",
+      "#53-独立レビューと継続改善",
+      "/",
+      "/cases/asset-management-app-a-architecture/",
+      "/cases/asset-management-app-a-architecture/market-data/",
+      "/cases/asset-management-app-a-architecture/review-and-quality/",
+      "/projects/"
+    ],
+    "growth": []
+  },
+  "cases/asset-management-app-a-architecture/index.html": {
+    "cards": [
+      "cases/asset-management-app-a-architecture/requirements"
+    ],
+    "chapters": [
+      "/cases/asset-management-app-a-architecture/requirements/",
+      "/cases/asset-management-app-a-architecture/business-requirements/",
+      "/cases/asset-management-app-a-architecture/cashflow-and-input/",
+      "/cases/asset-management-app-a-architecture/market-data/",
+      "/cases/asset-management-app-a-architecture/development-management/",
+      "/cases/asset-management-app-a-architecture/review-and-quality/",
+      "/cases/asset-management-app-a-architecture/requirements/"
+    ],
+    "links": [
+      "/",
+      "/cases/asset-management-app-a-architecture/business-requirements/",
+      "/cases/asset-management-app-a-architecture/cashflow-and-input/",
+      "/cases/asset-management-app-a-architecture/development-management/",
+      "/cases/asset-management-app-a-architecture/market-data/",
+      "/cases/asset-management-app-a-architecture/requirements/",
+      "/cases/asset-management-app-a-architecture/requirements/",
+      "/cases/asset-management-app-a-architecture/review-and-quality/",
+      "/projects/"
+    ],
+    "growth": []
+  },
+  "cases/asset-management-app-a-architecture/market-data/index.html": {
+    "cards": [
+      "cases/asset-management-app-a-architecture/cashflow-and-input",
+      "cases/asset-management-app-a-architecture/development-management"
+    ],
+    "chapters": [
+      "/cases/asset-management-app-a-architecture/cashflow-and-input/",
+      "/cases/asset-management-app-a-architecture/development-management/"
+    ],
+    "links": [
+      "#41-配分と現金を行動判断へ結び付ける",
+      "#42-長期シナリオと急落時の判断への備え",
+      "#43-計算保存継続運用の品質を確保する",
+      "/",
+      "/assets/personal-asset-dx/portfolio-02-assets.webp",
+      "/assets/personal-asset-dx/portfolio-03-cash.webp",
+      "/assets/personal-asset-dx/portfolio-04-crash.webp",
+      "/cases/asset-management-app-a-architecture/",
+      "/cases/asset-management-app-a-architecture/cashflow-and-input/",
+      "/cases/asset-management-app-a-architecture/development-management/",
+      "/projects/"
+    ],
+    "growth": []
+  },
+  "cases/asset-management-app-a-architecture/requirements/index.html": {
+    "cards": [
+      "cases/asset-management-app-a-architecture/business-requirements"
+    ],
+    "chapters": [
+      "/cases/asset-management-app-a-architecture/business-requirements/"
+    ],
+    "links": [
+      "#11-管理の目的と従来の方法",
+      "#12-管理体系の高度化によって残った課題",
+      "#13-システム化の目的",
+      "/",
+      "/assets/personal-asset-dx/portfolio-01-spreadsheet.webp",
+      "/cases/asset-management-app-a-architecture/",
+      "/cases/asset-management-app-a-architecture/business-requirements/",
+      "/projects/"
+    ],
+    "growth": []
+  },
+  "cases/asset-management-app-a-architecture/review-and-quality/index.html": {
+    "cards": [
+      "cases/asset-management-app-a-architecture/development-management"
+    ],
+    "chapters": [
+      "/cases/asset-management-app-a-architecture/development-management/"
+    ],
+    "links": [
+      "#61-導入前後で変わった管理作業",
+      "#62-要件達成と設計判断の評価",
+      "#63-残存課題と継続運用",
+      "/",
+      "/cases/asset-management-app-a-architecture/",
+      "/cases/asset-management-app-a-architecture/development-management/",
+      "/projects/"
+    ],
+    "growth": []
+  },
+  "cases/customer-support-ai-dx/customer-experience/index.html": {
+    "cards": [
+      "cases/customer-support-ai-dx/responsibility-boundary",
+      "cases/customer-support-ai-dx/human-handoff"
+    ],
+    "chapters": [
+      "/cases/customer-support-ai-dx/responsibility-boundary/",
+      "/cases/customer-support-ai-dx/human-handoff/"
+    ],
+    "links": [
+      "#a操作方法を自動回答できる場合",
+      "#b文書があっても専門判断が必要な場合",
+      "#c十分な回答根拠が見つからない場合",
+      "#チャット画面を作ること自体を目的にしない",
+      "#一つのチャットを複数の役割で支える",
+      "#三つの利用場面で同じ入口から異なる結果へ進む",
+      "#内部分類を利用者へ押し付けない",
+      "#対話で回答に必要な条件を確認する",
+      "#解決できない場合も次の行動を示す",
+      "/",
+      "/cases/",
+      "/cases/customer-support-ai-dx/",
+      "/cases/customer-support-ai-dx/human-handoff/",
+      "/cases/customer-support-ai-dx/responsibility-boundary/",
+      "/diagrams/support-explanation/chat-scene-narrow-dark.svg",
+      "/diagrams/support-explanation/chat-scene-narrow-light.svg",
+      "/diagrams/support-explanation/chat-scene-wide-dark.svg",
+      "/diagrams/support-explanation/chat-scene-wide-light.svg",
+      "/diagrams/support-explanation/system-roles-narrow-dark.svg",
+      "/diagrams/support-explanation/system-roles-narrow-light.svg",
+      "/diagrams/support-explanation/system-roles-wide-dark.svg",
+      "/diagrams/support-explanation/system-roles-wide-light.svg",
+      "/diagrams/support-explanation/three-scenarios-narrow-dark.svg",
+      "/diagrams/support-explanation/three-scenarios-narrow-light.svg",
+      "/diagrams/support-explanation/three-scenarios-wide-dark.svg",
+      "/diagrams/support-explanation/three-scenarios-wide-light.svg"
+    ],
+    "growth": []
+  },
+  "cases/customer-support-ai-dx/design-principles/index.html": {
+    "cards": [
+      "cases/customer-support-ai-dx/knowledge-design"
+    ],
+    "chapters": [
+      "/cases/customer-support-ai-dx/knowledge-design/"
+    ],
+    "links": [
+      "#修正不要という判定も承認を省略しない",
+      "#全節の再確認を避け変更箇所と影響範囲へ確認を絞る",
+      "#承認した本文とメタデータを整合した版として反映する",
+      "#設計の到達点と未確認の運用効果",
+      "/",
+      "/cases/",
+      "/cases/customer-support-ai-dx/",
+      "/cases/customer-support-ai-dx/knowledge-design/"
+    ],
+    "growth": []
+  },
+  "cases/customer-support-ai-dx/executive-summary/index.html": {
+    "cards": [
+      "cases/customer-support-ai-dx/why-ai"
+    ],
+    "chapters": [
+      "/cases/customer-support-ai-dx/why-ai/"
+    ],
+    "links": [
+      "#このbookで確認できること",
+      "#人員と残業の制約から業務の分担を変える必要があった",
+      "#問い合わせ対応には資料の検索以外にも判断があった",
+      "#私の担当は業務要件から検証改善保守設計まで",
+      "/",
+      "/cases/",
+      "/cases/customer-support-ai-dx/",
+      "/cases/customer-support-ai-dx/why-ai/",
+      "/diagrams/support-explanation/work-division-narrow-dark.svg",
+      "/diagrams/support-explanation/work-division-narrow-light.svg",
+      "/diagrams/support-explanation/work-division-wide-dark.svg",
+      "/diagrams/support-explanation/work-division-wide-light.svg"
+    ],
+    "growth": []
+  },
+  "cases/customer-support-ai-dx/human-handoff/index.html": {
+    "cards": [
+      "cases/customer-support-ai-dx/customer-experience",
+      "cases/customer-support-ai-dx/poc-evaluation"
+    ],
+    "chapters": [
+      "/cases/customer-support-ai-dx/customer-experience/",
+      "/cases/customer-support-ai-dx/poc-evaluation/"
+    ],
+    "links": [
+      "#一次調査を引き継ぎ専門対応へつなぐ",
+      "#分からなければ人間へだけでは足りない",
+      "#引継ぎの設計と確認済みの成果を分ける",
+      "#引継ぎ情報と対応の再開位置",
+      "#担当者が調査の続きを行う",
+      "#担当者向け画面",
+      "#顧客側の体験",
+      "/",
+      "/cases/",
+      "/cases/customer-support-ai-dx/",
+      "/cases/customer-support-ai-dx/customer-experience/",
+      "/cases/customer-support-ai-dx/poc-evaluation/"
+    ],
+    "growth": []
+  },
+  "cases/customer-support-ai-dx/index.html": {
+    "cards": [
+      "cases/customer-support-ai-dx/executive-summary"
+    ],
+    "chapters": [
+      "/cases/customer-support-ai-dx/executive-summary/",
+      "/cases/customer-support-ai-dx/why-ai/",
+      "/cases/customer-support-ai-dx/responsibility-boundary/",
+      "/cases/customer-support-ai-dx/customer-experience/",
+      "/cases/customer-support-ai-dx/human-handoff/",
+      "/cases/customer-support-ai-dx/poc-evaluation/",
+      "/cases/customer-support-ai-dx/poc-effect-evaluation/",
+      "/cases/customer-support-ai-dx/stopping-conditions/",
+      "/cases/customer-support-ai-dx/poc-metadata-improvement/",
+      "/cases/customer-support-ai-dx/knowledge-design/",
+      "/cases/customer-support-ai-dx/design-principles/",
+      "/cases/customer-support-ai-dx/executive-summary/"
+    ],
+    "links": [
+      "/",
+      "/cases/",
+      "/cases/customer-support-ai-dx/customer-experience/",
+      "/cases/customer-support-ai-dx/design-principles/",
+      "/cases/customer-support-ai-dx/executive-summary/",
+      "/cases/customer-support-ai-dx/executive-summary/",
+      "/cases/customer-support-ai-dx/human-handoff/",
+      "/cases/customer-support-ai-dx/knowledge-design/",
+      "/cases/customer-support-ai-dx/poc-effect-evaluation/",
+      "/cases/customer-support-ai-dx/poc-evaluation/",
+      "/cases/customer-support-ai-dx/poc-metadata-improvement/",
+      "/cases/customer-support-ai-dx/responsibility-boundary/",
+      "/cases/customer-support-ai-dx/stopping-conditions/",
+      "/cases/customer-support-ai-dx/why-ai/"
+    ],
+    "growth": []
+  },
+  "cases/customer-support-ai-dx/knowledge-design/index.html": {
+    "cards": [
+      "cases/customer-support-ai-dx/poc-metadata-improvement",
+      "cases/customer-support-ai-dx/design-principles"
+    ],
+    "chapters": [
+      "/cases/customer-support-ai-dx/poc-metadata-improvement/",
+      "/cases/customer-support-ai-dx/design-principles/"
+    ],
+    "links": [
+      "#qaシステムと資料を整備するrag管理基盤を分ける",
+      "#候補の生成は自動化し採否は管理者が確認する",
+      "#原本を変更せず節idで本文と属性を対応付ける",
+      "#実装した管理機能と実運用で未確認の範囲",
+      "#登録できるだけでなく改訂後も維持できる必要がある",
+      "/",
+      "/cases/",
+      "/cases/customer-support-ai-dx/",
+      "/cases/customer-support-ai-dx/design-principles/",
+      "/cases/customer-support-ai-dx/poc-metadata-improvement/",
+      "/diagrams/support-explanation/management-boundary-narrow-dark.svg",
+      "/diagrams/support-explanation/management-boundary-narrow-light.svg",
+      "/diagrams/support-explanation/management-boundary-wide-dark.svg",
+      "/diagrams/support-explanation/management-boundary-wide-light.svg"
+    ],
+    "growth": []
+  },
+  "cases/customer-support-ai-dx/poc-effect-evaluation/index.html": {
+    "cards": [
+      "cases/customer-support-ai-dx/poc-evaluation",
+      "cases/customer-support-ai-dx/stopping-conditions"
+    ],
+    "chapters": [
+      "/cases/customer-support-ai-dx/poc-evaluation/",
+      "/cases/customer-support-ai-dx/stopping-conditions/"
+    ],
+    "links": [
+      "#cs部の根拠選択をシステムが使える条件へ変換する",
+      "#回答の文章と回答に使った情報を分けて考える",
+      "#意味の近さだけでは顧客に適用できる情報を選べない",
+      "#検索対象の制御を対策に選んだ理由",
+      "/",
+      "/cases/",
+      "/cases/customer-support-ai-dx/",
+      "/cases/customer-support-ai-dx/poc-evaluation/",
+      "/cases/customer-support-ai-dx/stopping-conditions/"
+    ],
+    "growth": []
+  },
+  "cases/customer-support-ai-dx/poc-evaluation/index.html": {
+    "cards": [
+      "cases/customer-support-ai-dx/human-handoff",
+      "cases/customer-support-ai-dx/poc-effect-evaluation"
+    ],
+    "chapters": [
+      "/cases/customer-support-ai-dx/human-handoff/",
+      "/cases/customer-support-ai-dx/poc-effect-evaluation/"
+    ],
+    "links": [
+      "#ai以外の選択肢も比較する",
+      "#初期方式の評価では文章の自然さだけを見ない",
+      "#自然な問い合わせを受け取り製品文書を根拠に回答する",
+      "/",
+      "/cases/",
+      "/cases/customer-support-ai-dx/",
+      "/cases/customer-support-ai-dx/human-handoff/",
+      "/cases/customer-support-ai-dx/poc-effect-evaluation/"
+    ],
+    "growth": []
+  },
+  "cases/customer-support-ai-dx/poc-metadata-improvement/index.html": {
+    "cards": [
+      "cases/customer-support-ai-dx/stopping-conditions",
+      "cases/customer-support-ai-dx/knowledge-design"
+    ],
+    "chapters": [
+      "/cases/customer-support-ai-dx/stopping-conditions/",
+      "/cases/customer-support-ai-dx/knowledge-design/"
+    ],
+    "links": [
+      "#pocで確認した範囲と継続利用に向けた課題",
+      "#検索へ渡す根拠を変え改善効果を確かめる",
+      "#業務工数の目標とpocで確認した結果",
+      "#残る4は安全側に有人対応へ回したもの",
+      "/",
+      "/cases/",
+      "/cases/customer-support-ai-dx/",
+      "/cases/customer-support-ai-dx/knowledge-design/",
+      "/cases/customer-support-ai-dx/stopping-conditions/"
+    ],
+    "growth": []
+  },
+  "cases/customer-support-ai-dx/responsibility-boundary/index.html": {
+    "cards": [
+      "cases/customer-support-ai-dx/why-ai",
+      "cases/customer-support-ai-dx/customer-experience"
+    ],
+    "chapters": [
+      "/cases/customer-support-ai-dx/why-ai/",
+      "/cases/customer-support-ai-dx/customer-experience/"
+    ],
+    "links": [
+      "#qaチャットとrag管理基盤では扱う仕事が異なる",
+      "#受付と条件取得顧客が知らない分類を押し付けない",
+      "#品質要求と未確定の性能条件を分ける",
+      "#問い合わせから回答有人対応までを一つのサービスとして定義する",
+      "#回答可否と停止正しい資料があっても答えてよいとは限らない",
+      "#有人引継ぎ止めるだけで業務を終わらせない",
+      "#根拠検索と回答生成関連する文章と使える根拠を分ける",
+      "#業務上の理由から必要なシステム機能を決める",
+      "/",
+      "/cases/",
+      "/cases/customer-support-ai-dx/",
+      "/cases/customer-support-ai-dx/customer-experience/",
+      "/cases/customer-support-ai-dx/why-ai/",
+      "/diagrams/support-explanation/requirements-map-narrow-dark.svg",
+      "/diagrams/support-explanation/requirements-map-narrow-light.svg",
+      "/diagrams/support-explanation/requirements-map-wide-dark.svg",
+      "/diagrams/support-explanation/requirements-map-wide-light.svg"
+    ],
+    "growth": []
+  },
+  "cases/customer-support-ai-dx/stopping-conditions/index.html": {
+    "cards": [
+      "cases/customer-support-ai-dx/poc-effect-evaluation",
+      "cases/customer-support-ai-dx/poc-metadata-improvement"
+    ],
+    "chapters": [
+      "/cases/customer-support-ai-dx/poc-effect-evaluation/",
+      "/cases/customer-support-ai-dx/poc-metadata-improvement/"
+    ],
+    "links": [
+      "#停止理由と引継ぎ情報を保持する",
+      "#文書全体の情報と節ごとの適用条件を分ける",
+      "#検索に使える文書か回答してよい案件かを分ける",
+      "#検索対象の適格性と自動回答の許可を分ける",
+      "/",
+      "/cases/",
+      "/cases/customer-support-ai-dx/",
+      "/cases/customer-support-ai-dx/poc-effect-evaluation/",
+      "/cases/customer-support-ai-dx/poc-metadata-improvement/",
+      "/diagrams/support-explanation/retrieval-change-narrow-dark.svg",
+      "/diagrams/support-explanation/retrieval-change-narrow-light.svg",
+      "/diagrams/support-explanation/retrieval-change-wide-dark.svg",
+      "/diagrams/support-explanation/retrieval-change-wide-light.svg"
+    ],
+    "growth": []
+  },
+  "cases/customer-support-ai-dx/why-ai/index.html": {
+    "cards": [
+      "cases/customer-support-ai-dx/executive-summary",
+      "cases/customer-support-ai-dx/responsibility-boundary"
+    ],
+    "chapters": [
+      "/cases/customer-support-ai-dx/executive-summary/",
+      "/cases/customer-support-ai-dx/responsibility-boundary/"
+    ],
+    "links": [
+      "#cs部の判断を聞き取り自動化の条件を定める",
+      "#件数と対応時間を組み合わせ削減余地を計算する",
+      "#業務要件を定めてから実現方式を選ぶ",
+      "#自動回答対象を増やすより対象外に影響しないことを重視する",
+      "/",
+      "/cases/",
+      "/cases/customer-support-ai-dx/",
+      "/cases/customer-support-ai-dx/executive-summary/",
+      "/cases/customer-support-ai-dx/responsibility-boundary/"
+    ],
+    "growth": []
+  },
+  "cases/index.html": {
+    "cards": [
+      "cases/customer-support-ai-dx",
+      "cases/system-understanding",
+      "cases/ai-technical-investigation",
+      "cases/specification-debt-review",
+      "cases/three-ai-maintenance"
+    ],
+    "chapters": [],
+    "links": [
+      "/",
+      "/cases/ai-technical-investigation/",
+      "/cases/customer-support-ai-dx/",
+      "/cases/specification-debt-review/",
+      "/cases/system-understanding/",
+      "/cases/three-ai-maintenance/"
+    ],
+    "growth": []
+  },
+  "cases/specification-debt-review/index.html": {
+    "cards": [],
+    "chapters": [
+      "#背景",
+      "#最初の目的はmarkdown移行レビューだった",
+      "#68ファイル約3万文字68ページを照合する難しさ",
+      "#なぜ現在のコードを正本にしたか",
+      "#分割された仕様書を横断レビューできる形へ整える",
+      "#仕様書と現在のコードを同じコンテキストで調査する",
+      "#aiへ任せたこと人間へ残したこと",
+      "#変更前変更後を人間が確認する",
+      "#ドキュメントの負債が見つかった",
+      "#実際に見つかったもの",
+      "#コードだけでは決まらない部分を判断する",
+      "#確認できた結果と限界",
+      "#この事例から得た設計原則"
+    ],
+    "links": [
+      "#68ファイル約3万文字68ページを照合する難しさ",
+      "#aiへ任せたこと人間へ残したこと",
+      "#この事例から得た設計原則",
+      "#なぜ現在のコードを正本にしたか",
+      "#コードだけでは決まらない部分を判断する",
+      "#ドキュメントの負債が見つかった",
+      "#仕様書と現在のコードを同じコンテキストで調査する",
+      "#分割された仕様書を横断レビューできる形へ整える",
+      "#変更前変更後を人間が確認する",
+      "#実際に見つかったもの",
+      "#最初の目的はmarkdown移行レビューだった",
+      "#確認できた結果と限界",
+      "#背景",
+      "/",
+      "/cases/",
+      "/diagrams/connected/spec-reference--architecture-narrow-dark.svg",
+      "/diagrams/connected/spec-reference--architecture-narrow-light.svg",
+      "/diagrams/connected/spec-reference--architecture-wide-dark.svg",
+      "/diagrams/connected/spec-reference--architecture-wide-light.svg",
+      "/diagrams/connected/spec-reference--comparison-narrow-dark.svg",
+      "/diagrams/connected/spec-reference--comparison-narrow-light.svg",
+      "/diagrams/connected/spec-reference--comparison-wide-dark.svg",
+      "/diagrams/connected/spec-reference--comparison-wide-light.svg",
+      "/diagrams/connected/spec-reference--workflow-narrow-dark.svg",
+      "/diagrams/connected/spec-reference--workflow-narrow-light.svg",
+      "/diagrams/connected/spec-reference--workflow-wide-dark.svg",
+      "/diagrams/connected/spec-reference--workflow-wide-light.svg"
+    ],
+    "growth": []
+  },
+  "cases/system-understanding/connecting-ui-and-internals/index.html": {
+    "cards": [
+      "cases/system-understanding/human-and-ai-knowledge",
+      "cases/system-understanding/rag-implementation"
+    ],
+    "chapters": [
+      "/cases/system-understanding/human-and-ai-knowledge/",
+      "/cases/system-understanding/rag-implementation/"
+    ],
+    "links": [
+      "#構造だけでなくユースケースごとの振る舞いを把握する",
+      "#構造分析とユースケース分析の結果を現行仕様へ統合する",
+      "#関連する内部処理を追いコードと実動作を照合する",
+      "/",
+      "/cases/",
+      "/cases/system-understanding/",
+      "/cases/system-understanding/human-and-ai-knowledge/",
+      "/cases/system-understanding/rag-implementation/",
+      "/diagrams/legacy-analysis/use-case-narrow-dark.svg",
+      "/diagrams/legacy-analysis/use-case-narrow-light.svg",
+      "/diagrams/legacy-analysis/use-case-wide-dark.svg",
+      "/diagrams/legacy-analysis/use-case-wide-light.svg"
+    ],
+    "growth": []
+  },
+  "cases/system-understanding/human-and-ai-knowledge/index.html": {
+    "cards": [
+      "cases/system-understanding/visualizing-process-flows",
+      "cases/system-understanding/connecting-ui-and-internals"
+    ],
+    "chapters": [
+      "/cases/system-understanding/visualizing-process-flows/",
+      "/cases/system-understanding/connecting-ui-and-internals/"
+    ],
+    "links": [
+      "#plantumlとmarkdownに異なる取得単位を持たせる",
+      "#分離するのは表現であり仕様そのものではない",
+      "#図の役割と検索対象の役割を混ぜない",
+      "#確認した仕様を誰がどう使うか",
+      "/",
+      "/cases/",
+      "/cases/system-understanding/",
+      "/cases/system-understanding/connecting-ui-and-internals/",
+      "/cases/system-understanding/visualizing-process-flows/"
+    ],
+    "growth": []
+  },
+  "cases/system-understanding/index.html": {
+    "cards": [
+      "cases/system-understanding/system-understanding-problems"
+    ],
+    "chapters": [
+      "/cases/system-understanding/system-understanding-problems/",
+      "/cases/system-understanding/qa-case-study/",
+      "/cases/system-understanding/project-structure/",
+      "/cases/system-understanding/recovering-code-structure/",
+      "/cases/system-understanding/visualizing-process-flows/",
+      "/cases/system-understanding/human-and-ai-knowledge/",
+      "/cases/system-understanding/connecting-ui-and-internals/",
+      "/cases/system-understanding/rag-implementation/",
+      "/cases/system-understanding/qa-evaluation/",
+      "/cases/system-understanding/rag-improvement/",
+      "/cases/system-understanding/qa-operations/",
+      "/cases/system-understanding/system-understanding-problems/"
+    ],
+    "links": [
+      "/",
+      "/cases/",
+      "/cases/system-understanding/connecting-ui-and-internals/",
+      "/cases/system-understanding/human-and-ai-knowledge/",
+      "/cases/system-understanding/project-structure/",
+      "/cases/system-understanding/qa-case-study/",
+      "/cases/system-understanding/qa-evaluation/",
+      "/cases/system-understanding/qa-operations/",
+      "/cases/system-understanding/rag-implementation/",
+      "/cases/system-understanding/rag-improvement/",
+      "/cases/system-understanding/recovering-code-structure/",
+      "/cases/system-understanding/system-understanding-problems/",
+      "/cases/system-understanding/system-understanding-problems/",
+      "/cases/system-understanding/visualizing-process-flows/",
+      "/diagrams/legacy-analysis/before-after-narrow-dark.svg",
+      "/diagrams/legacy-analysis/before-after-narrow-light.svg",
+      "/diagrams/legacy-analysis/before-after-wide-dark.svg",
+      "/diagrams/legacy-analysis/before-after-wide-light.svg",
+      "/diagrams/legacy-analysis/two-views-narrow-dark.svg",
+      "/diagrams/legacy-analysis/two-views-narrow-light.svg",
+      "/diagrams/legacy-analysis/two-views-wide-dark.svg",
+      "/diagrams/legacy-analysis/two-views-wide-light.svg"
+    ],
+    "growth": []
+  },
+  "cases/system-understanding/project-structure/index.html": {
+    "cards": [
+      "cases/system-understanding/qa-case-study",
+      "cases/system-understanding/recovering-code-structure"
+    ],
+    "chapters": [
+      "/cases/system-understanding/qa-case-study/",
+      "/cases/system-understanding/recovering-code-structure/"
+    ],
+    "links": [
+      "#フォルダファイルクラスの構成を整理する",
+      "#名前から得られる仮説とコード上の事実を分ける",
+      "#構成情報を更新し保守時の調査へ利用する",
+      "#確認した役割をプロジェクト構成情報へ反映する",
+      "/",
+      "/cases/",
+      "/cases/system-understanding/",
+      "/cases/system-understanding/qa-case-study/",
+      "/cases/system-understanding/recovering-code-structure/",
+      "/diagrams/expression/directory-names-narrow-dark.svg",
+      "/diagrams/expression/directory-names-narrow-light.svg",
+      "/diagrams/expression/directory-names-wide-dark.svg",
+      "/diagrams/expression/directory-names-wide-light.svg",
+      "/diagrams/legacy-analysis/top-down-narrow-dark.svg",
+      "/diagrams/legacy-analysis/top-down-narrow-light.svg",
+      "/diagrams/legacy-analysis/top-down-wide-dark.svg",
+      "/diagrams/legacy-analysis/top-down-wide-light.svg"
+    ],
+    "growth": []
+  },
+  "cases/system-understanding/qa-case-study/index.html": {
+    "cards": [
+      "cases/system-understanding/system-understanding-problems",
+      "cases/system-understanding/project-structure"
+    ],
+    "chapters": [
+      "/cases/system-understanding/system-understanding-problems/",
+      "/cases/system-understanding/project-structure/"
+    ],
+    "links": [
+      "#システム分析の目的",
+      "#システム分析の進め方",
+      "#既存システムの課題",
+      "/",
+      "/cases/",
+      "/cases/system-understanding/",
+      "/cases/system-understanding/project-structure/",
+      "/cases/system-understanding/system-understanding-problems/",
+      "/diagrams/legacy-analysis/boundary-narrow-dark.svg",
+      "/diagrams/legacy-analysis/boundary-narrow-light.svg",
+      "/diagrams/legacy-analysis/boundary-wide-dark.svg",
+      "/diagrams/legacy-analysis/boundary-wide-light.svg"
+    ],
+    "growth": []
+  },
+  "cases/system-understanding/qa-evaluation/index.html": {
+    "cards": [
+      "cases/system-understanding/rag-implementation",
+      "cases/system-understanding/rag-improvement"
+    ],
+    "chapters": [
+      "/cases/system-understanding/rag-implementation/",
+      "/cases/system-understanding/rag-improvement/"
+    ],
+    "links": [
+      "#回答できる能力と誤った前提を受け入れない能力を分ける",
+      "#回答の誤りを修正できる原因へ分ける",
+      "#答えられる問いと答えるべきでない問いを用意する",
+      "#誤った回答が変更や設定の根拠にならないか",
+      "/",
+      "/cases/",
+      "/cases/system-understanding/",
+      "/cases/system-understanding/rag-implementation/",
+      "/cases/system-understanding/rag-improvement/"
+    ],
+    "growth": []
+  },
+  "cases/system-understanding/qa-operations/index.html": {
+    "cards": [
+      "cases/system-understanding/rag-improvement"
+    ],
+    "chapters": [
+      "/cases/system-understanding/rag-improvement/"
+    ],
+    "links": [
+      "#セキュリティ要件の変更で既存の暗号処理を調べる",
+      "#回答に適した情報と資料で確認する情報を分ける",
+      "#変更を関連する資料へ戻す",
+      "#復元した知識から方式と処理位置を確認する",
+      "#方針の決定と取り組み全体の目標を分ける",
+      "#明文化した仕様の活用",
+      "#昨日正しかった情報も現行仕様とは限らない",
+      "#構造と振る舞いを明文化し後の判断へ利用できる情報を整える",
+      "#知識を再利用しても変更を決める責任は移らない",
+      "/",
+      "/cases/",
+      "/cases/system-understanding/",
+      "/cases/system-understanding/rag-improvement/",
+      "/cases/three-ai-maintenance/",
+      "/diagrams/legacy-analysis/change-decision-narrow-dark.svg",
+      "/diagrams/legacy-analysis/change-decision-narrow-light.svg",
+      "/diagrams/legacy-analysis/change-decision-wide-dark.svg",
+      "/diagrams/legacy-analysis/change-decision-wide-light.svg"
+    ],
+    "growth": []
+  },
+  "cases/system-understanding/rag-implementation/index.html": {
+    "cards": [
+      "cases/system-understanding/connecting-ui-and-internals",
+      "cases/system-understanding/qa-evaluation"
+    ],
+    "chapters": [
+      "/cases/system-understanding/connecting-ui-and-internals/",
+      "/cases/system-understanding/qa-evaluation/"
+    ],
+    "links": [
+      "#初期の問題と見直した情報の構造を対応付ける",
+      "#参照できる過去の判断と今回の決定を分ける",
+      "#対象外の知識で不足を埋めさせない",
+      "#操作や目的から必要な根拠へつなぐ",
+      "#資料を検索できるだけでは問い合わせに使えない",
+      "/",
+      "/cases/",
+      "/cases/system-understanding/",
+      "/cases/system-understanding/connecting-ui-and-internals/",
+      "/cases/system-understanding/qa-evaluation/",
+      "/diagrams/legacy-analysis/specification-narrow-dark.svg",
+      "/diagrams/legacy-analysis/specification-narrow-light.svg",
+      "/diagrams/legacy-analysis/specification-wide-dark.svg",
+      "/diagrams/legacy-analysis/specification-wide-light.svg"
+    ],
+    "growth": []
+  },
+  "cases/system-understanding/rag-improvement/index.html": {
+    "cards": [
+      "cases/system-understanding/qa-evaluation",
+      "cases/system-understanding/qa-operations"
+    ],
+    "chapters": [
+      "/cases/system-understanding/qa-evaluation/",
+      "/cases/system-understanding/qa-operations/"
+    ],
+    "links": [
+      "#修正後も同じ観点で回答を確認する",
+      "#四つの修正を再評価へつなげる",
+      "#回答だけを直しても同じ根拠から誤りが繰り返される",
+      "/",
+      "/cases/",
+      "/cases/system-understanding/",
+      "/cases/system-understanding/qa-evaluation/",
+      "/cases/system-understanding/qa-operations/"
+    ],
+    "growth": []
+  },
+  "cases/system-understanding/recovering-code-structure/index.html": {
+    "cards": [
+      "cases/system-understanding/project-structure",
+      "cases/system-understanding/visualizing-process-flows"
+    ],
+    "chapters": [
+      "/cases/system-understanding/project-structure/",
+      "/cases/system-understanding/visualizing-process-flows/"
+    ],
+    "links": [
+      "#aiの説明を実コードと実行結果で確かめる",
+      "#ファイルの所在から機能の役割へ進む",
+      "#実行されない処理を現行機能と混ぜない",
+      "#静的な役割整理とデバッグ実行の照合を組み合わせる",
+      "/",
+      "/cases/",
+      "/cases/system-understanding/",
+      "/cases/system-understanding/project-structure/",
+      "/cases/system-understanding/visualizing-process-flows/",
+      "/diagrams/legacy-analysis/classes-narrow-dark.svg",
+      "/diagrams/legacy-analysis/classes-narrow-light.svg",
+      "/diagrams/legacy-analysis/classes-wide-dark.svg",
+      "/diagrams/legacy-analysis/classes-wide-light.svg",
+      "/diagrams/legacy-analysis/two-views-narrow-dark.svg",
+      "/diagrams/legacy-analysis/two-views-narrow-light.svg",
+      "/diagrams/legacy-analysis/two-views-wide-dark.svg",
+      "/diagrams/legacy-analysis/two-views-wide-light.svg"
+    ],
+    "growth": []
+  },
+  "cases/system-understanding/system-understanding-problems/index.html": {
+    "cards": [
+      "cases/system-understanding/qa-case-study"
+    ],
+    "chapters": [
+      "/cases/system-understanding/qa-case-study/"
+    ],
+    "links": [
+      "#全面刷新より先に理解と変更の材料を作る",
+      "#廃止できないシステムで仕様の問い合わせに答えられない",
+      "#理解の不足を調査回答判断のコストとして捉える",
+      "#調査のたびに答えを探し直す構造を変える",
+      "/",
+      "/cases/",
+      "/cases/system-understanding/",
+      "/cases/system-understanding/qa-case-study/",
+      "/diagrams/legacy-analysis/black-box-narrow-dark.svg",
+      "/diagrams/legacy-analysis/black-box-narrow-light.svg",
+      "/diagrams/legacy-analysis/black-box-wide-dark.svg",
+      "/diagrams/legacy-analysis/black-box-wide-light.svg"
+    ],
+    "growth": []
+  },
+  "cases/system-understanding/visualizing-process-flows/index.html": {
+    "cards": [
+      "cases/system-understanding/recovering-code-structure",
+      "cases/system-understanding/human-and-ai-knowledge"
+    ],
+    "chapters": [
+      "/cases/system-understanding/recovering-code-structure/",
+      "/cases/system-understanding/human-and-ai-knowledge/"
+    ],
+    "links": [
+      "#plantumlへ落とすまでの順序を決める",
+      "#一つの巨大な図ではなく確認できる単位に分ける",
+      "#確認した動きを更新できる情報として残す",
+      "#要素の一覧だけでは変更の影響を追えない",
+      "/",
+      "/cases/",
+      "/cases/system-understanding/",
+      "/cases/system-understanding/human-and-ai-knowledge/",
+      "/cases/system-understanding/recovering-code-structure/",
+      "/diagrams/legacy-analysis/functions-narrow-dark.svg",
+      "/diagrams/legacy-analysis/functions-narrow-light.svg",
+      "/diagrams/legacy-analysis/functions-wide-dark.svg",
+      "/diagrams/legacy-analysis/functions-wide-light.svg"
+    ],
+    "growth": []
+  },
+  "cases/three-ai-maintenance/code-generation-and-unit-tests/index.html": {
+    "cards": [
+      "cases/three-ai-maintenance/sharing-current-specifications",
+      "cases/three-ai-maintenance/results-and-reflections"
+    ],
+    "chapters": [
+      "/cases/three-ai-maintenance/sharing-current-specifications/",
+      "/cases/three-ai-maintenance/results-and-reflections/"
+    ],
+    "links": [
+      "#今回の方法が成立した条件",
+      "#単体テストを関数単位で実施する",
+      "#最初に処理全体を共有する",
+      "#最小変更を原則とする",
+      "#本章の位置付け",
+      "#生成コードを人間がレビューする",
+      "#第6章全体像を共有しながらコード生成と単体テストを進める",
+      "#関数を一つずつ修正する",
+      "/",
+      "/cases/",
+      "/cases/three-ai-maintenance/",
+      "/cases/three-ai-maintenance/results-and-reflections/",
+      "/cases/three-ai-maintenance/sharing-current-specifications/"
+    ],
+    "growth": []
+  },
+  "cases/three-ai-maintenance/cryptography-and-failure-modes/index.html": {
+    "cards": [
+      "cases/three-ai-maintenance/structuring-failure-handling"
+    ],
+    "chapters": [
+      "/cases/three-ai-maintenance/structuring-failure-handling/"
+    ],
+    "links": [
+      "/",
+      "/cases/",
+      "/cases/three-ai-maintenance/",
+      "/cases/three-ai-maintenance/structuring-failure-handling/"
+    ],
+    "growth": []
+  },
+  "cases/three-ai-maintenance/implementation-design/index.html": {
+    "cards": [
+      "cases/three-ai-maintenance/structuring-failure-handling",
+      "cases/three-ai-maintenance/reviewable-specifications"
+    ],
+    "chapters": [
+      "/cases/three-ai-maintenance/structuring-failure-handling/",
+      "/cases/three-ai-maintenance/reviewable-specifications/"
+    ],
+    "links": [
+      "#aiの指摘をそのまま修正対象にしない",
+      "#github-copilotで関連コードを探索する",
+      "#実現方法をコード上で具体化する",
+      "#本章の位置付け",
+      "#第3章github-copilotと人間で実現方法を具体化する",
+      "/",
+      "/cases/",
+      "/cases/three-ai-maintenance/",
+      "/cases/three-ai-maintenance/reviewable-specifications/",
+      "/cases/three-ai-maintenance/structuring-failure-handling/"
+    ],
+    "growth": []
+  },
+  "cases/three-ai-maintenance/index.html": {
+    "cards": [
+      "cases/three-ai-maintenance/cryptography-and-failure-modes"
+    ],
+    "chapters": [
+      "/cases/three-ai-maintenance/cryptography-and-failure-modes/",
+      "/cases/three-ai-maintenance/structuring-failure-handling/",
+      "/cases/three-ai-maintenance/implementation-design/",
+      "/cases/three-ai-maintenance/reviewable-specifications/",
+      "/cases/three-ai-maintenance/sharing-current-specifications/",
+      "/cases/three-ai-maintenance/code-generation-and-unit-tests/",
+      "/cases/three-ai-maintenance/results-and-reflections/",
+      "/cases/three-ai-maintenance/cryptography-and-failure-modes/"
+    ],
+    "links": [
+      "/",
+      "/cases/",
+      "/cases/three-ai-maintenance/code-generation-and-unit-tests/",
+      "/cases/three-ai-maintenance/cryptography-and-failure-modes/",
+      "/cases/three-ai-maintenance/cryptography-and-failure-modes/",
+      "/cases/three-ai-maintenance/implementation-design/",
+      "/cases/three-ai-maintenance/results-and-reflections/",
+      "/cases/three-ai-maintenance/reviewable-specifications/",
+      "/cases/three-ai-maintenance/sharing-current-specifications/",
+      "/cases/three-ai-maintenance/structuring-failure-handling/",
+      "/diagrams/expression/maintenance-scope-narrow-dark.svg",
+      "/diagrams/expression/maintenance-scope-narrow-light.svg",
+      "/diagrams/expression/maintenance-scope-wide-dark.svg",
+      "/diagrams/expression/maintenance-scope-wide-light.svg"
+    ],
+    "growth": []
+  },
+  "cases/three-ai-maintenance/results-and-reflections/index.html": {
+    "cards": [
+      "cases/three-ai-maintenance/code-generation-and-unit-tests"
+    ],
+    "chapters": [
+      "/cases/three-ai-maintenance/code-generation-and-unit-tests/"
+    ],
+    "links": [
+      "#3つのaiを役割分担させた",
+      "#ai出力はリスクに応じて扱う",
+      "#まとめ",
+      "#今回の方法が成立した条件と限界",
+      "#外部委託の範囲を評価工程に限定した",
+      "#完全化保守として得られた成果",
+      "#成果物をai間の共通言語として利用する",
+      "#第7章成果と考察",
+      "#要件定義と工程別の成果",
+      "/",
+      "/cases/",
+      "/cases/three-ai-maintenance/",
+      "/cases/three-ai-maintenance/code-generation-and-unit-tests/",
+      "/diagrams/expression/maintenance-scope-narrow-dark.svg",
+      "/diagrams/expression/maintenance-scope-narrow-light.svg",
+      "/diagrams/expression/maintenance-scope-wide-dark.svg",
+      "/diagrams/expression/maintenance-scope-wide-light.svg"
+    ],
+    "growth": []
+  },
+  "cases/three-ai-maintenance/reviewable-specifications/index.html": {
+    "cards": [
+      "cases/three-ai-maintenance/implementation-design",
+      "cases/three-ai-maintenance/sharing-current-specifications"
+    ],
+    "chapters": [
+      "/cases/three-ai-maintenance/implementation-design/",
+      "/cases/three-ai-maintenance/sharing-current-specifications/"
+    ],
+    "links": [
+      "#excelの誤りから現在仕様を理解し直す",
+      "#excelを使って設計全体をレビューする",
+      "#一項目ずつ修正する方法をやめる",
+      "#分散した設計情報をexcelへ集約する",
+      "#第4章microsoft-365-copilotでレビュー可能な仕様書へ変換する",
+      "/",
+      "/cases/",
+      "/cases/three-ai-maintenance/",
+      "/cases/three-ai-maintenance/implementation-design/",
+      "/cases/three-ai-maintenance/sharing-current-specifications/"
+    ],
+    "growth": []
+  },
+  "cases/three-ai-maintenance/sharing-current-specifications/index.html": {
+    "cards": [
+      "cases/three-ai-maintenance/reviewable-specifications",
+      "cases/three-ai-maintenance/code-generation-and-unit-tests"
+    ],
+    "chapters": [
+      "/cases/three-ai-maintenance/reviewable-specifications/",
+      "/cases/three-ai-maintenance/code-generation-and-unit-tests/"
+    ],
+    "links": [
+      "#ai間で成果物を受け渡す",
+      "#github-copilotに現在の仕様を整理させる",
+      "#gptでplantumlへ変換する",
+      "#microsoft-365-copilotへ現在の仕様を伝える",
+      "#サブ審議による最終確認",
+      "#人間が現在の仕様と照合する",
+      "#本章の位置付け",
+      "/",
+      "/cases/",
+      "/cases/three-ai-maintenance/",
+      "/cases/three-ai-maintenance/code-generation-and-unit-tests/",
+      "/cases/three-ai-maintenance/reviewable-specifications/"
+    ],
+    "growth": []
+  },
+  "cases/three-ai-maintenance/structuring-failure-handling/index.html": {
+    "cards": [
+      "cases/three-ai-maintenance/cryptography-and-failure-modes",
+      "cases/three-ai-maintenance/implementation-design"
+    ],
+    "chapters": [
+      "/cases/three-ai-maintenance/cryptography-and-failure-modes/",
+      "/cases/three-ai-maintenance/implementation-design/"
+    ],
+    "links": [
+      "#gptを利用して設計上の選択肢を比較する",
+      "#判断1異常状態では後続処理へ進ませない",
+      "#判断2利用者向けの復旧方法は共通化する",
+      "#判断3システムの責務範囲を限定する",
+      "#第2章異常系の構造を整理し設計方針を確定する",
+      "#設計方針を上司レビューで確定する",
+      "/",
+      "/cases/",
+      "/cases/three-ai-maintenance/",
+      "/cases/three-ai-maintenance/cryptography-and-failure-modes/",
+      "/cases/three-ai-maintenance/implementation-design/"
+    ],
+    "growth": []
+  },
+  "essays/ai-capability-and-organization/index.html": {
+    "cards": [],
+    "chapters": [],
+    "links": [
+      "#1-aiの能力と組織の活用能力は違う",
+      "#2-プロンプト教育だけでは組織は変わらない",
+      "#3-aiを既存業務に組み込むだけでよいのか",
+      "#4-ai時代に見直すべき五つの設計",
+      "#5-aiがさらに進歩したとき何を変えるべきか",
+      "#おわりにaiの進歩を前提に組織を再設計する",
+      "#はじめにaiが賢くなれば組織も賢くなるのか",
+      "#利用環境の更新と組織能力の形成には時間差がある",
+      "#教育と運用を一つの更新サイクルにする",
+      "/",
+      "/essays/",
+      "/essays/ai-investment-and-organizational-judgment/#ai%E5%8C%96%E3%81%99%E3%82%8B%E5%89%8D%E3%81%AB%E6%A5%AD%E5%8B%99%E3%81%9D%E3%81%AE%E3%82%82%E3%81%AE%E3%82%92%E7%96%91%E3%81%86",
+      "/essays/work-and-ai/"
+    ],
+    "growth": []
+  },
+  "essays/ai-case-sharing-and-judgment/index.html": {
+    "cards": [],
+    "chapters": [],
+    "links": [
+      "#1-作業手順と判断過程は違う",
+      "#2-aiが示した答えをなぜ採用したのか",
+      "#3-成功条件と失敗した仮説も残す",
+      "#4-ノウハウとして共有するために",
+      "#5-事例共有の成果をどう評価するか",
+      "#おわりに共有すべきなのは成功の物語だけではない",
+      "#はじめに成功事例の共有にはどのような価値があるのか",
+      "#再利用する原則と定義し直す条件を分ける",
+      "#社内共有で使い方より判断の前提を説明した",
+      "/",
+      "/essays/",
+      "/essays/work-and-ai/"
+    ],
+    "growth": []
+  },
+  "essays/ai-investment-and-organizational-judgment/index.html": {
+    "cards": [],
+    "chapters": [],
+    "links": [
+      "#fdeへの投資と三つの内製化",
+      "#システムと組織能力へ経営資源を配分する",
+      "#三つの組織モデルを判断能力が残る場所から比較する",
+      "#不要な仕事を見直しto-beと要件を具体化する",
+      "#人間aiシステムへ何を任せるか",
+      "#判断力を企業の資産として育てる",
+      "#参考資料",
+      "#小さく検証し出力ではなく業務成果まで評価する",
+      "#技術の寿命と総コストから投資回収を考える",
+      "#業務知識とコンテキストを更新継承できる形にする",
+      "#現業の自律性と横断的専門支援統制を両立する",
+      "#現業主体にもあるリスクを組織で抑える",
+      "#目的境界タスクから現状を理解する",
+      "#社内fdeでも越える必要がある業務知識の境界",
+      "#第ⅰ部ai時代に企業のit投資はどう変わるのか",
+      "#第ⅱ部現業担当者が業務改革を構想する",
+      "#第ⅲ部判断力を企業の資産にする",
+      "#育成評価知識継承を日常の改革へ結び付ける",
+      "/",
+      "/diagrams/connected/editorial--it-investment-boundary-narrow-dark.svg",
+      "/diagrams/connected/editorial--it-investment-boundary-narrow-light.svg",
+      "/diagrams/connected/editorial--it-investment-boundary-wide-dark.svg",
+      "/diagrams/connected/editorial--it-investment-boundary-wide-light.svg",
+      "/diagrams/connected/editorial--it-investment-capability-narrow-dark.svg",
+      "/diagrams/connected/editorial--it-investment-capability-narrow-light.svg",
+      "/diagrams/connected/editorial--it-investment-capability-wide-dark.svg",
+      "/diagrams/connected/editorial--it-investment-capability-wide-light.svg",
+      "/diagrams/connected/editorial--it-investment-cycle-narrow-dark.svg",
+      "/diagrams/connected/editorial--it-investment-cycle-narrow-light.svg",
+      "/diagrams/connected/editorial--it-investment-cycle-wide-dark.svg",
+      "/diagrams/connected/editorial--it-investment-cycle-wide-light.svg",
+      "/diagrams/connected/editorial--it-investment-internalization-narrow-dark.svg",
+      "/diagrams/connected/editorial--it-investment-internalization-narrow-light.svg",
+      "/diagrams/connected/editorial--it-investment-internalization-wide-dark.svg",
+      "/diagrams/connected/editorial--it-investment-internalization-wide-light.svg",
+      "/diagrams/connected/editorial--it-investment-knowledge-boundaries-narrow-dark.svg",
+      "/diagrams/connected/editorial--it-investment-knowledge-boundaries-narrow-light.svg",
+      "/diagrams/connected/editorial--it-investment-knowledge-boundaries-wide-dark.svg",
+      "/diagrams/connected/editorial--it-investment-knowledge-boundaries-wide-light.svg",
+      "/diagrams/connected/editorial--it-investment-models-narrow-dark.svg",
+      "/diagrams/connected/editorial--it-investment-models-narrow-light.svg",
+      "/diagrams/connected/editorial--it-investment-models-wide-dark.svg",
+      "/diagrams/connected/editorial--it-investment-models-wide-light.svg",
+      "/diagrams/connected/editorial--operational-reform-analysis-narrow-dark.svg",
+      "/diagrams/connected/editorial--operational-reform-analysis-narrow-light.svg",
+      "/diagrams/connected/editorial--operational-reform-analysis-wide-dark.svg",
+      "/diagrams/connected/editorial--operational-reform-analysis-wide-light.svg",
+      "/diagrams/connected/editorial--operational-reform-delegation-narrow-dark.svg",
+      "/diagrams/connected/editorial--operational-reform-delegation-narrow-light.svg",
+      "/diagrams/connected/editorial--operational-reform-delegation-wide-dark.svg",
+      "/diagrams/connected/editorial--operational-reform-delegation-wide-light.svg",
+      "/diagrams/connected/editorial--operational-reform-evaluation-narrow-dark.svg",
+      "/diagrams/connected/editorial--operational-reform-evaluation-narrow-light.svg",
+      "/diagrams/connected/editorial--operational-reform-evaluation-wide-dark.svg",
+      "/diagrams/connected/editorial--operational-reform-evaluation-wide-light.svg",
+      "/diagrams/connected/editorial--operational-reform-knowledge-narrow-dark.svg",
+      "/diagrams/connected/editorial--operational-reform-knowledge-narrow-light.svg",
+      "/diagrams/connected/editorial--operational-reform-knowledge-wide-dark.svg",
+      "/diagrams/connected/editorial--operational-reform-knowledge-wide-light.svg",
+      "/diagrams/connected/editorial--operational-reform-redesign-narrow-dark.svg",
+      "/diagrams/connected/editorial--operational-reform-redesign-narrow-light.svg",
+      "/diagrams/connected/editorial--operational-reform-redesign-wide-dark.svg",
+      "/diagrams/connected/editorial--operational-reform-redesign-wide-light.svg",
+      "/diagrams/editorial/it-investment-lifetime-narrow-dark.svg",
+      "/diagrams/editorial/it-investment-lifetime-narrow-light.svg",
+      "/diagrams/editorial/it-investment-lifetime-wide-dark.svg",
+      "/diagrams/editorial/it-investment-lifetime-wide-light.svg",
+      "/essays/",
+      "/essays/ai-capability-and-organization/",
+      "/essays/it-strategy-and-not-building/",
+      "/essays/strategy-and-design/",
+      "https://airc.nist.gov/airmf-resources/airmf/5-sec-core/",
+      "https://airc.nist.gov/airmf-resources/airmf/5-sec-core/",
+      "https://digital.ahrq.gov/health-it-tools-and-resources/evaluation-resources/workflow-assessment-health-it-toolkit/all-workflow-tools/hierarchical-task-analysis",
+      "https://digital.ahrq.gov/health-it-tools-and-resources/evaluation-resources/workflow-assessment-health-it-toolkit/all-workflow-tools/hierarchical-task-analysis",
+      "https://digital.ahrq.gov/health-it-tools-and-resources/evaluation-resources/workflow-assessment-health-it-toolkit/all-workflow-tools/sipoc",
+      "https://digital.ahrq.gov/health-it-tools-and-resources/evaluation-resources/workflow-assessment-health-it-toolkit/all-workflow-tools/sipoc",
+      "https://learn.microsoft.com/en-us/azure/foundry/concepts/retrieval-augmented-generation?view=foundry-classic",
+      "https://learn.microsoft.com/en-us/azure/foundry/concepts/retrieval-augmented-generation?view=foundry-classic",
+      "https://manabi-dx.ipa.go.jp/roles/261",
+      "https://openai.com/careers/forward-deployed-engineer-%28fde%29-nyc-new-york-city/",
+      "https://openai.com/careers/forward-deployed-engineer-%28fde%29-nyc-new-york-city/",
+      "https://www.anthropic.com/research/building-effective-agents",
+      "https://www.anthropic.com/research/building-effective-agents",
+      "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
+      "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
+      "https://www.gov.uk/government/publications/the-green-book--2/the-green-book-2026",
+      "https://www.gov.uk/government/publications/the-green-book--2/the-green-book-2026",
+      "https://www.gov.uk/service-manual/measuring-success/how-to-set-performance-metrics-for-your-service",
+      "https://www.gov.uk/service-manual/measuring-success/how-to-set-performance-metrics-for-your-service",
+      "https://www.ipa.go.jp/pressrelease/2026/press20260416.html",
+      "https://www.open.edu/openlearn/money-business/business-strategy-studies/introduction-operations-management/content-section-2",
+      "https://www.open.edu/openlearn/money-business/business-strategy-studies/introduction-operations-management/content-section-2"
+    ],
+    "growth": []
+  },
+  "essays/ai-roles-beyond-fde/index.html": {
+    "cards": [],
+    "chapters": [],
+    "links": [
+      "#ai人間既存システムの境界を設計する",
+      "#ai間の分担と検証の独立性を分ける",
+      "#モデルの性能と必要な情報を利用できることを分ける",
+      "#定型の実行を既存ツールへ残す",
+      "#専門性を担当工程と判断の根拠から評価する",
+      "#引き渡した後も業務側が変更できる状態を残す",
+      "#現場へ導入する仕事を責任に分けて見る",
+      "/",
+      "/essays/",
+      "/essays/work-and-ai/",
+      "https://openai.com/careers/forward-deployed-engineer-tokyo-tokyo-japan/"
+    ],
+    "growth": []
+  },
+  "essays/ai-technical-debt-and-maintenance/index.html": {
+    "cards": [],
+    "chapters": [],
+    "links": [
+      "#aiによる保守支援を負債返済へも使う",
+      "#ai生成コードが負債になる条件",
+      "#元本と利息は異なる費用である",
+      "#架空の二つの負債を単純回収期間で比較する",
+      "#発見から返済までを通常の変更管理へ入れる",
+      "#規模保守負債を分ける",
+      "#負債はコード以外にも現れる",
+      "#開発能力の拡大を取り込み量の目標にしない",
+      "/",
+      "/diagrams/ai-design-essays/debt-capacity-narrow-dark.svg",
+      "/diagrams/ai-design-essays/debt-capacity-narrow-light.svg",
+      "/diagrams/ai-design-essays/debt-capacity-wide-dark.svg",
+      "/diagrams/ai-design-essays/debt-capacity-wide-light.svg",
+      "/diagrams/ai-design-essays/debt-principal-narrow-dark.svg",
+      "/diagrams/ai-design-essays/debt-principal-narrow-light.svg",
+      "/diagrams/ai-design-essays/debt-principal-wide-dark.svg",
+      "/diagrams/ai-design-essays/debt-principal-wide-light.svg",
+      "/essays/",
+      "/essays/ai-investment-and-organizational-judgment/#%E6%8A%80%E8%A1%93%E3%81%AE%E5%AF%BF%E5%91%BD%E3%81%A8%E7%B7%8F%E3%82%B3%E3%82%B9%E3%83%88%E3%81%8B%E3%82%89%E6%8A%95%E8%B3%87%E5%9B%9E%E5%8F%8E%E3%82%92%E8%80%83%E3%81%88%E3%82%8B",
+      "/essays/human-ai-collaborative-review/",
+      "/essays/legacy-change-and-retirement/",
+      "/essays/strategy-and-design/",
+      "https://c2.com/doc/oopsla92.html",
+      "https://martinfowler.com/bliki/TechnicalDebt.html",
+      "https://www.sei.cmu.edu/blog/the-future-of-managing-technical-debt/"
+    ],
+    "growth": []
+  },
+  "essays/ai-verification-cost-and-learning/index.html": {
+    "cards": [],
+    "chapters": [],
+    "links": [
+      "#1-aiによる工数削減には見落とされやすい作業がある",
+      "#2-検証にも機会費用があり不採用にも価値がある",
+      "#3-製品固有の知識をいつまで使えるか",
+      "#4-何を学べば技術が変わっても役立つのか",
+      "#5-何を試しどこで検証を終えるか",
+      "#おわりに試した数より判断できるようになったこと",
+      "#はじめに何を試すかも投資判断である",
+      "/",
+      "/essays/",
+      "/essays/ai-investment-and-organizational-judgment/",
+      "/essays/from-ai-efficiency-to-value/",
+      "/essays/it-strategy-and-not-building/",
+      "/essays/strategy-and-design/"
+    ],
+    "growth": []
+  },
+  "essays/from-ai-efficiency-to-value/index.html": {
+    "cards": [],
+    "chapters": [],
+    "links": [
+      "#10時間から2時間になるという仮定で比べる",
+      "#aiを前提に業務の約束を調整する",
+      "#個人の生産性を組織の判断につなぐ",
+      "#再配分先を活動と確認条件で選ぶ",
+      "#削減時間と配分できる余力は違う",
+      "#効率のkpiと使途ごとの成果を分ける",
+      "#効率化が確認できた後に何を決めるか",
+      "#効率化を次の成果へつなぐ判断",
+      "/",
+      "/essays/",
+      "/essays/it-strategy-and-not-building/",
+      "/essays/work-and-ai/",
+      "/foundations/ai-business-design/evaluating-business-efficiency/"
+    ],
+    "growth": []
+  },
+  "essays/human-ai-collaborative-review/index.html": {
+    "cards": [],
+    "chapters": [],
+    "links": [
+      "#判断の違いを次の確認につなげる",
+      "#同じ観点でも答えは同じとは限らない",
+      "#実物を見てから基準に気づくこともある",
+      "#正解が明確な確認は任せやすい",
+      "#著者が理解し公開する内容を確定する",
+      "/",
+      "/diagrams/ai-design-essays/review-oracle-narrow-dark.svg",
+      "/diagrams/ai-design-essays/review-oracle-narrow-light.svg",
+      "/diagrams/ai-design-essays/review-oracle-wide-dark.svg",
+      "/diagrams/ai-design-essays/review-oracle-wide-light.svg",
+      "/essays/",
+      "/essays/work-and-ai/",
+      "https://airc.nist.gov/airmf-resources/airmf/appendices/app-c-ai-risk-management-and-human-ai-interaction/",
+      "https://philmcminn.com/publications/barr2015.pdf"
+    ],
+    "growth": []
+  },
+  "essays/index.html": {
+    "cards": [],
+    "chapters": [],
+    "links": [
+      "/",
+      "/essays/strategy-and-design/",
+      "/essays/work-and-ai/"
+    ],
+    "growth": []
+  },
+  "essays/it-strategy-and-not-building/index.html": {
+    "cards": [],
+    "chapters": [],
+    "links": [
+      "#aiが広げる開発能力と継続的な保守能力",
+      "#まとめ",
+      "#保守能力をシステム化範囲の制約にする",
+      "#個人資産管理で作る範囲を分けた",
+      "#内製既製品作らないを比較する",
+      "#技術が変わっても選び直せる構成にする",
+      "#機能の価値と維持する仕事を一緒に見る",
+      "#機能追加前に確かめること",
+      "#現場に近いシステムアーキテクトが担う判断",
+      "/",
+      "/cases/asset-management-app-a-architecture/market-data/",
+      "/essays/",
+      "/essays/from-ai-efficiency-to-value/",
+      "/essays/legacy-change-and-retirement/",
+      "/essays/strategy-and-design/",
+      "https://learn.microsoft.com/en-us/azure/well-architected/operational-excellence/principles",
+      "https://sre.google/sre-book/eliminating-toil/"
+    ],
+    "growth": []
+  },
+  "essays/legacy-change-and-retirement/index.html": {
+    "cards": [],
+    "chapters": [],
+    "links": [
+      "#レガシーの問題は古いことだけではない",
+      "#利用が見えないことと不要であることを分ける",
+      "#廃止する変更と残す挙動の回帰を区別する",
+      "#楽に与件対応できる状態を作る",
+      "#機能と実装を分離し役割を移す",
+      "#残すことにもコストがある",
+      "#私が探求していること",
+      "#終わらせやすさも設計できる",
+      "#終わらせるまでの期間も長い",
+      "#終了を確認できる変更単位へ分ける",
+      "/",
+      "/cases/three-ai-maintenance/",
+      "/essays/",
+      "/essays/strategy-and-design/"
+    ],
+    "growth": []
+  },
+  "essays/strategy-and-design/index.html": {
+    "cards": [
+      "essays/ai-technical-debt-and-maintenance",
+      "essays/ai-investment-and-organizational-judgment",
+      "essays/ai-verification-cost-and-learning",
+      "essays/it-strategy-and-not-building",
+      "essays/legacy-change-and-retirement"
+    ],
+    "chapters": [],
+    "links": [
+      "/",
+      "/essays/",
+      "/essays/",
+      "/essays/ai-investment-and-organizational-judgment/",
+      "/essays/ai-technical-debt-and-maintenance/",
+      "/essays/ai-verification-cost-and-learning/",
+      "/essays/it-strategy-and-not-building/",
+      "/essays/legacy-change-and-retirement/"
+    ],
+    "growth": []
+  },
+  "essays/work-and-ai/index.html": {
+    "cards": [
+      "essays/human-ai-collaborative-review",
+      "essays/ai-capability-and-organization",
+      "essays/ai-case-sharing-and-judgment",
+      "essays/from-ai-efficiency-to-value",
+      "essays/ai-roles-beyond-fde",
+      "foundations/ai-business-design/evaluating-business-efficiency"
+    ],
+    "chapters": [],
+    "links": [
+      "/",
+      "/essays/",
+      "/essays/",
+      "/essays/ai-capability-and-organization/",
+      "/essays/ai-case-sharing-and-judgment/",
+      "/essays/ai-roles-beyond-fde/",
+      "/essays/from-ai-efficiency-to-value/",
+      "/essays/human-ai-collaborative-review/",
+      "/foundations/ai-business-design/evaluating-business-efficiency/"
+    ],
+    "growth": []
+  },
+  "foundations/ai-business-design/evaluating-business-efficiency/index.html": {
+    "cards": [],
+    "chapters": [],
+    "links": [
+      "#aiが速くても仕事が速いとは限らない",
+      "#中間成果物と最終成果物を分ける",
+      "#人間によるレビューにもコストがある",
+      "#失敗後に変えた業務の流れ",
+      "#実際に手戻りした経験",
+      "#成果物の品質にはレビューしやすさも含まれる",
+      "#生成だけを見ると改善に見える仮例",
+      "#総工数と完了までの経過時間を見る",
+      "#自分の言葉で説明できることを確かめる",
+      "/",
+      "/essays/",
+      "/essays/work-and-ai/"
+    ],
+    "growth": []
+  },
+  "garden-notes/index.html": {
+    "cards": [],
+    "chapters": [],
+    "links": [
+      "#notes-2026-09",
+      "#notes-2026-10",
+      "#notes-2026-11",
+      "#notes-2026-12",
+      "/",
+      "/",
+      "/",
+      "/",
+      "/about/",
+      "/about/",
+      "/about/",
+      "/career/",
+      "/career/",
+      "/career/",
+      "/career/",
+      "/career/",
+      "/career/",
+      "/career/",
+      "/career/",
+      "/career/",
+      "/career/",
+      "/cases/",
+      "/cases/",
+      "/cases/",
+      "/cases/ai-technical-investigation/",
+      "/cases/ai-technical-investigation/",
+      "/cases/ai-technical-investigation/",
+      "/cases/ai-technical-investigation/",
+      "/cases/ai-technical-investigation/",
+      "/cases/ai-technical-investigation/",
+      "/cases/asset-management-app-a-architecture/",
+      "/cases/asset-management-app-a-architecture/",
+      "/cases/asset-management-app-a-architecture/",
+      "/cases/customer-support-ai-dx/",
+      "/cases/customer-support-ai-dx/",
+      "/cases/customer-support-ai-dx/",
+      "/cases/customer-support-ai-dx/",
+      "/cases/customer-support-ai-dx/",
+      "/cases/customer-support-ai-dx/",
+      "/cases/customer-support-ai-dx/poc-metadata-improvement/",
+      "/cases/specification-debt-review/",
+      "/cases/specification-debt-review/",
+      "/cases/specification-debt-review/",
+      "/cases/specification-debt-review/",
+      "/cases/system-understanding/",
+      "/cases/three-ai-maintenance/",
+      "/essays/",
+      "/essays/",
+      "/essays/ai-capability-and-organization/",
+      "/essays/ai-capability-and-organization/",
+      "/essays/ai-case-sharing-and-judgment/",
+      "/essays/ai-investment-and-organizational-judgment/",
+      "/essays/ai-investment-and-organizational-judgment/",
+      "/essays/ai-technical-debt-and-maintenance/",
+      "/essays/ai-verification-cost-and-learning/",
+      "/essays/from-ai-efficiency-to-value/",
+      "/essays/from-ai-efficiency-to-value/",
+      "/essays/human-ai-collaborative-review/",
+      "/essays/it-strategy-and-not-building/",
+      "/essays/it-strategy-and-not-building/",
+      "/essays/it-strategy-and-not-building/",
+      "/essays/it-strategy-and-not-building/",
+      "/essays/it-strategy-and-not-building/",
+      "/essays/legacy-change-and-retirement/",
+      "/sitemap/",
+      "/sitemap/"
+    ],
+    "growth": [
+      "2026-12-14",
+      "2026-12-13",
+      "2026-12-12",
+      "2026-12-11",
+      "2026-12-10",
+      "2026-12-09",
+      "2026-12-08",
+      "2026-12-06",
+      "2026-12-05",
+      "2026-12-04",
+      "2026-11-29",
+      "2026-11-28",
+      "2026-11-27",
+      "2026-11-26",
+      "2026-11-25",
+      "2026-11-24",
+      "2026-10-30",
+      "2026-10-29",
+      "2026-10-19",
+      "2026-10-18",
+      "2026-10-16",
+      "2026-10-12",
+      "2026-10-11",
+      "2026-10-10",
+      "2026-10-09",
+      "2026-10-08",
+      "2026-10-07",
+      "2026-10-06",
+      "2026-10-05",
+      "2026-10-04",
+      "2026-10-03",
+      "2026-09"
+    ]
+  },
+  "google57af630fc0ce16af.html": {
+    "cards": [],
+    "chapters": [],
+    "links": [],
+    "growth": []
+  },
+  "index.html": {
+    "cards": [
+      "cases/customer-support-ai-dx",
+      "cases/asset-management-app-a-architecture",
+      "essays/it-strategy-and-not-building"
+    ],
+    "chapters": [],
+    "links": [
+      "/career/",
+      "/cases/asset-management-app-a-architecture/",
+      "/cases/customer-support-ai-dx/",
+      "/essays/it-strategy-and-not-building/",
+      "/garden-notes/",
+      "/sitemap/"
+    ],
+    "growth": [
+      "2026-12-14",
+      "2026-12-13",
+      "2026-12-12"
+    ]
+  },
+  "projects/index.html": {
+    "cards": [
+      "cases/asset-management-app-a-architecture"
+    ],
+    "chapters": [],
+    "links": [
+      "/",
+      "/cases/asset-management-app-a-architecture/"
+    ],
+    "growth": []
+  },
+  "sitemap/index.html": {
+    "cards": [],
+    "chapters": [],
+    "links": [
+      "/",
+      "/",
+      "/about/",
+      "/about/",
+      "/career/",
+      "/career/",
+      "/cases/",
+      "/cases/ai-technical-investigation/",
+      "/cases/asset-management-app-a-architecture/",
+      "/cases/customer-support-ai-dx/",
+      "/cases/specification-debt-review/",
+      "/cases/system-understanding/",
+      "/cases/three-ai-maintenance/",
+      "/essays/ai-capability-and-organization/",
+      "/essays/ai-case-sharing-and-judgment/",
+      "/essays/ai-investment-and-organizational-judgment/",
+      "/essays/ai-roles-beyond-fde/",
+      "/essays/ai-technical-debt-and-maintenance/",
+      "/essays/ai-verification-cost-and-learning/",
+      "/essays/from-ai-efficiency-to-value/",
+      "/essays/human-ai-collaborative-review/",
+      "/essays/it-strategy-and-not-building/",
+      "/essays/legacy-change-and-retirement/",
+      "/essays/strategy-and-design/",
+      "/essays/work-and-ai/",
+      "/foundations/ai-business-design/evaluating-business-efficiency/",
+      "/garden-notes/",
+      "/garden-notes/",
+      "/projects/"
+    ],
+    "growth": []
+  },
+  "tools/client-id/index.html": {
+    "cards": [],
+    "chapters": [],
+    "links": [
+      "/"
+    ],
+    "growth": []
+  }
+}

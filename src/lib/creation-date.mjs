@@ -4,7 +4,5 @@ export function compareCreationDate(a, b) {
   return dateOrder || (a.id < b.id ? -1 : a.id > b.id ? 1 : 0);
 }
 
-/** Essay indexes place series covers before standalone essays, then use the shared creation-date order. */
-export function compareEssayOrder(a, b) {
-  return Number(Boolean(b.data.series)) - Number(Boolean(a.data.series)) || compareCreationDate(a, b);
-}
+/** Essay lists use the same creation-date order as every other article list. */
+export const compareEssayOrder = compareCreationDate;

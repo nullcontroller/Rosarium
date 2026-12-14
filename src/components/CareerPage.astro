@@ -1,5 +1,6 @@
 ---
-import { getEntry, render } from "astro:content";
+import { getEntry, getCollection, render } from "astro:content";
+import { sortArticleLists } from "../lib/related-content.mjs";
 import Site from "../layouts/Site.astro";
 import { brandAsset } from "../lib/brand-assets.mjs";
 import MarkdownBody from "./MarkdownBody.astro";
@@ -18,6 +19,7 @@ if (entry.body?.includes('data-career-case="ai-technical-investigation"')) {
 }
 const { headings } = await render(entry);
 const d = entry.data;
+const careerHtml = sortArticleLists(entry.rendered?.html || "", await getCollection("pages", publicEntry), ".career-case-grid");
 ---
 
 <Site
@@ -55,7 +57,7 @@ const d = entry.data;
     </p>
     </header>
     <div class="prose" data-section-panels="all">
-      <MarkdownBody html={entry.rendered?.html || ""} />
+      <MarkdownBody html={careerHtml} />
     </div>
   </article>
 </Site>

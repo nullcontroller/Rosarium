@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { load } from "cheerio";
-import { splitRelatedContent, relatedTargets, caseEvidenceLinks } from "../src/lib/related-content.mjs";
+import { splitRelatedContent, relatedTargets, caseEvidenceLinks, sortArticleLists } from "../src/lib/related-content.mjs";
 
 test("curated evidence links are bidirectional, bounded and do not repeat body links", () => {
   const studies = [{ book: "cases/a", design: ["foundations/p"] }, { book: "cases/b", design: ["foundations/p"] }, { book: "cases/c", design: ["foundations/p"] }];
@@ -37,3 +37,16 @@ test("ordinary related-word headings are not extracted and headings keep their b
   assert(!result.related.includes("最後の本題"));
 });
 
+
+const dated = (id, created_at, extra = {}) => ({id, data:{created_at,...extra}});
+test('related article lists sort known entries without changing membership or labels',()=>{
+ const html='<ul><li><a href="/old/">Old</a></li><li><a href="/new/">New</a></li></ul>';
+ const result=sortArticleLists(html,[dated('old','2020-01-01'),dated('new','2021-01-01')]);
+ assert(result.indexOf('/new/')<result.indexOf('/old/'));assert(result.includes('Old'));assert(result.includes('New'));
+});
+test('ordinary links, external lists and Book chapter order are preserved',()=>{
+ const html='<ol><li><a href="/chapter-one/">First</a></li><li><a href="/chapter-two/">Second</a></li></ol>';
+ assert.equal(sortArticleLists(html,[dated('chapter-one','2020-01-01',{series:'book',order:1}),dated('chapter-two','2021-01-01',{series:'book',order:2})]),html);
+ const mixed='<ul><li><a href="/old/">Old</a></li><li><a href="https://example.com/">External</a></li></ul>';
+ assert.equal(sortArticleLists(mixed,[dated('old','2020-01-01')]),mixed);
+});
