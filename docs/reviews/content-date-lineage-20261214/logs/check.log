@@ -2,10 +2,10 @@
 > check
 > astro check && node scripts/verify-content.mjs && node scripts/verify-content-health.mjs && node scripts/verify-prose-layout.mjs && node scripts/verify-content-ids.mjs && node scripts/verify-creation-dates.mjs --source-only
 
-10:41:12 [content] Syncing content
-10:41:12 [content] Synced content
-10:41:12 [types] Generated 1.11s
-10:41:12 [check] Getting diagnostics for Astro files in [checkout]...
+10:50:28 [content] Syncing content
+10:50:28 [content] Synced content
+10:50:28 [types] Generated 644ms
+10:50:28 [check] Getting diagnostics for Astro files in D:\99.Codexdata\.codex\worktrees\legacy-zenn-restore\Rosarium...
 [96mdocs/approved-ui-release-20261209/validate.mjs[0m:[93m1[0m:[93m26[0m - [93mwarning[0m[90m ts(6133): [0m'path' is declared but its value is never read.
 
 [7m1[0m import fs from 'node:fs';import path from 'node:path';import assert from 'node:assert/strict';import {load} from 'cheerio';import {execFileSync} from 'node:child_process';import {stripTypeScriptTypes} from 'node:module';import {recentGrowth} from '../../src/data/recent-growth.ts';
@@ -112,10 +112,10 @@
 [7m10[0m import { getArchiveGroup, archiveLifecycles } from "../src/lib/archive.ts";
 [7m  [0m [93m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
 
-[96mscripts/verify-creation-dates.mjs[0m:[93m1[0m:[93m172[0m - [93mwarning[0m[90m ts(6133): [0m'YAML' is declared but its value is never read.
+[96mscripts/verify-creation-dates.mjs[0m:[93m1[0m:[93m211[0m - [93mwarning[0m[90m ts(6133): [0m'YAML' is declared but its value is never read.
 
-[7m1[0m import fs from 'node:fs';import path from 'node:path';import assert from 'node:assert/strict';import {execFileSync} from 'node:child_process';import {load} from 'cheerio';import YAML from 'yaml';
-[7m [0m [93m                                                                                                                                                                           ~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[7m1[0m import {createHash} from 'node:crypto';import fs from 'node:fs';import path from 'node:path';import assert from 'node:assert/strict';import {execFileSync} from 'node:child_process';import {load} from 'cheerio';import YAML from 'yaml';
+[7m [0m [93m                                                                                                                                                                                                                  ~~~~~~~~~~~~~~~~~~~~~~~~[0m
 
 [96mscripts/verify-index.mjs[0m:[93m11[0m:[93m1[0m - [93mwarning[0m[90m ts(6192): [0mAll imports in import declaration are unused.
 
