@@ -1,0 +1,146 @@
+[
+  {
+    "file": "public/diagrams/editorial/business-value-constraints-narrow-dark.svg",
+    "sha256": "e20775d63fd213fef245cc83e385f2992047edb1b2e5cff6988df9e241a9d726",
+    "viewBox": "0 0 300 390",
+    "bytes": 3718
+  },
+  {
+    "file": "public/diagrams/editorial/business-value-constraints-narrow-light.svg",
+    "sha256": "0aa1631ad8827ca78a373417e1bb8e42a73784cdd2ddf97c354be071b1c33f54",
+    "viewBox": "0 0 300 390",
+    "bytes": 3718
+  },
+  {
+    "file": "public/diagrams/editorial/business-value-constraints-wide-dark.svg",
+    "sha256": "24d739cdefd2bf4c3fc4c8497ce40513f76e126d4b24054d449aaffac0a6d2e1",
+    "viewBox": "0 0 680 280",
+    "bytes": 3732
+  },
+  {
+    "file": "public/diagrams/editorial/business-value-constraints-wide-light.svg",
+    "sha256": "759552cd52a4d83150ab32200dfb05f066622657a68372cd5e9d36969de9d12f",
+    "viewBox": "0 0 680 280",
+    "bytes": 3732
+  },
+  {
+    "file": "public/diagrams/editorial/business-value-design-narrow-dark.svg",
+    "sha256": "8977c18484c7c5112c3c75e8d926399a45b0df938323d7f3df9b16bcc1e65103",
+    "viewBox": "0 0 300 484",
+    "bytes": 2791
+  },
+  {
+    "file": "public/diagrams/editorial/business-value-design-narrow-light.svg",
+    "sha256": "7a04cb57b9ebcfe26fbdaa75cef26804c1e5ff5f7e795670aabbd1a6afd2e2a4",
+    "viewBox": "0 0 300 484",
+    "bytes": 2791
+  },
+  {
+    "file": "public/diagrams/editorial/business-value-design-wide-dark.svg",
+    "sha256": "b8952b8e603fba9982d58d63e62ce7e8f2fff5ce862760152174928e10f45aaf",
+    "viewBox": "0 0 680 245",
+    "bytes": 3446
+  },
+  {
+    "file": "public/diagrams/editorial/business-value-design-wide-light.svg",
+    "sha256": "3dd2f7f061a8748f9a8273840136560506df601370cdf3f7521d6529f1df2cbd",
+    "viewBox": "0 0 680 245",
+    "bytes": 3446
+  },
+  {
+    "file": "public/diagrams/editorial/business-value-learning-narrow-dark.svg",
+    "sha256": "46bdda74045663bad6318ea8d5d33ba7a7af9c503bd8cd4ac80d3605fb08f4f2",
+    "viewBox": "0 0 300 338",
+    "bytes": 2570
+  },
+  {
+    "file": "public/diagrams/editorial/business-value-learning-narrow-light.svg",
+    "sha256": "fb480ae8bfaeda4e9a8e68fdc73c00d2448b83878f56fe412584d9c5916673f6",
+    "viewBox": "0 0 300 338",
+    "bytes": 2570
+  },
+  {
+    "file": "public/diagrams/editorial/business-value-learning-wide-dark.svg",
+    "sha256": "f2fb577117b4df3386d18e3a125b22bba91f643bc0e2f4321ee34e4e376c56d4",
+    "viewBox": "0 0 680 285",
+    "bytes": 2578
+  },
+  {
+    "file": "public/diagrams/editorial/business-value-learning-wide-light.svg",
+    "sha256": "98d4cffee768adc722b2fbc60bf38c91d525d7601c3c15258483b0faf3fa5401",
+    "viewBox": "0 0 680 285",
+    "bytes": 2578
+  },
+  {
+    "file": "public/diagrams/editorial/business-value-map-narrow-dark.svg",
+    "sha256": "3471f93755ec801871b23c7882aaab7e90801f921be0d06d02990194a588a1af",
+    "viewBox": "0 0 300 562",
+    "bytes": 4581
+  },
+  {
+    "file": "public/diagrams/editorial/business-value-map-narrow-light.svg",
+    "sha256": "33b8e5cb82717422f717d0f28ed8e8ed5a32fb2f253d043a5e13f140c828b0e8",
+    "viewBox": "0 0 300 562",
+    "bytes": 4581
+  },
+  {
+    "file": "public/diagrams/editorial/business-value-map-wide-dark.svg",
+    "sha256": "81bb8fe095333b68ef6df57e5bbbe65df4dc5fd4980dea3aad0030bf5ce65f95",
+    "viewBox": "0 0 680 362",
+    "bytes": 4511
+  },
+  {
+    "file": "public/diagrams/editorial/business-value-map-wide-light.svg",
+    "sha256": "982161bde0c1f9d6a6c4dcefc0b7de1993c447bd5c4678abfd5610047599dd93",
+    "viewBox": "0 0 680 362",
+    "bytes": 4511
+  },
+  {
+    "file": "public/diagrams/editorial/business-value-outcomes-narrow-dark.svg",
+    "sha256": "30f9a32b043a98c060837784e9e922cc09557b637d560ccc4c9ee38465005e9e",
+    "viewBox": "0 0 300 432",
+    "bytes": 2653
+  },
+  {
+    "file": "public/diagrams/editorial/business-value-outcomes-narrow-light.svg",
+    "sha256": "78f0d136eb39b5070ad9dc5cddc2262aaab59fbf364ac9eacf303c547515e6b4",
+    "viewBox": "0 0 300 432",
+    "bytes": 2653
+  },
+  {
+    "file": "public/diagrams/editorial/business-value-outcomes-wide-dark.svg",
+    "sha256": "3a69eeca146d308553b0e2158a0db01b30cc9f3c7ab1a15a10ce379719341c2e",
+    "viewBox": "0 0 680 220",
+    "bytes": 2821
+  },
+  {
+    "file": "public/diagrams/editorial/business-value-outcomes-wide-light.svg",
+    "sha256": "ef7b5fbf164e1a9990cdd4a9c27082cde88a2abb5ddcad9390d66dbc73f74a42",
+    "viewBox": "0 0 680 220",
+    "bytes": 2821
+  },
+  {
+    "file": "public/diagrams/editorial/business-value-redesign-narrow-dark.svg",
+    "sha256": "49d8f8d2c1cc3799ace9db8ea256de0b6aa0067bdd65f184004c7081f2b189ac",
+    "viewBox": "0 0 300 502",
+    "bytes": 5423
+  },
+  {
+    "file": "public/diagrams/editorial/business-value-redesign-narrow-light.svg",
+    "sha256": "b61e3d6ce025bf6db7228d9d5a523f65dd92292e5557df6dc0f1ea2574e9f122",
+    "viewBox": "0 0 300 502",
+    "bytes": 5423
+  },
+  {
+    "file": "public/diagrams/editorial/business-value-redesign-wide-dark.svg",
+    "sha256": "74f1ee25acb4146c4423120ea77cd79b79f39418d00b8d262dbe0c2053a97264",
+    "viewBox": "0 0 680 342",
+    "bytes": 6004
+  },
+  {
+    "file": "public/diagrams/editorial/business-value-redesign-wide-light.svg",
+    "sha256": "1cdb9e1b17bdd2df8702a077a466046ac54f05928ff30622dca0303cbe54d02c",
+    "viewBox": "0 0 680 342",
+    "bytes": 6004
+  }
+]

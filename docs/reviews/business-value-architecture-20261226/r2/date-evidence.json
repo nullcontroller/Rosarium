@@ -1,0 +1,23 @@
+{
+  "baseline": "a1036335143c268cec8c15c2640648f92c02ea0c",
+  "editorialDate": "2026-12-26",
+  "basis": "Git author and committer timestamps of first essay addition and profile revision, and Windows local date in Asia/Tokyo",
+  "evidence": [
+    "a1036335143c268cec8c15c2640648f92c02ea0c 2026-12-26T20:01:43+09:00 2026-12-26T20:01:43+09:00 Redesign author profile around business value and prepare review evidence",
+    "b8fee089bf73a9c6aa460a93cde72c3428f0e5bd 2026-12-26T19:18:24+09:00 2026-12-26T19:18:24+09:00 Draft business architecture essay grounded in business value"
+  ],
+  "essay": {
+    "createdBefore": "2026-12-14",
+    "createdAfter": "2026-12-26",
+    "updatedAfter": "2026-12-26",
+    "firstPublished": null
+  },
+  "profile": {
+    "createdUnchanged": "2026-09-19",
+    "publishedUnchanged": "2026-09-22",
+    "updatedBefore": "2026-12-14",
+    "updatedAfter": "2026-12-26"
+  },
+  "otherArticlesUnchanged": true,
+  "publicHistoryAdded": false
+}

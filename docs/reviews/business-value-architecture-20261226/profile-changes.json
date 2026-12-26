@@ -5,7 +5,7 @@
     {
       "file": "src/content/career/overview.md",
       "beforeSha256": "8e549d63dd881747d71ed93224b8c3ad7fd45bb872de1d71906f7bdd080342b3",
-      "afterSha256": "1d685a669ba600a5103e33cf81a6564176c3474044616df1e025d901488c2591"
+      "afterSha256": "7b1fc826a1d09e54750e53fc1aaa547533c6e95b7945f23597e374d6e10d5027"
     },
     {
       "file": "public/diagrams/editorial/career-expertise-wide-light.svg",
@@ -84,7 +84,7 @@
   ],
   "initialPublicationUnchanged": "2026-09-22",
   "creationUnchanged": "2026-09-19",
-  "lastUpdated": "2026-12-14",
+  "lastUpdated": "2026-12-26",
   "listingLinksAdded": [
     "#専門領域",
     "#業務設計業務改革",
