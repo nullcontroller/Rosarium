@@ -1,0 +1,22 @@
+{
+  "analyticsLoaders": 0,
+  "caseCount": 5,
+  "description": "業務価値から業務・組織・システムを考えるビジネスアーキテクトを志向する立林裕太朗のプロフィール。ソフトウェア開発・保守、要件定義、生成AI・RAGの実務経験と、今後深めたい専門領域を紹介します。",
+  "documentWidth": 1425,
+  "images": [
+    {
+      "complete": true,
+      "naturalWidth": 680,
+      "src": "/diagrams/editorial/career-expertise-wide-dark.svg",
+      "width": 680
+    }
+  ],
+  "literalEmphasis": false,
+  "theme": "dark",
+  "title": "著者について | 立林裕太朗の業務設計・システム設計とキャリア志向 | Rosarium",
+  "url": "http://localhost:4325/career/#%E4%BB%A3%E8%A1%A8%E5%AE%9F%E7%B8%BE%E8%A8%AD%E8%A8%88%E4%BA%8B%E4%BE%8B",
+  "viewport": {
+    "height": 1000,
+    "width": 1440
+  }
+}

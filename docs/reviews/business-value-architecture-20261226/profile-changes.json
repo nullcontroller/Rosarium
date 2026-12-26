@@ -1,0 +1,99 @@
+{
+  "baseline": "b8fee089bf73a9c6aa460a93cde72c3428f0e5bd",
+  "scope": "Author-approved profile text, metadata and its expertise diagram only",
+  "files": [
+    {
+      "file": "src/content/career/overview.md",
+      "beforeSha256": "8e549d63dd881747d71ed93224b8c3ad7fd45bb872de1d71906f7bdd080342b3",
+      "afterSha256": "1d685a669ba600a5103e33cf81a6564176c3474044616df1e025d901488c2591"
+    },
+    {
+      "file": "public/diagrams/editorial/career-expertise-wide-light.svg",
+      "beforeSha256": "b70595827001abc89a2c933eefce8a362536047818280b0fc20d2a8dbf49cca6",
+      "afterSha256": "cc0778d9345a0dc3d520355875b31ecca9b290d4e5f255b6f7b3650e6255832a"
+    },
+    {
+      "file": "public/diagrams/editorial/career-expertise-wide-dark.svg",
+      "beforeSha256": "119065bdd508b4be3c5b6f0dd6db0c731f2444c251c23364434bf8aab65d83b8",
+      "afterSha256": "e77a9b7d3bfd786a62cca8c45446afcd177198d4303e3d1e3f0b384e5e387356"
+    },
+    {
+      "file": "public/diagrams/editorial/career-expertise-narrow-light.svg",
+      "beforeSha256": "e327d7b4f2d290b0fc803f8adf3606dcfe9531c218e33fab41d51f91e106d7f8",
+      "afterSha256": "5820f23429a870aa05b4ad0b670ffddfe24a1b961db4d7dd541edaa8b7f25779"
+    },
+    {
+      "file": "public/diagrams/editorial/career-expertise-narrow-dark.svg",
+      "beforeSha256": "8b936083c194c697cffff64f93e0a828152b39c5411993112b1a7ecdd3f41032",
+      "afterSha256": "3e810527279c1e13108cd7373caf93e975ffe1c5fe827523538e69f3eb4f7c99"
+    },
+    {
+      "file": "scripts/verify-creation-dates.mjs",
+      "beforeSha256": "113c0318832b2cd1194986d960c17bf9e04382e6544cf2d5485ec615e422b99f",
+      "afterSha256": "8b96add2e43175e1de9391313211175de3856bfe0487c0e73a69692575175df7",
+      "purpose": "Validate the approved profile update date while preserving its original creation/publication evidence"
+    },
+    {
+      "file": "scripts/verify-public-site.mjs",
+      "beforeSha256": "5d45cbe742a2f164c856f5496cbca3b65cbd33f8467542033275a6ffcd69fbfc",
+      "afterSha256": "497e446c4b2dec31647c8ebea6e6453140ab817192bb9a4522222c43a0c86f2f",
+      "purpose": "Verify the author-approved profile headings, career direction and five evidence cards"
+    },
+    {
+      "file": "scripts/verify-listing-order.mjs",
+      "beforeSha256": "1e9adb3c6d8e47cabde01a5dba1bf1a32e2835670e11c611bd8bee36c3a6520d",
+      "afterSha256": "f9678c0518305db7af14b924465843574131711a0dc8f6796961762b39c9957f",
+      "purpose": "Verify the author-approved profile headings, career direction and five evidence cards"
+    },
+    {
+      "file": "src/data/editorial-native-diagrams.json",
+      "beforeSha256": "2668d21eb884fff7716caa33ee7f5c1350035c627ef8328dbeb692d9d8e61d95",
+      "afterSha256": "41f02a9c64e2a48ed4056ffb13afb6730716c074134b924d742908c07afbf9f9",
+      "purpose": "Remove only the outdated profile diagram override and verify actual served SVG paths"
+    },
+    {
+      "file": "src/data/flow-connections.json",
+      "beforeSha256": "6d76c4b5a6ea282f0a6d64f12516fb385d2d6dc8fb5d3d7ae3923b0790309e50",
+      "afterSha256": "847abba51f160e8c1bde3f4a98cdbd6bdd0e66b98a71117c0bf1e2392c7e185b",
+      "purpose": "Remove only the outdated profile diagram override and verify actual served SVG paths"
+    },
+    {
+      "file": "scripts/verify-index.mjs",
+      "beforeSha256": "c72ee8f38656fdbd4d4c1f46445b9ec6caa2444ee69e63381808b54d826bef67",
+      "afterSha256": "886bd7c100382fd7f21cb9d911d87cd1b053c6e778aded249d0c91f417cbf434",
+      "purpose": "Remove only the outdated profile diagram override and verify actual served SVG paths"
+    }
+  ],
+  "protectedOriginalCaseCards": [
+    {
+      "id": "customer-support-ai-dx",
+      "sha256": "b5354b8ce72c041dc0cdc27d06bac496ab27365f07bc8a147737d2a67e7abac2"
+    },
+    {
+      "id": "ai-technical-investigation",
+      "sha256": "e7c886c635b262398dd224be56e994d0cee9f598d50de2ae6e1edd2431cfc3c4"
+    },
+    {
+      "id": "three-ai-maintenance",
+      "sha256": "77210cbcc6a48e2895cd31b405fbd023f31247f1a8494b2557a5e5faa87952c0"
+    },
+    {
+      "id": "specification-debt-review",
+      "sha256": "6c201aa9b3b048ed4f2462a6ebc613f0f39049caea79dba6f50e851437a3f2cc"
+    }
+  ],
+  "initialPublicationUnchanged": "2026-09-22",
+  "creationUnchanged": "2026-09-19",
+  "lastUpdated": "2026-12-14",
+  "listingLinksAdded": [
+    "#専門領域",
+    "#業務設計業務改革",
+    "#システム企画アーキテクチャ",
+    "#aiの業務適用",
+    "#ソフトウェアエンジニアリング",
+    "/cases/system-understanding/"
+  ],
+  "listingLinksRemoved": [
+    "#現在の専門性"
+  ]
+}

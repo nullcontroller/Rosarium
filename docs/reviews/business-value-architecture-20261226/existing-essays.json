@@ -1,0 +1,93 @@
+{
+  "baseline": "5968f58ca89949ed2ecaaf260d30b9355270c878",
+  "entries": [
+    {
+      "file": "src/content/essays/ai-capability-and-organization.md",
+      "title": "AIの進化を、組織の業務能力へつなげる",
+      "created_at": "2026-11-24",
+      "last_updated": "2026-12-14",
+      "fullTextReviewed": true,
+      "sha256": "56c2856140a250697e22e7d6890e70a7a73201b70211cc46bbe6e2f57504d25d"
+    },
+    {
+      "file": "src/content/essays/ai-case-sharing-and-judgment.md",
+      "title": "AI活用事例は、なぜノウハウにならないのか",
+      "created_at": "2026-11-24",
+      "last_updated": "2026-12-14",
+      "fullTextReviewed": true,
+      "sha256": "324903e7336502fb8861b29923b89ef147da279e4b2efef4c61b57c7d90c1153"
+    },
+    {
+      "file": "src/content/essays/ai-investment-and-organizational-judgment.md",
+      "title": "AI時代のIT投資戦略 ― 判断力を企業の資産にする",
+      "created_at": "2026-12-06",
+      "last_updated": "2026-12-14",
+      "fullTextReviewed": true,
+      "sha256": "d55485ea5b2108168cabb11e6476c99133ef9d520793dce7457340fd144df96b"
+    },
+    {
+      "file": "src/content/essays/ai-roles-beyond-fde.md",
+      "title": "AIの業務適用を、職種名ではなく責任から設計する",
+      "created_at": "2026-09-21",
+      "last_updated": "2026-12-14",
+      "fullTextReviewed": true,
+      "sha256": "c14c25ce07059a6f59dba904dd03fbdfac9519241d368081d5885ea918210baa"
+    },
+    {
+      "file": "src/content/essays/ai-technical-debt-and-maintenance.md",
+      "title": "技術的負債を、何を根拠に返すのか",
+      "created_at": "2026-12-08",
+      "last_updated": "2026-12-14",
+      "fullTextReviewed": true,
+      "sha256": "2c668d49cb64c984db828134b9394135672f2cba62177f44d6f6d12398b08855"
+    },
+    {
+      "file": "src/content/essays/ai-verification-cost-and-learning.md",
+      "title": "AI時代の技術検証戦略 ― 何を試し、何を学び、いつ撤退するか",
+      "created_at": "2026-11-24",
+      "last_updated": "2026-12-14",
+      "fullTextReviewed": true,
+      "sha256": "0b9c24e408b83681edaac645743f83aec4094c5f8b1760cda0921c5d7c0409df"
+    },
+    {
+      "file": "src/content/essays/from-ai-efficiency-to-value.md",
+      "title": "AIで生まれた時間を、何へ配分するか",
+      "created_at": "2026-10-16",
+      "last_updated": "2026-12-14",
+      "fullTextReviewed": true,
+      "sha256": "0aaf3dd3353828a59e86cd83ed1f17a3d28a373b6da4fb3db87a4ec16d34f0d0"
+    },
+    {
+      "file": "src/content/essays/human-ai-collaborative-review.md",
+      "title": "人間とAIのレビューを、受入条件から設計する",
+      "created_at": "2026-12-08",
+      "last_updated": "2026-12-14",
+      "fullTextReviewed": true,
+      "sha256": "478cb5c465999b5d48cbeae0e2d3dbed2ff76f1b0e53dcdeb038d3fb3a021feb"
+    },
+    {
+      "file": "src/content/essays/it-strategy-and-not-building.md",
+      "title": "AIで作れる時代に、保守できる範囲を設計する ― 作る・使う・作らないの判断",
+      "created_at": "2026-10-03",
+      "last_updated": "2026-12-14",
+      "fullTextReviewed": true,
+      "sha256": "e1372b83759c5e63a8c42bc6e1b8330c8952cdf96b44a5f3c446c110a9229518"
+    },
+    {
+      "file": "src/content/essays/legacy-change-and-retirement.md",
+      "title": "レガシーシステムは、変えやすくしながら終わらせる",
+      "created_at": "2026-10-03",
+      "last_updated": "2026-12-14",
+      "fullTextReviewed": true,
+      "sha256": "ef41e6be576852969fd0a6be1cc76aa44c89ee70de4c3368ccc055eff69d098a"
+    },
+    {
+      "file": "src/content/foundations/ai-business-design/evaluating-business-efficiency.md",
+      "title": "AIで速く作れても、仕事は速く終わらない",
+      "created_at": "2026-09-21",
+      "last_updated": "2026-12-14",
+      "fullTextReviewed": true,
+      "sha256": "5e10344d838358f263cd9b6af44c51cb7b2bc0b74056a098e50ac0473db06377"
+    }
+  ]
+}

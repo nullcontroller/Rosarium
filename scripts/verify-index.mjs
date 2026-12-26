@@ -79,7 +79,10 @@ for(const role of ['cases','projects',...essayCategories.map(essayCategoryPath)]
  assert.deepEqual([...links].sort(),expected.map(e=>e.id).sort(),`${role}: missing or misplaced content`);
  assert.deepEqual(links,(role==='cases' ? [ ...expected.filter(e=>projectCaseIds.includes(e.id)).sort(compareCreationDate), ...expected.filter(e=>!projectCaseIds.includes(e.id)).sort(compareCreationDate)] : expected.sort(compareCreationDate)).map(e=>e.id),`${role}: creation date descending, then stable ID`);
 }
-const career=page('career');assert.equal(career('[data-career-case]').length,4);assert.equal(career('[data-career-case] a[href^="/cases/"]').length,4);assert(career('a[href*="linkedin.com"]').length);
+const career=page('career');
+const expertiseSources=career('[data-career-diagram="expertise"] img').map((_,el)=>career(el).attr('src')).get().sort();
+assert.deepEqual(expertiseSources,['wide','narrow'].flatMap(layout=>['light','dark'].map(theme=>`/diagrams/editorial/career-expertise-${layout}-${theme}.svg`)).sort(),'Career must serve the revised dedicated diagram, not an older generated alias');
+assert.equal(career('[data-career-case]').length,5);assert.equal(career('[data-career-case] a[href^="/cases/"]').length,5);assert(career('a[href*="linkedin.com"]').length);
 assert.equal(page('cases')('main [data-lifecycle=obsolete]').length,0,'Obsolete publication classification is abolished');
 for(const [group,ids] of [['project-cases',projectCaseIds],['contribution-cases',['cases/three-ai-maintenance','cases/ai-technical-investigation','cases/specification-debt-review']]]) assert.deepEqual(page('cases')(`section[aria-labelledby=${group}] [data-content-id]`).map((_,el)=>page('cases')(el).attr('data-content-id')).get().sort(),[...ids].sort(),group);
 const essays=page('essays');

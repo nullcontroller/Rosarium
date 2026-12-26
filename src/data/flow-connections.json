@@ -1840,43 +1840,6 @@
     ]
   },
   {
-    "key": "editorial/career-expertise",
-    "title": "現在の専門性から今後のキャリアへ",
-    "sources": [
-      "/diagrams/editorial/career-expertise-wide"
-    ],
-    "nodes": [
-      {
-        "id": "current",
-        "label": "現在の専門性\n既存システムの\n理解・保守・改善\n要件定義・\nシステム設計\nAIの業務適用"
-      },
-      {
-        "id": "judgment",
-        "label": "技術的な判断力\n調査・設計・検証・改善"
-      },
-      {
-        "id": "future",
-        "label": "今後目指す方向\nITストラテジスト\nシステムアーキテクト"
-      }
-    ],
-    "edges": [
-      {
-        "from": "current",
-        "to": "judgment",
-        "label": "専門性を横断して判断"
-      },
-      {
-        "from": "judgment",
-        "to": "future",
-        "label": "今後目指す専門領域"
-      }
-    ],
-    "notes": [
-      "現在の専門性",
-      "今後目指す方向"
-    ]
-  },
-  {
     "key": "editorial/it-investment-internalization",
     "title": "三つの内製化は異なる投資目的",
     "sources": [

@@ -1,4 +1,4 @@
-import {beforeEssayVisuals} from "./essay-visual-fixture.mjs";
+import {beforeEssayVisuals,careerRedesign} from "./essay-visual-fixture.mjs";
 import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
@@ -19,7 +19,8 @@ for(const [file,before] of Object.entries(baseline)){
  const cards=$('main [data-content-id]').map((_,e)=>$(e).attr('data-content-id')).get();
  assert.deepEqual([...cards].sort(),[...before.cards].sort(),file+': membership');
  assert.deepEqual($('[data-case-contents] a[href],.pagination a[href]').map((_,e)=>$(e).attr('href')).get(),before.chapters,file+': chapter navigation');
- assert.deepEqual($('main a[href]').map((_,e)=>$(e).attr('href')).get().sort(),before.links,file+': link membership');
+ const expectedLinks=file==='career/index.html' ? before.links.filter(href=>!careerRedesign.listingLinksRemoved.includes(href)).concat(careerRedesign.listingLinksAdded).sort() : before.links;
+ assert.deepEqual($('main a[href]').map((_,e)=>$(e).attr('href')).get().sort(),expectedLinks,file+': link membership');
  const growth=$('[data-growth-date]').map((_,e)=>$(e).attr('data-growth-date')).get();assert.deepEqual(growth,before.growth,file+': Garden Notes history');assert.deepEqual(growth,[...growth].sort().reverse(),file+': Garden Notes descending');
  let groups=0;
  $('main .document-list').each((_,el)=>{const ids=$(el).find('[data-content-id]').map((_,e)=>$(e).attr('data-content-id')).get();check(ids,file+': card order');if(ids.length)groups++;});

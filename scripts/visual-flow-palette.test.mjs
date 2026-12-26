@@ -1,3 +1,4 @@
+import {beforeCareerRedesign} from './essay-visual-fixture.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -27,7 +28,7 @@ test('every recoloured published SVG retains its complete non-colour source', ()
   const records = JSON.parse(fs.readFileSync('docs/visual-quality/flow-palette-audit.json')).filter(row => row.nonColourSha256);
   assert.equal(records.length, 124);
   for (const row of records) {
-    const source = fs.readFileSync('public' + row.asset, 'utf8');
+    const source = beforeCareerRedesign('public'+row.asset,fs.readFileSync('public'+row.asset,'utf8').replaceAll('\r\n','\n'));
     assert.equal(createHash('sha256').update(colorInvariantSvg(source)).digest('hex'), row.nonColourSha256, row.asset);
     assert.equal(createHash('sha256').update(source.replaceAll('\r\n', '\n')).digest('hex'), row.afterSha256, row.asset);
   }
