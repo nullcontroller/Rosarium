@@ -1,1 +1,2 @@
-export const manualRoutes = ["", "about", "sitemap", "garden-notes", "career", "cases", "projects", "essays", "essays/strategy-and-design", "essays/work-and-ai"];
+import { essayCategories, essayCategoryPath } from "../data/essay-categories.mjs";
+export const manualRoutes = ["", "about", "sitemap", "garden-notes", "career", "cases", "projects", "essays", ...essayCategories.map(essayCategoryPath)];

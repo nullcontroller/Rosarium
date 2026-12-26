@@ -56,7 +56,7 @@ test("historical pre-timeline: planning publication and Career aspirations retai
   const direction = text.split("## 目指すキャリア")[1]?.split("\n## ")[0];
   assert(direction, "Career must distinguish the desired career from current experience");
   assert.match(direction, /ビジネスアーキテクト/);
-  assert.match(direction, /今後深める三つの専門領域/);
+  assert.match(direction, /中心となるキャリア志向と、それを支える専門性/);
   assert.match(direction, /ITストラテジスト/);
   assert.match(direction, /システムアーキテクト/);
   assert.match(direction, /技術専門職/);

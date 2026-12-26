@@ -1,0 +1,30 @@
+[
+  {
+    "before": "## 作業が速くなった後も、顧客が待っている",
+    "after": "## 作業が速くなっても、業務価値が高まるとは限らない"
+  },
+  {
+    "before": "AIで作業が速くなっても、顧客へ届く価値は同じ割合では増えない。",
+    "after": "AIで作業が速くなっても、業務価値は同じ割合では高まらない。"
+  },
+  {
+    "before": "**企業が誰にどの価値を届け、そのために何ができなければならないかを定め、業務・組織・情報・システムを結び直すこと**",
+    "after": "**企業が実現すべき業務価値と、そのために必要な能力を定め、業務・組織・情報・システムを結び直すこと**"
+  },
+  {
+    "before": "[業務能力とバリューストリームの関係（同資料§5.2〜5.3）](https://cdn.ymaws.com/www.businessarchitectureguild.org/resource/resmgr/public_resources/Business_Architecture_Metamo.pdf#page=14)",
+    "after": "[1：業務能力とバリューストリームの関係（同資料§5.2〜5.3）](#reference-guild)"
+  },
+  {
+    "before": "[作業方法の問い直し（第4版、第8章）](https://www.ilo.org/public/libdoc/ilo/1992/92B09_329_engl.pdf#page=112)",
+    "after": "[2：作業方法の問い直し（第4版、第8章）](#reference-ilo)"
+  },
+  {
+    "before": "[The Productivity J-Curve（2021）](https://www.aeaweb.org/articles?id=10.1257/mac.20180386)",
+    "after": "[3：The Productivity J-Curve（2021）](#reference-aea)"
+  },
+  {
+    "before": "[デジタルスキル標準ver.2.0「ビジネスアーキテクト」](https://www.ipa.go.jp/jinzai/skill-standard/dss/rcu1hd000000j76k-att/dss_ver2.0.pdf#page=77)",
+    "after": "[4：デジタルスキル標準ver.2.0「ビジネスアーキテクト」](#reference-ipa)"
+  }
+]

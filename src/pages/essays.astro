@@ -1,16 +1,23 @@
 ---
+import { getCollection } from "astro:content";
 import Site from "../layouts/Site.astro";
 import PageHeader from "../components/PageHeader.astro";
-import { essayCategories, essayCategoryPath } from "../data/essay-categories.mjs";
-import { url } from "../lib/site";
-const summary = "何を作り、何を人間の判断に残すか。私の問題意識と判断原則を、関心のあるテーマから読めます。";
+import ContentLink from "../components/ContentLink.astro";
+import { essayCategories, essayCategoryPath, essayCategoryEntries } from "../data/essay-categories.mjs";
+import { businessArchitectureVisible } from "../lib/business-architecture-discovery.mjs";
+import { publicEntry, url } from "../lib/site";
+const all = await getCollection("pages", entry => publicEntry(entry) || businessArchitectureVisible(entry, process.env.ROSARIUM_DRAFT_PREVIEW));
+const summary = "業務価値を中心に、戦略・業務・組織・システムをつなぐ。ビジネスアーキテクチャを軸に、私の問題意識と設計判断を四つの領域から紹介します。";
 ---
 <Site title="論考" section="essays" summary={summary}>
   <PageHeader title="論考" summary={summary} />
   {essayCategories.map(category => (
-    <section class="information-panel">
+    <section class="information-panel" aria-label={category.title}>
       <h2><a href={url(essayCategoryPath(category))}>{category.title}</a></h2>
       <p>{category.summary}</p>
+      <div class="document-list" data-essay-category={category.slug}>
+        {essayCategoryEntries(category, all).map((entry: (typeof all)[number]) => <ContentLink entry={entry} heading="h3" />)}
+      </div>
     </section>
   ))}
 </Site>

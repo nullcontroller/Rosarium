@@ -7,7 +7,7 @@ import { navigationGroups } from "../lib/navigation";
 import { publicEntry, url } from "../lib/site";
 import { compareCreationDate } from "../lib/creation-date.mjs";
 import { iconForEntry, iconForPath } from "../lib/icons";
-import { essayCategories, essayCategoryFor, essayCategoryPath } from "../data/essay-categories.mjs";
+import { essayCategories, essayCategoryPath, essayCategoryEntries } from "../data/essay-categories.mjs";
 const entries = (await getCollection("pages", publicEntry))
   .filter(entry => !entry.data.series || entry.data.order === 0).sort(compareCreationDate);
 const linksFor = (items: typeof entries) => items.map(entry => ({ path:entry.id, title:entry.data.title, icon:iconForEntry(entry) }));
@@ -17,7 +17,7 @@ const sections = [
   { title:"プロフィール", path:"career", links:navigationGroups.find(group => group.id === "profile")!.items },
   { title:"開発事例", path:"cases", links:linksFor(cases) },
   { title:"個人開発", path:"projects", links:linksFor(entries.filter(entry => entry.id.startsWith("cases/asset-management-app-a-architecture"))) },
-  ...essayCategories.map(category => ({title:category.title, path:essayCategoryPath(category), links:linksFor(entries.filter(entry => essayCategoryFor(entry)?.slug === category.slug))})),
+  ...essayCategories.map(category => ({title:category.title, path:essayCategoryPath(category), links:linksFor(essayCategoryEntries(category, entries))})),
   { title:"Garden Notes", path:"garden-notes", links:[{path:"garden-notes",title:"Garden Notes",icon:iconForPath("updates")}] },
 ];
 ---

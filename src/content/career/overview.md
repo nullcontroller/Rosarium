@@ -1,7 +1,7 @@
 ---
 title: "著者について"
-seo_title: "著者について | 立林裕太朗の業務設計・システム設計とキャリア志向"
-summary: "業務価値から業務・組織・システムを考えるビジネスアーキテクトを志向する立林裕太朗のプロフィール。ソフトウェア開発・保守、要件定義、生成AI・RAGの実務経験と、今後深めたい専門領域を紹介します。"
+seo_title: "著者について | 立林裕太朗のビジネスアーキテクトへの志向と専門性"
+summary: "業務価値から業務・組織・システムを考えるビジネスアーキテクトを志向する立林裕太朗のプロフィール。ソフトウェア工学を基盤に、業務設計、IT戦略・システム企画、アーキテクチャ、AI・デジタル技術の業務適用へ専門性を広げます。"
 layer: career
 status: stable
 created_at: "2026-09-19"
@@ -27,12 +27,12 @@ published_at: "2026-09-22"
 
 <figure class="diagram diagram-static editorial-figure" data-career-diagram="expertise">
 <div class="editorial-wide">
-<img class="diagram-light" src="/diagrams/editorial/career-expertise-wide-light.svg" width="680" height="350" alt="現在のソフトウェア開発・保守、要件定義・システム設計、生成AI・RAGの経験を基盤に、業務価値から業務能力と企業の仕組みを設計するビジネスアーキテクトを志向する。IT戦略とシステムアーキテクチャの専門性を深め、構想から実現を支える。" loading="lazy" decoding="async" />
-<img class="diagram-dark" src="/diagrams/editorial/career-expertise-wide-dark.svg" width="680" height="350" alt="現在のソフトウェア開発・保守、要件定義・システム設計、生成AI・RAGの経験を基盤に、業務価値から業務能力と企業の仕組みを設計するビジネスアーキテクトを志向する。IT戦略とシステムアーキテクチャの専門性を深め、構想から実現を支える。" loading="lazy" decoding="async" />
+<img class="diagram-light" src="/diagrams/editorial/career-expertise-wide-light.svg" width="680" height="400" alt="中心となるキャリア志向はビジネスアーキテクト。業務設計・業務改革、IT戦略・システム企画、システムアーキテクチャ、AI・デジタル技術の業務適用を支える専門領域とし、2016年からのソフトウェアエンジニアリングの実務経験を共通基盤に置く。" loading="lazy" decoding="async" />
+<img class="diagram-dark" src="/diagrams/editorial/career-expertise-wide-dark.svg" width="680" height="400" alt="中心となるキャリア志向はビジネスアーキテクト。業務設計・業務改革、IT戦略・システム企画、システムアーキテクチャ、AI・デジタル技術の業務適用を支える専門領域とし、2016年からのソフトウェアエンジニアリングの実務経験を共通基盤に置く。" loading="lazy" decoding="async" />
 </div>
 <div class="editorial-narrow">
-<img class="diagram-light" src="/diagrams/editorial/career-expertise-narrow-light.svg" width="280" height="550" alt="現在のソフトウェア開発・保守、要件定義・システム設計、生成AI・RAGの経験を基盤に、業務価値から業務能力と企業の仕組みを設計するビジネスアーキテクトを志向する。IT戦略とシステムアーキテクチャの専門性を深め、構想から実現を支える。" loading="lazy" decoding="async" />
-<img class="diagram-dark" src="/diagrams/editorial/career-expertise-narrow-dark.svg" width="280" height="550" alt="現在のソフトウェア開発・保守、要件定義・システム設計、生成AI・RAGの経験を基盤に、業務価値から業務能力と企業の仕組みを設計するビジネスアーキテクトを志向する。IT戦略とシステムアーキテクチャの専門性を深め、構想から実現を支える。" loading="lazy" decoding="async" />
+<img class="diagram-light" src="/diagrams/editorial/career-expertise-narrow-light.svg" width="280" height="550" alt="中心となるキャリア志向はビジネスアーキテクト。業務設計・業務改革、IT戦略・システム企画、システムアーキテクチャ、AI・デジタル技術の業務適用を支える専門領域とし、2016年からのソフトウェアエンジニアリングの実務経験を共通基盤に置く。" loading="lazy" decoding="async" />
+<img class="diagram-dark" src="/diagrams/editorial/career-expertise-narrow-dark.svg" width="280" height="550" alt="中心となるキャリア志向はビジネスアーキテクト。業務設計・業務改革、IT戦略・システム企画、システムアーキテクチャ、AI・デジタル技術の業務適用を支える専門領域とし、2016年からのソフトウェアエンジニアリングの実務経験を共通基盤に置く。" loading="lazy" decoding="async" />
 </div>
 </figure>
 
@@ -40,44 +40,67 @@ published_at: "2026-09-22"
 
 ## 専門領域
 
+<section class="career-case" data-career-center aria-labelledby="ビジネスアーキテクト">
+
+<p class="career-domain">中心となるキャリア志向</p>
+
+### ビジネスアーキテクト
+
+業務価値を起点として、必要な業務能力、業務プロセス、組織、情報、システムを設計し、価値の実現と継続的な改善につなげる専門職を志向しています。
+
+<p data-business-architecture-link>この設計思想を、論考「<a href="/essays/business-value-and-business-architecture/">AI時代のビジネスアーキテクチャ ― 業務価値から企業の仕組みを再設計する</a>」で説明しています。</p>
+</section>
+
+ビジネスアーキテクチャを支える四つの専門領域を、現在の経験を基に深めていきます。
+
 <div class="career-case-grid" data-career-specialties>
 <section class="career-case" aria-labelledby="業務設計業務改革">
 
 ### 業務設計・業務改革
 
 <dl>
-<dt><strong>現在の実務経験</strong></dt><dd><ul><li>顧客サポートの問い合わせ業務を分析し、自動回答の対象と、人間の判断を必要とする範囲を整理。</li><li>業務目標と担当者の判断条件を、システム要求・検索対象制御・回答可否の設計へ具体化。</li></ul></dd>
-<dt><strong>今後深める領域</strong></dt><dd><ul><li>提供価値から必要な業務能力を考える。</li><li>As-Is / To-Be設計、ECRS、業務の存廃、人間・AI・既存システムの役割を業務全体の目的から検討。</li></ul></dd>
+<dt>現在の実務経験</dt><dd>問い合わせ業務を分析し、自動回答と有人対応の範囲を整理。業務要求を検索・回答条件へ具体化。</dd>
+<dt>今後深める領域</dt><dd>業務能力、As-Is / To-Be、ECRS、業務の存廃と役割分担を、業務価値から設計。</dd>
 </dl>
 </section>
-<section class="career-case" aria-labelledby="システム企画アーキテクチャ">
+<section class="career-case" aria-labelledby="it戦略システム企画">
 
-### システム企画・アーキテクチャ
+### IT戦略・システム企画
 
 <dl>
-<dt><strong>現在の実務経験</strong></dt><dd><ul><li>要求・制約から、システム構成、処理方式、品質・評価条件を設計。</li><li>PoCの問題分析から検索方式を改善し、運用保守の設計・管理機能の実装へ接続。既存改修では互換性と変更影響を確認。</li></ul></dd>
-<dt><strong>今後深める領域</strong></dt><dd><ul><li>業務価値と必要な能力から、システム化の要否と対象範囲を判断。</li><li>要求定義、技術選定、移行・廃止を含むライフサイクル設計を一貫して構想。</li></ul></dd>
+<dt>現在の実務経験</dt><dd>顧客サポートの改善目標と制約を整理し、システム要求・PoCの評価条件を具体化。</dd>
+<dt>今後深める領域</dt><dd>投資と経営資源の配分、システム化の要否・対象範囲を、価値と維持負担から判断。</dd>
 </dl>
 </section>
-<section class="career-case" aria-labelledby="aiの業務適用">
+<section class="career-case" aria-labelledby="システムアーキテクチャ">
 
-### AIの業務適用
+### システムアーキテクチャ
 
 <dl>
-<dt><strong>現在の実務経験</strong></dt><dd><ul><li>生成AI・RAGによる問い合わせ支援と、検索用メタデータを維持する管理機能を実装。</li><li>コード・技術資料の調査、仕様書作成、実装コード・単体テストコードの作成にAIを利用。情報へアクセスできるAI環境を選び、人間が根拠を確認し採否を判断。</li></ul></dd>
-<dt><strong>今後深める領域</strong></dt><dd><ul><li>AIエージェント・業務ワークフローは、今後さらに深めたい領域。</li><li>必要な情報を選び更新するコンテキスト設計、責任分界、成果物の評価・品質保証を組み合わせ、継続利用の条件を検討。</li></ul></dd>
+<dt>現在の実務経験</dt><dd>システム構成・処理方式・品質条件を設計。PoCの問題分析から検索方式と運用保守を改善。</dd>
+<dt>今後深める領域</dt><dd>要求から技術選定、移行・廃止までをつなぐライフサイクルと保守性の設計。</dd>
 </dl>
 </section>
-<section class="career-case" aria-labelledby="ソフトウェアエンジニアリング">
+<section class="career-case" aria-labelledby="aiデジタル技術の業務適用">
 
-### ソフトウェアエンジニアリング
+### AI・デジタル技術の業務適用
 
 <dl>
-<dt><strong>現在の実務経験</strong></dt><dd><ul><li>C# / .NETによる業務ソフトウェアの理解・開発・保守。</li><li>ソースコード、仕様書、実動作を照合し、原因・依存関係・変更影響を調査して設計・改修・テストへ接続。</li></ul></dd>
-<dt><strong>今後深める領域</strong></dt><dd><ul><li>業務要求を実装可能な構造へ具体化し、変更後の品質と保守性を確認できる設計。</li><li>業務構想の実現手段と制約を判断するため、ソフトウェア工学を継続して深化。</li></ul></dd>
+<dt>現在の実務経験</dt><dd>生成AI・RAG、メタデータ管理機能を実装。調査、仕様書、実装・UTコード作成を支援し、人間が根拠と品質を確認。</dd>
+<dt>今後深める領域</dt><dd>AIエージェント・業務ワークフローは、今後さらに深めたい領域。コンテキストと責任分界、継続評価を設計。</dd>
 </dl>
 </section>
 </div>
+
+<section class="career-case" data-career-foundation aria-labelledby="ソフトウェアエンジニアリング">
+
+### ソフトウェアエンジニアリング
+
+**技術的基盤：2016年からのC# / .NETによるソフトウェア開発・保守。** 既存システム分析、設計、実装、品質保証の経験を、四つの専門領域の基盤としています。ソースコード・仕様書・実動作を照合し、不具合の原因と変更影響を調べ、改修・テストへつなげてきました。
+
+この基盤を磨きながら、業務要求を実装可能な構造へ具体化し、品質と長期的な保守性を確認できる設計を深めます。
+
+</section>
 
 <figure class="diagram diagram-static editorial-figure" data-career-diagram="problem-solving">
 <div class="editorial-wide">
@@ -173,10 +196,10 @@ published_at: "2026-09-22"
 私が中心に置くキャリア志向は、**業務価値から企業の仕組みを考えるビジネスアーキテクト**です。顧客・事業・組織が何を実現すべきかを捉え、必要な業務能力と業務構造を考え、システム化の要否と役割分担を判断できる専門職を目指しています。
 
 <table>
-<caption>表1　今後深める三つの専門領域と、その関係</caption>
+<caption>表1　中心となるキャリア志向と、それを支える専門性</caption>
 <thead><tr><th>専門領域</th><th>中心となる問い</th><th>業務設計との関係</th></tr></thead>
 <tbody>
-<tr><td>ビジネスアーキテクト</td><td>誰へ何の価値を届け、そのためにどんな業務能力・構造が必要か</td><td>中心的な志向。業務・組織・情報とシステム化範囲を構想する</td></tr>
+<tr><td>ビジネスアーキテクト</td><td>どの業務価値を実現し、そのためにどんな業務能力・構造が必要か</td><td>中心的な志向。業務・組織・情報とシステム化範囲を構想する</td></tr>
 <tr><td>ITストラテジスト</td><td>何へ投資し、どこへ経営資源を配分するか</td><td>価値の実現に向けて、投資と実行の方針を支える</td></tr>
 <tr><td>システムアーキテクト</td><td>要求を、実装・評価・運用・保守が成立する構造にどう具体化するか</td><td>業務構想を実現する手段と技術的な成立条件を設計する</td></tr>
 </tbody>

@@ -18,6 +18,7 @@ import {
   publicationTiming,
   caseStudies,
 } from "../lib/navigation";
+import { businessArchitectureId, businessArchitectureVisible, businessArchitectureRelated } from "../lib/business-architecture-discovery.mjs";
 import ContentLink from "../components/ContentLink.astro";
 import MarkdownBody from "../components/MarkdownBody.astro";
 import { imageDimensions } from "../lib/image-metadata";
@@ -56,6 +57,8 @@ const content = splitRelatedContent(entry.rendered?.html || "");
 const openingConcept = content.body.match(/^\s*<figure\b[^>]*data-portfolio-concept="[^"]+"[\s\S]*?<\/figure>/)?.[0] ?? "";
 if (openingConcept) content.body = content.body.slice(openingConcept.length);
 const visibleEntries = await getCollection("pages", entry => publicEntry(entry) || isDraftPreview(entry, process.env.ROSARIUM_DRAFT_PREVIEW));
+const businessEssay = visibleEntries.find(item => item.id === businessArchitectureId);
+const showBusinessEssay = businessArchitectureRelated.has(entry.id) && businessArchitectureVisible(businessEssay, process.env.ROSARIUM_DRAFT_PREVIEW);
 const visibleIds = new Set(visibleEntries.map(entry => entry.id));
 const pendingIntegration = integrationPreview(entry.id, visibleIds, Boolean(process.env.ROSARIUM_DRAFT_PREVIEW));
 const pendingSuccessor = pendingIntegration && visibleEntries.find(item => item.id === pendingIntegration.successorId);
@@ -204,6 +207,7 @@ const bookNavigation = series.length
     <div class="prose" data-section-panels={(!d.series || d.order === 0) && (d.section === "cases" || d.publication_format === "book" || d.publication_format === "series") ? "opening" : undefined} data-book-introduction={isBookIntroduction ? "" : undefined} data-toc-exclude={isBookIntroduction ? "" : undefined} id={isBookIntroduction ? "このbookについて" : undefined}>
       <MarkdownBody html={content.body} />
     </div>
+    {showBusinessEssay && businessEssay && <aside class="information-panel" aria-label="業務価値から企業の仕組みを設計する論考"><p>業務価値から業務・組織・システムを設計する視点</p><ContentLink entry={businessEssay} heading="p" /></aside>}
     {evidenceLinks.length > 0 && <section class="case-knowledge-links" aria-labelledby="evidence-links-heading">
       <h2 id="evidence-links-heading">{d.section === "cases" ? "この事例で使う設計原則" : "この原則を使う事例"}</h2>
       <ul>{evidenceLinks.map(item => <li><a href={url(item.id)}>{item.data.title}</a></li>)}</ul>

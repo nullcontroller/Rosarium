@@ -64,6 +64,8 @@ const careerHtml = sortArticleLists(entry.rendered?.html || "", await getCollect
 
 <style>
   .prose :global(.career-case-grid) { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr)); gap:1rem; align-items:start; margin-block:1rem 1.5rem; }
+  .prose :global([data-career-specialties]) { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  @media (max-width:48rem) { .prose :global([data-career-specialties]) { grid-template-columns:minmax(0,1fr); } }
   .prose :global(.career-case .career-domain) { margin:0 0 .4rem; color:var(--muted); }
   .prose :global(.career-case dl) { margin:0; }
   .prose :global(.career-case dt) { font-weight:var(--weight-semibold); margin-top:.6rem; }

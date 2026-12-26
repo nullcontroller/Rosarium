@@ -30,22 +30,21 @@ def font_style():
 
 for theme,c in PALETTES.items():
  for layout in ['wide','narrow']:
-  LABELS.clear(); narrow=layout=='narrow'; w,h=(280,550) if narrow else (680,350)
-  p=[text(w/2,22,'現在の実務経験',16,True,600)]
-  titles=['ソフトウェア開発・保守','要件定義・システム設計','生成AI・RAGの業務適用']
+  LABELS.clear(); narrow=layout=='narrow'; w,h=(280,550) if narrow else (680,400)
+  p=[box(12,8,w-24,84,True),text(w/2,32,'中心となるキャリア志向',15,True),text(w/2,61,'ビジネスアーキテクト',20,True,600),text(w/2,82,'業務価値から仕組みを設計',15)]
+  p += [text(w/2,122,'経験を基に深める四領域',16,True,600)]
+  labels=[['業務設計・業務改革'],['IT戦略・システム企画'],['システムアーキテクチャ'],['AI・デジタル技術の業務適用']]
   if narrow:
-   for i,title in enumerate(titles):
-    y=40+i*54; p += [box(12,y,256,46),text(140,y+29,title,16)]
-   p += [path('M140 198V224',True),box(12,232,256,112,True),text(140,257,'今後の中心的な志向',15,True),text(140,285,'ビジネスアーキテクト',18,True,600),text(140,314,'業務価値から能力・構造を設計',15),text(140,375,'構想と実現を支える専門性を深める',14,True)]
-   for y,title,detail in [(390,'ITストラテジスト','投資・経営資源の配分'),(464,'システムアーキテクト','要求・品質・実装・運用')]:
-    p += [box(12,y,256,62,True),text(140,y+26,title,16,True,600),text(140,y+49,detail,14)]
-  else:
-   for i,title in enumerate(titles):
-    x=8+i*226; p += [box(x,40,212,62),text(x+106,77,title,16),path(f'M{x+106} 102V116')]
-   p += [path('M114 116H566'),path('M340 116V136',True),box(90,142,500,90,True),text(340,166,'今後の中心的な志向',15,True),text(340,194,'ビジネスアーキテクト',20,True,600),text(340,218,'業務価値から業務能力・業務構造を設計',16),text(340,258,'構想と実現を支える専門性を深める',15,True)]
-   for x,title,detail in [(70,'ITストラテジスト','投資・経営資源の配分'),(360,'システムアーキテクト','要求・品質・実装・運用')]:
-    p += [box(x,270,250,66,True),text(x+125,297,title,17,True,600),text(x+125,321,detail,15)]
-  desc='現在のソフトウェア開発・保守、要件定義・システム設計、生成AI・RAGの経験を基盤に、業務価値から業務能力と企業の仕組みを設計するビジネスアーキテクトを志向する。IT戦略とシステムアーキテクチャの専門性を深め、構想から実現を支える。'
-  svg=f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-labelledby="title desc"><title id="title">現在の経験を基盤に広げたい専門領域</title><desc id="desc">{desc}</desc><defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L6 3.5L0 7" fill="none" stroke="{c["line"]}" stroke-width="1.4"/></marker></defs><g font-family="Noto Sans JP, sans-serif">'+''.join(p)+'</g>'+font_style()+'</svg>\n'
+   labels=[['業務設計・業務改革'],['IT戦略・システム企画'],['システムアーキテクチャ'],['AI・デジタル技術の','業務適用']]
+  for i,lines in enumerate(labels):
+   x,y,bw,bh=(12,138+i*65,256,54) if narrow else (12+(i%2)*334,138+(i//2)*66,322,54)
+   p += [box(x,y,bw,bh,True)]
+   for j,label in enumerate(lines):p += [text(x+bw/2,y+(22+j*22 if len(lines)>1 else 33),label,16)]
+  y=416 if narrow else 293
+  p += [box(12,y,w-24,112 if narrow else 92),text(w/2,y+24,'技術的基盤：現在の実務経験',15,True),text(w/2,y+49,'ソフトウェアエンジニアリング',16,True,600)]
+  if narrow:p += [text(w/2,y+74,'2016年からの開発・保守',15),text(w/2,y+98,'既存分析・設計・実装・品質保証',14)]
+  else:p += [text(w/2,y+75,'2016年からの開発・保守／既存分析・設計・実装・品質保証',16)]
+  desc='中心となるキャリア志向はビジネスアーキテクト。業務設計・業務改革、IT戦略・システム企画、システムアーキテクチャ、AI・デジタル技術の業務適用を支える専門領域とし、2016年からのソフトウェアエンジニアリングの実務経験を共通基盤に置く。'
+  svg=f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-labelledby="title desc"><title id="title">ビジネスアーキテクトを中心とするキャリア構造</title><desc id="desc">{desc}</desc><defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L6 3.5L0 7" fill="none" stroke="{c["line"]}" stroke-width="1.4"/></marker></defs><g font-family="Noto Sans JP, sans-serif">'+''.join(p)+'</g>'+font_style()+'</svg>\n'
   (OUT/f'career-expertise-{layout}-{theme}.svg').write_text(svg,encoding='utf-8')
 print('Generated four profile-only career SVG variants')

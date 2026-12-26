@@ -1,0 +1,10 @@
+{
+  "baseline": "eaff9d9a22904206ac38ae2c4fdba37c485d1b11",
+  "changedManuscripts": [
+    "src/content/career/overview.md",
+    "src/content/essays/business-value-and-business-architecture.md"
+  ],
+  "allOtherArticleBodiesTitlesURLsDatesUnchanged": true,
+  "globalCSSUnchanged": true,
+  "productionPublished": false
+}

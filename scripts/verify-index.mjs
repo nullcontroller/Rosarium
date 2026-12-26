@@ -5,7 +5,7 @@ import path from 'node:path';
 import assert from 'node:assert/strict';
 import {load} from 'cheerio';
 import YAML from 'yaml';
-import {essayCategories,essayCategoryPath} from '../src/data/essay-categories.mjs';
+import {essayCategories,essayCategoryPath,essayCategoryEntries} from '../src/data/essay-categories.mjs';
 import {compatibilityUrls,compatibilityFor} from '../src/data/compatibility-urls.mjs';
 import {aiKnowledgeGroups} from '../src/data/ai-knowledge-groups.mjs';
 import {primaryDomain,domainEntries} from '../src/data/knowledge-domains.mjs';
@@ -77,7 +77,7 @@ for(const role of ['cases','projects',...essayCategories.map(essayCategoryPath)]
  const links=$('main [data-content-id]').map((_,el)=>$(el).attr('data-content-id')).get();
  assert.equal(new Set(links).size,links.length,`${role}: duplicate content`);
  assert.deepEqual([...links].sort(),expected.map(e=>e.id).sort(),`${role}: missing or misplaced content`);
- assert.deepEqual(links,(role==='cases' ? [ ...expected.filter(e=>projectCaseIds.includes(e.id)).sort(compareCreationDate), ...expected.filter(e=>!projectCaseIds.includes(e.id)).sort(compareCreationDate)] : expected.sort(compareCreationDate)).map(e=>e.id),`${role}: creation date descending, then stable ID`);
+ assert.deepEqual(links,(role==='cases' ? [ ...expected.filter(e=>projectCaseIds.includes(e.id)).sort(compareCreationDate), ...expected.filter(e=>!projectCaseIds.includes(e.id)).sort(compareCreationDate)] : role.startsWith('essays/') ? essayCategoryEntries(essayCategories.find(category=>essayCategoryPath(category)===role),expected) : expected.sort(compareCreationDate)).map(e=>e.id),`${role}: creation date descending, then stable ID`);
 }
 const career=page('career');
 const expertiseSources=career('[data-career-diagram="expertise"] img').map((_,el)=>career(el).attr('src')).get().sort();
@@ -86,7 +86,9 @@ assert.equal(career('[data-career-case]').length,5);assert.equal(career('[data-c
 assert.equal(page('cases')('main [data-lifecycle=obsolete]').length,0,'Obsolete publication classification is abolished');
 for(const [group,ids] of [['project-cases',projectCaseIds],['contribution-cases',['cases/three-ai-maintenance','cases/ai-technical-investigation','cases/specification-debt-review']]]) assert.deepEqual(page('cases')(`section[aria-labelledby=${group}] [data-content-id]`).map((_,el)=>page('cases')(el).attr('data-content-id')).get().sort(),[...ids].sort(),group);
 const essays=page('essays');
-assert.equal(essays('main [data-content-id]').length,0,'Essay entrance contains category links only');
+const publicEssayIds=essayCategories.flatMap(category=>essayCategoryEntries(category,sources.filter(e=>e.data.status!=='draft'&&e.data.public!==false)).map(e=>e.id));
+assert.deepEqual(essays('main [data-content-id]').map((_,el)=>essays(el).attr('data-content-id')).get(),publicEssayIds,'Four essay groups contain every public essay once in editorial order');
+assert.deepEqual(essays('main [data-essay-category]').map((_,el)=>essays(el).attr('data-essay-category')).get(),essayCategories.map(c=>c.slug));
 for(const category of essayCategories)assert.equal(essays(`main a[href="/${essayCategoryPath(category)}/"]`).length,1);
 assert.equal(page('')('main .growth-entry:not([data-growth-compact="true"])').length,0,'Home must not contain full history');
 assert.equal(page('')('main [data-content-id]').length,3,'Home limits representative content');

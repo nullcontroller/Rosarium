@@ -7,7 +7,10 @@ import YAML from 'yaml';
 const baseline='a1036335143c268cec8c15c2640648f92c02ea0c';
 const file='src/content/essays/business-value-and-business-architecture.md';
 const read=f=>fs.readFileSync(f,'utf8').replaceAll('\r\n','\n');
-const original=execFileSync('git',['show',baseline+':'+file],{encoding:'utf8'}).replaceAll('\r\n','\n');
+let original=execFileSync('git',['show',baseline+':'+file],{encoding:'utf8'}).replaceAll('\r\n','\n');
+const approvedReplacements=JSON.parse(read('docs/reviews/business-value-architecture-20261226/r3/essay-approved-replacements.json'));
+for(const row of approvedReplacements)original=original.replace(row.before,row.after);
+
 test('information design retains every original argumentative paragraph, source and heading',()=>{
  const current=read(file);
  const paragraphs=original.replace(/^---\n[\s\S]*?\n---\n/,'').replace(/<figure[\s\S]*?<\/figure>/g,'').replace(/<table[\s\S]*?<\/table>/g,'').split(/\n\s*\n/).map(s=>s.trim()).filter(Boolean);
@@ -28,7 +31,7 @@ test('profile specialties pair actual experience with future direction and prese
  for(const card of $('[data-career-specialties] > section').toArray())assert.deepEqual($(card).find('dt').map((_,e)=>$(e).text()).get(),['現在の実務経験','今後深める領域']);
  const previous=execFileSync('git',['show',baseline+':src/content/career/overview.md'],{encoding:'utf8'}).replaceAll('\r\n','\n');
  for(const match of previous.matchAll(/<section class="career-case"[^>]*data-career-case="[\s\S]*?<\/section>/g))assert(career.includes(match[0]));
- assert.equal($('table caption').text(),'表1　今後深める三つの専門領域と、その関係');
+ assert.equal($('table caption').text(),'表1　中心となるキャリア志向と、それを支える専門性');
 });
 test('dates follow actual initial Git addition and revision rather than an inherited historical date',()=>{
  const essay=YAML.parse(read(file).match(/^---\n([\s\S]*?)\n---/)[1]);
