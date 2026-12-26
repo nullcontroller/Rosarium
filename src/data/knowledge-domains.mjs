@@ -34,6 +34,7 @@ export const domainResponsibilities = {
 };
 /** @type {Record<string,{primary:string,reason:string}>} */
 export const domainAssignments = {
+  "essays/business-value-and-business-architecture": { primary: "planning", reason: "業務価値から必要な業務能力を定め、プロセス・組織・情報・システムを具体化する設計判断を扱う。" },
   "essays/ai-investment-strategy": { primary: "planning", reason: "IT投資・現業改革・組織能力を扱う三部構成のBook。" },
   "essays/ai-investment-strategy/investment-lifetime": { primary: "planning", reason: "IT投資・現業改革・組織能力を扱う三部構成のBook。" },
   "essays/ai-investment-strategy/fde-and-capabilities": { primary: "planning", reason: "IT投資・現業改革・組織能力を扱う三部構成のBook。" },

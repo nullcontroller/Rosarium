@@ -12,7 +12,7 @@ const removed = execFileSync('git', ['diff', '--diff-filter=D', '--name-only', '
 assert.equal(removed.length, 93);
 const sourceFiles = fs.readdirSync('src/content', { recursive: true }).filter(file => file.endsWith('.md'));
 // The former twelfth legacy-analysis chapter is now part of the final chapter.
-assert.equal(sourceFiles.length, 80);
+assert.equal(sourceFiles.length, 81);
 verifyInvestmentRestoration();
 const read = file => fs.readFileSync(path.join(root, file), 'utf8');
 const sitemap = load(read('sitemap.xml'), { xml: true });

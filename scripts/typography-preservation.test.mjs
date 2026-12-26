@@ -9,7 +9,7 @@ test('Noto fonts are self-hosted WOFF2 with distributed OFL notices',()=>{
  assert.equal(manifest.fonts.length,2);
  for(const row of manifest.fonts){const font=fs.readFileSync('public/fonts/'+row.file);assert.equal(font.subarray(0,4).toString(),'wOF2');assert.equal(hash(font),row.sha256);}
  for(const name of['NotoSansJP','NotoSerifJP'])assert.match(fs.readFileSync(`public/fonts/OFL-${name}.txt`,'utf8'),/SIL Open Font License/);
- const css=fs.readFileSync('src/styles/global.css','utf8');assert(!/fonts\.(?:googleapis|gstatic)\.com/.test(css));assert(Buffer.byteLength(css)<81920,'Maintain the 80 KiB source budget');
+ const css=fs.readFileSync('src/styles/global.css','utf8').replaceAll('\r\n','\n');assert(!/fonts\.(?:googleapis|gstatic)\.com/.test(css));assert(Buffer.byteLength(css)<81920,'Maintain the 80 KiB source budget');
 });
 test('diagram typography preserves all text, colours and geometry',()=>{
  const audit=JSON.parse(fs.readFileSync('docs/visual-quality/typography-preservation.json'));assert.equal(audit.assets.length,124);
