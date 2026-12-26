@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 const css=fs.readFileSync('src/styles/archive-colors.css','utf8');
 const globalCss=fs.readFileSync('src/styles/global.css','utf8');
 const rootBlock=source=>source.match(/:root \{([\s\S]*?)\}/)?.[1] ?? '';
-const darkBlock=source=>source.match(/:root\[data-theme="dark"\] \{([\s\S]*?)\}/)?.[1] ?? '';
+const darkBlock=source=>source.match(/@media \(prefers-color-scheme: dark\)\s*\{\s*:root\s*\{([\s\S]*?)\}/)?.[1] ?? '';
 const tokens=block=>Object.fromEntries([...block.matchAll(/(--[a-z-]+):\s*([^;]+);/g)].map(([,key,value])=>[key,value.trim()]));
 const palette=mode=>({ ...tokens(rootBlock(globalCss)), ...(mode==='dark'?tokens(darkBlock(globalCss)):{}), ...tokens(rootBlock(css)), ...(mode==='dark'?tokens(darkBlock(css)):{}) });
 // Resolve the actual shared aliases; unsupported values or cycles must fail closed.

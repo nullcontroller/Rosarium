@@ -68,7 +68,9 @@ const curatedRecentGrowth = [
   "title": "ビジネスアーキテクチャの論考公開と著者プロフィールの再設計",
   "category": "論考・著者紹介",
   "icon": "updates",
-  "readerDetails": [],
+  "readerDetails": [
+    "手動のLight／Dark切替を廃止し、OS・ブラウザーのテーマ設定へ自動追従する表示に変更しました。サイドバーの配色も整理しました。"
+  ],
   "summaryChanges": [
     "業務価値を起点とする論考を公開し、論考一覧と著者プロフィールを再構成しました。"
   ],
@@ -112,7 +114,8 @@ const curatedRecentGrowth = [
       "contentIds": [
         "career/overview"
       ]
-    }
+    },
+    "手動のLight／Dark切替を廃止し、OS・ブラウザーのテーマ設定へ自動追従する表示に変更しました。サイドバーの配色も整理しました。"
   ]
 },
 {

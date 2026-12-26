@@ -4,7 +4,7 @@ const views=[['directory-names','ディレクトリ名から役割の仮説を�
 views.push(['maintenance-scope','要件定義8人日・単体テスト評価まで内製',[]]);
 const variants=[];
 for(const[key,title,items]of views)for(const kind of['wide','narrow'])for(const theme of['light','dark']){
- const W=kind==='wide'?640:320,H=key==='maintenance-scope'?(kind==='wide'?462:600):key==='directory-names'?(kind==='wide'?146:256):(kind==='wide'?158:224),block=css.match(theme==='dark'?/:root\[data-theme="dark"\]\s*\{([\s\S]*?)\n\}/:/:root\s*\{([\s\S]*?)\n\}/)[1],color=k=>block.match(new RegExp('--'+k+':\\s*([^;]+);'))[1].trim(),c={bg:color('surface'),ink:color('ink'),line:color('accent'),soft:color('soft')};let bits=[];
+ const W=kind==='wide'?640:320,H=key==='maintenance-scope'?(kind==='wide'?462:600):key==='directory-names'?(kind==='wide'?146:256):(kind==='wide'?158:224),block=css.match(theme==='dark'?/@media \(prefers-color-scheme: dark\)\s*\{\s*:root\s*\{([\s\S]*?)\n\}/:/:root\s*\{([\s\S]*?)\n\}/)[1],color=k=>block.match(new RegExp('--'+k+':\\s*([^;]+);'))[1].trim(),c={bg:color('surface'),ink:color('ink'),line:color('accent'),soft:color('soft')};let bits=[];
  const text=(x,y,lines,size=14)=>bits.push(`<text x="${x}" y="${y}" text-anchor="middle" font-size="${size}" fill="${c.ink}">${lines.map((s,i)=>`<tspan x="${x}" dy="${i?20:0}">${s}</tspan>`).join('')}</text>`);
  text(W/2,24,[title],15);
  if(key==='maintenance-scope'){
