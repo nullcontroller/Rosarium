@@ -29,7 +29,7 @@ const roles = {
 
 export function diagramPalette(css, theme, asset = '') {
   const block = theme === 'dark'
-    ? css.match(/:root\[data-theme="dark"\]\s*\{([^}]+)\}/)?.[1]
+    ? css.match(/@media \(prefers-color-scheme: dark\)\s*\{\s*:root\s*\{([^}]+)\}/)?.[1]
     : css.match(/:root\s*\{([^}]+)\}/)?.[1];
   if (!block) throw new Error(`Missing ${theme} theme tokens`);
   return Object.fromEntries(Object.entries(roles[theme]).flatMap(([role, colors]) => {

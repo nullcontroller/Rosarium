@@ -77,11 +77,9 @@ for(const file of walk(root).filter(f=>f.endsWith(".html"))){
  assert.equal(header.filter('[href="/obsolete/"]').length,0);
  assert.equal(sidebar.last().attr('href'),'/essays/',file+': final sidebar group is thoughts');
  assert.equal(page('a[href="/obsolete/"],.sidebar [data-nav-group="history"]').length,0,file+': obsolete entrance removed');
- assert.equal(page('[data-theme-toggle]').length,1,file+': one shared theme switch');
- assert.equal(page('.header-actions > #theme[role="switch"][aria-checked="false"][aria-label]').length,1,file+': accessible switch');
- assert.equal(page('#theme').nextAll('.global-search').length,1,file+': switch precedes search');
- assert.equal(page('#theme').prevAll('.global-search').length,0,file+': no search before switch');
- assert.equal(page('.sidebar [data-theme-toggle]').length,0,file);
+ assert.equal(page('[data-theme-toggle],#theme').length,0,file+': manual theme selection abolished');
+ assert.equal(page('.header-actions > .global-search').length,1,file+': search remains in right header actions');
+ assert(!page('script').text().includes('adf-theme'),file+': no manual theme storage');
  assert(!page('.masthead,.sidebar').text().includes('配色切替'),file+': no legacy text button');
 }
 console.log("Portfolio sitemap and shared header/mobile/footer navigation verified.");

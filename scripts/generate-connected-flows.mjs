@@ -9,7 +9,7 @@ const wrap=wrapFlow;
 const text=(x,y,lines,size=16,cls='')=>`<text x="${x}" y="${y}" text-anchor="middle" font-size="${size}" class="${cls}">${lines.map((s,i)=>`<tspan x="${x}" dy="${i?(size===14?16:18):0}">${esc(s)}</tspan>`).join('')}</text>`;
 const css=fs.readFileSync('src/styles/global.css','utf8');
 const palette=theme=>{
- const block=css.match(theme==='dark'?/:root\[data-theme="dark"\]\s*\{([\s\S]*?)\n\}/:/:root\s*\{([\s\S]*?)\n\}/)[1];
+ const block=css.match(theme==='dark'?/@media \(prefers-color-scheme: dark\)\s*\{\s*:root\s*\{([\s\S]*?)\n\}/:/:root\s*\{([\s\S]*?)\n\}/)[1];
  const color=key=>block.match(new RegExp('--'+key+':\\s*([^;]+);'))[1].trim();
  return {bg:color('surface'),ink:color('ink'),line:color('accent'),surface:color('elevated-surface')};
 };

@@ -203,7 +203,8 @@ const bingVerification = import.meta.env.PUBLIC_BING_SITE_VERIFICATION;
       content={noindex || process.env.ROSARIUM_DRAFT_PREVIEW ? "noindex, follow" : "index, follow"}
     />
     <meta name="color-scheme" content="light dark" />
-    <meta name="theme-color" content="#ead9e3" />
+    <meta name="theme-color" content="#ead9e3" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#352331" media="(prefers-color-scheme: dark)" />
     <meta property="og:title" content={documentTitle} />
     <meta property="og:description" content={summary} />
     <meta property="og:type" content={ogType} />
@@ -305,10 +306,6 @@ const bingVerification = import.meta.env.PUBLIC_BING_SITE_VERIFICATION;
           </div>
         </nav>
         <div class="header-actions">
-          <button id="theme" class="theme-switch" data-theme-toggle type="button" role="switch" aria-label="ダークモードを使用" aria-checked="false" title="Light／Darkを切り替える">
-            <svg class="theme-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
-            <svg class="theme-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.5 14A9 9 0 0 1 10 3.5 9 9 0 1 0 20.5 14Z"/></svg>
-          </button>
           <GlobalSearch />
         </div>
       </div>
@@ -445,28 +442,6 @@ const bingVerification = import.meta.env.PUBLIC_BING_SITE_VERIFICATION;
         }, { passive: true });
         updateHeading();
       }
-      const themeButtons = document.querySelectorAll("[data-theme-toggle]");
-      const systemTheme = matchMedia("(prefers-color-scheme: dark)");
-      const isDark = () => document.documentElement.dataset.theme === "dark" ||
-        (!document.documentElement.dataset.theme && systemTheme.matches);
-      const syncTheme = () => {
-        themeButtons.forEach(button => button.setAttribute("aria-checked", String(isDark())));
-        document.querySelector('meta[name="theme-color"]')?.setAttribute("content", getComputedStyle(document.documentElement).getPropertyValue("--brand-surface").trim());
-      };
-      try {
-        const saved = localStorage.getItem("adf-theme");
-        if (saved) document.documentElement.dataset.theme = saved;
-      } catch {}
-      syncTheme();
-      systemTheme.addEventListener("change", syncTheme);
-      themeButtons.forEach(theme => theme.addEventListener("click", () => {
-        const next = isDark() ? "light" : "dark";
-        document.documentElement.dataset.theme = next;
-        try {
-          localStorage.setItem("adf-theme", next);
-        } catch {}
-        syncTheme();
-      }));
     </script>
   </body>
 </html>

@@ -1,6 +1,6 @@
 {
   "baseline": "b8fee089bf73a9c6aa460a93cde72c3428f0e5bd",
-  "scope": "Author-approved PR #66 profile, categories, discovery and final publication changes; original eleven essays and cases preserved",
+  "scope": "Author-approved PR #66 profile, categories, discovery and final publication changes; original eleven essays and cases preserved; author-requested sidebar palette and OS-only theme continuation after PR #66 merge",
   "files": [
     {
       "file": "src/content/career/overview.md",
@@ -60,7 +60,7 @@
     {
       "file": "scripts/verify-index.mjs",
       "beforeSha256": "c72ee8f38656fdbd4d4c1f46445b9ec6caa2444ee69e63381808b54d826bef67",
-      "afterSha256": "7947cefe0215ecc304b11acecf479fbd1fd158104a23c24a2dd28ca01c95d565",
+      "afterSha256": "b48b3f7662d02ea839a5018e863f7cea9e7fbfb079ae5df69c804d47adf84821",
       "purpose": "Remove only the outdated profile diagram override and verify actual served SVG paths"
     },
     {
@@ -121,13 +121,13 @@
       "file": "scripts/verify-reader-sitemap.mjs",
       "beforeSha256": "b6f44fae599d1d65c45928f92f2ba439e2f5b21983f74482d7a35c2a2b2ce642",
       "purpose": "Author-approved essay taxonomy and its page dates; preserve article metadata",
-      "afterSha256": "363d8e408525db9aa73878c63b429b8511c7700dd42178556253f70b687b9135"
+      "afterSha256": "8a5a7bbd1b5ad622df35ab2e81dcd3b3d0fcb47df581159cb302743e17c776d8"
     },
     {
       "file": "docs/authoring-guide.md",
       "beforeSha256": "1e174b8867617c17a9d9936530a448276e6ec83976b5b26f3a710717d08240f9",
       "purpose": "Document the author-approved four essay purposes and their explicit editorial order exception",
-      "afterSha256": "89dda9dbd6fb8ea5f8f1aa46416c51437284f9882ef4258c5f4b0493d594d90f"
+      "afterSha256": "c1995957dbce25eafa99ef036eeb57a430207a994417ba4a02402d507e825289"
     },
     {
       "file": "src/lib/public-routes.ts",
@@ -138,17 +138,17 @@
     {
       "file": "src/data/recent-growth.ts",
       "beforeSha256": "d094c5d4e444fcc634fea041f0b01c0846dd3cb98bb723be2b7405dd6cdd8639",
-      "afterSha256": "b8d928ce69d7df5e3351d88f8da659f73406d8534d1354d51f28d21cdb9946e7"
+      "afterSha256": "71b0e5fd0eea181c45b807db6f0fac15abbe66a3688cefad3456d35a778d6759"
     },
     {
       "file": "src/styles/global.css",
       "beforeSha256": "0514b5aa4d3096ce35bbe5c9a27008a0be4261dffcd4e813db7ba8abf06a2451",
-      "afterSha256": "6660194c482e650b0c7300425b8528cf3e35d9d1fbca7e201e7de3e21208a5d4"
+      "afterSha256": "a04909fe26cf9339a7aad458e1ee58a9925ec1bfd2eec6946fe66850d89adb54"
     },
     {
       "file": "src/layouts/Site.astro",
       "beforeSha256": "15f5a44342a1481c6be6dab115bde1de3aef71a519d9c2d8b6b70b67226889ce",
-      "afterSha256": "5dbdae49216005eb4605e25ee7a8c1b791fd4e64461bd39e5aaea70bdd11eacf"
+      "afterSha256": "7d1eead2f47bba9d91af730dad665add647562e400cdd08392af1916d19f22c4"
     },
     {
       "file": "scripts/verify-content-health.mjs",
@@ -164,6 +164,41 @@
       "file": "src/components/GrowthEntry.astro",
       "beforeSha256": "4acdc6aabde9b92141aa16ed77f061bbbb4b889037eb3ed06c0f942556571a10",
       "afterSha256": "4bbe518ed73ed460b22f854bcd076d02359c5d5ff1fea824b2cd0ee5ba3446fb"
+    },
+    {
+      "file": "scripts/generate-connected-flows.mjs",
+      "beforeSha256": "f960c3862f6fbe79cd87020e1f13affdb090a373df715d2117d34ec76f2e4adb",
+      "afterSha256": "9c62b63c1a668949111c9a7ad87fcf35b8075de7b65af4646e5375e97f1916e4"
+    },
+    {
+      "file": "scripts/generate-expression-views.mjs",
+      "beforeSha256": "299c8a464f796c705a3015d99f793f738a80f8add5fb57d746eafc2b01a0cb07",
+      "afterSha256": "1b8816938173ca5c8f9370cadf194cb596788514bd63b49d787541a0878e186a"
+    },
+    {
+      "file": "scripts/generate-legacy-analysis-views.mjs",
+      "beforeSha256": "63c833a4e05f2a983b903c829909e41911df354ef9cf62a7b0342018d75ac2fe",
+      "afterSha256": "11a8237901b596865f0ed04b619b5c17f576f94c7f8b0c7d79a51e28bc782dff"
+    },
+    {
+      "file": "scripts/generate-support-explanation-views.mjs",
+      "beforeSha256": "0e2012c1d997b5795d7ccc9c1ad2ae650ca84827d670786c8a5055ec19945e9a",
+      "afterSha256": "723685865f1c8e01689a2462017b841855ee250d7b4a352657a6222ec8e28165"
+    },
+    {
+      "file": "scripts/visual-flow-palette.mjs",
+      "beforeSha256": "44566463fdbc055846f4d62d39ffc473dfe70c628588665aa315174fc3475e4e",
+      "afterSha256": "a87474af57a2d955d9df95b7cf5ea60dff0b5573601efe1b3baaabeeffa96191"
+    },
+    {
+      "file": "scripts/verify-archive-contrast.mjs",
+      "beforeSha256": "c7e30639acfb42643ec557ecd3bb82f141191c4947a27862699e396d2e47d6af",
+      "afterSha256": "95e78ab92b13128f4aa079c7efd21836db82bc9b9bd40f4cd430ba88850f6dd7"
+    },
+    {
+      "file": "src/data/compatibility-urls.mjs",
+      "beforeSha256": "f284a2a65f734a0f1a864808be4ab8b45f5dff92d7d6566725c2fd51ab114e37",
+      "afterSha256": "63365834e2669d0462695f18645a93f58a7d6b0485d9d4347affdc43c1b7f570"
     }
   ],
   "protectedOriginalCaseCards": [

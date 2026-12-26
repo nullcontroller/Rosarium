@@ -16,7 +16,6 @@ export const compatibilityUrls = [
     "global-search-results": "/essays/ai-investment-and-organizational-judgment/#global-search-results",
     "global-search-sort": "/essays/ai-investment-and-organizational-judgment/#global-search-sort",
     "main": "/essays/ai-investment-and-organizational-judgment/#main",
-    "theme": "/essays/ai-investment-and-organizational-judgment/#theme",
     "依頼先ではなく改革の主体を変える": "/essays/ai-investment-and-organizational-judgment/#依頼先ではなく改革の主体を変える",
     "依頼先ではなく業務改革の習慣を変える": "/essays/ai-investment-and-organizational-judgment/#依頼先ではなく業務改革の習慣を変える",
     "本書の読み方": "/essays/ai-investment-and-organizational-judgment/",
@@ -39,7 +38,6 @@ export const compatibilityUrls = [
     "global-search-results": "/essays/ai-investment-and-organizational-judgment/#global-search-results",
     "global-search-sort": "/essays/ai-investment-and-organizational-judgment/#global-search-sort",
     "main": "/essays/ai-investment-and-organizational-judgment/#main",
-    "theme": "/essays/ai-investment-and-organizational-judgment/#theme",
     "to-be業務を要求と実現条件に分ける": "/essays/ai-investment-and-organizational-judgment/#to-be業務を要求と実現条件に分ける",
     "同じ会社でも業務分析は省略できない": "/essays/ai-investment-and-organizational-judgment/#同じ会社でも業務分析は省略できない",
     "現状を目的に応じた見方で分析する": "/essays/ai-investment-and-organizational-judgment/#現状を目的に応じた見方で分析する",
@@ -66,7 +64,6 @@ export const compatibilityUrls = [
     "global-search-results": "/essays/ai-investment-and-organizational-judgment/#global-search-results",
     "global-search-sort": "/essays/ai-investment-and-organizational-judgment/#global-search-sort",
     "main": "/essays/ai-investment-and-organizational-judgment/#main",
-    "theme": "/essays/ai-investment-and-organizational-judgment/#theme",
     "まとめ": "/essays/ai-investment-and-organizational-judgment/#まとめ",
     "参考資料と本書の位置づけ": "/essays/ai-investment-and-organizational-judgment/#判断力を企業の資産として育てる"
   }
@@ -87,7 +84,6 @@ export const compatibilityUrls = [
     "global-search-results": "/essays/ai-investment-and-organizational-judgment/#global-search-results",
     "global-search-sort": "/essays/ai-investment-and-organizational-judgment/#global-search-sort",
     "main": "/essays/ai-investment-and-organizational-judgment/#main",
-    "theme": "/essays/ai-investment-and-organizational-judgment/#theme",
     "人間aiシステムへ何を任せるか": "/essays/ai-investment-and-organizational-judgment/#人間aiシステムへ何を任せるか",
     "業務知識をaiと組織の両方で使える形にする": "/essays/ai-investment-and-organizational-judgment/#業務知識をaiと組織の両方で使える形にする"
   }
@@ -109,7 +105,6 @@ export const compatibilityUrls = [
     "global-search-results": "/essays/ai-investment-and-organizational-judgment/#global-search-results",
     "global-search-sort": "/essays/ai-investment-and-organizational-judgment/#global-search-sort",
     "main": "/essays/ai-investment-and-organizational-judgment/#main",
-    "theme": "/essays/ai-investment-and-organizational-judgment/#theme",
     "企業固有の知識を再利用できる利点": "/essays/ai-investment-and-organizational-judgment/#企業固有の知識を再利用できる利点",
     "内製化するものを三つに分ける": "/essays/ai-investment-and-organizational-judgment/#内製化するものを三つに分ける",
     "現業を理解する社員をストラテジストへ育成する": "/essays/ai-investment-and-organizational-judgment/#現業を理解する社員をストラテジストへ育成する",
@@ -135,7 +130,6 @@ export const compatibilityUrls = [
     "global-search-results": "/essays/ai-investment-and-organizational-judgment/#global-search-results",
     "global-search-sort": "/essays/ai-investment-and-organizational-judgment/#global-search-sort",
     "main": "/essays/ai-investment-and-organizational-judgment/#main",
-    "theme": "/essays/ai-investment-and-organizational-judgment/#theme",
     "人材育成と評価制度を改革の実践へ結び付ける": "/essays/ai-investment-and-organizational-judgment/#人材育成と評価制度を改革の実践へ結び付ける",
     "人材育成を成立させる組織設計": "/essays/ai-investment-and-organizational-judgment/#人材育成を成立させる組織設計",
     "判断能力の属人化": "/essays/ai-investment-and-organizational-judgment/#判断能力の属人化",
@@ -165,7 +159,6 @@ export const compatibilityUrls = [
     "global-search-sort": "/essays/ai-investment-and-organizational-judgment/#global-search-sort",
     "main": "/essays/ai-investment-and-organizational-judgment/#main",
     "tcoは作った後まで含める": "/essays/ai-investment-and-organizational-judgment/#tcoは作った後まで含める",
-    "theme": "/essays/ai-investment-and-organizational-judgment/#theme",
     "動く期間と維持する合理性がある期間を分ける": "/essays/ai-investment-and-organizational-judgment/#動く期間と維持する合理性がある期間を分ける",
     "技術の寿命と総コストから投資回収を考える": "/essays/ai-investment-and-organizational-judgment/#技術の寿命と総コストから投資回収を考える",
     "総コストは作った後まで含める": "/essays/ai-investment-and-organizational-judgment/#総コストは作った後まで含める"
@@ -187,7 +180,6 @@ export const compatibilityUrls = [
     "global-search-results": "/essays/ai-investment-and-organizational-judgment/#global-search-results",
     "global-search-sort": "/essays/ai-investment-and-organizational-judgment/#global-search-sort",
     "main": "/essays/ai-investment-and-organizational-judgment/#main",
-    "theme": "/essays/ai-investment-and-organizational-judgment/#theme",
     "小さく試し結果から設計へ戻る": "/essays/ai-investment-and-organizational-judgment/#小さく試し結果から設計へ戻る",
     "業務知識とコンテキストを更新継承できる形にする": "/essays/ai-investment-and-organizational-judgment/#業務知識とコンテキストを更新継承できる形にする",
     "精度利用業務成果を分けて評価する": "/essays/ai-investment-and-organizational-judgment/#精度利用業務成果を分けて評価する"
@@ -210,7 +202,6 @@ export const compatibilityUrls = [
     "global-search-sort": "/essays/ai-investment-and-organizational-judgment/#global-search-sort",
     "it投資戦略との接続": "/essays/ai-investment-and-organizational-judgment/#it投資戦略との接続",
     "main": "/essays/ai-investment-and-organizational-judgment/#main",
-    "theme": "/essays/ai-investment-and-organizational-judgment/#theme",
     "システムへの投資と組織能力への投資": "/essays/ai-investment-and-organizational-judgment/#システムへの投資と組織能力への投資",
     "育成評価知識継承を日常の改革へ結び付ける": "/essays/ai-investment-and-organizational-judgment/#育成評価知識継承を日常の改革へ結び付ける"
   }
@@ -231,7 +222,6 @@ export const compatibilityUrls = [
     "global-search-results": "/essays/ai-investment-and-organizational-judgment/#global-search-results",
     "global-search-sort": "/essays/ai-investment-and-organizational-judgment/#global-search-sort",
     "main": "/essays/ai-investment-and-organizational-judgment/#main",
-    "theme": "/essays/ai-investment-and-organizational-judgment/#theme",
     "三つの組織モデルを判断能力が残る場所から比較する": "/essays/ai-investment-and-organizational-judgment/#三つの組織モデルを判断能力が残る場所から比較する",
     "現業と横断的専門支援を組み合わせる": "/essays/ai-investment-and-organizational-judgment/#現業と横断的専門支援を組み合わせる",
     "現業主体と横断的専門支援を両立する": "/essays/ai-investment-and-organizational-judgment/#現業主体と横断的専門支援を両立する",
@@ -253,7 +243,6 @@ export const compatibilityUrls = [
     "global-search-results": "/essays/ai-investment-and-organizational-judgment/#global-search-results",
     "global-search-sort": "/essays/ai-investment-and-organizational-judgment/#global-search-sort",
     "main": "/essays/ai-investment-and-organizational-judgment/#main",
-    "theme": "/essays/ai-investment-and-organizational-judgment/#theme",
     "参考資料": "/essays/ai-investment-and-organizational-judgment/#参考資料"
   }
 },
@@ -274,7 +263,6 @@ export const compatibilityUrls = [
     "global-search-sort": "/essays/ai-investment-and-organizational-judgment/#global-search-sort",
     "it投資の判断チェック": "/essays/ai-investment-and-organizational-judgment/#it投資の判断チェック",
     "main": "/essays/ai-investment-and-organizational-judgment/#main",
-    "theme": "/essays/ai-investment-and-organizational-judgment/#theme",
     "システムと組織能力へ経営資源を配分する": "/essays/ai-investment-and-organizational-judgment/#システムと組織能力へ経営資源を配分する",
     "支援者の配置も費用と残る能力で評価する": "/essays/ai-investment-and-organizational-judgment/#支援者の配置も費用と残る能力で評価する",
     "現業担当者の業務改革チェック": "/essays/ai-investment-and-organizational-judgment/#現業担当者の業務改革チェック"
@@ -296,7 +284,6 @@ export const compatibilityUrls = [
     "global-search-results": "/essays/ai-investment-and-organizational-judgment/#global-search-results",
     "global-search-sort": "/essays/ai-investment-and-organizational-judgment/#global-search-sort",
     "main": "/essays/ai-investment-and-organizational-judgment/#main",
-    "theme": "/essays/ai-investment-and-organizational-judgment/#theme",
     "不要な仕事を見直しto-beと要件を具体化する": "/essays/ai-investment-and-organizational-judgment/#不要な仕事を見直しto-beと要件を具体化する",
     "人間aiシステムの役割を選び直す": "/essays/ai-investment-and-organizational-judgment/#人間aiシステムの役割を選び直す",
     "委任する作業と残る責任を設計する": "/essays/ai-investment-and-organizational-judgment/#委任する作業と残る責任を設計する"
@@ -318,7 +305,6 @@ export const compatibilityUrls = [
     "global-search-results": "/essays/ai-investment-and-organizational-judgment/#global-search-results",
     "global-search-sort": "/essays/ai-investment-and-organizational-judgment/#global-search-sort",
     "main": "/essays/ai-investment-and-organizational-judgment/#main",
-    "theme": "/essays/ai-investment-and-organizational-judgment/#theme",
     "小さく検証し出力ではなく業務成果まで評価する": "/essays/ai-investment-and-organizational-judgment/#小さく検証し出力ではなく業務成果まで評価する"
   }
 },
@@ -345,7 +331,6 @@ export const compatibilityUrls = [
     "main": "/essays/ai-investment-and-organizational-judgment/#main",
     "rearrange--業務の順序や責任を変えられないか": "/essays/ai-investment-and-organizational-judgment/#rearrange--業務の順序や責任を変えられないか",
     "simplify--aiを使う前に単純化できないか": "/essays/ai-investment-and-organizational-judgment/#simplify--aiを使う前に単純化できないか",
-    "theme": "/essays/ai-investment-and-organizational-judgment/#theme",
     "その後で何を自動化するかを考える": "/essays/ai-investment-and-organizational-judgment/#その後で何を自動化するかを考える",
     "何でもai化しない": "/essays/ai-investment-and-organizational-judgment/#何でもai化しない"
   }
