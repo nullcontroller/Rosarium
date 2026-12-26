@@ -142,8 +142,8 @@ assert(!fs.existsSync(`${root}/software-engineering/development-workflow.md`), "
 assert.equal(aiOnly.length, 39, "Renewal entries plus the latest asset DX requirements chapter retain their existing AI entry metadata");
 assert.equal(
   dxOnly.length,
-  1,
-  "Legacy lifecycle essay has a DX entry point; AI case links remain discovery paths",
+  2,
+  "Legacy lifecycle and author-approved business architecture essays have DX entry points",
 );
 assert.equal(aiAndDx.length, 39, "Author-selected two standalone essays remain public; four rejected originals are removed");
 assert.equal(files.length, 81, "80 existing manuscripts plus the author-requested business architecture draft");

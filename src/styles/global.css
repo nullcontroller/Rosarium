@@ -48,7 +48,7 @@
   --aux-border: var(--line);
   --aux-selected: #e2cbd7;
   --aux-hover: #e7d8e0;
-  --brand-gold: #b69a70;
+  --brand-gold: #8a682f;
   --garden-green: #496b58;
   --retired-bg: var(--soft);
   --retired-badge: var(--soft);
@@ -60,9 +60,9 @@
   --elevated-surface: #faf4ed;
   --nav-surface: #e4d5df;
   --category-accent: #73475d;
-  --brand-surface: #493044;
-  --brand-ink: #fffafc;
-  --brand-line: #c5a0b4;
+  --brand-surface: #ead9e3;
+  --brand-ink: #493044;
+  --brand-line: #b58ca2;
   --nav-hover-surface: var(--soft);
   --nav-current-surface: #e2cbd7;
   --career-surface: var(--elevated-surface);
@@ -322,10 +322,10 @@ blockquote {
 }
 .masthead .theme-switch { position:absolute; inset-inline-start:var(--frame-outer-inline); top:.5rem; display:block; width:4.75rem; height:2.75rem; flex-shrink:0; padding:.25rem; border:1px solid var(--brand-line); border-radius:2rem; background:var(--aux-selected); color:var(--brand-ink); }
 .masthead > .brand { padding-inline-start:5.25rem; }
-.theme-switch::before { content:""; position:absolute; box-sizing:border-box; inset-inline-start:calc(.375rem - 1px); top:50%; width:2rem; height:2rem; transform:translateY(-50%); border:1px solid var(--brand-surface); border-radius:50%; background:var(--brand-ink); transition:transform .16s ease; }
+.theme-switch::before { content:""; position:absolute; box-sizing:border-box; inset-inline-start:calc(.375rem - 1px); top:50%; width:2rem; height:2rem; transform:translateY(-50%); border:1px solid var(--accent); border-radius:50%; background:var(--surface); transition:transform .16s ease; }
 .theme-switch[aria-checked="true"] { background:var(--accent); }
 .theme-switch[aria-checked="true"]::before,.theme-switch[aria-checked="true"] svg { transform:translate(2rem,-50%); }
-.theme-switch svg { position:absolute; inset-inline-start:calc(.8rem - 1px); top:50%; transform:translateY(-50%); width:1.15rem; height:1.15rem; pointer-events:none; color:var(--brand-surface); opacity:0; transition:transform .16s ease; }
+.theme-switch svg { position:absolute; inset-inline-start:calc(.8rem - 1px); top:50%; transform:translateY(-50%); width:1.15rem; height:1.15rem; pointer-events:none; color:var(--ink); opacity:0; transition:transform .16s ease; }
 .theme-switch .theme-sun,.theme-switch[aria-checked="true"] .theme-moon { opacity:1; }
 .theme-switch[aria-checked="true"] .theme-sun { opacity:0; }
 @media (prefers-reduced-motion:reduce) { .theme-switch::before,.theme-switch svg { transition:none; } }

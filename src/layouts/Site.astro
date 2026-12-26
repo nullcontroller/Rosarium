@@ -203,7 +203,7 @@ const bingVerification = import.meta.env.PUBLIC_BING_SITE_VERIFICATION;
       content={noindex || process.env.ROSARIUM_DRAFT_PREVIEW ? "noindex, follow" : "index, follow"}
     />
     <meta name="color-scheme" content="light dark" />
-    <meta name="theme-color" content="#17383b" />
+    <meta name="theme-color" content="#ead9e3" />
     <meta property="og:title" content={documentTitle} />
     <meta property="og:description" content={summary} />
     <meta property="og:type" content={ogType} />
@@ -449,7 +449,10 @@ const bingVerification = import.meta.env.PUBLIC_BING_SITE_VERIFICATION;
       const systemTheme = matchMedia("(prefers-color-scheme: dark)");
       const isDark = () => document.documentElement.dataset.theme === "dark" ||
         (!document.documentElement.dataset.theme && systemTheme.matches);
-      const syncTheme = () => themeButtons.forEach(button => button.setAttribute("aria-checked", String(isDark())));
+      const syncTheme = () => {
+        themeButtons.forEach(button => button.setAttribute("aria-checked", String(isDark())));
+        document.querySelector('meta[name="theme-color"]')?.setAttribute("content", getComputedStyle(document.documentElement).getPropertyValue("--brand-surface").trim());
+      };
       try {
         const saved = localStorage.getItem("adf-theme");
         if (saved) document.documentElement.dataset.theme = saved;

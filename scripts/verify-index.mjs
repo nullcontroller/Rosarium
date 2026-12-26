@@ -91,7 +91,7 @@ assert.deepEqual(essays('main [data-content-id]').map((_,el)=>essays(el).attr('d
 assert.deepEqual(essays('main [data-essay-category]').map((_,el)=>essays(el).attr('data-essay-category')).get(),essayCategories.map(c=>c.slug));
 for(const category of essayCategories)assert.equal(essays(`main a[href="/${essayCategoryPath(category)}/"]`).length,1);
 assert.equal(page('')('main .growth-entry:not([data-growth-compact="true"])').length,0,'Home must not contain full history');
-assert.equal(page('')('main [data-content-id]').length,3,'Home limits representative content');
+assert.equal(page('')('main [data-content-id]').length,4,'Home includes the author-approved business architecture representative');
 assert.equal(page('')('main [data-content-id][data-lifecycle="obsolete"]').length,0,'Home representatives must be current');
 assert.equal(page('cases')('[data-content-id="cases/design-studies"]').length,0,'Virtual design is related material, not a primary work card');
 assert.equal(page('cases/customer-support-ai-dx')('main [data-case-contents] > ol > li').length,active.filter(e=>e.data.series==='customer-support-ai-dx'&&(e.data.order??0)>0).length,'Show all content-defined real-work chapters without a self-link');
@@ -148,3 +148,5 @@ preview.each((i, el) => {
  assert.equal(home(el).find('p.content-summary').text(), latest[i].summaryChanges?.[0] ?? growthChangeText(latest[i].changes[0]));
  assert.equal(home(el).find('details').length, 0, 'Keep Home summaries compact');
 });
+
+await import("./verify-growth-links.mjs");

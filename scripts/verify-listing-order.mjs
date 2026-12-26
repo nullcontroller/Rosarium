@@ -6,6 +6,7 @@ import {execFileSync} from 'node:child_process';
 import {load} from 'cheerio';
 import YAML from 'yaml';
 import {essayCategories,essayCategoryEntries,essayCategoryPath} from '../src/data/essay-categories.mjs';
+import {businessArchitectureId,businessArchitectureRelated} from '../src/lib/business-architecture-discovery.mjs';
 import {compareCreationDate} from '../src/lib/creation-date.mjs';
 const root=process.argv[2]??'dist';
 const baseline=JSON.parse(fs.readFileSync('docs/reviews/creation-date-order-20261214/before-listings.json','utf8'));
@@ -19,7 +20,7 @@ for(const [file,before] of Object.entries(baseline)){
  const $=load(fs.readFileSync(path.join(root,file),'utf8'));
  const category=essayCategories.find(c=>file===essayCategoryPath(c)+'/index.html');
  const publicEntries=entries.filter(e=>e.data.status!=='draft'&&e.data.public!==false);
- const expectedCards=category?essayCategoryEntries(category,publicEntries).map(e=>e.id):file==='essays/index.html'?essayCategories.flatMap(c=>essayCategoryEntries(c,publicEntries).map(e=>e.id)):before.cards;
+ const expectedCards=(file==='index.html'||businessArchitectureRelated.has(file.replace(/\/index\.html$/,'')))?before.cards.concat(businessArchitectureId):category?essayCategoryEntries(category,publicEntries).map(e=>e.id):file==='essays/index.html'?essayCategories.flatMap(c=>essayCategoryEntries(c,publicEntries).map(e=>e.id)):before.cards;
  const cards=$('main [data-content-id]').map((_,e)=>$(e).attr('data-content-id')).get();
  assert.deepEqual([...cards].sort(),[...expectedCards].sort(),file+': membership');
  assert.deepEqual($('[data-case-contents] a[href],.pagination a[href]').map((_,e)=>$(e).attr('href')).get(),before.chapters,file+': chapter navigation');
@@ -33,8 +34,12 @@ for(const [file,before] of Object.entries(baseline)){
   const oldBreadcrumb=expectedLinks.find(href=>['/essays/strategy-and-design/','/essays/work-and-ai/'].includes(href));
   if(oldBreadcrumb){const index=expectedLinks.indexOf(oldBreadcrumb);expectedLinks=[...expectedLinks];expectedLinks[index]='/'+essayCategoryPath(currentEssayCategory)+'/';expectedLinks.sort();}
  }
- assert.deepEqual($('main a[href]').map((_,e)=>$(e).attr('href')).get().sort(),expectedLinks,file+': link membership');
- const growth=$('[data-growth-date]').map((_,e)=>$(e).attr('data-growth-date')).get();assert.deepEqual(growth,before.growth,file+': Garden Notes history');assert.deepEqual(growth,[...growth].sort().reverse(),file+': Garden Notes descending');
+ if(file==='index.html'||file==='career/index.html'||file==='sitemap/index.html'||businessArchitectureRelated.has(file.replace(/\/index\.html$/,'')))expectedLinks=expectedLinks.concat('/'+businessArchitectureId+'/').sort();
+ if(file==='garden-notes/index.html')expectedLinks=expectedLinks.concat('/'+businessArchitectureId+'/', '/'+businessArchitectureId+'/', '/career/').sort();
+ const priorGrowthLinks=JSON.parse(fs.readFileSync('docs/reviews/business-value-architecture-20261226/release/before-growth-links.json','utf8'))[file];
+ if(priorGrowthLinks){expectedLinks=[...expectedLinks];for(const href of priorGrowthLinks){const index=expectedLinks.indexOf(href);assert(index>=0,file+': known previous history link');expectedLinks.splice(index,1);}}
+ assert.deepEqual($('main a[href]').filter((_,e)=>!priorGrowthLinks||$(e).closest('[data-growth-entry]').length===0).map((_,e)=>$(e).attr('href')).get().sort(),expectedLinks.sort(),file+': link membership outside separately audited history');
+ const growth=$('[data-growth-date]').map((_,e)=>$(e).attr('data-growth-date')).get();const expectedGrowth=file==='garden-notes/index.html'?['2026-12-26',...before.growth]:file==='index.html'?['2026-12-26',...before.growth.slice(0,2)]:before.growth;assert.deepEqual(growth,expectedGrowth,file+': Garden Notes history');assert.deepEqual(growth,[...growth].sort().reverse(),file+': Garden Notes descending');
  let groups=0;
  $('main .document-list').each((_,el)=>{const ids=$(el).find('[data-content-id]').map((_,e)=>$(e).attr('data-content-id')).get();check(ids,file+': card order',essayCategories.find(c=>c.slug===$(el).attr('data-essay-category')));if(ids.length)groups++;});
  $('main ul,main ol,main .career-case-grid').each((_,el)=>{if($(el).closest('[data-growth-entry]').length)return;const ids=$(el).children().toArray().map(node=>{const links=$(node).find('a[href]');return links.length===1?idFor(links.attr('href')):undefined;});check(ids,file+': article links',essayCategories.find(c=>$(el).closest('[data-sitemap-section]').attr('data-sitemap-section')===essayCategoryPath(c)));if(ids.length>1&&ids.every(id=>byId.has(id)))groups++;});

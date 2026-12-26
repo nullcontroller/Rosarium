@@ -5,12 +5,13 @@ layer: publication
 publication_format: essay
 kind: essay
 section: essays
-status: draft
-public: false
+status: published
+public: true
 primaryCategory: value-design
 entry_points: [dx]
 tags: [IT戦略, システム企画, 業務設計, 業務改革, 価値創造]
 created_at: "2026-12-26"
+published_at: "2026-12-26"
 last_updated: "2026-12-26"
 ---
 

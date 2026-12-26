@@ -1,6 +1,6 @@
 {
   "baseline": "b8fee089bf73a9c6aa460a93cde72c3428f0e5bd",
-  "scope": "Author-approved profile text, metadata and its expertise diagram only",
+  "scope": "Author-approved PR #66 profile, categories, discovery and final publication changes; original eleven essays and cases preserved",
   "files": [
     {
       "file": "src/content/career/overview.md",
@@ -30,7 +30,7 @@
     {
       "file": "scripts/verify-creation-dates.mjs",
       "beforeSha256": "113c0318832b2cd1194986d960c17bf9e04382e6544cf2d5485ec615e422b99f",
-      "afterSha256": "8b96add2e43175e1de9391313211175de3856bfe0487c0e73a69692575175df7",
+      "afterSha256": "83da8e9106d1f1c580447d4419f206476e1222ee1a95baf954b3e5f3677ea420",
       "purpose": "Validate the approved profile update date while preserving its original creation/publication evidence"
     },
     {
@@ -42,7 +42,7 @@
     {
       "file": "scripts/verify-listing-order.mjs",
       "beforeSha256": "1e9adb3c6d8e47cabde01a5dba1bf1a32e2835670e11c611bd8bee36c3a6520d",
-      "afterSha256": "01e2876d7a76536ae69874e1b034fcb291050b6e1148dd1f4affff5b54daf584",
+      "afterSha256": "a116aaa74e0346a77fa5481928516f9c60f32d265522118e9a2a5342e97b8a0a",
       "purpose": "Verify the author-approved profile headings, career direction and five evidence cards"
     },
     {
@@ -60,7 +60,7 @@
     {
       "file": "scripts/verify-index.mjs",
       "beforeSha256": "c72ee8f38656fdbd4d4c1f46445b9ec6caa2444ee69e63381808b54d826bef67",
-      "afterSha256": "6e5129e6ba904a1710694cc5fad582d6228b127cdd40ad29dcb7bbb65ffb3cb3",
+      "afterSha256": "7947cefe0215ecc304b11acecf479fbd1fd158104a23c24a2dd28ca01c95d565",
       "purpose": "Remove only the outdated profile diagram override and verify actual served SVG paths"
     },
     {
@@ -79,7 +79,7 @@
       "file": "src/pages/index.astro",
       "beforeSha256": "4a82eaa69c39a96481a728fa2c09dfbe22a30d2419d518033fab2ccc936ec6d4",
       "purpose": "Author-approved profile layout and isolated discovery links for the new essay",
-      "afterSha256": "cebd3b54e29c614475509e6bb5f9098a9bd71efe3f6429dc6d9a74a30a2804a3"
+      "afterSha256": "e492ebf8a104940465aa535a0356fd0127d757b054b395488b6ca40ce61b094c"
     },
     {
       "file": "src/pages/essays.astro",
@@ -109,7 +109,7 @@
       "file": "src/lib/site.ts",
       "beforeSha256": "e56b9fd8339364246ddd863bc82e39bb3c652d38b8eea2f2c07d5a7d248221da",
       "purpose": "Author-approved essay taxonomy and its page dates; preserve article metadata",
-      "afterSha256": "8901d9736ed1c1733381618504297177a799e876a4a9069ccdf1ef891ee4354c"
+      "afterSha256": "1466ddf0ec08bbf80b12df522df8b2c0a84a121fc8a28d880ebb796ab9d25f3a"
     },
     {
       "file": "src/pages/sitemap.astro",
@@ -127,13 +127,43 @@
       "file": "docs/authoring-guide.md",
       "beforeSha256": "1e174b8867617c17a9d9936530a448276e6ec83976b5b26f3a710717d08240f9",
       "purpose": "Document the author-approved four essay purposes and their explicit editorial order exception",
-      "afterSha256": "80a7d461e6146a68698761e205a0c5259534cbf77876db40fcd68c3c9b493383"
+      "afterSha256": "89dda9dbd6fb8ea5f8f1aa46416c51437284f9882ef4258c5f4b0493d594d90f"
     },
     {
       "file": "src/lib/public-routes.ts",
       "beforeSha256": "bdf5f900e9b534a15b11121056dabe7253bc9530252c6043df0ce93c287ba31d",
       "purpose": "Derive the XML sitemap category routes from the four-category registry; keep unpublished essays isolated",
       "afterSha256": "32b650ef6df62d337b53227932e7ed0876395445773efe2fdf3d6bb2234a1016"
+    },
+    {
+      "file": "src/data/recent-growth.ts",
+      "beforeSha256": "d094c5d4e444fcc634fea041f0b01c0846dd3cb98bb723be2b7405dd6cdd8639",
+      "afterSha256": "b8d928ce69d7df5e3351d88f8da659f73406d8534d1354d51f28d21cdb9946e7"
+    },
+    {
+      "file": "src/styles/global.css",
+      "beforeSha256": "0514b5aa4d3096ce35bbe5c9a27008a0be4261dffcd4e813db7ba8abf06a2451",
+      "afterSha256": "6660194c482e650b0c7300425b8528cf3e35d9d1fbca7e201e7de3e21208a5d4"
+    },
+    {
+      "file": "src/layouts/Site.astro",
+      "beforeSha256": "15f5a44342a1481c6be6dab115bde1de3aef71a519d9c2d8b6b70b67226889ce",
+      "afterSha256": "5dbdae49216005eb4605e25ee7a8c1b791fd4e64461bd39e5aaea70bdd11eacf"
+    },
+    {
+      "file": "scripts/verify-content-health.mjs",
+      "beforeSha256": "790d7c2ff53262898d1e8916256d3630d2d5087b2d675eb1d9a96ff7c9aa4627",
+      "afterSha256": "855a2662abecfd459d2837cd0d5297af9f989f15b8e9c544f5dbf7ae093a0b8d"
+    },
+    {
+      "file": "scripts/verify-seo.mjs",
+      "beforeSha256": "765cb0cdb1021d59d21c7552606034fc21ba13e1887785413cefe3def3f6eddb",
+      "afterSha256": "6559832abba08917081fc0fe4527dd50a7b45402b5f428592e71b4372ab6751a"
+    },
+    {
+      "file": "src/components/GrowthEntry.astro",
+      "beforeSha256": "4acdc6aabde9b92141aa16ed77f061bbbb4b889037eb3ed06c0f942556571a10",
+      "afterSha256": "4bbe518ed73ed460b22f854bcd076d02359c5d5ff1fea824b2cd0ee5ba3446fb"
     }
   ],
   "protectedOriginalCaseCards": [

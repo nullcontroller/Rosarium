@@ -36,7 +36,7 @@ test('profile specialties pair actual experience with future direction and prese
 test('dates follow actual initial Git addition and revision rather than an inherited historical date',()=>{
  const essay=YAML.parse(read(file).match(/^---\n([\s\S]*?)\n---/)[1]);
  const first=execFileSync('git',['log','--reverse','--format=%aI','--diff-filter=A','--',file],{encoding:'utf8'}).trim().split('\n')[0];
- assert.equal(essay.created_at,first.slice(0,10));assert.equal(essay.last_updated,'2026-12-26');assert.equal(essay.public,false);assert.equal(essay.published_at,undefined);
+ assert.equal(essay.created_at,first.slice(0,10));assert.equal(essay.last_updated,'2026-12-26');assert.equal(essay.status,'published');assert.equal(essay.public,true);assert.equal(essay.published_at,'2026-12-26');
  const profile=YAML.parse(read('src/content/career/overview.md').match(/^---\n([\s\S]*?)\n---/)[1]);
  assert.equal(profile.created_at,'2026-09-19');assert.equal(profile.published_at,'2026-09-22');assert.equal(profile.last_updated,'2026-12-26');
 });

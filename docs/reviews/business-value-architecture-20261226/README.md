@@ -1,3 +1,5 @@
+> 公開前の最終修正・配色比較・Garden Notesリンク検証は [release/README.md](release/README.md)。独立レビュー合格・今回の公開承認に基づく変更を収録しています。
+
 > 最新版は [r3/README.md](r3/README.md)。キャリア階層、4カテゴリ、導線整備を統合しています。
 
 > 最新の再レビュー資料は [r2/README.md](r2/README.md)。以下は初回提出時の出典・論証資料です。日付metadataの訂正と情報設計の変更はr2を参照してください。
