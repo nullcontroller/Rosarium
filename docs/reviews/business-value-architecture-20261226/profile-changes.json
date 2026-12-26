@@ -1,0 +1,203 @@
+{
+  "baseline": "b8fee089bf73a9c6aa460a93cde72c3428f0e5bd",
+  "scope": "Author-approved PR #66 profile, categories, discovery and final publication changes; original eleven essays and cases preserved",
+  "files": [
+    {
+      "file": "src/content/career/overview.md",
+      "beforeSha256": "8e549d63dd881747d71ed93224b8c3ad7fd45bb872de1d71906f7bdd080342b3",
+      "afterSha256": "5d0597d82246653c2a60a2aee1af38f27e560d4c69c025c3b479f0d15edc8176"
+    },
+    {
+      "file": "public/diagrams/editorial/career-expertise-wide-light.svg",
+      "beforeSha256": "b70595827001abc89a2c933eefce8a362536047818280b0fc20d2a8dbf49cca6",
+      "afterSha256": "b12b49e24a5f011166aa1ca6082659626a155ff52bcad85930f5dea34f177410"
+    },
+    {
+      "file": "public/diagrams/editorial/career-expertise-wide-dark.svg",
+      "beforeSha256": "119065bdd508b4be3c5b6f0dd6db0c731f2444c251c23364434bf8aab65d83b8",
+      "afterSha256": "ca02ab4da7759d6ffcb12be7eabda4be57ae80425dec50c7cb050198c29cf2bc"
+    },
+    {
+      "file": "public/diagrams/editorial/career-expertise-narrow-light.svg",
+      "beforeSha256": "e327d7b4f2d290b0fc803f8adf3606dcfe9531c218e33fab41d51f91e106d7f8",
+      "afterSha256": "4fb91410c238a250945779971f65a207fcc9d891c04c588ef47b6a14bc58fa60"
+    },
+    {
+      "file": "public/diagrams/editorial/career-expertise-narrow-dark.svg",
+      "beforeSha256": "8b936083c194c697cffff64f93e0a828152b39c5411993112b1a7ecdd3f41032",
+      "afterSha256": "e953807386f96d1b08c32e8e81befb0043faa272741b8851f2d9d3941cc04d4e"
+    },
+    {
+      "file": "scripts/verify-creation-dates.mjs",
+      "beforeSha256": "113c0318832b2cd1194986d960c17bf9e04382e6544cf2d5485ec615e422b99f",
+      "afterSha256": "83da8e9106d1f1c580447d4419f206476e1222ee1a95baf954b3e5f3677ea420",
+      "purpose": "Validate the approved profile update date while preserving its original creation/publication evidence"
+    },
+    {
+      "file": "scripts/verify-public-site.mjs",
+      "beforeSha256": "5d45cbe742a2f164c856f5496cbca3b65cbd33f8467542033275a6ffcd69fbfc",
+      "afterSha256": "497e446c4b2dec31647c8ebea6e6453140ab817192bb9a4522222c43a0c86f2f",
+      "purpose": "Verify the author-approved profile headings, career direction and five evidence cards"
+    },
+    {
+      "file": "scripts/verify-listing-order.mjs",
+      "beforeSha256": "1e9adb3c6d8e47cabde01a5dba1bf1a32e2835670e11c611bd8bee36c3a6520d",
+      "afterSha256": "a116aaa74e0346a77fa5481928516f9c60f32d265522118e9a2a5342e97b8a0a",
+      "purpose": "Verify the author-approved profile headings, career direction and five evidence cards"
+    },
+    {
+      "file": "src/data/editorial-native-diagrams.json",
+      "beforeSha256": "2668d21eb884fff7716caa33ee7f5c1350035c627ef8328dbeb692d9d8e61d95",
+      "afterSha256": "41f02a9c64e2a48ed4056ffb13afb6730716c074134b924d742908c07afbf9f9",
+      "purpose": "Remove only the outdated profile diagram override and verify actual served SVG paths"
+    },
+    {
+      "file": "src/data/flow-connections.json",
+      "beforeSha256": "6d76c4b5a6ea282f0a6d64f12516fb385d2d6dc8fb5d3d7ae3923b0790309e50",
+      "afterSha256": "847abba51f160e8c1bde3f4a98cdbd6bdd0e66b98a71117c0bf1e2392c7e185b",
+      "purpose": "Remove only the outdated profile diagram override and verify actual served SVG paths"
+    },
+    {
+      "file": "scripts/verify-index.mjs",
+      "beforeSha256": "c72ee8f38656fdbd4d4c1f46445b9ec6caa2444ee69e63381808b54d826bef67",
+      "afterSha256": "7947cefe0215ecc304b11acecf479fbd1fd158104a23c24a2dd28ca01c95d565",
+      "purpose": "Remove only the outdated profile diagram override and verify actual served SVG paths"
+    },
+    {
+      "file": "src/components/CareerPage.astro",
+      "beforeSha256": "2de78cd424af4589b8b10381701802243adb17fa58418f93123bb1b1edcb7c52",
+      "purpose": "Author-approved profile layout and isolated discovery links for the new essay",
+      "afterSha256": "0716fd11f264a9d961cd3bde8b45cfa101fd6cc6a70456f39aafdff7b799ec1e"
+    },
+    {
+      "file": "src/components/MarkdownBody.astro",
+      "beforeSha256": "73122322e973e9d7d7bcdd278c949faec9d7250d19a649c9ce3e44320386ea28",
+      "purpose": "Author-approved profile layout and isolated discovery links for the new essay",
+      "afterSha256": "7e22dcf63f4ae5423b6a92ff4b5792f04ccd01eca4e185528d712a416a12863e"
+    },
+    {
+      "file": "src/pages/index.astro",
+      "beforeSha256": "4a82eaa69c39a96481a728fa2c09dfbe22a30d2419d518033fab2ccc936ec6d4",
+      "purpose": "Author-approved profile layout and isolated discovery links for the new essay",
+      "afterSha256": "e492ebf8a104940465aa535a0356fd0127d757b054b395488b6ca40ce61b094c"
+    },
+    {
+      "file": "src/pages/essays.astro",
+      "beforeSha256": "c3aa359b41b8f82c00614f9e1ef9bee127b37ba5409a7ed8e0ba8c0caf328dbe",
+      "purpose": "Author-approved profile layout and isolated discovery links for the new essay",
+      "afterSha256": "b311761166f0e413794fb34f5b0679cbbf64f805122c91c03eae58cda930556a"
+    },
+    {
+      "file": "src/pages/essays/[category].astro",
+      "beforeSha256": "00244fdbcd195342944f3c9293c303ef3cd78420c2dbcb836fa940ea1b419ae7",
+      "purpose": "Author-approved profile layout and isolated discovery links for the new essay",
+      "afterSha256": "e1c631929ab9142c03cc8220224fb66c5aac2ec1d16049efe2e21fd7c3781742"
+    },
+    {
+      "file": "src/pages/[...id].astro",
+      "beforeSha256": "d17aa2db9031978ccc93c9f81cc00c012444862ec272d007ce7489b0a0d32b96",
+      "purpose": "Author-approved profile layout and isolated discovery links for the new essay",
+      "afterSha256": "348b10abd0168dfbffca946ff47ebe30f87e9f2557d07312737598898359508e"
+    },
+    {
+      "file": "src/data/essay-categories.mjs",
+      "beforeSha256": "fbf0c53ddb0ff9900c288da1f364f13f990f958a1189b065d010a7d3f5857ca9",
+      "purpose": "Author-approved profile layout and isolated discovery links for the new essay",
+      "afterSha256": "0554c011a30fc8bbe585247f268e4cc2c14ad170409c5820c58f2ea7e8522c77"
+    },
+    {
+      "file": "src/lib/site.ts",
+      "beforeSha256": "e56b9fd8339364246ddd863bc82e39bb3c652d38b8eea2f2c07d5a7d248221da",
+      "purpose": "Author-approved essay taxonomy and its page dates; preserve article metadata",
+      "afterSha256": "1466ddf0ec08bbf80b12df522df8b2c0a84a121fc8a28d880ebb796ab9d25f3a"
+    },
+    {
+      "file": "src/pages/sitemap.astro",
+      "beforeSha256": "7b76d95ea383c6f536cae982351014a6879d8dae7aaa9e2b7b1eb211aa0dad9c",
+      "purpose": "Author-approved essay taxonomy and its page dates; preserve article metadata",
+      "afterSha256": "e96165366fbeb5b6df3512c35a4abc6c8c0b66f9a217e19eb3b0edfc6f24fc49"
+    },
+    {
+      "file": "scripts/verify-reader-sitemap.mjs",
+      "beforeSha256": "b6f44fae599d1d65c45928f92f2ba439e2f5b21983f74482d7a35c2a2b2ce642",
+      "purpose": "Author-approved essay taxonomy and its page dates; preserve article metadata",
+      "afterSha256": "363d8e408525db9aa73878c63b429b8511c7700dd42178556253f70b687b9135"
+    },
+    {
+      "file": "docs/authoring-guide.md",
+      "beforeSha256": "1e174b8867617c17a9d9936530a448276e6ec83976b5b26f3a710717d08240f9",
+      "purpose": "Document the author-approved four essay purposes and their explicit editorial order exception",
+      "afterSha256": "89dda9dbd6fb8ea5f8f1aa46416c51437284f9882ef4258c5f4b0493d594d90f"
+    },
+    {
+      "file": "src/lib/public-routes.ts",
+      "beforeSha256": "bdf5f900e9b534a15b11121056dabe7253bc9530252c6043df0ce93c287ba31d",
+      "purpose": "Derive the XML sitemap category routes from the four-category registry; keep unpublished essays isolated",
+      "afterSha256": "32b650ef6df62d337b53227932e7ed0876395445773efe2fdf3d6bb2234a1016"
+    },
+    {
+      "file": "src/data/recent-growth.ts",
+      "beforeSha256": "d094c5d4e444fcc634fea041f0b01c0846dd3cb98bb723be2b7405dd6cdd8639",
+      "afterSha256": "b8d928ce69d7df5e3351d88f8da659f73406d8534d1354d51f28d21cdb9946e7"
+    },
+    {
+      "file": "src/styles/global.css",
+      "beforeSha256": "0514b5aa4d3096ce35bbe5c9a27008a0be4261dffcd4e813db7ba8abf06a2451",
+      "afterSha256": "6660194c482e650b0c7300425b8528cf3e35d9d1fbca7e201e7de3e21208a5d4"
+    },
+    {
+      "file": "src/layouts/Site.astro",
+      "beforeSha256": "15f5a44342a1481c6be6dab115bde1de3aef71a519d9c2d8b6b70b67226889ce",
+      "afterSha256": "5dbdae49216005eb4605e25ee7a8c1b791fd4e64461bd39e5aaea70bdd11eacf"
+    },
+    {
+      "file": "scripts/verify-content-health.mjs",
+      "beforeSha256": "790d7c2ff53262898d1e8916256d3630d2d5087b2d675eb1d9a96ff7c9aa4627",
+      "afterSha256": "855a2662abecfd459d2837cd0d5297af9f989f15b8e9c544f5dbf7ae093a0b8d"
+    },
+    {
+      "file": "scripts/verify-seo.mjs",
+      "beforeSha256": "765cb0cdb1021d59d21c7552606034fc21ba13e1887785413cefe3def3f6eddb",
+      "afterSha256": "6559832abba08917081fc0fe4527dd50a7b45402b5f428592e71b4372ab6751a"
+    },
+    {
+      "file": "src/components/GrowthEntry.astro",
+      "beforeSha256": "4acdc6aabde9b92141aa16ed77f061bbbb4b889037eb3ed06c0f942556571a10",
+      "afterSha256": "4bbe518ed73ed460b22f854bcd076d02359c5d5ff1fea824b2cd0ee5ba3446fb"
+    }
+  ],
+  "protectedOriginalCaseCards": [
+    {
+      "id": "customer-support-ai-dx",
+      "sha256": "b5354b8ce72c041dc0cdc27d06bac496ab27365f07bc8a147737d2a67e7abac2"
+    },
+    {
+      "id": "ai-technical-investigation",
+      "sha256": "e7c886c635b262398dd224be56e994d0cee9f598d50de2ae6e1edd2431cfc3c4"
+    },
+    {
+      "id": "three-ai-maintenance",
+      "sha256": "77210cbcc6a48e2895cd31b405fbd023f31247f1a8494b2557a5e5faa87952c0"
+    },
+    {
+      "id": "specification-debt-review",
+      "sha256": "6c201aa9b3b048ed4f2462a6ebc613f0f39049caea79dba6f50e851437a3f2cc"
+    }
+  ],
+  "initialPublicationUnchanged": "2026-09-22",
+  "creationUnchanged": "2026-09-19",
+  "lastUpdated": "2026-12-26",
+  "listingLinksAdded": [
+    "#専門領域",
+    "#ビジネスアーキテクト",
+    "#業務設計業務改革",
+    "#it戦略システム企画",
+    "#システムアーキテクチャ",
+    "#aiデジタル技術の業務適用",
+    "#ソフトウェアエンジニアリング",
+    "/cases/system-understanding/"
+  ],
+  "listingLinksRemoved": [
+    "#現在の専門性"
+  ]
+}

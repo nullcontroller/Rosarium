@@ -11,6 +11,7 @@ import {
   growthChangeText,
 } from "../data/recent-growth";
 import Icon from "./Icon.astro";
+import { manualRoutes } from "../lib/public-routes";
 import { newPublications } from "../lib/new-publications.mjs";
 
 interface Props { entry: RecentGrowthItem; compact?: boolean; }
@@ -37,9 +38,26 @@ const allSummaries = growthSummary(entry, id => cases.has(id));
 const summaries = compact ? allSummaries.slice(0, 3) : allSummaries;
 // Preserve raw events for history; show only the curated reader-facing details.
 const readerDetails = entry.readerDetails ?? entry.changes.map(growthChangeText);
-const topics = entry.topics?.map(topic => ({...topic, links:topic.links?.filter(link => link.path !== "obsolete" && (!link.path.startsWith("cases/") || historyPageById.has(link.path)))}));
+const careerPages = await getCollection("career");
+const currentPages = new Map([...historyPages, ...careerPages.map(content => ({...content, id:"career/" + content.id}))]
+  .filter(content => publicEntry(content) && activeEntry(content))
+  .map(content => [content.id === "career/overview" ? "career" : content.id, content]));
+const isCurrentDestination = (path: string) => manualRoutes.includes(path) || currentPages.has(path);
+const topics = entry.topics?.map(topic => ({...topic, links:topic.links?.filter(link => isCurrentDestination(link.path))}));
 const titleLinks = new Set((topics ?? []).flatMap(topic => (topic.links ?? []).map(link => url(link.path))));
-const publicationLinks = compact ? articleLinks.filter(link => !titleLinks.has(link.href)) : articleLinks;
+const publicationLinks = articleLinks.filter(link => !titleLinks.has(link.href));
+const targets = [
+  ...(topics ?? []).flatMap(topic => topic.links ?? []),
+  ...(entry.relatedLinks ?? []),
+  ...entry.changes.flatMap(growthChangeTargets).flatMap(id => {
+    const path = id === "career/overview" ? "career" : id;
+    const content = currentPages.get(path);
+    return content ? [{path, title:content.data.title}] : [];
+  }),
+].filter(link => isCurrentDestination(link.path));
+const targetLinks = [...new Map(targets.map(link => [url(link.path), {href:url(link.path), title:link.title}])).values()]
+  .filter(link => compact || (!titleLinks.has(link.href) && !publicationLinks.some(publication => publication.href === link.href)));
+
 ---
 
 <article id={`growth-${entry.date}`} class="growth-entry icon-entry" data-growth-entry data-growth-date={entry.date} data-growth-compact={compact ? "true" : undefined}>
@@ -63,6 +81,9 @@ const publicationLinks = compact ? articleLinks.filter(link => !titleLinks.has(l
     {compact ? <p class="content-summary">{entry.summaryChanges?.[0] ?? growthChangeText(entry.changes[0])}</p> : <ul class="growth-changes content-summary" role="list" hidden={!!entry.topics}>
       {!topics && summaries.map(text => <li>{text}</li>)}
     </ul>}
+    {targetLinks.length > 0 && <ul class="growth-target-links" aria-label="更新対象" data-growth-targets>
+      {targetLinks.map(link => <li><a href={link.href}>{link.title}</a></li>)}
+    </ul>}
     {!compact && publicationLinks.length > 0 && <details class="growth-details" data-pagefind-ignore>
       <summary>新規公開</summary>
       <ul class="growth-publications" data-growth-publications>{publicationLinks.map(({href,title}) => <li><a href={href}>{title}</a></li>)}</ul>
@@ -79,6 +100,9 @@ const publicationLinks = compact ? articleLinks.filter(link => !titleLinks.has(l
   .growth-topics h3 { font-size:var(--text-card); line-height:var(--leading-ui); margin:0; }
   .growth-topics p { margin:.25rem 0; }
   .growth-topic-links { display:flex; flex-wrap:wrap; gap:.25rem 1rem; }
+  .growth-target-links { display:flex; flex-wrap:wrap; gap:.35rem 1rem; list-style:none; padding:0; margin:.5rem 0; }
+  .growth-target-links li + li { margin-top:0; }
+  .growth-target-links a { color:var(--accent); text-decoration:underline; }
   .growth-details { margin-block:.3rem; color:var(--muted); font-size:var(--text-caption); overflow-wrap:anywhere; }
   .growth-details summary { cursor:pointer; }
   .growth-details ul { padding-inline-start:1.25rem; }

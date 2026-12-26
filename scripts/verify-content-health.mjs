@@ -142,11 +142,11 @@ assert(!fs.existsSync(`${root}/software-engineering/development-workflow.md`), "
 assert.equal(aiOnly.length, 39, "Renewal entries plus the latest asset DX requirements chapter retain their existing AI entry metadata");
 assert.equal(
   dxOnly.length,
-  1,
-  "Legacy lifecycle essay has a DX entry point; AI case links remain discovery paths",
+  2,
+  "Legacy lifecycle and author-approved business architecture essays have DX entry points",
 );
 assert.equal(aiAndDx.length, 39, "Author-selected two standalone essays remain public; four rejected originals are removed");
-assert.equal(files.length, 80, "76 retained manuscripts plus four same-identity editorial review drafts");
+assert.equal(files.length, 81, "80 existing manuscripts plus the author-requested business architecture draft");
 const bookPages = files.filter(file => file.includes("essays/ai-investment-strategy"));
 assert.equal(bookPages.length, 14);
 for (const file of bookPages) { const {data} = parse(file); assert.equal(data.status, "published"); assert.equal(data.public, true); assert.equal(data.publication_format, "book"); assert.equal(data.series, "ai-investment-strategy"); }

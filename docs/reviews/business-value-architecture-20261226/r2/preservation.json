@@ -1,0 +1,11 @@
+{
+  "baseline": "a1036335143c268cec8c15c2640648f92c02ea0c",
+  "changedManuscripts": [
+    "src/content/career/overview.md",
+    "src/content/essays/business-value-and-business-architecture.md"
+  ],
+  "sharedStylesComponentsPagesDataUnchanged": true,
+  "essayOriginalArgumentParagraphsSourcesHeadingsAndTablesRetained": true,
+  "allFiveProfileEvidenceCardsRetained": true,
+  "verification": "scripts/business-value-information-design.test.mjs; 346 tests passed"
+}

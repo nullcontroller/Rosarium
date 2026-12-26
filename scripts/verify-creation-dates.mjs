@@ -6,6 +6,12 @@ const object=sha=>{const p=proofs[sha];assert(p,sha);const bytes=Buffer.from(p.d
 const originalBlob=p=>{let sha=object(p.commit).toString().split('\n')[0].split(' ')[1];for(const name of p.path.split('/')){const bytes=object(sha);let at=0,found;while(at<bytes.length){const zero=bytes.indexOf(0,at);const label=bytes.subarray(at,zero).toString().split(' ').slice(1).join(' ');const child=bytes.subarray(zero+1,zero+21).toString('hex');if(label===name)found=child;at=zero+21;}assert(found,p.path);sha=found;}return sha;};
 const rows=verifyDateRestoration(),dates=new Map(rows.map(r=>[r.id,r.createdAfter]));
 const jst=value=>new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Tokyo',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date(value));
+const newId='essays/business-value-and-business-architecture';
+const newFile='src/content/'+newId+'.md';
+const newData=YAML.parse(fs.readFileSync(newFile,'utf8').match(/^---\r?\n([\s\S]*?)\r?\n---/)[1]);
+const firstAddition=execFileSync('git',['log','--reverse','--format=%aI','--diff-filter=A','--',newFile],{encoding:'utf8'}).trim().split('\n')[0];
+assert.equal(newData.created_at,jst(firstAddition),newId+': first manuscript date');dates.set(newId,newData.created_at);
+
 for(const row of rows){
  assert.match(row.createdAfter,/^\d{4}-\d{2}-\d{2}$/);assert.equal(new Date(row.createdAfter+'T00:00:00Z').toISOString().slice(0,10),row.createdAfter);
  const p=row.evidence.find(e=>e.repository==='rosarium');assert(p,row.id);
@@ -19,7 +25,7 @@ for(const row of rows){
  assert(row.createdAfter<=row.lastUpdated,row.id);
  if(!root)continue;
  const route=row.id==='career/overview'?'career':row.id,target=path.join(root,route,'index.html');
- if(fs.existsSync(target)){const $=load(fs.readFileSync(target,'utf8'));if(row.id==='career/overview'){assert.equal($('meta[name="last-updated"]').attr('content'),row.lastUpdated);continue;}if(!$('meta[http-equiv="refresh"]').length){assert.equal($('.document-header .content-created-at time,.book-introduction-metadata .content-created-at time,.career-profile .content-created-at time,main > header .content-created-at time,main .content-created-at time').first().attr('datetime'),row.createdAfter,row.id);}}
+ if(fs.existsSync(target)){const $=load(fs.readFileSync(target,'utf8'));if(row.id==='career/overview'){assert.equal($('meta[name="last-updated"]').attr('content'),YAML.parse(fs.readFileSync('src/content/career/overview.md','utf8').match(/^---\r?\n([\s\S]*?)\r?\n---/)[1]).last_updated);continue;}if(!$('meta[http-equiv="refresh"]').length){assert.equal($('.document-header .content-created-at time,.book-introduction-metadata .content-created-at time,.career-profile .content-created-at time,main > header .content-created-at time,main .content-created-at time').first().attr('datetime'),row.createdAfter,row.id);}}
 }
 if(root){const walk=d=>fs.readdirSync(d,{withFileTypes:true}).flatMap(e=>e.isDirectory()?walk(path.join(d,e.name)):[path.join(d,e.name)]);for(const file of walk(root).filter(f=>f.endsWith('.html'))){const $=load(fs.readFileSync(file,'utf8'));$('[data-content-id]').each((_,el)=>{const id=$(el).attr('data-content-id');assert.equal($(el).find('.content-created-at time').attr('datetime'),dates.get(id),file+': '+id);});assert.equal($('.masthead a[href="/garden-notes/"],.sidebar a[href="/garden-notes/"],.sidebar [data-nav-group="records"]').length,0,file);}}
 console.log(`${rows.length} creation dates verified against original identities and explicit author fallback; publication/update/body preservation and ${root??'source-only'} dates verified.`);

@@ -1,0 +1,53 @@
+{
+  "analyticsLoaders": 0,
+  "documentWidth": 305,
+  "figures": [
+    {
+      "complete": true,
+      "naturalWidth": 300,
+      "src": "/diagrams/editorial/business-value-map-narrow-dark.svg",
+      "width": 273
+    },
+    {
+      "complete": true,
+      "naturalWidth": 300,
+      "src": "/diagrams/editorial/business-value-redesign-narrow-dark.svg",
+      "width": 273
+    }
+  ],
+  "h1": "AI時代のビジネスアーキテクチャ ― 業務価値から企業の仕組みを再設計する",
+  "literalEmphasis": false,
+  "robots": "noindex, follow",
+  "tables": [
+    {
+      "caption": "表1　製品改善における作業・成果物・結果・価値",
+      "captionAlign": "center",
+      "cellAlign": "left",
+      "overflow": "auto",
+      "width": 289,
+      "wrapperWidth": 273
+    },
+    {
+      "caption": "表2　仮想企業で見直す業務と判断の条件",
+      "captionAlign": "center",
+      "cellAlign": "left",
+      "overflow": "auto",
+      "width": 289,
+      "wrapperWidth": 273
+    },
+    {
+      "caption": "表3　価値・評価材料・判断を対応付ける",
+      "captionAlign": "center",
+      "cellAlign": "left",
+      "overflow": "auto",
+      "width": 289,
+      "wrapperWidth": 273
+    }
+  ],
+  "theme": "dark",
+  "url": "http://localhost:4325/essays/business-value-and-business-architecture/",
+  "viewport": {
+    "height": 844,
+    "width": 320
+  }
+}

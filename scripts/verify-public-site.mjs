@@ -86,12 +86,12 @@ assert.equal(homepage("h1").text(), "考え、設計し、価値につなげる�
 const career = load(fs.readFileSync("dist/career/index.html", "utf8"));
 for (const text of [
   "プロフィール",
-  "現在の専門性",
+  "専門領域",
   "実務経験・経歴",
   "代表実績・設計事例",
   "仕事で重視すること",
   "目指すキャリア",
-  "ITストラテジストとシステムアーキテクトの双方の専門性を究めたい",
+  "ビジネスアーキテクトを志向しています",
   "職歴・在籍期間・資格・詳細なスキルセットはLinkedInプロフィールを参照してください。",
 ])
   assert(career("main").text().includes(text), text);

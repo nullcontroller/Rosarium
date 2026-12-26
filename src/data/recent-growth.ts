@@ -63,6 +63,59 @@ const informationArchitectureChanges = [
 ];
 const curatedRecentGrowth = [
 {
+  "date": "2026-12-26",
+  "type": "revised",
+  "title": "ビジネスアーキテクチャの論考公開と著者プロフィールの再設計",
+  "category": "論考・著者紹介",
+  "icon": "updates",
+  "readerDetails": [],
+  "summaryChanges": [
+    "業務価値を起点とする論考を公開し、論考一覧と著者プロフィールを再構成しました。"
+  ],
+  "topics": [
+    {
+      "title": "AI時代のビジネスアーキテクチャ",
+      "summary": "業務価値を起点に、業務能力、組織、情報、システムを設計する新規論考を公開しました。あわせて、論考一覧をIT戦略・業務設計と業務改革・組織設計・システム設計の四つのカテゴリへ再構成しました。",
+      "links": [
+        {
+          "path": "essays/business-value-and-business-architecture",
+          "title": "AI時代のビジネスアーキテクチャ"
+        },
+        {
+          "path": "essays",
+          "title": "論考一覧のカテゴリ再編"
+        }
+      ]
+    },
+    {
+      "title": "著者プロフィールの再設計",
+      "summary": "ビジネスアーキテクトを中心とするキャリア構造へ著者プロフィールを改訂しました。ソフトウェアエンジニアリングの実務経験を基盤として、業務設計、IT戦略、システムアーキテクチャ、AI・デジタル技術の業務適用を整理しました。",
+      "links": [
+        {
+          "path": "career",
+          "title": "著者について"
+        }
+      ]
+    }
+  ],
+  "changes": [
+    {
+      "action": "published",
+      "text": "業務価値を起点とするビジネスアーキテクチャの論考を公開しました。",
+      "contentIds": [
+        "essays/business-value-and-business-architecture"
+      ]
+    },
+    {
+      "action": "revised",
+      "text": "ビジネスアーキテクトを中心とするキャリア構造へ著者プロフィールを改訂しました。",
+      "contentIds": [
+        "career/overview"
+      ]
+    }
+  ]
+},
+{
   "date": "2026-12-14",
   "type": "revised",
   "title": "論考を11作品へ再編",

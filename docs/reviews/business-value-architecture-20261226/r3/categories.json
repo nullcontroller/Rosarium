@@ -1,0 +1,146 @@
+[
+  {
+    "slug": "strategy-and-design",
+    "title": "AI時代のIT戦略",
+    "summary": "何に投資し、どこへ経営資源を配分するべきか。価値と総コスト、技術検証、維持できる範囲から判断します。",
+    "ids": [
+      "essays/ai-investment-and-organizational-judgment",
+      "essays/ai-verification-cost-and-learning",
+      "essays/it-strategy-and-not-building"
+    ],
+    "works": [
+      {
+        "id": "essays/ai-investment-and-organizational-judgment",
+        "title": "AI時代のIT投資戦略 ― 判断力を企業の資産にする",
+        "created_at": "2026-12-06",
+        "last_updated": "2026-12-14",
+        "status": "published",
+        "public": true
+      },
+      {
+        "id": "essays/ai-verification-cost-and-learning",
+        "title": "AI時代の技術検証戦略 ― 何を試し、何を学び、いつ撤退するか",
+        "created_at": "2026-11-24",
+        "last_updated": "2026-12-14",
+        "status": "published",
+        "public": true
+      },
+      {
+        "id": "essays/it-strategy-and-not-building",
+        "title": "AIで作れる時代に、保守できる範囲を設計する ― 作る・使う・作らないの判断",
+        "created_at": "2026-10-03",
+        "last_updated": "2026-12-14",
+        "status": "published",
+        "public": true
+      }
+    ]
+  },
+  {
+    "slug": "work-and-ai",
+    "title": "AI時代の業務設計・業務改革",
+    "summary": "何のために、どのような業務を設計するべきか。業務価値から必要な能力と構造を考え、実現と評価へつなげます。",
+    "ids": [
+      "essays/business-value-and-business-architecture",
+      "essays/from-ai-efficiency-to-value",
+      "foundations/ai-business-design/evaluating-business-efficiency"
+    ],
+    "works": [
+      {
+        "id": "essays/business-value-and-business-architecture",
+        "title": "AI時代のビジネスアーキテクチャ ― 業務価値から企業の仕組みを再設計する",
+        "created_at": "2026-12-26",
+        "last_updated": "2026-12-26",
+        "status": "draft",
+        "public": false
+      },
+      {
+        "id": "essays/from-ai-efficiency-to-value",
+        "title": "AIで生まれた時間を、何へ配分するか",
+        "created_at": "2026-10-16",
+        "last_updated": "2026-12-14",
+        "status": "published",
+        "public": true
+      },
+      {
+        "id": "foundations/ai-business-design/evaluating-business-efficiency",
+        "title": "AIで速く作れても、仕事は速く終わらない",
+        "created_at": "2026-09-21",
+        "last_updated": "2026-12-14",
+        "status": "published",
+        "public": true
+      }
+    ]
+  },
+  {
+    "slug": "organization-design",
+    "title": "AI時代の組織設計",
+    "summary": "誰が何を担い、どのような能力を組織に蓄積するべきか。責任分担、業務能力、判断の継承を考えます。",
+    "ids": [
+      "essays/ai-roles-beyond-fde",
+      "essays/ai-capability-and-organization",
+      "essays/ai-case-sharing-and-judgment"
+    ],
+    "works": [
+      {
+        "id": "essays/ai-roles-beyond-fde",
+        "title": "AIの業務適用を、職種名ではなく責任から設計する",
+        "created_at": "2026-09-21",
+        "last_updated": "2026-12-14",
+        "status": "published",
+        "public": true
+      },
+      {
+        "id": "essays/ai-capability-and-organization",
+        "title": "AIの進化を、組織の業務能力へつなげる",
+        "created_at": "2026-11-24",
+        "last_updated": "2026-12-14",
+        "status": "published",
+        "public": true
+      },
+      {
+        "id": "essays/ai-case-sharing-and-judgment",
+        "title": "AI活用事例は、なぜノウハウにならないのか",
+        "created_at": "2026-11-24",
+        "last_updated": "2026-12-14",
+        "status": "published",
+        "public": true
+      }
+    ]
+  },
+  {
+    "slug": "system-design",
+    "title": "AI時代のシステム設計",
+    "summary": "業務価値を実現する仕組みを、どう構築・評価・維持するべきか。技術的負債、システムの終結、受入条件から考えます。",
+    "ids": [
+      "essays/ai-technical-debt-and-maintenance",
+      "essays/legacy-change-and-retirement",
+      "essays/human-ai-collaborative-review"
+    ],
+    "works": [
+      {
+        "id": "essays/ai-technical-debt-and-maintenance",
+        "title": "技術的負債を、何を根拠に返すのか",
+        "created_at": "2026-12-08",
+        "last_updated": "2026-12-14",
+        "status": "published",
+        "public": true
+      },
+      {
+        "id": "essays/legacy-change-and-retirement",
+        "title": "レガシーシステムは、変えやすくしながら終わらせる",
+        "created_at": "2026-10-03",
+        "last_updated": "2026-12-14",
+        "status": "published",
+        "public": true
+      },
+      {
+        "id": "essays/human-ai-collaborative-review",
+        "title": "人間とAIのレビューを、受入条件から設計する",
+        "created_at": "2026-12-08",
+        "last_updated": "2026-12-14",
+        "status": "published",
+        "public": true
+      }
+    ]
+  }
+]

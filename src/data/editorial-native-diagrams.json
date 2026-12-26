@@ -953,38 +953,6 @@
     "darkWideSrc": "/diagrams/connected/personal-asset--responsibilities-wide-dark.svg",
     "darkSrc": "/diagrams/connected/personal-asset--responsibilities-narrow-dark.svg"
   },
-  "/diagrams/editorial/career-expertise-narrow-dark.svg": {
-    "src": "/diagrams/connected/editorial--career-expertise-narrow-dark.svg",
-    "width": 320,
-    "height": 542,
-    "wideSrc": "/diagrams/connected/editorial--career-expertise-narrow-dark.svg",
-    "wideWidth": 320,
-    "wideHeight": 542
-  },
-  "/diagrams/editorial/career-expertise-narrow-light.svg": {
-    "src": "/diagrams/connected/editorial--career-expertise-narrow-light.svg",
-    "width": 320,
-    "height": 542,
-    "wideSrc": "/diagrams/connected/editorial--career-expertise-narrow-light.svg",
-    "wideWidth": 320,
-    "wideHeight": 542
-  },
-  "/diagrams/editorial/career-expertise-wide-dark.svg": {
-    "src": "/diagrams/connected/editorial--career-expertise-narrow-dark.svg",
-    "width": 320,
-    "height": 542,
-    "wideSrc": "/diagrams/connected/editorial--career-expertise-wide-dark.svg",
-    "wideWidth": 640,
-    "wideHeight": 502
-  },
-  "/diagrams/editorial/career-expertise-wide-light.svg": {
-    "src": "/diagrams/connected/editorial--career-expertise-narrow-light.svg",
-    "width": 320,
-    "height": 542,
-    "wideSrc": "/diagrams/connected/editorial--career-expertise-wide-light.svg",
-    "wideWidth": 640,
-    "wideHeight": 502
-  },
   "/diagrams/editorial/it-investment-internalization-narrow-dark.svg": {
     "src": "/diagrams/connected/editorial--it-investment-internalization-narrow-dark.svg",
     "width": 320,

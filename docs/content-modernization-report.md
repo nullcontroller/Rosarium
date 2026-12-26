@@ -453,3 +453,9 @@ status:draft・public:false・初回公開日なしでレビューする。通�
 - `src/content/essays/ai-roles-beyond-fde.md`：非公開レビュー原稿。旧版の出典・保持内容・未統合論点は11作品のレビュー資料へ記録。
 - `src/content/essays/ai-technical-debt-and-maintenance.md`：非公開レビュー原稿。旧版の出典・保持内容・未統合論点は11作品のレビュー資料へ記録。
 - `src/content/essays/human-ai-collaborative-review.md`：非公開レビュー原稿。旧版の出典・保持内容・未統合論点は11作品のレビュー資料へ記録。
+
+## 新規論考の制作（2026-12-26）
+
+- `src/content/essays/business-value-and-business-architecture.md`：著者指示による独立論考。業務価値から業務能力と企業構造を導く。draft / public:falseでレビュー対象とし、既存11論考の本文・日付・公開履歴を保持する。
+
+- `src/content/career/overview.md`：追加の著者指示により、ビジネスアーキテクトへの志向を中心に再設計。既存4実績カード・初回作成日・初回公開日を維持し、確認済みの仕様明文化事例を紹介する。プロフィール固有図解4版とmetadataを更新し、独立レビュー待ちとする。

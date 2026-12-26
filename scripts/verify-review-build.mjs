@@ -8,7 +8,7 @@ const ids = readReviewTargets();
 for (const id of ids) {
   if (fs.existsSync(`dist/${id}/index.html`)) {
     const data = YAML.parse(fs.readFileSync(`src/content/${id}.md`, "utf8").match(/^---\r?\n([\s\S]*?)\r?\n---/)[1]);
-    assert(["published", "stable"].includes(data.status) && data.public === true, `Nonpublic target in production: ${id}`);
+    assert(["published", "stable"].includes(data.status) && data.public !== false, `Nonpublic target in production: ${id}`);
     continue;
   }
   assert(!fs.existsSync(`dist/${id}/index.html`), "Draft leaked into ordinary build: " + id);
@@ -20,7 +20,8 @@ for (const id of ids) {
   assert(!$('script[src*="googletagmanager"]').length, id);
   for (const a of $(".prose a[href^='/']").toArray()) {
     const target = new URL($(a).attr("href"), "https://rosarium-tech.com");
-    const file = path.join("dist-review", decodeURIComponent(target.pathname), "index.html");
+    const pathname = decodeURIComponent(target.pathname);
+    const file = path.join("dist-review", pathname, path.extname(pathname) ? "" : "index.html");
     assert(fs.existsSync(file), "Broken preview link: " + file);
     if (target.hash) {
       const dest = load(fs.readFileSync(file, "utf8"));

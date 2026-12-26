@@ -1,0 +1,180 @@
+diff --git a/src/content/essays/business-value-and-business-architecture.md b/src/content/essays/business-value-and-business-architecture.md
+index ae487b64..75df1011 100644
+--- a/src/content/essays/business-value-and-business-architecture.md
++++ b/src/content/essays/business-value-and-business-architecture.md
+@@ -10,8 +10,8 @@ public: false
+ primaryCategory: value-design
+ entry_points: [dx]
+ tags: [IT戦略, システム企画, 業務設計, 業務改革, 価値創造]
+-created_at: "2026-12-14"
+-last_updated: "2026-12-14"
++created_at: "2026-12-26"
++last_updated: "2026-12-26"
+ ---
+ 
+ ## 作業が速くなった後も、顧客が待っている
+@@ -28,8 +28,22 @@ AIを使い、従来10時間かかっていた実装が1時間で終わったと
+ 
+ ## 1. 作業・成果物・結果・価値を分ける
+ 
++> **成果物の完成は、価値を確かめる途中の段階である。**
++
+ この企業で修正プログラムを作り、テスト報告書を提出したとする。それは、仕事をしたことと成果物を作ったことを示す。しかし、顧客の業務が改善されたかは、その先を見なければ分からない。
+ 
++<figure class="diagram diagram-static editorial-figure" data-value-diagram="outcomes">
++<div class="editorial-wide">
++<a class="diagram-light" href="/diagrams/editorial/business-value-outcomes-wide-light.svg" aria-label="作業から価値へつながる条件を拡大表示"><img class="diagram-light" src="/diagrams/editorial/business-value-outcomes-wide-light.svg" width="680" height="220" alt="実装・試験、修正プログラム、顧客の利用、業務継続を順に対応させる。品質、導入と利用、目的への寄与という条件を段階ごとに確かめる。" loading="lazy" decoding="async" /></a>
++<a class="diagram-dark" href="/diagrams/editorial/business-value-outcomes-wide-dark.svg" aria-label="作業から価値へつながる条件を拡大表示"><img class="diagram-dark" src="/diagrams/editorial/business-value-outcomes-wide-dark.svg" width="680" height="220" alt="実装・試験、修正プログラム、顧客の利用、業務継続を順に対応させる。品質、導入と利用、目的への寄与という条件を段階ごとに確かめる。" loading="lazy" decoding="async" /></a>
++</div>
++<div class="editorial-narrow">
++<a class="diagram-light" href="/diagrams/editorial/business-value-outcomes-narrow-light.svg" aria-label="作業から価値へつながる条件を拡大表示"><img class="diagram-light" src="/diagrams/editorial/business-value-outcomes-narrow-light.svg" width="300" height="432" alt="実装・試験、修正プログラム、顧客の利用、業務継続を順に対応させる。品質、導入と利用、目的への寄与という条件を段階ごとに確かめる。" loading="lazy" decoding="async" /></a>
++<a class="diagram-dark" href="/diagrams/editorial/business-value-outcomes-narrow-dark.svg" aria-label="作業から価値へつながる条件を拡大表示"><img class="diagram-dark" src="/diagrams/editorial/business-value-outcomes-narrow-dark.svg" width="300" height="432" alt="実装・試験、修正プログラム、顧客の利用、業務継続を順に対応させる。品質、導入と利用、目的への寄与という条件を段階ごとに確かめる。" loading="lazy" decoding="async" /></a>
++</div>
++<figcaption>図1　作業から価値へつながる条件。仮想企業の概念図。</figcaption>
++</figure>
++
+ <table>
+ <caption>表1　製品改善における作業・成果物・結果・価値</caption>
+ <thead><tr><th>見る対象</th><th>仮想企業での具体例</th><th>確かめること</th></tr></thead>
+@@ -53,6 +67,8 @@ AIを使い、従来10時間かかっていた実装が1時間で終わったと
+ 
+ ## 2. 価値から、必要な業務能力を定める
+ 
++> **提供する価値を先に定め、必要な能力と実行方法を分けて考える。**
++
+ 仮想企業の提供価値を「機能を納品すること」と置くか、「顧客が必要な改善を安全に利用し、業務を続けられること」と置くかで、設計対象は変わる。後者なら、実装だけでなく、要求の妥当性、利用条件、品質、導入支援、継続保守までがつながっている必要がある。
+ 
+ ここで使いたいのが、**業務能力**（Business Capability）という見方である。企業が目的を実現するために「何をできる必要があるか」を、現在の部門名や実行手順から分けて捉える。例えば「顧客要求管理」「変更影響評価」「品質保証」「利用開始支援」「継続保守」といった能力である。
+@@ -72,7 +88,7 @@ Business Architecture Guildの公開資料は、価値提供の各段階を業
+ <a class="diagram-light" href="/diagrams/editorial/business-value-map-narrow-light.svg" aria-label="価値と業務能力の関係を拡大表示"><img class="diagram-light" src="/diagrams/editorial/business-value-map-narrow-light.svg" width="300" height="562" alt="仮想企業の概念図。顧客が課題を解決し改善を継続利用する価値を四つの段階で捉え、要求管理、品質保証、利用開始支援、継続保守を対応させる。これらを業務プロセス、責任、情報、システムとして実現する。" loading="lazy" decoding="async" /></a>
+ <a class="diagram-dark" href="/diagrams/editorial/business-value-map-narrow-dark.svg" aria-label="価値と業務能力の関係を拡大表示"><img class="diagram-dark" src="/diagrams/editorial/business-value-map-narrow-dark.svg" width="300" height="562" alt="仮想企業の概念図。顧客が課題を解決し改善を継続利用する価値を四つの段階で捉え、要求管理、品質保証、利用開始支援、継続保守を対応させる。これらを業務プロセス、責任、情報、システムとして実現する。" loading="lazy" decoding="async" /></a>
+ </div>
+-<figcaption>図1　価値の到達段階を業務能力で支え、実行する仕組みへ具体化する。仮想企業の概念図。</figcaption>
++<figcaption>図2　価値の到達段階を業務能力で支え、実行する仕組みへ具体化する。仮想企業の概念図。</figcaption>
+ </figure>
+ 
+ 企業の目的と戦略は、対象顧客、提供する価値、優先する能力を選ぶ基準になる。バリューストリームは価値がどこで途切れるかを示し、業務能力は不足している働きを示す。業務プロセスはその実行順序と条件、組織は責任と権限、情報・データは判断材料、ITシステムやAIは実行を支える手段として具体化する。
+@@ -83,6 +99,8 @@ Business Architecture Guildの公開資料は、価値提供の各段階を業
+ 
+ ## 3. 既存業務を、価値と必要な能力から選び直す
+ 
++> **AIで処理できるかではなく、何を守り実現する仕事かで存廃を判断する。**
++
+ 必要な能力を定めたら、現在の業務が何を支えているかを確かめる。「昔から続いている」と「今も必要である」を同一視しない。一方、直接売上を生まないから不要とも判断しない。品質の独立評価や復旧訓練は、継続提供を支える仕事である。
+ 
+ 私は、既存業務を廃止・維持・高度化・新設の四つから検討する。仮想企業の二重の進捗報告は廃止候補、独立した品質判断は維持、変更影響評価は高度化、顧客が改善を利用できたかの確認は新設候補になる。判定の根拠は、作業の古さやAIでの代替可能性ではなく、必要な能力と価値への寄与である。
+@@ -108,10 +126,24 @@ ECRSは、選んだ業務の実施方法を改善するために使う。どの
+ 
+ ## 4. 部門の生産性から、価値提供を制約する構造へ
+ 
++> **一工程の高速化だけでなく、顧客の利用までの待ち・手戻り・判断権限を見る。**
++
+ 仮想企業でAIによる実装が速くなると、評価を待つ変更が増える可能性がある。評価担当がすべてを処理できなければ、未完了の仕事が積み上がる。実装済み件数は増えても、利用可能な改善の提供量は増えない。要求が曖昧なまま実装へ進めば、今度は手戻りが制約になる。
+ 
+ 見るべきなのは、最も作業時間が長い工程だけではない。要求受付から顧客の利用までについて、処理能力、待ち、差し戻し、同時に抱える案件、優先順位を確認する。制約がどこへ移ったかを確かめずに前工程だけを加速すると、後工程の判断負担を増やし得る。
+ 
++<figure class="diagram diagram-static editorial-figure" data-value-diagram="constraints">
++<div class="editorial-wide">
++<a class="diagram-light" href="/diagrams/editorial/business-value-constraints-wide-light.svg" aria-label="実装の高速化だけでは、待ちが後工程へ移るを拡大表示"><img class="diagram-light" src="/diagrams/editorial/business-value-constraints-wide-light.svg" width="680" height="280" alt="実装が制約の状態と、実装だけを高速化して評価待ちへ移る状態を比較する。点は待ちの存在を示す記号。" loading="lazy" decoding="async" /></a>
++<a class="diagram-dark" href="/diagrams/editorial/business-value-constraints-wide-dark.svg" aria-label="実装の高速化だけでは、待ちが後工程へ移るを拡大表示"><img class="diagram-dark" src="/diagrams/editorial/business-value-constraints-wide-dark.svg" width="680" height="280" alt="実装が制約の状態と、実装だけを高速化して評価待ちへ移る状態を比較する。点は待ちの存在を示す記号。" loading="lazy" decoding="async" /></a>
++</div>
++<div class="editorial-narrow">
++<a class="diagram-light" href="/diagrams/editorial/business-value-constraints-narrow-light.svg" aria-label="実装の高速化だけでは、待ちが後工程へ移るを拡大表示"><img class="diagram-light" src="/diagrams/editorial/business-value-constraints-narrow-light.svg" width="300" height="390" alt="実装が制約の状態と、実装だけを高速化して評価待ちへ移る状態を比較する。点は待ちの存在を示す記号。" loading="lazy" decoding="async" /></a>
++<a class="diagram-dark" href="/diagrams/editorial/business-value-constraints-narrow-dark.svg" aria-label="実装の高速化だけでは、待ちが後工程へ移るを拡大表示"><img class="diagram-dark" src="/diagrams/editorial/business-value-constraints-narrow-dark.svg" width="300" height="390" alt="実装が制約の状態と、実装だけを高速化して評価待ちへ移る状態を比較する。点は待ちの存在を示す記号。" loading="lazy" decoding="async" /></a>
++</div>
++<figcaption>図3　実装の高速化だけでは、待ちが後工程へ移る。仮想企業の概念図。</figcaption>
++</figure>
++
+ ### 引継ぎ情報と意思決定権限をつなぐ
+ 
+ この企業では、営業は顧客への約束を把握し、開発は技術的影響を判断し、品質担当は提供リスクを評価し、支援部門は顧客の利用環境を知っているとする。それぞれの情報を集めても、優先順位を変更する人、提供条件を決める人、例外を承認する人が曖昧なら、判断は止まる。
+@@ -130,8 +162,22 @@ Brynjolfsson、Rock、Syversonの研究は、AIのような汎用技術と補完
+ 
+ ## 5. 業務価値を起点にTo-Beを設計する
+ 
++> **価値・能力・現状の差を、業務・責任・要求・移行の設計へつなぐ。**
++
+ To-Beは、望ましい将来の業務・組織・システムの姿である。私なら、仮想企業について、最初から「AI開発基盤を構築する」と決めず、次の判断をつなぐ。情報が足りない場合は、必要な確認へ戻りながら具体化する。
+ 
++<figure class="diagram diagram-static editorial-figure" data-value-diagram="design">
++<div class="editorial-wide">
++<a class="diagram-light" href="/diagrams/editorial/business-value-design-wide-light.svg" aria-label="価値から要求・移行・評価へ、判断を具体化するを拡大表示"><img class="diagram-light" src="/diagrams/editorial/business-value-design-wide-light.svg" width="680" height="245" alt="価値と能力、現状との差、業務と責任、要求と移行、評価と改善の順に設計する。不足や条件の変化に応じて判断を見直す。" loading="lazy" decoding="async" /></a>
++<a class="diagram-dark" href="/diagrams/editorial/business-value-design-wide-dark.svg" aria-label="価値から要求・移行・評価へ、判断を具体化するを拡大表示"><img class="diagram-dark" src="/diagrams/editorial/business-value-design-wide-dark.svg" width="680" height="245" alt="価値と能力、現状との差、業務と責任、要求と移行、評価と改善の順に設計する。不足や条件の変化に応じて判断を見直す。" loading="lazy" decoding="async" /></a>
++</div>
++<div class="editorial-narrow">
++<a class="diagram-light" href="/diagrams/editorial/business-value-design-narrow-light.svg" aria-label="価値から要求・移行・評価へ、判断を具体化するを拡大表示"><img class="diagram-light" src="/diagrams/editorial/business-value-design-narrow-light.svg" width="300" height="484" alt="価値と能力、現状との差、業務と責任、要求と移行、評価と改善の順に設計する。不足や条件の変化に応じて判断を見直す。" loading="lazy" decoding="async" /></a>
++<a class="diagram-dark" href="/diagrams/editorial/business-value-design-narrow-dark.svg" aria-label="価値から要求・移行・評価へ、判断を具体化するを拡大表示"><img class="diagram-dark" src="/diagrams/editorial/business-value-design-narrow-dark.svg" width="300" height="484" alt="価値と能力、現状との差、業務と責任、要求と移行、評価と改善の順に設計する。不足や条件の変化に応じて判断を見直す。" loading="lazy" decoding="async" /></a>
++</div>
++<figcaption>図4　価値から要求・移行・評価へ、判断を具体化する。仮想企業の概念図。</figcaption>
++</figure>
++
+ ### 価値・能力・現状の差を明らかにする
+ 
+ まず、顧客と事業責任者が期待する結果、守るべき品質、利用条件、投入できる資源を整理する。顧客がすぐに利用したいのか、特定時期まで安定稼働を優先するのかによって、同じ変更の提供方法も異なる。目的が一致していないなら、その相違を関係者が判断できる形にする。
+@@ -155,13 +201,23 @@ To-Beは、望ましい将来の業務・組織・システムの姿である。
+ <a class="diagram-light" href="/diagrams/editorial/business-value-redesign-narrow-light.svg" aria-label="業務構造の現状と改善案を拡大表示"><img class="diagram-light" src="/diagrams/editorial/business-value-redesign-narrow-light.svg" width="300" height="502" alt="仮想企業の比較図。現状の部門別記録と引継ぎ時の再確認に対し、改善案は顧客目的と受入条件を関連付け、要求、実装、評価、支援が共通記録を参照する。利用結果を次の要求判断へ戻す。" loading="lazy" decoding="async" /></a>
+ <a class="diagram-dark" href="/diagrams/editorial/business-value-redesign-narrow-dark.svg" aria-label="業務構造の現状と改善案を拡大表示"><img class="diagram-dark" src="/diagrams/editorial/business-value-redesign-narrow-dark.svg" width="300" height="502" alt="仮想企業の比較図。現状の部門別記録と引継ぎ時の再確認に対し、改善案は顧客目的と受入条件を関連付け、要求、実装、評価、支援が共通記録を参照する。利用結果を次の要求判断へ戻す。" loading="lazy" decoding="async" /></a>
+ </div>
+-<figcaption>図2　部門別の作業記録から、価値提供に必要な判断材料を共有する構造へ。仮想企業の設計案。</figcaption>
++<figcaption>図5　部門別の作業記録から、価値提供に必要な判断材料を共有する構造へ。仮想企業の設計案。</figcaption>
+ </figure>
+ 
+ ### 人間・AI・既存システムを選び、要求へ落とす
+ 
+ この案では、AIは要望の整理、関連する仕様や試験項目の候補提示、実装の支援に使える。確定した版の参照、権限管理、正式な状態更新は既存システムが担い、要求の採否、品質上の提供判断、顧客との調整は担当する人が行う。AIを使う範囲は、候補の有用性と確認負担を比較して選ぶ。
+ 
++<table>
++<caption>表3　仮想企業の改善案における責任分担</caption>
++<thead><tr><th>担い手</th><th>担う処理・判断</th><th>次へ渡す情報</th></tr></thead>
++<tbody>
++<tr><td>人間</td><td>要求の採否、品質上の提供判断、顧客との調整</td><td>承認した要求・受入条件・提供条件</td></tr>
++<tr><td>AI</td><td>要望の整理、仕様・試験項目の候補提示、実装支援</td><td>根拠と確認対象を伴う候補</td></tr>
++<tr><td>既存システム</td><td>確定版の参照、権限管理、正式な状態更新</td><td>要求・版・試験結果・提供状態の対応</td></tr>
++</tbody>
++</table>
++
+ 例えば、要求と試験結果を対応付けられない原因が識別子の不統一なら、先に既存台帳の項目と連携を整える。AIによる推測で対応を補うより、必要な関係を確実に記録する方が目的に適する。反対に、自由記述の要望から確認すべき論点を探す仕事には、根拠を示すAI支援を試す余地がある。
+ 
+ システム要求は、こうした業務上の判断から定める。「AIが高精度に答える」だけではなく、例えば「対象要求に対する受入条件、承認した版、試験結果、提供先の利用条件を追跡できる」と具体化する。利用者、必要な情報、許される操作、例外時の担当と、性能・可用性・復旧の条件を詰める。要求の優先順位と技術方式を往復して、維持できる範囲へ絞る。
+@@ -176,10 +232,12 @@ IPAのデジタルスキル標準も、目的を定め、事業構造やプロ
+ 
+ ## 6. 何が良くなったかを、企業の目的に照らして評価する
+ 
++> **生成量より、利用結果・品質・継続負担を調べ、次の判断へ戻す。**
++
+ 仮想企業で測りたいのは、AI導入件数や生成コード量だけではない。顧客が必要な改善を使えるまでの期間、対象業務を完了できること、提供後の不具合、支援と保守の負担を組み合わせて評価する。AIの利用状況は、方式が定着したか、想定外の使われ方がないかを調べる途中の情報になる。
+ 
+ <table>
+-<caption>表3　価値・評価材料・判断を対応付ける</caption>
++<caption>表4　価値・評価材料・判断を対応付ける</caption>
+ <thead><tr><th>実現したい価値</th><th>評価に使う材料</th><th>結果を受けて変える判断</th></tr></thead>
+ <tbody>
+ <tr><td>必要な改善を利用できる</td><td>要求の合意から利用開始までの期間、顧客による対象業務の完了確認</td><td>提供の優先順位、要求の範囲、導入支援</td></tr>
+@@ -191,6 +249,18 @@ IPAのデジタルスキル標準も、目的を定め、事業構造やプロ
+ 
+ 評価範囲は、作業の開始から成果物の生成までで切らず、顧客が使える状態と継続提供までを目的に応じて含める。工数と経過時間、成果物の品質と利用結果を分ける。案件の難易度、製品、対象顧客、時期が異なる場合には、その違いを確認して比較する。
+ 
++<figure class="diagram diagram-static editorial-figure" data-value-diagram="learning">
++<div class="editorial-wide">
++<a class="diagram-light" href="/diagrams/editorial/business-value-learning-wide-light.svg" aria-label="観測した根拠から、設計と資源配分を見直すを拡大表示"><img class="diagram-light" src="/diagrams/editorial/business-value-learning-wide-light.svg" width="680" height="285" alt="価値と守る条件を定め、限定した試行を観測し、便益・負担・リスクを評価する。範囲、責任、資源配分を見直して次の試行へつなぐ。" loading="lazy" decoding="async" /></a>
++<a class="diagram-dark" href="/diagrams/editorial/business-value-learning-wide-dark.svg" aria-label="観測した根拠から、設計と資源配分を見直すを拡大表示"><img class="diagram-dark" src="/diagrams/editorial/business-value-learning-wide-dark.svg" width="680" height="285" alt="価値と守る条件を定め、限定した試行を観測し、便益・負担・リスクを評価する。範囲、責任、資源配分を見直して次の試行へつなぐ。" loading="lazy" decoding="async" /></a>
++</div>
++<div class="editorial-narrow">
++<a class="diagram-light" href="/diagrams/editorial/business-value-learning-narrow-light.svg" aria-label="観測した根拠から、設計と資源配分を見直すを拡大表示"><img class="diagram-light" src="/diagrams/editorial/business-value-learning-narrow-light.svg" width="300" height="338" alt="価値と守る条件を定め、限定した試行を観測し、便益・負担・リスクを評価する。範囲、責任、資源配分を見直して次の試行へつなぐ。" loading="lazy" decoding="async" /></a>
++<a class="diagram-dark" href="/diagrams/editorial/business-value-learning-narrow-dark.svg" aria-label="観測した根拠から、設計と資源配分を見直すを拡大表示"><img class="diagram-dark" src="/diagrams/editorial/business-value-learning-narrow-dark.svg" width="300" height="338" alt="価値と守る条件を定め、限定した試行を観測し、便益・負担・リスクを評価する。範囲、責任、資源配分を見直して次の試行へつなぐ。" loading="lazy" decoding="async" /></a>
++</div>
++<figcaption>図6　観測した根拠から、設計と資源配分を見直す。仮想企業の概念図。</figcaption>
++</figure>
++
+ ### 記録がなければ、小さく根拠を作る
+ 
+ 古いシステムや部門間業務では、待ち時間のログがなく、導入前の基準値を取れない場合もある。私は、そこで架空の基準値を置くより、何が分かれば次の判断を変えられるかを先に決めるべきだと考える。
+@@ -209,6 +279,8 @@ IPAのデジタルスキル標準も、目的を定め、事業構造やプロ
+ 
+ ## 7. 全体を考え、変更する範囲は選ぶ
+ 
++> **前後の関係は広く調べ、変更は価値とリスクに見合う範囲に絞る。**
++
+ 局所的な効率化だけでも価値は生まれる。品質と受渡し条件が既に整っており、ある作業の処理能力が制約なら、その作業を速くするだけで顧客の待ちを減らせる。私は、すべての改善に全社再設計が必要だとは考えない。前後工程と守る価値を確認し、その範囲で目的を満たせるなら、変更を広げない判断が合理的である。
+ 
+ 一方、部門をまたぐ判断や情報の不足が原因なら、作業の自動化だけで解決しようとせず、その構造まで扱う。ただし、全社的な再設計には調整費用、教育、移行負担、稼働中の業務への影響がある。期待する価値が小さく、変更リスクが大きい場合は、既存構造を維持する方がよいこともある。

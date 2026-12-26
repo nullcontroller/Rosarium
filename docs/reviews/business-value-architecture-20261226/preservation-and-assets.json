@@ -1,0 +1,117 @@
+{
+  "baseline": "5968f58ca89949ed2ecaaf260d30b9355270c878",
+  "existing11EssaysUnchanged": true,
+  "existingCasesUnchanged": true,
+  "existingCSSUnchanged": true,
+  "approvedProfileChanges": [
+    "src/content/career/overview.md",
+    "public/diagrams/editorial/career-expertise-wide-light.svg",
+    "public/diagrams/editorial/career-expertise-wide-dark.svg",
+    "public/diagrams/editorial/career-expertise-narrow-light.svg",
+    "public/diagrams/editorial/career-expertise-narrow-dark.svg",
+    "scripts/verify-creation-dates.mjs",
+    "scripts/verify-public-site.mjs",
+    "scripts/verify-listing-order.mjs",
+    "src/data/editorial-native-diagrams.json",
+    "src/data/flow-connections.json",
+    "scripts/verify-index.mjs"
+  ],
+  "contrast": [
+    {
+      "theme": "light",
+      "text": 12.05,
+      "secondaryText": 6.32,
+      "accentText": 7.42,
+      "boundary": 3.43,
+      "background": "#f4f8f5"
+    },
+    {
+      "theme": "dark",
+      "text": 12.24,
+      "secondaryText": 7.21,
+      "accentText": 8.78,
+      "boundary": 5.18,
+      "background": "#1c2b27"
+    }
+  ],
+  "assets": [
+    {
+      "file": "public/diagrams/editorial/business-value-map-narrow-dark.svg",
+      "bytes": 4581,
+      "sha256": "3471f93755ec801871b23c7882aaab7e90801f921be0d06d02990194a588a1af"
+    },
+    {
+      "file": "public/diagrams/editorial/business-value-map-narrow-light.svg",
+      "bytes": 4581,
+      "sha256": "33b8e5cb82717422f717d0f28ed8e8ed5a32fb2f253d043a5e13f140c828b0e8"
+    },
+    {
+      "file": "public/diagrams/editorial/business-value-map-wide-dark.svg",
+      "bytes": 4511,
+      "sha256": "81bb8fe095333b68ef6df57e5bbbe65df4dc5fd4980dea3aad0030bf5ce65f95"
+    },
+    {
+      "file": "public/diagrams/editorial/business-value-map-wide-light.svg",
+      "bytes": 4511,
+      "sha256": "982161bde0c1f9d6a6c4dcefc0b7de1993c447bd5c4678abfd5610047599dd93"
+    },
+    {
+      "file": "public/diagrams/editorial/business-value-redesign-narrow-dark.svg",
+      "bytes": 5423,
+      "sha256": "49d8f8d2c1cc3799ace9db8ea256de0b6aa0067bdd65f184004c7081f2b189ac"
+    },
+    {
+      "file": "public/diagrams/editorial/business-value-redesign-narrow-light.svg",
+      "bytes": 5423,
+      "sha256": "b61e3d6ce025bf6db7228d9d5a523f65dd92292e5557df6dc0f1ea2574e9f122"
+    },
+    {
+      "file": "public/diagrams/editorial/business-value-redesign-wide-dark.svg",
+      "bytes": 6004,
+      "sha256": "74f1ee25acb4146c4423120ea77cd79b79f39418d00b8d262dbe0c2053a97264"
+    },
+    {
+      "file": "public/diagrams/editorial/business-value-redesign-wide-light.svg",
+      "bytes": 6004,
+      "sha256": "1cdb9e1b17bdd2df8702a077a466046ac54f05928ff30622dca0303cbe54d02c"
+    }
+  ],
+  "profileAssets": [
+    {
+      "file": "public/diagrams/editorial/career-expertise-wide-light.svg",
+      "bytes": 31053,
+      "sha256": "cc0778d9345a0dc3d520355875b31ecca9b290d4e5f255b6f7b3650e6255832a"
+    },
+    {
+      "file": "public/diagrams/editorial/career-expertise-wide-dark.svg",
+      "bytes": 31053,
+      "sha256": "e77a9b7d3bfd786a62cca8c45446afcd177198d4303e3d1e3f0b384e5e387356"
+    },
+    {
+      "file": "public/diagrams/editorial/career-expertise-narrow-light.svg",
+      "bytes": 30755,
+      "sha256": "5820f23429a870aa05b4ad0b670ffddfe24a1b961db4d7dd541edaa8b7f25779"
+    },
+    {
+      "file": "public/diagrams/editorial/career-expertise-narrow-dark.svg",
+      "bytes": 30755,
+      "sha256": "3e810527279c1e13108cd7373caf93e975ffe1c5fe827523538e69f3eb4f7c99"
+    }
+  ],
+  "profileContrast": [
+    {
+      "theme": "light",
+      "text": 9.45,
+      "accentText": 5.75,
+      "boundary": 6.25,
+      "background": "#eee4e9"
+    },
+    {
+      "theme": "dark",
+      "text": 12.87,
+      "accentText": 7.54,
+      "boundary": 7.33,
+      "background": "#2d2730"
+    }
+  ]
+}
