@@ -9,7 +9,7 @@ import { publishedEntry } from "../lib/site";
 const all = await getCollection("pages", entry => publishedEntry(entry) || businessArchitectureVisible(entry, process.env.ROSARIUM_DRAFT_PREVIEW));
 const latestGrowth = [...recentGrowth].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 3);
 const introduction = ["立林裕太朗の実務経験と、ビジネスアーキテクチャを中心とする設計思想を紹介するキャリアポートフォリオです。"];
-const summary = introduction.join("");
+const summary = "立林裕太朗のキャリアポートフォリオ。ソフトウェア開発・保守、業務分析、要件定義、AI・RAGの業務適用、品質保証の実務経験と、ビジネスアーキテクチャを中心とする設計思想を紹介します。";
 const representativeIds = [businessArchitectureId, "cases/customer-support-ai-dx", "essays/ai-investment-and-organizational-judgment", "cases/asset-management-app-a-architecture"];
 const representatives = representativeIds.flatMap(id => all.filter(entry => entry.id === id && entry.data.lifecycle === "active"));
 ---
@@ -39,7 +39,7 @@ const representatives = representativeIds.flatMap(id => all.filter(entry => entr
   <div class="home-evidence-layout">
   <section class="information-panel" aria-labelledby="home-evidence">
     <h2 id="home-evidence">代表的な実践と設計判断</h2>
-    <div class="document-list">{representatives.map(entry => <ContentLink entry={entry} heading="h3" />)}</div>
+    <div class="document-list">{representatives.map(entry => <ContentLink entry={entry} heading="h3" emphasizePoc={entry.id === "cases/customer-support-ai-dx"} />)}</div>
   </section>
   <section class="information-panel" aria-labelledby="home-garden-notes">
     <h2 id="home-garden-notes">Garden Notes</h2>

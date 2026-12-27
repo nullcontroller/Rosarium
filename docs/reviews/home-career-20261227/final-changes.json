@@ -1,0 +1,26 @@
+{
+  "baseline": "04bd3a22d254025cf691de65cda1901f8f281d55",
+  "scope": "Author-approved PR 68 final review: Home-only PoC strong emphasis and independent SEO description; all approved copy, order, history, article metadata and themes retained",
+  "files": [
+    {
+      "file": "src/pages/index.astro",
+      "beforeSha256": "2bd250ab34d4171e6da17dfa884c01563366feed8fc97fe2b96e4d0b15112fad",
+      "afterSha256": "513d1b37fc708e639dc6602463ac144d13ef4465b47b2280c5e395a4360bf8c2"
+    },
+    {
+      "file": "src/components/ContentLink.astro",
+      "beforeSha256": "caaac9dbc238a8f8e6b154245dcf92b1a2645e7c609f90740947d697b475e36f",
+      "afterSha256": "79bae0ce7271531088c76e74e4b9351995dafe4eab60d0dca817a21bb9d12802"
+    },
+    {
+      "file": "scripts/verify-seo.mjs",
+      "beforeSha256": "6824e049a86fed48fb5579d73b340928ec172dee045b96e7d3371457b5500340",
+      "afterSha256": "25249f5cc873d245fcb9501544f9dfa66703dc2d91ba7fe72a845ac6b6bcd867"
+    },
+    {
+      "file": "scripts/essay-visual-fixture.mjs",
+      "beforeSha256": "07bca0e216fdc6ed02b2f92de313c60259e7f5d02a73f1176fe1a5dd00e5b63b",
+      "afterSha256": "330a3d24be8566595e6ca9106c87ebe4912c53e535f0705b986eed1e5e6eab20"
+    }
+  ]
+}

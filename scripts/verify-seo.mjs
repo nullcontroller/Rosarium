@@ -214,7 +214,9 @@ console.log(
 const home = load(fs.readFileSync("dist/index.html", "utf8"));
 assert.equal(home("title").text(), "Rosarium");
 const homeDescription = home('meta[name="description"]').attr("content");
-assert(homeDescription.includes("キャリアポートフォリオ"));
+assert.equal(homeDescription, "立林裕太朗のキャリアポートフォリオ。ソフトウェア開発・保守、業務分析、要件定義、AI・RAGの業務適用、品質保証の実務経験と、ビジネスアーキテクチャを中心とする設計思想を紹介します。");
+assert.equal(home("main > .home-introduction p").text(), "立林裕太朗の実務経験と、ビジネスアーキテクチャを中心とする設計思想を紹介するキャリアポートフォリオです。");
+assert.deepEqual(home('main [data-content-id="cases/customer-support-ai-dx"] .content-summary strong').map((_,e)=>home(e).text()).get(),["72％","96％"]);
 for(const term of ["立林裕太朗","実務経験","ビジネスアーキテクチャ","設計思想","キャリアポートフォリオ"]) assert(homeDescription.includes(term));
 for (const [selector, expected] of [
   ['meta[property="og:title"]', home("title").text()],
