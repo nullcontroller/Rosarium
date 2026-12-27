@@ -215,7 +215,7 @@ const home = load(fs.readFileSync("dist/index.html", "utf8"));
 assert.equal(home("title").text(), "Rosarium");
 const homeDescription = home('meta[name="description"]').attr("content");
 assert(homeDescription.includes("キャリアポートフォリオ"));
-for(const term of ["立林裕太朗","業務価値","ビジネスアーキテクト","ソフトウェア開発・保守","要件定義","AIの業務適用","品質保証"]) assert(homeDescription.includes(term));
+for(const term of ["立林裕太朗","実務経験","ビジネスアーキテクチャ","設計思想","キャリアポートフォリオ"]) assert(homeDescription.includes(term));
 for (const [selector, expected] of [
   ['meta[property="og:title"]', home("title").text()],
   ['meta[name="twitter:title"]', home("title").text()],

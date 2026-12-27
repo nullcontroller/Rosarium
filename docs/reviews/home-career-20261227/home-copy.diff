@@ -1,0 +1,44 @@
+diff --git a/src/pages/index.astro b/src/pages/index.astro
+index 94df524f..147ba27a 100644
+--- a/src/pages/index.astro
++++ b/src/pages/index.astro
+@@ -6,16 +6,16 @@ import GrowthEntry from "../components/GrowthEntry.astro";
+ import { recentGrowth } from "../data/recent-growth";
+ import { businessArchitectureId, businessArchitectureVisible } from "../lib/business-architecture-discovery.mjs";
+ import { publishedEntry } from "../lib/site";
+-import { compareCreationDate } from "../lib/creation-date.mjs";
+ const all = await getCollection("pages", entry => publishedEntry(entry) || businessArchitectureVisible(entry, process.env.ROSARIUM_DRAFT_PREVIEW));
+ const latestGrowth = [...recentGrowth].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 3);
+-const introduction = ["立林裕太朗の実務経験と、業務価値を起点とする設計思想を紹介するキャリアポートフォリオです。", "ソフトウェア開発・保守、要件定義、既存システムの分析、AIの業務適用と品質保証の経験を基盤に、ビジネスアーキテクトを志向しています。"];
++const introduction = ["立林裕太朗の実務経験と、ビジネスアーキテクチャを中心とする設計思想を紹介するキャリアポートフォリオです。"];
+ const summary = introduction.join("");
+-const representatives = ["cases/customer-support-ai-dx", "cases/asset-management-app-a-architecture", "essays/it-strategy-and-not-building", businessArchitectureId].flatMap(id => all.filter(entry => entry.id === id && entry.data.lifecycle === "active")).sort(compareCreationDate);
++const representativeIds = [businessArchitectureId, "cases/customer-support-ai-dx", "essays/ai-investment-and-organizational-judgment", "cases/asset-management-app-a-architecture"];
++const representatives = representativeIds.flatMap(id => all.filter(entry => entry.id === id && entry.data.lifecycle === "active"));
+ ---
+ <Site title="Home" section="" toc="never" showLastUpdated={false} summary={summary}>
+   <header class="home-introduction">
+-    <h1>考え、設計し、価値につなげる。</h1>
++    <h1>業務価値から、企業の仕組みを設計する。</h1>
+     {introduction.map(paragraph => <p>{paragraph}</p>)}
+   </header>
+   <section aria-labelledby="home-profile">
+@@ -23,15 +23,15 @@ const representatives = ["cases/customer-support-ai-dx", "cases/asset-management
+     <div class="document-list">
+       <section class="information-panel" aria-labelledby="home-thoughts">
+         <h3 id="home-thoughts">何を考えているか</h3>
+-        <p>必要な価値から手段を選び、利便性・品質・保守・費用の釣り合う範囲を設計します。</p>
++        <p>技術導入や作業の効率化そのものを目的とせず、業務価値から必要な業務能力を定め、業務・組織・情報・システムを設計することを重視しています。</p>
+       </section>
+       <section class="information-panel" aria-labelledby="home-capabilities">
+         <h3 id="home-capabilities">何ができるか</h3>
+-        <p>既存システムの構造と処理を調べて仕様を明文化し、保守・改修の判断につなげてきました。顧客サポートでは、業務分析からAIの検索方式の設計・検証、回答根拠を管理する仕組みの構築まで担当しました。</p>
++        <p>2016年からのソフトウェア開発・保守を基盤に、業務分析、要件定義、システム設計、プロジェクトマネジメント、AI・RAGの業務適用、品質保証に取り組んできました。</p>
+       </section>
+       <section class="information-panel" aria-labelledby="home-aspirations">
+         <h3 id="home-aspirations">どのような仕事がしたいか</h3>
+-        <p>業務価値を起点として、業務改革、IT戦略、システム企画・設計から実装・運用までをつなぐビジネスアーキテクトを志向しています。ソフトウェア開発・保守の経験を基盤に、企業が価値を生み出す仕組みの設計へ専門性を広げていきます。</p>
++        <p>ビジネスアーキテクトとして、業務価値の発見から業務改革、IT戦略、システム企画・設計、価値の実現と継続的な改善までをつなぐ仕事を志向しています。</p>
+       </section>
+     </div>
+     <p>経歴・資格・専門性と今後の志向は<a href="/career/">著者について</a>で紹介します。</p>

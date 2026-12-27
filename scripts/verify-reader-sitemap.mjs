@@ -41,7 +41,7 @@ assert.deepEqual([...listed].sort(),covers.filter(entry=>entry.id.startsWith('ca
 for(const file of walk(root).filter(f=>f.endsWith(".html"))){
  const page=load(fs.readFileSync(file,"utf8"));if(!page("main").length)continue;
  const home=file===path.join(root,'index.html');
- if(home){assert.equal(page('main > .home-introduction h1').text(),'考え、設計し、価値につなげる。');assert.equal(page('main > .home-introduction p').length,2);assert.equal(page('main .site-last-updated,main .breadcrumb,main [data-page-heading-toc]').length,0);}
+ if(home){assert.equal(page('main > .home-introduction h1').text(),'業務価値から、企業の仕組みを設計する。');assert.equal(page('main > .home-introduction p').length,1);assert.equal(page('main .site-last-updated,main .breadcrumb,main [data-page-heading-toc]').length,0);}
  const opening=page(home?'main > .home-introduction':'main [data-page-opening]');
  assert.equal(opening.length,1,file+': one common page opening');
  assert.equal(opening.find('h1').length,1,file+': title in shared opening');

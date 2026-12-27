@@ -129,7 +129,7 @@ for(const id of destinations){const $=page(id);for(const surface of ['.sidebar n
  const first=groups.first().find('a').first();assert.equal(first.find('.nav-copy > span').text() || first.text().trim(),'庭');
  assert.equal(groups.last().find('a').attr('href'),'/essays/');
 }}
-assert.equal(page('')('h1').text(),'考え、設計し、価値につなげる。');
+assert.equal(page('')('h1').text(),'業務価値から、企業の仕組みを設計する。');
 assert.equal(page('')('meta[http-equiv="refresh"]').length,0,'Home remains the default page');
 
 for(const id of destinations){const $=page(id);assert.equal($('.global-frame > .sidebar').length,1,id);assert.equal($('.global-frame > .content-frame > main').length,1,id);assert.equal($('[data-mobile-navigation]').length,0,'Top-expanding menu must not return');}
@@ -146,7 +146,9 @@ preview.each((i, el) => {
  assert.equal(home(el).find('time').attr('datetime'), latest[i].date);
  assert.equal(home(el).find('h3').text(), latest[i].title);
  assert.equal(home(el).find('p.content-summary').text(), latest[i].summaryChanges?.[0] ?? growthChangeText(latest[i].changes[0]));
- assert.equal(home(el).find('details').length, 0, 'Keep Home summaries compact');
+  const targetCount=home(el).find('[data-growth-targets] a').length;
+ assert.equal(home(el).find('[data-growth-target-details]').length, targetCount > 3 ? 1 : 0, 'Only long target lists collapse');
+ assert.equal(home(el).find('details time,details h3,details p.content-summary').length,0,'Date, title and summary remain outside disclosure');
 });
 
 await import("./verify-growth-links.mjs");
