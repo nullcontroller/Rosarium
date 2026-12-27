@@ -5,9 +5,18 @@ import {execFileSync} from 'node:child_process';
 export const visualPlan=JSON.parse(fs.readFileSync(new URL('../docs/reviews/concept-visuals-20261214/design.json',import.meta.url),'utf8'));
 export const visualChanges=JSON.parse(fs.readFileSync(new URL('../docs/reviews/concept-visuals-20261214/source-changes.json',import.meta.url),'utf8'));
 export const visualHash=source=>createHash('sha256').update(source).digest('hex');
+const headerLegibility=JSON.parse(fs.readFileSync(new URL('../docs/reviews/header-navigation-20261228/source-changes.json',import.meta.url),'utf8'));
+export function beforeHeaderLegibility(file,source){
+ const row=headerLegibility.files.find(row=>row.file===file);
+ if(!row||visualHash(source)!==row.afterSha256)return source;
+ const original=execFileSync('git',['show',headerLegibility.baseline+':'+file],{encoding:'utf8'}).replaceAll('\r\n','\n');
+ assert.equal(visualHash(original),row.beforeSha256,file+': header legibility baseline');return original;
+}
+
 export const homeCareerRevision=JSON.parse(fs.readFileSync(new URL('../docs/reviews/home-career-20261227/source-changes.json',import.meta.url),'utf8'));
 const homeFinalRevision=JSON.parse(fs.readFileSync(new URL('../docs/reviews/home-career-20261227/final-changes.json',import.meta.url),'utf8'));
 function beforeHomeFinalRevision(file,source){
+ source=beforeHeaderLegibility(file,source);
  const row=homeFinalRevision.files.find(row=>row.file===file);
  if(!row||visualHash(source)!==row.afterSha256)return source;
  const original=execFileSync('git',['show',homeFinalRevision.baseline+':'+file],{encoding:'utf8'}).replaceAll('\r\n','\n');
@@ -48,7 +57,8 @@ export function originalEssayProse(entry,source){
  return source;
 }
 export function verifyEssayVisualSources(){
- for(const row of homeFinalRevision.files)assert.equal(visualHash(fs.readFileSync(row.file,'utf8').replaceAll('\r\n','\n')),row.afterSha256,row.file+': approved final Home review');
+ for(const row of headerLegibility.files)assert.equal(visualHash(fs.readFileSync(row.file,'utf8').replaceAll('\r\n','\n')),row.afterSha256,row.file+': authorized header legibility');
+ for(const row of homeFinalRevision.files)assert.equal(visualHash(beforeHeaderLegibility(row.file,fs.readFileSync(row.file,'utf8').replaceAll('\r\n','\n'))),row.afterSha256,row.file+': approved final Home review');
  for(const row of homeCareerRevision.files)assert.equal(visualHash(beforeHomeFinalRevision(row.file,fs.readFileSync(row.file,'utf8').replaceAll('\r\n','\n'))),row.afterSha256,row.file+': approved Home revision');
  for(const row of careerRedesign.files)assert.equal(visualHash(beforeHomeCareerRevision(row.file,fs.readFileSync(row.file,'utf8').replaceAll('\r\n','\n'))),row.afterSha256,row.file+': approved profile revision');
  for(const row of visualChanges.files){const raw=beforeBusinessArchitectureDraft(row.file,fs.readFileSync(row.file,'utf8').replaceAll('\r\n','\n'));assert.equal(visualHash(raw),row.afterSha256,row.file+': unknown visual change');assert.equal(visualHash(beforeEssayVisuals(row.file,raw)),row.beforeSha256,row.file);}

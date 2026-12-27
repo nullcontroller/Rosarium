@@ -1,0 +1,21 @@
+{
+  "baseline": "34bb74d172f6b687d0d8ed01e189f16364d4588a",
+  "scope": "Author-requested shared header menu typography only; desktop/mobile 600, responsive 14-18px, wider middle column; no navigation, height, theme or content changes",
+  "files": [
+    {
+      "file": "src/styles/global.css",
+      "beforeSha256": "a04909fe26cf9339a7aad458e1ee58a9925ec1bfd2eec6946fe66850d89adb54",
+      "afterSha256": "848397937d8ebb89e41b1ffe767f1ff3859d0c14d9abc502cb05acae7bfab7f9"
+    },
+    {
+      "file": "scripts/essay-visual-fixture.mjs",
+      "beforeSha256": "330a3d24be8566595e6ca9106c87ebe4912c53e535f0705b986eed1e5e6eab20",
+      "afterSha256": "1682576536c21eb62cccb25adbb904a3ffc8a0a5e7e9e7ac1af3733f6d7d8a52"
+    },
+    {
+      "file": "scripts/sidebar-theme.test.mjs",
+      "beforeSha256": "7969c5935ff596bc327df37317742b560136495cb9211f63bb6dde7b182fec86",
+      "afterSha256": "2bedbe9052377fd077ef9f9a4513faff6c897f0528961c906aca135d07acb9be"
+    }
+  ]
+}

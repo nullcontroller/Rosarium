@@ -1,6 +1,6 @@
 import test from'node:test';import assert from'node:assert/strict';import fs from'node:fs';import{execFileSync}from'node:child_process';
-import {beforeHomeCareerRevision} from './essay-visual-fixture.mjs';
-const css=fs.readFileSync('src/styles/global.css','utf8').replaceAll('\r\n','\n');
+import {beforeHomeCareerRevision,beforeHeaderLegibility} from './essay-visual-fixture.mjs';
+const css=beforeHeaderLegibility('src/styles/global.css',fs.readFileSync('src/styles/global.css','utf8').replaceAll('\r\n','\n'));
 let old=execFileSync('git',['show','19c2ef5c43af642c412e048a96bb24ae69d3e5cc:src/styles/global.css'],{encoding:'utf8'}).replaceAll('\r\n','\n');
 old=old.replace(/^:root\[data-theme="dark"\] \{[\s\S]*?\n\}\n/gm,'').replace(/^:root\[data-theme="dark"\] \.astro-code,[\s\S]*?\n\}\n/gm,'').split('\n').filter(l=>!l.includes('theme-switch')&&!l.startsWith('[data-theme="dark"] .diagram-static')&&l!=='.masthead > .brand { padding-inline-start:5.25rem; }').join('\n').replaceAll(':root:not([data-theme="light"])',':root');
 

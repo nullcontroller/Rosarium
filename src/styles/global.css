@@ -2521,9 +2521,9 @@ body .shell.global-frame { --left-rail-width:clamp(18.75rem,20vw,20rem); display
   .masthead { padding: .625rem clamp(.5rem, 2.5vw, .75rem); column-gap: .375rem; }
   .masthead .header-primary { display:flex; grid-column:1 / -1; grid-row:2; flex-wrap:wrap; justify-content:center; gap:0; width:100%; margin-top:.375rem; border-top:1px solid var(--brand-line); }
   .masthead .header-primary-group { display:none; }
-  .header-primary-mobile { display:grid; width:100%; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.25rem .5rem; padding:.25rem .125rem; }
+  .header-primary-mobile { display:grid; width:100%; grid-template-columns:minmax(0,1fr) minmax(0,1.7fr) minmax(0,1.35fr); gap:.25rem .5rem; padding:.25rem .125rem; }
   .header-primary-row { display:grid; grid-column:1/-1; grid-template-columns:subgrid; }
-  .masthead .header-primary a { font-size:clamp(12px,3.5vw,14px); font-weight:var(--weight-regular,400); line-height:1.4; min-height:44px; padding:.25rem 0; justify-content:center; white-space:nowrap; border-radius:0; }
+  .masthead .header-primary a { font-size:clamp(14px,calc(5vw - 2.5px),18px); font-weight:var(--weight-semibold); line-height:1.4; min-height:44px; padding:.25rem 0; justify-content:center; white-space:nowrap; border-radius:0; }
   .masthead .header-primary a[aria-current] { background:transparent; color:var(--brand-ink); text-decoration:none; }
   .masthead .header-primary a[aria-current]::after { content:""; position:absolute; bottom:.25rem; left:50%; width:2rem; border-bottom:2px solid var(--brand-gold); transform:translateX(-50%); }
   .header-primary-mobile a::before { display:none; }
@@ -2542,7 +2542,7 @@ body .shell.global-frame { --left-rail-width:clamp(18.75rem,20vw,20rem); display
 strong, b, th { font-weight: var(--weight-semibold); }
 h3, h4 { font-family: var(--font-body); font-weight: var(--weight-semibold); }
 small, .meta, .document-footer, .site-footer, figcaption, .figure-note { font-size: var(--text-caption); }
-.header-primary { font-size: var(--text-menu); font-weight: var(--weight-medium); }
+.header-primary { font-size: 18px; font-weight: var(--weight-semibold); }
 .document-list :is(h2,h3,h4), .content-title, .document-list > .information-panel h3 { font-family: var(--font-body); font-size: var(--text-card); font-weight: var(--weight-semibold); line-height: var(--leading-ui); }
 
 /* Heading roles: page title, section divider, rose panel band, lower-level marker. */
