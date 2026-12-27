@@ -1,0 +1,368 @@
+{
+  "source": {
+    "branch": "fix/sidebar-theme-hierarchy-20261226",
+    "sha": "3325a4728f2a4bdebcf3d778c530c79f8c4b3c85",
+    "dirty": false,
+    "builtAt": "2026-12-26T13:23:15.230Z",
+    "review": true
+  },
+  "rows": [
+    {
+      "date": "2026-12-26",
+      "text": "2026年12月26日REVISED論考・著者紹介AI時代のビジネスアーキテクチャAI時代のビジネスアーキテクチャ論考一覧のカテゴリ再編業務価値を起点に、業務能力、組織、情報、システムを設計する新規論考を公開しました。あわせて、論考一覧をIT戦略・業務設計と業務改革・組織設計・システム設計の四つのカテゴリへ再構成しました。著者プロフィールの再設計ビジネスアーキテクトを中心とするキャリア構造へ著者プロフィールを改訂しました。ソフトウェアエンジニアリングの実務経験を基盤として、業務設計、IT戦略、システムアーキテクチャ、AI・デジタル技術の業務適用を整理しました。記録の詳細と訂正手動のLight／Dark切替を廃止し、OS・ブラウザーのテーマ設定へ自動追従する表示に変更しました。サイドバーの配色も整理しました。",
+      "links": [
+        "/essays/business-value-and-business-architecture/",
+        "/essays/",
+        "/career/"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "text": "2026年12月14日REVISED論考判断力と組織能力を考える論考を再編IT投資戦略を三部構成の代表論考へ集約し、AIの責任設計、技術的負債の返済判断、人間とAIの協働レビューを整理しました。統合元のURLからは対応する論考へ移動できます。AI時代のIT投資戦略 ― 判断力を企業の資産にするAIの業務適用を、職種名ではなく責任から設計するAIの進化を、組織の業務能力へつなげるAI時代の技術検証戦略 ― 何を試し、何を学び、いつ撤退するかAI活用事例は、なぜノウハウにならないのかAIで作れる時代に、保守できる範囲を設計する ― 作る・使う・作らないの判断レガシーシステムは、変えやすくしながら終わらせるAIで生まれた時間を、何へ配分するかAIで速く作れても、仕事は速く終わらない新規公開技術的負債を、何を根拠に返すのか人間とAIのレビューを、受入条件から設計する",
+      "links": [
+        "/essays/",
+        "/essays/ai-investment-and-organizational-judgment/",
+        "/essays/ai-roles-beyond-fde/",
+        "/essays/ai-capability-and-organization/",
+        "/essays/ai-verification-cost-and-learning/",
+        "/essays/ai-case-sharing-and-judgment/",
+        "/essays/it-strategy-and-not-building/",
+        "/essays/legacy-change-and-retirement/",
+        "/essays/from-ai-efficiency-to-value/",
+        "/foundations/ai-business-design/evaluating-business-efficiency/",
+        "/essays/ai-technical-debt-and-maintenance/",
+        "/essays/human-ai-collaborative-review/"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "text": "2026年12月13日REVISEDRosarium実務事例の説明・図表・閲覧導線を再整備顧客サポートDXの業務分析・PoC・検索設計と、レガシー分析・保守の担当範囲・成果を整理しました。全公開ページの文章、静的な図解、表と章末導線を統一し、Light／Darkの視認性を改善しました。仮想設計BookとObsoleteの公開分類を廃止しました。仮想設計事例を再公開し、開発事例を再編開発事例生成AI / RAGによる顧客サポートDX実務経験を起点とした仮想設計6事例とBook表紙1ページを再公開しました。開発事例をプロジェクト実績と実務改善事例に再編し、顧客サポートDXと関連設計ケーススタディの相互導線を整えました。ホーム画面用の薔薇アイコンの表示を改善新しい薔薇アイコンと最小限のアイコン情報により、Androidのホーム画面での白背景を解消しました。通常のブラウザ閲覧を維持しています。スマートフォンのメニュー順を調整ヘッダー下段を「開発事例・個人開発・論考」の順に変更しました。スマートフォンのメニューを等幅・コンパクトに整理3列×2行の等幅セルと角丸の選択表示へ変更し、下段の最終的な並びを「開発事例・論考・個人開発」に整えました。ブラックボックス化したレガシーシステムの仕様を明文化する複数AIを使い分けるレガシー保守生成AIを活用した障害調査の設計 ― 複数ソフトウェアにまたがるクラッシュ・メモリリークの原因追跡個人資産管理DX ― Excel管理からAI連携型システムへ",
+      "links": [
+        "/cases/",
+        "/cases/",
+        "/cases/customer-support-ai-dx/",
+        "/cases/system-understanding/",
+        "/cases/three-ai-maintenance/",
+        "/cases/ai-technical-investigation/",
+        "/cases/asset-management-app-a-architecture/"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "text": "2026年12月12日REVISEDRosariumポートフォリオの閲覧構成を統一し、論考3本を再公開庭と一覧、サイトマップ、日付表示、Bookの章目次、図表の接続線、ヘッダーを整えました。承認済みの論考3本を独立記事として再公開し、不要原稿4本を削除しました。",
+      "links": []
+    },
+    {
+      "date": "2026-12-11",
+      "text": "2026年12月11日REVISEDRosariumポートフォリオとしてのRosariumを再構成著者の思想・専門性・実績・今後のキャリアを伝える技術ポートフォリオとして、Rosariumを再構成しました。公開コンテンツを厳選し、開発事例、個人開発、論考及び著者情報への閲覧導線を整理しました。あわせて、薔薇園を象徴するブランドアイコン、配色、タイポグラフィ及び図表のデザインを刷新し、不要となった機能を廃止しました。",
+      "links": []
+    },
+    {
+      "date": "2026-12-10",
+      "text": "2026年12月10日REVISEDRosarium思想・実績・キャリアを伝える入口へ著者が何を考え、何ができ、どのような仕事をしたいのかを、代表事例と論考から確認できる構成へ再編しました。事例の入口には担当範囲と設計判断を示しています。公開範囲とサイト機能を整理一般的な技術解説と不要な旧記事の公開を終了し、独立した用語・数式集を廃止しました。実践事例、設計判断、必要な数式と過去の公開履歴は維持しています。実践事例の区分とサイト全体の視認性を改善現行と過去の実践事例を分け、過去の技術環境での経験と設計判断を示しました。既存の配色と共通の枠を使い、専門性・担当範囲・成果・今後の方向性を確認しやすくしました。目的別のページ構成に分け、庭と論考の入口を整理著者情報、個人開発、実践事例、論考、過去の実践経験と公開履歴への導線を整理しました。庭の情報を絞り、論考を関心に応じて選べる構成にしました。生成AI / RAGによる顧客サポートDX個人資産管理DX ― Excel管理からAI連携型システムへAIで作れる時代に、保守できる範囲を設計する ― 作る・使う・作らないの判断AIで速く作れても、仕事は速く終わらない著者について",
+      "links": [
+        "/",
+        "/cases/",
+        "/essays/",
+        "/cases/customer-support-ai-dx/",
+        "/cases/asset-management-app-a-architecture/",
+        "/essays/it-strategy-and-not-building/",
+        "/foundations/ai-business-design/evaluating-business-efficiency/",
+        "/career/"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "text": "2026年12月9日REVISEDRosariumトップページの情報配置と閲覧導線を改善Garden Notesと実践事例を並べて配置し、更新履歴と実践事例を確認しやすくしました。あわせて、重複するリンクの整理、表示幅・余白・配色の調整を行いました。",
+      "links": [
+        "/"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "text": "2026年12月8日RETIREDRosarium通常ブラウザでの閲覧に統一PWAと独自更新ボタンを廃止しました。ページの更新にはブラウザ標準の再読み込みを使用できます。ブックマークは引き続き利用できます。",
+      "links": []
+    },
+    {
+      "date": "2026-12-06",
+      "text": "2026年12月6日NEWIT戦略・企画IT投資戦略と業務改革の論考を専門書として再構成IT投資戦略と業務改革に関する論考を統合し、専門書『AI時代のIT投資戦略 ― 企業が蓄積すべきは技術ではなく判断力である』として再構成しました。新規公開AI時代のIT投資戦略 ― 判断力を企業の資産にする",
+      "links": [
+        "/essays/ai-investment-and-organizational-judgment/"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "text": "2026年12月5日REVISEDIT戦略・企画AI時代のシステム設計における保守能力と実装範囲の判断を拡充個人資産管理での役割分担を起点に、開発能力と保守能力、内製・既製品・作らないの比較、将来の維持責任を説明しました。",
+      "links": [
+        "/essays/it-strategy-and-not-building/"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "text": "2026年12月4日REVISEDRosariumキャリアの専門性と技術判断の役割を可視化現在の専門性と今後の方向性、人間による技術判断とAIによる作業支援の関係を図解しました。関連する技術記事の統合と説明構造の改善IT投資、AIの業務定着、プロンプト、品質評価、運用管理、Attention、生成確率に関する技術記事を主題ごとに整理しました。関連する原理と設計判断を一つの記事でたどれる構成にしました。図解と本文の統合・可読性の改善図解の役割と配置を見直し、本文との重複を整理しました。数理グラフや構成図の狭幅表示、日本語ラベル、図解と前後の説明のつながりを改善しました。仕様書と実装の不整合をどう解消するか06. クラッシュの解消と残存するメモリリーク07. 残存メモリリークの仮説検証と解決09. 生成AIへの調査指示と判断基準05. AI支援による開発04. 機能設計と品質保証",
+      "links": [
+        "/career/",
+        "/essays/it-strategy-and-not-building/",
+        "/cases/specification-debt-review/",
+        "/cases/ai-technical-investigation/crash-resolution/",
+        "/cases/ai-technical-investigation/memory-leak-investigation/",
+        "/cases/ai-technical-investigation/reusable-method/",
+        "/cases/asset-management-app-a-architecture/development-management/",
+        "/cases/asset-management-app-a-architecture/market-data/"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "text": "2026年11月29日REVISEDRosarium用語・数式集の大規模拡充と検索機能の強化用語・数式・評価指標・状態定義を19カテゴリのFAQに整理し、横断検索と入力支援、補助パネルから参照できるようにしました。資産管理アプリAの保管方式の説明を改訂Windows PC内でのソースファイルとデータの保管に合わせ、要求と全体構成の説明・図解を更新しました。01. 個人資産管理の概要と課題",
+      "links": [
+        "/cases/asset-management-app-a-architecture/",
+        "/cases/asset-management-app-a-architecture/requirements/"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "text": "2026年11月28日NEWRosarium個人資産管理Webアプリの設計・開発事例を公開資産管理アプリAのシステム方式設計と生成AIを活用した開発管理を一つのBookに統合し、対象範囲の定義、技術選定、運用設計、開発管理及び品質保証を全7章に整理しました。03. システム方式の比較検討と設計判断05. AI支援による開発04. 機能設計と品質保証01. 個人資産管理の概要と課題06. 導入結果と考察",
+      "links": [
+        "/cases/asset-management-app-a-architecture/",
+        "/cases/asset-management-app-a-architecture/cashflow-and-input/",
+        "/cases/asset-management-app-a-architecture/development-management/",
+        "/cases/asset-management-app-a-architecture/market-data/",
+        "/cases/asset-management-app-a-architecture/requirements/",
+        "/cases/asset-management-app-a-architecture/review-and-quality/"
+      ]
+    },
+    {
+      "date": "2026-11-27",
+      "text": "2026年11月27日REVISEDRosariumオフライン閲覧と記事のブックマークに対応ホーム画面からの起動と閲覧済み記事のオフライン参照に対応し、記事をブラウザー内へ保存して読み返せるようにしました。記事分類・タイトルと閲覧導線を整理各専門領域から記事や事例を探しやすくし、記事タイトルから説明対象が分かるようにしました。障害調査に関する旧記事をBookへ集約同じ実務経験を扱う旧記事をBookへ案内し、仮説・検証・判断の過程を体系的に読めるようにしました。08. 障害調査の成果と評価範囲09. 生成AIへの調査指示と判断基準04. QAチャットの利用場面とシステムの役割を具体化する11. 文書改訂後も本文とメタデータの整合性を維持する01. 顧客サポート業務の課題とプロジェクトの始まり05. 自動回答を止め、担当者が対応を続けられるようにする02. 問い合わせ業務を分析し、業務要件を決める第7章 成果と考察第2章 異常系の構造を整理し、設計方針を確定する",
+      "links": [
+        "/sitemap/",
+        "/cases/ai-technical-investigation/",
+        "/cases/ai-technical-investigation/findings-and-evaluation/",
+        "/cases/ai-technical-investigation/reusable-method/",
+        "/cases/customer-support-ai-dx/customer-experience/",
+        "/cases/customer-support-ai-dx/design-principles/",
+        "/cases/customer-support-ai-dx/executive-summary/",
+        "/cases/customer-support-ai-dx/human-handoff/",
+        "/cases/customer-support-ai-dx/why-ai/",
+        "/cases/three-ai-maintenance/results-and-reflections/",
+        "/cases/three-ai-maintenance/structuring-failure-handling/"
+      ]
+    },
+    {
+      "date": "2026-11-26",
+      "text": "2026年11月26日REVISEDRosariumAI・数理の基礎と発展的なモデルの解説を拡充学習・Attention・推論、計算資源の最適化、発展的なモデル構造、解釈可能性と形式的保証を扱う記事を公開・改訂しました。数式の導出や成立条件と用語の説明を補強しました。企画判断の解説と既存論考を統合・整理企画判断の詳細を既存の解説へ集約し、AI活用能力と知識共有の論考を連載へ統合しました。学習過程を記録した旧論考は退役記事として保全しました。仕様書レビューの実務事例を改訂文書の参照方式を選ぶ理由と、AIの候補提示・人間の根拠確認・最終判断の役割を説明しました。キャリアとRosariumの紹介を整理CareerRosariumとは？専門性・成果・担当範囲を事例と結び付け、サイトの目的や読み方を紹介ページへ集約しました。障害調査の実務事例をBookとして体系化複数ソフトウェアにまたがる障害調査を全9章で説明し、仮説・判断・実施事項・結果と責務分担を整理しました。AI活用事例は、なぜノウハウにならないのかAIの進化を、組織の業務能力へつなげる01. 対象システムと障害調査の背景04. 潜在不具合の発見と修正後の検証05. 実行時情報の取得とソフトウェアCへの調査移行06. クラッシュの解消と残存するメモリリーク07. 残存メモリリークの仮説検証と解決02. 初期調査範囲の決定03. 生成AIへの情報提供と調査方法の改善08. 障害調査の成果と評価範囲09. 生成AIへの調査指示と判断基準",
+      "links": [
+        "/cases/specification-debt-review/",
+        "/career/",
+        "/about/",
+        "/cases/ai-technical-investigation/",
+        "/essays/ai-case-sharing-and-judgment/",
+        "/essays/ai-capability-and-organization/",
+        "/cases/ai-technical-investigation/background/",
+        "/cases/ai-technical-investigation/initial-investigation/",
+        "/cases/ai-technical-investigation/shared-library-investigation/",
+        "/cases/ai-technical-investigation/crash-resolution/",
+        "/cases/ai-technical-investigation/memory-leak-investigation/",
+        "/cases/ai-technical-investigation/investigation-scope/",
+        "/cases/ai-technical-investigation/investigation-input/",
+        "/cases/ai-technical-investigation/findings-and-evaluation/",
+        "/cases/ai-technical-investigation/reusable-method/"
+      ]
+    },
+    {
+      "date": "2026-11-25",
+      "text": "2026年11月25日NEWRosarium連載「AI活用の本質を問う」全6回を公開AIの操作・運用・改善から、知的協働、判断知識、総工数、事業成果、組織設計までを考察しました。仮想設計の発展ケーススタディ全6記事を公開実務経験を起点に、要求定義から運用・保守までを検討する仮想設計を公開し、実務実績との違いを明示しました。専門領域の案内と閲覧性を改善IT戦略・企画、システム設計、AI・数理、DXの責務と記事分類を整理し、サイトマップやナビゲーションから知識と事例へ進みやすくしました。キャリア方針と紹介内容を改訂ITストラテジストとシステムアーキテクトを軸とする今後の方向性を、現在の専門性と区別して紹介しました。考察の一覧02. 問い合わせ業務を分析し、業務要件を決める10. 回答品質を維持するRAG管理基盤を設計する09. 設計改善の効果を確認する ― 第2回PoC05. 自動回答を止め、担当者が対応を続けられるようにする08. 節単位のメタデータで検索対象と回答許可を制御する仕様書と実装の不整合をどう解消するか新規公開AIの進化を、組織の業務能力へつなげるAI活用事例は、なぜノウハウにならないのかAI時代の技術検証戦略 ― 何を試し、何を学び、いつ撤退するか",
+      "links": [
+        "/cases/customer-support-ai-dx/",
+        "/sitemap/",
+        "/career/",
+        "/essays/",
+        "/cases/customer-support-ai-dx/why-ai/",
+        "/cases/customer-support-ai-dx/knowledge-design/",
+        "/cases/customer-support-ai-dx/poc-metadata-improvement/",
+        "/cases/customer-support-ai-dx/human-handoff/",
+        "/cases/customer-support-ai-dx/stopping-conditions/",
+        "/cases/specification-debt-review/",
+        "/essays/ai-capability-and-organization/",
+        "/essays/ai-case-sharing-and-judgment/",
+        "/essays/ai-verification-cost-and-learning/"
+      ]
+    },
+    {
+      "date": "2026-11-24",
+      "text": "2026年11月24日REVISEDRosarium顧客サポートDXの実務事例を改訂初回評価、課題分析、RAG管理システムの構築と再評価を追えるようにし、設計判断と有人引継ぎの説明を整理しました。キャリアの実務経験と担当範囲を整理顧客サポートDXの担当経験とPoCの確認結果、障害調査における責任分担を紹介し、本番の業務効果とは区別しました。記事の案内・検索結果と画面幅への対応を改善専門領域の入口、記事や検索結果の表示、スマートフォンでの移動、キーボード操作を改善しました。実践事例を見るRosariumとは？01. 顧客サポート業務の課題とプロジェクトの始まり02. 問い合わせ業務を分析し、業務要件を決める03. 業務要件からQAチャットのシステム要件を定義する06. 生成AIによる自動回答を検証する ― 第1回PoC05. 自動回答を止め、担当者が対応を続けられるようにする04. QAチャットの利用場面とシステムの役割を具体化する07. 目標未達の原因を分析し、検索方式を再設計する10. 回答品質を維持するRAG管理基盤を設計する08. 節単位のメタデータで検索対象と回答許可を制御する09. 設計改善の効果を確認する ― 第2回PoC11. 文書改訂後も本文とメタデータの整合性を維持する",
+      "links": [
+        "/cases/customer-support-ai-dx/",
+        "/career/",
+        "/cases/",
+        "/about/",
+        "/cases/customer-support-ai-dx/executive-summary/",
+        "/cases/customer-support-ai-dx/why-ai/",
+        "/cases/customer-support-ai-dx/responsibility-boundary/",
+        "/cases/customer-support-ai-dx/poc-evaluation/",
+        "/cases/customer-support-ai-dx/human-handoff/",
+        "/cases/customer-support-ai-dx/customer-experience/",
+        "/cases/customer-support-ai-dx/poc-effect-evaluation/",
+        "/cases/customer-support-ai-dx/knowledge-design/",
+        "/cases/customer-support-ai-dx/stopping-conditions/",
+        "/cases/customer-support-ai-dx/poc-metadata-improvement/",
+        "/cases/customer-support-ai-dx/design-principles/"
+      ]
+    },
+    {
+      "date": "2026-10-30",
+      "text": "2026年10月30日NEWRosariumAIシステムへの投資判断に関する論考を公開標準AI環境を基準に、価値と総コスト、技術進化への追随、人間の判断から追加開発を評価する考え方を説明しました。",
+      "links": [
+        "/essays/it-strategy-and-not-building/"
+      ]
+    },
+    {
+      "date": "2026-10-29",
+      "text": "2026年10月29日NEWRosarium生成AIによる技術調査の事例をBookで公開クラッシュとメモリリークの調査過程を時系列で整理し、著者の調査支援と担当チームの修正・検証を区別しました。",
+      "links": [
+        "/cases/ai-technical-investigation/"
+      ]
+    },
+    {
+      "date": "2026-10-19",
+      "text": "2026年10月19日REVISEDRosarium代表事例・キャリアと顧客サポートDXの説明を整理生成AI / RAGによる顧客サポートDXCareer確認済みの実務成果、担当範囲、今後の方向性を分けて紹介し、顧客サポートDXのPoCと方式改善の説明をBookへ集約しました。数学とAI理論の入口を整理確率・分布の基礎と、生成・誤答・コード生成モデルの仕組みを分けて参照できるようにしました。仕様書と実装の不整合をどう解消するか複数AIを使い分けるレガシー保守06. 生成AIによる自動回答を検証する ― 第1回PoC07. 目標未達の原因を分析し、検索方式を再設計する09. 設計改善の効果を確認する ― 第2回PoC01. 顧客サポート業務の課題とプロジェクトの始まり03. 業務要件からQAチャットのシステム要件を定義する10. 回答品質を維持するRAG管理基盤を設計する08. 節単位のメタデータで検索対象と回答許可を制御する04. QAチャットの利用場面とシステムの役割を具体化する05. 自動回答を止め、担当者が対応を続けられるようにする11. 文書改訂後も本文とメタデータの整合性を維持する記録の詳細と訂正統合・再構成。顧客サポートDXを11章で整理。【訂正】PoCの時系列と評価指標は、第1回PoCで絞込み前の方式を評価して回答正答率72％を確認し、RAG管理システムの新規設計・構築と節単位のメタデータ管理を経て、第2回PoCで回答正答率96％と目標達成を確認した経緯へ訂正。残る4％は本来自動回答できる案件の有人移管であり、誤回答ではない。逆質問・回答生成の98％と有人振り分け94％から100％は別指標の見積もりとして扱う。720件／月の自己解決を前提とする280時間／月は条件付き試算で、本番評価は未実施。個別機能の実装範囲と未検証の運用課題を区別する",
+      "links": [
+        "/cases/customer-support-ai-dx/",
+        "/career/",
+        "/cases/specification-debt-review/",
+        "/cases/three-ai-maintenance/",
+        "/cases/customer-support-ai-dx/poc-evaluation/",
+        "/cases/customer-support-ai-dx/poc-effect-evaluation/",
+        "/cases/customer-support-ai-dx/poc-metadata-improvement/",
+        "/cases/customer-support-ai-dx/executive-summary/",
+        "/cases/customer-support-ai-dx/responsibility-boundary/",
+        "/cases/customer-support-ai-dx/knowledge-design/",
+        "/cases/customer-support-ai-dx/stopping-conditions/",
+        "/cases/customer-support-ai-dx/customer-experience/",
+        "/cases/customer-support-ai-dx/human-handoff/",
+        "/cases/customer-support-ai-dx/design-principles/"
+      ]
+    },
+    {
+      "date": "2026-10-18",
+      "text": "2026年10月18日REVISEDRosarium顧客サポートDXの設計説明を改訂業務要求・担当範囲・方式判断・到達点を整理し、PoCの課題分析から方式改善へつながる説明を補強しました。PoCの詳細を補完記事で公開PoCの課題分析、方式の見直し、評価指標と効果試算を補完記事で説明しました。現在はBookのPoC解説へ案内しています。終了順序の調査・判断の記録を改訂著者が確認した調査と技術判断の範囲を整理しました。現在は障害調査Bookを参照できます。著者について01. 顧客サポート業務の課題とプロジェクトの始まり02. 問い合わせ業務を分析し、業務要件を決める03. 業務要件からQAチャットのシステム要件を定義する06. 生成AIによる自動回答を検証する ― 第1回PoC10. 回答品質を維持するRAG管理基盤を設計する08. 節単位のメタデータで検索対象と回答許可を制御する05. 自動回答を止め、担当者が対応を続けられるようにする11. 文書改訂後も本文とメタデータの整合性を維持する04. QAチャットの利用場面とシステムの役割を具体化する",
+      "links": [
+        "/cases/customer-support-ai-dx/",
+        "/cases/customer-support-ai-dx/poc-metadata-improvement/",
+        "/cases/ai-technical-investigation/",
+        "/career/",
+        "/cases/customer-support-ai-dx/executive-summary/",
+        "/cases/customer-support-ai-dx/why-ai/",
+        "/cases/customer-support-ai-dx/responsibility-boundary/",
+        "/cases/customer-support-ai-dx/poc-evaluation/",
+        "/cases/customer-support-ai-dx/knowledge-design/",
+        "/cases/customer-support-ai-dx/stopping-conditions/",
+        "/cases/customer-support-ai-dx/human-handoff/",
+        "/cases/customer-support-ai-dx/design-principles/",
+        "/cases/customer-support-ai-dx/customer-experience/"
+      ]
+    },
+    {
+      "date": "2026-10-16",
+      "text": "2026年10月16日NEWRosariumAIを使う技術判断と、効率化後の時間配分の論考を公開生成AIを活用した障害調査の設計 ― 複数ソフトウェアにまたがるクラッシュ・メモリリークの原因追跡AIによる時間削減はゴールではない。生まれた時間をどう使うかリソースの所有権・寿命・依存関係から検証可能な仮説を作る調査と、効率化後の時間の配分・成果指標・見直し条件を説明しました。AI活用の判断項目を実践知へ集約AIを業務で使いこなすための判断項目を実践知の入口へまとめました。",
+      "links": [
+        "/cases/ai-technical-investigation/",
+        "/essays/from-ai-efficiency-to-value/"
+      ]
+    },
+    {
+      "date": "2026-10-12",
+      "text": "2026年10月12日REVISEDRosarium業務要求からシステム方式を導く記事を公開機能要件・技術方式・責任分担を具体化し、PoCで採否を判断する方法を説明しました。顧客サポートQAの方式設計・評価を補強機能分担、属性による検索対象制御、有人引継ぎと、試算・実測を区別した評価の説明を補強しました。キャリアの実務成果と担当範囲を整理レガシー保守で確認した成果と、過去の参考事例の位置付けを明確にしました。01. 顧客サポート業務の課題とプロジェクトの始まり02. 問い合わせ業務を分析し、業務要件を決める03. 業務要件からQAチャットのシステム要件を定義する06. 生成AIによる自動回答を検証する ― 第1回PoC10. 回答品質を維持するRAG管理基盤を設計する08. 節単位のメタデータで検索対象と回答許可を制御する04. QAチャットの利用場面とシステムの役割を具体化する05. 自動回答を止め、担当者が対応を続けられるようにする11. 文書改訂後も本文とメタデータの整合性を維持する",
+      "links": [
+        "/cases/customer-support-ai-dx/",
+        "/career/",
+        "/cases/customer-support-ai-dx/executive-summary/",
+        "/cases/customer-support-ai-dx/why-ai/",
+        "/cases/customer-support-ai-dx/responsibility-boundary/",
+        "/cases/customer-support-ai-dx/poc-evaluation/",
+        "/cases/customer-support-ai-dx/knowledge-design/",
+        "/cases/customer-support-ai-dx/stopping-conditions/",
+        "/cases/customer-support-ai-dx/customer-experience/",
+        "/cases/customer-support-ai-dx/human-handoff/",
+        "/cases/customer-support-ai-dx/design-principles/"
+      ]
+    },
+    {
+      "date": "2026-10-11",
+      "text": "2026年10月11日REVISEDRosariumキャリアの専門性と今後の方向性を整理既存システムの保守、要件定義・システム設計、AI活用に関する経験と、今後深める方向性を分けて紹介しました。",
+      "links": [
+        "/career/"
+      ]
+    },
+    {
+      "date": "2026-10-10",
+      "text": "2026年10月10日REVISEDRosariumシステム企画の領域と方式設計の責務を整理価値発見・業務要求と、要件定義・システムアーキテクチャの判断範囲を分けて説明しました。キャリアの紹介を実務事例と接続現在の専門性、代表実績、今後深める方向性を整理し、実務の根拠を参照できるようにしました。独自ドメインへ移行Rosariumの正規URLをrosarium-tech.comへ変更し、旧GitHub Pages URLからも新しい入口へ案内しました。生成AI / RAGによる顧客サポートDX01. 顧客サポート業務の課題とプロジェクトの始まり11. 文書改訂後も本文とメタデータの整合性を維持する",
+      "links": [
+        "/career/",
+        "/cases/customer-support-ai-dx/",
+        "/cases/customer-support-ai-dx/executive-summary/",
+        "/cases/customer-support-ai-dx/design-principles/"
+      ]
+    },
+    {
+      "date": "2026-10-09",
+      "text": "2026年10月9日REVISEDRosarium必要な情報に応じた調査経路の選び方を改訂人間とAIが持つ情報、応答特性、検証可能性から調査主体を選び、不足する情報に応じて切り替える考え方を説明しました。",
+      "links": []
+    },
+    {
+      "date": "2026-10-08",
+      "text": "2026年10月8日REVISEDRosarium責任分界・委任・運用の設計知識を整理人間による判断・承認・引継ぎ、委任範囲と権限、運用結果に応じた改善・縮小・終了を説明しました。知識管理とAI活用の判断基準を整理指示と知識の役割、根拠不足時の停止・移管、業務ごとの条件に応じた知識の改善と再利用を整理しました。開発・保守と仕様書レビューの知見を整理変更の委任、検証・反映権限・復旧と、仕様書の横断レビューにおけるAIと人間の役割を説明しました。レガシーシステムは、変えやすくしながら終わらせるAIで作れる時代に、保守できる範囲を設計する ― 作る・使う・作らないの判断AIで速く作れても、仕事は速く終わらない",
+      "links": [
+        "/cases/specification-debt-review/",
+        "/essays/legacy-change-and-retirement/",
+        "/essays/it-strategy-and-not-building/",
+        "/foundations/ai-business-design/evaluating-business-efficiency/"
+      ]
+    },
+    {
+      "date": "2026-10-07",
+      "text": "2026年10月7日NEWRosarium仕様書レビューの実務事例を公開長期保守された仕様書群と現在の実装をAIで横断調査し、人間が根拠を確認して仕様判断するレビュー設計を説明しました。AI業務運用の記事を公開・改訂AI利用の民主化と業務運用能力の違いを論じ、情報・検証・権限・責任と、改善・縮小・終了の判断を整理しました。",
+      "links": [
+        "/cases/specification-debt-review/",
+        "/essays/ai-capability-and-organization/"
+      ]
+    },
+    {
+      "date": "2026-10-06",
+      "text": "2026年10月6日REVISEDRosarium価値創出とAI時代のシステム化判断を改訂AI専門職の役割、効率化後の時間配分、選択・維持・統合・終了を踏まえた投資と非構築の判断を説明しました。AIの責任分界と開発・定着の知識を改訂AI・人間・既存システムの役割、保守を見据えた開発判断と、導入後の継続的な見直しを整理しました。AIの業務適用を、職種名ではなく責任から設計する",
+      "links": [
+        "/essays/it-strategy-and-not-building/",
+        "/essays/ai-roles-beyond-fde/"
+      ]
+    },
+    {
+      "date": "2026-10-05",
+      "text": "2026年10月5日INTEGRATEDRosarium現行・旧記事・退役記事と参照機能を整理現在の知識と過去の記録を区別して探せるようにし、記事を離れずに目次や用語・数式を参照できるようにしました。",
+      "links": []
+    },
+    {
+      "date": "2026-10-04",
+      "text": "2026年10月4日REVISEDRosarium主要事例とキャリアを改訂理解しにくいレガシーシステムを、変更判断できる状態へ変える（過去の記事）複数AIを使い分けるレガシー保守Careerレガシーシステムの理解と複数AIによる保守の事例を改訂し、過去の事例と現在の知識を分けて紹介しました。Rosariumの紹介と更新履歴を公開サイトの目的・運営思想を説明するページと、公開・改訂を参照するGARDEN NOTESを追加しました。",
+      "links": [
+        "/cases/system-understanding/",
+        "/cases/three-ai-maintenance/",
+        "/career/",
+        "/about/"
+      ]
+    },
+    {
+      "date": "2026-10-03",
+      "text": "2026年10月3日REVISEDRosariumAI関連の知識とキャリア情報を改訂Zenn由来の知識を集約し、キャリアから経験と事例を参照できる構成へ整理しました。サイトの紹介とアクセス解析の利用説明を追加Rosariumの命名由来と、アクセス解析を利用する旨の説明を追加しました。新規公開AIで作れる時代に、保守できる範囲を設計する ― 作る・使う・作らないの判断レガシーシステムは、変えやすくしながら終わらせる",
+      "links": [
+        "/career/",
+        "/essays/it-strategy-and-not-building/",
+        "/essays/legacy-change-and-retirement/"
+      ]
+    },
+    {
+      "date": "2026-09",
+      "text": "2026年9月LAUNCHRosariumRosariumを公開AI・システム設計・数理・実務事例を扱う技術ポートフォリオを公開しました。",
+      "links": []
+    }
+  ]
+}

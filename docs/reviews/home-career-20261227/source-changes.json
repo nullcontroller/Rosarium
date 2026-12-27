@@ -1,0 +1,78 @@
+{
+  "baseline": "643a3a0c37cd8252a4e3c8d43b5dbf011ddb5aef",
+  "scope": "Author-specified Home career copy, Home-only representative order, compact history disclosure and associated validation/date records; all article bodies and dates unchanged",
+  "representativeIds": [
+    "essays/business-value-and-business-architecture",
+    "cases/customer-support-ai-dx",
+    "essays/ai-investment-and-organizational-judgment",
+    "cases/asset-management-app-a-architecture"
+  ],
+  "linkCollapseThreshold": 3,
+  "files": [
+    {
+      "file": "docs/authoring-guide.md",
+      "beforeSha256": "c1995957dbce25eafa99ef036eeb57a430207a994417ba4a02402d507e825289",
+      "afterSha256": "86311bda4b9fe90ebc7d5dcff3b722088a68a4a19ce8534322b58739f8de3087"
+    },
+    {
+      "file": "scripts/essay-visual-fixture.mjs",
+      "beforeSha256": "47ae5be10df656d2b6aa9dd0cca4210e69da2584ecc89f53827a3e4735fdc84a",
+      "afterSha256": "07bca0e216fdc6ed02b2f92de313c60259e7f5d02a73f1176fe1a5dd00e5b63b"
+    },
+    {
+      "file": "scripts/sidebar-theme.test.mjs",
+      "beforeSha256": "9396321b1cba15fe737e49496c2608fff027059f853839256db944f09b6d074e",
+      "afterSha256": "7969c5935ff596bc327df37317742b560136495cb9211f63bb6dde7b182fec86"
+    },
+    {
+      "file": "scripts/verify-growth-links.mjs",
+      "beforeSha256": "322bbe56c006562ddf539a65ba10cabd278f3fea38b79db11ef23c4b352b079f",
+      "afterSha256": "452d1bc82c58bc9b6fee9fb2a4b9e1db49a7ea0485cac23e17910a24ebe272d0"
+    },
+    {
+      "file": "scripts/verify-index.mjs",
+      "beforeSha256": "b48b3f7662d02ea839a5018e863f7cea9e7fbfb079ae5df69c804d47adf84821",
+      "afterSha256": "ac5198999c33c6de9b802d663b13f35e4b3ce4134e597705a8ab2e71601a68db"
+    },
+    {
+      "file": "scripts/verify-listing-order.mjs",
+      "beforeSha256": "a116aaa74e0346a77fa5481928516f9c60f32d265522118e9a2a5342e97b8a0a",
+      "afterSha256": "8684b91fed27f8f54c1e92b9e1d4036b3cdcf740233957780e98d4b5612aedd9"
+    },
+    {
+      "file": "scripts/verify-public-site.mjs",
+      "beforeSha256": "497e446c4b2dec31647c8ebea6e6453140ab817192bb9a4522222c43a0c86f2f",
+      "afterSha256": "a7155b7253b8dc56806da22d69d497cc844b2b0f221cc37de81bd4c7bc87048a"
+    },
+    {
+      "file": "scripts/verify-reader-sitemap.mjs",
+      "beforeSha256": "8a5a7bbd1b5ad622df35ab2e81dcd3b3d0fcb47df581159cb302743e17c776d8",
+      "afterSha256": "65461abba7d066c879be0ceee304fa00b26c770bae98adc942fa11a79f77cbad"
+    },
+    {
+      "file": "scripts/verify-seo.mjs",
+      "beforeSha256": "6559832abba08917081fc0fe4527dd50a7b45402b5f428592e71b4372ab6751a",
+      "afterSha256": "6824e049a86fed48fb5579d73b340928ec172dee045b96e7d3371457b5500340"
+    },
+    {
+      "file": "src/components/GrowthEntry.astro",
+      "beforeSha256": "4bbe518ed73ed460b22f854bcd076d02359c5d5ff1fea824b2cd0ee5ba3446fb",
+      "afterSha256": "0be986a9edd2f94c7dd7ea9951c9ce02853d1159905d8891b7929302dd08e0c5"
+    },
+    {
+      "file": "src/data/recent-growth.ts",
+      "beforeSha256": "71b0e5fd0eea181c45b807db6f0fac15abbe66a3688cefad3456d35a778d6759",
+      "afterSha256": "3dbc4f0b7eb7e9c98d5302430646d1c840c1f176b95a3a2f7bb987cd9adfb15f"
+    },
+    {
+      "file": "src/lib/site.ts",
+      "beforeSha256": "1466ddf0ec08bbf80b12df522df8b2c0a84a121fc8a28d880ebb796ab9d25f3a",
+      "afterSha256": "87110ef335103c4f18069c201ade7f87995126cb952315c2a31ea01be7d1ef3a"
+    },
+    {
+      "file": "src/pages/index.astro",
+      "beforeSha256": "e492ebf8a104940465aa535a0356fd0127d757b054b395488b6ca40ce61b094c",
+      "afterSha256": "2bd250ab34d4171e6da17dfa884c01563366feed8fc97fe2b96e4d0b15112fad"
+    }
+  ]
+}

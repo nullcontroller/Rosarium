@@ -1,4 +1,5 @@
 import test from'node:test';import assert from'node:assert/strict';import fs from'node:fs';import{execFileSync}from'node:child_process';
+import {beforeHomeCareerRevision} from './essay-visual-fixture.mjs';
 const css=fs.readFileSync('src/styles/global.css','utf8').replaceAll('\r\n','\n');
 let old=execFileSync('git',['show','19c2ef5c43af642c412e048a96bb24ae69d3e5cc:src/styles/global.css'],{encoding:'utf8'}).replaceAll('\r\n','\n');
 old=old.replace(/^:root\[data-theme="dark"\] \{[\s\S]*?\n\}\n/gm,'').replace(/^:root\[data-theme="dark"\] \.astro-code,[\s\S]*?\n\}\n/gm,'').split('\n').filter(l=>!l.includes('theme-switch')&&!l.startsWith('[data-theme="dark"] .diagram-static')&&l!=='.masthead > .brand { padding-inline-start:5.25rem; }').join('\n').replaceAll(':root:not([data-theme="light"])',':root');
@@ -20,5 +21,5 @@ test('sidebar text and descriptions remain readable in light dark normal hover a
 test('sidebar correction preserves every layout declaration and navigation source',()=>{
  const strip=s=>s.replace(/--sidebar-[a-z-]+:\s*[^;]+;\s*/g,'').replace(/\b(?:background|color|border-left-color):\s*[^;]+;/g,'').replace(/\s+/g,'');
  assert.equal(strip(css),strip(old));
- const files=execFileSync('git',['diff','--name-only','19c2ef5c','--','src'],{encoding:'utf8'}).trim().split('\n').filter(Boolean);assert.deepEqual(files,['src/data/compatibility-urls.mjs','src/data/recent-growth.ts','src/layouts/Site.astro','src/styles/global.css']);
+ const files=execFileSync('git',['diff','--name-only','19c2ef5c','--','src'],{encoding:'utf8'}).trim().split('\n').filter(Boolean).filter(f=>beforeHomeCareerRevision(f,fs.readFileSync(f,'utf8').replaceAll('\r\n','\n'))!==execFileSync('git',['show','19c2ef5c:'+f],{encoding:'utf8'}).replaceAll('\r\n','\n'));assert.deepEqual(files,['src/data/compatibility-urls.mjs','src/data/recent-growth.ts','src/layouts/Site.astro','src/styles/global.css']);
 });

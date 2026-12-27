@@ -1,0 +1,30 @@
+diff --git a/src/components/GrowthEntry.astro b/src/components/GrowthEntry.astro
+index 61c11909..0a246cb0 100644
+--- a/src/components/GrowthEntry.astro
++++ b/src/components/GrowthEntry.astro
+@@ -58,6 +58,8 @@ const targets = [
+ const targetLinks = [...new Map(targets.map(link => [url(link.path), {href:url(link.path), title:link.title}])).values()]
+   .filter(link => compact || (!titleLinks.has(link.href) && !publicationLinks.some(publication => publication.href === link.href)));
+
++const collapseTargets = compact && targetLinks.length > 3;
++
+ ---
+
+ <article id={`growth-${entry.date}`} class="growth-entry icon-entry" data-growth-entry data-growth-date={entry.date} data-growth-compact={compact ? "true" : undefined}>
+@@ -81,9 +83,14 @@ const targetLinks = [...new Map(targets.map(link => [url(link.path), {href:url(l
+     {compact ? <p class="content-summary">{entry.summaryChanges?.[0] ?? growthChangeText(entry.changes[0])}</p> : <ul class="growth-changes content-summary" role="list" hidden={!!entry.topics}>
+       {!topics && summaries.map(text => <li>{text}</li>)}
+     </ul>}
+-    {targetLinks.length > 0 && <ul class="growth-target-links" aria-label="更新対象" data-growth-targets>
++    {targetLinks.length > 0 && (collapseTargets ? <details class="growth-details" data-growth-target-details>
++      <summary>更新対象（{targetLinks.length}件）</summary>
++      <ul class="growth-target-links" aria-label="更新対象" data-growth-targets>
++        {targetLinks.map(link => <li><a href={link.href}>{link.title}</a></li>)}
++      </ul>
++    </details> : <ul class="growth-target-links" aria-label="更新対象" data-growth-targets>
+       {targetLinks.map(link => <li><a href={link.href}>{link.title}</a></li>)}
+-    </ul>}
++    </ul>)}
+     {!compact && publicationLinks.length > 0 && <details class="growth-details" data-pagefind-ignore>
+       <summary>新規公開</summary>
+       <ul class="growth-publications" data-growth-publications>{publicationLinks.map(({href,title}) => <li><a href={href}>{title}</a></li>)}</ul>

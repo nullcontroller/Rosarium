@@ -16,6 +16,10 @@ for(const file of ['index.html','garden-notes/index.html']){
   for(const href of actual){const p=href.replace(/^\/+|\/+$/g,'');assert(allowed(p),file+': unpublished/unknown target '+href);assert(fs.existsSync(path.join(root,p,'index.html')),href);}
   assert($(node).find('a').toArray().every(e=>$(e).text().trim()));
   if(date==='2026-12-26')for(const p of ['essays/business-value-and-business-architecture','essays','career'])assert(actual.includes(url(p)),file+': latest three targets');
+  const list=$(node).find('[data-growth-targets]'),links=list.find('a').length,compact=$(node).attr('data-growth-compact')==='true',disclosure=$(node).find('[data-growth-target-details]');
+  assert.equal(disclosure.length,compact && links>3 ? 1 : 0,file+': bounded disclosure');
+  if(disclosure.length){assert.equal(disclosure.attr('open'),undefined);assert.equal(disclosure.find('[data-growth-targets]').length,1);assert(disclosure.find('summary').text().includes(String(links)));}
+  assert.equal($(node).find('[data-growth-target-details] time,[data-growth-target-details] h3,[data-growth-target-details] p.content-summary').length,0);
   total+=actual.length;report.push({file,date,links:actual});
  }
 }
