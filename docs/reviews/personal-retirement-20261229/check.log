@@ -2,10 +2,12 @@
 > check
 > astro check && node scripts/verify-content.mjs && node scripts/verify-content-health.mjs && node scripts/verify-prose-layout.mjs && node scripts/verify-content-ids.mjs && node scripts/verify-creation-dates.mjs --source-only && node scripts/verify-essay-visuals.mjs --source-only
 
-09:22:30 [content] Syncing content
-09:22:30 [content] Synced content
-09:22:30 [types] Generated 923ms
-09:22:30 [check] Getting diagnostics for Astro files in D:\50.GitHub\50.Rosarium\Rosarium...
+09:25:44 [content] Syncing content
+09:25:44 [content] Content config changed
+09:25:44 [content] Clearing content store
+09:25:45 [content] Synced content
+09:25:45 [types] Generated 1.67s
+09:25:45 [check] Getting diagnostics for Astro files in D:\50.GitHub\50.Rosarium\Rosarium...
 [96mdocs/approved-ui-release-20261209/validate.mjs[0m:[93m1[0m:[93m26[0m - [93mwarning[0m[90m ts(6133): [0m'path' is declared but its value is never read.
 
 [7m1[0m import fs from 'node:fs';import path from 'node:path';import assert from 'node:assert/strict';import {load} from 'cheerio';import {execFileSync} from 'node:child_process';import {stripTypeScriptTypes} from 'node:module';import {recentGrowth} from '../../src/data/recent-growth.ts';
@@ -48,19 +50,6 @@
 
 [7m1[0m import {beforeDesignRevision,readBeforeDesignRevision} from './design-revision-fixture.mjs';
 [7m [0m [93m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
-
-[96mscripts/case-context.test.mjs[0m:[93m6[0m:[93m1[0m - [93mwarning[0m[90m ts(6133): [0m'primaryDomain' is declared but its value is never read.
-
-[7m6[0m import { primaryDomain } from "../src/data/knowledge-domains.mjs";
-[7m [0m [93m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
-[96mscripts/case-context.test.mjs[0m:[93m4[0m:[93m1[0m - [93mwarning[0m[90m ts(6133): [0m'YAML' is declared but its value is never read.
-
-[7m4[0m import YAML from "yaml";
-[7m [0m [93m~~~~~~~~~~~~~~~~~~~~~~~~[0m
-[96mscripts/case-context.test.mjs[0m:[93m3[0m:[93m1[0m - [93mwarning[0m[90m ts(6133): [0m'fs' is declared but its value is never read.
-
-[7m3[0m import fs from "node:fs";
-[7m [0m [93m~~~~~~~~~~~~~~~~~~~~~~~~~[0m
 
 [96mscripts/creation-date.test.mjs[0m:[93m2[0m:[93m9[0m - [93mwarning[0m[90m ts(6133): [0m'investmentRestoration' is declared but its value is never read.
 
@@ -187,14 +176,10 @@
 [7m12[0m export function buildBreadcrumbs({ pathname, title, entries, labels, primaryPath, archiveGroup, designStudyIds }) {
 [7m  [0m [93m                                                                                                ~~~~~~~~~~~~~~[0m
 
-[96msrc/lib/navigation.ts[0m:[93m8[0m:[93m39[0m - [93mwarning[0m[90m ts(6133): [0m'domainResponsibilities' is declared but its value is never read.
+[96msrc/lib/navigation.ts[0m:[93m7[0m:[93m39[0m - [93mwarning[0m[90m ts(6133): [0m'domainResponsibilities' is declared but its value is never read.
 
-[7m8[0m import { domainLabels, primaryDomain, domainResponsibilities } from "../data/knowledge-domains.mjs";
+[7m7[0m import { domainLabels, primaryDomain, domainResponsibilities } from "../data/knowledge-domains.mjs";
 [7m [0m [93m                                      ~~~~~~~~~~~~~~~~~~~~~~[0m
-[96msrc/lib/navigation.ts[0m:[93m7[0m:[93m1[0m - [93mwarning[0m[90m ts(6133): [0m'caseContext' is declared but its value is never read.
-
-[7m7[0m import { caseContext } from "./case-context.mjs";
-[7m [0m [93m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
 [96msrc/lib/navigation.ts[0m:[93m6[0m:[93m1[0m - [93mwarning[0m[90m ts(6133): [0m'dxCategories' is declared but its value is never read.
 
 [7m6[0m import { dxCategories } from "./dx";
@@ -217,33 +202,17 @@
 [7m225[0m       if (Object.hasOwn(legacyPocFragments, alias)) location.replace(legacyPocFragments[alias]);
 [7m   [0m [93m                        ~~~~~~~~~~~~~~~~~~[0m
 
-Result (366 files): 
+Result (364 files):
 - 0 errors
 - 0 warnings
-- 45 hints
+- 41 hints
 
 Verified: 1 articles, 2 books, 20 chapters, 0 Wiki pages, 13 assets; provenance metadata, coverage audits, order and slugs.
 Verified the public Career gateway, retired private profile and provenance.
 Revision-date diff check: 72 manuscripts against HEAD; editorial date 2026-12-29.
-node:internal/modules/run_main:107
-    triggerUncaughtException(
-    ^
-
-AssertionError [ERR_ASSERTION]: Renewal entries plus the latest asset DX requirements chapter retain their existing AI entry metadata
-
-30 !== 39
-
-    at file:///D:/50.GitHub/50.Rosarium/Rosarium/scripts/verify-content-health.mjs:144:8
-    at ModuleJob.run (node:internal/modules/esm/module_job:437:25)
-    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
-    at async node:internal/modules/esm/loader:639:26
-    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {
-  generatedMessage: false,
-  code: 'ERR_ASSERTION',
-  actual: 30,
-  expected: 39,
-  operator: 'strictEqual',
-  diff: 'simple'
-}
-
-Node.js v24.15.0
+Verified content health: 72 audited Markdown pages, 72 public pages, 0 canonical references, 0 canonical practices; entry points AI-only=30, DX-only=2, AI+DX=39.
+Verified explicit primary domains for all manuscripts; legacy metadata does not determine ownership.
+Prose layout: 72 sources, 0 structural breaks preserved, 0 HTML pages checked
+Content ID guard: 72 current identities; 70 ever-public identities protected; 124 historical deleted identities reserved; no unauthorized duplicate, rename or reuse.
+71 creation dates verified against original identities and explicit author fallback; publication/update/body preservation and source-only dates verified.
+Essay visuals: 11 essays and 3 Book covers, individually selected conceptual illustrations, one retained four-variant chart; all 80 original bodies, non-image metadata, headings and existing diagrams preserved.

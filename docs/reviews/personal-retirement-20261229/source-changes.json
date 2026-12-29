@@ -7,6 +7,11 @@
       "afterSha256": "5044eb094efbabf238a541be2b366aba110382f56c0113c816c8813256956463"
     },
     {
+      "file": "docs/toc-audit.md",
+      "beforeSha256": "a1064a6fb06c398f768a9758fe7e9a613815699513c6b7da47b5e72cb01524e2",
+      "afterSha256": "1f5d2415315fe7130f0a4cb3467b3d90f3b96ad874e86700c22eaa1a5dd44a28"
+    },
+    {
       "file": "scripts/ai-design.test.mjs",
       "beforeSha256": "20bcd1812b3dfb67f4d4f86384a140bc6df8f26239f3ee77ab3f8e8f662aa559",
       "afterSha256": "5c2b0655ec26f88a7d8cd02fbc9751119423ec1b59cf3146e0877ef9fff7b4f7"
@@ -149,7 +154,7 @@
     {
       "file": "scripts/verify-essay-visuals.mjs",
       "beforeSha256": "f30822c5c88123f3f2adcdd2816b1e623b5bdb286da8f235ce74203e7eebd4cf",
-      "afterSha256": "08cc6794eee7cc65aa36072ffa450ec9b82df2275d46bc45a171622c5bb28176"
+      "afterSha256": "5a1eaeb94befd26cd7d21e1cf685f9db7b6081feca3fb08e976333d1126a1f45"
     },
     {
       "file": "scripts/verify-index.mjs",
@@ -169,7 +174,7 @@
     {
       "file": "scripts/verify-renewal-contract.mjs",
       "beforeSha256": "e04022ba982553580149ffff9a6317083d0ba22ce99ab15d2f3e321bd0a41cd4",
-      "afterSha256": "7390cb6853ee93e0fb1afe0eee08e686d00ca03d80a73a9674da5bda976df052"
+      "afterSha256": "0cce5c909e49aa4ac97c43073b271d4024178ed077cb3fc851adf74f96daa476"
     },
     {
       "file": "scripts/verify-seo.mjs",

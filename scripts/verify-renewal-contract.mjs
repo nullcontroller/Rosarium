@@ -46,4 +46,4 @@ for (const id of ['', 'cases',  'essays', 'career', 'about', 'garden-notes', 'es
   assert.equal($('a[href="/reference/"],a[href^="/reference/glossary"],[data-reference-search]').length, 0, id);
 }
 assert(fs.existsSync(path.join(root, '404.html')));
-console.log('Renewal contract: 80 sources; four author-authorized same-identity publications are present in HTML, feeds and search; all other checkpoint removals remain absent.');
+console.log(`Renewal contract: ${sourceFiles.length} retained sources; four author-authorized same-identity publications are present in HTML, feeds and search; all other checkpoint removals remain absent.`);
