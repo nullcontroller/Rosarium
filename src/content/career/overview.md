@@ -5,7 +5,7 @@ summary: "業務価値から業務・組織・システムを考えるビジネ�
 layer: career
 status: stable
 created_at: "2026-09-19"
-last_updated: "2026-12-26"
+last_updated: "2026-12-29"
 source:
   type: repository
   url: https://github.com/nullcontroller/Rosarium/blob/master/src/content/career/overview.md
@@ -177,7 +177,7 @@ published_at: "2026-09-22"
 
 ## 個人開発で示す能力
 
-自分の管理業務を対象に、要求・制約を定め、方式選定、AIを使った開発管理、品質保証と運用を行っています。[個人資産管理の設計・開発事例](/cases/asset-management-app-a-architecture/)で具体的な判断を確認できます。
+個人開発においても、身近な課題を起点とした要件定義、システム設計、AIを活用した実装、品質保証、継続的な運用改善を実践しています。
 
 ## 仕事で重視すること
 

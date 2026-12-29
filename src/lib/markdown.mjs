@@ -50,6 +50,7 @@ export function localUrls() {
         node.properties[key] = value
           .replace(/^https:\/\/nullcontroller\.github\.io\/Rosarium(?=\/|$)/, "https://rosarium-tech.com")
           .replace(/^\/Rosarium(?=\/|$)/, "") || "/";
+        if (key === "href" && /^(?:https:\/\/rosarium-tech\.com)?\/cases\/asset-management-app-a-architecture(?:\/|$)/.test(node.properties[key])) { node.tagName = "span"; delete node.properties.href; continue; }
         if (key === "href" && /^(?:\/|https:\/\/rosarium-tech\.com)/.test(node.properties[key])) node.properties[key] = resolveCompatibilityHref(node.properties[key]);
       }
     });

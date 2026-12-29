@@ -19,7 +19,7 @@ const links = route => page(route)("main a[href]").not(".breadcrumb a, .growth-e
 const report = [];
 for(const entry of entries) {
   const owner = primaryDomain(entry);
-  const role = entry.id.startsWith("cases/asset-management-app-a-architecture") ? "projects" : entry.id.startsWith("cases/") ? "cases" : "essays";
+  const role = entry.id.startsWith("cases/") ? "cases" : "essays";
   assert(domainLabels[owner],entry.id);
   const current = (entry.data.lifecycle ?? "active") === "active" && entry.data.public !== false && ["published","stable"].includes(entry.data.status);
   if(current && !compatibilityFor(entry.id) && !["career","reference"].includes(owner)) {

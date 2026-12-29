@@ -1,3 +1,4 @@
+import {isRemovedPersonalFile} from "./personal-retirement-fixture.mjs";
 import {beforeListingOrder} from "./listing-order-fixture.mjs";
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
@@ -18,7 +19,7 @@ export function beforeDateRestoration(file,source){
  const sourceBefore=old(file);assert.equal(hash(sourceBefore),row.beforeSha256,file);return sourceBefore;
 }
 export function verifyDateRestoration(){
- const current=dateLineage.entries.filter(e=>e.state==='current');
+ const current=dateLineage.entries.filter(e=>e.state==='current'&&!isRemovedPersonalFile(e.file));
  const files=fs.readdirSync('src/content',{recursive:true}).filter(f=>f.endsWith('.md')).map(f=>'src/content/'+f.replaceAll('\\','/')).filter(f=>f!=='src/content/essays/business-value-and-business-architecture.md').sort();
  assert.deepEqual(current.map(e=>e.file).sort(),files,'Every current manuscript needs lineage evidence');
  for(const row of current){

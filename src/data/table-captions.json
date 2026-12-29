@@ -43,12 +43,6 @@
   "/cases/ai-technical-investigation/shared-library-investigation/": [
     "別のコードベースへ引き継いだ調査情報"
   ],
-  "/cases/asset-management-app-a-architecture/business-requirements/": [
-    "個人資産管理の業務要件"
-  ],
-  "/cases/asset-management-app-a-architecture/review-and-quality/": [
-    "資産管理システムの導入前後の管理作業"
-  ],
   "/cases/customer-support-ai-dx/customer-experience/": [
     "QAチャットを支える主体と機能"
   ],

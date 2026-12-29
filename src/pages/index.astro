@@ -10,7 +10,7 @@ const all = await getCollection("pages", entry => publishedEntry(entry) || busin
 const latestGrowth = [...recentGrowth].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 3);
 const introduction = ["立林裕太朗の実務経験と、ビジネスアーキテクチャを中心とする設計思想を紹介するキャリアポートフォリオです。"];
 const summary = "立林裕太朗のキャリアポートフォリオ。ソフトウェア開発・保守、業務分析、要件定義、AI・RAGの業務適用、品質保証の実務経験と、ビジネスアーキテクチャを中心とする設計思想を紹介します。";
-const representativeIds = [businessArchitectureId, "cases/customer-support-ai-dx", "essays/ai-investment-and-organizational-judgment", "cases/asset-management-app-a-architecture"];
+const representativeIds = [businessArchitectureId, "cases/customer-support-ai-dx", "essays/ai-investment-and-organizational-judgment", "cases/three-ai-maintenance"];
 const representatives = representativeIds.flatMap(id => all.filter(entry => entry.id === id && entry.data.lifecycle === "active"));
 ---
 <Site title="Home" section="" toc="never" showLastUpdated={false} summary={summary}>

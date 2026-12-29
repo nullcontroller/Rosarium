@@ -1,13 +1,4 @@
 [
-  "cases/asset-management-app-a-architecture",
-  "cases/asset-management-app-a-architecture/requirements",
-  "cases/asset-management-app-a-architecture/business-requirements",
-  "cases/asset-management-app-a-architecture/architecture",
-  "cases/asset-management-app-a-architecture/market-data",
-  "cases/asset-management-app-a-architecture/cashflow-and-input",
-  "cases/asset-management-app-a-architecture/backup-and-recovery",
-  "cases/asset-management-app-a-architecture/development-management",
-  "cases/asset-management-app-a-architecture/review-and-quality",
   "essays/it-strategy-and-not-building",
   "essays/ai-investment-strategy",
   "essays/ai-investment-strategy/investment-lifetime",

@@ -67,12 +67,11 @@ for(const record of compatibilityUrls){const $=page(record.from.slice(1,-1));
 }
 for(const domain of ['planning','dx','system-design','ai','reference','retired','obsolete'])
  assert(!fs.existsSync(path.join(root,domain,'index.html')),`Abolished index remains: ${domain}`);
-for(const role of ['cases','projects',...essayCategories.map(essayCategoryPath)]) {
+for(const role of ['cases',...essayCategories.map(essayCategoryPath)]) {
  const $=page(role);
  const expected=sources.filter(e=>e.data.public!==false && e.data.status!=='draft' &&
   e.id!=='career/overview' && (!e.data.series || e.data.order===0) &&
-  (role==='projects' ? e.id.startsWith('cases/asset-management-app-a-architecture') :
-   role==='cases' ? e.id.startsWith('cases/')&&!e.id.startsWith('cases/asset-management-app-a-architecture') :
+  (role==='cases' ? e.id.startsWith('cases/') :
    essayCategories.find(category=>essayCategoryPath(category)===role).ids.includes(e.id)));
  const links=$('main [data-content-id]').map((_,el)=>$(el).attr('data-content-id')).get();
  assert.equal(new Set(links).size,links.length,`${role}: duplicate content`);
@@ -98,7 +97,7 @@ assert.equal(page('cases/customer-support-ai-dx')('main [data-case-contents] > o
 for(const file of walk(root).filter(f=>f.endsWith('.html')&&!f.endsWith('google57af630fc0ce16af.html'))){const $=load(fs.readFileSync(file,'utf8'));if($('meta[http-equiv=refresh]').length)continue;assert.equal($('h1').length,1,file);assert.equal($('header.masthead > a.brand').length,1,file);assert.equal($('.katex-error,adf-directive').length,0,file);assert.equal($('.header-primary').length,1,file);assert.equal($('.global-search').length,1,file);assert.equal($('#theme,[data-theme-toggle]').length,0,file);}
 console.log(`Portfolio acceptance: ${sources.length} retained sources, role indexes, Career evidence, chapters and shared UI verified.`);
 
-const destinations=['','cases','projects','essays','career','about','garden-notes'];
+const destinations=['','cases','essays','career','about','garden-notes'];
 for(const id of destinations){
  const $=page(id);
  for(const destination of destinations.filter(destination=>destination!=="garden-notes")){
@@ -108,19 +107,11 @@ for(const id of destinations){
  }
 }
 assert.equal(page('career')('h1').text(),'著者について');
-const projectListing = page('projects');
-assert(!projectListing('main').text().includes('この開発で担ったこと'), 'Personal project responsibility is inside its case card');
-projectListing('main .content-entry').each((_, card) => {
- assert.deepEqual(projectListing(card).find('dt').map((_, dt) => projectListing(dt).text()).get(), ['担当・設計判断', '成果・評価']);
- assert.equal(projectListing(card).find('.content-title').next('.content-summary').length, 1);
- assert.equal(projectListing(card).find('.content-created-at time').length, 1);
- assert.equal(projectListing(card).find('.content-last-updated time').length, 1);
-});
 assert.equal(page('')('main #home-destinations, main nav[aria-labelledby="home-destinations"]').length,0,'Home must reuse shared navigation instead of duplicating a menu below the content');
 for(const id of ['何をする人か','技術的バックグラウンド'])assert.equal(page('career')(`[id="${id}"]`).length,1,`Preserved Career anchor ${id}`);
 
 const groupIds=['rosarium','profile','works','thoughts'];
-const groupLinks=[['/','/about/'],['/career/'],['/cases/','/projects/'],['/essays/']];
+const groupLinks=[['/','/about/'],['/career/'],['/cases/'],['/essays/']];
 const groupLabels=['Rosarium','プロフィール','実績','思想'];
 for(const id of destinations){const $=page(id);for(const surface of ['.sidebar nav']){
  const groups=$(`${surface} > .nav-group`);assert.deepEqual(groups.map((_,el)=>$(el).attr('data-nav-group')).get(),groupIds,`${id}: navigation hierarchy`);

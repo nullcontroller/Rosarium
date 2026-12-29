@@ -19,21 +19,5 @@ test("new personal cases are found without names, and chapters are not duplicate
   assert.deepEqual(independentCases(entries, "personal", registry).map(e => e.id), ["cases/book", "cases/first", "cases/second"]);
   assert.deepEqual(independentCases(entries, "business", registry), []);
 });
-const raw = fs.readFileSync("src/content/cases/asset-management-app-a-architecture.md", "utf8");
-const article = { collection: "pages", id: "cases/asset-management-app-a-architecture", data: YAML.parse(raw.match(/^---\r?\n([\s\S]*?)\r?\n---/)[1]) };
-const draft = { ...article, data: { ...article.data, public: false, status: "draft", published_at: null } };
-test("a private draft fixture requires exact review selection and stays out of the public catalogue", () => {
-  assert.equal(draft.data.public, false);
-  assert.equal(draft.data.status, "draft");
-  assert.equal(draft.data.published_at, null);
-  assert.equal(isDraftPreview(draft, ""), false);
-  assert.equal(isDraftPreview(draft, draft.id), true);
-});
-test("the removed duplicate stays unavailable while the personal development chapter survives", () => {
-  const savedIdentity = {collection:"pages",id:"cases/ai-development-management"};
-  const successorId = "cases/asset-management-app-a-architecture/development-management";
-  const successorRaw = fs.readFileSync(`src/content/${successorId}.md`, "utf8");
-  const successor = { collection: "pages", id: successorId, data: YAML.parse(successorRaw.match(/^---\r?\n([\s\S]*?)\r?\n---/)[1]) };
-  assert(!fs.existsSync(`src/content/${savedIdentity.id}.md`));
-  assert.equal(primaryDomain(successor), "cases");
-});
+const draft=fixture("cases/private-example",{public:false,status:"draft",published_at:null});
+test("private draft fixtures require exact review selection",()=>{assert.equal(isDraftPreview(draft,""),false);assert.equal(isDraftPreview(draft,draft.id),true);});
