@@ -1,0 +1,99 @@
+09:30:18 [content] Syncing content
+09:30:18 [content] Synced content
+09:30:18 [types] Generated 762ms
+09:30:18 [build] output: "static"
+09:30:18 [build] mode: "static"
+09:30:18 [build] directory: D:\50.GitHub\50.Rosarium\Rosarium\dist-review\
+09:30:18 [build] Collecting build info...
+09:30:18 [build] ✓ Completed in 812ms.
+09:30:22 [build] Building static entrypoints...
+09:30:22 [vite] ✓ built in 547ms
+09:30:23 [vite] ✓ built in 1.02s
+09:30:23 [build] Rearranging server assets...
+
+ generating static routes
+09:30:27   ├─ /404.html (+38ms)
+09:30:27   ├─ /about/index.html (+14ms)
+09:30:27   ├─ /career/index.html (+81ms)
+09:30:27   ├─ /cases/index.html (+15ms)
+09:30:27   ├─ /essays/strategy-and-design/index.html (+8ms)
+09:30:27   ├─ /essays/work-and-ai/index.html (+8ms)
+09:30:27   ├─ /essays/organization-design/index.html (+5ms)
+09:30:27   ├─ /essays/system-design/index.html (+8ms)
+09:30:27   ├─ /essays/index.html (+21ms)
+09:30:27   ├─ /feed.json (+9ms)
+09:30:27   ├─ /feed.xml (+7ms)
+09:30:27   ├─ /garden-notes/index.html (+137ms)
+09:30:27   ├─ /llms.txt (+4ms)
+09:30:27   ├─ /opensearch.xml (+3ms)
+09:30:27   ├─ /robots.txt (+3ms)
+09:30:27   ├─ /rss.xml (+4ms)
+09:30:27   ├─ /site.webmanifest (+3ms)
+09:30:27   ├─ /sitemap/index.html (+9ms)
+09:30:27   ├─ /sitemap.xml (+5ms)
+09:30:27   ├─ /tools/client-id/index.html (+8ms)
+09:30:27   ├─ /index.html (+16ms)
+09:30:27   ├─ /cases/ai-technical-investigation/index.html (+15ms)
+09:30:27   ├─ /cases/ai-technical-investigation/background/index.html (+11ms)
+09:30:28   ├─ /cases/ai-technical-investigation/crash-resolution/index.html (+16ms)
+09:30:28   ├─ /cases/ai-technical-investigation/findings-and-evaluation/index.html (+11ms)
+09:30:28   ├─ /cases/ai-technical-investigation/initial-investigation/index.html (+13ms)
+09:30:28   ├─ /cases/ai-technical-investigation/investigation-input/index.html (+16ms)
+09:30:28   ├─ /cases/ai-technical-investigation/investigation-scope/index.html (+13ms)
+09:30:28   ├─ /cases/ai-technical-investigation/memory-leak-investigation/index.html (+16ms)
+09:30:28   ├─ /cases/ai-technical-investigation/reusable-method/index.html (+18ms)
+09:30:28   ├─ /cases/ai-technical-investigation/shared-library-investigation/index.html (+12ms)
+09:30:28   ├─ /cases/customer-support-ai-dx/index.html (+19ms)
+09:30:28   ├─ /cases/customer-support-ai-dx/customer-experience/index.html (+20ms)
+09:30:28   ├─ /cases/customer-support-ai-dx/design-principles/index.html (+15ms)
+09:30:28   ├─ /cases/customer-support-ai-dx/executive-summary/index.html (+11ms)
+09:30:28   ├─ /cases/customer-support-ai-dx/human-handoff/index.html (+12ms)
+09:30:28   ├─ /cases/customer-support-ai-dx/knowledge-design/index.html (+22ms)
+09:30:28   ├─ /cases/customer-support-ai-dx/poc-effect-evaluation/index.html (+12ms)
+09:30:28   ├─ /cases/customer-support-ai-dx/poc-evaluation/index.html (+10ms)
+09:30:28   ├─ /cases/customer-support-ai-dx/poc-metadata-improvement/index.html (+16ms)
+09:30:28   ├─ /cases/customer-support-ai-dx/responsibility-boundary/index.html (+16ms)
+09:30:28   ├─ /cases/customer-support-ai-dx/stopping-conditions/index.html (+15ms)
+09:30:28   ├─ /cases/customer-support-ai-dx/why-ai/index.html (+11ms)
+09:30:28   ├─ /cases/specification-debt-review/index.html (+65ms)
+09:30:28   ├─ /cases/system-understanding/index.html (+15ms)
+09:30:28   ├─ /cases/system-understanding/connecting-ui-and-internals/index.html (+11ms)
+09:30:28   ├─ /cases/system-understanding/human-and-ai-knowledge/index.html (+16ms)
+09:30:28   ├─ /cases/system-understanding/project-structure/index.html (+12ms)
+09:30:28   ├─ /cases/system-understanding/qa-case-study/index.html (+10ms)
+09:30:28   ├─ /cases/system-understanding/qa-evaluation/index.html (+9ms)
+09:30:28   ├─ /cases/system-understanding/qa-operations/index.html (+10ms)
+09:30:28   ├─ /cases/system-understanding/rag-implementation/index.html (+12ms)
+09:30:28   ├─ /cases/system-understanding/rag-improvement/index.html (+9ms)
+09:30:28   ├─ /cases/system-understanding/recovering-code-structure/index.html (+12ms)
+09:30:28   ├─ /cases/system-understanding/system-understanding-problems/index.html (+8ms)
+09:30:28   ├─ /cases/system-understanding/visualizing-process-flows/index.html (+10ms)
+09:30:28   ├─ /cases/three-ai-maintenance/index.html (+11ms)
+09:30:28   ├─ /cases/three-ai-maintenance/code-generation-and-unit-tests/index.html (+15ms)
+09:30:28   ├─ /cases/three-ai-maintenance/cryptography-and-failure-modes/index.html (+29ms)
+09:30:28   ├─ /cases/three-ai-maintenance/implementation-design/index.html (+24ms)
+09:30:28   ├─ /cases/three-ai-maintenance/results-and-reflections/index.html (+19ms)
+09:30:28   ├─ /cases/three-ai-maintenance/reviewable-specifications/index.html (+20ms)
+09:30:28   ├─ /cases/three-ai-maintenance/sharing-current-specifications/index.html (+22ms)
+09:30:28   ├─ /cases/three-ai-maintenance/structuring-failure-handling/index.html (+28ms)
+09:30:28   ├─ /essays/ai-capability-and-organization/index.html (+17ms)
+09:30:28   ├─ /essays/ai-case-sharing-and-judgment/index.html (+11ms)
+09:30:28   ├─ /essays/ai-investment-and-organizational-judgment/index.html (+104ms)
+09:30:28   ├─ /essays/ai-roles-beyond-fde/index.html (+10ms)
+09:30:28   ├─ /essays/ai-technical-debt-and-maintenance/index.html (+23ms)
+09:30:28   ├─ /essays/ai-verification-cost-and-learning/index.html (+21ms)
+09:30:28   ├─ /essays/business-value-and-business-architecture/index.html (+37ms)
+09:30:28   ├─ /essays/from-ai-efficiency-to-value/index.html (+15ms)
+09:30:28   ├─ /essays/human-ai-collaborative-review/index.html (+8ms)
+09:30:28   ├─ /essays/it-strategy-and-not-building/index.html (+24ms)
+09:30:28   ├─ /essays/legacy-change-and-retirement/index.html (+11ms)
+09:30:28   ├─ /foundations/ai-business-design/evaluating-business-efficiency/index.html (+14ms)
+09:30:28 ✓ Completed in 1.78s.
+
+09:30:28 [build] ✓ Completed in 6.69s.
+09:30:28 [build] 68 page(s) built in 11.33s
+09:30:28 [build] Complete!
+Verified 26 selected review targets, published promotions, draft isolation and identical public-only search.
+Review analytics: all HTML pages omit GA initialization and loader.
+Review targets retained: 26 selected targets (published targets use normal visibility)
+Browser-only audit: 93 HTML; browser-only icon manifest, no worker, install/update control or retired PWA assets.

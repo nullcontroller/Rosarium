@@ -14,7 +14,7 @@ test('all 84 manuscripts retain classification and dates; only hash-verified aut
  const paths=git('ls-tree','-r','--name-only',base,'--','src/content').trim().split('\n').filter(p=>p.endsWith('.md'));assert.equal(paths.length,84);
  for(const p of paths)assert.equal(beforeLegacyRestoration(p,fs.existsSync(p)?read(p):''),git('show',base+':'+p).replaceAll('\r\n','\n'),p);
  const d=YAML.parse(read('src/content/cases/system-understanding.md').split('---')[1]);assert.equal(d.lifecycle,'active');
- const personal=paths.filter(p=>fs.existsSync(p)).filter(p=>YAML.parse(read(p).split('---')[1]).case_context==='personal'&&YAML.parse(read(p).split('---')[1]).order===0);assert.deepEqual(personal,['src/content/cases/asset-management-app-a-architecture.md']);
+ const personal=paths.filter(p=>fs.existsSync(p)).filter(p=>YAML.parse(read(p).split('---')[1]).case_context==='personal'&&YAML.parse(read(p).split('---')[1]).order===0);assert.deepEqual(personal,[]);
 });
 test('abolished virtual design links are removed while protected shared assets remain',()=>{
  const raw=read('src/pages/[...id].astro');assert.doesNotMatch(raw,/designStudyGroups|data-related-design|data-source-case/);

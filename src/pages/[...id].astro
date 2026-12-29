@@ -3,7 +3,6 @@ import { compareCreationDate } from "../lib/creation-date.mjs";
 import nativeDiagrams from "../data/editorial-native-diagrams.json";
 import { isInlineIllustrationAdopted } from "../lib/visual-image-decisions.mjs";
 import { compatibilityFor } from "../data/compatibility-urls.mjs";
-import { integrationPreview } from "../data/case-integrations.mjs";
 import { getCollection, render } from "astro:content";
 import { isDraftPreview } from "../lib/draft-preview.mjs";
 import Site from "../layouts/Site.astro";
@@ -51,7 +50,7 @@ const legacyPocFragments = ["cases/customer-support-ai-dx/poc-effect-evaluation"
 const d = entry.data;
 // Real-work labels are limited to the existing evidence registry and its chapters.
 const type = contentType(entry);
-const articleType = ["実務事例", "個人開発事例", "仮想設計"].includes(type) ? `事例 / ${type}` : type;
+const articleType = ["実務事例", "仮想設計"].includes(type) ? `事例 / ${type}` : type;
 const isBookIntroduction = entry.id === "cases/customer-support-ai-dx";
 const content = splitRelatedContent(entry.rendered?.html || "");
 const openingConcept = content.body.match(/^\s*<figure\b[^>]*data-portfolio-concept="[^"]+"[\s\S]*?<\/figure>/)?.[0] ?? "";
@@ -60,8 +59,6 @@ const visibleEntries = await getCollection("pages", entry => publicEntry(entry) 
 const businessEssay = visibleEntries.find(item => item.id === businessArchitectureId);
 const showBusinessEssay = businessArchitectureRelated.has(entry.id) && businessArchitectureVisible(businessEssay, process.env.ROSARIUM_DRAFT_PREVIEW);
 const visibleIds = new Set(visibleEntries.map(entry => entry.id));
-const pendingIntegration = integrationPreview(entry.id, visibleIds, Boolean(process.env.ROSARIUM_DRAFT_PREVIEW));
-const pendingSuccessor = pendingIntegration && visibleEntries.find(item => item.id === pendingIntegration.successorId);
 const primaryPath = entryPrimaryPath(entry);
 const { headings } = await render(entry);
 const all = await getCollection("pages", publicEntry);
@@ -76,7 +73,7 @@ const series = d.series
 const readingSequence = series;
 const isSerial = series.some(item => item.data.publication_format === "series" && item.data.kind === "essay" && item.data.order === 0);
 const seriesIntroduction = series.find(item => item.data.order === 0);
-const caseOverview = ["実務事例", "個人開発事例", "事例", "仮想設計"].includes(type)
+const caseOverview = ["実務事例", "事例", "仮想設計"].includes(type)
   && (!series.length || (seriesIntroduction ?? series[0]).id === entry.id);
 const position = readingSequence.findIndex((e) => e.id === entry.id);
 const preceding = isSerial ? series.find(item => item.data.order === (d.order ?? 0) - 1) : readingSequence[position - 1],
@@ -158,12 +155,6 @@ const bookNavigation = series.length
         <span hidden data-pagefind-meta="last_updated">{d.last_updated}</span>
         {d.published_at && <span hidden data-pagefind-meta="published_at">{d.published_at}</span>}
       </p>
-      {d.case_context === "personal" && (d.case_specialty || d.development_period) && (
-        <p class="meta">
-          {d.case_specialty && <span>専門領域：{d.case_specialty}</span>}
-          {d.development_period && <span>開発期間：{d.development_period}（実作業工数ではありません）</span>}
-        </p>
-      )}
       {d.status === "draft" && d.publication_status !== "published" && d.published_at && <p class="meta" data-publication-planned>公開予定：<time datetime={d.published_at}>{formatDateJa(d.published_at)}</time></p>}
       {(d.publication_format || d.layer === "publication") && (
         <span hidden data-pagefind-meta="publication">{timing.value}</span>
@@ -185,11 +176,6 @@ const bookNavigation = series.length
       )}
       {openingConcept && <MarkdownBody html={openingConcept} />}
     </header>
-    {pendingSuccessor && <aside data-integration-preview role="note">
-      <p><strong>レビュー用：統合準備中</strong></p>
-      <p>この原稿は統合前の記録です。統合先は<a href={url(pendingSuccessor.id)}>{pendingSuccessor.data.title}</a>です。</p>
-      <p>本番の公開状態は維持しています。ライフサイクルとURL転送の変更は、統合Bookの本番公開承認後に同時反映します。</p>
-    </aside>}
     <LifecycleNote lifecycle={d.lifecycle} archiveKind={getArchiveGroup(entry)} reason={d.lifecycle_reason} />
     {d.cover && d.show_cover && isInlineIllustrationAdopted(d.cover) && (
       <img

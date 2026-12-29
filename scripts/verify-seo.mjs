@@ -124,7 +124,7 @@ for (const file of htmlFiles) {
   }
 }
 
-for (const route of ["index.html", "projects/index.html", "essays/index.html", "cases/index.html", "career/index.html"]) {
+for (const route of ["index.html", "essays/index.html", "cases/index.html", "career/index.html"]) {
   const $ = load(fs.readFileSync(path.join("dist", route), "utf8"));
   assert(!$('meta[name="robots"]').attr("content")?.includes("noindex"), `Main page is noindex: ${route}`);
 }

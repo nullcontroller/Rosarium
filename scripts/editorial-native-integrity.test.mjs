@@ -1,3 +1,4 @@
+import {isRemovedPersonalFile} from "./personal-retirement-fixture.mjs";
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -10,7 +11,7 @@ const near = (a,b) => assert(Math.abs(a-b)<.002, `${a} != ${b}`);
 test('native narrow diagrams retain labels, identifiers and plotted geometry', () => {
   const report=JSON.parse(fs.readFileSync('docs/visual-editorial/native-reflow-integrity.json'));
   assert.deepEqual(report.unresolved,[], 'Unverified geometry cannot be released');
-  for(const row of report.assets){
+  for(const row of report.assets.filter(row=>!isRemovedPersonalFile(row.source)&&!isRemovedPersonalFile(row.output))){
     const source=load(fs.readFileSync(row.source,'utf8'),{xmlMode:true});
     const output=load(fs.readFileSync(row.output,'utf8'),{xmlMode:true});
     assert.equal(output('script,foreignObject,image').length,0);

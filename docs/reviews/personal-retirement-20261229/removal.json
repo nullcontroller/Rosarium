@@ -1,0 +1,319 @@
+{
+  "baseline": "ccccd4fffdf74dc2c5f3ef1eda67fbc1cfb27ddf",
+  "approval": "Author 2026-12-29: remove all personal-development publications and publish after verification",
+  "routes": [
+    "/projects/",
+    "/cases/asset-management-app-a-architecture/architecture/",
+    "/cases/asset-management-app-a-architecture/backup-and-recovery/",
+    "/cases/asset-management-app-a-architecture/business-requirements/",
+    "/cases/asset-management-app-a-architecture/cashflow-and-input/",
+    "/cases/asset-management-app-a-architecture/development-management/",
+    "/cases/asset-management-app-a-architecture/market-data/",
+    "/cases/asset-management-app-a-architecture/requirements/",
+    "/cases/asset-management-app-a-architecture/review-and-quality/",
+    "/cases/asset-management-app-a-architecture/",
+    "/cases/ai-development-management/"
+  ],
+  "removed": [
+    {
+      "file": "src/content/cases/asset-management-app-a-architecture/architecture.md",
+      "sha256": "5e0376c92896ee460002fd0462e156591c94b2b9dc763296ffb5076c0401548a",
+      "kind": "manuscript"
+    },
+    {
+      "file": "src/content/cases/asset-management-app-a-architecture/backup-and-recovery.md",
+      "sha256": "29bd716cfc147bf3c1c996f0819d4e02a622c213b65169e235ac7fc1c6a87937",
+      "kind": "manuscript"
+    },
+    {
+      "file": "src/content/cases/asset-management-app-a-architecture/business-requirements.md",
+      "sha256": "b7423c97a1f5ae08a086a0444edaf50c029b6a0b444fa9e4be4877f2487ba9b4",
+      "kind": "manuscript"
+    },
+    {
+      "file": "src/content/cases/asset-management-app-a-architecture/cashflow-and-input.md",
+      "sha256": "5000501f69f789e971beef26686621cdc35f5c8d13813b1550f77840ac6857df",
+      "kind": "manuscript"
+    },
+    {
+      "file": "src/content/cases/asset-management-app-a-architecture/development-management.md",
+      "sha256": "89e68d6b08433645bcdb92cb3a2b9887ae3f4b02adb4916ba68620225edbb845",
+      "kind": "manuscript"
+    },
+    {
+      "file": "src/content/cases/asset-management-app-a-architecture/market-data.md",
+      "sha256": "8adfa838b5bc7ad15d1b56e7070b14a8f826f83136a1455db845c1f13a5826d6",
+      "kind": "manuscript"
+    },
+    {
+      "file": "src/content/cases/asset-management-app-a-architecture/requirements.md",
+      "sha256": "984f0c06f37520c042ee3de429ed3d1b14058ac34ee0c057628bf1d900f8aa8f",
+      "kind": "manuscript"
+    },
+    {
+      "file": "src/content/cases/asset-management-app-a-architecture/review-and-quality.md",
+      "sha256": "d6e1ff19a9da4f0de71c57bc9149c222b041b1e14773fffc8b0e6506d60359c6",
+      "kind": "manuscript"
+    },
+    {
+      "file": "src/content/cases/asset-management-app-a-architecture.md",
+      "sha256": "96125470a0c5ab1859fec2f522699737c833750a7c0a849b76cf832180e0dac8",
+      "kind": "manuscript"
+    },
+    {
+      "file": "public/assets/personal-asset-dx/portfolio-01-spreadsheet.webp",
+      "sha256": "1cafc6240726b04c6fdebefbcf345caec1a4b39d919291257bd1c5150f568bef",
+      "kind": "asset"
+    },
+    {
+      "file": "public/assets/personal-asset-dx/portfolio-02-assets.webp",
+      "sha256": "938cab768b6d32ac94880c7e1c560ce6f421c64a639e05858ad7e97841f047ad",
+      "kind": "asset"
+    },
+    {
+      "file": "public/assets/personal-asset-dx/portfolio-03-cash.webp",
+      "sha256": "7734b378669183fbaccedb4c976050f8358c0a5c629da54c943230713f39ecdd",
+      "kind": "asset"
+    },
+    {
+      "file": "public/assets/personal-asset-dx/portfolio-04-crash.webp",
+      "sha256": "89d7ac4703b3666b9fb0bac9bdc0fbd0256e3f21ac286547dda43aabd8b503d1",
+      "kind": "asset"
+    },
+    {
+      "file": "public/assets/personal-asset-dx/portfolio-05-markdown.webp",
+      "sha256": "1566800e068b50f5a016b6ee685ae39578afb0fb04585a5175f68f004bb24c94",
+      "kind": "asset"
+    },
+    {
+      "file": "public/assets/personal-asset-dx/portfolio-06-responsibilities.webp",
+      "sha256": "92b73bce49f5f16a9841220650537626db93930bba5217a560a9439b7aac3ba0",
+      "kind": "asset"
+    },
+    {
+      "file": "public/diagrams/ai-development-management/bottleneck-dark.svg",
+      "sha256": "2cfdcbce7e35dd93d1fdd568c23f63c9e56b13ef92c9be39640f019ef59628d4",
+      "kind": "asset"
+    },
+    {
+      "file": "public/diagrams/ai-development-management/bottleneck-light.svg",
+      "sha256": "d581e6ec7c09084f1f7fbd33ef982969cfdafa46faaf9d5d3a68cfb31392105c",
+      "kind": "asset"
+    },
+    {
+      "file": "public/diagrams/ai-development-management/cycle-dark.svg",
+      "sha256": "820745a011808ac0eabdd2c1d86fdba9c5884a77b67ee55cd1935c23c32c041a",
+      "kind": "asset",
+      "workingCopySha256": "fb6d910d41d1154991d1e7c57413b7c161efe14c63a4bf62016b46f472756eba"
+    },
+    {
+      "file": "public/diagrams/ai-development-management/cycle-light.svg",
+      "sha256": "1db21f66bcb868006fd77471a04a5df622b0389e823d073c72e63eb229bde943",
+      "kind": "asset",
+      "workingCopySha256": "105678b288cf002676308b3bacc0fbaeea62c5862d5f556ec9f1514493d55862"
+    },
+    {
+      "file": "public/diagrams/ai-development-management/responsibility-dark.svg",
+      "sha256": "5d5c6f2263c5fb85a75106541e92cda51cd38d76027782b528a1c2cd6a075945",
+      "kind": "asset",
+      "workingCopySha256": "255627f5c85430cbe82974c661af4b0284ba84bfb7299e9452cf89e53e51a1e5"
+    },
+    {
+      "file": "public/diagrams/ai-development-management/responsibility-light.svg",
+      "sha256": "2583bd3a74317c8053ad487f871c52647f754dfb7faee51631f1ad0a591f04b4",
+      "kind": "asset",
+      "workingCopySha256": "8708fdf2f2f5f533e56d13ec65e51d4a3807bd50e956edeb7911699a1f0a4e2e"
+    },
+    {
+      "file": "public/diagrams/asset-management-app-a-architecture/architecture-dark.svg",
+      "sha256": "86e7b313799960940b415f59ef9f7e3c8757c84aee24263c32da428f10a1fb52",
+      "kind": "asset",
+      "workingCopySha256": "43cb40cf66f8e41cd3e4fda6855f55f50bdd416175d9d98ad504ab632a3b443b"
+    },
+    {
+      "file": "public/diagrams/asset-management-app-a-architecture/architecture-light.svg",
+      "sha256": "f321d16201e8dda282319573dc931795104bf9159119053a148c0ff53bd276f5",
+      "kind": "asset",
+      "workingCopySha256": "6f360da4dcddee735b923dccaee816d35629296d4789047fdbbafdac6a52dff2"
+    },
+    {
+      "file": "public/diagrams/asset-management-app-a-architecture/architecture-mobile-dark.svg",
+      "sha256": "da33be9e94c98a529434df897f2447b568378254193d0712c9d3118be1bffa10",
+      "kind": "asset",
+      "workingCopySha256": "6c9920388f42e72d19b9064126ab0aa9caedd48c718ea829732d3042b5262d92"
+    },
+    {
+      "file": "public/diagrams/asset-management-app-a-architecture/architecture-mobile-light.svg",
+      "sha256": "9da422d1ffe93bf197a9ecf0f658109ee64c17fd14282c4e10d2127503f5d916",
+      "kind": "asset",
+      "workingCopySha256": "423ec091ea57e44d87282c666e641f0ec0aba47821f147d61e80387ab97e7c3f"
+    },
+    {
+      "file": "public/diagrams/asset-management-app-a-architecture/development-cycle-dark.svg",
+      "sha256": "22ed18c6aa04d4a47e7773a86d0fd464fac1bec54dccf982d192529984016988",
+      "kind": "asset"
+    },
+    {
+      "file": "public/diagrams/asset-management-app-a-architecture/development-cycle-light.svg",
+      "sha256": "63e6e9690c97e07a112f86ddcf195d41d70676a7763a69011329415b978fea10",
+      "kind": "asset"
+    },
+    {
+      "file": "public/diagrams/asset-management-app-a-architecture/development-responsibility-dark.svg",
+      "sha256": "5d5c6f2263c5fb85a75106541e92cda51cd38d76027782b528a1c2cd6a075945",
+      "kind": "asset",
+      "workingCopySha256": "255627f5c85430cbe82974c661af4b0284ba84bfb7299e9452cf89e53e51a1e5"
+    },
+    {
+      "file": "public/diagrams/asset-management-app-a-architecture/development-responsibility-light.svg",
+      "sha256": "2583bd3a74317c8053ad487f871c52647f754dfb7faee51631f1ad0a591f04b4",
+      "kind": "asset",
+      "workingCopySha256": "8708fdf2f2f5f533e56d13ec65e51d4a3807bd50e956edeb7911699a1f0a4e2e"
+    },
+    {
+      "file": "public/diagrams/asset-management-app-a-architecture/monthly-backup-dark.svg",
+      "sha256": "f1bc0709f7f9654a9ef3c52f364138ca7c47c34592b38b76668d9a28a99879db",
+      "kind": "asset",
+      "workingCopySha256": "42de583f5423b9c8f1145f16695721304c232c8e8197bf60b54f031a1db92375"
+    },
+    {
+      "file": "public/diagrams/asset-management-app-a-architecture/monthly-backup-light.svg",
+      "sha256": "8d95ed48a7c029d9bb57fb0c4f4289e14ba60255eb6bb87994de2f355dc8bb02",
+      "kind": "asset",
+      "workingCopySha256": "1023d7f1da2416ece8e98f03348aaf34cce3f97d255d9bad1f4658b5c4bd39d9"
+    },
+    {
+      "file": "public/diagrams/asset-management-app-a-architecture/monthly-input-dark.svg",
+      "sha256": "8ecbaf1e5468e0ff7a623e6ad480c751a0c9638b64fd0c5516d64d84ad9d45ae",
+      "kind": "asset",
+      "workingCopySha256": "b71f4eff208bd79bfb3bd50975083074b34e6033bc4da72983476b2264ab30fb"
+    },
+    {
+      "file": "public/diagrams/asset-management-app-a-architecture/monthly-input-light.svg",
+      "sha256": "d8a5be449802b6246c9ee03ee96d1af39edc3536708a8f99635f25e9fc6891d4",
+      "kind": "asset",
+      "workingCopySha256": "cc5b6af235f57396dcbdc51148d0e977b6d1a62ae5120333868f7218a9ef1eee"
+    },
+    {
+      "file": "public/diagrams/asset-management-app-a-architecture/price-decision-dark.svg",
+      "sha256": "6c043f5c2aa5ca6d51286097d03707f348124c6e2218d1f65452770cdd6fad73",
+      "kind": "asset",
+      "workingCopySha256": "2ed2db09955222c8a91acc4ace09c4b52b33c7e079e8fe69ea504f8222104b65"
+    },
+    {
+      "file": "public/diagrams/asset-management-app-a-architecture/price-decision-light.svg",
+      "sha256": "bda9d52f0496982ad0b211decc24e422a0e19db2c40299942ff739a3a54e3036",
+      "kind": "asset",
+      "workingCopySha256": "53f96be671a0c79084f8d16445e620ebc5ce0833e900a0b15e7f357ad0ed59eb"
+    },
+    {
+      "file": "public/diagrams/asset-management-app-a-architecture/scope-dark.svg",
+      "sha256": "8eb6749bbd129fa673b501179ce0edd5850ec04ad074742ff60e71d639021c7d",
+      "kind": "asset",
+      "workingCopySha256": "163d3f4dc9887c38442d645af37fdc44b67cb21c7183cdf9c310297c9002f043"
+    },
+    {
+      "file": "public/diagrams/asset-management-app-a-architecture/scope-light.svg",
+      "sha256": "860264fd6332a52331eaa1f4328c0d550b545a9e5a3940a92b5a1f865e01ac28",
+      "kind": "asset",
+      "workingCopySha256": "b3bf52e90f4cb36b7b536a8a4ffd4d200d340b7c936ad928e724683edfebdbec"
+    },
+    {
+      "file": "public/diagrams/editorial/native--ai-development-management--bottleneck-dark.svg",
+      "sha256": "c4af8d0e846f31282716dd39dace091013d393f51678fc7ae4a14fa660ff3bc2",
+      "kind": "asset"
+    },
+    {
+      "file": "public/diagrams/editorial/native--ai-development-management--bottleneck-light.svg",
+      "sha256": "9cc5064a13fc8a9391f7f75a1ec3549db690e2741487691b5806a68b8e994966",
+      "kind": "asset"
+    },
+    {
+      "file": "public/diagrams/editorial/native--asset-management-app-a-architecture--development-cycle-dark.svg",
+      "sha256": "0d4678b9881f22a62b324edfdf650d929636e0d13be8c679696cf8ee77c8d835",
+      "kind": "asset"
+    },
+    {
+      "file": "public/diagrams/editorial/native--asset-management-app-a-architecture--development-cycle-light.svg",
+      "sha256": "04c693f35a3eceb3edc0fbaf38df0f4706ba13ed00ea6fc3cc42295946179e5e",
+      "kind": "asset"
+    },
+    {
+      "file": "public/diagrams/editorial/native--asset-management-app-a-architecture--monthly-backup-dark.svg",
+      "sha256": "56b365cbde5b02c671e8d173e1f3ff13751adbde14546fd561503a40f2bd4e17",
+      "kind": "asset",
+      "workingCopySha256": "4c83fe4ccc49295570f86a5cbb625522fd43e757138ac972b6198811dfbc2dee"
+    },
+    {
+      "file": "public/diagrams/editorial/native--asset-management-app-a-architecture--monthly-backup-light.svg",
+      "sha256": "4d4c47b185ad63f10380fbeeaee5c65513e663b5725e8d48f24c9fa55af94a2f",
+      "kind": "asset",
+      "workingCopySha256": "3e6a39c0781c46f8a67ded0d71f9cafe0574aeb9b9649162b9c3aa3e0e768c8d"
+    },
+    {
+      "file": "public/diagrams/editorial/native--asset-management-app-a-architecture--monthly-input-dark.svg",
+      "sha256": "56d32159f00c574efcbb6f88b28e7670d32c007f6329e9e8a1d7393998b500aa",
+      "kind": "asset",
+      "workingCopySha256": "32fbe81523b56b5eaa136002fbf1f7cd39a9afc6a484dd472b3f92fdd719d5e7"
+    },
+    {
+      "file": "public/diagrams/editorial/native--asset-management-app-a-architecture--monthly-input-light.svg",
+      "sha256": "5d364a4440d0cf27db61b5576212278fb4edfb448980f913c396a843ad2e240a",
+      "kind": "asset",
+      "workingCopySha256": "051c93b92a516b99c29853670a8ca170e0969d69a78d133fdd1859075593d45a"
+    },
+    {
+      "file": "public/diagrams/editorial/native--asset-management-app-a-architecture--scope-dark.svg",
+      "sha256": "f1af7e6aa9dac75481f9e8d2f2d3e176df43e0c819afccba183dceeef05ede98",
+      "kind": "asset",
+      "workingCopySha256": "69c4c30f1527b81b675d0ff3ad46cbe099d4fcb30c2e531549cfc170d8cc94ee"
+    },
+    {
+      "file": "public/diagrams/editorial/native--asset-management-app-a-architecture--scope-light.svg",
+      "sha256": "ccf5e008a48c5991723b9805f73d28c77d4eecbe5ad893d67adac5b6d081c998",
+      "kind": "asset",
+      "workingCopySha256": "3e5bd6c677e3d9f7237109efa397263bcd0a11215aad29a120007db52ae4f66d"
+    },
+    {
+      "file": "src/pages/projects.astro",
+      "sha256": "66aec5fef1f77dc6e422ab04ba1bb2e98c794b5a89dc14a9fc61baf5f613132a",
+      "kind": "personal-only-support"
+    },
+    {
+      "file": "src/data/case-integrations.mjs",
+      "sha256": "eb0ee1f0e559135c4935070c6b4a8e211dcc0fbd0db94680bea21ece4d290d8d",
+      "kind": "personal-only-support"
+    },
+    {
+      "file": "scripts/case-integrations.test.mjs",
+      "sha256": "af3ad3400af75a3cefc268e3077895e7e8a1164c9bd74a128df5a83906b536ca",
+      "kind": "personal-only-support"
+    },
+    {
+      "file": "scripts/generate-asset-app-diagrams.py",
+      "sha256": "1168d41ff8c891ab2276bf072b580c86422e35e6747d2175e43def5b23500371",
+      "kind": "personal-only-support",
+      "workingCopySha256": "4601a2ba568bc922774cca11edbc68d402fa01cfbbda272be96f05adbd26b6de"
+    },
+    {
+      "file": "scripts/generate-asset-app-overview.mjs",
+      "sha256": "bc0e2724026220c1cb6e93e3377c65e4878283a05d380a7136765754c446eb70",
+      "kind": "personal-only-support"
+    },
+    {
+      "file": "scripts/generate-development-case-diagrams.mjs",
+      "sha256": "dd9a0ad90315fddd9d97cf7ea937969013ac356cb4b62f51df6cfede7048d78a",
+      "kind": "personal-only-support"
+    },
+    {
+      "file": "src/lib/case-context.mjs",
+      "kind": "personal-only-support",
+      "sha256": "53b158028ea3bb70b6ff43f9a88265c62f18a628f376ebd1077033b0338988e1"
+    },
+    {
+      "file": "scripts/case-context.test.mjs",
+      "kind": "personal-only-support",
+      "sha256": "cbdf798c281b79bdb9a9e22a72b851b03fd8a1ce790f3adf53a6f45c6b14d3ae"
+    }
+  ]
+}

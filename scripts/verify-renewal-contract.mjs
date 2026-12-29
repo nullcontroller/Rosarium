@@ -1,3 +1,4 @@
+import {removedPersonalManuscripts} from "./personal-retirement-fixture.mjs";
 import {investmentRestoration,verifyInvestmentRestoration,restoredEssayIds} from './investment-restoration-fixture.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -12,7 +13,7 @@ const removed = execFileSync('git', ['diff', '--diff-filter=D', '--name-only', '
 assert.equal(removed.length, 93);
 const sourceFiles = fs.readdirSync('src/content', { recursive: true }).filter(file => file.endsWith('.md'));
 // The former twelfth legacy-analysis chapter is now part of the final chapter.
-assert.equal(sourceFiles.length, 81);
+assert.equal(sourceFiles.length, 81-removedPersonalManuscripts.length);
 verifyInvestmentRestoration();
 const read = file => fs.readFileSync(path.join(root, file), 'utf8');
 const sitemap = load(read('sitemap.xml'), { xml: true });
@@ -39,10 +40,10 @@ for (const file of removed) {
   assert(!fragments.some(fragment => fragment.url === href), href);
 }
 for (const id of ['reference', 'reference/glossary', 'retired', 'planning', 'dx', 'ai', 'system-design']) assert(!fs.existsSync(path.join(root, id, 'index.html')), id);
-for (const id of ['', 'cases', 'projects', 'essays', 'career', 'about', 'garden-notes', 'essays/strategy-and-design', 'essays/work-and-ai']) {
+for (const id of ['', 'cases',  'essays', 'career', 'about', 'garden-notes', 'essays/strategy-and-design', 'essays/work-and-ai']) {
   const $ = load(fs.readFileSync(path.join(root, id, 'index.html'), 'utf8'));
   assert.equal($('h1').length, 1, id);
   assert.equal($('a[href="/reference/"],a[href^="/reference/glossary"],[data-reference-search]').length, 0, id);
 }
 assert(fs.existsSync(path.join(root, '404.html')));
-console.log('Renewal contract: 80 sources; four author-authorized same-identity publications are present in HTML, feeds and search; all other checkpoint removals remain absent.');
+console.log(`Renewal contract: ${sourceFiles.length} retained sources; four author-authorized same-identity publications are present in HTML, feeds and search; all other checkpoint removals remain absent.`);

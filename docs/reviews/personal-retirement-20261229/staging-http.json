@@ -1,0 +1,353 @@
+{
+  "origin": "https://nullcontroller.tail8bbb3b.ts.net:8469",
+  "results": [
+    {
+      "path": "/projects/",
+      "expected": 404,
+      "status": 404,
+      "redirected": false
+    },
+    {
+      "path": "/cases/asset-management-app-a-architecture/architecture/",
+      "expected": 404,
+      "status": 404,
+      "redirected": false
+    },
+    {
+      "path": "/cases/asset-management-app-a-architecture/backup-and-recovery/",
+      "expected": 404,
+      "status": 404,
+      "redirected": false
+    },
+    {
+      "path": "/cases/asset-management-app-a-architecture/business-requirements/",
+      "expected": 404,
+      "status": 404,
+      "redirected": false
+    },
+    {
+      "path": "/cases/asset-management-app-a-architecture/cashflow-and-input/",
+      "expected": 404,
+      "status": 404,
+      "redirected": false
+    },
+    {
+      "path": "/cases/asset-management-app-a-architecture/development-management/",
+      "expected": 404,
+      "status": 404,
+      "redirected": false
+    },
+    {
+      "path": "/cases/asset-management-app-a-architecture/market-data/",
+      "expected": 404,
+      "status": 404,
+      "redirected": false
+    },
+    {
+      "path": "/cases/asset-management-app-a-architecture/requirements/",
+      "expected": 404,
+      "status": 404,
+      "redirected": false
+    },
+    {
+      "path": "/cases/asset-management-app-a-architecture/review-and-quality/",
+      "expected": 404,
+      "status": 404,
+      "redirected": false
+    },
+    {
+      "path": "/cases/asset-management-app-a-architecture/",
+      "expected": 404,
+      "status": 404,
+      "redirected": false
+    },
+    {
+      "path": "/cases/ai-development-management/",
+      "expected": 404,
+      "status": 404,
+      "redirected": false
+    },
+    {
+      "path": "/assets/personal-asset-dx/portfolio-01-spreadsheet.webp",
+      "expected": 404,
+      "status": 404,
+      "redirected": false
+    },
+    {
+      "path": "/assets/personal-asset-dx/portfolio-02-assets.webp",
+      "expected": 404,
+      "status": 404,
+      "redirected": false
+    },
+    {
+      "path": "/assets/personal-asset-dx/portfolio-03-cash.webp",
+      "expected": 404,
+      "status": 404,
+      "redirected": false
+    },
+    {
+      "path": "/assets/personal-asset-dx/portfolio-04-crash.webp",
+      "expected": 404,
+      "status": 404,
+      "redirected": false
+    },
+    {
+      "path": "/assets/personal-asset-dx/portfolio-05-markdown.webp",
+      "expected": 404,
+      "status": 404,
+      "redirected": false
+    },
+    {
+      "path": "/assets/personal-asset-dx/portfolio-06-responsibilities.webp",
+      "expected": 404,
+      "status": 404,
+      "redirected": false
+    },
+    {
+      "path": "/diagrams/ai-development-management/bottleneck-dark.svg",
+      "expected": 404,
+      "status": 404,
+      "redirected": false
+    },
+    {
+      "path": "/diagrams/ai-development-management/bottleneck-light.svg",
+      "expected": 404,
+      "status": 404,
+      "redirected": false
+    },
+    {
+      "path": "/diagrams/ai-development-management/cycle-dark.svg",
+      "expected": 404,
+      "status": 404,
+      "redirected": false
+    },
+    {
+      "path": "/diagrams/ai-development-management/cycle-light.svg",
+      "expected": 404,
+      "status": 404,
+      "redirected": false
+    },
+    {
+      "path": "/diagrams/ai-development-management/responsibility-dark.svg",
+      "expected": 404,
+      "status": 404,
+      "redirected": false
+    },
+    {
+      "path": "/diagrams/ai-development-management/responsibility-light.svg",
+      "expected": 404,
+      "status": 404,
+      "redirected": false
+    },
+    {
+      "path": "/diagrams/asset-management-app-a-architecture/architecture-dark.svg",
+      "expected": 404,
+      "status": 404,
+      "redirected": false
+    },
+    {
+      "path": "/diagrams/asset-management-app-a-architecture/architecture-light.svg",
+      "expected": 404,
+      "status": 404,
+      "redirected": false
+    },
+    {
+      "path": "/diagrams/asset-management-app-a-architecture/architecture-mobile-dark.svg",
+      "expected": 404,
+      "status": 404,
+      "redirected": false
+    },
+    {
+      "path": "/diagrams/asset-management-app-a-architecture/architecture-mobile-light.svg",
+      "expected": 404,
+      "status": 404,
+      "redirected": false
+    },
+    {
+      "path": "/diagrams/asset-management-app-a-architecture/development-cycle-dark.svg",
+      "expected": 404,
+      "status": 404,
+      "redirected": false
+    },
+    {
+      "path": "/diagrams/asset-management-app-a-architecture/development-cycle-light.svg",
+      "expected": 404,
+      "status": 404,
+      "redirected": false
+    },
+    {
+      "path": "/diagrams/asset-management-app-a-architecture/development-responsibility-dark.svg",
+      "expected": 404,
+      "status": 404,
+      "redirected": false
+    },
+    {
+      "path": "/diagrams/asset-management-app-a-architecture/development-responsibility-light.svg",
+      "expected": 404,
+      "status": 404,
+      "redirected": false
+    },
+    {
+      "path": "/diagrams/asset-management-app-a-architecture/monthly-backup-dark.svg",
+      "expected": 404,
+      "status": 404,
+      "redirected": false
+    },
+    {
+      "path": "/diagrams/asset-management-app-a-architecture/monthly-backup-light.svg",
+      "expected": 404,
+      "status": 404,
+      "redirected": false
+    },
+    {
+      "path": "/diagrams/asset-management-app-a-architecture/monthly-input-dark.svg",
+      "expected": 404,
+      "status": 404,
+      "redirected": false
+    },
+    {
+      "path": "/diagrams/asset-management-app-a-architecture/monthly-input-light.svg",
+      "expected": 404,
+      "status": 404,
+      "redirected": false
+    },
+    {
+      "path": "/diagrams/asset-management-app-a-architecture/price-decision-dark.svg",
+      "expected": 404,
+      "status": 404,
+      "redirected": false
+    },
+    {
+      "path": "/diagrams/asset-management-app-a-architecture/price-decision-light.svg",
+      "expected": 404,
+      "status": 404,
+      "redirected": false
+    },
+    {
+      "path": "/diagrams/asset-management-app-a-architecture/scope-dark.svg",
+      "expected": 404,
+      "status": 404,
+      "redirected": false
+    },
+    {
+      "path": "/diagrams/asset-management-app-a-architecture/scope-light.svg",
+      "expected": 404,
+      "status": 404,
+      "redirected": false
+    },
+    {
+      "path": "/diagrams/editorial/native--ai-development-management--bottleneck-dark.svg",
+      "expected": 404,
+      "status": 404,
+      "redirected": false
+    },
+    {
+      "path": "/diagrams/editorial/native--ai-development-management--bottleneck-light.svg",
+      "expected": 404,
+      "status": 404,
+      "redirected": false
+    },
+    {
+      "path": "/diagrams/editorial/native--asset-management-app-a-architecture--development-cycle-dark.svg",
+      "expected": 404,
+      "status": 404,
+      "redirected": false
+    },
+    {
+      "path": "/diagrams/editorial/native--asset-management-app-a-architecture--development-cycle-light.svg",
+      "expected": 404,
+      "status": 404,
+      "redirected": false
+    },
+    {
+      "path": "/diagrams/editorial/native--asset-management-app-a-architecture--monthly-backup-dark.svg",
+      "expected": 404,
+      "status": 404,
+      "redirected": false
+    },
+    {
+      "path": "/diagrams/editorial/native--asset-management-app-a-architecture--monthly-backup-light.svg",
+      "expected": 404,
+      "status": 404,
+      "redirected": false
+    },
+    {
+      "path": "/diagrams/editorial/native--asset-management-app-a-architecture--monthly-input-dark.svg",
+      "expected": 404,
+      "status": 404,
+      "redirected": false
+    },
+    {
+      "path": "/diagrams/editorial/native--asset-management-app-a-architecture--monthly-input-light.svg",
+      "expected": 404,
+      "status": 404,
+      "redirected": false
+    },
+    {
+      "path": "/diagrams/editorial/native--asset-management-app-a-architecture--scope-dark.svg",
+      "expected": 404,
+      "status": 404,
+      "redirected": false
+    },
+    {
+      "path": "/diagrams/editorial/native--asset-management-app-a-architecture--scope-light.svg",
+      "expected": 404,
+      "status": 404,
+      "redirected": false
+    },
+    {
+      "path": "/",
+      "expected": 200,
+      "status": 200,
+      "redirected": false
+    },
+    {
+      "path": "/career/",
+      "expected": 200,
+      "status": 200,
+      "redirected": false
+    },
+    {
+      "path": "/cases/",
+      "expected": 200,
+      "status": 200,
+      "redirected": false
+    },
+    {
+      "path": "/essays/",
+      "expected": 200,
+      "status": 200,
+      "redirected": false
+    },
+    {
+      "path": "/about/",
+      "expected": 200,
+      "status": 200,
+      "redirected": false
+    },
+    {
+      "path": "/garden-notes/",
+      "expected": 200,
+      "status": 200,
+      "redirected": false
+    },
+    {
+      "path": "/sitemap.xml",
+      "expected": 200,
+      "status": 200,
+      "redirected": false
+    },
+    {
+      "path": "/rss.xml",
+      "expected": 200,
+      "status": 200,
+      "redirected": false
+    },
+    {
+      "path": "/feed.json",
+      "expected": 200,
+      "status": 200,
+      "redirected": false
+    }
+  ]
+}

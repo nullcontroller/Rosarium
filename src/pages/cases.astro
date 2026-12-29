@@ -10,7 +10,6 @@ const entries = (await getCollection("pages", publishedEntry))
   .filter(
     (entry) =>
       entry.id.startsWith("cases/") &&
-      !entry.id.startsWith("cases/asset-management-app-a-architecture") &&
       (!entry.data.series || entry.data.order === 0),
   )
   .sort(compareCreationDate);

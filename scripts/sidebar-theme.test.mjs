@@ -1,3 +1,4 @@
+import {preservedSource,removedPersonalManuscripts} from "./personal-retirement-fixture.mjs";
 import test from'node:test';import assert from'node:assert/strict';import fs from'node:fs';import{execFileSync}from'node:child_process';
 import {beforeHomeCareerRevision,beforeHeaderLegibility} from './essay-visual-fixture.mjs';
 const css=beforeHeaderLegibility('src/styles/global.css',fs.readFileSync('src/styles/global.css','utf8').replaceAll('\r\n','\n'));
@@ -21,5 +22,5 @@ test('sidebar text and descriptions remain readable in light dark normal hover a
 test('sidebar correction preserves every layout declaration and navigation source',()=>{
  const strip=s=>s.replace(/--sidebar-[a-z-]+:\s*[^;]+;\s*/g,'').replace(/\b(?:background|color|border-left-color):\s*[^;]+;/g,'').replace(/\s+/g,'');
  assert.equal(strip(css),strip(old));
- const files=execFileSync('git',['diff','--name-only','19c2ef5c','--','src'],{encoding:'utf8'}).trim().split('\n').filter(Boolean).filter(f=>beforeHomeCareerRevision(f,fs.readFileSync(f,'utf8').replaceAll('\r\n','\n'))!==execFileSync('git',['show','19c2ef5c:'+f],{encoding:'utf8'}).replaceAll('\r\n','\n'));assert.deepEqual(files,['src/data/compatibility-urls.mjs','src/data/recent-growth.ts','src/layouts/Site.astro','src/styles/global.css']);
+ const files=execFileSync('git',['diff','--name-only','19c2ef5c','--','src'],{encoding:'utf8'}).trim().split('\n').filter(Boolean).filter(f=>beforeHomeCareerRevision(f,preservedSource(f).replaceAll('\r\n','\n'))!==execFileSync('git',['show','19c2ef5c:'+f],{encoding:'utf8'}).replaceAll('\r\n','\n'));assert.deepEqual(files,['src/data/compatibility-urls.mjs','src/data/recent-growth.ts','src/layouts/Site.astro','src/styles/global.css']);
 });

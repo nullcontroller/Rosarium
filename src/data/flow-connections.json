@@ -1675,60 +1675,6 @@
     "notes": []
   },
   {
-    "key": "personal-asset/responsibilities",
-    "title": "計算・考察・意思決定の責務を分ける",
-    "sources": [
-      "/assets/personal-asset-dx/portfolio-06-responsibilities.webp"
-    ],
-    "nodes": [
-      {
-        "id": "system",
-        "label": "資産管理システム\n取得・保存・金融計算・整合性検証"
-      },
-      {
-        "id": "report",
-        "label": "Markdownレポート\n分析用の情報を構造化"
-      },
-      {
-        "id": "share",
-        "label": "利用者が共有範囲を確認し、手動で提供"
-      },
-      {
-        "id": "ai",
-        "label": "外部AI\n分析・評価・考察を支援"
-      },
-      {
-        "id": "human",
-        "label": "人間\n根拠を検証し、判断・決断する"
-      }
-    ],
-    "edges": [
-      {
-        "from": "system",
-        "to": "report",
-        "label": "Markdown出力"
-      },
-      {
-        "from": "report",
-        "to": "share",
-        "label": "共有する情報を確認"
-      },
-      {
-        "from": "share",
-        "to": "ai",
-        "label": "利用者が手動で提供"
-      },
-      {
-        "from": "ai",
-        "to": "human",
-        "label": "分析・評価・考察を提示"
-      }
-    ],
-    "notes": [
-      "生成AIの分析機能をシステムへ直接内蔵しない"
-    ]
-  },
-  {
     "key": "spec-reference/workflow",
     "title": "仕様書の横断レビュー：AIの調査から人間の最終修正へ",
     "sources": [],

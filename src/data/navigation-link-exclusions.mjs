@@ -1,6 +1,11 @@
 /** Audited navigation roles only; preserve anchor text and technical references. */
 export const navigationLinkExclusions = [
   {
+    source: "/essays/it-strategy-and-not-building/",
+    target: "/cases/asset-management-app-a-architecture/market-data/",
+    text: "Book「資産価格の取得方式」"
+  },
+  {
     "source": "/cases/ai-technical-investigation/investigation-input/",
     "target": "/knowledge-context/instruction-knowledge-evidence/",
     "text": "Instruction・Knowledge・Evidenceの責務分離"

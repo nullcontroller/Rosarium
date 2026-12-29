@@ -11,10 +11,10 @@ const root=process.argv[2]||"dist";
 const walk=d=>fs.readdirSync(d,{withFileTypes:true}).flatMap(e=>e.isDirectory()?walk(path.join(d,e.name)):[path.join(d,e.name)]);
 const $=load(fs.readFileSync(path.join(root,"sitemap/index.html"),"utf8"));
 const guide=$("[data-architecture-guide]");assert.equal(guide.length,1);
-const expected=["/","/about/","/career/","/cases/","/projects/","/essays/"];
+const expected=["/","/about/","/career/","/cases/","/essays/"];
 const links=guide.find("a[href]").map((_,el)=>$(el).attr("href")).get();
 const sections=guide.find('[data-sitemap-section]');
-assert.deepEqual(sections.map((_,el)=>$(el).attr('data-sitemap-section')).get(),['about','career','cases','projects',...essayCategories.map(essayCategoryPath),'garden-notes']);
+assert.deepEqual(sections.map((_,el)=>$(el).attr('data-sitemap-section')).get(),['about','career','cases',...essayCategories.map(essayCategoryPath),'garden-notes']);
 const itemLinks=sections.find('ul a[href]').map((_,el)=>$(el).attr('href')).get();
 assert.equal(new Set(itemLinks).size,itemLinks.length,'No duplicated catalogue entries');
 for(const section of sections.toArray()) {
@@ -28,8 +28,8 @@ assert.equal(guide.find("details,button,[data-sitemap-expand],[data-sitemap-coll
 assert.equal(guide.find('a[href="/reference/"],a[href="/retired/"],a[href="/ai/"]').length,0,"Abolished indexes must not return");
 const sourceEntries=walk('src/content').filter(file=>file.endsWith('.md')).map(file=>({id:path.relative('src/content',file).replaceAll('\\','/').replace(/\.md$/,''),data:YAML.parse(fs.readFileSync(file,'utf8').match(/^---\r?\n([\s\S]*?)\r?\n---/)[1])}));
 const covers=sourceEntries.filter(entry=>entry.data.status!=='draft'&&entry.data.public!==false&&entry.data.lifecycle!=='retired'&&!compatibilityFor(entry.id)&&(!entry.data.series||entry.data.order===0)).sort(compareCreationDate);
-const cases=covers.filter(entry=>entry.id.startsWith('cases/')&&!entry.id.startsWith('cases/asset-management-app-a-architecture'));
-const groups=[['cases',cases.filter(entry=>(entry.data.lifecycle??'active')==='active')],['projects',covers.filter(entry=>entry.id.startsWith('cases/asset-management-app-a-architecture'))],...essayCategories.map(category=>[essayCategoryPath(category),essayCategoryEntries(category,covers)])];
+const cases=covers.filter(entry=>entry.id.startsWith('cases/'));
+const groups=[['cases',cases.filter(entry=>(entry.data.lifecycle??'active')==='active')],...essayCategories.map(category=>[essayCategoryPath(category),essayCategoryEntries(category,covers)])];
 for(const [key,entries] of groups){
  const actual=guide.find(`[data-sitemap-section="${key}"] li a`);
  assert.deepEqual(actual.map((_,a)=>$(a).attr('href')).get(),entries.map(entry=>'/'+entry.id+'/'),key+': all public covers, in creation-date order');
@@ -65,7 +65,7 @@ for(const file of walk(root).filter(f=>f.endsWith(".html"))){
  assert.equal(page('footer a[href="https://policies.google.com/technologies/partner-sites?hl=ja"]').length,1,file);
  assert.equal(page('.header-primary-group a[href="/sitemap/"]').length,0,file);
  const mobileRows = page('.header-primary-mobile > .header-primary-row');
- assert.deepEqual(mobileRows.map((_,row)=>[page(row).find('a').map((_,a)=>page(a).attr('href')).get()]).get(), [['/','/about/','/career/'],['/cases/','/essays/','/projects/']],file+': explicit mobile rows');
+ assert.deepEqual(mobileRows.map((_,row)=>[page(row).find('a').map((_,a)=>page(a).attr('href')).get()]).get(), [['/','/about/'],['/career/','/cases/','/essays/']],file+': explicit mobile rows');
  for(const row of mobileRows.toArray()) for(const a of page(row).find('a').toArray()) {
   const desktop = page('.header-primary-group > a').toArray().find(link=>page(link).attr('href')===page(a).attr('href'));
   assert(desktop,file); assert.equal(page(a).text(),page(desktop).text(),file); assert.equal(page(a).attr('aria-current'),page(desktop).attr('aria-current'),file);

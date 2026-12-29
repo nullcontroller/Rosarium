@@ -1,3 +1,4 @@
+import {preservedSource} from "./personal-retirement-fixture.mjs";
 import {beforeDateRestoration} from './date-lineage-fixture.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -6,7 +7,7 @@ import {execFileSync} from 'node:child_process';
 import {createHash} from 'node:crypto';
 import {investmentRestoration,verifyInvestmentRestoration,beforeEssayEditorial,beforeEssayRelease} from './investment-restoration-fixture.mjs';
 const works=JSON.parse(fs.readFileSync('docs/reviews/eleven-essay-editorial-20261214/works.json','utf8'));
-const read=f=>beforeDateRestoration(f,fs.readFileSync(f,'utf8').replaceAll('\r\n','\n'));
+const read=f=>beforeDateRestoration(f,preservedSource(f).replaceAll('\r\n','\n'));
 const original=f=>execFileSync('git',['show','1f9585abe1ed2fc96cbbbf551863f013b0225992:'+f],{encoding:'utf8'}).replaceAll('\r\n','\n');
 const body=s=>s.replace(/^---\n[\s\S]*?\n---\n/,'');
 test('Celine editorial plan keeps nine core and two supporting works without E03 or E41 revival',()=>{

@@ -43,8 +43,8 @@ const currentPages = new Map([...historyPages, ...careerPages.map(content => ({.
   .filter(content => publicEntry(content) && activeEntry(content))
   .map(content => [content.id === "career/overview" ? "career" : content.id, content]));
 const isCurrentDestination = (path: string) => manualRoutes.includes(path) || currentPages.has(path);
-const topics = entry.topics?.map(topic => ({...topic, links:topic.links?.filter(link => isCurrentDestination(link.path))}));
-const titleLinks = new Set((topics ?? []).flatMap(topic => (topic.links ?? []).map(link => url(link.path))));
+const topics = entry.topics;
+const titleLinks = new Set((topics ?? []).flatMap(topic => (topic.links ?? []).filter(link => isCurrentDestination(link.path)).map(link => url(link.path))));
 const publicationLinks = articleLinks.filter(link => !titleLinks.has(link.href));
 const targets = [
   ...(topics ?? []).flatMap(topic => topic.links ?? []),
@@ -75,8 +75,8 @@ const collapseTargets = compact && targetLinks.length > 3;
     {(!entry.topics || compact) && <h3 class="content-title">{entry.title}</h3>}
     {topics && !compact && <ul class="growth-topics" role="list" data-growth-topics>
       {topics.map(topic => <li data-growth-topic>
-        <h3 class="content-title">{topic.links?.length === 1 && (!compact || topic.links[0].path !== "") ? <a href={url(topic.links[0].path)}>{topic.title}</a> : topic.title}</h3>
-        {topic.links && topic.links.length > 1 && <p class="growth-topic-links">{topic.links.map(link => <a href={url(link.path)}>{link.title}</a>)}</p>}
+        <h3 class="content-title">{topic.links?.length === 1 && isCurrentDestination(topic.links[0].path) && (!compact || topic.links[0].path !== "") ? <a href={url(topic.links[0].path)}>{topic.title}</a> : topic.title}</h3>
+        {topic.links && topic.links.length > 1 && <p class="growth-topic-links">{topic.links.map(link => isCurrentDestination(link.path) ? <a href={url(link.path)}>{link.title}</a> : <span>{link.title}</span>)}</p>}
         {compact ? <p class="content-summary">{topic.summary}</p> : (topic.details?.length ? <ul class="content-summary">{topic.details.map(text => <li>{text}</li>)}</ul> : <p class="content-summary">{topic.summary}</p>)}
       </li>)}
     </ul>}

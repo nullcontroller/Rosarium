@@ -28,7 +28,7 @@ export const sections = [
 ] as const;
 export const base = "";
 export const siteDescription =
-  "著者の思想、実務・個人開発における設計判断、今後の方向性を紹介する技術ポートフォリオ。要求分析、開発・保守、AI活用と品質保証の経験を示します。";
+  "著者の思想、実務における設計判断、今後の方向性を紹介する技術ポートフォリオ。要求分析、開発・保守、AI活用と品質保証の経験を示します。";
 
 // Reader-facing introductions are shared by page headings and SEO descriptions.
 export const pageIntroductions: Record<string, string> = {
@@ -82,9 +82,8 @@ export const staticPageLastUpdated: Record<string, string> = {
   // Retired Details compatibility redirect; excluded from the sitemap.
   "career/details": "2026-10-04",
   // Site-wide last public change; independent of Garden Notes and individual page histories.
-  "": "2026-12-27",
-  sitemap: "2026-12-26",
-  projects: "2026-12-13",
+  "": "2026-12-29",
+  sitemap: "2026-12-29",
   "essays/strategy-and-design": "2026-12-26",
   "essays/work-and-ai": "2026-12-26",
   "essays/organization-design": "2026-12-26",
@@ -129,7 +128,7 @@ export const staticPageLastUpdated: Record<string, string> = {
   "retired/obsolete": "2026-10-05",
   "retired/obsolete-cases": "2026-10-05",
   "retired/retired": "2026-12-06",
-  "garden-notes": "2026-12-27",
+  "garden-notes": "2026-12-29",
   articles: "2026-11-27",
   overview: "2026-09-28",
   updates: "2026-09-28",

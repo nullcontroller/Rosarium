@@ -4,7 +4,6 @@ import { label } from "./site";
 import { iconForPath } from "./icons";
 import { archiveTitle } from "./archive";
 import { dxCategories } from "./dx";
-import { caseContext } from "./case-context.mjs";
 import { domainLabels, primaryDomain, domainResponsibilities } from "../data/knowledge-domains.mjs";
 export type Entry = CollectionEntry<"pages">;
 
@@ -69,7 +68,6 @@ export const navigationGroups: readonly { id: string; label: string; items: read
   ] },
   { id: "works", label: "実績", items: [
     {path:"cases",title:"開発事例",summary:"実務での課題と設計判断",icon:iconForPath("cases")},
-    {path:"projects",title:"個人開発",summary:"要求分析から開発・運用まで",icon:iconForPath("cases")},
   ] },
   { id: "thoughts", label: "思想", items: [{path:"essays",title:"論考",summary:"IT戦略・業務改革・設計思想",icon:iconForPath("essays")}] },
 ];
@@ -125,7 +123,7 @@ export const layerPath = (layer: string) =>
     career: "career",
     reference: "reference",
   })[layer] || "about";
-export const entryPrimaryPath = (entry: Entry) => entry.id.startsWith("cases/asset-management-app-a-architecture") ? "projects" : entry.id.startsWith("cases/") ? "cases" : "essays";
+export const entryPrimaryPath = (entry: Entry) => entry.id.startsWith("cases/") ? "cases" : "essays";
 export const publicationType = (e: Entry) =>
   !e.data.publication_format && e.data.kind === "case" ? "Case" :
   ({ article: "Article", book: "Book", series: "連載", essay: "Essay" })[
@@ -339,7 +337,6 @@ export const navigationItemForPath = (path: string) =>
 
 // Reader-facing types use explicit evidence registries, never titles or kind: case alone.
 export const contentType = (entry: Entry) => {
-  if (caseContext(entry, caseStudies) === "personal") return "個人開発事例";
   if (entry.id === "software-engineering/engineering-judgment-in-ai-code-review") return "実務事例";
   if (caseStudies.some(study => entry.id === study.book || entry.id.startsWith(study.book + "/"))) return "実務事例";
   if (entry.data.kind === "case" || entry.data.layer === "case" || entry.data.section === "cases") return "事例";

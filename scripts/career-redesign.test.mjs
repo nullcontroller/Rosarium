@@ -1,3 +1,4 @@
+import {beforePersonalRetirement} from "./personal-retirement-fixture.mjs";
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -6,7 +7,7 @@ import YAML from 'yaml';
 import {load} from 'cheerio';
 import {careerRedesign,beforeCareerRedesign,visualHash} from './essay-visual-fixture.mjs';
 const file='src/content/career/overview.md';
-const read=f=>fs.readFileSync(f,'utf8').replaceAll('\r\n','\n');
+const read=f=>beforePersonalRetirement(f,fs.readFileSync(f,'utf8').replaceAll('\r\n','\n'));
 test('profile separates career aspirations and protects all original outcome cards and original dates',()=>{
  const source=read(file),data=YAML.parse(source.match(/^---\n([\s\S]*?)\n---/)[1]);
  assert.equal(data.created_at,careerRedesign.creationUnchanged);assert.equal(data.published_at,careerRedesign.initialPublicationUnchanged);assert.equal(data.last_updated,careerRedesign.lastUpdated);
