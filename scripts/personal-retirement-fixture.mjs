@@ -10,7 +10,7 @@ export const isRemovedPersonalFile=file=>personalRetirement.removed.some(r=>r.fi
 export const isRemovedPersonalHref=href=>personalRetirement.routes.some(route=>new URL(href,'https://rosarium-tech.com').pathname===route);
 export function beforePersonalRetirement(file,source){
  const deleted=personalRetirement.removed.find(r=>r.file===file),row=retirementChanges.files.find(r=>r.file===file);
- if(deleted){assert(!fs.existsSync(file),file+': withdrawn asset/source must stay absent');assert.equal(source,'');return execFileSync('git',['show',personalRetirement.baseline+':'+file],{encoding:'utf8'}).replaceAll('\r\n','\n');}
+ if(deleted){assert(!fs.existsSync(file),file+': withdrawn asset/source must stay absent');if(source)return source;return execFileSync('git',['show',personalRetirement.baseline+':'+file],{encoding:'utf8'}).replaceAll('\r\n','\n');}
  if(!row||hash(source)!==row.afterSha256)return source;
  const original=execFileSync('git',['show',personalRetirement.baseline+':'+file],{encoding:'utf8'}).replaceAll('\r\n','\n');assert.equal(hash(original),row.beforeSha256,file+': withdrawal baseline');return original;
 }

@@ -44,7 +44,7 @@ const currentPages = new Map([...historyPages, ...careerPages.map(content => ({.
   .map(content => [content.id === "career/overview" ? "career" : content.id, content]));
 const isCurrentDestination = (path: string) => manualRoutes.includes(path) || currentPages.has(path);
 const topics = entry.topics;
-const titleLinks = new Set((topics ?? []).flatMap(topic => (topic.links ?? []).map(link => url(link.path))));
+const titleLinks = new Set((topics ?? []).flatMap(topic => (topic.links ?? []).filter(link => isCurrentDestination(link.path)).map(link => url(link.path))));
 const publicationLinks = articleLinks.filter(link => !titleLinks.has(link.href));
 const targets = [
   ...(topics ?? []).flatMap(topic => topic.links ?? []),

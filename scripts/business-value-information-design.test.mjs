@@ -1,3 +1,4 @@
+import {beforePersonalRetirement} from "./personal-retirement-fixture.mjs";
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -6,7 +7,7 @@ import {load} from 'cheerio';
 import YAML from 'yaml';
 const baseline='a1036335143c268cec8c15c2640648f92c02ea0c';
 const file='src/content/essays/business-value-and-business-architecture.md';
-const read=f=>fs.readFileSync(f,'utf8').replaceAll('\r\n','\n');
+const read=f=>beforePersonalRetirement(f,fs.readFileSync(f,'utf8').replaceAll('\r\n','\n'));
 let original=execFileSync('git',['show',baseline+':'+file],{encoding:'utf8'}).replaceAll('\r\n','\n');
 const approvedReplacements=JSON.parse(read('docs/reviews/business-value-architecture-20261226/r3/essay-approved-replacements.json'));
 for(const row of approvedReplacements)original=original.replace(row.before,row.after);

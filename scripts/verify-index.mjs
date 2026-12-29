@@ -143,3 +143,6 @@ preview.each((i, el) => {
 });
 
 await import("./verify-growth-links.mjs");
+
+const {verifyRetirementOutput} = await import("./verify-personal-retirement.mjs");
+verifyRetirementOutput(root);

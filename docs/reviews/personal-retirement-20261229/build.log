@@ -1,0 +1,155 @@
+
+> build
+> node scripts/verify-content-ids.mjs && astro build && node scripts/generate-compatibility.mjs && pagefind --site dist && node scripts/verify-links.mjs && node scripts/verify-index.mjs && node scripts/verify-content-lifecycle.mjs && node scripts/verify-navigation.mjs && node scripts/verify-public-site.mjs && node scripts/verify-brand-assets.mjs && npm run accessibility:check && npm run performance:check && npm run seo:check && node scripts/verify-analytics.mjs && node scripts/verify-last-updated.mjs && node scripts/verify-toc.mjs && node scripts/verify-breadcrumbs.mjs && node scripts/verify-renewal-contract.mjs && node scripts/verify-prose-layout.mjs dist && node scripts/verify-domain-classification.mjs && node scripts/verify-reader-sitemap.mjs && node scripts/verify-browser-site.mjs && node scripts/verify-client-id.mjs && node scripts/verify-creation-dates.mjs dist && node scripts/verify-listing-order.mjs dist && node scripts/verify-essay-visuals.mjs dist
+
+Content ID guard: 72 current identities; 70 ever-public identities protected; 124 historical deleted identities reserved; no unauthorized duplicate, rename or reuse.
+09:23:29 [content] Syncing content
+09:23:29 [content] Synced content
+09:23:29 [types] Generated 13.86s
+09:23:29 [build] output: "static"
+09:23:29 [build] mode: "static"
+09:23:29 [build] directory: D:\50.GitHub\50.Rosarium\Rosarium\dist\
+09:23:29 [build] Collecting build info...
+09:23:29 [build] ✓ Completed in 13.96s.
+09:23:30 [build] Building static entrypoints...
+09:23:31 [vite] ✓ built in 1.51s
+09:23:34 [vite] ✓ built in 2.69s
+09:23:34 [build] Rearranging server assets...
+
+ generating static routes 
+09:23:35   ├─ /404.html (+60ms) 
+09:23:35   ├─ /about/index.html (+34ms) 
+09:23:35   ├─ /career/index.html (+149ms) 
+09:23:35   ├─ /cases/index.html (+51ms) 
+09:23:35   ├─ /essays/strategy-and-design/index.html (+26ms) 
+09:23:35   ├─ /essays/work-and-ai/index.html (+15ms) 
+09:23:36   ├─ /essays/organization-design/index.html (+12ms) 
+09:23:36   ├─ /essays/system-design/index.html (+14ms) 
+09:23:36   ├─ /essays/index.html (+30ms) 
+09:23:36   ├─ /feed.json (+12ms) 
+09:23:36   ├─ /feed.xml (+16ms) 
+09:23:36   ├─ /garden-notes/index.html (+184ms) 
+09:23:36   ├─ /llms.txt (+8ms) 
+09:23:36   ├─ /opensearch.xml (+13ms) 
+09:23:36   ├─ /robots.txt (+12ms) 
+09:23:36   ├─ /rss.xml (+14ms) 
+09:23:36   ├─ /site.webmanifest (+13ms) 
+09:23:36   ├─ /sitemap/index.html (+20ms) 
+09:23:36   ├─ /sitemap.xml (+10ms) 
+09:23:36   ├─ /tools/client-id/index.html (+14ms) 
+09:23:36   ├─ /index.html (+35ms) 
+09:23:36   ├─ /cases/ai-technical-investigation/index.html (+24ms) 
+09:23:36   ├─ /cases/ai-technical-investigation/background/index.html (+22ms) 
+09:23:36   ├─ /cases/ai-technical-investigation/crash-resolution/index.html (+35ms) 
+09:23:36   ├─ /cases/ai-technical-investigation/findings-and-evaluation/index.html (+30ms) 
+09:23:36   ├─ /cases/ai-technical-investigation/initial-investigation/index.html (+21ms) 
+09:23:36   ├─ /cases/ai-technical-investigation/investigation-input/index.html (+19ms) 
+09:23:36   ├─ /cases/ai-technical-investigation/investigation-scope/index.html (+30ms) 
+09:23:36   ├─ /cases/ai-technical-investigation/memory-leak-investigation/index.html (+46ms) 
+09:23:36   ├─ /cases/ai-technical-investigation/reusable-method/index.html (+67ms) 
+09:23:36   ├─ /cases/ai-technical-investigation/shared-library-investigation/index.html (+33ms) 
+09:23:36   ├─ /cases/customer-support-ai-dx/index.html (+38ms) 
+09:23:36   ├─ /cases/customer-support-ai-dx/customer-experience/index.html (+25ms) 
+09:23:36   ├─ /cases/customer-support-ai-dx/design-principles/index.html (+12ms) 
+09:23:36   ├─ /cases/customer-support-ai-dx/executive-summary/index.html (+16ms) 
+09:23:36   ├─ /cases/customer-support-ai-dx/human-handoff/index.html (+22ms) 
+09:23:36   ├─ /cases/customer-support-ai-dx/knowledge-design/index.html (+30ms) 
+09:23:36   ├─ /cases/customer-support-ai-dx/poc-effect-evaluation/index.html (+27ms) 
+09:23:36   ├─ /cases/customer-support-ai-dx/poc-evaluation/index.html (+17ms) 
+09:23:36   ├─ /cases/customer-support-ai-dx/poc-metadata-improvement/index.html (+69ms) 
+09:23:36   ├─ /cases/customer-support-ai-dx/responsibility-boundary/index.html (+23ms) 
+09:23:37   ├─ /cases/customer-support-ai-dx/stopping-conditions/index.html (+36ms) 
+09:23:37   ├─ /cases/customer-support-ai-dx/why-ai/index.html (+20ms) 
+09:23:37   ├─ /cases/specification-debt-review/index.html (+93ms) 
+09:23:37   ├─ /cases/system-understanding/index.html (+98ms) 
+09:23:37   ├─ /cases/system-understanding/connecting-ui-and-internals/index.html (+17ms) 
+09:23:37   ├─ /cases/system-understanding/human-and-ai-knowledge/index.html (+18ms) 
+09:23:37   ├─ /cases/system-understanding/project-structure/index.html (+18ms) 
+09:23:37   ├─ /cases/system-understanding/qa-case-study/index.html (+18ms) 
+09:23:37   ├─ /cases/system-understanding/qa-evaluation/index.html (+18ms) 
+09:23:37   ├─ /cases/system-understanding/qa-operations/index.html (+21ms) 
+09:23:37   ├─ /cases/system-understanding/rag-implementation/index.html (+18ms) 
+09:23:37   ├─ /cases/system-understanding/rag-improvement/index.html (+13ms) 
+09:23:37   ├─ /cases/system-understanding/recovering-code-structure/index.html (+24ms) 
+09:23:37   ├─ /cases/system-understanding/system-understanding-problems/index.html (+14ms) 
+09:23:37   ├─ /cases/system-understanding/visualizing-process-flows/index.html (+29ms) 
+09:23:37   ├─ /cases/three-ai-maintenance/index.html (+48ms) 
+09:23:37   ├─ /cases/three-ai-maintenance/code-generation-and-unit-tests/index.html (+38ms) 
+09:23:37   ├─ /cases/three-ai-maintenance/cryptography-and-failure-modes/index.html (+37ms) 
+09:23:37   ├─ /cases/three-ai-maintenance/implementation-design/index.html (+50ms) 
+09:23:37   ├─ /cases/three-ai-maintenance/results-and-reflections/index.html (+29ms) 
+09:23:37   ├─ /cases/three-ai-maintenance/reviewable-specifications/index.html (+33ms) 
+09:23:37   ├─ /cases/three-ai-maintenance/sharing-current-specifications/index.html (+31ms) 
+09:23:37   ├─ /cases/three-ai-maintenance/structuring-failure-handling/index.html (+38ms) 
+09:23:37   ├─ /essays/ai-capability-and-organization/index.html (+41ms) 
+09:23:37   ├─ /essays/ai-case-sharing-and-judgment/index.html (+27ms) 
+09:23:37   ├─ /essays/ai-investment-and-organizational-judgment/index.html (+162ms) 
+09:23:38   ├─ /essays/ai-roles-beyond-fde/index.html (+21ms) 
+09:23:38   ├─ /essays/ai-technical-debt-and-maintenance/index.html (+34ms) 
+09:23:38   ├─ /essays/ai-verification-cost-and-learning/index.html (+20ms) 
+09:23:38   ├─ /essays/business-value-and-business-architecture/index.html (+71ms) 
+09:23:38   ├─ /essays/from-ai-efficiency-to-value/index.html (+25ms) 
+09:23:38   ├─ /essays/human-ai-collaborative-review/index.html (+22ms) 
+09:23:38   ├─ /essays/it-strategy-and-not-building/index.html (+35ms) 
+09:23:38   ├─ /essays/legacy-change-and-retirement/index.html (+32ms) 
+09:23:38   ├─ /foundations/ai-business-design/evaluating-business-efficiency/index.html (+26ms) 
+09:23:38 ✓ Completed in 3.66s.
+
+09:23:38 [build] ✓ Completed in 8.22s.
+09:23:38 [build] 68 page(s) built in 22.90s
+09:23:38 [build] Complete!
+
+Running Pagefind v1.5.2 (Extended)
+Running from: "D:\\50.GitHub\\50.Rosarium\\Rosarium"
+Source:       "dist"
+Output:       "dist\\pagefind"
+
+[Walking source directory]
+Found 93 files matching **/*.{html}
+
+[Parsing files]
+Found a data-pagefind-body element on the site.
+↳ Ignoring pages without this tag.
+
+[Reading languages]
+1 page found without an <html> element. 
+Pages without an outer <html> element will not be processed by default. 
+If adding this element is not possible, use the root selector config to target a different root element.
+  * "/google57af630fc0ce16af.html" has no <html> element
+Discovered 1 language: ja
+
+[Building search indexes]
+Total: 
+  Indexed 1 language
+  Indexed 56 pages
+  Indexed 3601 words
+  Indexed 1 filter
+  Indexed 0 sorts
+Note: Pagefind doesn't support stemming for the language ja. 
+Search will still work, but will not match across root words.
+Note: Pagefind doesn't support stemming for the language ja. 
+Search will still work, but will not match across root words.
+
+Finished in 1.357 seconds
+Verified 92 HTML pages and 3749 local links/assets, including anchors and base path.
+Case contents: all 5 published case entrances verified
+Book contents: 4 covers and 38 detail pages verified
+Portfolio acceptance: 72 retained sources, role indexes, Career evidence, chapters and shared UI verified.
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: garden-notes/index.html: 2026-12-06 missing essays/ai-investment-and-organizational-judgment
+    at file:///D:/50.GitHub/50.Rosarium/Rosarium/scripts/verify-growth-links.mjs:15:27
+    at ModuleJob.run (node:internal/modules/esm/module_job:437:25)
+    at async node:internal/modules/esm/loader:639:26
+    at async file:///D:/50.GitHub/50.Rosarium/Rosarium/scripts/verify-index.mjs:145:1 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v24.15.0

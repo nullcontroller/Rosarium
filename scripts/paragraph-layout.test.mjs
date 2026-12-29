@@ -1,3 +1,4 @@
+import {preservedSource,removedPersonalManuscripts} from "./personal-retirement-fixture.mjs";
 import {beforeCustomerRevision} from './customer-revision-fixture.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -6,7 +7,7 @@ import {createMarkdownProcessor} from '@astrojs/markdown-remark';
 import {load} from 'cheerio';
 import {paragraphLayoutHashes, paragraphBody, paragraphOriginal, beforeParagraphLayout} from './paragraph-layout-fixture.mjs';
 for(const file of Object.keys(paragraphLayoutHashes))test('Paragraph layout preserves rendered words, headings, lists and tables: '+file,async()=>{
- const originalCurrent=fs.readFileSync(file,'utf8').replaceAll('\r\n','\n'),current=beforeCustomerRevision(file,originalCurrent),previous=paragraphOriginal(file);
+ const originalCurrent=preservedSource(file).replaceAll('\r\n','\n'),current=beforeCustomerRevision(file,originalCurrent),previous=paragraphOriginal(file);
  beforeParagraphLayout(file,originalCurrent);
  assert.equal(current.slice(0,current.length-paragraphBody(current).length),previous.slice(0,previous.length-paragraphBody(previous).length));
  const processor=await createMarkdownProcessor(),[a,b]=await Promise.all([current,previous].map(async text=>load((await processor.render(paragraphBody(text))).code)));

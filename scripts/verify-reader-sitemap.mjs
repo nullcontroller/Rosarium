@@ -29,7 +29,7 @@ assert.equal(guide.find('a[href="/reference/"],a[href="/retired/"],a[href="/ai/"
 const sourceEntries=walk('src/content').filter(file=>file.endsWith('.md')).map(file=>({id:path.relative('src/content',file).replaceAll('\\','/').replace(/\.md$/,''),data:YAML.parse(fs.readFileSync(file,'utf8').match(/^---\r?\n([\s\S]*?)\r?\n---/)[1])}));
 const covers=sourceEntries.filter(entry=>entry.data.status!=='draft'&&entry.data.public!==false&&entry.data.lifecycle!=='retired'&&!compatibilityFor(entry.id)&&(!entry.data.series||entry.data.order===0)).sort(compareCreationDate);
 const cases=covers.filter(entry=>entry.id.startsWith('cases/'));
-const groups=[['cases',cases.filter(entry=>(entry.data.lifecycle??'active')==='active')],[covers.filter(entry=>entry.id.startsWith('cases/asset-management-app-a-architecture'))],...essayCategories.map(category=>[essayCategoryPath(category),essayCategoryEntries(category,covers)])];
+const groups=[['cases',cases.filter(entry=>(entry.data.lifecycle??'active')==='active')],...essayCategories.map(category=>[essayCategoryPath(category),essayCategoryEntries(category,covers)])];
 for(const [key,entries] of groups){
  const actual=guide.find(`[data-sitemap-section="${key}"] li a`);
  assert.deepEqual(actual.map((_,a)=>$(a).attr('href')).get(),entries.map(entry=>'/'+entry.id+'/'),key+': all public covers, in creation-date order');

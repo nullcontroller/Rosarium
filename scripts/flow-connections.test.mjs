@@ -25,9 +25,7 @@ test('editable SVG variants preserve the modeled labels, directions and line mea
  assert.equal($('script,foreignObject,image').length,0);
  }
 });
-test('personal asset handoff stays manual and adds no transaction or API operation',()=>{
- const m=JSON.parse(fs.readFileSync('src/data/flow-connections.json','utf8')).find(m=>m.key==='personal-asset/responsibilities');assert(m.nodes.some(n=>n.label.includes('手動で提供')));assert(m.edges.some(e=>e.label==='Markdown出力'));assert(!JSON.stringify(m).match(/APIリクエスト|送金を実行|注文を実行/));
-});
+
 
 test('support arrows name the existing handoff and decision branches use concrete conditions',()=>{
  for(const model of Object.values(caseDiagrams).filter(m=>m.explanation)){

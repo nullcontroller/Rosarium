@@ -5,7 +5,7 @@ test('general architecture and context guides are absent rather than relocated',
 });
 
 test('technical Case chapters remain public with their existing identities',()=>{
- for(const id of ['cases/customer-support-ai-dx/design-principles','cases/asset-management-app-a-architecture/architecture']){
+ for(const id of ['cases/customer-support-ai-dx/design-principles']){
  const e=read(id);assert.notEqual(e.data.public,false);assert.equal(e.data.status,'published');assert.equal(primaryDomain(e),'cases');
  }
 });

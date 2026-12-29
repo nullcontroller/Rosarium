@@ -1,3 +1,4 @@
+import {execFileSync} from "node:child_process";
 import {investmentRestoration,verifyInvestmentRestoration} from './investment-restoration-fixture.mjs';
 import { primaryDomain, domainAssignments } from "../src/data/knowledge-domains.mjs";
 import fs from "node:fs";
@@ -83,6 +84,7 @@ for (const file of files) {
 // Formal history is immutable; exact author-approved removals are validated by the timeline manifest.
 const timeline = JSON.parse(fs.readFileSync("migration/customer-support-timeline.json", "utf8"));
 const abolished = new Set(timeline.entries.filter(e => e.after_sha256 === null && e.file.startsWith("src/content/")).map(e => e.file.slice(12, -3)));
+for(const file of execFileSync('git',['log','HEAD','--grep=^Content-Removal-Approved: author$','--format=','--name-only','--diff-filter=D','--','src/content'],{encoding:'utf8'}).split(/\r?\n/).filter(Boolean)) abolished.add(file.slice(12,-3));
 validateRecordedRevisionDates(recentGrowth.map(entry => ({...entry, changes:entry.changes.map(change => typeof change === "string" ? change : {...change,contentIds:change.contentIds.filter(id => !abolished.has(id))})})), contentDates);
 
 const canonicalReferences = publicEntries.filter(
@@ -139,14 +141,14 @@ assert.ok(
   "General adoption, education and transfer guides have been removed by the author",
 );
 assert(!fs.existsSync(`${root}/software-engineering/development-workflow.md`), "General development workflow guide must remain removed");
-assert.equal(aiOnly.length, 39, "Renewal entries plus the latest asset DX requirements chapter retain their existing AI entry metadata");
+assert.equal(aiOnly.length, 30, "Retained entries preserve AI entry metadata after nine personal manuscripts were withdrawn");
 assert.equal(
   dxOnly.length,
   2,
   "Legacy lifecycle and author-approved business architecture essays have DX entry points",
 );
 assert.equal(aiAndDx.length, 39, "Author-selected two standalone essays remain public; four rejected originals are removed");
-assert.equal(files.length, 81, "80 existing manuscripts plus the author-requested business architecture draft");
+assert.equal(files.length, 72, "All retained manuscripts after nine author-approved personal removals");
 const bookPages = files.filter(file => file.includes("essays/ai-investment-strategy"));
 assert.equal(bookPages.length, 14);
 for (const file of bookPages) { const {data} = parse(file); assert.equal(data.status, "published"); assert.equal(data.public, true); assert.equal(data.publication_format, "book"); assert.equal(data.series, "ai-investment-strategy"); }

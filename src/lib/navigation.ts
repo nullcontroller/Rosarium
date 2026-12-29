@@ -4,7 +4,6 @@ import { label } from "./site";
 import { iconForPath } from "./icons";
 import { archiveTitle } from "./archive";
 import { dxCategories } from "./dx";
-import { caseContext } from "./case-context.mjs";
 import { domainLabels, primaryDomain, domainResponsibilities } from "../data/knowledge-domains.mjs";
 export type Entry = CollectionEntry<"pages">;
 

@@ -8,7 +8,7 @@ const entry = id => ({id,data:YAML.parse(fs.readFileSync(`src/content/${id}.md`,
 test("general design is distinct from AI applications and Cases keep their owner",()=>{
   for(const id of ["essays/legacy-change-and-retirement"])assert.equal(primaryDomain(entry(id)),"system-design");
 
-  for(const id of ["cases/customer-support-ai-dx","cases/asset-management-app-a-architecture"])assert.equal(primaryDomain(entry(id)),"cases");
+  for(const id of ["cases/customer-support-ai-dx"])assert.equal(primaryDomain(entry(id)),"cases");
   assert.equal(primaryDomain(entry("essays/it-strategy-and-not-building")),"planning");
 
   assert.equal(primaryDomain(entry("essays/from-ai-efficiency-to-value")),"dx");

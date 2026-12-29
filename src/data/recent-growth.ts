@@ -62,6 +62,17 @@ const informationArchitectureChanges = [
   "記事の見出し階層を整え、図解リンクと補助パネルをキーボードで操作した際の移動・フォーカス復帰を改善した",
 ];
 const curatedRecentGrowth = [
+  {
+    date: "2026-12-29",
+    type: "retired",
+    title: "個人開発事例の掲載を終了",
+    category: "掲載方針",
+    summaryChanges: ["継続的な保守負荷を抑えるため、個人開発事例の掲載を終了しました。個人開発の経験は著者プロフィールに集約し、実務事例と論考を中心とする構成に整理しました。"],
+    changes: ["継続的な保守負荷を抑えるため、個人開発事例の掲載を終了しました。個人開発の経験は著者プロフィールに集約し、実務事例と論考を中心とする構成に整理しました。"],
+    topics: [{title: "個人開発事例の掲載を終了", summary: "継続的な保守負荷を抑えるため、個人開発事例の掲載を終了しました。個人開発の経験は著者プロフィールに集約しました。", links: [{path: "career", title: "著者について"}]}],
+    relatedLinks: [{path: "career", title: "著者について"}],
+    readerDetails: [],
+  },
 {
   "date": "2026-12-27",
   "type": "revised",
